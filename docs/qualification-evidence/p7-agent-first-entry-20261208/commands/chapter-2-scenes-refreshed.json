@@ -1,0 +1,73 @@
+{
+  "chapter_index": 2,
+  "outline_sha256": "sha256:9efa9214e1597bcfc9fb0a7201fe95d4a99365b300dabe4a04425eeba6a015e3",
+  "chapter_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "scene_01": {
+    "accepted": {
+      "chapter_index": 2,
+      "scene_id": "scene_02_01",
+      "accepted": true,
+      "replayed": false,
+      "revision": 2,
+      "content_hash": "sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    "request_id": "scene_02_01-p7-ch2-town-scene-realization-refresh:7488af0d55cc12f1",
+    "request_sha256": "7488af0d55cc12f1f89deb8a0063448ce5e7bbe87a1d2150c8b877deedcdd285",
+    "candidate_sha256": "52b5366e129cd0d2ea58ee4fec001569d11e687e3db9d3584fda62f10977e22a"
+  },
+  "scene_02": {
+    "prepared": {
+      "chapter_index": 2,
+      "scene_id": "scene_02_02",
+      "command_id": "p7-ch2-investigation-scene-realization-refresh",
+      "request_id": "scene_02_02-p7-ch2-investigation-scene-realization-refresh:d9d63ec262eaf094",
+      "request_sha256": "d9d63ec262eaf09430b678d3bb3a12baca690366ac9edbb07f38f7d8ce1ba341",
+      "request_path": ".auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization-refresh.request.json",
+      "response_path": ".auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization-refresh.response.json",
+      "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_02_02 from the exact request at .auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization-refresh.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+    },
+    "request_id": "scene_02_02-p7-ch2-investigation-scene-realization-refresh:d9d63ec262eaf094",
+    "request_sha256": "d9d63ec262eaf09430b678d3bb3a12baca690366ac9edbb07f38f7d8ce1ba341",
+    "source_excerpt_sha256": "599b2596fbfca8d5300410de09406dad69285138e998d8d8f555667e728b8c8e",
+    "reused_prior_accepted_candidate": true,
+    "completed": {
+      "candidate_status": "awaiting_author_acceptance",
+      "candidate_sha256": "fa42c2058a9751272903f6b8aef26b873d69bb5f2326d5c879504712ad7213c6",
+      "replayed": false
+    },
+    "accepted": {
+      "chapter_index": 2,
+      "scene_id": "scene_02_02",
+      "accepted": true,
+      "replayed": false,
+      "revision": 2,
+      "content_hash": "sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  },
+  "current_scenes": [
+    {
+      "scene_id": "scene_02_01",
+      "source_scene_id": "chapter-02-town-account",
+      "status": "accepted",
+      "scene_status": "ready",
+      "health": "valid",
+      "freshness": "fresh",
+      "candidate_status": "accepted",
+      "candidate_request_sha256": "7488af0d55cc12f1f89deb8a0063448ce5e7bbe87a1d2150c8b877deedcdd285"
+    },
+    {
+      "scene_id": "scene_02_02",
+      "source_scene_id": "chapter-02-investigation-commitment",
+      "status": "accepted",
+      "scene_status": "ready",
+      "health": "valid",
+      "freshness": "fresh",
+      "candidate_status": "accepted",
+      "candidate_request_sha256": "d9d63ec262eaf09430b678d3bb3a12baca690366ac9edbb07f38f7d8ce1ba341"
+    }
+  ]
+}

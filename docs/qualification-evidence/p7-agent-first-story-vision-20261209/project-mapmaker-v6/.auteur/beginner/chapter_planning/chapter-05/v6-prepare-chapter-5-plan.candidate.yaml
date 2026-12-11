@@ -1,0 +1,78 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: The mapmaker and sibling locate the reported tide volume, compare
+  its dated entries with the festival marks, and update the public copy to show what
+  it can and cannot support; its pages do not explain the chart?s blank stretch.
+scenes:
+- scene_id: inspect-north-steps-volume
+  pov_character: Mapmaker
+  location: storage shelf near the north steps
+  summary: The mapmaker and sibling follow the report of a bound tide volume to the
+    north steps and check the cover dates against the festival marks already recorded.
+    The volume contains tide hours for dates in range, but its pages show no route
+    marks.
+  key_events:
+  - The sibling asks whether the reported volume can be found and whether its dates
+    overlap the marks on the current copy.
+  - The mapmaker and sibling locate a bound volume used to record tide hours near
+    the north steps.
+  - They compare its cover and entries with the dated festival marks and confirm that
+    it records hours but no route line.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: careful hope checked by uncertainty
+- scene_id: revise-festival-copy
+  pov_character: Mapmaker
+  location: crossing festival boards
+  summary: A festival worker asks whether the tide entry can make the copy a usable
+    direction. The mapmaker and sibling add the volume as a source for the dated hour
+    while keeping the question of route continuation open.
+  key_events:
+  - The festival worker asks whether the newly checked tide entry supports a direction
+    across the crossing.
+  - The mapmaker records the volume?s tide hour and identifies the volume as a tide
+    record, without extending it into a route claim.
+  - The sibling agrees to keep the source and its limit visible even though the copy
+    still does not give a complete direction.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: strained trust with a bounded gain
+arc_pushes:
+- The mapmaker carries out the bounded search from Chapter 3 and reports what the
+  inspected source can support without replaying the earlier commitment.
+- The shared record gains a dated tide entry, but neither the cause of the blank nor
+  route continuation is established.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The tide volume does not resolve the chart gap or the sibling?s private
+    need.
+- rule: Distinguish source from interpretation
+  how_honored: The entry is recorded as a tide hour from the bound volume, not as
+    evidence that the route is present or safe.
+- rule: Do not replay a touched milestone
+  how_honored: The chapter executes and reports the bounded search rather than recommitting
+    to search.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 6
+thematic_reinforcement: A source can make a public record more useful while leaving
+  the question it was meant to answer open.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: v6-prepare-chapter-5-plan
+  request_id: chapter-05-plan-v6-prepare-chapter-5-plan:5bb38e6dd7178af5
+  request_sha256: 5bb38e6dd7178af5ee752e7b3d7e295a481faaa0fb2d916a11a0bebe6fd20ebc
+  source_fingerprint: d5794a1f4f4d368cc19191f3f1cf8990d771183628481abda48e92cf706094cc
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md

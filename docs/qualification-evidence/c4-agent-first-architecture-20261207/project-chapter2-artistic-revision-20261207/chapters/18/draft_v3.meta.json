@@ -1,0 +1,15 @@
+{
+  "chapter_index": 18,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502",
+  "generation_request_id": "chapter-18-c4-chapter18-layout-correction-20261208:6b05f67c3a0195c8",
+  "generation_request_sha256": "6b05f67c3a0195c84776259f46a6a4b14682cdd21d89dfa4263b2685636fb89f",
+  "generation_response_sha256": "d1a199d874dafe3482bad1d466a459a0cd7fff9995f177ffbd7eac992b7d27e1",
+  "generation_source_fingerprint": "db60de00b4ada4b2b2bb2d09508a089f87899edf1e3a2342d73a63f263450d30",
+  "upstream_fingerprint": "450d004e942245e7648ee35cecde8a2994b053b943d7ef222669a9b4de570667",
+  "generation_backend": "host-agent",
+  "generation_runtime": "UNAVAILABLE",
+  "generation_model": "UNAVAILABLE",
+  "generation_revision_draft_version": 2
+}

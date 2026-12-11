@@ -1,0 +1,39 @@
+candidate_id: tide-choice:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: tide-choice
+  revision: 1
+  content_hash: sha256:fe35d1b783e5aec6d741a4ccb89b0c412b85973a141f4e9c69ae7b76c6da40db
+  path: chapters\07\scenes\tide-choice.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f9ad6bbf3917fb177a2118f0a78c8071e6f8ca906f20cbf3708fb4426943a994
+generated_at: '2026-12-10T17:28:25.220605+00:00'
+accepted_at: '2026-12-10T17:28:26.350659+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

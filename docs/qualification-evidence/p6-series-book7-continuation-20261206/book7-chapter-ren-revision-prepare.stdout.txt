@@ -1,0 +1,8 @@
+{
+  "chapter_index": 1,
+  "request_id": "chapter-01-book7-ch1-ren-reading-test:cbe098a1723af7cf",
+  "request_sha256": "cbe098a1723af7cf4440ae3db0b786316bc1a3083195c2bf4a4ced5d22317a6f",
+  "source_fingerprint": "f7909d22968221a6dc6a3336916e74a9b1bfdbc538e32c9113f99fc67e56caa4",
+  "request_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-ren-reading-test.request.json",
+  "receipt_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-ren-reading-test.receipt.json"
+}

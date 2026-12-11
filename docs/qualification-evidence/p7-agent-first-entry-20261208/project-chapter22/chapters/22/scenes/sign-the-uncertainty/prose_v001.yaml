@@ -1,0 +1,39 @@
+candidate_id: sign-the-uncertainty:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: sign-the-uncertainty
+  revision: 1
+  content_hash: sha256:c17af3a5f0e1f5ce9f476ac8995f0863ef471f3dc0663c314e1d4ea0bc23eeb7
+  path: chapters\22\scenes\sign-the-uncertainty.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:d410936bab659bc4cf9393e3ce4500c4b601abf5ebc3cf1f6384914bdcff827d
+generated_at: '2026-12-09T17:14:45.732245+00:00'
+accepted_at: '2026-12-09T17:15:06.773153+00:00'
+accepted_by: simulated-author-p7
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

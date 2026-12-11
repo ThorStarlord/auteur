@@ -1,0 +1,22 @@
+proposal_id: repair_9_character_texture_social_aura_missing
+type: repair
+source_rule: character.texture.social_aura_missing
+source_domain: structure
+summary: 'warning diagnostic character.texture.social_aura_missing in report context
+  structural_forces: Character ''Inez Vale'' has a texture layer but no social aura
+  defined. Evidence: character.name = Inez Vale; texture.social_aura is empty'
+options:
+- id: preserve_intent_1
+  summary: Add social aura entries for 'Inez Vale' (e.g. 'executive_pressure', 'warm_authority').
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Omit if the character's social atmosphere is not yet specified.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

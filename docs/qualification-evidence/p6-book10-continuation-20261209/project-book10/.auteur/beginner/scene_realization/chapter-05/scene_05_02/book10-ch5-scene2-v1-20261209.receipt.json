@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 5,
+  "scene_id": "scene_05_02",
+  "command_id": "book10-ch5-scene2-v1-20261209",
+  "request_id": "scene_05_02-book10-ch5-scene2-v1-20261209:f437465fc2c452d2",
+  "request_sha256": "f437465fc2c452d20da1ef95ae7d2a351232babe8db59deba8a527d9e3c93f6c",
+  "outline_sha256": "sha256:f0ff499df893b27972f0f0026ecfe624707ca60246271c1dd910ac4fa7f785ce",
+  "chapter_sha256": "6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08",
+  "excerpt_sha256": "aaeaff73a1d00d746caec71cc20e3da5c62d41b2605c8da0bcdeafc8d821ded4",
+  "source_excerpt": "Nessa let the corridor settle. The landing no longer asked her to explain an accusation she had never wanted to make. She had a fixture, a place, a visible obstruction, and a test she could describe without naming anyone else.\n\nInez rested one hand on her door. \"And the interview? You can leave it there if you want.\"\n\nNessa considered how much she wanted to tell her. She did not have to turn a question about work into a decision about her whole life, and she did not have to hide it just because the light had made them speak again.\n\n\"I may go and hear what they have to say,\" she said. \"I have not decided anything beyond that.\"\n\nInez nodded. \"All right.\"\n\nThere was no advice tucked inside the answer and no request to revisit it later. Nessa had chosen what to share. The rest could remain hers until she wanted to decide. She could let that small answer stand without promising what she would do tomorrow, or what she might want later.\n\nShe crossed the landing toward the stairs. The light came on with her movement, steady above the rail. She stopped at the familiar line of grout, then continued without looking for anyone behind her. The small beam still touched the edge of the lens, but its shadow no longer hid the place she needed the sensor to see.\n",
+  "request_file": "book10-ch5-scene2-v1-20261209.request.json",
+  "response_file": "book10-ch5-scene2-v1-20261209.response.json",
+  "candidate_file": "book10-ch5-scene2-v1-20261209.candidate.yaml",
+  "response_sha256": "c4efe855085b1da1d524a52aa4738a6c2e579e612835a69350b5442160781ba8",
+  "candidate_sha256": "cd8d913f7b68124dd8f43b5879685befd862b0b4d8204b38c8eebb44087983ca",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:c4fe255f18c330149b20d6b9b926149f7daa0fb1e4b47319ad57695c681c8ec2",
+  "accepted_revision": 1
+}

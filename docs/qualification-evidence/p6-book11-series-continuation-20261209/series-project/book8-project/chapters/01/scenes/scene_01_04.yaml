@@ -1,0 +1,125 @@
+id: scene_01_04
+chapter_id: chapter_01
+status: ready
+narrative_position: 4
+story_time: day_1_late_morning
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_03
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Leave the shared room with a useful, limited answer and no new personal
+    duty.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The immediate question is answered, but uncertainty remains about whether
+    every resident wash is listed.
+  rationale: null
+turn:
+  type: discovery
+  event: Ren finishes the one-time date check and the posted note remains beside the
+    records.
+  impact: Inez accepts the bounded answer while the remaining uncertainty stays visible
+    in her reasoning.
+decision:
+  actor_id: Inez Vale
+  choice: End this inquiry without extending it into future monitoring or a claim
+    about every wash.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - Ren's assistance ended after checking the dated maintenance record for this single
+    question.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: ease without certainty about every record
+  consequences:
+  - Future discrepancies remain new questions requiring their own evidence and permission.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine manual says maintenance cycles advance the completed-program
+      counter.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: A dated service label records a completed Tub Clean program inside the counter
+      interval, accounting for one additional machine program.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: The posted note distinguishes machine programs, including tub-clean, from
+      resident wash entries.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine display and sign-up do not establish whether every resident
+      wash is represented on the sign-up sheet.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    attention:
+      state: considerate and bounded
+      intensity: moderate
+      rationale: The public note explains what the two records count while leaving
+        completeness unresolved.
+exit_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine manual says maintenance cycles advance the completed-program
+      counter.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: A dated service label records a completed Tub Clean program inside the counter
+      interval, accounting for one additional machine program.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: The posted note distinguishes machine programs, including tub-clean, from
+      resident wash entries.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine display and sign-up do not establish whether every resident
+      wash is represented on the sign-up sheet.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: Ren's assistance ended after checking the dated maintenance record for this
+      single question.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    attention:
+      state: calm without overclaiming
+      intensity: low
+      rationale: The immediate question has an answer; no resident has been identified
+        and no future duty has been created.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: End with the shared room and the posted explanation; do not add another investigation
+  or a standing task.
+tags:
+- resolution
+- privacy
+- bounded-scope

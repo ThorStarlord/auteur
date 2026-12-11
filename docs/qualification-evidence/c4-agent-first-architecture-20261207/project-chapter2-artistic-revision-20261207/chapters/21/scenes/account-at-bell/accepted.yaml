@@ -1,0 +1,39 @@
+candidate_id: account-at-bell:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: account-at-bell
+  revision: 1
+  content_hash: sha256:39652c38aee7e09ca5399cafd87ce864396a85f517c7502f9351e9fc4ecb0eb1
+  path: chapters\21\scenes\account-at-bell.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:be881b6c1e730d749e7afd459a497eb0466641fb89a64db43a1aeb4627982c63
+generated_at: '2026-12-08T08:23:00.365125+00:00'
+accepted_at: '2026-12-08T08:23:01.643319+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

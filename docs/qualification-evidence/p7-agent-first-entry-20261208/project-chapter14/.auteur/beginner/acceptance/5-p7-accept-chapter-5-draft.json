@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 5,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri follows the missing chart-update note into the records room. A register locates a revision packet sent to the harbor office but has no attached table or receipt, so she records the gap without turning it into proof of a cause and asks to trace the next handoff.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+  "chapter_index": 5,
+  "command_id": "p7-accept-chapter-5-draft",
+  "status": "complete"
+}

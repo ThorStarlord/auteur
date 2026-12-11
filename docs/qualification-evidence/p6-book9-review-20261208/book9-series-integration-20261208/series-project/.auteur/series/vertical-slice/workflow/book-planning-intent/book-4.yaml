@@ -1,0 +1,15 @@
+book_number: 4
+intent: For Book 4, test whether an opt-in rota should continue after lift repair.
+  Preserve residents' control over future offers and public names, and Ren's right
+  to choose a bounded witness role. Develop a distinct mystery about post-repair schedule
+  continuity rather than another missing-name or key-expiry puzzle.
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-offer-remains
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-witness-bounded
+- artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+  revision: 1
+  fact_id: book3-post-repair-renewal-open

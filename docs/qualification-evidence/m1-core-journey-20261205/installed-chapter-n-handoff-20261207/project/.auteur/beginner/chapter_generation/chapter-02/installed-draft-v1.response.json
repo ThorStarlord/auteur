@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-02-installed-draft-v1:3a8d010c8a27512a",
+  "candidate_id": "chapter-02-installed-draft-v1",
+  "request_sha256": "3a8d010c8a27512acf008f05c9655410b6850937b5afd3663576de5fcb914789",
+  "text": "Mara laid the copy beside the datum and saw that their marks did not share a reference.",
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "completed_at": "2026-12-07T15:42:47.374286+00:00",
+  "elapsed_seconds": null
+}

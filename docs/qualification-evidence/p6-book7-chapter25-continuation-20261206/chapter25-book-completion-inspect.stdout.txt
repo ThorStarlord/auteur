@@ -1,0 +1,168 @@
+{
+  "artifact_type": "book_reconciliation_completion",
+  "completion_id": "book_completion_52c494b4fa7146ca064603989ca0f401",
+  "authority": "derived",
+  "lifecycle": "completed",
+  "canonical": false,
+  "source_inspection_id": "inspection_20261206225226758774",
+  "source_plan_id": "book_application_set_f52d5f7b12ad607e",
+  "source_publication_id": "book_publication_f52d5f7b12ad607e",
+  "source_recomposition_id": "book_recomposition_book_publication_f52d5f7b12ad607e",
+  "source_comparison_id": "book_comparison_5c5dcab1de035ada7d9ba7a8f69e8ec6",
+  "source_acceptance_id": "book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c",
+  "accepted_book": {
+    "expression_id": "book_01:accepted_v026",
+    "revision": 26,
+    "content_hash": "sha256:14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa",
+    "pointer_id": "accepted_book_pointer_0a3e91718a7c675f"
+  },
+  "chapter_reconciliations": [
+    {
+      "chapter_id": "chapter_01",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_02",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_03",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_04",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_05",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_06",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_07",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_08",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_09",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_10",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_11",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_12",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_13",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_14",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_15",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_16",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_17",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_18",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_19",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_20",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_21",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_22",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_23",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_24",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    },
+    {
+      "chapter_id": "chapter_25",
+      "reconciliation_id": null,
+      "status": "completed (implicit: no delegated reconciliation needed)"
+    }
+  ],
+  "book_owned_resolutions": [],
+  "external_manuscript": {
+    "path": "book\\expression\\book_v025.md",
+    "content_hash": "sha256:14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa"
+  },
+  "verification": {
+    "exact_match": true,
+    "residual_counts": {
+      "exact_match": 27,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 0,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    }
+  },
+  "completed_at": "2026-12-06T23:04:25.429957+00:00",
+  "reason": "Completed reconciliation after exact-match Book acceptance; no external edits remained.",
+  "transformation": {
+    "id": "expression.complete_book_reconciliation",
+    "version": 1
+  }
+}

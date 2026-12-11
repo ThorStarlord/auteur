@@ -1,0 +1,129 @@
+scope: chapter
+chapter_index: 22
+chapter_summary: >-
+  At the next high tide, residents want one public answer for all three gates and
+  ask who copied the old collar mark. Mara refuses to turn the third group's
+  undated observation or the local mechanical explanation into a cross-gate
+  status or a claim about a person's intent. From the public path, she and Davin
+  use the fixed datum to observe their repaired gate through the tide. Its
+  collar stays aligned and the water remains short of the stores for this
+  interval. Davin records the result with its date and limits, leaving the
+  copied mark's author and the other gates' conditions unknown.
+scenes:
+  - scene_id: a-status-at-the-waterline
+    pov_character: Mara
+    location: Public path beside the shared stores, as the high tide rises
+    summary: >-
+      With the tide climbing toward the stores, residents ask Mara to post one
+      checked status for the three gates and ask whether the copied collar mark
+      identifies who set it. Mara distinguishes the known mechanical cause at
+      their gate from any claim about a person, and refuses to make one local
+      record speak for the third group's unknown observation.
+    key_events:
+      - Residents return to the board as the high tide reaches the lower harbor steps.
+      - A neighbor asks for one public checked status that covers all three gates.
+      - Another resident asks whether the copied mark establishes who set the collar.
+      - Mara states that their gate's mechanical explanation does not identify a person or motive.
+      - Mara keeps the third group's historical note separate because its reference and observation interval were not retained.
+      - The residents agree to observe Mara's repaired gate from the public path without treating the result as a finding about other gates.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved that residents could choose a precaution from visible record limits
+        after: tense under pressure to give a broader answer than the evidence supports
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 8
+    emotional_tone: urgent and restrained
+  - scene_id: hold-to-the-fixed-datum
+    pov_character: Davin
+    location: Public harbor path, at the high tide crest
+    summary: >-
+      Davin watches the repaired collar against the gate's fixed datum as the
+      tide reaches its crest. The collar stays aligned through this visible
+      interval and water remains short of the stores. He notes the time and
+      reference while keeping the observation outside the closed service area;
+      the old copied mark is present but no longer the measurement reference.
+    key_events:
+      - Davin watches the local repaired gate from the public path as the high tide reaches its crest.
+      - He checks the collar's visible position against the fixed datum rather than the copied bracket mark.
+      - The collar remains aligned through this observed interval.
+      - Water remains short of the shared stores during this tide.
+      - Mara and Davin do not enter the service area or make another adjustment.
+      - Davin records that this is another natural observation, not a controlled test or a guarantee of future performance.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: pressured by the request for a single checked status
+        after: relieved that the fixed reference gives him a bounded result he can record
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 9
+    emotional_tone: concentrated relief under pressure
+  - scene_id: write-the-second-interval
+    pov_character: Mara
+    location: Community table, after the high tide passes
+    summary: >-
+      Davin writes the date, interval, fixed reference, visible result, and
+      limits on their own gate's card. When a resident asks whether it now
+      proves the old mark's author or the safety of the other gates, Mara says
+      the interval answers neither question. The local result offers earned
+      relief, while the original mark's author and the third group's condition
+      remain unknown.
+    key_events:
+      - Davin records the second natural tide observation with a date, fixed datum, collar position, and interval.
+      - The card states that the local gate stayed aligned and the stores remained dry during this interval.
+      - The card does not identify who copied the original mark or why.
+      - The card makes no finding about the third group's gate or the neighboring group's paired readings.
+      - The residents accept the bounded local result without posting a shared all-clear.
+      - No standing watch, future inspection, or review schedule is created.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: tense under pressure to give a broader answer than the evidence supports
+        after: relieved that a useful result can be shared without turning uncertainty into blame
+      - character: Davin
+        field: emotional
+        before: relieved that the fixed reference gives him a bounded result he can record
+        after: confident in the note's auditability while clear about its unknowns
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+    estimated_tension: 8
+    emotional_tone: earned relief with an unresolved edge
+arc_pushes:
+  - The repaired local gate stays aligned through a second natural tide observation measured against the fixed datum.
+  - The date and interval make the latest result auditable without claiming future performance.
+  - Mara refuses to turn a mechanical explanation into a claim about the copied mark's author or intent.
+  - A useful local result does not become a safety status for other gates or a standing assignment.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The copied mark's author and motive remain unknown; the mechanical explanation is not attributed to a person.
+  - rule: No villain reveal.
+    how_honored: The climax resolves through a bounded natural observation and record, not an antagonist.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No future inspection, watch, or review is assigned.
+  - rule: No Series-ending resolution.
+    how_honored: The third group's gate condition and the future use of the shared display remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 9
+thematic_reinforcement: >-
+  Relief is earned when the fixed reference makes one dated result visible while
+  its limits keep other gates and people's motives outside the claim.
+conflict_report: null

@@ -1,0 +1,7 @@
+event_id: evt_879cae754acd2e82
+plan_id: plan_c36918cf27a5d09e6a98d959
+event_type: validated
+timestamp: '2026-12-10T03:26:10.711898+00:00'
+data:
+  state: ready
+  preconditions_met: true

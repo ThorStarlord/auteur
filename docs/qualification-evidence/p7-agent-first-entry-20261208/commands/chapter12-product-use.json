@@ -1,0 +1,76 @@
+{
+  "chapter": 12,
+  "plan": {
+    "lifecycle": "accepted",
+    "candidate_content_sha256": "3a0d5acc7e03dbb7b0642687939ed38e076610f9a4019d8d35a979c06178566b",
+    "request_id": "p7-chapter-12-plan",
+    "acceptance_owner": "Chapter planning owner"
+  },
+  "prose": {
+    "lifecycle": "accepted",
+    "original_generation_request_id": "chapter-12-p7-chapter-12-draft-v1:0d0c30eed5966148",
+    "punctuation_repair_request_id": "chapter-12-p7-ch12-punctuation-repair-v1:8e64eea3127f5cfc",
+    "punctuation_repair_request_sha256": "8e64eea3127f5cfc823e24003fb65103545faf7e0f51fdd4e8a60365005f182d",
+    "accepted_final_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+    "acceptance_command_id": "p7-ch12-punctuation-accept-v1",
+    "repair_scope": "apostrophe and quotation-mark substitutions only; after removing those punctuation characters, prior and accepted text is identical",
+    "review_status": "candidate_draft",
+    "blocking_findings": []
+  },
+  "scene_realizations": [
+    {
+      "scene_id": "scene_12_01",
+      "request_id": "scene_12_01-p7-ch12-scene-01-v2:59fe001e1b5e093c",
+      "request_sha256": "59fe001e1b5e093c289b9de60244a00883f5e367b9ddbeeb67438aea5cd1115d",
+      "candidate_sha256": "7b026398533958b75a842d56b5990328163441a3f7366ef2de08db79be224731",
+      "accepted_content_hash": "sha256:252a56a7f30ab386b150725078f9facbd54bdbffed95d5fea8d0ad737606684e",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "scene_12_02",
+      "request_id": "scene_12_02-p7-ch12-scene-02-v2:354f160ef293c320",
+      "request_sha256": "354f160ef293c32007f58d717fb1b776b01b2f74044161efc12056b0e92dff37",
+      "candidate_sha256": "09983674e2b1b3e9fcccfaab639d4962c1127c93739aff5204943687c4c3409f",
+      "accepted_content_hash": "sha256:04811e473fffcf9ad75f43749fca8a209bad651c3451fb5a2d703a66f906b674",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "scene_12_03",
+      "request_id": "scene_12_03-p7-ch12-scene-03-v2:e675999424d13823",
+      "request_sha256": "e675999424d1382369a829b7e8fefc1a09f78856992d82a5a575bd3c3dfce53c",
+      "candidate_sha256": "4da4f3aa9a71646fb0e0e3adabfc87b907c8f360417f0bd1a274e5dd15c5f08e",
+      "accepted_content_hash": "sha256:048ba4dc2b209a77de7deaed5af7351d9b9cd6b935e54faaf062f421697daf9d9",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "chapter_expression": {
+    "id": "chapter_12:expression_v002",
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "export": "export/chapter-12-accepted-expression-v002.md",
+    "export_sha256": "5fc263a5ec408201af950faafb4db81b61fe6570c7343e794fe8af6a0dcc5f69",
+    "logical_lines_match_accepted_prose_after_newline_normalization": true
+  },
+  "book_expression": {
+    "id": "book_01:expression_v012",
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "chapters": 12,
+    "export": "export/the-unraveling-case-working-book-v012.md",
+    "export_sha256": "50a6a98c6a1be933f6fff9ea29485745938317ee4867ae6e2d9a86446255a20a",
+    "contains_exact_accepted_chapter_12_text_after_newline_normalization": true,
+    "completion_accepted": false,
+    "reconciliation_complete": false,
+    "published": false
+  },
+  "authorial_limits": [
+    "Story Identity and Blueprint remain unchanged.",
+    "The chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome remain unresolved.",
+    "Prose Scene count remains unobservable from headings.",
+    "Project schema v0 was not migrated.",
+    "No formal critic artifact was created for Chapter 12."
+  ]
+}

@@ -34,6 +34,7 @@ function setup(){
   return {panel,root,sent,revised,completed,selection,actions};
 }
 function find(root,predicate){return root.children.find(predicate)}
+function walk(root){return [root,...(root.children||[]).flatMap(walk)]}
 test('panel shows typed anchors and retains edited author text through selection update',()=>{
   const s=setup();s.panel.setSelection(s.selection,s.actions);
   s.panel.setAuthorText('Make the engine more generous');
@@ -229,4 +230,54 @@ test('whole-story comparison uses the same explicit Ask and does not request rev
   assert.equal(s.revised.length,0);
   s.panel.setSelection(s.selection,s.actions);
   assert.throws(()=>s.panel.setOperation('compare'),/not available/);
+});
+
+test('a same-source earlier alternative remains selectable after a later comparison',()=>{
+  const document={createElement(tag){return element(tag,this)}},window={};
+  runInNewContext(source,{window,document});
+  const root=document.createElement('section'),used=[];
+  const panel=window.AuteurStudioCreativePanel.createCreativePanel({root,onAction:()=>{},onRevise:()=>{},
+    onUseAlternative:value=>used.push(value)});
+  find(root,x=>x.dataset?.exploreWholeArchitecture==='true').dispatch('click');
+  const priorSha='a'.repeat(64),compareSha='b'.repeat(64);
+  panel.setStatus({status:'ready',request_sha256:compareSha,history:[
+    {request_sha256:compareSha,operation:'compare',scope:'whole_architecture',anchors:[],hypotheses:[]},
+    {request_sha256:priorSha,operation:'explore',scope:'whole_architecture',anchors:[],hypotheses:[
+      {id:'h1',title:'A',description:'First.'},{id:'h2',title:'B',description:'Second.'},
+    ]},
+  ]});
+  panel.setAuthorText('Develop h1 as the working direction.');
+  const earlier=find(root,x=>x.attrs?.['aria-label']==='Earlier creative exchanges');
+  const button=walk(earlier).find(x=>x.dataset?.alternativeId==='h1');
+  assert.ok(button,'the earlier Explore alternative should still have a develop action');
+  button.dispatch('click');
+  assert.equal(used.length,1);
+  assert.equal(used[0].anchors.length,0);
+  assert.equal(used[0].selectedAlternative.inquiryRequestSha256,priorSha);
+  assert.equal(used[0].selectedAlternative.hypothesisId,'h1');
+  assert.equal(used[0].authorText,'Develop h1 as the working direction.');
+
+  panel.setStatus({status:'stale',request_sha256:compareSha,history:[
+    {request_sha256:priorSha,operation:'explore',scope:'whole_architecture',anchors:[],hypotheses:[
+      {id:'h1',title:'A',description:'First.'},
+    ]},
+  ]});
+  assert.equal(walk(find(root,x=>x.attrs?.['aria-label']==='Earlier creative exchanges'))
+    .filter(x=>x.dataset?.alternativeId==='h1').length,0,'stale history must not offer a revision action');
+});
+
+test('a current alternative is offered once when it also appears in inquiry history',()=>{
+  const document={createElement(tag){return element(tag,this)}},window={};
+  runInNewContext(source,{window,document});
+  const root=document.createElement('section');
+  const panel=window.AuteurStudioCreativePanel.createCreativePanel({root,onAction:()=>{},onRevise:()=>{},
+    onUseAlternative:()=>{}});
+  panel.setSelection([],[],true);
+  const sha='c'.repeat(64),hypotheses=[{id:'h1',title:'One',description:'First.'}];
+  panel.setInquiryResult({status:'ready',request_sha256:sha,result:{schema_version:1,analysis:'A.',
+    recorded_observations:[],uncertainties:[],hypotheses},history:[
+    {request_sha256:sha,operation:'explore',scope:'whole_architecture',anchors:[],hypotheses},
+  ]});
+  const actions=walk(root).filter(x=>x.dataset?.alternativeId==='h1');
+  assert.equal(actions.length,1);
 });

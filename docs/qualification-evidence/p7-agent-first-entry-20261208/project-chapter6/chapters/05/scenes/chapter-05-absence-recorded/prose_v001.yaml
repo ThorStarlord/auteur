@@ -1,0 +1,39 @@
+candidate_id: chapter-05-absence-recorded:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-05-absence-recorded
+  revision: 1
+  content_hash: sha256:ef9be3e89503d65306cbb53d680f0eeb11bda86a0010ceeaa5db049976f3d8ae
+  path: chapters\05\scenes\chapter-05-absence-recorded.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:5623114754ae0b19c620e1f0ede149e6fb92febea8890cf8a20513b058b59052
+generated_at: '2026-12-08T23:29:10.423614+00:00'
+accepted_at: '2026-12-08T23:29:11.028412+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

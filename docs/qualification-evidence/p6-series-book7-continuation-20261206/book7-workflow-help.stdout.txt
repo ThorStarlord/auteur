@@ -1,0 +1,11 @@
+usage: auteur workflow [-h] {status,next,explain} ...
+
+positional arguments:
+  {status,next,explain}
+    status              Show current workflow stage, blockers, and recommended
+                        actions.
+    next                Show the single next recommended action.
+    explain             Explain why a particular stage or blocker exists.
+
+options:
+  -h, --help            show this help message and exit

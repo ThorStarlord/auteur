@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter14-length-revision-20261208",
+  "chapter_index": 14,
+  "candidate_id": "chapter-14-c4-chapter14-length-revision-20261208",
+  "source_fingerprint": "80162c50d2d7620b9493eacb5f4db62646b1161c33ac263b76c264c736382135",
+  "request_id": "chapter-14-c4-chapter14-length-revision-20261208:b87352107c1c6d8c",
+  "request_sha256": "b87352107c1c6d8c467cc822742b2395503c18717670147e0e94b6afffb226ff",
+  "artistic_goal": "Bring the current 2,698-word candidate into the stated 2,880–4,320 word band by adding roughly 350–450 words to the inner-post-reading scene. Deepen Lysa’s embodied attention to keeping the independent observation, present key comparison, and missing historical basis distinct. Preserve the accepted Chapter plan, all events and open causal readings; add no new evidence, cause, culprit, route-wide condition, or safety conclusion.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "1a68d2e7eae7ccbe7a36400136520058189c2a25e4d51d156594649dbfdd36ba",
+  "response_sha256": "2d35c4d44b9faf7e12a7be6be167c550a9e6da19a40b687bae4b61c8e64a2b39",
+  "response_file": "c4-chapter14-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

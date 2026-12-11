@@ -1,0 +1,3 @@
+Identity candidate written: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-series-book7-continuation-20261206\book7-identity-candidate.yaml
+Source record written: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-series-book7-continuation-20261206\book7-identity-candidate.yaml.source.json
+The candidate is noncanonical; accept it through the Identity owner.

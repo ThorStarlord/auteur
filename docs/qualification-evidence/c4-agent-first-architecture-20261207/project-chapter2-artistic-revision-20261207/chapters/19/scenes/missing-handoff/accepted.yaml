@@ -1,0 +1,39 @@
+candidate_id: missing-handoff:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: missing-handoff
+  revision: 1
+  content_hash: sha256:851ebe6298d28f79090452959caeba541e8f4aa8ef7abcde6c140361bfdeb00c
+  path: chapters\19\scenes\missing-handoff.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:2dbd402901e0b3e51e4d269d99f0d0207909091f0bba8d633f63ab26eb729d34
+generated_at: '2026-12-08T07:19:04.759126+00:00'
+accepted_at: '2026-12-08T07:19:33.465029+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,45 @@
+{
+  "candidate_id": "let-the-legend-work:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "let-the-legend-work",
+    "revision": 1,
+    "content_hash": "sha256:5fb7969142d889b4ce7066e80ac51eef7b176bf3c24666c185391c6b2e58e249",
+    "path": "chapters\\25\\scenes\\let-the-legend-work.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:b02f666836b4358507bf067cba18a7162077ea03085d1b1228ea929bcd22db1d"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Let a neighbor carry the local result and its limits without turning it into an all-clear.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:added8f23293ab6b33ced7e1f55428bd8d8df982de262369f75eb20082a63136",
+  "generated_at": "2026-12-06T22:45:08.173687+00:00",
+  "accepted_at": "2026-12-06T22:46:20.909098+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

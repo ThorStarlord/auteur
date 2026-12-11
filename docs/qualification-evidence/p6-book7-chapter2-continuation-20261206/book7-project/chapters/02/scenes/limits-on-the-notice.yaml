@@ -1,0 +1,23 @@
+id: limits-on-the-notice
+chapter_id: chapter_02
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, records table
+temporal_relation:
+  follows_scene: preserve-the-setting
+goal: Give the neighbors a useful update without turning the test into a claim about a person or a settled repair.
+opposition: A notice that says only "undetermined" could sound like no one is acting, while an overconfident account could make the test or access window seem permanent.
+turn: Davin separates the equipment record from personal identity and availability; Mara adds the specific next observation and the limit of its authorization.
+decision: Mara posts a concise update that the collar remains unchanged for one currently authorized tide observation, with no cause or repair yet established.
+outcome: The neighbors know what will be observed and when, while the interval grants no standing access and the mechanical question remains open.
+knowledge:
+- The test record will retain date, tide interval, reference, method, and before-and-after observations.
+- The current authorization ends with the named interval and does not imply future access or a personal obligation.
+- The public note makes no accusation and no mechanical conclusion.
+emotional_changes:
+- private caution -> shared, bounded expectation
+arc_realizations:
+- Davin keeps the public equipment record useful without including personal availability.
+- Mara states the next action without borrowing certainty from the plan.

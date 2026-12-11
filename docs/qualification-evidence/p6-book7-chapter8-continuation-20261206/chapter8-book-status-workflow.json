@@ -1,0 +1,245 @@
+{
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "chapter_expression": {
+    "compose": {
+      "argv": [
+        "expression",
+        "compose-chapter",
+        "chapter_08",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-chapter-expression-compose.stdout.txt",
+        "bytes": 28,
+        "sha256": "8e0ebe1970ffa99dc1102853ee7b6d317a8058b5c4e1b8628a0a535994908142"
+      },
+      "stderr": {
+        "path": "chapter8-chapter-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "inspection": {
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_08:expression_v001",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-chapter-expression-inspect.stdout.txt",
+        "bytes": 3137,
+        "sha256": "a059dccc7e115b7dd645c5ca8c9dc0ab773256e8dded8a9e690308661e83823f"
+      },
+      "stderr": {
+        "path": "chapter8-chapter-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "inspection_result": {
+      "artifact_id": "chapter_08:expression_v001",
+      "freshness": "fresh",
+      "health": "valid",
+      "validation_findings": []
+    },
+    "acceptance": {
+      "argv": [
+        "expression",
+        "accept-chapter",
+        "chapter_08:expression_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-chapter-expression-accept.stdout.txt",
+        "bytes": 2817,
+        "sha256": "3da96d802f7b373b2f0de50753f3e19e7388e4d1d661d70533f2d615a3e23da0"
+      },
+      "stderr": {
+        "path": "chapter8-chapter-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  },
+  "book_compose": {
+    "argv": [
+      "expression",
+      "compose-book",
+      ".",
+      "--chapter",
+      "chapter_01",
+      "--chapter",
+      "chapter_02",
+      "--chapter",
+      "chapter_03",
+      "--chapter",
+      "chapter_04",
+      "--chapter",
+      "chapter_05",
+      "--chapter",
+      "chapter_06",
+      "--chapter",
+      "chapter_07",
+      "--chapter",
+      "chapter_08"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "36ecf1380675385f0952c5abc1106a317d09310db6560712a469736cc5900f5b"
+    },
+    "stderr": {
+      "path": "chapter8-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  },
+  "book_inspection": {
+    "argv": [
+      "expression",
+      "inspect-book",
+      "book_01:expression_v008",
+      "--project",
+      ".",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-book-expression-inspect.stdout.txt",
+      "bytes": 4999,
+      "sha256": "e8f1fe7ccc8de6601adb1c1e8763ba5d17994b38a5f64787423b983a5e7d566a"
+    },
+    "stderr": {
+      "path": "chapter8-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  },
+  "book_result": {
+    "artifact_id": "book_01:expression_v008",
+    "lifecycle": "proposed",
+    "freshness": "fresh",
+    "chapter_count": 8,
+    "stale_sources": []
+  },
+  "status": {
+    "argv": [
+      "status",
+      "--project",
+      ".",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-status.stdout.txt",
+      "bytes": 3635,
+      "sha256": "9f306eeeda33c6edc511322a0777527af15a9a69a9a2963aca9c62fbdad49c95"
+    },
+    "stderr": {
+      "path": "chapter8-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  },
+  "status_result": {
+    "book": {
+      "expression": "proposed (rev 8)",
+      "manuscript": "candidate (book_v008.md)",
+      "acceptances": 0,
+      "completions": 0,
+      "latest_acceptance": null,
+      "latest_completion": null,
+      "accepted": false,
+      "proposal": {
+        "expression_id": "book_01:expression_v008",
+        "revision": 8,
+        "freshness": "fresh",
+        "manuscript": "book_v008.md"
+      },
+      "publication": {
+        "status": "not_published",
+        "formats": [],
+        "created_at": null
+      }
+    },
+    "stages": {
+      "identity": {
+        "complete": true,
+        "detail": "The Gate at Low Tide"
+      },
+      "structure": {
+        "complete": true,
+        "detail": "0 errors, 9 warnings"
+      },
+      "realization": {
+        "complete": true,
+        "detail": "23 of 23 scenes accepted"
+      },
+      "drafting": {
+        "complete": true,
+        "detail": "8 chapters with content"
+      },
+      "reasoning": {
+        "complete": false,
+        "detail": "not started"
+      },
+      "reconciliation": {
+        "complete": false,
+        "detail": "not_started"
+      },
+      "acceptance": {
+        "complete": false,
+        "detail": "0 acceptances"
+      },
+      "assembly": {
+        "complete": false,
+        "detail": "proposed (rev 8)"
+      },
+      "publishing": {
+        "complete": false,
+        "detail": "not published"
+      }
+    }
+  },
+  "workflow_next": {
+    "argv": [
+      "workflow",
+      "next",
+      ".",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-workflow-next.stdout.txt",
+      "bytes": 777,
+      "sha256": "265fa756b4f754c090a1a32b8a9d54c2c52ee79640d8a929b3a33e717c90c9a2"
+    },
+    "stderr": {
+      "path": "chapter8-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  },
+  "workflow_result": {
+    "action": {
+      "label": "Continue with Chapter 9",
+      "command": "auteur plan render blueprint.yaml 9",
+      "authority": "read_only",
+      "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+      "auto_executable": false
+    },
+    "executed": false,
+    "alerts": []
+  }
+}

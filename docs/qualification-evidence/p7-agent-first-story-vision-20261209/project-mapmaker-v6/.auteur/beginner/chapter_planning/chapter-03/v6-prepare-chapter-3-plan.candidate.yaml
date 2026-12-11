@@ -1,0 +1,67 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: The mapmaker and sibling make a shared record that separates dated
+  marks from open questions, then commit to checking for another dated source without
+  treating it as an answer in advance.
+scenes:
+- scene_id: shared-reading-method
+  pov_character: Mapmaker
+  location: crossing festival boards
+  summary: The sibling asks how festival participants can distinguish marks supported
+    by dates from the chart?s open stretch. The mapmaker and sibling set up a shared
+    record that keeps questions visible beside, but separate from, verified marks.
+  key_events:
+  - The mapmaker and sibling compare the two dated marks already supported.
+  - They label separate spaces for dated marks and questions, leaving the unsupported
+    stretch visibly open.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: careful uncertainty
+- scene_id: bounded-record-search
+  pov_character: Mapmaker
+  location: coastal chart room
+  summary: When a neighbor asks for a definitive reading of the route, the mapmaker
+    refuses to turn the blank into a claim about change or safety. The mapmaker and
+    sibling commit to checking whether another dated source is available while keeping
+    the public record qualified.
+  key_events:
+  - A neighbor asks whether the unsupported stretch establishes a route change or
+    a safe crossing.
+  - The mapmaker distinguishes what the dated records support from what remains unanswered.
+  - 'The mapmaker and sibling record a bounded next step: check for another dated
+    source before revising the public reading.'
+  character_state_changes: []
+  arc_advancements:
+  - character: Mapmaker
+    milestone_touched: Commitment to search
+    delta_pct: 5
+  estimated_tension: 6
+  emotional_tone: unease around trust
+arc_pushes:
+- The mapmaker commits to a bounded search for additional dated evidence without deciding
+  what the chart gap means.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart cause and the sibling?s private need remain unresolved.
+- rule: Distinguish evidence from interpretation
+  how_honored: The public record separates dated marks, questions, and claims that
+    the available records cannot support.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 6
+thematic_reinforcement: A shared method can make uncertainty usable, but it cannot
+  make the unknown answer cost less.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: v6-prepare-chapter-3-plan
+  request_id: chapter-03-plan-v6-prepare-chapter-3-plan:2b20c92b485e676e
+  request_sha256: 2b20c92b485e676e24ad1c69ca7a72baf6285309f2cea10ec3bd499cad667dbc
+  source_fingerprint: e38b5611ccaa85f8b6d1c0990351ca2a6ff20ce4eb1671a534581f2fcdc51c8e
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md

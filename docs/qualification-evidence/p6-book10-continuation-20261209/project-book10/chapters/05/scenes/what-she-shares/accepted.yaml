@@ -1,0 +1,41 @@
+candidate_id: what-she-shares:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: what-she-shares
+  revision: 1
+  content_hash: sha256:c4fe255f18c330149b20d6b9b926149f7daa0fb1e4b47319ad57695c681c8ec2
+  path: chapters\05\scenes\what-she-shares.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:9ca1aed405b5daba987f521fdb5efb7ca23bb6684ecec21a5099ff89868fd6f8
+expression_constraints:
+  pov: third-person limited
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Preserve the accepted Chapter prose verbatim.
+  - Do not add or remove source text.
+content_hash: sha256:aaeaff73a1d00d746caec71cc20e3da5c62d41b2605c8da0bcdeafc8d821ded4
+generated_at: '2026-12-09T22:15:03.351447+00:00'
+accepted_at: '2026-12-09T22:15:04.303695+00:00'
+accepted_by: author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

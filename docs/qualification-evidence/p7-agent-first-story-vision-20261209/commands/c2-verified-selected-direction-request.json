@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-verified-discovery/commands/select-direction",
+  "payload": {
+    "workspace_id": "workspace-c2-verified-discovery",
+    "expected_session_version": 4,
+    "command_id": "c2-verified-select-direction",
+    "payload": {
+      "direction_id": "direction:4103e2679907a171"
+    }
+  }
+}

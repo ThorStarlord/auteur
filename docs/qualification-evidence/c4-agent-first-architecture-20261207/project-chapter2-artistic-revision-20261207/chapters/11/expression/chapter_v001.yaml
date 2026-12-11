@@ -1,0 +1,47 @@
+artifact_id: chapter_11:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_11
+  revision: 1
+  content_hash: sha256:ae2e212a35d174c16de9a0cf28062fea95db7bd14879e96185132ba42d106c8e
+source_scenes:
+- scene_id: sheet-movement
+  expression_candidate_id: sheet-movement:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:4fe05ab6ece82a5068f7baa1d8e2b10dc431bb5cdf44717210e10498e325fc35
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:94194e2876b987883f6e341b15070acbd553d91e6277d9e9d143b8a010d37262
+  freshness: fresh
+  review_state: none
+- scene_id: access-account
+  expression_candidate_id: access-account:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:43bc8fe592a220dcf0e48cfa74c1340a004cf00fd66f8af3d36613845b5f74fd
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9963fbe3ae12557be6ba3beb6bd3f60850f65752eaec5b2efa611fb7d8142bf1
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- sheet-movement
+- access-account
+section_map:
+- section_id: sheet-movement
+  kind: scene
+  expression_revision: 1
+- section_id: access-account
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:87955c2f9e975ef99c81b1adff98e46c2f2db991d5bfbbbd7b9e65466174a381
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T03:17:09.860629+00:00'
+accepted_by: simulated_author

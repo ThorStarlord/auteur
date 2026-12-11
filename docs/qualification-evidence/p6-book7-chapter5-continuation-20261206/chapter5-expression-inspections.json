@@ -1,0 +1,68 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "inspections": [
+    {
+      "scene_id": "establish-the-baseline",
+      "argv": [
+        "expression",
+        "inspect",
+        "establish-the-baseline:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter5-expression-establish-the-baseline-inspect.stdout.txt",
+        "bytes": 2116,
+        "sha256": "090fd616c8da1519556fd90d38a7ae07a2e29beded512cab41a141aca442c63e"
+      },
+      "stderr": {
+        "path": "chapter5-expression-establish-the-baseline-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "repeat-the-loaded-reading",
+      "argv": [
+        "expression",
+        "inspect",
+        "repeat-the-loaded-reading:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter5-expression-repeat-the-loaded-reading-inspect.stdout.txt",
+        "bytes": 2136,
+        "sha256": "d7ba245852bfa108fe1a4a4dde872cbe75f739220b9fe381a517e5a17fbaf1c8"
+      },
+      "stderr": {
+        "path": "chapter5-expression-repeat-the-loaded-reading-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-the-window",
+      "argv": [
+        "expression",
+        "inspect",
+        "close-the-window:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter5-expression-close-the-window-inspect.stdout.txt",
+        "bytes": 2081,
+        "sha256": "1f930c2f247a97c8d16fb08855f437a55162cab9aea76384074d306c9a052ae7"
+      },
+      "stderr": {
+        "path": "chapter5-expression-close-the-window-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

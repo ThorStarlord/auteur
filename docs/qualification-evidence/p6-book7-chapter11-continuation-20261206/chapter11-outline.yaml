@@ -1,0 +1,109 @@
+﻿scope: chapter
+chapter_index: 11
+chapter_summary: >-
+  After the first dry tide, a neighbor asks whether Mara and Davin will watch the
+  gate at every high water. Mara wants the stores protected but does not convert
+  one successful observation into a recurring commitment. They prepare a concise
+  equipment note that separates the repair, the single public-path observation,
+  and any future request, leaving the next watch unscheduled and the wider shared
+  practice unresolved.
+scenes:
+  - scene_id: leave-the-next-watch-open
+    pov_character: Mara
+    location: Shared ground-floor stores, notice table
+    summary: >-
+      On the morning after the tide, a neighbor asks whether Mara and Davin can
+      keep watching each high water. Mara feels the pull of a quick promise, then
+      asks that any future need be raised when it is current rather than turning
+      the one-tide observation into their standing duty.
+    key_events:
+      - The neighbor asks about a recurring watch after hearing that the stores stayed dry.
+      - Mara separates concern for the stores from a promise of personal availability.
+      - Davin points out that the public-path observation did not authorize another equipment visit.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved that the stores stayed dry but ready to promise more protection
+        after: cautiously willing to leave the next observation unscheduled until a current need is known
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps one successful tide from becoming an assumed recurring duty.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: relieved but watchful
+  - scene_id: separate-result-from-duty
+    pov_character: Davin
+    location: Shared ground-floor stores, table with the observation notes
+    summary: >-
+      Davin drafts a short addendum that names the fixed datum, public vantage,
+      and single tide, while leaving controlled measurement and future performance
+      unclaimed. Mara insists that the dry stores belong in the result; Davin keeps
+      names and future availability out of the equipment record.
+    key_events:
+      - Davin distinguishes the completed collar adjustment from the later public-path observation.
+      - Mara includes that water stayed short of the shared stores through this tide.
+      - They leave the next-observation line blank and record no resident as an expected watcher.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: concerned that a sparse note will be mistaken for an incomplete record
+        after: satisfied that a concise note can be auditable without assigning personal duty
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Records the bounded result without attaching identity or future availability.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Preserves the useful consequence while stating the one-tide limit.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: careful and practical
+  - scene_id: post-the-bounded-note
+    pov_character: Mara
+    location: Shared ground-floor stores, public notice table
+    summary: >-
+      Mara posts the addendum beside the earlier result. The neighbor accepts that
+      the next watch remains an open question and says any new request can be made
+      when the next tide approaches; the stores are protected for now, but no future
+      observer or long-term outcome is promised.
+    key_events:
+      - Mara posts the note as a one-tide observation rather than a permanent performance claim.
+      - The neighbor understands that a later request must be current and separately considered.
+      - Mara and Davin leave future equipment access and personal availability undecided.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: carrying relief alongside pressure to guarantee the next tide
+        after: able to share the local result while leaving future protection open
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares bounded reassurance without promising a future outcome.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps equipment evidence separate from any future person-specific request.
+        delta_pct: 0
+    estimated_tension: 3
+    emotional_tone: quietly relieved and unsettled
+arc_pushes:
+  - Mara declines to turn a single successful tide into a standing personal commitment.
+  - Davin separates the adjustment, the public-path observation, and any future equipment visit.
+  - The neighbors retain a useful local result while the next watch and broader shared practice remain open.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The note concerns the collar's visible position and water level and assigns no intent.
+  - rule: No villain reveal.
+    how_honored: The chapter records a bounded mechanical outcome without identifying a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Mara makes no recurring commitment; any future request must be current and separately considered.
+  - rule: No Series-ending resolution.
+    how_honored: The next observation, long-term performance, and wider shared practice remain unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or personal duty
+  - Series-ending resolution
+estimated_chapter_tension: 4
+thematic_reinforcement: >-
+  A useful shared record can carry one tide's evidence forward without assigning
+  people a duty or claiming what the next tide will show.
+conflict_report: null

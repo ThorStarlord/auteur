@@ -1,0 +1,90 @@
+﻿H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+{
+  "artifact_id": "chapter_07:expression_v001",
+  "artifact_type": "expression_chapter",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "derived",
+  "review_state": "none",
+  "source_chapter": {
+    "artifact_id": "chapter_07",
+    "revision": 1,
+    "content_hash": "sha256:565ee96ba2b2bae8199ab209a5ef025f7528aa3831e22d088c6ad5e0508e4d38"
+  },
+  "source_chapter_prose": {
+    "path": "chapters/07/final.md",
+    "exists": true,
+    "content_hash": "sha256:5a96ba503e27b2f41788b7fa19a64b9909090f0054ec7e8439a6e4ca72644624",
+    "title": "# Chapter 7"
+  },
+  "source_scenes": [
+    {
+      "scene_id": "hold-the-open-view",
+      "expression_candidate_id": "hold-the-open-view:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:2be1d52021721c4b9fc219e2cc590dda74c06e6504e9c391ad287f7aec9b24f5",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:5d151a7fa0c35bc2dc181cd37661d4123c303a5d4a5f2302d06a808124a20854",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "follow-the-local-turn",
+      "expression_candidate_id": "follow-the-local-turn:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:623419f089fb71735ce2a6ed433928df2ebabc9121d8466a37cb79908d4fd2f8",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:1d728fd79e60fe57fe22c9ef66ab98a52be07fb25a77a8d9eebf99cd68636fb0",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "record-the-boundary",
+      "expression_candidate_id": "record-the-boundary:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:1879c2fab88088400cab3b46c034f21fd3685e7617bda9682b2971d0ab6ea15e",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:d0480f2a79338f50d20e40ef7f6a663436df511a690cca85c6a9bcd45d53eb8a",
+      "freshness": "fresh",
+      "review_state": "none"
+    }
+  ],
+  "transitions": [],
+  "transition_source_hash": null,
+  "source_order": [
+    "hold-the-open-view",
+    "follow-the-local-turn",
+    "record-the-boundary"
+  ],
+  "section_map": [
+    {
+      "section_id": "chapter_07:title",
+      "kind": "chapter_title"
+    },
+    {
+      "section_id": "hold-the-open-view",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "follow-the-local-turn",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "record-the-boundary",
+      "kind": "scene",
+      "expression_revision": 1
+    }
+  ],
+  "content_hash": "sha256:885472e6dd1faf8e5603e13bc1970501f3fa23df9891ee06653e2317ae48b4ea",
+  "transformation": {
+    "id": "expression.compose_chapter",
+    "version": 2,
+    "executor": "deterministic"
+  },
+  "validation_findings": [],
+  "accepted_at": "2026-12-10T06:37:34.762884+00:00",
+  "accepted_by": "delegated-simulated-author-Codex"
+}

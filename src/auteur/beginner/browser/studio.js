@@ -3872,6 +3872,61 @@
           return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series-context",
             {cache: "no-store"}).then(apiJson);
         },
+        // Completed Book continuation is explicit and routed through the Series import/proposal/acceptance owners.
+        seriesLifecycle: {
+          readDirection: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction", {cache:"no-store"}).then(apiJson);
+          },
+          prepareDirection: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/prepare", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({})}).then(apiJson);
+          },
+          completeDirection: function(bookNumber, response){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/host-agent-response", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({response:response})}).then(apiJson);
+          },
+          acceptDirection: function(bookNumber, proposalId, rationale){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/accept", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({proposal_id:proposalId, rationale:rationale||null})}).then(apiJson);
+          },
+          readPlanning: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {cache:"no-store"}).then(apiJson);
+          },
+          enterPlanning: function(bookNumber, intent, relevanceTokens){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({intent:intent, relevance_tokens:relevanceTokens||[]})}).then(apiJson);
+          },
+          importBookSource: function(bookNumber, bookProject){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/source", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({book_project:bookProject||null})}).then(apiJson);
+          },
+          proposeOutcome: function(bookNumber, outcome){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/outcome", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify(outcome)}).then(apiJson);
+          },
+          acceptOutcome: function(candidateId){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/outcomes/" +
+              encodeURIComponent(candidateId) + "/accept", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({})}).then(apiJson);
+          }
+        },
         // The working Architecture's open questions as its owner records them (read-only, from the same canvas).
         getArchitectureQuestions: function(){
           if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
@@ -3930,6 +3985,20 @@
       return tagged(canvasId, fetch(url(n, "/" + action), {method: "POST", headers: {"Content-Type": "application/json"},
         body: JSON.stringify(body)}).then(apiJson));
     }
+    function postAfterCanvasSave(n, action, body) {
+      var canvasId = remote.canvasId;
+      if (!remote.ready || remote.failed) return Promise.reject(new Error("Save the working canvas before preparing a Book request."));
+      if (!(action === "develop" || action === "prepare")) return Promise.reject(new Error("unsupported Book action"));
+      if (!$("scene-panel").hidden) captureScene();
+      if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
+      else if (hasUnsavedChanges()) queueSave();
+      return tagged(canvasId, Promise.resolve(remote.queue).then(function () {
+        if (remote.failed) throw new Error("The working canvas did not save; no Book request was prepared.");
+        if (remote.canvasId !== canvasId) throw new Error("The working canvas changed; no Book request was prepared.");
+        return fetch(url(n, "/" + action), {method: "POST", headers: {"Content-Type": "application/json"},
+          body: JSON.stringify(body)}).then(apiJson);
+      }));
+    }
     return {
       read: function (n) {
         if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
@@ -3941,17 +4010,9 @@
       },
       // The Book's source and the Story Vision are canvas items: save them first, as an Architecture request does.
       prepare: function (n, body) {
-        var canvasId = remote.canvasId;
-        if (!remote.ready || remote.failed) return Promise.reject(new Error("Save the working canvas before preparing a Book request."));
-        if (!$("scene-panel").hidden) captureScene();
-        if (remote.timer !== null) { clearTimeout(remote.timer); remote.timer = null; queueSave(); }
-        else if (hasUnsavedChanges()) queueSave();
-        return Promise.resolve(remote.queue).then(function () {
-          if (remote.failed) throw new Error("The working canvas did not save; no Book request was prepared.");
-          if (remote.canvasId !== canvasId) throw new Error("The working canvas changed; no Book request was prepared.");
-          return post(n, "prepare", body);
-        });
+        return postAfterCanvasSave(n, "prepare", body);
       },
+      develop: function (n, body) { return postAfterCanvasSave(n, "develop", body); },
       complete: function (n, response) { return post(n, "host-agent-response", response); },
       apply: function (n, sha) { return post(n, "apply", {request_sha256: sha}); }
     };
@@ -4350,6 +4411,19 @@
   });
   $("layer-view").value = state.view;
   render();
-  $("evidence-workspace").value = new URLSearchParams(window.location.search).get("workspace") || "";
+  var workspaceId = new URLSearchParams(window.location.search).get("workspace") || "";
+  $("evidence-workspace").value = workspaceId;
+  if (workspaceId) {
+    var returnLink = $("studio-workspace-return");
+    returnLink.href = "/index.html?workspace=" + encodeURIComponent(workspaceId);
+    returnLink.textContent = "Return to this Auteur workspace";
+  } else {
+    var canvasId = new URLSearchParams(window.location.search).get("canvas") || "";
+    if (canvasId) {
+      var visionLink = $("studio-workspace-return");
+      visionLink.href = "/index.html?studio_canvas=" + encodeURIComponent(canvasId);
+      visionLink.textContent = "Continue this Story Vision in Auteur";
+    }
+  }
   openRemote();
 }());

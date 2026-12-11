@@ -140,6 +140,20 @@ def test_analyzer_accepts_sample_blueprint_without_findings():
     }
 
 
+def test_motif_in_main_thread_resistance_counts_as_represented():
+    data = _blueprint_data_with_story_engine()
+    data["theme"]["motifs"] = ["copied paint mark"]
+    data["story_engine"]["main_thread"]["resistance"] = _claim(
+        "The copied paint mark is on the replaceable bracket, not the fixed datum."
+    )
+    blueprint = StoryBlueprint.model_validate(data)
+
+    diagnostics = analyze_structure(blueprint)
+
+    motif_rules = {d.rule for d in diagnostics if d.rule.startswith("theme.motifs_")}
+    assert motif_rules == set()
+
+
 def test_analyzer_reports_scope_and_thread_coherence_problems():
     data = _minimal_blueprint_data()
     data["story_engine"] = _story_engine(

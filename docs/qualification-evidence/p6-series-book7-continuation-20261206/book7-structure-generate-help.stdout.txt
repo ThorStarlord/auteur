@@ -1,0 +1,12 @@
+usage: auteur structure generate [-h] [--output OUTPUT] [--symptom SYMPTOM]
+                                 blueprint
+
+positional arguments:
+  blueprint          Blueprint with target_experience but no story_engine.
+
+options:
+  -h, --help         show this help message and exit
+  --output OUTPUT    Output path for generated story_engine proposal.
+  --symptom SYMPTOM  Author-described symptom (e.g. 'midpoint feels flat').
+                     When provided, runs bottom-up symptom diagnosis instead
+                     of top-down generation.

@@ -1,0 +1,53 @@
+{
+  "recomposition_id": "book_recomposition_book_publication_f6ed616645d0011d",
+  "artifact_type": "book_reconciliation_recomposition",
+  "authority": "derived",
+  "lifecycle": "proposed",
+  "role": "reconciliation_recomposition",
+  "canonical": false,
+  "book_expression_id": "book_01:expression_v001:recomposition",
+  "source_book_expression": "book_01:expression_v001",
+  "source_book_revision": 1,
+  "content_hash": "sha256:d41f12349c47a7fa10681c69cb5f02c4d3e75c4484aba088c8986828e8280239",
+  "title_rendering": "The Missing Cue",
+  "separator": "---",
+  "order": [
+    "chapter_01"
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chapter_01",
+      "chapter_expression_id": "chapter_01:expression_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:e142c237b470b72e9a36fb3270dd5e10e54c7a42fcd6c2eb899e3cc77f758212"
+    }
+  ],
+  "insertions": [],
+  "source_pointers": {
+    "chapters": [
+      {
+        "chapter_id": "chapter_01",
+        "pointer_id": "chapter_01:expression_v001"
+      }
+    ],
+    "book_owned": {
+      "separator_pointer_id": null,
+      "order_pointer_id": null,
+      "title_rendering_pointer_id": null,
+      "inserted_material_pointer_ids": []
+    }
+  },
+  "inspection_id": "inspection_20261208173505775490",
+  "publication_id": "book_publication_f6ed616645d0011d",
+  "recomposed_at": "2026-12-08T17:36:33.573338+00:00",
+  "provenance": {
+    "method": "pointer_based_recomposition",
+    "transformation": {
+      "id": "expression.recompose_book_from_accepted_sources",
+      "version": 1
+    },
+    "book_revision_at_approval": [],
+    "validation_status": "fresh",
+    "accepted_book_pointer_changed": false
+  }
+}

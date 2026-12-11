@@ -1,0 +1,54 @@
+id: scene_25_03
+chapter_id: chapter_25
+status: incomplete
+narrative_position: 3
+story_time: after_the_public_account_is_posted
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- master
+- keeper
+- passengers
+goal:
+  actor_id: lysa
+  objective: Answer the passenger?s demand for a verdict while leaving the signed
+    account visible.
+  rationale: The result must remain accessible even when it does not repair the cost
+    of waiting.
+opposition:
+  source_id: external
+  pressure: A passenger asks whether the record clears the clerk or explains the lost
+    crossings.
+  rationale: The public wants a complete answer the available evidence cannot provide.
+turn:
+  type: discovery
+  event: Lysa states that the search identified the clerk as the person who drew the
+    line, while the date and later transfer remain unknown.
+  impact: The answer gives a name to the drawing without assigning the other consequences
+    to the clerk.
+decision:
+  actor_id: lysa
+  choice: Leave the signed account posted with its open questions visible and make
+    no promise about what the records cannot answer.
+  rationale: The search?s limits are part of its result.
+outcome:
+  result: partial
+  knowledge_added:
+  - The clerk?s authorship of the pale line is stated; the undocumented handoff remains
+    open.
+  - The account does not determine the master?s next departure decision.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The public cost of the unresolved account remains after the search result is posted.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: no-verdict in the accepted Chapter 25 plan. Keep the inquiry?s
+  result separate from blame, safety, and sailing decisions.'
+tags: []

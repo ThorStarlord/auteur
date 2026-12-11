@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter22-generation-20261208",
+  "chapter_index": 22,
+  "candidate_id": "chapter-22-c4-chapter22-generation-20261208",
+  "source_fingerprint": "26a9b0140055e1e523dcd3c520c207d124654c3856fc73336338026eb6bacbdd",
+  "request_id": "chapter-22-c4-chapter22-generation-20261208:0db170ed99054588",
+  "request_sha256": "0db170ed99054588a7fbc23de925de14bddbfa39d1aa30b965687ea7a7861e40",
+  "draft_version": 1,
+  "candidate_sha256": "211e0debb6d6dc17d93f1339deb434e3939598607ce3e01757f23b69ae3783b1",
+  "response_sha256": "4f13bbc1b4e608dc9ea0f4848529e35b65da282fac6c2a775b7ea605957aeec3",
+  "response_file": "c4-chapter22-generation-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

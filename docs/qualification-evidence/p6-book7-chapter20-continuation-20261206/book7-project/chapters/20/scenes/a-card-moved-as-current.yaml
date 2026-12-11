@@ -1,0 +1,21 @@
+id: a-card-moved-as-current
+chapter_id: chapter_20
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Community notice board, the morning after the display meeting
+goal: Help residents use the posted notes without reading them as current guarantees.
+opposition: A one-tide observation has been placed beneath a heading for current conditions.
+turn: The resident says the card had no date to show when its observation belonged.
+decision: Mara corrects the inference and asks the groups to clarify the dates on their own records.
+outcome: The board's display context is recognized as part of how residents interpret evidence.
+knowledge:
+- The local card describes one prior tide observed from the public path.
+- The neighboring card covers a short paired interval without an earlier baseline.
+- The third card's old observation date was not retained.
+- None of the cards establishes conditions at the next tide.
+emotional_changes:
+- Mara: relieved that a shared frame made separate records easier to read -> concerned that an undated display can turn an old observation into a current claim
+arc_realizations:
+- Mara keeps bounded evidence from being treated as a current promise.

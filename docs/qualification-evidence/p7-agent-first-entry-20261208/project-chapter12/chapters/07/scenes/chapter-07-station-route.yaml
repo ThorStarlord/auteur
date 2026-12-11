@@ -1,0 +1,127 @@
+id: scene_07_02
+chapter_id: chapter_07
+status: ready
+narrative_position: 2
+story_time: immediately after the route entry is found
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: establish what the route notation can and cannot identify
+  rationale: keep a destination mark from becoming an accusation
+opposition:
+  source_id: harbor_master
+  pressure: he fears the route will be read as evidence he sent or approved the packet
+  rationale: the index names a destination but neither a person nor a review
+turn:
+  type: complication
+  event: The harbor master says the route mark names a destination, recognizes its
+    notation, and does not remember this packet.
+  impact: The route offers a checkable next source but does not identify a carrier,
+    recipient, reviewer, or responsible person.
+decision:
+  actor_id: iri
+  choice: record the harbor master's limited recollection separately from the index
+    entry
+  rationale: the source and limits of each claim matter
+outcome:
+  result: partial
+  knowledge_added:
+  - The harbor master says the route mark identifies a destination, not a person;
+    he recognizes the notation but does not remember this packet.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The harbor master's recognition of the notation remains recollection, not proof
+    that he sent or reviewed the packet.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as received by the harbor office; its
+      contents and review are not specified.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes his receiving-book initials but does not remember
+      the packet or whether he inspected it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving-book routing mark points to the winter-series route index
+      kept in the harbor office.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter-series index lists North Signal Station, winter log, as the intended
+      destination for the packet on the matching date; it has no contents list or
+      outgoing receipt.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as received by the harbor office; its
+      contents and review are not specified.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes his receiving-book initials but does not remember
+      the packet or whether he inspected it.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving-book routing mark points to the winter-series route index
+      kept in the harbor office.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter-series index lists North Signal Station, winter log, as the intended
+      destination for the packet on the matching date; it has no contents list or
+      outgoing receipt.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master says the route mark identifies a destination, not a person;
+      he recognizes the notation but does not remember this packet.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: This realization does not establish dispatch, station receipt or review, packet
+  contents, chart cause, the safe crossing window, or the skiff outcome.
+tags: []

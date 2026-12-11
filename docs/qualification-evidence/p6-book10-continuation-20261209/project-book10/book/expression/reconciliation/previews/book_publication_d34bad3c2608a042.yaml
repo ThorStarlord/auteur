@@ -1,0 +1,34 @@
+source_plan_id: book_application_set_d34bad3c2608a042
+source_inspection_id: inspection_20261209221656336259
+source_book_expression: book_01:expression_v006
+book_expression_id: book_01:expression_v006:application_preview
+revision: 6
+content_hash: sha256:b47f181d54760e079aac697e22604219d4dcbcbd640819fcead1bdbbd2055dbc
+candidate_sources: []
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v003
+  accepted_revision: 3
+  content_hash: sha256:86ec8c7e15328edc663fad408abd6d63932bdbf514d615e954202ea1691ba394
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:5aa77af23f2726d0f3cc4f186d059fe621d1802690f217c5f5161b05bf9a84ad
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:172d1efc27972b39ad33193bd49acfd183d2d6d50ae6b5b1ceccc1f576e14f47
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:9e3baba9eb718fecd7a8cbaf6b35d2e1a3d17734faee213c23ea66e2924b3cd3
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:76b11e8b15b81f9567a39f759c704e0903e594665de03b1028023ad4e7a57f27
+applied_proposals: []
+authority: derived
+lifecycle: proposed
+role: application_preview
+canonical: false
+publication_id: book_publication_d34bad3c2608a042

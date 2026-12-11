@@ -1,0 +1,115 @@
+book_expression_id: book_01:expression_v019
+book_id: book_01
+revision: 19
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:c19789f14d50bb0d334708b8d29797f826efe290871e91c5372e3297dc551fb3
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:5579deda3b3044e5a27c942b92696ab26ba8d878976af09efc54fcfab1544cb6
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:52614ca262331274db6c5b89db9f5925062f4bd02bdef5abe7f5cdd8329c8e52
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:ac2445b979819d2cfcc848ad88af24942b2000077a344e15277a94aba6957c25
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:3e33f0096db5b6afd33857eafb7b7e3ffbe436a533157e57c106e3f2b3d31104
+  position: 5
+- chapter_id: chapter_06
+  chapter_expression_id: chapter_06:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:ec153679b8ae96001c485fdf9350bc0a8aba8ce42be8139efc7b564c53c2e544
+  position: 6
+- chapter_id: chapter_07
+  chapter_expression_id: chapter_07:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:65038dda8d9bc704c7da8cfd8295c66222378247e78115d9e4d389f3b373bc18
+  position: 7
+- chapter_id: chapter_08
+  chapter_expression_id: chapter_08:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:ae2e1a6d331103ada89ac6448ec0dad3914849eff736473d6c5c2cc29c2bce97
+  position: 8
+- chapter_id: chapter_09
+  chapter_expression_id: chapter_09:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:d27c471b3657fdab78b3dc2d0d635665c597d84e471dc1da534bdf97152404b1
+  position: 9
+- chapter_id: chapter_10
+  chapter_expression_id: chapter_10:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b4a964bf87ed068bac0e708436de3092bd76b99634bb1d0cbe097165bc1ae92a
+  position: 10
+- chapter_id: chapter_11
+  chapter_expression_id: chapter_11:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:87955c2f9e975ef99c81b1adff98e46c2f2db991d5bfbbbd7b9e65466174a381
+  position: 11
+- chapter_id: chapter_12
+  chapter_expression_id: chapter_12:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:d076a04fcbd60ea29f48702302be50f3785f83d071f0c4c96df11ca3fa98e781
+  position: 12
+- chapter_id: chapter_13
+  chapter_expression_id: chapter_13:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:9f89136292d5e5c58aa3eb3d84a380e06a14169bdf65feae631b245a23ba1ad6
+  position: 13
+- chapter_id: chapter_14
+  chapter_expression_id: chapter_14:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:21dcb55eb245f0c382d81140ef94a041314b76e02068b5fb85192620be7c36b0
+  position: 14
+- chapter_id: chapter_15
+  chapter_expression_id: chapter_15:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:52dfc7bea324fc78ca24a0debd1f83d7ccafdf45965c05ef5f0a79fa42f2730e
+  position: 15
+- chapter_id: chapter_16
+  chapter_expression_id: chapter_16:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:1784fc18c23195249a88a84f01ef68ec22b73a0eb2b44e8c4f6e7e1d48b646c4
+  position: 16
+- chapter_id: chapter_17
+  chapter_expression_id: chapter_17:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:abf2a336aa4d012694f9ea710da43c73e650e85f9447da47a4ea76a4697b76f4
+  position: 17
+- chapter_id: chapter_18
+  chapter_expression_id: chapter_18:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:ffa26b19f5fd221ce8f73ab38586ed7095817b021cb8f7b38926a2a358c3b3a7
+  position: 18
+- chapter_id: chapter_19
+  chapter_expression_id: chapter_19:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:78d92e6854bbfdfd7605760cb49d8924de8d5c8fc5a5d57ea349f7a133d55781
+  position: 19
+- chapter_id: chapter_20
+  chapter_expression_id: chapter_20:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:1124cca43187150261fb5c2a9892fceb43e2de044f50798e2eccacc30a046790
+  position: 20
+book_owned_content:
+  title: The outward reckoning
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 1
+dependencies: *id001
+created_at: '2026-12-08T08:03:41.478231+00:00'

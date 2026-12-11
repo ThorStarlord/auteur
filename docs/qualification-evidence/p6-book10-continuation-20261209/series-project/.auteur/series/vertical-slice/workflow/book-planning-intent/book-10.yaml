@@ -1,0 +1,22 @@
+book_number: 10
+intent: Develop Book 10 as a distinct whole-story mystery within Rooms in Common that
+  gives Nessa an independent trajectory and tests how the significance of her single
+  dinner with Inez can change. Explore alternatives in which Nessa accepts, declines,
+  or reconsiders the interview without preselecting her decision; preserve her agency
+  and do not turn the dinner into an ongoing obligation. Carry forward Inez's bounded
+  evidence practice without repeating the theatre cue version history or the Book
+  8 washer-count mechanism. Keep the Series commitment to fair local evidence and
+  resident-controlled choices.
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-8-extra-turn-v3
+  revision: 1
+  fact_id: book8-inez-tests-the-unit-before-attribution
+- artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+  revision: 1
+  fact_id: book9-inez-evidence-practice-extends-to-theatre
+- artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+  revision: 1
+  fact_id: book9-nessa-career-choice-remains-open
+- artifact_id: realization-bundle-rooms-in-common-book-9-missing-cue-v2
+  revision: 1
+  fact_id: book9-inez-nessa-choose-one-dinner

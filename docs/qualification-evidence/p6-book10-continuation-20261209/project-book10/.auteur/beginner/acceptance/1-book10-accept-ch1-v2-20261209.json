@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 1,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Nessa sees the landing light fail at one fixed pause point. With Inez's current permission, they repeat only Nessa's movement and agree to request a limited fixture check, leaving both the physical cause and Nessa's interview decision open.",
+      "tension": 3
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "faa09bb299081db1e37d67105c1d8a569985281d203776aadff8260276382085",
+  "chapter_index": 1,
+  "command_id": "book10-accept-ch1-v2-20261209",
+  "status": "complete"
+}

@@ -1,0 +1,3 @@
+Book 7 outcome proposal saved.
+Candidate ID: rooms-in-common-book-7-quiet-basin-v1
+Declared Series Book 7 Book Expression source: project Book book_01, book_01:accepted_v002 (revision 2, acceptance book_acceptance_73eaded22d2e60b38930daf27a5f5c42, sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da)

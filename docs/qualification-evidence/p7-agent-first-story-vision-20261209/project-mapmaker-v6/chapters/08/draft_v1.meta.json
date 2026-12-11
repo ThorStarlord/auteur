@@ -1,0 +1,14 @@
+{
+  "chapter_index": 8,
+  "draft_version": 1,
+  "status": "working",
+  "candidate_sha256": "10c25839af806eab7b094ff3b6e2bb56bf9f981bf5b41840a6731cbb076e8a76",
+  "generation_request_id": "chapter-08-v6-generate-chapter-8:0bac00d864747f46",
+  "generation_request_sha256": "0bac00d864747f469fc6e7816a7a8210596eec83ecf9e5c8223c8876174c9000",
+  "generation_response_sha256": "a51e29dd7e9c1c105634ad99540b56fc2635996180bd1b3c11d0bfd9fa57a360",
+  "generation_source_fingerprint": "314745f89a6a1b1f01957b3cd846e1ae1eab68e8d4edf36ae7ed27cb0248f433",
+  "upstream_fingerprint": "67bc3421e59009f1da129c3168855ec7a1ddb4895ae975081c9e348ea00ebde9",
+  "generation_backend": "host-agent",
+  "generation_runtime": "local-agent",
+  "generation_model": "gpt-6.2"
+}

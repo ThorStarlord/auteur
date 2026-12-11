@@ -1,0 +1,39 @@
+candidate_id: signed-limits:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: signed-limits
+  revision: 1
+  content_hash: sha256:4c0fd0e656200e198b9fd96c77ca909e4455f561a243045798372a86d30be611
+  path: chapters\10\scenes\signed-limits.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:e96277ab5c4633dcd8557f9f44b0e72264b1743b0231887cf64df90998ebaea0
+generated_at: '2026-12-08T02:44:00.966455+00:00'
+accepted_at: '2026-12-08T02:44:42.493006+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

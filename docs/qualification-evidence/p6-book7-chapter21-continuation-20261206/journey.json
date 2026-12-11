@@ -1,0 +1,1127 @@
+{
+  "artifact_id": "p6-book7-chapter21-continuation-journey",
+  "responsibility": "Continue disposable Book 7 through Chapter 21 using the accepted whole-story Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "captured_at": "2026-12-06T21:42:42Z",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "remote": "https://github.com/ThorStarlord/auteur.git",
+    "code_source_commit": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+    "captured_branch_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+    "branch": "codex/series-book7-20261206",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 21,
+    "accepted_scenes": {
+      "total": 62,
+      "accepted": 62
+    },
+    "accepted_chapter_expressions": 21,
+    "project_files_before_render": 576,
+    "project_files_after_render": 576,
+    "render_left_project_unchanged": true,
+    "project_files_after_construction": 602
+  },
+  "chapter_context": {
+    "chapter_index": 21,
+    "prompt_target_tension": null,
+    "chosen_outline_tension": 7,
+    "source_command": [
+      "plan",
+      "render",
+      "blueprint.yaml",
+      "21",
+      "--project",
+      "."
+    ],
+    "plan_render_stdout": {
+      "path": "chapter21-plan-render.stdout.txt",
+      "bytes": 36221,
+      "sha256": "a64e70b11e4de5c1de45711503b72fa4ee20383bd3d7ffb22368ec82028ff0ff"
+    },
+    "accepted_prior_chapter_summaries_in_prompt": 20,
+    "construction_choice": "Before the next high tide, residents ask whether the third group?s newly dated annotation establishes a current condition. Mara and Davin keep their fixed-datum, one-tide result separate from the other group?s historical note; its steward chooses how to label the missing interval, and residents move their own papers as a precaution without assigning a shared safety status or future watch."
+  },
+  "chapter": {
+    "outline": {
+      "path": "chapter21-outline.yaml",
+      "bytes": 7760,
+      "sha256": "0703f84e0834417ef7db2c946f63fbc3bf7c8f029be2e5b6fc0b0d02b69fffbe"
+    },
+    "owner_state": {
+      "artifact_id": "chapter_21",
+      "artifact_type": "chapter_outline",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:274b66d1cab2484f87cf022f8f59a459977fc96565aa0cccda025ba77c51eab8"
+    },
+    "validation": {
+      "command": "auteur cartographer validate chapters/21/outline.yaml --blueprint blueprint.yaml",
+      "returncode": 0,
+      "result": "valid"
+    },
+    "scenes": [
+      {
+        "scene_id": "question-before-the-tide",
+        "realization": {
+          "path": "question-before-the-tide.yaml",
+          "bytes": 1308,
+          "sha256": "52c222e5f071a25ca53960c63d1875e60c33507bab463903fb33d46629d1e624"
+        },
+        "state_owner_artifact": {
+          "path": "question-before-the-tide.yaml",
+          "bytes": 1259,
+          "sha256": "40de0a51c288f5a6c6d4c260a6ce31258fe7b25a1cd8375049439d72f00ee461",
+          "metadata": {
+            "artifact_id": "question-before-the-tide",
+            "artifact_type": "scene_realization",
+            "revision": 1,
+            "authority": "canonical",
+            "lifecycle": "accepted",
+            "content_hash": "sha256:98071a13597664f2fa980def267befddc4c3d53779913b23995eff65d6997740"
+          }
+        },
+        "accepted_expression": {
+          "candidate_id": "question-before-the-tide:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "accepted.yaml",
+            "bytes": 1268,
+            "sha256": "92b6cc734647a6ed567a2f8bae9ad0f66643943b7d36673c627755c6d7d38c96"
+          },
+          "prose": {
+            "path": "prose_v001.md",
+            "bytes": 1114,
+            "sha256": "4c91383ce3a2fdb55e2e23a7c0c893f42bfbb3ba56b9991dfe50411af2af2026"
+          }
+        }
+      },
+      {
+        "scene_id": "keep-the-gates-separate",
+        "realization": {
+          "path": "keep-the-gates-separate.yaml",
+          "bytes": 1725,
+          "sha256": "1f12884f48178cce20ec8be97e25e177a3322d6d3c6fd2004c7d418efc0be8b9"
+        },
+        "state_owner_artifact": {
+          "path": "keep-the-gates-separate.yaml",
+          "bytes": 1258,
+          "sha256": "5c3d7749bfd45b20efd7271648bac03dc7c81d619aec768dc63385ed94b234c9",
+          "metadata": {
+            "artifact_id": "keep-the-gates-separate",
+            "artifact_type": "scene_realization",
+            "revision": 1,
+            "authority": "canonical",
+            "lifecycle": "accepted",
+            "content_hash": "sha256:08c55437911d342f1c8e0b28da647cd80013c20393ab8d0c0ed0ac95c5090ad5"
+          }
+        },
+        "accepted_expression": {
+          "candidate_id": "keep-the-gates-separate:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "accepted.yaml",
+            "bytes": 1274,
+            "sha256": "167b9534408336bf5dc64e291e4fdf0248321de9a67d9c4051ad372d2690de9d"
+          },
+          "prose": {
+            "path": "prose_v001.md",
+            "bytes": 1135,
+            "sha256": "0adaf86109134fd2ebe6989cbe8cc9fd35f4ff0f54c85add81cad4b406c369a6"
+          }
+        }
+      },
+      {
+        "scene_id": "act-on-the-limit",
+        "realization": {
+          "path": "act-on-the-limit.yaml",
+          "bytes": 1719,
+          "sha256": "338ce2e81a801d9c8baec041084ee275388fcc202eb4091f79fb3978227d1c3c"
+        },
+        "state_owner_artifact": {
+          "path": "act-on-the-limit.yaml",
+          "bytes": 1251,
+          "sha256": "bf3bc70913bc4d769873d42a64c76e68afac4b4ba21523c1031b8970ce7c54c8",
+          "metadata": {
+            "artifact_id": "act-on-the-limit",
+            "artifact_type": "scene_realization",
+            "revision": 1,
+            "authority": "canonical",
+            "lifecycle": "accepted",
+            "content_hash": "sha256:8884935750ea5094494c209df245c8e0ea9fb2a16cd033bf5278ffdc5d513615"
+          }
+        },
+        "accepted_expression": {
+          "candidate_id": "act-on-the-limit:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "artifact": {
+            "path": "accepted.yaml",
+            "bytes": 1255,
+            "sha256": "85ce315108e844cded4b5906dc14c1170697627ea41a4eb417a3361cde774aed"
+          },
+          "prose": {
+            "path": "prose_v001.md",
+            "bytes": 1005,
+            "sha256": "3f2f1fd9a4c3b9902618f4a5d162c24a0d3f6f4974b4c6db721ce6490a9b2846"
+          }
+        }
+      }
+    ],
+    "expression": {
+      "artifact_id": "chapter_21:expression_v001",
+      "artifact": {
+        "path": "accepted.yaml",
+        "bytes": 2175,
+        "sha256": "005183ec82a89a6723010c465ec1b6862d48b3ad6636172921575d37525b29e5"
+      },
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "freshness": null,
+      "source_outline_revision": 1
+    },
+    "book_proposal": {
+      "artifact_id": "book_01:expression_v021",
+      "artifact": {
+        "path": "book_v021.yaml",
+        "bytes": 4699,
+        "sha256": "3814ef314efe247039df6743bac7dca5621762b6c2eb1362425c004f1b29ca66"
+      },
+      "lifecycle": "proposed",
+      "freshness": "fresh",
+      "chapter_count": 21,
+      "stale_sources": [],
+      "recommended_action": "none"
+    }
+  },
+  "validation": {
+    "command_exit_codes": {
+      "book-expression-compose": 0,
+      "book-expression-inspect": 0,
+      "chapter-expression-accept": 0,
+      "chapter-expression-compose": 0,
+      "chapter-expression-inspect": 0,
+      "chapter-expression-inspect-after-accept": 0,
+      "expression-act-on-the-limit-accept": 0,
+      "expression-act-on-the-limit-generate": 0,
+      "expression-act-on-the-limit-inspect": 0,
+      "expression-keep-the-gates-separate-accept": 0,
+      "expression-keep-the-gates-separate-generate": 2,
+      "expression-keep-the-gates-separate-generate-retry": 0,
+      "expression-keep-the-gates-separate-inspect": 0,
+      "expression-question-before-the-tide-accept": 0,
+      "expression-question-before-the-tide-generate": 0,
+      "expression-question-before-the-tide-inspect": 0,
+      "outline-accept": 0,
+      "outline-validation": 0,
+      "plan-render": 0,
+      "scene-act-on-the-limit-accept": 0,
+      "scene-keep-the-gates-separate-accept": 0,
+      "scene-question-before-the-tide-accept": 0,
+      "state-check-after-scenes": 0,
+      "state-check-before-acceptance": 0,
+      "state-check-final": 0,
+      "status": 0,
+      "workflow-next": 0
+    },
+    "command_error_reconciliation": "One Expression generation attempt exited 2 because a PowerShell single-quoted target-effect argument included an apostrophe. The captured stderr records the CLI argument parse error; a retry with the same prose input and a quote-safe argument exited 0, inspected fresh and valid, and was accepted through the existing Expression owner.",
+    "final_state_check": {
+      "returncode": 0,
+      "errors": 0,
+      "warnings": 9,
+      "information_findings": 3
+    },
+    "status_projection": {
+      "returncode": 0,
+      "accepted_scenes": {
+        "total": 62,
+        "accepted": 62
+      },
+      "current_stage": "reasoning",
+      "chapter_21_expression": "accepted (rev 1)",
+      "chapter_21_prose_projection": "missing",
+      "book_assembly": {
+        "complete": false,
+        "detail": "proposed (rev 21)"
+      }
+    },
+    "workflow_next": {
+      "returncode": 0,
+      "label": "Continue with Chapter 22",
+      "command": "auteur plan render blueprint.yaml 22",
+      "authority": "read_only",
+      "auto_executable": false,
+      "executed": false
+    },
+    "runtime_warning": "Each CLI process emitted the existing Pydantic warning that StructuredConstraint.schema shadows a BaseModel attribute.",
+    "tests": "No test suites were run; this checkpoint changed disposable author-project state and retained evidence, not product source."
+  },
+  "commands": {
+    "book-expression-compose": {
+      "name": "chapter21-book-expression-compose",
+      "captured_at": "2026-12-06T21:41:03.093064+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "compose-book",
+        ".",
+        "--chapter",
+        "chapter_01",
+        "--chapter",
+        "chapter_02",
+        "--chapter",
+        "chapter_03",
+        "--chapter",
+        "chapter_04",
+        "--chapter",
+        "chapter_05",
+        "--chapter",
+        "chapter_06",
+        "--chapter",
+        "chapter_07",
+        "--chapter",
+        "chapter_08",
+        "--chapter",
+        "chapter_09",
+        "--chapter",
+        "chapter_10",
+        "--chapter",
+        "chapter_11",
+        "--chapter",
+        "chapter_12",
+        "--chapter",
+        "chapter_13",
+        "--chapter",
+        "chapter_14",
+        "--chapter",
+        "chapter_15",
+        "--chapter",
+        "chapter_16",
+        "--chapter",
+        "chapter_17",
+        "--chapter",
+        "chapter_18",
+        "--chapter",
+        "chapter_19",
+        "--chapter",
+        "chapter_20",
+        "--chapter",
+        "chapter_21"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-book-expression-compose.stdout.txt",
+        "bytes": 25,
+        "sha256": "705b30c37a1bc1f94e817f2cd54fe2f022ba32cbced0a9682f66aa87decf4fb5"
+      },
+      "stderr": {
+        "path": "chapter21-book-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "book-expression-inspect": {
+      "name": "chapter21-book-expression-inspect",
+      "captured_at": "2026-12-06T21:41:07.771247+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect-book",
+        "book_01:expression_v021",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-book-expression-inspect.stdout.txt",
+        "bytes": 12200,
+        "sha256": "cd7ce9ebae5bad1bee6a15a0a9848fafff3c995f424570be62535b89fd06a52e"
+      },
+      "stderr": {
+        "path": "chapter21-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-accept": {
+      "name": "chapter21-chapter-expression-accept",
+      "captured_at": "2026-12-06T21:40:23.763505+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept-chapter",
+        "chapter_21:expression_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-chapter-expression-accept.stdout.txt",
+        "bytes": 2725,
+        "sha256": "b0ad88f8ba566efebcfbee631c1e444e87f94504a57e63866d0d86f2cbd8e2f4"
+      },
+      "stderr": {
+        "path": "chapter21-chapter-expression-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-compose": {
+      "name": "chapter21-chapter-expression-compose",
+      "captured_at": "2026-12-06T21:39:55.814678+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "compose-chapter",
+        "chapter_21",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-chapter-expression-compose.stdout.txt",
+        "bytes": 28,
+        "sha256": "195b23c7f66eb3ae0c6bab75b15c957e8f848b01dc40980988ec03faa8f46d71"
+      },
+      "stderr": {
+        "path": "chapter21-chapter-expression-compose.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-inspect": {
+      "name": "chapter21-chapter-expression-inspect",
+      "captured_at": "2026-12-06T21:40:02.133153+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_21:expression_v001",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-chapter-expression-inspect.stdout.txt",
+        "bytes": 3045,
+        "sha256": "74d4c37293b49304377aac0ed20ff2c8722827ed49f656cb1bc7a06583fb259e"
+      },
+      "stderr": {
+        "path": "chapter21-chapter-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "chapter-expression-inspect-after-accept": {
+      "name": "chapter21-chapter-expression-inspect-after-accept",
+      "captured_at": "2026-12-06T21:40:41.147785+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect-chapter",
+        "chapter_21:expression_v001",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-chapter-expression-inspect-after-accept.stdout.txt",
+        "bytes": 3105,
+        "sha256": "e5d84c88e416d1962e7a47c029a6a22ce01e6d667b3f6b2e18e21287904c16c5"
+      },
+      "stderr": {
+        "path": "chapter21-chapter-expression-inspect-after-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-act-on-the-limit-accept": {
+      "name": "chapter21-expression-act-on-the-limit-accept",
+      "captured_at": "2026-12-06T21:39:45.701995+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "act-on-the-limit:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-act-on-the-limit-accept.stdout.txt",
+        "bytes": 1515,
+        "sha256": "e0d96925d121626cfa2dfee0613e2f8a0258dd8ba4b26d1dea27cfac6d0ff220"
+      },
+      "stderr": {
+        "path": "chapter21-expression-act-on-the-limit-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-act-on-the-limit-generate": {
+      "name": "chapter21-expression-act-on-the-limit-generate",
+      "captured_at": "2026-12-06T21:38:17.714451+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/21/scenes/act-on-the-limit.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter21-continuation-20261206\\scene-prose-inputs\\act-on-the-limit.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Residents act on visible evidence limits without borrowing certainty or consent.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-act-on-the-limit-generate.stdout.txt",
+        "bytes": 29,
+        "sha256": "93e38b192b5d50f830955b09883422212d1a1a0ea4ec9d5c52a6f87050787d60"
+      },
+      "stderr": {
+        "path": "chapter21-expression-act-on-the-limit-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-act-on-the-limit-inspect": {
+      "name": "chapter21-expression-act-on-the-limit-inspect",
+      "captured_at": "2026-12-06T21:38:58.026557+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "act-on-the-limit:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-act-on-the-limit-inspect.stdout.txt",
+        "bytes": 2071,
+        "sha256": "b041fffbc31adb5bd321b737e66cd9d3366ff79a70bdb293b3734e9027a83b2b"
+      },
+      "stderr": {
+        "path": "chapter21-expression-act-on-the-limit-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-gates-separate-accept": {
+      "name": "chapter21-expression-keep-the-gates-separate-accept",
+      "captured_at": "2026-12-06T21:39:41.203942+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "keep-the-gates-separate:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-keep-the-gates-separate-accept.stdout.txt",
+        "bytes": 1534,
+        "sha256": "b6c27a33a9e0aab64b7f71fc5b50dd0194b1ce67fbac55a59b89b5cad96c34ce"
+      },
+      "stderr": {
+        "path": "chapter21-expression-keep-the-gates-separate-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-gates-separate-generate": {
+      "name": "chapter21-expression-keep-the-gates-separate-generate",
+      "captured_at": "2026-12-06T21:38:13.706731+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/21/scenes/keep-the-gates-separate.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter21-continuation-20261206\\scene-prose-inputs\\keep-the-gates-separate.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Keep one gate\" s bounded result distinct from another group\\s",
+        "historical",
+        "record. --executor-kind host-agent"
+      ],
+      "returncode": 2,
+      "stdout": {
+        "path": "chapter21-expression-keep-the-gates-separate-generate.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter21-expression-keep-the-gates-separate-generate.stderr.txt",
+        "bytes": 750,
+        "sha256": "ffcf1f3be190912181f76ab702665ef407e57bcf4dd4a776f3d02c5c0634330a"
+      }
+    },
+    "expression-keep-the-gates-separate-generate-retry": {
+      "name": "chapter21-expression-keep-the-gates-separate-generate-retry",
+      "captured_at": "2026-12-06T21:38:47.971779+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/21/scenes/keep-the-gates-separate.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter21-continuation-20261206\\scene-prose-inputs\\keep-the-gates-separate.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Keep the local result separate from a historical note owned by another group.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-keep-the-gates-separate-generate-retry.stdout.txt",
+        "bytes": 36,
+        "sha256": "1306272e46837159428e77d3d2564dba5778a1a1e91413cea18b1e8db24dd659"
+      },
+      "stderr": {
+        "path": "chapter21-expression-keep-the-gates-separate-generate-retry.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-keep-the-gates-separate-inspect": {
+      "name": "chapter21-expression-keep-the-gates-separate-inspect",
+      "captured_at": "2026-12-06T21:38:54.761736+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "keep-the-gates-separate:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-keep-the-gates-separate-inspect.stdout.txt",
+        "bytes": 2111,
+        "sha256": "2992cf4c9904605c873ab4f9e11dd0c7c191daec5c1b24b6a1309682d7dda556"
+      },
+      "stderr": {
+        "path": "chapter21-expression-keep-the-gates-separate-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-question-before-the-tide-accept": {
+      "name": "chapter21-expression-question-before-the-tide-accept",
+      "captured_at": "2026-12-06T21:39:36.327211+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "accept",
+        "question-before-the-tide:prose_v001",
+        "--project",
+        ".",
+        "--by",
+        "delegated-simulated-author"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-question-before-the-tide-accept.stdout.txt",
+        "bytes": 1533,
+        "sha256": "f4f0345840427ed940fc90a7e5ff9bd6e07f0a3a413f7d99f7f892b4cb470c34"
+      },
+      "stderr": {
+        "path": "chapter21-expression-question-before-the-tide-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-question-before-the-tide-generate": {
+      "name": "chapter21-expression-question-before-the-tide-generate",
+      "captured_at": "2026-12-06T21:38:10.703419+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/21/scenes/question-before-the-tide.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter21-continuation-20261206\\scene-prose-inputs\\question-before-the-tide.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "A dated annotation guides precaution without implying a current condition.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-question-before-the-tide-generate.stdout.txt",
+        "bytes": 37,
+        "sha256": "bc5bc7a8746db2e6e7364d37353309bd264f446d3a378e6e948e26be25f4f4de"
+      },
+      "stderr": {
+        "path": "chapter21-expression-question-before-the-tide-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "expression-question-before-the-tide-inspect": {
+      "name": "chapter21-expression-question-before-the-tide-inspect",
+      "captured_at": "2026-12-06T21:38:51.200541+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "expression",
+        "inspect",
+        "question-before-the-tide:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-expression-question-before-the-tide-inspect.stdout.txt",
+        "bytes": 2113,
+        "sha256": "5f489de3d72552d434b2c610e0f0d4234f8f8e7d84092e042da9b170e86ac9e0"
+      },
+      "stderr": {
+        "path": "chapter21-expression-question-before-the-tide-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "outline-accept": {
+      "name": "chapter21-outline-accept",
+      "captured_at": "2026-12-06T21:36:13.245823+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/21/outline.yaml",
+        "--type",
+        "chapter_outline"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-outline-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter21-outline-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "outline-validation": {
+      "name": "chapter21-outline-validation",
+      "captured_at": "2026-12-06T21:36:11.159040+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "cartographer",
+        "validate",
+        "chapters/21/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "e8518202e9eae58706dd4d2aad80b98e593099169f192841a57bbfac0b4bf703"
+      },
+      "stderr": {
+        "path": "chapter21-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "plan-render": {
+      "name": "chapter21-plan-render",
+      "captured_at": "2026-12-06T21:31:11.880008+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "21",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-plan-render.stdout.txt",
+        "bytes": 36221,
+        "sha256": "a64e70b11e4de5c1de45711503b72fa4ee20383bd3d7ffb22368ec82028ff0ff"
+      },
+      "stderr": {
+        "path": "chapter21-plan-render.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-act-on-the-limit-accept": {
+      "name": "chapter21-scene-act-on-the-limit-accept",
+      "captured_at": "2026-12-06T21:37:11.518170+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/21/scenes/act-on-the-limit.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-scene-act-on-the-limit-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter21-scene-act-on-the-limit-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-keep-the-gates-separate-accept": {
+      "name": "chapter21-scene-keep-the-gates-separate-accept",
+      "captured_at": "2026-12-06T21:37:09.319937+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/21/scenes/keep-the-gates-separate.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-scene-keep-the-gates-separate-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter21-scene-keep-the-gates-separate-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "scene-question-before-the-tide-accept": {
+      "name": "chapter21-scene-question-before-the-tide-accept",
+      "captured_at": "2026-12-06T21:37:06.737393+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "accept",
+        "chapters/21/scenes/question-before-the-tide.yaml",
+        "--type",
+        "scene_realization"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-scene-question-before-the-tide-accept.stdout.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "chapter21-scene-question-before-the-tide-accept.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-after-scenes": {
+      "name": "chapter21-state-check-after-scenes",
+      "captured_at": "2026-12-06T21:37:13.636817+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/21/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-state-check-after-scenes.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter21-state-check-after-scenes.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-before-acceptance": {
+      "name": "chapter21-state-check-before-acceptance",
+      "captured_at": "2026-12-06T21:36:52.191123+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/21/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-state-check-before-acceptance.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter21-state-check-before-acceptance.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "state-check-final": {
+      "name": "chapter21-state-check-final",
+      "captured_at": "2026-12-06T21:41:10.858288+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/21/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-state-check-final.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter21-state-check-final.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "status": {
+      "name": "chapter21-status",
+      "captured_at": "2026-12-06T21:41:16.165831+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "status",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-status.stdout.txt",
+        "bytes": 5836,
+        "sha256": "5b211c82ace4d44c9eb158ea12717b29dfe51f964ef52f300385fb6312d3eda7"
+      },
+      "stderr": {
+        "path": "chapter21-status.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    "workflow-next": {
+      "name": "chapter21-workflow-next",
+      "captured_at": "2026-12-06T21:41:22.556777+00:00",
+      "source_head": "fbe582a3ef70c11c2cb99f2bafc11d09c403243b",
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter21-workflow-next.stdout.txt",
+        "bytes": 781,
+        "sha256": "f2d3469dce0662fc58937e267cf9bd976221bcf2cab41f5eee46bf1dd9df26d0"
+      },
+      "stderr": {
+        "path": "chapter21-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  },
+  "project_delta": "project-delta.json",
+  "evidence_manifest": "evidence-manifest.json",
+  "evidence_limits": [
+    "This is one host-agent-authored continuation in a disposable project with explicit delegated simulated-author acceptance; it is not independent creative assessment or human usability qualification.",
+    "The Book Expression is a fresh proposal and remains unaccepted; Book reconciliation, completion, local export, and Series import have not occurred.",
+    "Status continues to project prose as missing for Chapters 2-21 while separately reporting their accepted Chapter Expressions; this is the same existing projection distinction observed in earlier chapters, not a failure of this Chapter lifecycle.",
+    "The project has 21 of 25 planned accepted Chapters. This does not establish C7, C9/M5, M6, full application qualification, or release readiness."
+  ],
+  "next_responsibility": "Build and retain Book 7 Chapter 22 through the existing narrative and literary owners."
+}

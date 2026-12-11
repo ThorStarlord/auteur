@@ -1,0 +1,15 @@
+﻿{
+  "chapter_index": 7,
+  "chapter_outline_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\07\\outline.yaml",
+  "scene_paths": [
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\07\\scenes\\hold-the-open-view.yaml",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\07\\scenes\\follow-the-local-turn.yaml",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\07\\scenes\\record-the-boundary.yaml"
+  ],
+  "scene_id_map": {
+    "hold-the-open-view": "scene_07_01",
+    "follow-the-local-turn": "scene_07_02",
+    "record-the-boundary": "scene_07_03"
+  },
+  "continuation_fingerprint": "2c749f3ff56cb5f989a3a3e26cc0c161b725631c91c2ae93ef0e30947274e198"
+}

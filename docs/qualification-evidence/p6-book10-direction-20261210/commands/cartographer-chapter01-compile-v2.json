@@ -1,0 +1,10 @@
+{
+  "package_source": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\src\\auteur\\__init__.py",
+  "blueprint_sha256": "a6d56c6059b7e361ab5af7b10738980b572190b3847b0c00a47c0344b880e901",
+  "prompt_file": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\docs\\qualification-evidence\\p6-book10-direction-20261210\\commands\\cartographer-chapter01-request-v2.json",
+  "response_file": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\docs\\qualification-evidence\\p6-book10-direction-20261210\\commands\\cartographer-chapter01-response-v2.yaml",
+  "output_file": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\cartographer_outline.yaml",
+  "host_agent_response_calls": 1,
+  "compiler_completed": true,
+  "validator_passed": true
+}

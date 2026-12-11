@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter6-revision-v1-20261207",
+  "chapter_index": 6,
+  "candidate_id": "chapter-06-c4-chapter6-revision-v1-20261207",
+  "source_fingerprint": "609a3ea2df336ee4b46c35538a8cd40f5100ed9096765aec26b78480f51b0442",
+  "request_id": "chapter-06-c4-chapter6-revision-v1-20261207:44d46f55ebc617e8",
+  "request_sha256": "44d46f55ebc617e8f89c6f170917ff3e75e9fd06f1200806fe7317b92090d827",
+  "selected_expression_refs": [
+    "chapters/05/final.md"
+  ],
+  "artistic_goal": "Revise draft_v1 as a source-bound literary pass. Keep the three accepted scenes, all accepted evidence, the public hold recommendation, the master?s authority, and all three causal readings unresolved. Avoid asking the keeper to re-explain what Chapter 5 already established; instead show Lysa comparing the entries and recognizing that two dates beside one reference do not independently prove a physical transfer. Reduce repeated explanations between the chart room, master, and passengers. Keep the point-of-view close to Lysa, preserve the stated word target, and sharpen the cost of her signed recommendation through observable behavior. Do not add a new cause, person, named place, or canonical story fact.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+  "response_sha256": "2c4281284922f7123a528aeb2c3d062b99e1fb10d2819c4f7a4b42d6acc5af28",
+  "response_file": "c4-chapter6-revision-v1-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

@@ -1,0 +1,56 @@
+artifact_id: scene_01_02
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:e89f8da14f2617f54f89ed0d84f761871460930056b3f8d14f72c8ea10cb2c10
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:13e388823ca2707876e0e5cb8a12fb35eb369c81f2f153f86940dfd78719694a
+  fields:
+  - chapters.chapter_01
+  revision: null
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:f41bc54f361a911ab2d4720d65f51dbf17db4c2fa940167d82398b705a163b9f
+  full_content_hash: sha256:f41bc54f361a911ab2d4720d65f51dbf17db4c2fa940167d82398b705a163b9f
+  fields: []
+  revision: 1
+- artifact_id: scene_01_01
+  artifact_type: scene_realization
+  path: chapters\01\scenes\scene_01_01.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:97015603e5b62442113a2254f8f62c669136e4da28d78beadb6db0d8e2b62d53
+  full_content_hash: sha256:97015603e5b62442113a2254f8f62c669136e4da28d78beadb6db0d8e2b62d53
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

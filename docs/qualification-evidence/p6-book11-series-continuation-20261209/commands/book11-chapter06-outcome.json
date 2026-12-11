@@ -1,0 +1,18 @@
+{
+  "accepted_expression": "final.md",
+  "chapter_index": 6,
+  "events": [
+    {
+      "chapter_index": 6,
+      "summary": "Inez lays the accepted observations beside one another on a hand-drawn map, including the earlier single public observation Nessa chose to share. Sorting the notes by place and recorded order makes the difference easier to describe, but does not make them simultaneous or establish why the vane and courtyard ribbon differ; Inez keeps the physical cause unresolved.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a2c3c72b41da2f84f63ffd1180fd2a8eb2b995e1c9548e66ebe13e978ae8b513"
+    }
+  ],
+  "realization_delta": "review_required",
+  "source_refs": [
+    "chapters/06/final.md"
+  ]
+}

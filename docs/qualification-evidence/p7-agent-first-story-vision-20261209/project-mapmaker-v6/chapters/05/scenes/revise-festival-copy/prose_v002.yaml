@@ -1,0 +1,39 @@
+candidate_id: revise-festival-copy:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: revise-festival-copy
+  revision: 2
+  content_hash: sha256:92b5cf4521dd2a40912caa07089aa8e2187740b2bbaf636e05c342a2ebb16c04
+  path: chapters\05\scenes\revise-festival-copy.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:8f08d9f11d71ea61e9a54b7a0d342a1d4296b1d0f7068d1778fae1b25d05ba69
+generated_at: '2026-12-10T16:32:05.943940+00:00'
+accepted_at: '2026-12-10T16:32:06.954621+00:00'
+accepted_by: simulated-author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

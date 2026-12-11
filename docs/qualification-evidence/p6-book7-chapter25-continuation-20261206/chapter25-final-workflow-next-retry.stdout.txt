@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='Complete assembly', command='auteur expression complete-book-reconciliation ACCEPTANCE_ID --project .', authority=<AuthorityLevel.AUTHORITY_BEARING: 'authority_bearing'>, description='Complete book-level reconciliation.', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "Complete assembly",
+    "command": "auteur expression complete-book-reconciliation ACCEPTANCE_ID --project .",
+    "authority": "authority_bearing",
+    "description": "Complete book-level reconciliation.",
+    "auto_executable": false
+  }
+}

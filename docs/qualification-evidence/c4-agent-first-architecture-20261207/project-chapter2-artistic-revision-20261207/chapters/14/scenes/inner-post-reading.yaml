@@ -1,0 +1,43 @@
+id: scene_14_01
+chapter_id: chapter_14
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ inner-post-reading\ncanonical_scene_id: scene_14_01\naccepted_plan_path: chapters/14/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_14\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:05647e7efa138c781ef9ef9c0ea85e1355b003cdeb24a5a98ee7a1bd90d525a1\nplan_request_id:\
+  \ chapter-14-plan-c4-chapter14-plan-20261208:265e65e5648c741e\nplan_request_sha256:\
+  \ 265e65e5648c741e5446da6aacd3be943dcdd3c6f290646464fd57a5bc78e2ea\nscene_plan:\n\
+  \  scene_id: inner-post-reading\n  pov_character: Lysa\n  location: harbor records\
+  \ office\n  summary: A runner brings an independently recorded inner-post reading\
+  \ made without\n    seeing either chart. Lysa and the survey clerk compare it with\
+  \ the recovered key's\n    present setting; this reading fits the opposite border\
+  \ from the earlier outer-post\n    observation. The readings were made at different\
+  \ times and places, so their difference\n    cannot establish a route-wide condition\
+  \ or the pale line's origin.\n  key_events:\n  - The runner records the inner-post\
+  \ reading and its time separately from the chart\n    papers.\n  - Lysa checks that\
+  \ the runner did not see either chart before recording the observation.\n  - The\
+  \ clerk compares the new reading under the key's present setting and finds that\n\
+  \    the other border reference fits this observation.\n  - Lysa records that the\
+  \ observations differ in time and place and cannot be combined\n    into a safety\
+  \ finding.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 8\n  emotional_tone: urgent scrutiny\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

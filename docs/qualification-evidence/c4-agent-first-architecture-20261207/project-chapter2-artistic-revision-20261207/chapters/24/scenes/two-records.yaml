@@ -1,0 +1,56 @@
+id: scene_24_02
+chapter_id: chapter_24
+status: incomplete
+narrative_position: 2
+story_time: after_the_public_statement
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- master
+- keeper
+- passengers
+goal:
+  actor_id: lysa
+  objective: Create a bounded note that remains with both chart sheets while preserving
+    the departure record separately.
+  rationale: The existing records establish some relationships but do not connect
+    the undated use slip to the later copy.
+opposition:
+  source_id: external
+  pressure: The visible line, the source slip, and the missing receiving mark invite
+    the room to infer a complete transfer.
+  rationale: The passengers want the record to answer more than its entries show.
+turn:
+  type: discovery
+  event: Laying out both sheets, the return slip, the use slip, and the separate departure
+    record shows that the source is named but the date and handoff are not.
+  impact: The evidence supports a note about the clerk?s stated purpose and the open
+    transfer, not a joined account of use.
+decision:
+  actor_id: lysa
+  choice: Draft a separate note that names the clerk?s account, leaves the date and
+    handoff open, and does not determine sailing decisions.
+  rationale: The note can travel with both sheets without merging the master?s operational
+    record.
+outcome:
+  result: partial
+  knowledge_added:
+  - The return slip names the earlier sheet as the source of the later copy.
+  - The use slip has no date or receiving mark that joins it to the later copy.
+  - The master?s departure record remains separate from the historical chart.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The clerk confirms that the draft note records her account without assigning a
+    date or motive.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: two-records in the accepted Chapter 24 plan. The note remains
+  a bounded record; do not infer a transfer, motive, or general safety conclusion.'
+tags: []

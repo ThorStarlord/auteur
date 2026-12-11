@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "command_id": "m1-installed-story-chapter-1-v2",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-m1-installed-story-chapter-1-v2",
+  "source_fingerprint": "da699977edbf42d9f5c6b79edcd5cca502be0a7ba222137fa9a235c27fea2bb8",
+  "request_id": "chapter-01-m1-installed-story-chapter-1-v2:ff862fe299217517",
+  "request_sha256": "ff862fe2992175174a17fe54b1a6c509bda0668c7a63b46d997c92fb5fa91b45",
+  "planning_source": {
+    "kind": "beginner_accepted_continuation",
+    "workspace_id": "workspace-m1-same-project",
+    "handoff_source_fingerprint": "c05513a5fcca3afda12b73ea7b90e215abd5c4c0b0d5a1400f3eec255218f24b",
+    "continuation_fingerprint": "2bae86c451bc93787a07d244f3f3b72b5d2b7b2858d8a9fcc4f02cbf0a1de181",
+    "accepted_inputs": [
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "accepted_milestones": [
+      {
+        "milestone_id": "story_direction",
+        "revision": {
+          "artifact_id": "beginner:workspace-m1-same-project:story_direction",
+          "revision": 1
+        },
+        "accepted_content": "{\"direction_id\":\"direction:8c025aa26de3e70f\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The protagonist accepts an unwelcome truth and acts on it.\",\"conflict\":\"The need for certainty against the cost of exposure.\",\"resistance\":\"The truth is buried under misdirection and self-protection.\",\"stakes\":\"The protagonist's judgment of someone they trusted.\",\"want\":\"Uncover what actually happened.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told.\\n\\nThe truth will surface, and knowing it will cost the protagonist something.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"dread\",\"primary_emotional_promise\":\"dread\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"The unraveling case\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:572d00cf1602ca96\"}",
+        "fingerprint": "b28a2884e6ae9a395dc20b452c2999cb58f0e52b3685cf29a1a7157f906320d5",
+        "selected_option": "direction:8c025aa26de3e70f"
+      },
+      {
+        "milestone_id": "story_identity",
+        "revision": {
+          "artifact_id": "beginner:workspace-m1-same-project:story_identity",
+          "revision": 1
+        },
+        "accepted_content": "{\"source\":\"selected_discovery_candidate\"}",
+        "fingerprint": "2eaeb5041e040b9a7f2987c148894928ec104490082db0d00b203c33716c29ef",
+        "selected_option": null
+      },
+      {
+        "milestone_id": "whole_story_structure",
+        "revision": {
+          "artifact_id": "beginner:workspace-m1-same-project:whole_story_structure",
+          "revision": 1
+        },
+        "accepted_content": "{\"structure.clue-distribution\":\"Even clue distribution\",\"structure.final-revelation\":\"Solution is one of several reasonable readings\",\"structure.investigation-disruption\":\"Steady rhythm of discovery\"}",
+        "fingerprint": "6fe1307e7c6aff427377801383509c6c591bbd5411a1c647622847cb1920823c",
+        "selected_option": null
+      }
+    ]
+  },
+  "planning_outline": {
+    "scope": "chapter",
+    "chapter_index": 1,
+    "chapter_summary": "Turn the premise into an active problem: Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told.",
+    "scenes": [
+      {
+        "scene_id": "scene-01-01",
+        "pov_character": "protagonist",
+        "location": "",
+        "summary": "Turn the premise into an active problem: Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told.",
+        "key_events": [
+          "Turn the premise into an active problem: Before the river gates open at dawn, apprentice watchmaker Iri finds that the harbor clock stopped one minute early. The maintenance book bears her signature, though she remembers setting it correctly. As the town prepares to evacuate from a flood crest that may already have passed, she wants to learn whether she made a mistake or someone used her name. I want the mystery to turn on a public record and a choice between keeping the town moving and correcting what everyone has been told."
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": null,
+        "emotional_tone": "The protagonist leaves the scene with a changed immediate situation.",
+        "entry_state": "The protagonist is still operating under the prior story assumption.",
+        "immediate_goal": "Respond to the chapter's immediate pressure.",
+        "conflict": "The protagonist must respond to the first meaningful disruption.",
+        "continuity_constraints": [
+          "Preserve accepted StoryIdentity and Structure commitments.",
+          "Clue distribution: Even clue distribution",
+          "Final revelation: Solution is one of several reasonable readings",
+          "Investigation disruption: Steady rhythm of discovery"
+        ]
+      }
+    ],
+    "arc_pushes": [],
+    "contract_compliance": [],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": null,
+    "thematic_reinforcement": "The story's central pressure is now active.",
+    "conflict_report": null
+  },
+  "draft_version": 1,
+  "candidate_sha256": "0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+  "response_sha256": "75c724069238e539ea5f2a3e133111174e02485e9c160bb74a21258a91fe947f",
+  "response_file": "m1-installed-story-chapter-1-v2.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

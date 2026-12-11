@@ -1,0 +1,110 @@
+id: scene_01_03
+chapter_id: chapter_01
+status: ready
+narrative_position: 3
+story_time: day_1_late_morning
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_02
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Help Nessa write an explanation that makes the two counts legible without
+    asking residents to account for themselves.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: A short public note might imply a people-count, assign blame, or create
+    a new sign-up duty.
+  rationale: null
+turn:
+  type: discovery
+  event: Nessa posts wording that names the machine-program and resident-wash units.
+  impact: The immediate explanation becomes visible while individual use stays private.
+decision:
+  actor_id: Inez Vale
+  choice: Keep the note bounded to the two units and omit requests for names or extra
+    tracking.
+  rationale: null
+outcome:
+  result: success
+  knowledge_added:
+  - The posted note distinguishes machine programs, including tub-clean, from resident
+    wash entries.
+  - The machine display and sign-up do not establish whether every resident wash is
+    represented on the sign-up sheet.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: care expressed through precise wording
+  consequences:
+  - Readers can understand what each record counts without being asked to identify
+    a resident.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine manual says maintenance cycles advance the completed-program
+      counter.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: A dated service label records a completed Tub Clean program inside the counter
+      interval, accounting for one additional machine program.
+    how_known: learned
+    degree: certain
+    source: document
+  emotional:
+    attention:
+      state: relieved but still careful
+      intensity: moderate
+      rationale: The scheduled cycle explains the extra program, but not the completeness
+        of resident sign-ups.
+exit_state:
+  knowledge:
+  - what: The washer display shows 38 completed machine programs while the sign-up
+      contains 37 recorded resident washes.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine manual says maintenance cycles advance the completed-program
+      counter.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: A dated service label records a completed Tub Clean program inside the counter
+      interval, accounting for one additional machine program.
+    how_known: learned
+    degree: certain
+    source: document
+  - what: The posted note distinguishes machine programs, including tub-clean, from
+      resident wash entries.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The machine display and sign-up do not establish whether every resident
+      wash is represented on the sign-up sheet.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    attention:
+      state: grounded and considerate
+      intensity: moderate
+      rationale: The note distinguishes units and preserves the unresolved limit about
+        all resident washes.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Nessa posts one note; it creates no continuing coordinator role.
+tags:
+- notice
+- privacy
+- scope

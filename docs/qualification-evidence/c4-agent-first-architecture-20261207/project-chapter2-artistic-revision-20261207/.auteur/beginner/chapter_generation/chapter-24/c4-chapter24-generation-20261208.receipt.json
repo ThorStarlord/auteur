@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "c4-chapter24-generation-20261208",
+  "chapter_index": 24,
+  "candidate_id": "chapter-24-c4-chapter24-generation-20261208",
+  "source_fingerprint": "878bdf53c2230aca745c4eb724e480024d2d2a434ab198a592f770a22a399590",
+  "request_id": "chapter-24-c4-chapter24-generation-20261208:59c4912d5027e660",
+  "request_sha256": "59c4912d5027e660a323aa9c33e18ca8026f524fdac9cc91556ea31579a1b1e1"
+}

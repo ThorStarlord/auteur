@@ -1,0 +1,39 @@
+candidate_id: follow-the-local-turn:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: follow-the-local-turn
+  revision: 1
+  content_hash: sha256:1d728fd79e60fe57fe22c9ef66ab98a52be07fb25a77a8d9eebf99cd68636fb0
+  path: chapters\07\scenes\follow-the-local-turn.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:623419f089fb71735ce2a6ed433928df2ebabc9121d8466a37cb79908d4fd2f8
+generated_at: '2026-12-10T06:35:57.154908+00:00'
+accepted_at: '2026-12-10T06:36:34.280438+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

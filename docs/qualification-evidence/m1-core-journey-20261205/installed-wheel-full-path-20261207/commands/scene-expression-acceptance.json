@@ -1,0 +1,30 @@
+{
+  "result": "accepted",
+  "authority": "installed Auteur ExpressionStore",
+  "expressions": [
+    {
+      "scene_id": "scene_01_01",
+      "accepted_expression_id": "scene_01_01:prose_v002",
+      "content_sha256": "sha256:a542892c855bc1de62739976457f496e21b9d9c48f6f954987a2c12a0dca800b",
+      "revision": 2,
+      "findings": 0,
+      "executor_kind": "human-authored"
+    },
+    {
+      "scene_id": "scene_01_02",
+      "accepted_expression_id": "scene_01_02:prose_v001",
+      "content_sha256": "sha256:b9f127d024515af0de43a9e18305496cfdba9c1db3cc72913ec18554cca14536",
+      "revision": 1,
+      "findings": 0,
+      "executor_kind": "human-authored"
+    },
+    {
+      "scene_id": "scene_01_03",
+      "accepted_expression_id": "scene_01_03:prose_v001",
+      "content_sha256": "sha256:feb8956d7a27bcb7104c22fc83f5b05fc2a79ad345042c8c51263d163fbe2515",
+      "revision": 1,
+      "findings": 0,
+      "executor_kind": "human-authored"
+    }
+  ]
+}

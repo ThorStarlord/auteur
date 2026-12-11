@@ -1,0 +1,118 @@
+scope: chapter
+chapter_index: 16
+chapter_summary: >-
+  At a neighborhood meeting, residents propose placing the neighboring group's
+  new paired reading beside Mara and Davin's one-tide note and reducing both to
+  a reassuring shared summary. Mara wants the separate evidence to help people
+  understand one another, while Davin points out that the gates, references, and
+  intervals are not interchangeable. With each group's consent, they place the
+  two scoped records side by side without merging the findings, naming Mara and
+  Davin as reviewers, or establishing a shared watch.
+scenes:
+  - scene_id: two-notes-one-board
+    pov_character: Mara
+    location: Neighborhood meeting table beside the public notice board
+    summary: >-
+      A resident brings the other gate group's paired-reading note and asks
+      whether it can be displayed with the local gate's one-tide result. The
+      neighboring group's member agrees to share its own record as written. Mara
+      sees a chance for the two groups' careful work to be visible beyond their
+      separate tables.
+    key_events:
+      - A resident proposes displaying the neighboring group's paired reading beside the local one-tide note.
+      - The neighboring group's member agrees to share its own bounded record, not a joint interpretation.
+      - Mara wants the two records to help residents understand the work across gates.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: satisfied that the other group had a useful question of its own
+        after: hopeful that making both records visible may reduce suspicion between neighbors
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares bounded reassurance without promising a future outcome.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: cautiously hopeful
+  - scene_id: separate-measurements
+    pov_character: Davin
+    location: Neighborhood meeting table, reviewing the proposed heading
+    summary: >-
+      The resident suggests one heading saying that both gates held. Davin notices
+      the wording would collapse different equipment, references, and observation
+      intervals into a single claim. Mara wants a clear answer to travel farther;
+      Davin asks them to preserve the distinction between shared visibility and
+      shared evidence.
+    key_events:
+      - The proposed heading describes both gates as having held.
+      - Davin points out that the local public-path tide observation and the other group's paired ebb readings are not comparable tests.
+      - Mara resists promising safety merely to make the board easier to read.
+      - The neighboring group's member confirms that their note should remain attributed to their own observation.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: wary that an adjacent display will become a cross-gate conclusion
+        after: willing to display separate records when each keeps its own source and limits
+      - character: Mara
+        field: emotional
+        before: hopeful that one shared heading would reassure residents
+        after: ready to make the difference between the records visible, even if the answer remains incomplete
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Keeps equipment evidence separate from personal identity and availability.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Keeps one gate's observation from becoming a cross-gate guarantee.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concerned and precise
+  - scene_id: display-without-merging
+    pov_character: Mara
+    location: Public notice board, after the meeting's wording is settled
+    summary: >-
+      The residents pin the records side by side under separate gate headings,
+      each with its own reference, interval, and known limit. No shared conclusion,
+      reviewer list, or watch schedule is added. Mara leaves the question of what
+      either gate will do next with the people and authorities who own each record.
+    key_events:
+      - Each group keeps authority over the note it contributed.
+      - The board shows the local one-tide observation and the paired ebb readings as distinct evidence.
+      - Mara and Davin are not listed as reviewers or future contacts.
+      - The cause and future performance at each gate remain open.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: ready to make the difference between the records visible
+        after: relieved that shared access to the notes did not require a shared promise
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Offers a bounded inquiry without transferring a local conclusion.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Leaves the record's limits explicit and future attendance undecided.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: thoughtful and provisional
+arc_pushes:
+  - The two gate groups allow separate bounded records to be seen in one public place.
+  - Mara and Davin resist turning distinct readings into a shared safety claim.
+  - The community gains shared visibility without a shared procedure or personal watch commitment.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The board records observations and limits without assigning intent or cause.
+  - rule: No villain reveal.
+    how_honored: The records are shared as equipment evidence without inventing a culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The display carries no reviewer list, future contact role, or watch schedule.
+  - rule: No Series-ending resolution.
+    how_honored: The causes, future performance, and any later cross-gate practice remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  People can share what they know while keeping different evidence, uncertainty,
+  and responsibility visible.
+conflict_report: null

@@ -1,0 +1,21 @@
+id: take-the-public-position
+chapter_id: chapter_10
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor public path, outside the gate access
+goal: Observe the next high tide without reentering the closed maintenance area.
+opposition: The repair authorization is closed, and the public vantage point cannot reproduce the controlled measurement.
+turn: The water begins rising toward the shared ground-floor stores.
+decision: Mara and Davin remain on the public path and record only what they can see from there.
+outcome: The observation begins within public access and does not operate or handle equipment.
+knowledge:
+- The one-visit collar adjustment authorization has ended.
+- The fixed datum and collar are visible from the public path.
+- Observation from this position cannot repeat the controlled measurement or inspect the equipment directly.
+emotional_changes:
+- 'Mara: anxious to verify the repair by returning to the gate -> willing to observe within public access and record the limit'
+arc_realizations:
+- Mara preserves the repair authorization boundary while waiting for the natural tide consequence.
+- Davin records the visible reference and observation interval.

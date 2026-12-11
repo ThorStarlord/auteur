@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 from auteur.beginner.promotion import identity_semantic_projection
-from auteur.identity import StoryIdentity
+from auteur.blueprint import LengthClass
+from auteur.beginner.contracts import DimensionCategory
+from auteur.identity import StoryIdentity, compile_to_blueprint
 from tests.fixtures.beginner_hybrid_mystery import (
     HYBRID_SELECTED_IDENTITY,
     app_after_direction_acceptance,
@@ -36,6 +38,78 @@ def test_accepting_identity_is_first_canonical_identity_write(tmp_path) -> None:
         canonical.central_engine.conflict
         == before.mapping_preview.candidate_identity.central_engine.conflict
     )
+
+
+def test_author_selected_book_length_is_accepted_by_identity_owner_and_seeds_blueprint(tmp_path) -> None:
+    app = app_after_direction_acceptance(tmp_path)
+    before = app.projection()
+    assert before.mapping_preview is not None
+    assert before.mapping_preview.candidate_identity.story_type.length_class is None
+
+    app.add_author_dimension(
+        category=DimensionCategory.BOOK_LENGTH,
+        label="novella",
+        rationale="The author selected a finite novella-sized Book.",
+        expected_session_version=before.session_version,
+    )
+    review = app.projection()
+    assert review.mapping_preview is not None
+    assert review.mapping_preview.candidate_identity.story_type.length_class is LengthClass.NOVELLA
+    assert not (tmp_path / "story_identity.yaml").exists()
+
+    accepted = app.accept_story_identity(
+        command_id="accept-novella-identity",
+        expected_session_version=review.session_version,
+    )
+
+    assert accepted.accepted is True
+    canonical = StoryIdentity.from_yaml(tmp_path / "story_identity.yaml")
+    assert canonical.story_type.length_class is LengthClass.NOVELLA
+    blueprint = compile_to_blueprint(canonical)
+    assert blueprint.identity.length_class is LengthClass.NOVELLA
+    assert blueprint.structure.estimated_chapters == 8
+
+
+def test_book_length_can_be_accepted_in_a_revision_of_composed_identity(tmp_path) -> None:
+    app = app_after_direction_acceptance(tmp_path)
+    initial = app.projection()
+    app.accept_story_identity(
+        command_id="accept-initial-identity",
+        expected_session_version=initial.session_version,
+    )
+    opened = app.projection()
+    app.open_milestone_review(
+        stage="story_identity",
+        command_id="open-identity-review",
+        expected_session_version=opened.session_version,
+    )
+    opened = app.projection()
+    revision_id = "book-length-revision"
+    app.open_revision(
+        revision_id=revision_id,
+        stage="story_identity",
+        command_id="open-book-length-revision",
+        expected_session_version=opened.session_version,
+    )
+    revision = app.projection()
+    app.add_author_dimension(
+        category=DimensionCategory.BOOK_LENGTH,
+        label="novella",
+        rationale="The author selected a finite novella-sized Book.",
+        expected_session_version=revision.session_version,
+    )
+    ready = app.projection()
+
+    accepted = app.accept_revised_story_identity(
+        revision_id=revision_id,
+        command_id="accept-revised-identity",
+        expected_session_version=ready.session_version,
+    )
+
+    assert accepted.accepted is True
+    canonical = StoryIdentity.from_yaml(tmp_path / "story_identity.yaml")
+    assert canonical.story_type.length_class is LengthClass.NOVELLA
+    assert accepted.revision == 2
 
 
 def test_identity_semantic_projection_excludes_advisory_metadata() -> None:

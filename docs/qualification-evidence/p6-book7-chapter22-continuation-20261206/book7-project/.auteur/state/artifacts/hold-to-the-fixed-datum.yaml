@@ -1,0 +1,43 @@
+artifact_id: hold-to-the-fixed-datum
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:acfe24a61487bbfcec4952e4eb8e52c137ca2395399a917071bec29dc4bba42a
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_22
+  projected_hash: sha256:0666a407fd17677706ccae91ce20c0a1fbcc299e40f8cf52540c526df3ba77f0
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_22
+  revision: null
+- artifact_id: chapter_22
+  artifact_type: chapter_outline
+  path: chapters\22\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:14442dc2f85da8ae5489a9338b1cbde4fe84d9b09fde04b09b7caa2058160c8b
+  full_content_hash: sha256:14442dc2f85da8ae5489a9338b1cbde4fe84d9b09fde04b09b7caa2058160c8b
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

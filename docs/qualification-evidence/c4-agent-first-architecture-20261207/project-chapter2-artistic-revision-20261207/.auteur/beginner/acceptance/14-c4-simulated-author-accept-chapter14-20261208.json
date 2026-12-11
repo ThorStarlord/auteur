@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 14,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "At the final departure window, an independent inner-post reading fits the opposite border under the key's present setting, but it was made at a different time and cannot resolve the chart's historical meaning or route safety. Lysa reports the distinction; the master chooses to depart under his own authority, and Lysa boards to witness and record what happens without claiming the chart is safe.",
+      "tension": 8
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "1a68d2e7eae7ccbe7a36400136520058189c2a25e4d51d156594649dbfdd36ba",
+  "chapter_index": 14,
+  "command_id": "c4-simulated-author-accept-chapter14-20261208",
+  "status": "complete"
+}

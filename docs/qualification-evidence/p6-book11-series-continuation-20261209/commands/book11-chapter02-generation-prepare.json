@@ -1,0 +1,13 @@
+﻿{
+  "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "accepted_outline_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\02\\outline.yaml",
+  "accepted_outline_revision": 2,
+  "accepted_outline_content_hash": "b3fb31b7a8a6989c6bc78d6c0d9f24d7e7e9c88aacd42d882f33926b2ebf75c0",
+  "request_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\.auteur\\beginner\\chapter_generation\\chapter-02\\book11-chapter02-agent.request.json",
+  "request_id": "chapter-02-book11-chapter02-agent:d0141a719fe62388",
+  "request_sha256": "d0141a719fe623883c86f758ee0bfb0a90ab2b5d1b5b760d018274998c90b51e",
+  "source_fingerprint": "d0521c60890771b75bb9266db69661c2cdfad1ade48ae7dfb3a852be83afc91f",
+  "accepted_prior_refs": [],
+  "request_role": "chapter_generation",
+  "request_user_chars": 27323
+}

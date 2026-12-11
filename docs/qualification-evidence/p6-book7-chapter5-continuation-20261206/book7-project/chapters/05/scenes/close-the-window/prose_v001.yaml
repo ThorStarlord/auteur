@@ -1,0 +1,40 @@
+candidate_id: close-the-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: close-the-window
+  revision: 1
+  content_hash: sha256:2ac11e9e58f94cbcd9887721038db59c62bbbf9090b48c903a3c24a343163448
+  path: chapters\05\scenes\close-the-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:e3cebe7a4c701de6a9ff2867dd6bd404f3cc9a86a93a223cf0120a5e725f398d
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Close the one-time access window and preserve the observation limits
+    in the shared record.
+  content_boundaries: []
+content_hash: sha256:88d83a0ad0350b13e2a194a97f96b8478eb26bf65e5d02de5d96fee11d44dee9
+generated_at: '2026-12-06T17:39:50.763754+00:00'
+accepted_at: '2026-12-06T17:40:59.679198+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

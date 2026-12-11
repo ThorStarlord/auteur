@@ -22,10 +22,14 @@ tmp/shattered_crown/
 ## 2. Inspect The Plan Prompt
 
 ```powershell
-auteur plan .\examples\sample_blueprint.yaml 1
+auteur plan render .\tmp\shattered_crown\blueprint.yaml 4 --project .\tmp\shattered_crown
 ```
 
-This renders the Cartographer prompt and exits. It does not call an LLM and does not create project artifacts.
+This renders the Cartographer prompt and exits. It does not call an LLM or create project artifacts. When a project is supplied, the prompt also carries forward the preceding Chapters whose outlines and Chapter Expressions are both accepted, fresh, and valid. It includes their accepted chapter summaries, recorded arc advancements, and accepted tension estimates (clearly labeled as estimates) so the next proposal can continue the story without repeating established beats. Draft or stale Chapters are omitted. Blueprint tension-waveform values are identified as planned target scores rather than realized scores.
+
+When a structured advancement in an accepted outline exactly matches the Blueprint's listed next milestone, the prompt marks it as touched in prior accepted outline history and asks Cartographer to continue from its consequences. The Blueprint percentage remains author-authored and unchanged.
+
+The continuity block is read-only evidence. It does not revise the Blueprint or infer new canonical facts. The `auteur draft` path uses the same project-bound continuation context when it plans a new Chapter.
 
 ## 3. Draft A Chapter
 
@@ -70,6 +74,13 @@ auteur accept .\tmp\shattered_crown 1
 This promotes the latest `draft_v*.md` to `final.md`, then records a manual accept event in `bible.json`. If `outline.yaml` contains an integer `estimated_chapter_tension`, that tension is also recorded.
 
 Use this when a human edits a rejected draft and wants to accept it.
+
+## Book Proposal Status
+
+`auteur status --project <project>` reports the latest proposed Book Expression
+and its current freshness separately from accepted Book content. Its manuscript
+is identified as a candidate. A proposal remains unaccepted and does not mark
+Book assembly complete until the Book owner accepts it.
 
 ## Retry Flow
 

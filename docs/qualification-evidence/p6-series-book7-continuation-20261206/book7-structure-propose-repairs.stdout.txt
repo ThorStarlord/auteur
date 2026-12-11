@@ -1,0 +1,16 @@
+{
+  "diagnostic_count": 9,
+  "proposal_count": 9,
+  "report_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\diagnostics\\structure_report.json",
+  "proposal_paths": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_1_identity_propagation_role_rule_ambiguous_subject.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_2_identity_propagation_role_rule_ambiguous_subject.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_3_character_identity_missing.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_4_character_identity_missing.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_5_genre_setup_contract_insufficient_runway.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_6_theme_motifs_unrepresented.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_7_theme_central_question_disconnected.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_8_theme_target_experience_disconnected.yaml",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\structure\\proposals\\repair_9_theme_thesis_looks_auto_generated.yaml"
+  ]
+}

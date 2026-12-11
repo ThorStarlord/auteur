@@ -1,0 +1,14 @@
+{
+  "chapter_index": 4,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+  "generation_request_id": "chapter-04-p7-chapter-4-scene-rebind:ef4a81d9cc299884",
+  "generation_request_sha256": "ef4a81d9cc2998847d6c129038982b60b978ec8ccb612928e41ec666f45ebf9d",
+  "generation_response_sha256": "0d643a251a10f3dfe198856d4aa27498cc768e1086206a2c63373c4ea0a1f505",
+  "generation_source_fingerprint": "ca7904d3368f0ab192d427bba48c1a3ba40ee3007a6cb0a25dfe233236c8619c",
+  "upstream_fingerprint": "b7121440ed74178ba8bacf3c8c8913cbfce593573aed638b3731b94333a961d5",
+  "generation_backend": "host-agent",
+  "generation_runtime": "codex",
+  "generation_model": "gpt-6.2"
+}

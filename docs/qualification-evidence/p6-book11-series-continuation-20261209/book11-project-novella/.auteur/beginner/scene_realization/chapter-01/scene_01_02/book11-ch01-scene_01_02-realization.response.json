@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "scene_01_02-book11-ch01-scene_01_02-realization:2036b3442b7756bb",
+  "candidate_id": "scene_01_02-book11-ch01-scene_01_02-realization",
+  "request_sha256": "2036b3442b7756bb14f70e2044cc4e76817733cb5ba82b1effb85ba4620707b5",
+  "text": "{\"id\": \"scene_01_02\", \"chapter_id\": \"chapter_01\", \"status\": \"ready\", \"narrative_position\": 2, \"story_time\": \"a quiet morning in the courtyard and adjoining public walkway\", \"pov_character_id\": \"inez_vale\", \"participants\": [\"inez_vale\"], \"goal\": {\"actor_id\": \"inez_vale\", \"objective\": \"choose a comparison that can distinguish location effects without implicating a resident\"}, \"opposition\": {\"source_id\": \"external\", \"pressure\": \"checking the ribbon fastening cannot explain what the two locations report\"}, \"turn\": {\"type\": \"discovery\", \"event\": \"a second gust repeats the disagreement while the cause remains unknown\", \"impact\": \"Inez has a more precise question, but no settled explanation.\"}, \"decision\": {\"actor_id\": \"inez_vale\", \"choice\": \"Inez plans a same-time comparison from the public walkway with a hand-held ribbon\"}, \"outcome\": {\"result\": \"partial\", \"knowledge_added\": [], \"knowledge_questioned\": [], \"emotional_shifts\": {}, \"consequences\": [\"the next step is a bounded test from public ground, with the cause unresolved\"]}, \"entry_state\": {\"knowledge\": [], \"emotional\": {}}, \"exit_state\": {\"knowledge\": [], \"emotional\": {}}, \"notes\": \"The accepted prose records observations and a proposed comparison; it does not establish why the readings differ or implicate a resident.\"}",
+  "backend": "host-agent",
+  "runtime": "codex-worktree",
+  "model": "gpt-6.2-astra",
+  "completed_at": "2026-12-10T08:52:23.474729+00:00",
+  "elapsed_seconds": null
+}

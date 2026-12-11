@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 4,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Nessa repeats the fixture check with the unnamed maintenance worker and Inez. The first angle adjustment still misses the fixed point; the stair beam visibly cuts across the sensor lens there, so Nessa requests one small correction and keeps the final result open for a single retest.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "0a631586866a7fd99cadb20ee9d5ff1cabe192e16cc3c6c0265db7e94af0c776",
+  "chapter_index": 4,
+  "command_id": "book10-ch4-acceptance-v1-20261209",
+  "status": "complete"
+}

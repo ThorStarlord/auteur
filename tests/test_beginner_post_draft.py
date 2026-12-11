@@ -4,13 +4,17 @@ from pathlib import Path
 
 import pytest
 
+from auteur.blueprint import StoryBlueprint
 from auteur.beginner.post_draft import (
     ChapterProductionStatus,
     accept_latest_chapter,
+    chapter_review_upstream_fingerprint,
     prepare_creative_divergence_resolution,
     prepare_revision_handoff,
     project_draft_review,
 )
+from auteur.project import Project
+from auteur.provenance import ArtifactStore
 
 
 def _chapter(root: Path, index: int = 1) -> Path:
@@ -36,6 +40,64 @@ def test_review_selects_latest_matching_evidence_and_preserves_candidate_authori
     assert review.review_artifact == "validation_v2.json"
     assert review.warnings == ["check continuity"]
     assert not (chapter / "final.md").exists()
+
+
+def test_plan_alignment_does_not_infer_scene_count_from_unheaded_prose(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n  - scene_id: scene_02_02\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "Mara checked the copied mark against the fixed datum.\n",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert review.plan_alignment == {
+        "status": "unobservable",
+        "planned_scene_count": 2,
+        "reason": "The prose has no explicit Scene headings or recognized scene breaks, so its scene count cannot be inferred.",
+    }
+
+
+def test_plan_alignment_counts_explicit_scene_headings(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n  - scene_id: scene_02_02\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "## Scene 1\nMara checked the copied mark.\n\n## Scene 2\nShe recorded the uncertainty.\n",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert review.plan_alignment["status"] == "observed"
+    assert review.plan_alignment["planned_scene_count"] == 2
+    assert review.plan_alignment["observed_scene_count"] == 2
+    assert review.plan_alignment["scene_count_matches"] is True
+
+
+def test_plan_alignment_counts_markdown_scene_breaks(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n  - scene_id: scene_02_02\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "Mara checked the copied mark.\n\n* * *\n\nShe recorded the uncertainty.\n",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert review.plan_alignment["status"] == "observed"
+    assert review.plan_alignment["planned_scene_count"] == 2
+    assert review.plan_alignment["observed_scene_count"] == 2
+    assert review.plan_alignment["scene_count_matches"] is True
 
 
 def test_review_marks_blocking_findings_as_revision_required(tmp_path: Path) -> None:
@@ -68,6 +130,88 @@ def test_acceptance_delegates_once_and_reconciles_replay(tmp_path: Path) -> None
     assert first.reconciled is False
     assert replay.reconciled is True
     assert calls == [1]
+
+
+def test_first_acceptance_keeps_accepted_draft_fresh_after_bible_event(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    prose = "The watchkeeper records what the chart proves and what remains open."
+    draft = project.write_draft(1, 1, prose)
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 1,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 1),
+        }),
+        encoding="utf-8",
+    )
+
+    accept_latest_chapter(root, 1, command_id="keep-first-draft")
+
+    review = project_draft_review(root, 1)
+    metadata = json.loads(draft.with_suffix(".meta.json").read_text(encoding="utf-8"))
+    assert review.accepted is True
+    assert review.stale is False
+    assert metadata["upstream_fingerprint"] == chapter_review_upstream_fingerprint(root, 1)
+
+
+def test_current_chapter_scene_realization_does_not_stale_accepted_prose(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    draft = project.write_draft(1, 1, "The watchkeeper records the unresolved crossing window.")
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 1,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 1),
+        }),
+        encoding="utf-8",
+    )
+
+    accept_latest_chapter(root, 1, command_id="keep-before-scenes")
+    scene = root / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    scene.parent.mkdir(parents=True, exist_ok=True)
+    scene.write_text(
+        """
+id: scene_01_01
+chapter_id: chapter_01
+participants: [watchkeeper]
+pov_character_id: watchkeeper
+outcome: The watchkeeper preserves the unresolved crossing window.
+""".strip(),
+        encoding="utf-8",
+    )
+    ArtifactStore(root).accept(scene, "scene_realization", accepted_by="simulated-author")
+
+    review = project_draft_review(root, 1)
+
+    assert review.accepted is True
+    assert review.stale is False
+
+
+def test_prior_chapter_bible_event_stales_current_draft(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root, StoryBlueprint.from_yaml(blueprint_path))
+    draft = project.write_draft(2, 1, "The record remains unresolved.")
+    draft.with_suffix(".meta.json").write_text(
+        json.dumps({
+            "chapter_index": 2,
+            "draft_version": 1,
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, 2),
+        }),
+        encoding="utf-8",
+    )
+
+    project.bible.record_event(1, "The earlier chapter adds accepted story context.")
+    project.bible.save()
+
+    assert project_draft_review(root, 2).stale is True
 
 
 def test_acceptance_reconciles_owner_crash_without_replaying_authority(tmp_path: Path) -> None:
@@ -183,6 +327,30 @@ At the abandoned seaside convent, Sister Beatrice unlocked a salt-stained chapel
         "accept_deliberate_divergence",
         "revise",
     ]
+
+
+def test_review_does_not_call_a_prior_accepted_place_new(tmp_path: Path) -> None:
+    prior_chapter = _chapter(tmp_path, 1)
+    (prior_chapter / "final.md").write_text(
+        "Mara returned to the records room to compare the ledger.",
+        encoding="utf-8",
+    )
+    chapter = _chapter(tmp_path, 2)
+    (chapter / "outline.yaml").write_text(
+        "scope: chapter\nscenes:\n  - scene_id: scene_02_01\n",
+        encoding="utf-8",
+    )
+    (chapter / "draft_v1.md").write_text(
+        "Mara went back to the records room and checked the ledger.",
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 2)
+
+    assert not any(
+        item["kind"] == "place" and item["value"] == "records room"
+        for item in review.creative_discoveries
+    )
 
 
 def test_keep_and_reconcile_accepts_prose_but_only_proposes_upstream_changes(tmp_path: Path) -> None:

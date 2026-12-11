@@ -1,0 +1,39 @@
+candidate_id: station-log-entry:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: station-log-entry
+  revision: 1
+  content_hash: sha256:e47a14b3c9aa561f33c8dd760be7aaceb594420178a88514fe8fec318a446f77
+  path: chapters\08\scenes\station-log-entry.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6.2
+  configuration_hash: sha256:cc063fe37e549415627cd9271e8db0de464c7c05677ef01d3bec6e090875a92f
+expression_constraints:
+  pov: third_person_limited_single
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: rising suspense
+  content_boundaries: []
+content_hash: sha256:927f18b4ff0e360de4044e27d40249c1031076834793b5f41f64e56b9eed2164
+generated_at: '2026-12-09T01:05:03.186062+00:00'
+accepted_at: '2026-12-09T01:05:04.213918+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

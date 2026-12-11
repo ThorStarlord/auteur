@@ -1,0 +1,15 @@
+{
+  "request": {
+    "expected_session_version": 20,
+    "command_id": "installed-discovery-chapter-01"
+  },
+  "status": 202,
+  "response": {
+    "chapter_index": 1,
+    "command_id": "installed-discovery-chapter-01",
+    "request_id": "chapter-01-installed-discovery-chapter-01:a4dc2f88a773b711",
+    "request_sha256": "a4dc2f88a773b711ac47e42c5e2aef179a470cff3597905039ad5faccd51e4bb",
+    "request_path": ".auteur/beginner/chapter_generation/chapter-01/installed-discovery-chapter-01.request.json",
+    "response_path": ".auteur/beginner/chapter_generation/chapter-01/installed-discovery-chapter-01.response.json"
+  }
+}

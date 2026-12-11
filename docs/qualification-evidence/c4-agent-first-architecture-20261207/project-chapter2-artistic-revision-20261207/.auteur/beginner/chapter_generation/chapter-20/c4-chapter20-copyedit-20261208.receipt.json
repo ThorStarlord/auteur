@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter20-copyedit-20261208",
+  "chapter_index": 20,
+  "candidate_id": "chapter-20-c4-chapter20-copyedit-20261208",
+  "source_fingerprint": "f3c2d0a4ce2aff3d8c847d72fbb9a511044a027396d4ed581f25dfa21b9492b0",
+  "request_id": "chapter-20-c4-chapter20-copyedit-20261208:c72d6f33aac0fef5",
+  "request_sha256": "c72d6f33aac0fef5ca9cabcfb12e4aaf21b432388c6d015addf4142b41d567d7",
+  "artistic_goal": "Copyedit Chapter 20 v2: repair the two unclosed dialogue quotations and remove the repeated correction sentence. Preserve the accepted plan, all evidence boundaries, narrative events, and a chapter length of at least 2,880 words.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "cad1089d276467d86eb5415f6a2ab2b482a3d95b06ce65fb8448e05ded011e7f",
+  "response_sha256": "09e174d8f54a4d298fcd7ef9009d3746aecef4bbc03848b5b44a549997460064",
+  "response_file": "c4-chapter20-copyedit-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

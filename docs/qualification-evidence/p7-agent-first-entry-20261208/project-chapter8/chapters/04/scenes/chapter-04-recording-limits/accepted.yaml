@@ -1,0 +1,39 @@
+candidate_id: chapter-04-recording-limits:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-04-recording-limits
+  revision: 1
+  content_hash: sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab
+  path: chapters\04\scenes\chapter-04-recording-limits.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: codex
+  model: gpt-6.2
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d
+generated_at: '2026-12-08T22:45:12.927175+00:00'
+accepted_at: '2026-12-08T22:45:13.430939+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

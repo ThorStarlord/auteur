@@ -1,0 +1,69 @@
+Accepted facts through Book 7
+Book Expression source declared for Series Book 3: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_548b67285bb15121c7d2e42ee805ce8f
+  Content hash: sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667
+  Currentness: current
+[B3-01~B9763E] resident volunteer offer.repair_interval is confirmed open.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-offer-remains
+[B3-02~5E18D5] Ren witness role.scope is record checks when asked.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-witness-bounded
+[B3-03~75BF6E] shared-building rota.post_repair_renewal is unresolved.
+  Accepted in Book 3
+  Accepted source: artifact realization-bundle-rooms-in-common-book-3-open-shift, revision 1, fact book3-post-repair-renewal-open
+Book Expression source declared for Series Book 4: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_60300253085cc9312da2d3ceb171a8aa
+  Content hash: sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441
+  Currentness: current
+[B4-01~CD9CEC] post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-rota-copy-source
+[B4-02~B705A3] public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-resident-controlled-grid
+[B4-03~0F3E35] shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Accepted in Book 4
+  Accepted source: artifact realization-bundle-rooms-in-common-book-4-open-square-v2, revision 1, fact book4-renewal-by-asking
+Book Expression source declared for Series Book 5: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_6e6bc0c68704c178205a694db879224b
+  Content hash: sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a
+  Currentness: current
+[B5-01~E5F363] public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-window-labeled-count
+[B5-02~59E923] anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-anonymous-offer-window
+[B5-03~F99928] Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Accepted in Book 5
+  Accepted source: artifact realization-bundle-rooms-in-common-book-5-count-for-this-week, revision 1, fact book5-ren-date-check-boundary
+Book Expression source declared for Series Book 6: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_8dd9571d251fa02f8280435d93ee6234
+  Content hash: sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e
+  Currentness: current
+[B6-01~D65A2B] public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-uncovered-interval-is-not-an-offer
+[B6-02~B90D66] Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-ren-check-is-not-standing
+[B6-03~D31096] public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Accepted in Book 6
+  Accepted source: artifact realization-bundle-rooms-in-common-book-6-open-interval-v3, revision 1, fact book6-dates-suffice-without-a-name
+Book Expression source declared for Series Book 7: book_01:accepted_v002 (project Book ID book_01, revision 2)
+  Acceptance: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+  Content hash: sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da
+  Currentness: current
+[B7-01~CAE834] courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-rain-garden-seep-identified
+[B7-02~648ABE] anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-fresh-inspection-permission-ends
+[B7-03~F7A9AC] Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-ren-date-check-is-sufficient
+[B7-04~2E20BB] public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..
+  Accepted in Book 7
+  Accepted source: artifact realization-bundle-rooms-in-common-book-7-quiet-basin-v1, revision 1, fact book7-physical-record-needs-no-resident-name

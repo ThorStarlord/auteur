@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:63003/studio.html?canvas=canvas-mxhdivld-1",
+  "http_status": 200,
+  "browser": "Playwright Chromium",
+  "viewport": {
+    "width": 1500,
+    "height": 1100
+  },
+  "page_errors": [],
+  "inspector_records": [
+    {
+      "node_id": "chart_evidence_thread",
+      "detail_text": "Story details\nWhat the charts can establish\n\nthread · AGENT CANDIDATE / NOT ACCEPTED\n\nAcross comparisons, the reader and mapmaker can distinguish what is recorded, what is provisional, and what remains blank. The cause of the gaps stays unassigned until the material supports it.\n\nWorking scope: whole_story · Agent response a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f\n\nGenre contributions · agent-proposed / not accepted\nadapt · Competing accounts\n\nSource mechanism: Evidence has more than one credible account; further observations discriminate or qualify the accounts.\n\nProposed application: Keep natural route change and deliberate alteration as competing accounts. Distinct recorded, provisional and blank marks may qualify either account without making concealment the answer.\n\nArtistic tradeoff: Fair comparison supports reader hypothesis revision but can slow the next-tide sharing choice with more chart interpretation.\n\nCaptured source: mystery@0.2.0 / narrative_engines/competing_accounts · SHA-256 2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc\n\nOutgoing to Mystery: separates supported readings from guesses\nIncoming from Negative space on tide charts: labels evidence state without assigning cause\nFocus on connected ideas Copy as editable working idea\n\nContinue by developing concrete working proposals from this component. Opening Story Realization will not run the agent or accept story content.\n\nDevelop this in Story Realization\n\nDerived evidence is read-only. Use the existing story workspace to change accepted meaning.\n\nWorking canvas saves on this computer. Use the current Auteur workspace for accepted story decisions.",
+      "source_hash_visible": true
+    },
+    {
+      "node_id": "charts_wonder",
+      "detail_text": "Story details\nWonder in the charts\n\nreader_experience · AGENT CANDIDATE / NOT ACCEPTED\n\nThe author asks for wonder in the charts. Pattern, tide and visible absence invite attention while their meaning remains open.\n\nWorking scope: whole_story · Agent response a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f\n\nGenre contributions · agent-proposed / not accepted\ncontrast · Compose with mystery\n\nSource mechanism: A mystery can deepen wonder when uncertainty invites encounter; explanation may narrow wonder if every encounter becomes evidence.\n\nProposed application: Let tide rhythms, negative space and route marks remain worth noticing even when they do not advance the Mystery; the lens supports wonder without asserting magic or changing the open cause.\n\nArtistic tradeoff: Keeping wonder distinct from clue utility protects the requested quiet texture but means some chart moments offer aesthetic value without narrowing an account.\n\nCaptured source: fantasy@0.2.0 / revision_strategies/wonder_mystery · SHA-256 f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14\n\nIncoming from Chart comparison engine: rewards attentive comparison\nFocus on connected ideas Copy as editable working idea\n\nContinue by developing concrete working proposals from this component. Opening Story Realization will not run the agent or accept story content.\n\nDevelop this in Story Realization\n\nDerived evidence is read-only. Use the existing story workspace to change accepted meaning.\n\nWorking canvas saves on this computer. Use the current Auteur workspace for accepted story decisions.",
+      "source_hash_visible": true
+    }
+  ],
+  "observation_basis": {
+    "pack_selection": "genre-pack-studio-projection.json",
+    "working_not_accepted_status": "fresh-reopen-after-c3.json and the source-backed inspector text in this file",
+    "screenshots": [
+      "genre-pack-studio-current.png",
+      "genre-pack-fresh-after-reopen.png"
+    ],
+    "note": "Removed incomplete string-search booleans; do not interpret their former false values as observed UI absence."
+  }
+}

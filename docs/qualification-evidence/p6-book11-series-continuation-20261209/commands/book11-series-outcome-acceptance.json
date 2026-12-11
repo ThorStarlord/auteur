@@ -1,0 +1,120 @@
+{
+  "operation": "Studio author explicitly accepted Book 11 outcome through the Series owner",
+  "accepted": {
+    "artifact_id": "realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2",
+    "bundle_id": "realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2",
+    "candidate_id": "studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2",
+    "book_number": 11,
+    "transitions": [
+      {
+        "transition_id": "book11-courtyard-eddy-established",
+        "subject": "courtyard airflow discrepancy",
+        "attribute": "bounded physical explanation",
+        "before": null,
+        "after": "The neighboring parapet redirects the breeze into a local eddy, explaining the differing observations from the public walkway and sheltered courtyard.",
+        "explanation": "Inez compares airflow at the public walkway and courtyard, uses the visible vane as a reference without entering the roof, and ends with an explanation limited to the observed places."
+      },
+      {
+        "transition_id": "book11-inez-nessa-one-tea-conversation",
+        "subject": "Inez Vale and Nessa",
+        "attribute": "shared plan",
+        "before": "The Book 9 dinner remains a single choice, and in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview. Nessa chooses what to share; no standing arrangement or obligation follows.",
+        "after": "The Book 9 dinner and Book 10 interview conversation remain bounded history. Inez invites Nessa once to compare weather maps over tea; Nessa accepts; no future meeting, career disclosure, or ongoing arrangement is created.",
+        "explanation": "The accepted Book depicts one invitation, Nessa's acceptance, and a completed tea; its ending makes no future meeting or career disclosure a condition."
+      }
+    ],
+    "resolved_commitment_ids": [],
+    "source_book_expression": {
+      "book_number": 11,
+      "book_id": "book_01",
+      "revision": 2,
+      "expression_id": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+      "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+      "source_receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d"
+    }
+  },
+  "acceptance_metadata": {
+    "artifact_id": "realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2",
+    "artifact_type": "accepted_realization_bundle",
+    "schema_version": 1,
+    "revision": 1,
+    "authority": "canonical",
+    "lifecycle": "accepted",
+    "review_state": "none",
+    "content_hash": "sha256:8ed01ab56dfc5ed19d6ba4f1383358ef86634b45677311e780e1e0b098af1172",
+    "dependencies": [
+      {
+        "artifact_id": "book-11-direction",
+        "artifact_type": "book_direction",
+        "path": ".auteur\\series\\vertical-slice\\accepted\\book-11-direction.yaml",
+        "kind": "semantic",
+        "source": "declared",
+        "projection": {
+          "id": "full",
+          "version": 1,
+          "fields": []
+        },
+        "projected_hash": "sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878",
+        "full_content_hash": "sha256:debe30fb380d7ec2168dd85f88f4bc0aeb8c9b5e8c3c3e4d562d2abb581c2878",
+        "fields": [],
+        "revision": 4
+      },
+      {
+        "artifact_id": "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+        "artifact_type": "accepted_realization_bundle",
+        "path": ".auteur\\series\\vertical-slice\\accepted\\realization\\realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9.yaml",
+        "kind": "state_order",
+        "source": "declared",
+        "projection": {
+          "id": "full",
+          "version": 1,
+          "fields": []
+        },
+        "projected_hash": "sha256:8b9d037b2c53f9cbd4b43941c262cbe27ce0c0c5f17cc3e336e5ea324114dd1e",
+        "full_content_hash": "sha256:8b9d037b2c53f9cbd4b43941c262cbe27ce0c0c5f17cc3e336e5ea324114dd1e",
+        "fields": [],
+        "revision": 1
+      }
+    ],
+    "stale_reasons": [],
+    "invalid_reasons": [],
+    "provenance_state": "tracked",
+    "accepted_at": "2026-12-10T09:12:24.790482+00:00",
+    "accepted_by": "Studio author",
+    "rationale": null,
+    "health": "valid",
+    "freshness": "fresh",
+    "summary": "",
+    "recommended_action": ""
+  },
+  "current_book_expression": {
+    "book_number": 11,
+    "book_id": "book_01",
+    "revision": 2,
+    "expression_id": "book_01:accepted_v002",
+    "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+    "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+    "source_receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d"
+  },
+  "canonical_state": {
+    "state_version": 9,
+    "conflicts": [],
+    "applied_bundle_ids": [
+      "realization-bundle-rooms-in-common-book-3-open-shift",
+      "realization-bundle-rooms-in-common-book-4-open-square-v2",
+      "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+      "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+      "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+      "realization-bundle-rooms-in-common-book-8-extra-turn-v3",
+      "realization-bundle-rooms-in-common-book-9-missing-cue-v2",
+      "realization-bundle-studio-book-10-outcome-f3eb951479da41079f7b36ca642641b9",
+      "realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2"
+    ],
+    "book11_values": {
+      "courtyard airflow discrepancy.bounded physical explanation": "The neighboring parapet redirects the breeze into a local eddy, explaining the differing observations from the public walkway and sheltered courtyard.",
+      "Inez Vale and Nessa.shared plan": "The Book 9 dinner and Book 10 interview conversation remain bounded history. Inez invites Nessa once to compare weather maps over tea; Nessa accepts; no future meeting, career disclosure, or ongoing arrangement is created."
+    }
+  },
+  "series_commitments_resolved": []
+}

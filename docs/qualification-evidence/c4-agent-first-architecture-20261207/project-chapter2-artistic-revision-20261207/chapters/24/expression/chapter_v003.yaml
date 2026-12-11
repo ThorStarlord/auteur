@@ -1,0 +1,59 @@
+artifact_id: chapter_24:expression_v003
+artifact_type: expression_chapter
+revision: 3
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_24
+  revision: 2
+  content_hash: sha256:d6f9355a86a22b81327e6e92c57a1b89ac5b76897c8edcd2f42d6eba4f0c7d5e
+source_scenes:
+- scene_id: blamed-in-the-office
+  expression_candidate_id: blamed-in-the-office:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:2d98159481f7160445f1e946c23e8ddf6af2547698d8983e7d81ae3242336747
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:7557f96b4c7bf0d5ba08eac294ff3d94e495ec3a1333600a0742c29ab7cd493f
+  freshness: fresh
+  review_state: none
+- scene_id: two-records
+  expression_candidate_id: two-records:prose_v003
+  expression_revision: 3
+  expression_content_hash: sha256:5133710d74d7180a1ed5fd57c0afdb43aa880dbc8179102a1039d13c5854e9c4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:fd414127ba72d4efc2e12f01bf77ae0133b79359c6e4d409c94416d16b357865
+  freshness: fresh
+  review_state: none
+- scene_id: note-that-stays
+  expression_candidate_id: note-that-stays:prose_v003
+  expression_revision: 3
+  expression_content_hash: sha256:e92fed0f9e13d0606bc02fda602fc3a9e69bfb60cfd337fd21c63697c96bf320
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:587deb91187df42600c9eeeb32a211987c9f981e03472c6eeee1df72f9418a10
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- blamed-in-the-office
+- two-records
+- note-that-stays
+section_map:
+- section_id: blamed-in-the-office
+  kind: scene
+  expression_revision: 2
+- section_id: two-records
+  kind: scene
+  expression_revision: 3
+- section_id: note-that-stays
+  kind: scene
+  expression_revision: 3
+content_hash: sha256:0cd14492e533ded63421685ebed103eb5926a4cf66862258f429848023f54a8e
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T11:37:11.894572+00:00'
+accepted_by: simulated-author

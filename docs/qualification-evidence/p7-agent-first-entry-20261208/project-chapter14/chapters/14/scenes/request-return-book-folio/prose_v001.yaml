@@ -1,0 +1,44 @@
+candidate_id: request-return-book-folio:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: request-return-book-folio
+  revision: 1
+  content_hash: sha256:e13d2333d05a1ffb815cb2b9cf5f2c95fcb3e11f14bd31fe3fd98c8293a4cd53
+  path: chapters\14\scenes\request-return-book-folio.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:c0a33ccb99950c2c1abe74678d67a69388b2c8729b99649e2d4812e5eedd9850
+expression_constraints:
+  pov: Iri
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:1b1ff3eb7ffe61469b66b6b4c3dc81385f2ad22f6f5ba6474efaf62ed79713d2
+generated_at: '2026-12-09T05:34:40.356384+00:00'
+accepted_at: '2026-12-09T05:34:46.671793+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: revalidated
+  by: simulated-author
+  at: '2026-12-09T05:37:12.009313+00:00'
+  source_revision: 1
+  source_hash: sha256:e13d2333d05a1ffb815cb2b9cf5f2c95fcb3e11f14bd31fe3fd98c8293a4cd53
+realization_evidence: {}
+rejection: null
+reviewed_source: null

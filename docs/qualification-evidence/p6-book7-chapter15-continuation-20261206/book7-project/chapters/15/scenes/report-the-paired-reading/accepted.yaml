@@ -1,0 +1,39 @@
+candidate_id: report-the-paired-reading:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: report-the-paired-reading
+  revision: 1
+  content_hash: sha256:1c16008b3b2ced60b88186e314a5b4b26f36b7a7cebc437a40c758ce44533cb6
+  path: chapters\15\scenes\report-the-paired-reading.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:0089314214031c7748ee91344d892597740213c12e93d88879080b433bb9973b
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The paired result contributes one interval without a historical baseline.
+  content_boundaries: []
+content_hash: sha256:b995498e37e37f5a1d504c2b051d7e3e908945068ed606e8e8cd590e8d2a810b
+generated_at: '2026-12-06T20:12:40.631402+00:00'
+accepted_at: '2026-12-06T20:12:55.840116+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

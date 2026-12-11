@@ -1,0 +1,41 @@
+artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+artifact_type: accepted_realization_bundle
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:8e9118c57271e910b90d475afdde607169788a23352498d369dc62109e4a16a0
+dependencies:
+- artifact_id: book-6-direction
+  artifact_type: book_direction
+  path: .auteur\series\vertical-slice\accepted\book-6-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8
+  full_content_hash: sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8
+  fields: []
+  revision: 1
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  artifact_type: accepted_realization_bundle
+  path: .auteur\series\vertical-slice\accepted\realization\realization-bundle-rooms-in-common-book-5-count-for-this-week.yaml
+  kind: state_order
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3
+  full_content_hash: sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-06T11:14:23.993075+00:00'
+accepted_by: author
+rationale: null

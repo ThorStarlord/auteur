@@ -1,0 +1,151 @@
+{
+  "plan_id": "plan_2e7c5c13147b5d9448ea4afe",
+  "plan_state": "draft",
+  "authority_status": "DERIVED PREVIEW / NOT APPLIED",
+  "mutates_story": false,
+  "currentness": "current",
+  "preconditions": [
+    {
+      "target_id": "blueprint",
+      "expected_hash": "sha256:23344f9086cae6c1a28601d20127fbd6f2ac244a0d84e6c4cd1ac8e48fb72bd1",
+      "actual_hash": "sha256:23344f9086cae6c1a28601d20127fbd6f2ac244a0d84e6c4cd1ac8e48fb72bd1",
+      "met": true
+    }
+  ],
+  "direct_targets": [
+    "blueprint"
+  ],
+  "changed_fields": [
+    "theme"
+  ],
+  "definite_downstream_impacts": [
+    {
+      "artifact_id": "chapter_outline",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "scene_realization",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "scene_expression",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "chapter_expression",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "book_expression",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "book_expression"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "reasoning_review",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "reasoning_review"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "reconciliation_result",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "reconciliation_result"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "accepted_chapter",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "reconciliation_result",
+        "accepted_chapter"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "published_output",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "book_expression",
+        "published_output"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    },
+    {
+      "artifact_id": "book_assembly",
+      "impact_kind": "definite",
+      "dependency_path": [
+        "blueprint",
+        "chapter_outline",
+        "scene_realization",
+        "scene_expression",
+        "chapter_expression",
+        "reconciliation_result",
+        "accepted_chapter",
+        "book_assembly"
+      ],
+      "impact_reason": "Built-in structural dependency downstream of blueprint."
+    }
+  ],
+  "inferred_downstream_impacts": [],
+  "impact_basis": "existing built-in structural dependency graph",
+  "ready_for_authority_action": false,
+  "next_command": "auteur structure revision validate plan_2e7c5c13147b5d9448ea4afe --project ."
+}

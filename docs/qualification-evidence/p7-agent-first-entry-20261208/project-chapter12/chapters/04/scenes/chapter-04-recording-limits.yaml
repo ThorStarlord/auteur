@@ -1,0 +1,96 @@
+id: scene_04_02
+chapter_id: chapter_04
+status: ready
+narrative_position: 2
+story_time: after the station observation, in the harbor workroom
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: preserve a truthful comparison and continue seeking the chart update
+    note
+  rationale: null
+opposition:
+  source_id: decision_pressure
+  pressure: the families want an answer and the harbor master must decide what to
+    do with the skiff while the evidence remains incomplete
+  rationale: null
+turn:
+  type: revelation
+  event: the older record, current chart, and present observation answer different
+    questions and none explains the crossing window
+  impact: Iri can state the limits and request the note without taking the harbor
+    master?s decision authority
+decision:
+  actor_id: iri
+  choice: record that the station observation does not establish the chart basis or
+    safe crossing window, then ask the keeper for the update note
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added:
+  - The chart update note remains unlocated.
+  knowledge_questioned:
+  - What explains the duplicated chart windows?
+  - Will the update note clarify the revision?
+  emotional_shifts: {}
+  consequences:
+  - Iri asks the keeper for the update note.
+  - The harbor master retains the route decision and asks for another observation
+    if it can be made safely.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The older tide record is dated before the chart revision and lists separate
+      windows.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current chart shows matching windows for both inlets.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current conditions observed at the two inlets differ.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The station observation does not explain the chart revision or establish
+      a safe crossing window.
+    how_known: inferred
+    degree: certain
+    source: chapter_position
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The older tide record is dated before the chart revision and lists separate
+      windows.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current chart shows matching windows for both inlets.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current conditions observed at the two inlets differ.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The station observation does not explain the chart revision or establish
+      a safe crossing window.
+    how_known: inferred
+    degree: certain
+    source: chapter_position
+  - what: The chart update note remains unlocated.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The sources are not treated as contradictory because their bases and conditions
+  are not known to be equivalent. Iri does not decide whether the skiff sails.
+tags: []

@@ -1,0 +1,47 @@
+artifact_id: chapter_02:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_02
+  revision: 2
+  content_hash: sha256:9efa9214e1597bcfc9fb0a7201fe95d4a99365b300dabe4a04425eeba6a015e3
+source_scenes:
+- scene_id: chapter-02-town-account
+  expression_candidate_id: chapter-02-town-account:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:1be35da50255e8cdc6c026149f34c4683bca59fea5c68a87093d8fd8e7daeac4
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-02-investigation-commitment
+  expression_candidate_id: chapter-02-investigation-commitment:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- chapter-02-town-account
+- chapter-02-investigation-commitment
+section_map:
+- section_id: chapter-02-town-account
+  kind: scene
+  expression_revision: 1
+- section_id: chapter-02-investigation-commitment
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T21:37:57.381450+00:00'
+accepted_by: simulated_author

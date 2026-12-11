@@ -1,0 +1,32 @@
+[
+  {
+    "scene_id": "scene_07_01",
+    "chapter_index": 7,
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:5d151a7fa0c35bc2dc181cd37661d4123c303a5d4a5f2302d06a808124a20854",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  {
+    "scene_id": "scene_07_02",
+    "chapter_index": 7,
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:1d728fd79e60fe57fe22c9ef66ab98a52be07fb25a77a8d9eebf99cd68636fb0",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  {
+    "scene_id": "scene_07_03",
+    "chapter_index": 7,
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:d0480f2a79338f50d20e40ef7f6a663436df511a690cca85c6a9bcd45d53eb8a",
+    "health": "valid",
+    "freshness": "fresh"
+  }
+]

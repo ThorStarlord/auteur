@@ -1,0 +1,117 @@
+scope: chapter
+chapter_index: 19
+chapter_summary: >-
+  The three gate groups review what the public board now shows. When residents
+  ask for one shared safe-or-unsafe status, Mara and Davin help the groups see
+  that their notes have different sources, intervals, and gaps. The groups
+  choose a common display frame for this meeting, fill their own cards, and
+  authorize them separately without merging findings or promising future
+  review.
+scenes:
+  - scene_id: ask-for-one-status
+    pov_character: Mara
+    location: Community meeting beside the public notice board
+    summary: >-
+      Residents looking at the three records ask for a shared status that can
+      guide the neighborhood. One person proposes a simple safe-or-unsafe mark.
+      Mara sees why the request feels urgent but asks what any of the three notes
+      can support about the other gates.
+    key_events:
+      - Residents read the three separately attributed gate records together.
+      - A resident proposes adding one safe-or-unsafe status for the board.
+      - The neighboring group's member says its paired readings cover only one short interval and have no earlier baseline.
+      - The third group's steward says its historical note has no retained reference or interval and makes no current finding.
+      - Mara asks whether any one record authorizes a status for the other two gates.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: willing to help clarify a record without deciding what other groups should adopt
+        after: aware that residents need orientation but wary that a shared status would hide the records' differences
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps public orientation from turning one gate's evidence into a cross-gate guarantee.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: urgent but careful
+  - scene_id: build-a-frame-without-a-finding
+    pov_character: Davin
+    location: Community table, with the three groups' note owners
+    summary: >-
+      Davin helps the groups try a shared display frame. A proposed comparison
+      field seems to imply that every group has a baseline, so the third gate's
+      steward asks for wording that distinguishes an absent reading from one
+      the archive never kept. The groups agree on common prompts for provenance
+      and limits but leave any status or evaluation out.
+    key_events:
+      - Davin drafts prompts for group ownership, source, reference, interval, comparison, and what the record does not establish.
+      - The third gate steward distinguishes a measurement not retained from a measurement never made.
+      - The neighboring group clarifies that its paired reading has no earlier baseline.
+      - The local card describes one public-path tide and not long-term performance.
+      - The groups agree that empty or missing fields should describe each record's limits, not imply a common status.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: alert to how one label could become a safety verdict
+        after: satisfied that shared prompts can expose differences if each group supplies and owns its own entry
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Separates the shape of a public record from the evidence and authority inside it.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Makes a useful shared display possible without making it a shared maintenance procedure.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: engaged and precise
+  - scene_id: three-cards-one-display
+    pov_character: Mara
+    location: Public notice board, at the end of the meeting
+    summary: >-
+      Each group fills and approves its own card for the current display. The
+      shared frame includes no safe-or-unsafe field, shared signature, or
+      reviewer assignment. Residents can compare what each note contains while
+      each cause, current condition, and future review remains with its own
+      group.
+    key_events:
+      - Each group separately authorizes its own card under the shared display frame.
+      - The third group's card states that its retained historical note lacks the measurement details and says nothing about present condition.
+      - The shared display contains no combined safety status or cross-gate conclusion.
+      - No one assigns Mara and Davin to review or maintain future cards.
+      - The meeting ends without deciding whether other groups will use the frame later.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: wary that a shared status would hide the records' differences
+        after: relieved that a shared frame can make limits visible while leaving each group's finding separate
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Supports a common view of separate records without assigning a common conclusion or future duty.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps equipment evidence separate from personal identity and availability.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: provisional and clear
+arc_pushes:
+  - The groups turn the public board into a shared view of separately owned notes.
+  - Common display prompts reveal rather than conceal differences in source, interval, and comparison.
+  - The groups choose the present display without establishing a permanent form, status, or review role.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: Differences and missing fields are described without assigning cause or intent.
+  - rule: No villain reveal.
+    how_honored: The conflict concerns how to read distinct notes, not a hidden culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No one assigns Mara or Davin a future review or maintenance role.
+  - rule: No Series-ending resolution.
+    how_honored: Current gate conditions, causes, future reviews, and use of the display frame remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 5
+thematic_reinforcement: >-
+  Shared visibility can help a community act without asking separate records to
+  make the same claim.
+conflict_report: null

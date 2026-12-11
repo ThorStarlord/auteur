@@ -1,0 +1,30 @@
+{
+  "proposal_id": "repair_1_identity_propagation_role_rule_ambiguous_subject",
+  "proposal_path": "structure/proposals/repair_1_identity_propagation_role_rule_ambiguous_subject.yaml",
+  "summary": "warning diagnostic identity.propagation.role_rule.ambiguous_subject in report context structural_forces: Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation). Evidence: source: characters[1].undergoes_central_change; value: Ren Ito",
+  "source_rule": "identity.propagation.role_rule.ambiguous_subject",
+  "source_domain": "structure",
+  "options": [
+    {
+      "id": "preserve_intent_1",
+      "summary": "Resolve the contradiction in the StoryIdentity (author-decision required).",
+      "tradeoffs": "Preserve-intent repair. Keeps the declared target experience and constraints unless the author edits the proposal data.",
+      "data": {}
+    },
+    {
+      "id": "challenge_intent_1",
+      "summary": "Declare the missing structured commitment so propagation can proceed deterministically.",
+      "tradeoffs": "Challenge-intent repair. Reconsiders a higher-level intent or constraint before the author edits the proposal data.",
+      "data": {}
+    }
+  ],
+  "selected_option_id": null,
+  "custom_data": {},
+  "decision": null,
+  "source_current": null,
+  "authority_status": "NONCANONICAL PROPOSAL / NOT APPLIED",
+  "mutates_story": false,
+  "ready_for_revision_plan": false,
+  "select_command": "auteur structure proposal select structure/proposals/repair_1_identity_propagation_role_rule_ambiguous_subject.yaml --option <OPTION_ID> --project .",
+  "next_command": null
+}

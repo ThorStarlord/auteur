@@ -1,0 +1,45 @@
+{
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "acceptance": {
+    "name": "chapter8-outline-accept",
+    "argv": [
+      "state",
+      "accept",
+      "chapters/08/outline.yaml",
+      "--type",
+      "chapter_outline"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "chapter8-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  },
+  "postacceptance_state_check": {
+    "name": "chapter8-postaccept-state-check",
+    "argv": [
+      "state",
+      "check",
+      ".",
+      "--outline",
+      "chapters/08/outline.yaml"
+    ],
+    "returncode": 0,
+    "stdout": {
+      "path": "chapter8-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    "stderr": {
+      "path": "chapter8-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  }
+}

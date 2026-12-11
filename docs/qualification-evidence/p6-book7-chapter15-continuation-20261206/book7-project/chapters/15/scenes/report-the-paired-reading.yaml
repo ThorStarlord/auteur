@@ -1,0 +1,21 @@
+id: report-the-paired-reading
+chapter_id: chapter_15
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Neighborhood meeting table, at the other gate group's report
+goal: Understand what the neighboring group's newly authorized paired observation adds.
+opposition: The result covers one short interval and has no earlier baseline.
+turn: The group reports that the collar sat two millimeters below the witness line at both readings against its fixed housing edge.
+decision: Davin recognizes the added comparison while keeping the interval and absent baseline explicit.
+outcome: The group has evidence of no measured difference during the short observation, not historical cause or longer-term safety.
+knowledge:
+- The neighboring group's equipment steward authorized this paired observation.
+- The same fixed housing edge and witness line were used at the beginning and end of the interval.
+- The measured collar position was two millimeters below the witness line at both readings.
+- No earlier baseline exists for comparing the new interval with the old note.
+emotional_changes:
+- Davin: attentive to the missing comparison in the group's first note -> encouraged by a paired reading while keeping its short interval in view
+arc_realizations:
+- Davin recognizes the useful comparison without diagnosing another gate.

@@ -1,0 +1,34 @@
+{
+  "acceptance": {
+    "chapter_index": 7,
+    "command_id": "book11-chapter07-accept-20261210",
+    "reconciled": false,
+    "authority_result": "HandlerResult(exit_code=0, data=AcceptResultData(chapter_index=7, latest_draft_name='draft_v1.md', summary=\"Inez uses one bounded comparison from shared public ground to distinguish the open breeze from air curling along the neighboring parapet. The same local turn accounts for the courtyard ribbon's contrary reading while the visible vane remains aligned with the broader breeze; she records a physical explanation without labeling the vane faulty or assigning responsibility to a resident.\", tension=9), error=None, suggestion=None)"
+  },
+  "post_acceptance_review_projection": {
+    "chapter_index": 7,
+    "source_draft": "draft_v1.md",
+    "draft_version": 1,
+    "draft_sha256": "5a96ba503e27b2f41788b7fa19a64b9909090f0054ec7e8439a6e4ca72644624",
+    "production_status": "accepted",
+    "accepted": true,
+    "review_artifact": null,
+    "review_available": false,
+    "review_error": "review artifact missing for draft_v1",
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 3,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    },
+    "accepted_input_refs": [],
+    "revision_options": [],
+    "recommended_next_action": "Re-orient the story and plan Chapter 8.",
+    "stale": false,
+    "review_stale": false,
+    "review_action_ready": false,
+    "creative_discoveries": [],
+    "reconciliation_available": false
+  }
+}

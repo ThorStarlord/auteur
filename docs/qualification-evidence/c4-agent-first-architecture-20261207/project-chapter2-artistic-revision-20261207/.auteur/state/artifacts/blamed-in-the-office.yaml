@@ -1,0 +1,44 @@
+artifact_id: blamed-in-the-office
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7557f96b4c7bf0d5ba08eac294ff3d94e495ec3a1333600a0742c29ab7cd493f
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_24
+  projected_hash: sha256:8e1a239ae4e8c43c2bd21b1e744c1ccf08a349d0bf208b12d994b35eb31435d3
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_24
+  revision: null
+- artifact_id: chapter_24
+  artifact_type: chapter_outline
+  path: chapters\24\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d6f9355a86a22b81327e6e92c57a1b89ac5b76897c8edcd2f42d6eba4f0c7d5e
+  full_content_hash: sha256:d6f9355a86a22b81327e6e92c57a1b89ac5b76897c8edcd2f42d6eba4f0c7d5e
+  fields: []
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accepted through the existing Scene Realization owner for the disposable
+  product-use project.

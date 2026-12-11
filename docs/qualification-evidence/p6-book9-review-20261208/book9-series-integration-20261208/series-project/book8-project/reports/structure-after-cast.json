@@ -1,0 +1,400 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "identity.propagation.role_rule.ambiguous_subject",
+      "message": "Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).",
+      "evidence": [
+        "source: characters[1].undergoes_central_change",
+        "value: Ren Ito"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Resolve the contradiction in the StoryIdentity (author-decision required)."
+        ],
+        "challenge_intent": [
+          "Declare the missing structured commitment so propagation can proceed deterministically."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "identity.propagation.role_rule.ambiguous_subject",
+      "message": "Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).",
+      "evidence": [
+        "source: characters[2].undergoes_central_change",
+        "value: Nessa Flores"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Resolve the contradiction in the StoryIdentity (author-decision required)."
+        ],
+        "challenge_intent": [
+          "Declare the missing structured commitment so propagation can proceed deterministically."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.archetype.core_missing",
+      "message": "Character 'Inez Vale' has a primary role (protagonist) but no core archetype.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.role = protagonist"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a core archetype to 'Inez Vale'."
+        ],
+        "challenge_intent": [
+          "Keep unset if the character defies easy classification."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.motifs.missing",
+      "message": "Character 'Inez Vale' (protagonist) has no motif profile. Motifs anchor character behavior in reader memory.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.motifs is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add at least 2-3 recurring motifs for 'Inez Vale'."
+        ],
+        "challenge_intent": [
+          "Omit if the character's behavior is intentionally transparent."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.texture.shallow",
+      "message": "Character 'Inez Vale' has a texture layer but no behavioral depth fields (gestures, rituals, social_habits, behavioral_tells).",
+      "evidence": [
+        "character.name = Inez Vale",
+        "All behavioral texture fields are empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add at least one of gestures, rituals, social_habits, or behavioral_tells for 'Inez Vale'."
+        ],
+        "challenge_intent": [
+          "Keep shallow if voice and aesthetic are sufficient."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.vulnerability_missing",
+      "message": "Character 'Inez Vale' (protagonist) has no vulnerability family defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "psychology.vulnerability_family is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Assign a VulnerabilityFamily to 'Inez Vale' (e.g. 'status_control', 'abandonment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional drivers are intentionally ambiguous."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.defense_missing",
+      "message": "Character 'Inez Vale' has a psychology layer but no defense mechanisms defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "psychology.defense_mechanisms is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add defense mechanisms for 'Inez Vale' (e.g. 'compartmentalization', 'transactional_containment')."
+        ],
+        "challenge_intent": [
+          "Omit if the character does not employ patterned stress responses."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.texture.social_aura_missing",
+      "message": "Character 'Inez Vale' has a texture layer but no social aura defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "texture.social_aura is empty"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add social aura entries for 'Inez Vale' (e.g. 'executive_pressure', 'warm_authority')."
+        ],
+        "challenge_intent": [
+          "Omit if the character's social atmosphere is not yet specified."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.psychology.intimacy_missing",
+      "message": "Character 'Inez Vale' (protagonist) has no intimacy requirements defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "psychology.intimacy is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add intimacy requirements for 'Inez Vale' with access pattern, safety prerequisites, and trust triggers/blocks."
+        ],
+        "challenge_intent": [
+          "Omit if the character's emotional access patterns are not central to the story."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "structural_forces",
+      "rule": "character.psychology.contradictions_few",
+      "message": "Character 'Inez Vale' has only 1 contradiction(s). Primary characters benefit from 2-3 to feel layered.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "psychology.contradictions = ['Precise comparison can tempt her to treat two records as comparable even when they count different things.']"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add additional contradictions for 'Inez Vale' that create richer internal tension."
+        ],
+        "challenge_intent": [
+          "Keep minimal if the character's simplicity is intentional."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Inez Vale' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Ren Ito' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Ren Ito",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.too_steep",
+      "message": "Character 'Nessa Flores' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "arc_start_percentage = 0",
+        "arc_end_percentage = 100",
+        "estimated_chapters = 1"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase chapter count or adjust arc percentages for more gradual progression.",
+          "Add intermediate milestones to ensure the arc does not skip stages."
+        ],
+        "challenge_intent": [
+          "Keep steep arc if the transformation is meant to be abrupt or crisis-driven."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "structural_forces",
+      "rule": "character.psychology.scene_energy_inferrable",
+      "message": "Character 'Inez Vale' (protagonist) has texture and psychology data from which a SceneEnergySignature could be inferred. Run 'auteur character categorize' to generate atmospheric profile (pressure style, spatial behavior, silence quality).",
+      "evidence": [
+        "character.name = Inez Vale",
+        "has_texture = cadence='precise and curious' vocabulary=None",
+        "has_psychology = True"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Run 'auteur character categorize' to infer a SceneEnergySignature for 'Inez Vale'."
+        ],
+        "challenge_intent": [
+          "Skip if the character's atmospheric impact is not needed for downstream scene generation."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "genre.setup_contract.insufficient_runway",
+      "message": "The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.",
+      "evidence": [
+        "genre = Mystery",
+        "emotional_runway = medium",
+        "length_class = short_story"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Increase story container length to a longer format (e.g., novel or novella) to give the emotional runway sufficient scene budget.",
+          "Use compressed setup strategies to deliver the required emotional foundation in fewer scenes."
+        ],
+        "challenge_intent": [
+          "Proceed with the short container but ensure maximum efficiency in establishing relationship/world baselines."
+        ]
+      },
+      "genre_recommendation_flow": {
+        "selected_genre": "mystery",
+        "load_bearing_expectation": "emotional_runway_before_betrayal",
+        "user_override": "remove_long_build_up",
+        "auteur_diagnosis": "genre_contract_risk",
+        "consequence": "Audience may not emotionally invest in the bond, weakening betrayal impact.",
+        "options": {
+          "preserve_genre": {
+            "recommendation": "Use compressed emotional runway instead of deleting setup."
+          },
+          "subvert_genre": {
+            "recommendation": "Make the suddenness itself the product: shock, destabilization, brutality."
+          },
+          "reclassify": {
+            "recommendation": "Treat this as betrayal vignette / dark transgression rather than full netorare."
+          },
+          "override_anyway": {
+            "recommendation": "Proceed, but mark genre confidence lower."
+          }
+        }
+      }
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.motifs_unrepresented",
+      "message": "None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.",
+      "evidence": [
+        "theme.motifs = ['clues', 'secrets', 'shadows']",
+        "No motif terms found in story engine author_text, thematic functions, or character data."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate one or more motifs into thread thematic_functions or character milestones.",
+          "Revise the motif list to match the actual thematic levers of the story."
+        ],
+        "challenge_intent": [
+          "Keep motifs abstract if they function as author-guiding themes rather than explicit narrative signals."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.target_experience_disconnected",
+      "message": "The primary target experience ('curiosity') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.",
+      "evidence": [
+        "target_experience.primary = curiosity",
+        "theme.thesis = The pursuit of Inez wants to explain why the\u2026 leads to Inez tests the visible clean-\u2026, resulting in Inez learns to ask what a\u2026.",
+        "main_thread.conflict = Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Reference the target experience emotion in the theme thesis or main conflict.",
+          "Align the central question to interrogate the promised experience."
+        ],
+        "challenge_intent": [
+          "Keep disconnected if the thesis operates as a philosophical counterpoint to the emotional promise."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.thesis_looks_auto_generated",
+      "message": "The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.",
+      "evidence": [
+        "theme.thesis = The pursuit of Inez wants to explain why the\u2026 leads to Inez tests the visible clean-\u2026, resulting in Inez learns to ask what a\u2026.",
+        "thesis matches the auto-compile template pattern"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Rewrite the thesis as a direct, opinionated statement of the story's argument.",
+          "Use the central question and motifs as raw material for the thesis."
+        ],
+        "challenge_intent": [
+          "Keep the generated thesis if it genuinely captures the intended argument."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}

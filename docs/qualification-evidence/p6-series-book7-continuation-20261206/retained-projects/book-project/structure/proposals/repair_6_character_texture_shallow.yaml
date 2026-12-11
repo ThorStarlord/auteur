@@ -1,0 +1,24 @@
+proposal_id: repair_6_character_texture_shallow
+type: repair
+source_rule: character.texture.shallow
+source_domain: structure
+summary: 'warning diagnostic character.texture.shallow in report context structural_forces:
+  Character ''Inez Vale'' has a texture layer but no behavioral depth fields (gestures,
+  rituals, social_habits, behavioral_tells). Evidence: character.name = Inez Vale;
+  All behavioral texture fields are empty'
+options:
+- id: preserve_intent_1
+  summary: Add at least one of gestures, rituals, social_habits, or behavioral_tells
+    for 'Inez Vale'.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep shallow if voice and aesthetic are sufficient.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

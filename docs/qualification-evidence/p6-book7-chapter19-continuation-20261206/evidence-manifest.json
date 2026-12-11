@@ -1,0 +1,582 @@
+{
+  "artifact_id": "p6-book7-chapter19-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "a68997c144e3ac7df635e7d4a9f8519939af8bf6",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/ask-for-one-status.yaml",
+      "bytes": 1253,
+      "sha256": "ebb09017f661f5b72dee0fc5f77620f65380c64f09703d75e2fe2d51dbb52876"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/build-a-frame-without-a-finding.yaml",
+      "bytes": 1266,
+      "sha256": "d52d64403ba4f9fceb26d5d1ce1fb9367c562f6148cf4cf7c32a77547a31b8c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_19.yaml",
+      "bytes": 1879,
+      "sha256": "8da2b73a21a4018f629b703cb05f640adbf2d5fc631f14efb31aad36433edadf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/ask-for-one-status/000001.yaml",
+      "bytes": 1253,
+      "sha256": "ebb09017f661f5b72dee0fc5f77620f65380c64f09703d75e2fe2d51dbb52876"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/build-a-frame-without-a-finding/000001.yaml",
+      "bytes": 1266,
+      "sha256": "d52d64403ba4f9fceb26d5d1ce1fb9367c562f6148cf4cf7c32a77547a31b8c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_19/000001.yaml",
+      "bytes": 1879,
+      "sha256": "8da2b73a21a4018f629b703cb05f640adbf2d5fc631f14efb31aad36433edadf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/three-cards-one-display/000001.yaml",
+      "bytes": 1258,
+      "sha256": "afe3d976e7a187c0922000899aa689da96a6a08a77ca8cac4f58ca4bfc76ff87"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/.auteur/state/artifacts/three-cards-one-display.yaml",
+      "bytes": 1258,
+      "sha256": "afe3d976e7a187c0922000899aa689da96a6a08a77ca8cac4f58ca4bfc76ff87"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/book/expression/book_v019.md",
+      "bytes": 97703,
+      "sha256": "2edf83c1e7397cc79589133b52237e3263ec570f3fd9a563a6dcb53ced252b69"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/book/expression/book_v019.yaml",
+      "bytes": 4283,
+      "sha256": "15374c470cba0097e791cac0896e4d861738ccf3bb903599dca87127b4af073a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 295,
+      "sha256": "9ecf376275492c123ee25763834e840e1e131f8aaac928f02e5da0f44c2692ce"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/expression/accepted.yaml",
+      "bytes": 2211,
+      "sha256": "3f07af49d5ad97d400e0bef5843e4ba92c3b0280152ac8654a7e0c8883c4b4d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/expression/chapter_v001.md",
+      "bytes": 4889,
+      "sha256": "e2e60c3b91888732b3eff6a23e8264e4eb38e8e183bcd6568406e968a546a37c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/expression/chapter_v001.yaml",
+      "bytes": 2211,
+      "sha256": "3f07af49d5ad97d400e0bef5843e4ba92c3b0280152ac8654a7e0c8883c4b4d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/outline.yaml",
+      "bytes": 6554,
+      "sha256": "9f811ede8e0f9a131e0bc6e605f0fc233ff508833b6a0d536755a5ffc5159fcc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/ask-for-one-status.yaml",
+      "bytes": 1249,
+      "sha256": "447af9b5504057641fe42786fe4a48fed949c8c17e7ca14a94c1af975ec80b5a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/ask-for-one-status/accepted.yaml",
+      "bytes": 1267,
+      "sha256": "f89f213a8cbfc51a6e64a39dee5ca1ad4851e2943ff82601f1492acdace55b46"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/ask-for-one-status/prose_v001.md",
+      "bytes": 1476,
+      "sha256": "7c75ca4ad1bac3ea05c7ff8a0d766646bc375f86c5b0138deb31404d3dc1172d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/ask-for-one-status/prose_v001.yaml",
+      "bytes": 1267,
+      "sha256": "f89f213a8cbfc51a6e64a39dee5ca1ad4851e2943ff82601f1492acdace55b46"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/build-a-frame-without-a-finding.yaml",
+      "bytes": 1549,
+      "sha256": "1b430fbf3c39aa2c0f4c216561ad5e44ded054f463335c80ab81d2c1a34e5d75"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/build-a-frame-without-a-finding/accepted.yaml",
+      "bytes": 1307,
+      "sha256": "89a1411f3cb1590fd839eb1f9f85a80f8a38dc07fdcf282fd02639fe62f6289d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/build-a-frame-without-a-finding/prose_v001.md",
+      "bytes": 1538,
+      "sha256": "3ad65af4ec059b06f0515f9ae7bfba1e9b27d574d446ef6c7ac17e162f79d611"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/build-a-frame-without-a-finding/prose_v001.yaml",
+      "bytes": 1307,
+      "sha256": "89a1411f3cb1590fd839eb1f9f85a80f8a38dc07fdcf282fd02639fe62f6289d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/three-cards-one-display.yaml",
+      "bytes": 1447,
+      "sha256": "7fe66ee37d38929606c69900af1d33b1a7d1c2aa05813ab3fbbc83062f126276"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/three-cards-one-display/accepted.yaml",
+      "bytes": 1303,
+      "sha256": "991ddfc3a0a26215c244b80ef930b74b944b4604fc802bea0f8583f62cf14b9e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/three-cards-one-display/prose_v001.md",
+      "bytes": 1481,
+      "sha256": "ec9b0ea0d1b21cad48d1ddc76b1ecad934b7fb46ba9948210933ce86abdfc92c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/book7-project/chapters/19/scenes/three-cards-one-display/prose_v001.yaml",
+      "bytes": 1303,
+      "sha256": "991ddfc3a0a26215c244b80ef930b74b944b4604fc802bea0f8583f62cf14b9e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/build_manifest.py",
+      "bytes": 1536,
+      "sha256": "30875dd3ea24718fa2e2fc66de291a0c808482c7d7bf593f60061cad7537dec8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "c8255b88662ba02a03fbfe1c51e095d214f21d4ffabd235153813ff886530dc5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/capture_project_delta.py",
+      "bytes": 5458,
+      "sha256": "84bbe8bbc39897f3dcf6689168b9e9983002ec4c5b67b394d4a4d3baa1eb3241"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-compose.json",
+      "bytes": 1807,
+      "sha256": "f2e697404c21c086b13ea3e22a11047e9b4e16f954337b982147ebcfd946e003"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "d18009b3c33c9000e5307f7dad8b4cb783d4eeb9b98ddf86235862a689515a46"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-inspect.json",
+      "bytes": 1172,
+      "sha256": "bba6f134ed6b5bb48613faefe6daad8223949810a860d66a5d31e11d32cac8ae"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-book-expression-inspect.stdout.txt",
+      "bytes": 11092,
+      "sha256": "a73340891c7dd4e38aac41537532fd4dc69ee562c9c1cfa39ba526b8687ec028"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "3b5346ade36e756406e0a00edd0d7efe5be4933dcd1790bc4417bc54b61b6e35"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-accept.stdout.txt",
+      "bytes": 2761,
+      "sha256": "33f8b9e38454e9239d1c4e3270858d1fa4641b87fbd26273e6737aa5b01fa75a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "86e9eaa9cef6670ae8215a95cf5e4f08e34df7e02ab41ba7b93344a3364f6307"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "c54c03a4f95c3654c39c7a316f797ec2385967e267b2e1e1e8d33c03b76e6fa1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "815f4089f394cfcd9963f0eef5259b16da5a3a1e8464e7753da1e6f6f4897c4e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-chapter-expression-inspect.stdout.txt",
+      "bytes": 3081,
+      "sha256": "ded0e160a27e27cd4f5952bbf943804787ae6b9c4110941923541c85fce0c961"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-accept.json",
+      "bytes": 1243,
+      "sha256": "69ef637254e61ee72fb1d01c96bbdd64b2b0fd17c0694c4a0d93afdcaee79351"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-accept.stdout.txt",
+      "bytes": 1527,
+      "sha256": "a411c54a8f63cf8840e756b519fb095f33be9b6cf5d42bd974f8a8b27bf8b0ed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-generate.json",
+      "bytes": 1656,
+      "sha256": "38567af27fba2b601cb91abcc3ce4f97dc0cb01690e9348dd7642272d0b4b2b2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-generate.stdout.txt",
+      "bytes": 31,
+      "sha256": "87228815ff19e61402dc545b13475c51001cb53af0a94601ff3391bc4f8e7222"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-inspect.json",
+      "bytes": 1199,
+      "sha256": "49f3af30df0454d84b3fe79f42a13cce5bbc9e555e28240e223e2a8ed48554be"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-ask-for-one-status-inspect.stdout.txt",
+      "bytes": 2089,
+      "sha256": "455e4c18caa4e72d7eff442bf41e64174acf7a2628a56075b5b7699f27f24ca4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-accept.json",
+      "bytes": 1295,
+      "sha256": "921c5ec29ca1c9c93ac834d1c1b9e9ffb25e5c993b74daad263c1f8d2e0cf7f5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-accept.stdout.txt",
+      "bytes": 1567,
+      "sha256": "22c2eabe4df69730f9edd62baaaba312b735c0ea663ef18bceaf7d2ae5c42d45"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-generate.json",
+      "bytes": 1722,
+      "sha256": "f07fa81e9883d39fcab4356968a03d45bae46a27827a2d7455426c22c570b661"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-generate.stdout.txt",
+      "bytes": 44,
+      "sha256": "cc307ffe879b95bfd767d8bfb907c3ec484273ae318d27da49c06df1b58acef3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-inspect.json",
+      "bytes": 1251,
+      "sha256": "3eebfcfba1545751bd4eb2fb3d4539735fe9417920d044c1fd03b6a5e5287300"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-build-a-frame-without-a-finding-inspect.stdout.txt",
+      "bytes": 2168,
+      "sha256": "a48894edc5811c406c11b1572de0ebc6d0800aea6b2ccca8802dfbd3ee61f177"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-accept.json",
+      "bytes": 1263,
+      "sha256": "1ef6bb929cc33fdbe42a2a3c1cfbb35e4ddc75b70b2dac6fb80b34be04443457"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-accept.stdout.txt",
+      "bytes": 1563,
+      "sha256": "25195670a1c8e42235f66f81380cb879aa6695d0bb018a1b125157ae5c83dba5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-generate.json",
+      "bytes": 1702,
+      "sha256": "d985c5b212cd544d580e9d22f4867726b3d8ffab3b1f7eee89c7ba15a7c606ff"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-generate.stdout.txt",
+      "bytes": 36,
+      "sha256": "4034169526815eb3521a8546d40d3ada24a57ee20ca5e776747dcddbb26b4294"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-inspect.json",
+      "bytes": 1219,
+      "sha256": "24221ab22045f96b03e7d96888f2e0ec2cd209fd5ceaa6eec9ae0d5dddd14817"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-expression-three-cards-one-display-inspect.stdout.txt",
+      "bytes": 2140,
+      "sha256": "cd90e03d76577b6fb530ca1f4d90bc9b5dbbbef2e033b2c66c7c3848814b9727"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "fa6a2a99f2e2bff4d5e724197c92cc39fe4b7473c8f243b800ac5c99eaa5bbd8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "c93a61d2d17fa522fc8d93b4c679863857916b6ce67721c7e81506dee91e6712"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "2fdb8e14ac73db24174442669e645ef961046cb5fdc59cd97c163564aaa4f32b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-outline.yaml",
+      "bytes": 6554,
+      "sha256": "9f811ede8e0f9a131e0bc6e605f0fc233ff508833b6a0d536755a5ffc5159fcc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-plan-render.json",
+      "bytes": 1111,
+      "sha256": "4e971e800b31f5e2047ac5b5ba08f2721b527887263c6e6522abd815add2f2ad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-plan-render.stdout.txt",
+      "bytes": 32877,
+      "sha256": "d07efaef2ee51821d2ec23cdb457c4d9c0898e6c0bc141b6a6c6eb14bfd7b9ea"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-ask-for-one-status-accept.json",
+      "bytes": 1198,
+      "sha256": "2b60562bd7d92c2e0d70ec5211610134836d7c20dd9ca6b86abd04b140043812"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-ask-for-one-status-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-ask-for-one-status-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-build-a-frame-without-a-finding-accept.json",
+      "bytes": 1250,
+      "sha256": "d3ecba8ddf96f3a362ad65b9b16343d53410d73107f7ac321002d0a53cc388e6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-build-a-frame-without-a-finding-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-build-a-frame-without-a-finding-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-three-cards-one-display-accept.json",
+      "bytes": 1218,
+      "sha256": "bfaaff0d4d3e450638f433ef9c585db590980afc1c799e04f5a6e75c39fad9d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-three-cards-one-display-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-scene-three-cards-one-display-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "a6a4684532f1c81ce5647a5f8273f47094b1cc1be3510543161df5499130d7cc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "890683c905eb8ff8c825c7aa557fa900293553e4eccb7c51079c25525bd50f88"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "c4d5a9daec3efef13ba9caeb484a9a89eda4a608431f672985b1e764503e900d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-status.json",
+      "bytes": 1063,
+      "sha256": "770fabd8a8363a945c1fd73259077186e46bf89b20a8365be5c98c814cf06dd3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-status.stdout.txt",
+      "bytes": 5498,
+      "sha256": "f01c45400d794e62cdecb852c8f46a6e2bdd852e6f6759b41b4de0daa15af788"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "0f69352b2e0260f5827a246efff624fbfc94f77e5a938679f84297c59ae93b63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/chapter19-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "cf963a8f774621ec20cc98e51a6c154bbac7a9125eeb57487ed5d0177075c6c6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/journey.json",
+      "bytes": 45858,
+      "sha256": "48f08bb362cd0d5da1d9f9fab84d5fe1526f1111ff67e177a3c150da924894d7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+      "bytes": 8262,
+      "sha256": "63b717ebc0954da13c2fcb9c2907cee954574d6202a047bede22616dab7c430b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 99081,
+      "sha256": "06c4b7f97baf865c1b1f6e60ccfa38e785ee88ffe53f9f791a1e5ed973d27f01"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-tree-after-render.json",
+      "bytes": 94377,
+      "sha256": "55c54ba9ec144f47d2bbcc982cb277b8c5387aa36599d69257d50b139bdcf681"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-tree-before-render.json",
+      "bytes": 94377,
+      "sha256": "55c54ba9ec144f47d2bbcc982cb277b8c5387aa36599d69257d50b139bdcf681"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/scene-prose-inputs/ask-for-one-status.md",
+      "bytes": 1458,
+      "sha256": "c1ad96bcdb34fc7c7244ab94d72ef89f4dd639ee456215376423266f64c969be"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/scene-prose-inputs/build-a-frame-without-a-finding.md",
+      "bytes": 1524,
+      "sha256": "bb3c87867daa747150c0c61f867101af3ff0f396e7312f68648edc6510d4b5c2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/scene-prose-inputs/three-cards-one-display.md",
+      "bytes": 1469,
+      "sha256": "fabcb88bd341eb58b695796d6ee6927393308b44b9c5f58c61b2476ae0fe30af"
+    }
+  ]
+}

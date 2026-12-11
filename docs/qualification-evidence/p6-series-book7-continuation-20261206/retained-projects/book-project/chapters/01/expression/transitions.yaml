@@ -1,0 +1,21 @@
+scene_01_01->scene_01_02:
+  transition_id: transition_01_02
+  before_scene: scene_01_01
+  after_scene: scene_01_02
+  revision: 1
+  lifecycle: accepted
+  text: '* * *'
+scene_01_02->scene_01_03:
+  transition_id: transition_02_03
+  before_scene: scene_01_02
+  after_scene: scene_01_03
+  revision: 1
+  lifecycle: accepted
+  text: '* * *'
+scene_01_03->scene_01_04:
+  transition_id: transition_03_04
+  before_scene: scene_01_03
+  after_scene: scene_01_04
+  revision: 1
+  lifecycle: accepted
+  text: '* * *'

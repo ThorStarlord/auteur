@@ -1,0 +1,32 @@
+{
+  "canvas_id": "canvas-mxhdivld-1",
+  "status": "ready",
+  "applied_request_sha256": "3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb",
+  "graph_node_count": 13,
+  "graph_node_ids": [
+    "mystery_contract",
+    "charts_wonder",
+    "unease_around_trust",
+    "earned_hope",
+    "negative_space",
+    "blank_route_trope",
+    "old_route_request_trope",
+    "recurring_chart_engine",
+    "festival_pressure_engine",
+    "chart_evidence_thread",
+    "trust_disclosure_thread",
+    "shared_knowledge_theme",
+    "pattern_to_choice_structure"
+  ],
+  "changed_blank_route_node_visible": true,
+  "trope_facet_text": "The recurring blank route\nProposed trope node\nThe requested old route\nProposed trope node\nDistinct recorded, provisional and blank marks invite comparison; a blank alone does not identify a culprit.\nTrope function · Mystery\nThe sibling's old-route request makes map history personally consequential.\nTrope function · Mystery\nThe annual crossing festival gives a return horizon without requiring disaster escalation.\nTrope function · Mystery\nThe recurring blank creates a question without declaring intent.\nPhase trope · Notice the chart pattern\nThe old-route request tests what chart history can support.\nPhase trope · Compare the requested route\nVisible uncertainty changes how neighbors can choose a route.\nPhase trope · Decide what the chart can promise\nA bounded, informed choice can matter even if the chart pattern's cause stays open.\nPhase trope · Earn hope without false certainty",
+  "trope_facet_reflects_revision": true,
+  "timeline_text": "Notice the chart pattern\n\nmystery · governing\n\nsurprise\n\nPurpose: Introduce the Mystery through evidence states the reader can distinguish, not through a presumed hidden hand.\n\nTrope: The recurring blank creates a question without declaring intent.\n\nCompare the requested route\n\nmystery · governing\n\nsurprise · fear\n\nPurpose: Let the requested old route test what records can support while separating observation from interpretation.\n\nTrope: The old-route request tests what chart history can support.\n\nDecide what the chart can promise\n\nmystery · governing\n\nfear\n\nPurpose: Make the mapmaker's sharing decision depend on chart evidence without turning the legend into an answer about cause.\n\nTrope: Visible uncertainty changes how neighbors can choose a route.\n\nEarn hope without false certainty\n\nmystery · governing\n\njoy\n\nPurpose: Close the current decision on the author's stated horizon without inventing a culprit or festival outcome.\n\nTrope: A bounded, informed choice can matter even if the chart pattern's cause stays open.",
+  "timeline_reflects_revision": true,
+  "inspector_visible": true,
+  "inspector_text": "Story details\nThe recurring blank route\n\ntrope · AGENT CANDIDATE / NOT ACCEPTED\n\nA route moves among recorded, provisional and blank states in successive tide charts. Each state is evidence to compare; a blank does not itself prove concealment or cause.\n\nWorking scope: whole_story · Agent response 3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb\n\nOutgoing to Chart comparison engine: gives each comparison a changing trace\nIncoming from Negative space on tide charts: separates recorded, provisional and blank marks\nFocus on connected ideas Copy as editable working idea\n\nContinue by developing concrete working proposals from this component. Opening Story Realization will not run the agent or accept story content.\n\nDevelop this in Story Realization\n\nDerived evidence is read-only. Use the existing story workspace to change accepted meaning.\n\nWorking canvas saves on this computer. Use the current Auteur workspace for accepted story decisions.",
+  "inspector_reflects_revised_node": true,
+  "story_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.",
+  "accepted_story_identity": null,
+  "page_errors": []
+}

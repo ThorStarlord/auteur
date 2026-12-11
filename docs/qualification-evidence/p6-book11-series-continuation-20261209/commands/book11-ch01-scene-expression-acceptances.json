@@ -1,0 +1,33 @@
+{
+  "chapter_index": 1,
+  "expression_acceptances": [
+    {
+      "scene_id": "scene_01_01",
+      "candidate_id": "scene-01-01:prose_v001",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:98f77ceaa5c869c113f2f904fa5bd130b09ca69ad009f97fbd56533153ad2346",
+      "passage_sha256": "99f10d23fcf0a1ba9762833b8bccdccaf9f570c062d76f402643ec0e2f36fed5",
+      "candidate_content_hash": "sha256:99f10d23fcf0a1ba9762833b8bccdccaf9f570c062d76f402643ec0e2f36fed5",
+      "validation_findings": [],
+      "accepted_by": "simulated-author",
+      "accepted_at": "2026-12-10T08:54:46.984350+00:00",
+      "lifecycle": "accepted",
+      "freshness_after_acceptance": "fresh",
+      "passage_path": "docs/qualification-evidence/p6-book11-series-continuation-20261209/commands/book11-ch01-scene_01_01-accepted-passage.md"
+    },
+    {
+      "scene_id": "scene_01_02",
+      "candidate_id": "scene-01-02:prose_v001",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:57cf8f47d80d8e008df70a8f0c5b775ea6e9ab0f95beab23fc22fb93057f9b76",
+      "passage_sha256": "c2860f2f676541ff6a9909285c1e2d841e3e5dc1ad18a68c7f93aa7cf13aa12f",
+      "candidate_content_hash": "sha256:c2860f2f676541ff6a9909285c1e2d841e3e5dc1ad18a68c7f93aa7cf13aa12f",
+      "validation_findings": [],
+      "accepted_by": "simulated-author",
+      "accepted_at": "2026-12-10T08:54:49.323315+00:00",
+      "lifecycle": "accepted",
+      "freshness_after_acceptance": "fresh",
+      "passage_path": "docs/qualification-evidence/p6-book11-series-continuation-20261209/commands/book11-ch01-scene_01_02-accepted-passage.md"
+    }
+  ]
+}

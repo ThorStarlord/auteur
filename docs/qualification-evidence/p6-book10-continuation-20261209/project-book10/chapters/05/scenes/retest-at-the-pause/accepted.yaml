@@ -1,0 +1,41 @@
+candidate_id: retest-at-the-pause:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: retest-at-the-pause
+  revision: 1
+  content_hash: sha256:33c98ca17d517baf729ab9b2528ed86b35a2073159725ba8a8d8755f2d33389c
+  path: chapters\05\scenes\retest-at-the-pause.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:9ca1aed405b5daba987f521fdb5efb7ca23bb6684ecec21a5099ff89868fd6f8
+expression_constraints:
+  pov: third-person limited
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Preserve the accepted Chapter prose verbatim.
+  - Do not add or remove source text.
+content_hash: sha256:f4a703ffcdd113416785d1bc4e9068fcf7eb2b2a7dd5235b24ca478b44633738
+generated_at: '2026-12-09T22:15:01.542360+00:00'
+accepted_at: '2026-12-09T22:15:02.458618+00:00'
+accepted_by: author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

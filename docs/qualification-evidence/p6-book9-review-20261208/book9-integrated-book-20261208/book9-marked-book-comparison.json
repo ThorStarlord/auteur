@@ -1,0 +1,103 @@
+{
+  "authority": "derived",
+  "lifecycle": "evaluated",
+  "role": "reconciliation_comparison",
+  "canonical": false,
+  "comparison_id": "book_comparison_bc27d3356a38a7e02dcf1a31cd438591",
+  "source_recomposition_id": "book_recomposition_book_publication_f6ed616645d0011d",
+  "source_recomposition_hash": "sha256:d41f12349c47a7fa10681c69cb5f02c4d3e75c4484aba088c8986828e8280239",
+  "source_publication_id": "book_publication_f6ed616645d0011d",
+  "external_manuscript": {
+    "path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book9-review-20261208\\book9-integrated-book-20261208\\project\\book\\expression\\book_v001.md",
+    "content_hash": "sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+    "marker_contract_version": 1
+  },
+  "source_book_revision": 1,
+  "source_book_hash": "sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4",
+  "chapter_sources": [
+    {
+      "chapter_id": "chapter_01",
+      "accepted_expression_id": "chapter_01:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:e142c237b470b72e9a36fb3270dd5e10e54c7a42fcd6c2eb899e3cc77f758212"
+    }
+  ],
+  "book_owned_sources": [],
+  "summary": {
+    "exact_match": true,
+    "ready_for_review": true,
+    "ready_for_acceptance": true,
+    "ready_for_book_acceptance": true,
+    "residual_counts": {
+      "exact_match": 3,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 0,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    }
+  },
+  "findings": [
+    {
+      "finding_id": "finding_4b489c9d4a8e0be7c1a7cd31f1b4aa55",
+      "category": "exact_match",
+      "external_span": {
+        "start_line": 1,
+        "end_line": 1
+      },
+      "recomposed_span": {
+        "start_line": 1,
+        "end_line": 1
+      },
+      "ownership_analysis": {
+        "marker": null,
+        "routing_target": "title",
+        "confidence": "certain"
+      },
+      "reason": "title rendering identical",
+      "recommended_action": "no action: recomposition and external manuscript agree"
+    },
+    {
+      "finding_id": "finding_6678abc6b72b0434ae428d9f89562c54",
+      "category": "exact_match",
+      "external_span": {
+        "start_line": 0,
+        "end_line": 0
+      },
+      "recomposed_span": {
+        "start_line": 0,
+        "end_line": 0
+      },
+      "ownership_analysis": {
+        "marker": "separator",
+        "routing_target": "separator",
+        "confidence": "certain"
+      },
+      "reason": "separator identical",
+      "recommended_action": "no action: recomposition and external manuscript agree"
+    },
+    {
+      "finding_id": "finding_9bf97a4e5d69fbd0ebc3144ffdf9bd61",
+      "category": "exact_match",
+      "external_span": {
+        "start_line": 3,
+        "end_line": 201
+      },
+      "recomposed_span": {
+        "start_line": 3,
+        "end_line": 201
+      },
+      "ownership_analysis": {
+        "marker": "chapter_01",
+        "routing_target": "chapter_01",
+        "confidence": "certain"
+      },
+      "reason": "Chapter chapter_01 prose identical",
+      "recommended_action": "no action: recomposition and external manuscript agree"
+    }
+  ],
+  "transformation": {
+    "id": "expression.compare_book_recomposition",
+    "version": 1
+  }
+}

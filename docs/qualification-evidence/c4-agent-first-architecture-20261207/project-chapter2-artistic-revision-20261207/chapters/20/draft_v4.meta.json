@@ -1,0 +1,15 @@
+{
+  "chapter_index": 20,
+  "draft_version": 4,
+  "status": "working",
+  "candidate_sha256": "959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951",
+  "generation_request_id": "chapter-20-c4-chapter20-quote-copyedit-20261208:82334070abb40533",
+  "generation_request_sha256": "82334070abb40533431d2a829b4f4205093b13dad324e36edc12253c5f596d52",
+  "generation_response_sha256": "77b9575fcb222b83ef1f98e5be98c5cd677f290b6e94245ebd4f306d723e0d4b",
+  "generation_source_fingerprint": "5eb776a0639e14e27769343ccd8aff74dad0efa9349a72ead79d9e179c25c822",
+  "upstream_fingerprint": "b7fdcd41013caa8d6fe080deb2b8bc90db93febe9b3136568bdf2bec9745482c",
+  "generation_backend": "host-agent",
+  "generation_runtime": "UNAVAILABLE",
+  "generation_model": "UNAVAILABLE",
+  "generation_revision_draft_version": 3
+}

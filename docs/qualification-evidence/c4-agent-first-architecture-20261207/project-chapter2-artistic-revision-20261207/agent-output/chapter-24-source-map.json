@@ -1,0 +1,108 @@
+{
+  "chapter_index": 24,
+  "chapter_expression_id": "chapter_24:expression_v003",
+  "chapter_expression_revision": 3,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_24:expression_v003",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "28ea6761664d98571eebc3e67255c33918f27c1842a72dee844796a18853c3df",
+  "clean_export_sha256": "28ea6761664d98571eebc3e67255c33918f27c1842a72dee844796a18853c3df",
+  "clean_export_matches_accepted_final": true,
+  "normalized_final_bytes": 19463,
+  "source_order": [
+    "blamed-in-the-office",
+    "two-records",
+    "note-that-stays"
+  ],
+  "scene_realizations": [
+    {
+      "scene_id": "blamed-in-the-office",
+      "source_revision": 1,
+      "source_content_hash": "sha256:7557f96b4c7bf0d5ba08eac294ff3d94e495ec3a1333600a0742c29ab7cd493f",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "two-records",
+      "source_revision": 1,
+      "source_content_hash": "sha256:fd414127ba72d4efc2e12f01bf77ae0133b79359c6e4d409c94416d16b357865",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "note-that-stays",
+      "source_revision": 1,
+      "source_content_hash": "sha256:587deb91187df42600c9eeeb32a211987c9f981e03472c6eeee1df72f9418a10",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "scene_expressions": [
+    {
+      "scene_id": "blamed-in-the-office",
+      "candidate_id": "blamed-in-the-office:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:2d98159481f7160445f1e946c23e8ddf6af2547698d8983e7d81ae3242336747",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "two-records",
+      "candidate_id": "two-records:prose_v003",
+      "accepted_revision": 3,
+      "content_hash": "sha256:5133710d74d7180a1ed5fd57c0afdb43aa880dbc8179102a1039d13c5854e9c4",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "note-that-stays",
+      "candidate_id": "note-that-stays:prose_v003",
+      "accepted_revision": 3,
+      "content_hash": "sha256:e92fed0f9e13d0606bc02fda602fc3a9e69bfb60cfd337fd21c63697c96bf320",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    }
+  ],
+  "source_ranges": [
+    {
+      "scene_id": "blamed-in-the-office",
+      "source_start_byte": 0,
+      "source_end_byte": 5159,
+      "source_text_sha256": "2d98159481f7160445f1e946c23e8ddf6af2547698d8983e7d81ae3242336747",
+      "normalized_scene_expression_sha256": "2d98159481f7160445f1e946c23e8ddf6af2547698d8983e7d81ae3242336747",
+      "raw_scene_expression_file_sha256": "ca3dd6fac7c66027bc49154b5a8b5fbed95a4d437fecc1ec060d9300bb22bedd",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "two-records",
+      "source_start_byte": 5159,
+      "source_end_byte": 13096,
+      "source_text_sha256": "5133710d74d7180a1ed5fd57c0afdb43aa880dbc8179102a1039d13c5854e9c4",
+      "normalized_scene_expression_sha256": "5133710d74d7180a1ed5fd57c0afdb43aa880dbc8179102a1039d13c5854e9c4",
+      "raw_scene_expression_file_sha256": "cc86d1eda47958eaa94d5e228800e21497da30c169d7d7b8dc575e2ff872c352",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "note-that-stays",
+      "source_start_byte": 13096,
+      "source_end_byte": 19463,
+      "source_text_sha256": "e92fed0f9e13d0606bc02fda602fc3a9e69bfb60cfd337fd21c63697c96bf320",
+      "normalized_scene_expression_sha256": "e92fed0f9e13d0606bc02fda602fc3a9e69bfb60cfd337fd21c63697c96bf320",
+      "raw_scene_expression_file_sha256": "e4acfa4aa09e203f29ef1afb9f08943ff3ec9b11909a31aa8516171272aafc6a",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    }
+  ],
+  "partition_basis": "Exact contiguous UTF-8 byte ranges in LF-normalized accepted Chapter text; newline normalization only.",
+  "reconstructs_accepted_chapter_exactly": true
+}

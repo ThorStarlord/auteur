@@ -1,0 +1,61 @@
+{
+  "repository": "ThorStarlord/auteur",
+  "worktree": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+  "evidence_head": "0fbe886d3313851f5f72c7914ee8896bf74a2306",
+  "executable_source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+  "source_identity_check": "git diff --quiet executable_source_sha evidence_head -- src tests pyproject.toml exited 0; only evidence/docs advanced in the later HEAD",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "surface": "auteur.cli.main direct dispatch from current worktree source",
+  "argv": [
+    "genre",
+    "recommend",
+    "--pack",
+    "erotic_fiction",
+    "--version",
+    "0.1.0",
+    "--premise",
+    "A coastal mapmaker hides strange tide charts from neighbors preparing an annual crossing festival; a returning sibling asks for an old route, and the unresolved mystery concerns trust and a changing landscape.",
+    "--json"
+  ],
+  "exit_code": 0,
+  "advisory": {
+    "status": "no_applicable_pack",
+    "message": "No installed Genre Pack is a strong fit for this premise. Evaluated pack 'erotic_fiction' status: not_applicable (score: 0.05).",
+    "evaluated_packs": [
+      {
+        "pack_id": "erotic_fiction",
+        "version": "0.1.0",
+        "status": "not_applicable",
+        "applicability_score": 0.05,
+        "matched_signals": [],
+        "missing_signals": [
+          "desire",
+          "intimacy",
+          "erotic",
+          "passion",
+          "sexual"
+        ],
+        "negated_signals": [],
+        "explanation": "Premise lacks core domain signals for pack 'erotic_fiction'."
+      }
+    ],
+    "recommended_next_actions": [
+      "Run 'auteur story-discovery' to explore open-ended interpretations",
+      "Use 'auteur identity init' to create an author-editable StoryIdentity skeleton",
+      "Manually specify your desired genre when creating story identity"
+    ],
+    "mutated_state": false
+  },
+  "available_pack_ids": [
+    "erotic_fiction",
+    "fantasy",
+    "horror",
+    "mystery",
+    "romance",
+    "superhero"
+  ],
+  "cartography_or_tide_chart_pack_available": false,
+  "interpretation": "The installed erotic-fiction profile abstained for this mapmaker mystery. Story Discovery is the open-ended alternative. This does not select a genre or mutate state."
+}

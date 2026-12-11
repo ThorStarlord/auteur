@@ -65,9 +65,17 @@ class BookExpressionStore:
             raise ValueError(f"Chapter Expression is not accepted: {chapter_id}")
         return chapter
 
-    def _chapter_text(self, chapter: dict[str, Any]) -> str:
+    def _chapter_text(self, chapter: dict[str, Any], *, book_title: str = "") -> str:
         store = ChapterExpressionStore(self.project)
-        return store.clean_export(chapter["artifact_id"]).strip()
+        text = store.clean_export(chapter["artifact_id"]).strip()
+        if book_title:
+            heading = re.match(
+                r"^(#{1,6})[ \t]+([^\r\n]+)(?:\r?\n|$)(?:[ \t]*\r?\n)*",
+                text,
+            )
+            if heading and heading.group(2).strip().casefold() == book_title.strip().casefold():
+                text = text[heading.end():]
+        return text
 
     def compose(self, chapter_ids: list[str], *, title: str = "", separator: str = "---") -> dict[str, Any]:
         if not chapter_ids or len(set(chapter_ids)) != len(chapter_ids):
@@ -83,7 +91,8 @@ class BookExpressionStore:
                 "content_hash": chapter["content_hash"],
                 "position": position,
             })
-            sections.append(f"<!-- auteur:chapter id={chapter['source_chapter']['artifact_id']} expression_revision={chapter['revision']} -->\n{self._chapter_text(chapter)}\n<!-- auteur:end-chapter id={chapter['source_chapter']['artifact_id']} -->")
+            book_title = title if position == 1 else ""
+            sections.append(f"<!-- auteur:chapter id={chapter['source_chapter']['artifact_id']} expression_revision={chapter['revision']} -->\n{self._chapter_text(chapter, book_title=book_title)}\n<!-- auteur:end-chapter id={chapter['source_chapter']['artifact_id']} -->")
         text = f"# {title}\n\n" if title else ""
         pieces = []
         for index, section in enumerate(sections):
@@ -98,7 +107,7 @@ class BookExpressionStore:
             "revision": revision, "authority": "derived", "lifecycle": "proposed",
             "freshness": "fresh", "chapters": references,
             "book_owned_content": {"title": title, "separator": separator},
-            "transformation": {"id": "expression.compose_book", "version": 1},
+            "transformation": {"id": "expression.compose_book", "version": 2},
             "dependencies": references, "created_at": datetime.now(timezone.utc).isoformat(),
         }
         self.directory.mkdir(parents=True, exist_ok=True)
@@ -188,6 +197,13 @@ class BookExpressionStore:
         if output.exists():
             raise FileExistsError(f"output already exists: {output}")
         text = self._path(self._load(expression_id)["revision"], "md").read_text(encoding="utf-8")
-        text = re.sub(r"^<!-- auteur:(?:chapter|end-chapter|book-separator|end-book-separator).*?-->\s*$", "", text, flags=re.MULTILINE)
-        output.write_text(text, encoding="utf-8")
+        text = re.sub(
+            r"^<!-- auteur:(?:chapter|end-chapter|book-separator|end-book-separator).*?-->[ \t]*$",
+            "",
+            text,
+            flags=re.MULTILINE,
+        )
+        text = re.sub(r"\n{3,}", "\n\n", text)
+        text = text.rstrip() + "\n"
+        output.write_bytes(text.encode("utf-8"))
         return output

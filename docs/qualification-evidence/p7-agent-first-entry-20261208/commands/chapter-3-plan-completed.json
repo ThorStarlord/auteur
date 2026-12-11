@@ -1,0 +1,73 @@
+{
+  "chapter_index": 3,
+  "command_id": "p7-chapter-3-plan",
+  "request_id": "chapter-03-plan-p7-chapter-3-plan:86caa6c394323c45",
+  "request_sha256": "86caa6c394323c457e7ab5cbfad2e27e0dd82d716992525506bee6217950cd0e",
+  "status": "proposed",
+  "candidate_id": "p7-chapter-3-plan",
+  "candidate_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\.auteur\\beginner\\chapter_planning\\chapter-03\\p7-chapter-3-plan.candidate.yaml",
+  "chapter_summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+  "conflict_report": null,
+  "candidate": {
+    "scope": "chapter",
+    "chapter_index": 3,
+    "chapter_summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+    "scenes": [
+      {
+        "scene_id": "chapter-03-record-room",
+        "pov_character": "Iri",
+        "location": "harbor records room",
+        "summary": "Iri and the harbor master locate an earlier tide record whose windows for the two inlets differ. Its date is older than the current chart, so it establishes a discrepancy without settling which record applies to the rescue crossing.",
+        "key_events": [
+          "Iri requests the source record for the duplicated chart entries.",
+          "The earlier record lists different windows for the two inlets.",
+          "The harbor master notes that the record predates a later chart update.",
+          "Iri records the difference without treating either window as current safety evidence."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "investigative method",
+            "before": "Has a bounded commitment to trace how the entries were produced.",
+            "after": "Uses a dated comparison while keeping source age and present safety as separate questions."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "cautious momentum"
+      },
+      {
+        "scene_id": "chapter-03-comparison-request",
+        "pov_character": "Iri",
+        "location": "harbor workroom",
+        "summary": "Iri asks for a direct comparison between the earlier record and the chart revision, but the missing update note leaves the timing and cause open. She and the harbor master agree to seek a current observation before making a crossing claim.",
+        "key_events": [
+          "Iri compares the record date with the current chart date.",
+          "The available copy does not show who made the later change or why.",
+          "The harbor master keeps the crossing decision open rather than treating the older record as proof of safety.",
+          "Iri requests a current observation and preserves the dated discrepancy for the next comparison."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "response to incomplete evidence",
+            "before": "Wants the source record to explain the matching entries.",
+            "after": "Treats the dated difference as a lead and seeks a present observation before drawing a conclusion."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "uneasy purpose"
+      }
+    ],
+    "arc_pushes": [
+      "Iri moves from general inquiry to a dated comparison without assigning a cause."
+    ],
+    "contract_compliance": [],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": 5,
+    "thematic_reinforcement": "A record can narrow what must be checked without deciding what people should do.",
+    "conflict_report": null
+  }
+}

@@ -1,0 +1,11 @@
+usage: auteur expression compose-chapter [-h] --project PROJECT
+                                         [--scene SCENE]
+                                         chapter
+
+positional arguments:
+  chapter
+
+options:
+  -h, --help         show this help message and exit
+  --project PROJECT
+  --scene SCENE      Override selected Scene as scene_id=prose_vNNN.

@@ -1,0 +1,121 @@
+scope: chapter
+chapter_index: 6
+chapter_summary: Inez lays the accepted observations beside one another on a hand-drawn
+  map, including the earlier single public observation Nessa chose to share. Sorting
+  the notes by place and recorded order makes the difference easier to describe, but
+  does not make them simultaneous or establish why the vane and courtyard ribbon differ;
+  Inez keeps the physical cause unresolved.
+scenes:
+- scene_id: sort-observations-by-place
+  pov_character: Inez Vale
+  location: adjoining public walkway by the shared courtyard gate
+  summary: Inez opens her existing notebook at the public walkway and gathers the
+    accepted notes from her earlier comparisons, including Nessa's one freely shared
+    observation. She marks where each observation was made and records whether its
+    order was actually witnessed, without arranging another test or asking Nessa to
+    observe again.
+  key_events:
+  - Inez uses her existing notebook and the accepted Chapter 2-5 records; she introduces
+    no new measuring equipment or source of evidence.
+  - She marks the courtyard threshold, adjoining walkway, and fixed-view vantage separately
+    rather than combining them into one reading.
+  - She includes Nessa's single earlier observation only for the limited movement
+    order Nessa chose to share; she does not treat it as a simultaneous measurement
+    or continuing offer.
+  character_state_changes:
+  - character: Inez Vale
+    field: investigative method
+    before: She has compared individual observations while keeping each result's limits
+      visible.
+    after: She organizes the accepted observations by location and recorded order
+      before drawing a broader conclusion.
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: careful concentration
+- scene_id: keep-the-cause-open
+  pov_character: Inez Vale
+  location: adjoining public walkway
+  summary: Inez sketches separate arrows for the courtyard ribbon, her hand-held ribbon,
+    and the visible vane, then notices that the records cannot be collapsed into one
+    simultaneous direction. The map supports a difference among places and intervals,
+    but leaves local airflow, gust timing, attention, and instrument response as unresolved
+    explanations.
+  key_events:
+  - Inez places the fixed courtyard ribbon, hand-held ribbon, visible vane, and parapet
+    edge on the same simple hand-drawn map without claiming they were observed at
+    the same instant.
+  - She distinguishes what the accepted notes show from what they cannot establish
+    about cause, timing, or vane response.
+  - She keeps the parapet as a possible spatial factor, not a proven cause, and does
+    not label the vane faulty or moved.
+  - She decides that the assembled record still does not justify an inspection request,
+    resident inference, or another observer's involvement.
+  character_state_changes:
+  - character: Inez Vale
+    field: interpretation of the discrepancy
+    before: The fixed view strengthened the location question but left timing, attention,
+      and instrument response unresolved.
+    after: The accepted observations can be described by place and sequence, but their
+      limits still prevent a causal conclusion.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: unresolved but steadier
+arc_pushes:
+- Inez reframes the discrepancy as several place- and time-bound observations rather
+  than one instrument being simply right or wrong.
+- Inez preserves the limits of Nessa's one chosen observation without turning it into
+  a duty or a claim about private intentions.
+contract_compliance:
+- rule: Resolve the discrepancy through fair, visible comparison from shared or public
+    ground-level places.
+  how_honored: Inez organizes records from accepted public-ground observations and
+    makes no claim beyond them.
+- rule: The local airflow explanation is the neighboring parapet, not a resident or
+    a moved vane.
+  how_honored: The parapet remains a possible spatial factor, with no resident or
+    movement accusation.
+- rule: No one enters the roof or maintenance area; observe the vane only from shared
+    or public ground-level places.
+  how_honored: Inez remains on the adjoining public walkway and uses only the visible
+    vane in her notes.
+- rule: Do not use resident identities, schedules, private reasons, or private spaces
+    as evidence; do not add recording equipment or a continuing observation duty.
+  how_honored: The chapter uses accepted notes, a hand-drawn map, and no new resident
+    observation or equipment.
+- rule: Nessa freely chooses whether to share one observation; her career and private
+    intentions remain outside the mystery.
+  how_honored: Nessa's earlier single observation is represented only as a bounded
+    shared fact and no further contribution or private intention is inferred.
+- rule: Calling the vane faulty or moved before comparing air flows risks needless
+    work and an unsupported accusation.
+  how_honored: Inez maintains an unresolved cause and makes no inspection request.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- resident culprit or resident-suspect pool
+- roof or maintenance-area access
+- resident identity, schedule, or private reason used as physical evidence
+- recording equipment or a recurring observation assignment
+- Nessa's career or private intention used as a clue
+- the neighboring parapet named as a proven cause
+estimated_chapter_tension: 6
+thematic_reinforcement: A map can clarify where observations differ without turning
+  a neighbor's limited knowledge into a claim about what caused them.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book11-chapter06-plan-20261210
+  request_id: chapter-06-plan-book11-chapter06-plan-20261210:feb0f88925f4ddc5
+  request_sha256: feb0f88925f4ddc58d67a6fc7eda0fa45e771d110a3b0e663caae6b3f9571335
+  source_fingerprint: 61c412d7a69c7079df7bf52d6ad23631779acd81aa8ce7ba0aa6e37206a016c5
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md

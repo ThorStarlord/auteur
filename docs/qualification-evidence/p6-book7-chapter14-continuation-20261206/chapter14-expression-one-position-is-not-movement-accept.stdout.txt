@@ -1,0 +1,45 @@
+{
+  "candidate_id": "one-position-is-not-movement:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "one-position-is-not-movement",
+    "revision": 1,
+    "content_hash": "sha256:0b77566f151483c7e3514c47bb29b91ed2ce96d4e8252addcb002421f4274948",
+    "path": "chapters\\14\\scenes\\one-position-is-not-movement.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:e468416e35a132ddd2a0143d2fa1a75aeb777b73c1ebe5e0182aee7152ae3602"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "A named reference clarifies one position while the absent baseline keeps movement unproven.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:46a744cec9d9b77e960bf7ac6d77343930055b8002836a6f0578bba3d1946b90",
+  "generated_at": "2026-12-06T19:53:17.713847+00:00",
+  "accepted_at": "2026-12-06T19:53:32.790551+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

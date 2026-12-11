@@ -28,6 +28,67 @@ def _write_text(path: Path, content: str = "content") -> None:
     path.write_text(content, encoding="utf-8")
 
 
+def _accepted_book_project(
+    root: Path,
+    *,
+    accept_book: bool = True,
+) -> tuple[Path, str | None]:
+    from auteur.expression import ChapterExpressionStore, ExpressionStore
+    from auteur.expression.book import BookExpressionStore
+    from auteur.provenance import ArtifactStore
+
+    _write_yaml(root / "story_identity.yaml", {"title": "Test"})
+    _write_yaml(
+        root / "blueprint.yaml",
+        {
+            "project_identity": {"title": "Test", "genre": "mystery"},
+            "chapters": [{"index": 1, "title": "Chapter 1"}],
+        },
+    )
+    outline = root / "chapters" / "01" / "outline.yaml"
+    _write_yaml(
+        outline,
+        {
+            "id": "chapter_01",
+            "chapter_id": "chapter_01",
+            "chapter_index": 1,
+            "scenes": ["scene_01_01"],
+        },
+    )
+    ArtifactStore(root).accept(outline, "chapter_outline", accepted_by="simulated-author")
+    _write_text(root / "chapters" / "01" / "draft_v1.md", "# Chapter 1\n\nAccepted prose.")
+
+    scene = root / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    _write_yaml(
+        scene,
+        {
+            "id": "scene_01_01",
+            "chapter_id": "chapter_01",
+            "participants": ["mara"],
+            "pov_character_id": "mara",
+            "outcome": "Mara preserves the distinction between record and cause.",
+        },
+    )
+    ArtifactStore(root).accept(scene, "scene_realization", accepted_by="simulated-author")
+    scene_expressions = ExpressionStore(root)
+    scene_candidate = scene_expressions.generate(
+        scene,
+        "Mara keeps the dated record separate from the explanation she has not earned.",
+    )
+    scene_expressions.accept(scene_candidate.candidate_id, accepted_by="simulated-author")
+
+    chapter_expressions = ChapterExpressionStore(root)
+    chapter_candidate = chapter_expressions.compose("01")
+    chapter_expressions.accept(chapter_candidate.artifact_id, accepted_by="simulated-author")
+
+    books = BookExpressionStore(root)
+    book_candidate = books.compose(["chapter_01"], title="The Quiet Record")
+    if not accept_book:
+        return root, None
+    accepted = books.accept(book_candidate["book_expression_id"], accepted_by="simulated-author")
+    return root, accepted["book_expression_id"]
+
+
 # ---------------------------------------------------------------------------
 # Fixtures
 # ---------------------------------------------------------------------------
@@ -99,6 +160,83 @@ class TestHandlers:
         assert result.is_success
         data = result.data
         assert "action" in data
+
+    def test_book_reconciliation_recommendation_binds_current_accepted_expression(
+        self,
+        tmp_path: Path,
+        monkeypatch: pytest.MonkeyPatch,
+        capsys,
+    ) -> None:
+        import shlex
+
+        from auteur.cli import main
+        from auteur.cli_parser import build_parser
+        from auteur.workflow.models import AuthorityLevel
+
+        project, expression_id = _accepted_book_project(tmp_path / "fresh", accept_book=True)
+        assert expression_id is not None
+
+        result = handle_workflow_next(project)
+        assert result.is_success
+        action = result.data["action"]
+        assert action.label == "Inspect reconciliation"
+        assert action.authority is AuthorityLevel.READ_ONLY
+        assert action.command == (
+            "auteur expression inspect-book-manuscript PATH_TO_MANUSCRIPT "
+            f"--against {expression_id} --project ."
+        )
+
+        review_copy = tmp_path / "review copy.md"
+        command = action.command.replace(
+            "PATH_TO_MANUSCRIPT", shlex.quote(str(review_copy))
+        )
+        parsed = build_parser().parse_args(shlex.split(command)[1:])
+        assert parsed.expression_command == "inspect-book-manuscript"
+        assert parsed.manuscript == review_copy
+        assert parsed.against == expression_id
+
+        review_copy.write_bytes(
+            (project / "book" / "expression" / "book_v001.md").read_bytes()
+        )
+        accepted_pointer = project / "book" / "expression" / "accepted.yaml"
+        accepted_bytes = accepted_pointer.read_bytes()
+        monkeypatch.chdir(project)
+        assert main(shlex.split(command)[1:] + ["--json"]) == 0
+        report = json.loads(capsys.readouterr().out)
+        assert report["book_expression_id"] == expression_id
+        assert report["status"] == "no_changes"
+        assert accepted_pointer.read_bytes() == accepted_bytes
+
+    @pytest.mark.parametrize("state", ["missing", "stale", "malformed"])
+    def test_book_reconciliation_with_no_fresh_accepted_expression_has_no_command(
+        self,
+        tmp_path: Path,
+        state: str,
+    ) -> None:
+        from auteur.expression import ChapterExpressionStore
+        from auteur.expression.book import BookExpressionStore
+
+        project, expression_id = _accepted_book_project(
+            tmp_path / state,
+            accept_book=state != "missing",
+        )
+        if state == "stale":
+            assert expression_id is not None
+            chapter_expressions = ChapterExpressionStore(project)
+            revised = chapter_expressions.compose("01")
+            chapter_expressions.accept(revised.artifact_id, accepted_by="simulated-author")
+            assert BookExpressionStore(project).inspect(expression_id)["freshness"] == "stale"
+        elif state == "malformed":
+            (project / "book" / "expression" / "book_v001.yaml").write_text(
+                "book_expression_id: [", encoding="utf-8"
+            )
+
+        result = handle_workflow_next(project)
+        assert result.is_success
+        action = result.data["action"]
+        assert action.label == "Inspect reconciliation"
+        assert action.command == ""
+        assert "No fresh accepted Book Expression is available" in action.description
 
     def test_handle_next_with_execute(self, project_root: Path) -> None:
         # Project at RECONCILIATION stage — action has placeholders
@@ -186,11 +324,12 @@ class TestFormatters:
 
 class TestJsonProjection:
     def test_workflow_next_json_exposes_structured_action_details(
-        self, project_root: Path, capsys
+        self, tmp_path: Path, capsys
     ) -> None:
         from auteur.cli import main
 
-        assert main(["workflow", "next", str(project_root), "--json"]) == 0
+        project, _ = _accepted_book_project(tmp_path / "project")
+        assert main(["workflow", "next", str(project), "--json"]) == 0
         payload = json.loads(capsys.readouterr().out)
 
         assert isinstance(payload["action"], str)

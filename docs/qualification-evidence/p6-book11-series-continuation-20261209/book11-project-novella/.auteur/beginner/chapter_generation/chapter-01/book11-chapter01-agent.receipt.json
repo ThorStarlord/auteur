@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "book11-chapter01-agent",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book11-chapter01-agent",
+  "source_fingerprint": "9b16d8dbba6d20dc684dc9c16bcb82584fff13a6aea6b7c8bc38001e0ef2405a",
+  "request_id": "chapter-01-book11-chapter01-agent:88bd5bd85ffb0839",
+  "request_sha256": "88bd5bd85ffb0839117c93c1f122a762202dfe6491f6b8cf96c719c09d2af1f3",
+  "draft_version": 1,
+  "candidate_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+  "response_sha256": "1820dee644f3bb4099218dc2999a249dbd3b2859dab221355e9cd8b4a27b82f7",
+  "response_file": "book11-chapter01-agent.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

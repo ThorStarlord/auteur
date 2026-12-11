@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter23-continuity-20261208",
+  "chapter_index": 23,
+  "candidate_id": "chapter-23-c4-chapter23-continuity-20261208",
+  "source_fingerprint": "7a9dcd0acea578e0a91e1494c6b6bad078e70e730921d7b553244eae4d6fa6f4",
+  "request_id": "chapter-23-c4-chapter23-continuity-20261208:7cb0b31c819e52b8",
+  "request_sha256": "7cb0b31c819e52b8e018b7aa5721bd09d982d08ad76ffba0a88ebeaa33b1cc32",
+  "artistic_goal": "Finish the Chapter 23 continuity correction. The accepted Chapter 22 has no course correction. Remove all references that imply a correction or course change during that crossing, including the chart-room reference to the correction. Replace the duplicated opening arrival sentence with one clean, bounded arrival-record sentence. Preserve the accepted Chapter 23 plan, the clerk's first-hand admission, the open date and handoff, POV, length, and all other prose as closely as possible.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654",
+  "response_sha256": "597dadb9feb0b1254faea672cd3bf4be71bdc085f3dd779a426c47bdf8d0273a",
+  "response_file": "c4-chapter23-continuity-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

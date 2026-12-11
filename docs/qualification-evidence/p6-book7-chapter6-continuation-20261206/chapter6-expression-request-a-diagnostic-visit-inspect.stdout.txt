@@ -1,0 +1,63 @@
+Scene draft request-a-diagnostic-visit:prose_v001 (request-a-diagnostic-visit)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "request-a-diagnostic-visit:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "request-a-diagnostic-visit",
+      "revision": 1,
+      "content_hash": "sha256:0e66e08c364f61b8631cdf1a718c334f8058c3e07227faaca5cb551aa1991609",
+      "path": "chapters\\06\\scenes\\request-a-diagnostic-visit.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:9b1b6b97809e370675958f0e21ea28fac22975d1383ced1b0094da3621052995"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Request one separately authorized qualified inspection without extending prior access.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:3fed8f85d96153fa9eaec76321c02b8f149039a39e9c317c597fadf213735ef9",
+    "generated_at": "2026-12-06T17:54:33.453027+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "request-a-diagnostic-visit:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

@@ -1208,9 +1208,15 @@ class SeriesVerticalSliceService:
         )
 
     def derive_current_state_evidence(
-        self, book_number: int
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
     ) -> dict[str, CurrentStateEvidence]:
-        history = self.load_repeated_history_for_book(book_number)
+        if history is None:
+            history = self.load_repeated_history_for_book(book_number)
+        elif history.planning_book_number != book_number:
+            raise ValueError("Accepted history snapshot does not match the requested Book")
         evidence: dict[str, CurrentStateEvidence] = {}
         for bundle, realization_ref in zip(
             history.realizations, history.realization_refs, strict=True
@@ -1501,10 +1507,16 @@ class SeriesVerticalSliceService:
         snapshot = self.store.load_global_map(book_number)
         if snapshot is None:
             return None
+        history = self.load_repeated_history_for_book(book_number)
+        current_source_revisions = [
+            history.series_ref,
+            *history.book_refs,
+            *history.realization_refs,
+        ]
         current_refs = {
             ref.artifact_id: ref.revision for ref in snapshot.source_revisions
         }
-        stale = any(
+        stale = current_source_revisions != snapshot.source_revisions or any(
             (metadata := self.store.artifact_store.current(artifact_id)) is None
             or metadata.revision != revision
             for artifact_id, revision in current_refs.items()
@@ -1611,7 +1623,10 @@ class SeriesVerticalSliceService:
         return context
 
     def build_repeated_book_context(
-        self, book_number: int
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
     ) -> RepeatedBookPlanningContext:
         """Build current repeated continuity in memory without persisting it."""
         planning_entry = self.store.load_planning_entry(book_number)
@@ -1622,7 +1637,10 @@ class SeriesVerticalSliceService:
                 "before repeated continuity can be derived"
             )
 
-        history = self.load_repeated_history_for_book(book_number)
+        if history is None:
+            history = self.load_repeated_history_for_book(book_number)
+        elif history.planning_book_number != book_number:
+            raise ValueError("Accepted history snapshot does not match the requested Book")
         unknown_refs = [
             ref
             for ref in planning_intent.relevance_refs
@@ -1636,22 +1654,36 @@ class SeriesVerticalSliceService:
         context = select_repeated_continuity(
             history,
             planning_intent,
-            self.derive_current_state_evidence(book_number),
+            self.derive_current_state_evidence(book_number, history=history),
         )
         return context
 
-    def repeated_book_context_is_current(self, book_number: int) -> bool:
-        """Check a saved continuity context against current owner inputs without saving."""
+    def repeated_book_context_is_current(
+        self,
+        book_number: int,
+        *,
+        history: AcceptedHistorySnapshot | None = None,
+    ) -> bool:
+        """Check a saved continuity context or Map-derived Focus against current owner inputs."""
         if self.store.load_planning_entry(book_number) is None:
             return False
         saved = self.store.load_repeated_book_context(book_number)
         if saved is None:
             return False
         try:
-            expected = self.build_repeated_book_context(book_number)
+            expected = self.build_repeated_book_context(book_number, history=history)
         except ValueError:
             return False
-        return saved == expected
+        if saved == expected:
+            return True
+        if not saved.derivation_version.endswith("+global-map"):
+            return False
+        # Map-derived Focus shares the persisted context slot, but its validity follows the exact current Map.
+        snapshot = self.load_global_map(book_number)
+        planning_intent = self.store.load_book_planning_intent(book_number)
+        if snapshot is None or snapshot.freshness != "fresh" or planning_intent is None:
+            return False
+        return saved == select_focus_from_global_map(snapshot, planning_intent)
 
     def selected_repeated_decision_context(
         self, proposal_id: str, book_number: int
@@ -1733,9 +1765,13 @@ class SeriesVerticalSliceService:
         transition order. Only accepted facts are returned; proposed or
         unaccepted candidates never appear.
         """
-        return [ref for _book, _position, ref in self._accepted_fact_rows(
-            book_number
-        )]
+        return [ref for _book, _position, ref in self.list_accepted_fact_rows(book_number)]
+
+    def list_accepted_fact_rows(
+        self, book_number: int
+    ) -> list[tuple[int, int, AcceptedFactRef]]:
+        """Return accepted fact refs with their stable source-Book display position."""
+        return self._accepted_fact_rows(book_number)
 
     def _accepted_fact_rows(
         self, book_number: int
@@ -1783,7 +1819,7 @@ class SeriesVerticalSliceService:
         fallback and no alias system.
         """
         matches = []
-        for source_book, position, ref in self._accepted_fact_rows(book_number):
+        for source_book, position, ref in self.list_accepted_fact_rows(book_number):
             full = selection_token_display(
                 source_book, position, ref
             )

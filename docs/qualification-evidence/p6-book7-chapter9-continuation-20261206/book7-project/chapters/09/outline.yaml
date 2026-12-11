@@ -1,0 +1,104 @@
+scope: chapter
+chapter_index: 9
+chapter_summary: >-
+  Within the new one-visit authorization, a qualified inspector realigns the
+  retaining collar against the gate's fixed datum. Mara and Davin record the
+  after-position and confirm that no other equipment was adjusted. They close
+  the window without cycling the gate or claiming the correction has survived
+  tide pressure, leaving the next naturally occurring tide as the remaining test.
+scenes:
+  - scene_id: begin-the-correction-window
+    pov_character: Mara
+    location: Harbor flood gate, north service platform
+    summary: >-
+      Mara and Davin confirm that the new authorization covers one monitored
+      collar realignment before the next tide, with no other equipment changes.
+      The qualified inspector identifies the fixed datum and confirms the gate
+      will not be cycled during this visit.
+    key_events:
+      - Mara presents the separate current authorization and its stop condition.
+      - Davin records the start time and names the fixed datum before the inspector touches the collar.
+      - The inspector confirms that only the retaining collar may be adjusted during this window.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: alert to the risk that repair permission will be treated as recurring access
+        after: focused on carrying out only the current authorized correction
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Begins the specific correction under a fresh authorization without assuming future access.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: careful and expectant
+  - scene_id: realign-to-the-fixed-datum
+    pov_character: Davin
+    location: Harbor flood gate, retaining collar
+    summary: >-
+      The inspector adjusts the retaining collar so its setting refers to the
+      fixed datum rather than the copied bracket mark. Davin records the
+      before-and-after positions and the single authorized adjustment.
+    key_events:
+      - Davin checks the recorded copied mark against the retained scratch on the fixed datum.
+      - The inspector makes one collar adjustment to align with the fixed datum.
+      - Mara confirms no gate operation, pressure test, or additional equipment change was included.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: concerned that a precise adjustment could be confused with proof of lasting performance
+        after: confident that the record separates the correction from the untested next-tide result
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Records one authorized collar adjustment against a named datum and preserves the untested result as open.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concentrated and concerned
+  - scene_id: close-without-testing
+    pov_character: Mara
+    location: Harbor flood gate, north service platform
+    summary: >-
+      Mara reviews the record with the inspector before the single adjustment
+      window ends. The collar now references the fixed datum, but the gate has
+      not been run under tide pressure and the repair's performance remains
+      unverified.
+    key_events:
+      - The inspector records the final collar position and closes the authorized visit.
+      - Mara declines to describe the adjustment as proven until the next tide tests it naturally.
+      - Davin records that any further intervention or visit requires a separate current request.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: eager to offer the neighbors a finished repair
+        after: willing to share a completed adjustment with its remaining uncertainty visible
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares what was corrected without claiming the gate's next-tide performance in advance.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Closes the record at the end of the authorized interval without implying recurring access.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: restrained and watchful
+arc_pushes:
+  - Mara follows the evidence-based repair plan while preserving the boundary of the current authorization.
+  - Davin records the collar's new reference and distinguishes adjustment from proof under load.
+  - The gate is corrected once, but its performance at the next tide remains an open consequence.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The correction follows the identified mechanical reference error and assigns no personal intent.
+  - rule: No villain reveal.
+    how_honored: The visit contains a bounded mechanical adjustment without attributing motive.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The separate one-visit adjustment grant is checked and closed; any later access requires a new request.
+  - rule: No Series-ending resolution.
+    how_honored: The collar is realigned, but the next-tide result and future maintenance practice remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access
+  - Series-ending resolution
+estimated_chapter_tension: 6
+thematic_reinforcement: >-
+  A repair can be decisive about its reference while remaining honest about the
+  consequence that has not yet been observed.
+conflict_report: null

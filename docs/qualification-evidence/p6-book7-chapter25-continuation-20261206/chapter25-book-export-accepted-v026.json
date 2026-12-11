@@ -1,0 +1,30 @@
+{
+  "name": "chapter25-book-export-accepted-v026",
+  "captured_at": "2026-12-06T23:05:01.347517+00:00",
+  "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "export-book",
+    "book_01:accepted_v026",
+    "--project",
+    ".",
+    "--output",
+    "exports/the-gate-at-low-tide-accepted-v026.md"
+  ],
+  "returncode": 1,
+  "stdout": {
+    "path": "chapter25-book-export-accepted-v026.stdout.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "chapter25-book-export-accepted-v026.stderr.txt",
+    "bytes": 1918,
+    "sha256": "dea4ff40115017c169af65e1aae6bf43c3e5bc935e3f9f408031af03c0647f2b"
+  }
+}

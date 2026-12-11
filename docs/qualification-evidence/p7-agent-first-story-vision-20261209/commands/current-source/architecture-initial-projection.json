@@ -1,0 +1,585 @@
+{
+  "status": "ready",
+  "changed_sources": [],
+  "downstream_changed": false,
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-current-8c7d587908b34a2ba5ec3c3861fc3aa0\" --canvas canvas-mxhdivld-1 show",
+    "resume": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-current-8c7d587908b34a2ba5ec3c3861fc3aa0\" --canvas canvas-mxhdivld-1 resume",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A proposed governing Mystery uses recurring tide-chart comparisons to turn blank routes into evidence questions, not proof of a culprit. A primary chart-comparison engine renews when an old route is requested; the annual crossing festival is a subordinate return horizon. Chart patterns carry wonder, while concealment makes trust uneasy and an informed sharing choice can support earned hope. The cause of the blanks and any deliberate alteration remain open.",
+    "nodes": [
+      {
+        "id": "mystery_contract",
+        "title": "Mystery",
+        "category": "genre",
+        "summary": "A provisional governing contract: readers compare route records to understand what the changing blanks warrant, without assuming a culprit.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "charts_wonder",
+        "title": "Wonder in the charts",
+        "category": "reader_experience",
+        "summary": "The author asks for wonder in the charts. Pattern, tide and visible absence invite attention while their meaning remains open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "unease_around_trust",
+        "title": "Unease around trust",
+        "category": "reader_experience",
+        "summary": "The author asks for unease around trust. Hiding a chart pattern to protect the festival makes silence consequential.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "earned_hope",
+        "title": "Earned hope",
+        "category": "reader_experience",
+        "summary": "The author asks for earned hope. A working proposal is that hope grows through an informed shared choice, not a guaranteed return of every route.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "negative_space",
+        "title": "Negative space on tide charts",
+        "category": "aesthetic",
+        "summary": "Maps make repeated gaps visible through their route marks and surrounding detail; visual beauty can coexist with uncertainty about what a blank means.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "blank_route_trope",
+        "title": "The recurring blank route",
+        "category": "trope",
+        "summary": "A route that is blank in successive tide charts offers a changing piece of evidence; its absence does not prove who or what caused it.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "old_route_request_trope",
+        "title": "The requested old route",
+        "category": "trope",
+        "summary": "The sibling's request for an old route returns the charting question to the mapmaker and gives comparison a personal stake.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "recurring_chart_engine",
+        "title": "Chart comparison engine",
+        "category": "engine",
+        "summary": "Primary proposed engine: a new route request sends the mapmaker back across tide records; each comparison clarifies some evidence, leaves other uncertainty, and changes what the chart can responsibly promise.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "festival_pressure_engine",
+        "title": "Annual crossing return horizon",
+        "category": "engine",
+        "summary": "Subordinate proposed pressure: the annual crossing festival and next tide give the mapmaker a bounded time to decide what to share, without requiring disaster escalation.",
+        "scope": "whole_story",
+        "parent_id": "recurring_chart_engine"
+      },
+      {
+        "id": "chart_evidence_thread",
+        "title": "What the charts can establish",
+        "category": "thread",
+        "summary": "Across comparisons, the reader and mapmaker distinguish recorded change from missing evidence; the cause of the blanks remains unassigned until the material supports it.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trust_disclosure_thread",
+        "title": "Who may read an uncertain chart",
+        "category": "thread",
+        "summary": "The mapmaker's choice to conceal or share a pattern changes how the sibling and neighbors can use the map; this is a working relationship trajectory, not an established outcome.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "shared_knowledge_theme",
+        "title": "Protection and shared knowledge",
+        "category": "theme",
+        "summary": "A proposed thematic question: when does withholding uncertainty protect a community, and when does making the limits visible give people a fairer choice?",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "pattern_to_choice_structure",
+        "title": "Pattern to informed choice",
+        "category": "structure",
+        "summary": "A whole-story progression from visible chart differences, through comparison under the old-route request, to a decision about what to share before the next tide; no Chapter or act count is implied.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "blank-route-feeds-chart-engine",
+        "source": "blank_route_trope",
+        "target": "recurring_chart_engine",
+        "function": "gives each comparison a changing trace"
+      },
+      {
+        "id": "old-request-renews-comparison",
+        "source": "old_route_request_trope",
+        "target": "recurring_chart_engine",
+        "function": "returns a route for fresh comparison"
+      },
+      {
+        "id": "chart-engine-organizes-mystery",
+        "source": "recurring_chart_engine",
+        "target": "mystery_contract",
+        "function": "organizes evidence without presuming cause"
+      },
+      {
+        "id": "negative-space-shows-pattern",
+        "source": "negative_space",
+        "target": "blank_route_trope",
+        "function": "makes repeated absence visible"
+      },
+      {
+        "id": "pattern-carries-wonder",
+        "source": "recurring_chart_engine",
+        "target": "charts_wonder",
+        "function": "rewards attentive comparison"
+      },
+      {
+        "id": "concealment-creates-unease",
+        "source": "trust_disclosure_thread",
+        "target": "unease_around_trust",
+        "function": "makes withheld evidence relationally costly"
+      },
+      {
+        "id": "festival-bounds-decision",
+        "source": "festival_pressure_engine",
+        "target": "trust_disclosure_thread",
+        "function": "limits when the chart-sharing choice matters"
+      },
+      {
+        "id": "evidence-thread-clarifies-uncertainty",
+        "source": "chart_evidence_thread",
+        "target": "mystery_contract",
+        "function": "separates supported readings from guesses"
+      },
+      {
+        "id": "request-tests-trust",
+        "source": "old_route_request_trope",
+        "target": "trust_disclosure_thread",
+        "function": "turns a public record into a personal test"
+      },
+      {
+        "id": "sharing-enables-hope",
+        "source": "trust_disclosure_thread",
+        "target": "earned_hope",
+        "function": "lets an informed choice carry hope"
+      },
+      {
+        "id": "theme-emerges-from-disclosure",
+        "source": "trust_disclosure_thread",
+        "target": "shared_knowledge_theme",
+        "function": "makes protection and withholding comparable"
+      },
+      {
+        "id": "structure-connects-evidence-and-choice",
+        "source": "pattern_to_choice_structure",
+        "target": "recurring_chart_engine",
+        "function": "places comparison before the bounded decision"
+      }
+    ],
+    "phases": [
+      {
+        "id": "chart_pattern",
+        "title": "Notice the chart pattern",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "mystery_contract",
+            "basic_emotions": [
+              "surprise"
+            ],
+            "trope_functions": [
+              "The recurring blank creates a question without declaring intent."
+            ],
+            "structural_function": "Let chart difference invite inquiry while preserving uncertainty."
+          }
+        ],
+        "reader_experience": "Wonder comes first from a visible pattern whose meaning is not yet settled.",
+        "aesthetic": "Let chart marks and blank areas invite comparison rather than provide a coded answer.",
+        "narrative_function": "Make changing route records legible as a mystery mechanism, not as proof of sabotage.",
+        "transition": "A request for an older route supplies a specific comparison.",
+        "parallel_with": []
+      },
+      {
+        "id": "compare_route_records",
+        "title": "Compare the requested route",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "mystery_contract",
+            "basic_emotions": [
+              "surprise",
+              "fear"
+            ],
+            "trope_functions": [
+              "The old-route request tests what chart history can support."
+            ],
+            "structural_function": "Use repeat comparison to sharpen evidence and expose its limits."
+          }
+        ],
+        "reader_experience": "Wonder continues as comparisons deepen; unease appears when the mapmaker withholds the pattern.",
+        "aesthetic": "Reuse the same chart language so small differences carry weight.",
+        "narrative_function": "Bind route evidence to trust without naming a culprit or inventing a reveal.",
+        "transition": "The annual festival and next tide make the choice about sharing timely.",
+        "parallel_with": []
+      },
+      {
+        "id": "face_the_sharing_choice",
+        "title": "Decide what the chart can promise",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "mystery_contract",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Visible uncertainty changes how neighbors can choose a route."
+            ],
+            "structural_function": "Bring evidence and trust together at the author-stated decision."
+          }
+        ],
+        "reader_experience": "Unease around trust peaks as a private reading of the charts becomes a choice about what others may know.",
+        "aesthetic": "Show the difference between recorded route, provisional reading and blank without decorating uncertainty into certainty.",
+        "narrative_function": "Make the mapmaker's decision before the next tide depend on what the evidence supports.",
+        "transition": "The outcome of sharing determines what hope can honestly rest on.",
+        "parallel_with": []
+      },
+      {
+        "id": "earned_common_choice",
+        "title": "Earn hope without false certainty",
+        "order": 4,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "mystery_contract",
+            "basic_emotions": [
+              "joy"
+            ],
+            "trope_functions": [
+              "A bounded, informed choice can matter even if the chart pattern's cause stays open."
+            ],
+            "structural_function": "Resolve the present sharing decision while retaining only uncertainty the evidence cannot settle."
+          }
+        ],
+        "reader_experience": "Earned hope follows a choice made with visible limits; the Vision does not require every route to be restored.",
+        "aesthetic": "Let the charts remain useful records with acknowledged limits.",
+        "narrative_function": "Close the current decision on the author's stated horizon without inventing a culprit or festival outcome.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?",
+      "What does the returning sibling need from the old route beyond having it charted?"
+    ],
+    "open_question_ids": [
+      "q-chart-pattern-cause",
+      "q-sibling-route-need"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "provisional-engine-hierarchy",
+        "interpretation": "I read the recurring chart comparison as the primary mechanism and the festival as a subordinate time pressure, because the Vision centers changing charts and asks for a decision before the next tide.",
+        "affects": [
+          "recurring_chart_engine",
+          "festival_pressure_engine"
+        ],
+        "consequences": "This keeps new route requests renewing one mystery while the festival gives the choice a finite horizon; it does not require a separate festival plot or catastrophe.",
+        "alternative": "Treat the festival and chart inquiry as co-governing if the author wants the community gathering to generate its own equal share of narrative action.",
+        "author_decision_required": false
+      },
+      {
+        "id": "blank-routes-as-uncertain-evidence",
+        "interpretation": "I treat each blank as an observation whose cause is unknown, rather than as evidence of deliberate alteration.",
+        "affects": [
+          "blank_route_trope",
+          "recurring_chart_engine",
+          "chart_evidence_thread"
+        ],
+        "consequences": "The inquiry compares what is recorded and what is missing; the story can preserve a Mystery even if no culprit is chosen.",
+        "alternative": "The author may later decide that an actor deliberately changed a chart, but that would require evidence and a separate authorial choice.",
+        "author_decision_required": false
+      },
+      {
+        "id": "hope-through-shared-knowledge",
+        "interpretation": "I operationalize earned hope as a bounded choice made with honest uncertainty, rather than guaranteed restoration of every route.",
+        "affects": [
+          "earned_hope",
+          "trust_disclosure_thread",
+          "shared_knowledge_theme"
+        ],
+        "consequences": "A hopeful resolution can matter while the physical cause remains partly unknown.",
+        "alternative": "Hope could instead depend on a concrete route being restored if the author later prefers that outcome.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [
+      {
+        "id": "charts_wonder",
+        "emotion": "surprise",
+        "role": "primary",
+        "intended_effect": "Wonder in the charts, expressed as curiosity about a pattern before its cause is known.",
+        "eliciting_condition": "The same route records leave changing gaps whose significance can be compared but not presumed.",
+        "aesthetic_strategy": "Use negative space, route marks and repeated chart forms so attention discovers difference without an explanatory reveal.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "unease_around_trust",
+        "emotion": "fear",
+        "role": "supporting",
+        "intended_effect": "Unease around trust as the mapmaker hides a pattern while the sibling asks for an old route.",
+        "eliciting_condition": "A chart can be useful and incomplete at once, so withholding its limits affects another person's choice.",
+        "aesthetic_strategy": "Keep public chart detail and private interpretation distinct; let omissions be felt without asserting a culprit.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "earned_hope",
+        "emotion": "joy",
+        "role": "supporting",
+        "intended_effect": "Earned hope from an informed decision about what the charts can promise.",
+        "eliciting_condition": "The sharing choice acknowledges unresolved evidence while allowing others to act with it.",
+        "aesthetic_strategy": "End on a concrete difference in how uncertainty is shared, without promising every route returns.",
+        "provenance": "author_declared"
+      }
+    ],
+    "complex_emotions": [
+      {
+        "id": "chart_wonder",
+        "title": "Wondering attention",
+        "basic_emotions": [
+          "surprise",
+          "joy"
+        ],
+        "context": "Surprise at a route difference can coexist with pleasure in reading the chart, while the cause remains unsettled."
+      },
+      {
+        "id": "uncertain_trust",
+        "title": "Uneasy trust",
+        "basic_emotions": [
+          "fear",
+          "surprise"
+        ],
+        "context": "The mapmaker's concealment makes a familiar record feel less dependable without proving malicious intent."
+      }
+    ],
+    "genre_contracts": [
+      {
+        "genre_node_id": "mystery_contract",
+        "role": "governing",
+        "emotion_target_ids": [
+          "charts_wonder",
+          "unease_around_trust",
+          "earned_hope"
+        ],
+        "complex_emotion_ids": [
+          "chart_wonder",
+          "uncertain_trust"
+        ],
+        "trope_functions": [
+          "A repeated blank route invites comparison but does not identify a culprit.",
+          "The sibling's old-route request makes map history personally consequential.",
+          "The annual crossing festival gives a return horizon without requiring disaster escalation."
+        ],
+        "narrative_engine": "Each renewed route request lets the mapmaker compare tide records; each comparison clarifies some evidence, leaves other uncertainty, and changes what the chart can honestly promise. The annual crossing festival bounds the sharing decision before the next tide.",
+        "structural_pattern": "Move from visible route differences to repeated comparison, then from evidence to the decision about sharing. Resolve the current choice on the stated horizon while leaving unsupported causes unknown.",
+        "aesthetic_strategies": [
+          "Use recurring chart marks and negative space as readable evidence.",
+          "Let a consistent map language make small changes perceptible.",
+          "Keep chart observation distinct from the mapmaker's interpretation."
+        ],
+        "payoff_expectations": [
+          "Readers can tell what the charts show and what they do not establish.",
+          "The mapmaker makes a bounded decision about sharing the pattern before the next tide.",
+          "Hope is earned by a choice informed by uncertainty; a culprit or route restoration is not promised."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "candidate_request_sha256": "e2b71497bde4590fa88240463d54c031a2eaa51182377389b7e6fb42dc1ff0f0",
+  "review": null,
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [
+        "charts_wonder",
+        "earned_hope",
+        "unease_around_trust"
+      ],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": null,
+      "commitments": {}
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "blank_route_trope",
+        "chart_evidence_thread",
+        "charts_wonder",
+        "earned_hope",
+        "festival_pressure_engine",
+        "mystery_contract",
+        "negative_space",
+        "old_route_request_trope",
+        "pattern_to_choice_structure",
+        "recurring_chart_engine",
+        "shared_knowledge_theme",
+        "trust_disclosure_thread",
+        "unease_around_trust"
+      ],
+      "links": [
+        "blank-route-feeds-chart-engine",
+        "chart-engine-organizes-mystery",
+        "concealment-creates-unease",
+        "evidence-thread-clarifies-uncertainty",
+        "festival-bounds-decision",
+        "negative-space-shows-pattern",
+        "old-request-renews-comparison",
+        "pattern-carries-wonder",
+        "request-tests-trust",
+        "sharing-enables-hope",
+        "structure-connects-evidence-and-choice",
+        "theme-emerges-from-disclosure"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?",
+        "What does the returning sibling need from the old route beyond having it charted?"
+      ]
+    }
+  },
+  "collaboration": null,
+  "opportunities": {
+    "authority": "noncanonical_opportunity",
+    "count": 0,
+    "items": [],
+    "comparison": {
+      "governing_purpose_authority": "author_expressed",
+      "alternative_count": 0,
+      "alternatives": [],
+      "requires_author_decision": [],
+      "provisional_primary": null,
+      "working_selection_is_not_acceptance": true,
+      "note": "Artistic potential and intention fidelity are separate claims. An alternative is not better because it is more developed, and the expressed direction is not superior because it came first. Any alternative that would replace the author's purpose requires an explicit author decision. A provisional primary direction is a working selection under delegated goal discovery, never accepted Story Identity."
+    },
+    "note": "Incidental creative possibilities the agent noticed while doing the requested work. They are not defects, not required author decisions, and not accepted narrative meaning. Ignoring them is a complete response."
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 3,
+    "items": [
+      {
+        "id": "provisional-engine-hierarchy",
+        "interpretation": "I read the recurring chart comparison as the primary mechanism and the festival as a subordinate time pressure, because the Vision centers changing charts and asks for a decision before the next tide.",
+        "affects": [
+          "recurring_chart_engine",
+          "festival_pressure_engine"
+        ],
+        "consequences": "This keeps new route requests renewing one mystery while the festival gives the choice a finite horizon; it does not require a separate festival plot or catastrophe.",
+        "alternative": "Treat the festival and chart inquiry as co-governing if the author wants the community gathering to generate its own equal share of narrative action.",
+        "author_decision_required": false
+      },
+      {
+        "id": "blank-routes-as-uncertain-evidence",
+        "interpretation": "I treat each blank as an observation whose cause is unknown, rather than as evidence of deliberate alteration.",
+        "affects": [
+          "blank_route_trope",
+          "recurring_chart_engine",
+          "chart_evidence_thread"
+        ],
+        "consequences": "The inquiry compares what is recorded and what is missing; the story can preserve a Mystery even if no culprit is chosen.",
+        "alternative": "The author may later decide that an actor deliberately changed a chart, but that would require evidence and a separate authorial choice.",
+        "author_decision_required": false
+      },
+      {
+        "id": "hope-through-shared-knowledge",
+        "interpretation": "I operationalize earned hope as a bounded choice made with honest uncertainty, rather than guaranteed restoration of every route.",
+        "affects": [
+          "earned_hope",
+          "trust_disclosure_thread",
+          "shared_knowledge_theme"
+        ],
+        "consequences": "A hopeful resolution can matter while the physical cause remains partly unknown.",
+        "alternative": "Hope could instead depend on a concrete route being restored if the author later prefers that outcome.",
+        "author_decision_required": false
+      }
+    ],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [
+    {
+      "id": "charts_wonder",
+      "emotion": "surprise",
+      "experience_named_by_author": true,
+      "emotion_named_by_author": false
+    },
+    {
+      "id": "unease_around_trust",
+      "emotion": "fear",
+      "experience_named_by_author": true,
+      "emotion_named_by_author": false
+    },
+    {
+      "id": "earned_hope",
+      "emotion": "joy",
+      "experience_named_by_author": true,
+      "emotion_named_by_author": false
+    }
+  ],
+  "question_changes": null
+}

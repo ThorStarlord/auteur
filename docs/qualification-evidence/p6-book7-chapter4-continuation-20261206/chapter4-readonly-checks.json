@@ -1,0 +1,111 @@
+{
+  "source_head": "aa0f0ed8c7f30bfad826b694e62b271e1b45229a",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project_root": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "checks": [
+    {
+      "name": "chapter4-outline-validation",
+      "argv": [
+        "cartographer",
+        "validate",
+        "chapters/04/outline.yaml",
+        "--blueprint",
+        "blueprint.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter4-outline-validation.stdout.txt",
+        "bytes": 53,
+        "sha256": "f8231652f0291e733974859dcd4d176a9b060965a3b7c9a7e8a65956679a9b4a"
+      },
+      "stderr": {
+        "path": "chapter4-outline-validation.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter4-state-check",
+      "argv": [
+        "state",
+        "check",
+        ".",
+        "--outline",
+        "chapters/04/outline.yaml"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter4-state-check.stdout.txt",
+        "bytes": 3628,
+        "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+      },
+      "stderr": {
+        "path": "chapter4-state-check.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter4-book-expression-inspect",
+      "argv": [
+        "expression",
+        "inspect-book",
+        "book_01:expression_v004",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter4-book-expression-inspect.stdout.txt",
+        "bytes": 2791,
+        "sha256": "5d92105026f9532613ce45b6ac078615e12376e9100e25ef6c222dc10737f1f7"
+      },
+      "stderr": {
+        "path": "chapter4-book-expression-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter4-workflow-next",
+      "argv": [
+        "workflow",
+        "next",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter4-workflow-next.stdout.txt",
+        "bytes": 777,
+        "sha256": "d5880fa73300f85136f8c98cea636a33291e1792799419b30abb13e16043ceb8"
+      },
+      "stderr": {
+        "path": "chapter4-workflow-next.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "name": "chapter4-status",
+      "argv": [
+        "status",
+        "--project",
+        ".",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter4-status.stdout.txt",
+        "bytes": 2959,
+        "sha256": "8d26105b78a59c6db1e897d7b77ed42a06f7ef8a1f24d485a9261f2f9a2e3df4"
+      },
+      "stderr": {
+        "path": "chapter4-status.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

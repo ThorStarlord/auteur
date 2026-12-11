@@ -1,0 +1,48 @@
+{
+  "responsibility": "Suppress duplicate Beginner Chapter 1 handoff after explicit acceptance",
+  "source": {
+    "commit": "ac32d04dbe8c1d981815d91652b9f7ab5768b558",
+    "wheel": "wheel/auteur-1.0.0-py3-none-any.whl",
+    "wheel_sha256": "344d7d703ee50d15b596695ad3d69f53198404019d3ed0065046e72ed6b71a11",
+    "runtime_python": "3.12.8",
+    "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+    "pip_check": "No broken requirements found."
+  },
+  "project": {
+    "path": "../../c4-agent-first-architecture-20261207/project-chapter-continuation/",
+    "disposable": true,
+    "accepted_chapters": [1, 2],
+    "status_checks_are_read_only": true
+  },
+  "before": {
+    "wheel": "../installed-discovery-chapter-continuation-20261207/wheel/auteur-1.0.0-py3-none-any.whl",
+    "wheel_sha256": "a70146720255558c5f72186ae16197161685b902c3202ae5ec00fda2583c1976",
+    "beginner_workspace_status": "chapter_draft_ready",
+    "suggested_chapter_1_command_present": true,
+    "top_level_suggested_command_present": true,
+    "workflow_status_action_labels": ["Review reasoning findings"]
+  },
+  "after": {
+    "beginner_workspace_status": "chapter_accepted",
+    "suggested_chapter_1_command_present": false,
+    "top_level_suggested_command": null,
+    "workflow_status_action_labels": ["Review reasoning findings"],
+    "workflow_next_action": "Review reasoning findings"
+  },
+  "source_validation": {
+    "pytest": "Focused status/workflow/Beginner handoff slice passed at exit code 0.",
+    "ruff": "ruff check src/auteur/status.py tests/test_beginner_chapter_generation_handoff.py passed.",
+    "git_diff_check": "passed; Git reported the receipt's CRLF-to-LF normalization warning.",
+    "windows_pytest_cleanup": "Pytest passed and printed a Windows temp-pointer PermissionError from its atexit cleanup afterward."
+  },
+  "artifacts": [
+    "commands/00-before-old-wheel-status.json",
+    "commands/00-before-old-wheel-workflow-next.json",
+    "commands/01-before-old-wheel-workflow-status.json",
+    "commands/03-after-new-wheel-status.json",
+    "commands/03-after-new-wheel-workflow-status.json",
+    "commands/04-after-new-wheel-workflow-next.json",
+    "commands/05-build-install-validation.json"
+  ],
+  "claim_ceiling": "The accepted-Chapter status projection is implemented and verified from an installed wheel at the recorded source commit. The existing workflow action list was unchanged before and after; this fix removes the stale Beginner Chapter 1 command from status. No Chapter Expression, Book Expression, Book completion/export, full M1/M4/M6, release qualification, or human browser usability is established."
+}

@@ -1,0 +1,73 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: As the festival preparations advance, conflicting readings of the
+  old route become public. The mapmaker and sibling choose to publish only source-specific
+  marks and questions, accepting that the qualified record will not supply a complete
+  direction.
+scenes:
+- scene_id: competing-readings
+  pov_character: Mapmaker
+  location: crossing festival boards
+  summary: 'Two festival participants disagree about whether the old chart shows a
+    route that still continues: one treats its line as current, while the other treats
+    the newer blank as proof that it ended. The mapmaker asks what each page supports
+    and refuses to turn either interpretation into an established fact.'
+  key_events:
+  - One participant pins a copy that presents the old chart line as current.
+  - Another participant challenges the claim by pointing to the blank in the newer
+    chart.
+  - The mapmaker separates the two source-based observations from both conclusions.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: unease around trust
+- scene_id: qualified-public-record
+  pov_character: Mapmaker
+  location: crossing festival boards
+  summary: With festival directions expected from the board, the mapmaker and sibling
+    decide what they can publish without supplying an unsupported route answer. They
+    post the dated marks, identify the old chart as its own source, and keep the question
+    of continuation open while the bounded search remains unfinished.
+  key_events:
+  - The sibling asks whether to withdraw the earlier copy now that the public readings
+    conflict.
+  - The mapmaker and sibling agree on source-specific wording and preserve the unresolved
+    question.
+  - A participant declines to use the qualified copy as a complete direction, making
+    the limit of the record consequential.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: strained trust
+arc_pushes:
+- 'The chapter shows the public cost of the Chapter 3 search commitment: the mapmaker
+  must choose what the shared record can support while others want a complete direction.'
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart cause and sibling private need remain unresolved.
+- rule: Distinguish source from interpretation
+  how_honored: The old chart line and newer blank are recorded separately from claims
+    about whether the route continues.
+- rule: Do not replay a touched milestone
+  how_honored: The chapter develops the public consequence of the existing search
+    commitment without claiming that the search has resolved the chart.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: A public choice about what to publish changes whom the mapmaker
+  can reassure even when the missing fact stays unknown.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: v6-prepare-chapter-4-plan
+  request_id: chapter-04-plan-v6-prepare-chapter-4-plan:879890e700db8bf2
+  request_sha256: 879890e700db8bf2508829fb0b18891671e9cee0e6de30a230526ac366a3f310
+  source_fingerprint: 8199157ecff8b468d3ba9f4449ca335925f1d593cded600907335da800fd5bb4
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md

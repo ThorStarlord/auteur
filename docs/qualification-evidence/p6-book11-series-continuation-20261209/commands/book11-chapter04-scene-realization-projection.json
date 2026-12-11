@@ -1,0 +1,82 @@
+{
+  "chapter_index": 4,
+  "chapter_accepted": true,
+  "outline_sha256": "sha256:bc586ec21ba778c9b024d06ca62e15051f0ff92c201c1a2706eb511e2ffdf279",
+  "chapter_sha256": "fa2cc51840baadda17e4a73de5ae58816832547933db049111b68466ec54f68c",
+  "scenes": [
+    {
+      "scene_id": "scene_04_01",
+      "source_scene_id": "scene-04-01",
+      "projection_scene_id": "scene-04-01",
+      "plan": {
+        "scene_id": "scene-04-01",
+        "pov_character": "Inez Vale",
+        "location": "shared courtyard",
+        "summary": "Inez lays her dated observations onto a hand-drawn plan of the courtyard, gate, public walkway, and visible parapet edge. The arrangement makes a local turn plausible, but the readings were not simultaneous; when she tries to label the vane faulty, she recognizes that the phrase could turn an incomplete comparison into needless work.",
+        "key_events": [
+          "Inez places each recorded direction beside the location and time where she observed it.",
+          "She sketches the visible parapet edge from the shared courtyard without entering the roof or maintenance area.",
+          "A line linking the open walkway reading with the courtyard curl seems persuasive, but she marks it as a hypothesis because timing remains uncontrolled.",
+          "She writes and then crosses out a tentative vane-fault label, preserving the difference between an observation and an actionable claim."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "interpretation of the mismatch",
+            "before": "The vane and courtyard ribbon disagree, and several physical explanations remain possible.",
+            "after": "The neighboring parapet is a testable location hypothesis, while the evidence still does not support calling the vane faulty."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "concentrated uncertainty"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    },
+    {
+      "scene_id": "scene_04_02",
+      "source_scene_id": "scene-04-02",
+      "projection_scene_id": "scene-04-02",
+      "plan": {
+        "scene_id": "scene-04-02",
+        "pov_character": "Inez Vale",
+        "location": "adjoining public walkway and shared courtyard threshold",
+        "summary": "Inez makes one bounded comparison with the same hand-held ribbon at a low, steady height, following the public ground-level line nearest the visible parapet edge and then the courtyard threshold. The ribbon turns inward near the threshold, sharpening the spatial question without controlling for a changing gust.",
+        "key_events": [
+          "Inez chooses one public-ground position from which the parapet edge and courtyard threshold remain visible.",
+          "She uses only the same hand-held ribbon and notebook, keeps the ribbon below window height, and records each observation by place and time.",
+          "The ribbon streams on the open side and curls toward the courtyard wall at the threshold; Inez records the sequence without calling it proof of a local eddy.",
+          "She recognizes that another uncontrolled repeat would not settle the timing question, and commits to one final, finite comparison before making any claim about a repair or cause.",
+          "She leaves Nessa out of the inquiry and assigns no continuing observation task to herself or anyone else."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "investigative commitment",
+            "before": "She has a plausible spatial hypothesis but no fair way to separate it from timing.",
+            "after": "She chooses one final bounded comparison of the suspected boundary and accepts that the result may remain inconclusive."
+          }
+        ],
+        "arc_advancements": [
+          {
+            "character": "Inez Vale",
+            "milestone_touched": "The point of no return.",
+            "delta_pct": 25
+          }
+        ],
+        "estimated_tension": 7,
+        "emotional_tone": "determined restraint"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": null
+    }
+  ],
+  "author_acceptance_required": true
+}

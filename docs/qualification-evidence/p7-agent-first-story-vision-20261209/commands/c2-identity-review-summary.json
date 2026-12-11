@@ -1,0 +1,56 @@
+{
+  "primary_surface_before_review": "story_identity",
+  "identity_candidate": {
+    "direction_id": "direction:4103e2679907a171",
+    "title": "The inward cost",
+    "core_answer": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+    "story_type": {
+      "medium": "novel",
+      "mode": "other",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": null
+    },
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "rising",
+      "secondary": [],
+      "avoid": [],
+      "primary_emotional_promise": "curiosity",
+      "secondary_palette": [],
+      "avoided_experiences": [],
+      "emotional_trajectory": null,
+      "genre_emotion_stack": null,
+      "pov_experience_contracts": null
+    },
+    "central_engine": {
+      "want": "Resolve the pressure without losing themselves.",
+      "resistance": "The protagonist's own fear and self-protection.",
+      "conflict": "The need to act against the fear of what acting will cost.",
+      "stakes": "The protagonist's sense of who they are.",
+      "change": "The protagonist accepts a changed self to move forward."
+    },
+    "source_component_ids": [],
+    "authority_status": "PROPOSED / NOT CANON"
+  },
+  "review": {
+    "stage": "story_identity",
+    "opened": true,
+    "review_available": true,
+    "ready_to_accept": true,
+    "blockers": [],
+    "synthesis": "Story Identity review is represented by the selected direction and its promotion preview.",
+    "card_summaries": []
+  },
+  "mapping_preview_ready": true,
+  "available_actions_after_review": [
+    "open-review:discover",
+    "open-revision:discover",
+    "accept-identity"
+  ],
+  "canonical_refs_after_review": [
+    "story_direction"
+  ],
+  "accepted_identity": false
+}

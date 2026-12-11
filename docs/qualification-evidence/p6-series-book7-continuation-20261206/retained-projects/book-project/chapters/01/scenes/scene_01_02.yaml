@@ -1,0 +1,109 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: day_1_late_morning
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_01
+pov_character_id: Inez Vale
+participants:
+- Inez Vale
+- Nessa Flores
+- Ren Ito
+goal:
+  actor_id: Inez Vale
+  objective: Set a reliable starting point for a physical water-path observation.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The garden has no precise instrument for comparing the level, and Ren
+    will not take on a continuing watch.
+  rationale: null
+turn:
+  type: discovery
+  event: Inez uses the same measured jug to refill the basin and marks the starting
+    line while Ren declines repeat checks.
+  impact: The observation can compare the same amount against a visible mark without
+    relying on future labor.
+decision:
+  actor_id: Inez Vale
+  choice: Use a consistent jug, record the level, and leave the remaining check within
+    the present inspection.
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added:
+  - The inspection records a measured refill and a marked starting level.
+  - Ren declines ongoing checks and repeated date verification.
+  knowledge_questioned: []
+  emotional_shifts:
+    Inez Vale: patience replaces pressure for an immediate explanation
+  consequences:
+  - The water path, rather than a missing date, will be observed during the permitted
+    visit.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    attention:
+      state: focused on bounded observation
+      intensity: high
+      rationale: The offer and the limited date check have been made explicit.
+exit_state:
+  knowledge:
+  - what: The earlier Book 6 invitation does not grant permission for this inspection.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current waterline is below the previous dated chalk mark.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A fresh one-day offer permits this inspection and ends when the inspection
+      is done.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Ren confirms only the one posted date Inez asked him to check.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The inspection records a measured refill and a marked starting level.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Ren declines ongoing checks and repeated date verification.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    attention:
+      state: patient and attentive
+      intensity: moderate
+      rationale: A repeatable starting point exists; no continuing check is assigned.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Ren's contribution ends with the requested date and his stated boundary; do
+  not create a standing role.
+tags:
+- measurement
+- bounded-labor

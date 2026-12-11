@@ -1,0 +1,39 @@
+candidate_id: last-channel:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: last-channel
+  revision: 1
+  content_hash: sha256:2afa317798a737327ef41034822a4fac75b42db731a9582595cb752565bf7c7c
+  path: chapters\16\scenes\last-channel.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f5ae15f4eee8e421856cf790565566c33602fc8e48cc4858da9802cf9657d988
+generated_at: '2026-12-08T05:39:30.611286+00:00'
+accepted_at: '2026-12-08T05:39:44.557754+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

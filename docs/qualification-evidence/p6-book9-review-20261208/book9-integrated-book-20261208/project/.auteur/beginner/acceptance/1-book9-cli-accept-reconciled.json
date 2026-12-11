@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72",
+  "chapter_index": 1,
+  "command_id": "book9-cli-accept-reconciled",
+  "status": "complete"
+}

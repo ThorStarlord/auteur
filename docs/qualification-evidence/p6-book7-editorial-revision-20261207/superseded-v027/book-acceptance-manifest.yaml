@@ -1,0 +1,16 @@
+artifact_type: book_acceptance_transaction_manifest
+acceptance_id: book_acceptance_34d4bdf8d9a1bcb6b9aac401cadf49fe
+accepted_book_expression_id: book_01:accepted_v027
+accepted_book_revision: 27
+staged_artifacts:
+- book_revision.yaml
+- acceptance_record.yaml
+- pointer.yaml
+targets:
+  book_revision: book\expression\book_book_01_v027_accepted.yaml
+  acceptance_record: book\expression\reconciliation\acceptances\book_acceptance_34d4bdf8d9a1bcb6b9aac401cadf49fe.yaml
+  manifest: book\expression\reconciliation\acceptances\manifests\book_acceptance_34d4bdf8d9a1bcb6b9aac401cadf49fe.yaml
+  pointer: book\expression\accepted-book-pointer.yaml
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

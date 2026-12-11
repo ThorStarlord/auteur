@@ -88,18 +88,29 @@ def build_scene_prompt(scene_path: Path, constraints: dict[str, Any] | Expressio
         "decision", "outcome", "knowledge", "emotional_changes", "arc_realizations",
     ]
     facts = {key: data.get(key) for key in canonical_keys if key in data}
-    return "\n".join([
+    sections = [
         "# CANONICAL FACTS",
         yaml.safe_dump(facts, sort_keys=False).rstrip(),
         "",
         "# EXPRESSION CONSTRAINTS",
         yaml.safe_dump(constraints_model.model_dump(exclude_none=True, mode="json"), sort_keys=False).rstrip(),
+    ]
+    notes = data.get("notes")
+    if isinstance(notes, str) and notes.strip():
+        sections.extend([
+            "",
+            "# SOURCE-BOUND DRAFTING NOTES",
+            "Use these notes as bounded scene-planning context. Preserve their authority labels and leave omitted or unresolved details open.",
+            notes.strip(),
+        ])
+    sections.extend([
         "",
         "# EXPRESSION FREEDOM",
         "You may choose wording, dialogue, imagery, rhythm, sensory rendering, interiority, paragraphing, and local pacing.",
         "Do not change the Scene Realization, Blueprint, Chapter Outline, Story Identity, or Bible.",
         "Return prose only.",
     ])
+    return "\n".join(sections)
 
 
 def render_scene_bard_prompt(scene_path: Path, constraints: dict[str, Any] | ExpressionConstraints | None = None) -> tuple[str, str]:
@@ -148,6 +159,8 @@ class ExpressionStore:
             raise ValueError("source Scene Realization must be accepted")
         if status.health != "valid":
             raise ValueError("source Scene Realization is invalid")
+        if status.freshness != "fresh":
+            raise ValueError("source Scene Realization must be fresh")
         return status, scene_path
 
     def _next_revision(self, scene_path: Path) -> int:
@@ -357,7 +370,7 @@ class ExpressionStore:
             fact_text = fact.get("what", "") if isinstance(fact, dict) else str(fact)
             if fact_text and re.search(rf"\b(?:knew|knows|remembered)\s+(?:that\s+)?{re.escape(fact_text)}\b", prose, re.IGNORECASE) and fact_text.lower() not in known_facts:
                 findings.append({"code": "unavailable_knowledge", "severity": "error", "confidence": "high", "message": f"prose asserts unavailable POV knowledge: {fact_text}", "recommended_action": "attribute the information to a source, conceal it, or revise the Scene knowledge state"})
-        if re.search(r"\b(?:jon|he)\s+(?:privately\s+)?(?:knew|remembered)\b", prose, re.IGNORECASE) and data.get("pov_character_id") not in {"jon", None}:
+        if re.search(r"(?<!whether )\b(?:jon|he)\s+(?:privately\s+)?(?:knew|remembered)\b", prose, re.IGNORECASE) and data.get("pov_character_id") not in {"jon", None}:
             findings.append({"code": "private_knowledge_exposure", "severity": "warning", "confidence": "high", "message": "limited POV prose exposes another character's private knowledge", "recommended_action": "attribute the knowledge to dialogue/action or make the perspective explicit"})
         if realization_evidence and realization_evidence.get("knowledge_disclosures"):
             for item in realization_evidence["knowledge_disclosures"]:

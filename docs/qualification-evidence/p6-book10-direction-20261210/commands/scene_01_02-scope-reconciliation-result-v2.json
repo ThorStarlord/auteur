@@ -1,0 +1,137 @@
+{
+  "completed": {
+    "chapter_index": 1,
+    "scene_id": "scene_01_02",
+    "command_id": "glass-hour-scene_01_02-scope-reconcile",
+    "candidate": {
+      "id": "scene_01_02",
+      "chapter_id": "chapter_01",
+      "status": "ready",
+      "narrative_position": 2,
+      "story_time": "the same late afternoon, as Inez joins",
+      "temporal_relation": {
+        "parallel_with": [],
+        "follows_scene": "scene_01_01"
+      },
+      "pov_character_id": "nessa_flores",
+      "participants": [
+        "nessa_flores",
+        "inez_vale"
+      ],
+      "goal": {
+        "actor_id": "nessa_flores",
+        "objective": "Test whether an ordinary blank card can reproduce the stripe and invite a bounded comparison.",
+        "rationale": null
+      },
+      "opposition": {
+        "source_id": "external",
+        "pressure": "The fading sun and small changes in card angle soften or shift the projected line.",
+        "rationale": null
+      },
+      "turn": {
+        "type": "discovery",
+        "event": "A blank index card produces a narrow band on the same wall while the lobby remains empty.",
+        "impact": "The light can be reproduced without a person crossing, though the exact geometry still needs comparison."
+      },
+      "decision": {
+        "actor_id": "nessa_flores",
+        "choice": "Invite Inez for one test and keep the comparison on the card, light, and visible surfaces.",
+        "rationale": null
+      },
+      "outcome": {
+        "result": "success",
+        "knowledge_added": [
+          "A blank card at the recurring solar angle can reproduce a narrow band of light on the lobby wall while the lobby is empty."
+        ],
+        "knowledge_questioned": [],
+        "emotional_shifts": {},
+        "consequences": [
+          "Inez joins by invitation; this scene creates no monitoring role or continuing duty."
+        ],
+        "arc_beats_realized": []
+      },
+      "entry_state": {
+        "knowledge": [
+          {
+            "what": "The lobby stripe has appeared at nearly the same late hour on several evenings and seems to approach the locked door from the elevator viewpoint.",
+            "how_known": "perceived",
+            "degree": "probable",
+            "source": "chapter_position"
+          },
+          {
+            "what": "Ribbed courtyard glass and the stair rail lie between the sunlight and the painted lobby wall.",
+            "how_known": "perceived",
+            "degree": "certain",
+            "source": "chapter_position"
+          },
+          {
+            "what": "Nessa wants the role to include decisions she can make without asking three people for approval.",
+            "how_known": "learned",
+            "degree": "certain",
+            "source": "chapter_position"
+          }
+        ],
+        "emotional": {
+          "curiosity": {
+            "state": "attentive curiosity",
+            "intensity": "moderate",
+            "rationale": null
+          }
+        }
+      },
+      "exit_state": {
+        "knowledge": [
+          {
+            "what": "The lobby stripe has appeared at nearly the same late hour on several evenings and seems to approach the locked door from the elevator viewpoint.",
+            "how_known": "perceived",
+            "degree": "probable",
+            "source": "chapter_position"
+          },
+          {
+            "what": "Ribbed courtyard glass and the stair rail lie between the sunlight and the painted lobby wall.",
+            "how_known": "perceived",
+            "degree": "certain",
+            "source": "chapter_position"
+          },
+          {
+            "what": "A blank card at the recurring solar angle can reproduce a narrow band of light on the lobby wall while the lobby is empty.",
+            "how_known": "perceived",
+            "degree": "certain",
+            "source": "chapter_position"
+          },
+          {
+            "what": "Nessa wants the role to include decisions she can make without asking three people for approval.",
+            "how_known": "learned",
+            "degree": "certain",
+            "source": "chapter_position"
+          }
+        ],
+        "emotional": {
+          "curiosity": {
+            "state": "pattern testing through chosen collaboration",
+            "intensity": "moderate",
+            "rationale": null
+          }
+        }
+      },
+      "realizes_arc_beats": [],
+      "setups_created": [],
+      "payoffs_triggered": [],
+      "notes": "Inez?s earlier offer to wait for Nessa?s invitation supplies context; this scene still records one invited test and no continuing role.",
+      "tags": []
+    },
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "05705415daa54f53522d4d88bfcd72d5b74d8d29ac659d0de894b038eae33011",
+    "replayed": false
+  },
+  "accepted": {
+    "chapter_index": 1,
+    "scene_id": "scene_01_02",
+    "accepted": true,
+    "replayed": false,
+    "revision": 2,
+    "content_hash": "sha256:c8fce76b267c2034c6f93c38c4afb86f6277ec1e84fb516a1f48a49a7a2dcaa8",
+    "health": "valid",
+    "freshness": "fresh"
+  }
+}

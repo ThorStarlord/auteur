@@ -1,0 +1,10 @@
+{
+  "chapter_index": 5,
+  "scene_id": "scene_05_02",
+  "command_id": "book11-ch05-scene02",
+  "request_id": "scene_05_02-book11-ch05-scene02:f50b3bba1f5ef497",
+  "request_sha256": "f50b3bba1f5ef49774a9eb38c7184df8a549657316090e88b73b49ab9f0da40b",
+  "request_path": ".auteur/beginner/scene_realization/chapter-05/scene_05_02/book11-ch05-scene02.request.json",
+  "response_path": ".auteur/beginner/scene_realization/chapter-05/scene_05_02/book11-ch05-scene02.response.json",
+  "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_05_02 from the exact request at .auteur/beginner/scene_realization/chapter-05/scene_05_02/book11-ch05-scene02.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+}\n

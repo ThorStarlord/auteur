@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-discovery-grounding/commands/select-direction",
+  "payload": {
+    "workspace_id": "workspace-c2-discovery-grounding",
+    "expected_session_version": 4,
+    "command_id": "c2-grounding-select-trust-sharing",
+    "payload": {
+      "direction_id": "direction:4f2411891d8f2853"
+    }
+  }
+}

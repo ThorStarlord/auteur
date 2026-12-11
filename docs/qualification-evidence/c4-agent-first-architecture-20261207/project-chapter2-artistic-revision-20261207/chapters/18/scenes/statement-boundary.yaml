@@ -1,0 +1,40 @@
+id: scene_18_02
+chapter_id: chapter_18
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ statement-boundary\ncanonical_scene_id: scene_18_02\naccepted_plan_path: chapters/18/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_18\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:7f71f1b3205d5380ac8f221b24892c9d0e83ab69e6ea8b9deba8be1b53106325\nplan_request_id:\
+  \ chapter-18-plan-c4-chapter18-plan-20261208:99236d3b491e9611\nplan_request_sha256:\
+  \ 99236d3b491e961170718cedde3a9656bd19b98cd3493a843fd6464ad258e29f\nscene_plan:\n\
+  \  scene_id: statement-boundary\n  pov_character: Lysa\n  location: landing beside\
+  \ the ferry\n  summary: Lysa asks whether she may preserve the master's answer beside\
+  \ her own timed\n    observations. He agrees to the wording that identifies it as\
+  \ his statement while\n    keeping his original ledger in his custody. She leaves\
+  \ with a clearer account\n    of this decision but no explanation of the pale line.\n\
+  \  key_events:\n  - Lysa proposes a separate note that attributes the correction\
+  \ basis to the master.\n  - The master confirms the attribution but keeps his ledger\
+  \ in his custody.\n  - Lysa distinguishes his reported reason from her direct observations.\n\
+  \  - She identifies the chart's documented use and source history as still-open\
+  \ questions.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 7\n  emotional_tone: unresolved resolve\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

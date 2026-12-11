@@ -1,0 +1,31 @@
+{
+  "invocation": "auteur.cli.main",
+  "argv": [
+    "plan",
+    "render",
+    "blueprint.yaml",
+    "4",
+    "--project",
+    "."
+  ],
+  "returncode": 0,
+  "project_root": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_head": "52f6600aa41968aec41f363a0f3fe328b57aaf83",
+  "source_module": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+  "source_tracked_tree_clean": true,
+  "stdout_encoding": "utf-8",
+  "stdout_bytes": 20394,
+  "stdout_sha256": "0dd818e395cb05b99738d9a146921a81e7db5c875264c48ae052c50e41563a40",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "writes_outline": false,
+  "continuity_chapters": [
+    1,
+    2,
+    3
+  ],
+  "matched_blueprint_milestones": [
+    "Mara: Finds that the old notes omit whether the copied mark is the fixed datum.",
+    "Davin: Recognizes that a complete-looking log does not identify its measurement reference."
+  ]
+}

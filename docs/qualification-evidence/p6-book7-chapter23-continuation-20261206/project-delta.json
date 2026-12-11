@@ -1,0 +1,196 @@
+{
+  "artifact_id": "p6-book7-chapter23-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 654,
+  "reconstructed_predecessor_file_count": 628,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_23.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "37c44208a2207462c76d995897b6a7c772f61b2504b95a92dbe163addc60e994"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/each-card-stays-its-own.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "8b1a98ef30f6d66a4fd4b2d1e868598b49b2fa1b9611f2fc4375494f0c4b6f56"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/make-the-legend-small.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "0eaf1ced05ff9906c32197b51828ff4d9cb78ca99d9c30d840e100140c3db72f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_23/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "37c44208a2207462c76d995897b6a7c772f61b2504b95a92dbe163addc60e994"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/each-card-stays-its-own/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "8b1a98ef30f6d66a4fd4b2d1e868598b49b2fa1b9611f2fc4375494f0c4b6f56"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/make-the-legend-small/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "0eaf1ced05ff9906c32197b51828ff4d9cb78ca99d9c30d840e100140c3db72f"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/two-tides-are-not-a-promise/000001.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "aee6528b6e7c856361883cefe30ad20bb07e3824085a68d7ddf7369ea0f933fa"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/two-tides-are-not-a-promise.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "aee6528b6e7c856361883cefe30ad20bb07e3824085a68d7ddf7369ea0f933fa"
+    },
+    {
+      "path": "book7-project/book/expression/book_v023.md",
+      "change": "added",
+      "bytes": 112029,
+      "sha256": "5f95617696c5eadab0e7657aac01022ec949245d5fd68e2eab2745522291c86d"
+    },
+    {
+      "path": "book7-project/book/expression/book_v023.yaml",
+      "change": "added",
+      "bytes": 5115,
+      "sha256": "8eff6ded886cb7fba2f9c508f483bc895314b2cda646850891583b7d0ee56e93"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 351,
+      "sha256": "244fd687fae60ae16a8b057d68964f9aeb0fa109ec196f1372f9a6d414a514aa"
+    },
+    {
+      "path": "book7-project/chapters/23/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2207,
+      "sha256": "5cde47c15b25c871d03fddabffe86f58f69e71192c51993e7c4cbee578e1b36f"
+    },
+    {
+      "path": "book7-project/chapters/23/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3244,
+      "sha256": "d50f95423d8cb5494fd6abc4eccd6d9c94ac27cc48dd61baf5ee0de7f21efd77"
+    },
+    {
+      "path": "book7-project/chapters/23/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2207,
+      "sha256": "5cde47c15b25c871d03fddabffe86f58f69e71192c51993e7c4cbee578e1b36f"
+    },
+    {
+      "path": "book7-project/chapters/23/outline.yaml",
+      "change": "added",
+      "bytes": 7311,
+      "sha256": "831f7bb89e81f4df57a834b92600ceccc1e048bfbeffc008b0c8b179b3c6191f"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/each-card-stays-its-own.yaml",
+      "change": "added",
+      "bytes": 1479,
+      "sha256": "2770aa5efcdd79459f88fec4123f8721b405eca879ad58316ed652e4a1e39fb2"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/each-card-stays-its-own/accepted.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "b60526da5f10e2a05619aab436c8281bd783c093d0cd341c4d0d59002a417b53"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/each-card-stays-its-own/prose_v001.md",
+      "change": "added",
+      "bytes": 941,
+      "sha256": "0e96a9af39fc20cfc5166eba1dc24b31a23dc9c1fe3f56a64a52439d0173f991"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/each-card-stays-its-own/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "b60526da5f10e2a05619aab436c8281bd783c093d0cd341c4d0d59002a417b53"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/make-the-legend-small.yaml",
+      "change": "added",
+      "bytes": 1448,
+      "sha256": "2ce81cfea8033d57bf959e75b5b31db0e7e75de0a491d9b1663d3ee81c97c2e3"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/make-the-legend-small/accepted.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "7fe3aa922a9f7345c30a1595411aa9ec95d63d16aa1c26162d99f57a036eed0c"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/make-the-legend-small/prose_v001.md",
+      "change": "added",
+      "bytes": 951,
+      "sha256": "1eef7da87e2710e02c26702100d2211997d802d3ea4c178edabb3633cad1233c"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/make-the-legend-small/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "7fe3aa922a9f7345c30a1595411aa9ec95d63d16aa1c26162d99f57a036eed0c"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/two-tides-are-not-a-promise.yaml",
+      "change": "added",
+      "bytes": 1265,
+      "sha256": "d77f85d86921d29866598496ced9e304b696c8c54a362736a8994e1952291b0c"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/two-tides-are-not-a-promise/accepted.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "a4e350975d94bb268faecc5d673f01508122644b49099f3936570088298ef866"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/two-tides-are-not-a-promise/prose_v001.md",
+      "change": "added",
+      "bytes": 966,
+      "sha256": "bbd6a7de9ff9d3527aeb07686a08e144a4f1a2b3439b088ded23e9a61c34e1f6"
+    },
+    {
+      "path": "book7-project/chapters/23/scenes/two-tides-are-not-a-promise/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "a4e350975d94bb268faecc5d673f01508122644b49099f3936570088298ef866"
+    }
+  ]
+}

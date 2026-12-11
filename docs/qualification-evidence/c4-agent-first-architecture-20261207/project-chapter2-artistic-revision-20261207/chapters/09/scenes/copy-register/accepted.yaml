@@ -1,0 +1,39 @@
+candidate_id: copy-register:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: copy-register
+  revision: 1
+  content_hash: sha256:b5220116b15f0491c8999162a0fc3cb377b49654ac32c32bcb5fca7fb6c20d9b
+  path: chapters\09\scenes\copy-register.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:4ce1d68486f4fefe3ceb5b732fcaee0accbdc59034e0597e6b492a34aec8ae53
+generated_at: '2026-12-08T01:57:19.142890+00:00'
+accepted_at: '2026-12-08T01:57:20.207728+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,63 @@
+Scene draft separate-the-evidence:prose_v001 (separate-the-evidence)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "separate-the-evidence:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "separate-the-evidence",
+      "revision": 1,
+      "content_hash": "sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa",
+      "path": "chapters\\03\\scenes\\separate-the-evidence.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:56d88641c0759366101546f36550ccf63d7b78f15fef603689348bb37ff07aaf"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Carry the evidence limit into a next question without renewing permission or deciding a repair.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a",
+    "generated_at": "2026-12-06T16:15:11.272432+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "separate-the-evidence:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

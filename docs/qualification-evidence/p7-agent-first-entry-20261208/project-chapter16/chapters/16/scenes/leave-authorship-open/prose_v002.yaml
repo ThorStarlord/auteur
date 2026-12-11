@@ -1,0 +1,39 @@
+candidate_id: leave-authorship-open:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: leave-authorship-open
+  revision: 2
+  content_hash: sha256:2fc882da97e46b29cef7811ca86f6245fdd03cdc3c7a8c171db3b903ef8d6298
+  path: chapters\16\scenes\leave-authorship-open.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:fd1ec8cae550130b55636a9bddeedbdeb1f5705012df97bca57601257c98be3f
+generated_at: '2026-12-09T08:42:07.562146+00:00'
+accepted_at: '2026-12-09T08:42:10.218941+00:00'
+accepted_by: delegated simulated author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

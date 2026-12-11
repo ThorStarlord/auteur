@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from enum import Enum
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 
 import yaml
 
@@ -320,11 +320,30 @@ class ArtifactStore:
                     specs.append(DependencySpec("blueprint", "blueprint", blueprint, DependencyKind.STRUCTURAL, DependencySource.INFERRED, fields, Projection(id="blueprint.chapter", version=1, fields=fields)))
                 if chapter_id:
                     chapter_path = next((candidate for candidate in (self.project / f"{chapter_id}.yaml", self.project / "chapters" / str(chapter_id) / "outline.yaml") if candidate.exists()), None)
+                    chapter_number = str(chapter_id).removeprefix("chapter_")
+                    if chapter_path is None and chapter_number.isdigit():
+                        chapter_path = next((
+                            candidate for candidate in self.project.glob("chapters/*/outline.yaml")
+                            if candidate.parent.name.isdigit() and int(candidate.parent.name) == int(chapter_number)
+                        ), None)
                     if chapter_path:
-                        specs.append(DependencySpec(str(chapter_id), "chapter_outline", chapter_path, DependencyKind.STRUCTURAL, DependencySource.INFERRED))
+                        specs.append(DependencySpec(self._artifact_id(chapter_path), "chapter_outline", chapter_path, DependencyKind.STRUCTURAL, DependencySource.INFERRED))
                 follows = ((data.get("temporal_relation") or {}).get("follows_scene"))
                 if follows:
                     previous = next((candidate for candidate in (path.parent / f"{follows}.yaml", self.project / "scenes" / f"{follows}.yaml") if candidate.exists()), None)
+                    if previous is None:
+                        matches = []
+                        for candidate in path.parent.glob("*.yaml"):
+                            if candidate.resolve() == path.resolve():
+                                continue
+                            try:
+                                candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
+                            except (OSError, yaml.YAMLError):
+                                continue
+                            if isinstance(candidate_data, dict) and candidate_data.get("id") == follows:
+                                matches.append(candidate)
+                        if len(matches) == 1:
+                            previous = matches[0]
                     if previous:
                         specs.append(DependencySpec(str(follows), "scene_realization", previous, DependencyKind.STATE_ORDER, DependencySource.INFERRED))
             except (OSError, yaml.YAMLError):
@@ -390,6 +409,46 @@ class ArtifactStore:
         return self._write(metadata)
 
     def status(self, path: Path, artifact_type: str) -> ArtifactMetadata:
+        return self._status(path, artifact_type, self._project_artifact_id_counts())
+
+    def status_many(
+        self,
+        artifacts: Iterable[tuple[Path, str]],
+    ) -> dict[Path, ArtifactMetadata]:
+        """Project artifact statuses with one duplicate-ID scan for this snapshot."""
+        requested = list(artifacts)
+        if not requested:
+            return {}
+        artifact_id_counts = self._project_artifact_id_counts()
+        return {
+            path: self._status(path, artifact_type, artifact_id_counts)
+            for path, artifact_type in requested
+        }
+
+    def _project_artifact_id_counts(self) -> dict[str, int]:
+        counts: dict[str, int] = {}
+        for candidate in self.project.rglob("*.yaml"):
+            if ".auteur" in candidate.parts:
+                continue
+            # Chapter planning retains this pre-provenance copy beside the live outline.
+            if candidate.name == "chapter_outline_before_source_provenance.yaml":
+                continue
+            try:
+                candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
+            except (OSError, yaml.YAMLError):
+                continue
+            candidate_id = self._artifact_id(candidate)
+            if isinstance(candidate_data, dict) and candidate_data.get("id"):
+                candidate_id = str(candidate_data["id"])
+            counts[candidate_id] = counts.get(candidate_id, 0) + 1
+        return counts
+
+    def _status(
+        self,
+        path: Path,
+        artifact_type: str,
+        artifact_id_counts: dict[str, int],
+    ) -> ArtifactMetadata:
         artifact_id = self._artifact_id(path)
         metadata = self._load(artifact_id)
         if metadata is None:
@@ -408,20 +467,7 @@ class ArtifactStore:
         else:
             try:
                 yaml.safe_load(path.read_text(encoding="utf-8"))
-                matching_ids = 0
-                for candidate in self.project.rglob("*.yaml"):
-                    if ".auteur" in candidate.parts:
-                        continue
-                    try:
-                        candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
-                    except (OSError, yaml.YAMLError):
-                        continue
-                    candidate_id = self._artifact_id(candidate)
-                    if isinstance(candidate_data, dict) and candidate_data.get("id"):
-                        candidate_id = str(candidate_data["id"])
-                    if candidate_id == artifact_id:
-                        matching_ids += 1
-                if matching_ids > 1:
+                if artifact_id_counts.get(artifact_id, 0) > 1:
                     invalid.append("duplicate_artifact_id")
             except (OSError, yaml.YAMLError):
                 invalid.append("malformed_schema")

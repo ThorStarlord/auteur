@@ -1,0 +1,99 @@
+{
+  "acceptance_result": {
+    "authority_result": {
+      "data": {
+        "chapter_index": 22,
+        "latest_draft_name": "draft_v2.md",
+        "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+        "tension": 9
+      },
+      "error": null,
+      "exit_code": 0,
+      "suggestion": null
+    },
+    "chapter_index": 22,
+    "command_id": "c4-simulated-author-keep-chapter22-20261208-accept",
+    "reconciled": false
+  },
+  "candidate_sha256": "250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4",
+  "canonical": false,
+  "chapter_accepted": true,
+  "chapter_index": 22,
+  "command_id": "c4-simulated-author-keep-chapter22-20261208",
+  "decision": "keep_and_reconcile",
+  "discoveries": [
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "character_or_named_element",
+      "label": "Possible new character or named element",
+      "value": "One Crossing\n\nThe"
+    },
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "value": "harbor"
+    },
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "value": "office"
+    },
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "value": "shore"
+    }
+  ],
+  "proposal_items": [
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "character_or_named_element",
+      "label": "Possible new character or named element",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "One Crossing\n\nThe"
+    },
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "harbor"
+    },
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "office"
+    },
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "shore"
+    }
+  ],
+  "review_was_stale": false,
+  "source_draft": "draft_v2.md",
+  "status": "proposal_ready"
+}

@@ -1,0 +1,582 @@
+{
+  "artifact_id": "p6-book7-chapter18-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "b65aa2e66ba87e841b5f3744c2c16a1eceaf78a3",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/a-note-about-the-note.yaml",
+      "bytes": 1256,
+      "sha256": "5800741fbbfca4fc197ecb75c8e5f090dbc58c3f98b93f1e21bf0d6e20956ae0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_18.yaml",
+      "bytes": 1879,
+      "sha256": "96d8f40595a1f068eafd36be59f6eb2b57509c991ae810a29e8c96f920d9c51e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/keep-three-records-separate.yaml",
+      "bytes": 1262,
+      "sha256": "cd3685d8f5ac512a020dc4b6c7bd73b8a282defd31ddc9eefbc071045c79dbc9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/a-note-about-the-note/000001.yaml",
+      "bytes": 1256,
+      "sha256": "5800741fbbfca4fc197ecb75c8e5f090dbc58c3f98b93f1e21bf0d6e20956ae0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_18/000001.yaml",
+      "bytes": 1879,
+      "sha256": "96d8f40595a1f068eafd36be59f6eb2b57509c991ae810a29e8c96f920d9c51e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/keep-three-records-separate/000001.yaml",
+      "bytes": 1262,
+      "sha256": "cd3685d8f5ac512a020dc4b6c7bd73b8a282defd31ddc9eefbc071045c79dbc9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/third-gate-steward-returns/000001.yaml",
+      "bytes": 1261,
+      "sha256": "c74a7d158644bbf28717b81c9b24d174b29f5b72d0ad601933c861dcdeea7c0a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/.auteur/state/artifacts/third-gate-steward-returns.yaml",
+      "bytes": 1261,
+      "sha256": "c74a7d158644bbf28717b81c9b24d174b29f5b72d0ad601933c861dcdeea7c0a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/book/expression/book_v018.md",
+      "bytes": 92974,
+      "sha256": "001ea55f642943361144905460b6212cd9e47725697444971334e4bb01c6462e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/book/expression/book_v018.yaml",
+      "bytes": 4075,
+      "sha256": "3534102b7a60a889b40f49be5bc73b1b6c7e51699b3ed81230e0c65074cf6681"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 281,
+      "sha256": "cbcbf7b4e8065da03832f8869a4e35da6c5283f83ee76aae099db9455061b49a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/expression/accepted.yaml",
+      "bytes": 2219,
+      "sha256": "7a04005844604b8079a4a7389e9bf04d2a9cfe160fbe56d082583ef112a31050"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/expression/chapter_v001.md",
+      "bytes": 4593,
+      "sha256": "0412ed6d865f4f6f06eb1c15ffe317eaffd1fe36fe0c375f5b004d503041c61c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/expression/chapter_v001.yaml",
+      "bytes": 2219,
+      "sha256": "7a04005844604b8079a4a7389e9bf04d2a9cfe160fbe56d082583ef112a31050"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/outline.yaml",
+      "bytes": 6876,
+      "sha256": "10973c91635fa3a7d0726a924c51f34dbf598aeb0a3da42611499a5c97faadcb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/a-note-about-the-note.yaml",
+      "bytes": 1569,
+      "sha256": "2b33d6a1fe494582ebaff49f451e945657fb1cd3cfdf778d4826290f81729027"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/a-note-about-the-note/accepted.yaml",
+      "bytes": 1278,
+      "sha256": "f8ded60292e904885319a8395b7e3a01f9e5118ba487dcec98152de22e5e54c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/a-note-about-the-note/prose_v001.md",
+      "bytes": 1481,
+      "sha256": "e895a22ef4d6116f4ef5b04a50052f7af9386963212e78a58c1d1b9e2f3ed6f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/a-note-about-the-note/prose_v001.yaml",
+      "bytes": 1278,
+      "sha256": "f8ded60292e904885319a8395b7e3a01f9e5118ba487dcec98152de22e5e54c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/keep-three-records-separate.yaml",
+      "bytes": 1485,
+      "sha256": "7efb1161d6a522faafe834dfefd347e0e6a098ccd6284b92a3c79a7f34b239a8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/keep-three-records-separate/accepted.yaml",
+      "bytes": 1560,
+      "sha256": "5806dc0b4ba95d1aa3e1473550de302249725025d90a2d6f3d979aa9b00fbeb6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/keep-three-records-separate/prose_v001.md",
+      "bytes": 1345,
+      "sha256": "1a281d030629469cb1c29f02301e95e95d3d5e614b4717db6957bcb321736808"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/keep-three-records-separate/prose_v001.yaml",
+      "bytes": 1560,
+      "sha256": "5806dc0b4ba95d1aa3e1473550de302249725025d90a2d6f3d979aa9b00fbeb6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/third-gate-steward-returns.yaml",
+      "bytes": 1232,
+      "sha256": "304cb073c1098f13e269e37c97fffe352427d8714a26686de3cc752d6b71d3fc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/third-gate-steward-returns/accepted.yaml",
+      "bytes": 1324,
+      "sha256": "3a6bbd4a60e69be0e912f70d57c3bc57ee172d49c0159560aa21cb22707a3852"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/third-gate-steward-returns/prose_v001.md",
+      "bytes": 1369,
+      "sha256": "5ac7edff96e64387a82bd7092ed4762699511d545a1729ac6821fbeed9f1a511"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/book7-project/chapters/18/scenes/third-gate-steward-returns/prose_v001.yaml",
+      "bytes": 1324,
+      "sha256": "3a6bbd4a60e69be0e912f70d57c3bc57ee172d49c0159560aa21cb22707a3852"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/build_manifest.py",
+      "bytes": 1536,
+      "sha256": "8338628a373b3d0c4e81819ed268e2ff59b22328246057545ee451722c526a25"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "aa99be57c8cf15b468910b04f1d1fdda72414a06b8ace4ab50301266646742a2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/capture_project_delta.py",
+      "bytes": 5400,
+      "sha256": "c9349913ed5b2a99d533e38127ba1f4a29798a9cee5351571b84b47af058b2cd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-compose.json",
+      "bytes": 1770,
+      "sha256": "4eee32a4a8f4d9b5f9bf15b906aa3af9fa8b97ce35269176c6b4f41882b067df"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "84dbde5772e3940d88b5aaf15577907e78a1a464009c51f96de785efb5e6a7e4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-inspect.json",
+      "bytes": 1172,
+      "sha256": "50f3e11ce6751abbab89c44668a354931321b6a993821ac517e5e340e5f75561"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-book-expression-inspect.stdout.txt",
+      "bytes": 10538,
+      "sha256": "afb3c730bc3d4e603772ebe93cc9529cf2d2783b69d52945c1278d1b9487544c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "9297036164b5d0e387533c1baa07f71455987a520635bf52099f14a11e2369bc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-accept.stdout.txt",
+      "bytes": 2769,
+      "sha256": "4d17e5404711eb3c9c1d3ab88dd0dee2b607238b75c34ed840d00a34507d77ea"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "f8bd736f37c503c321aef3047be0a48f7fb877992e90080f1cfd5cfd3d73ea18"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "a086109276ce45633decdfeb36ec1b44743b7354cc1e6127cd50da95fc02b2c0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "1b2b8703321e58b60b01440ca28933b232c44428c5f3f7b9220a50a2c7c2e0b2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-chapter-expression-inspect.stdout.txt",
+      "bytes": 3089,
+      "sha256": "1cefeb46ec64ab827c8e177e4914cdd815e7e92ee8a816668323bf5641728ed9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-accept.json",
+      "bytes": 1255,
+      "sha256": "788f786171d1d47f89ecb6680585eb22fc986e0686b8ddef74fb5b85b8405a88"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-accept.stdout.txt",
+      "bytes": 1538,
+      "sha256": "d387af280770b9e1084d29b5d80a9963c686377f7277c0e28a2030fd69cdfa3c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-generate.json",
+      "bytes": 1673,
+      "sha256": "dd5e48614f2069b209af24d0bfb8727774ff83d08397877d913434c7672cda70"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "c8dc34607d9304b22edcc82ddfeb5e25ef7d02bd9b05737ae29415e1698893c7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-inspect.json",
+      "bytes": 1211,
+      "sha256": "b5276208f04428e39a9199f1f33c1afda5028177f343f5a53292b81abf5f200b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-a-note-about-the-note-inspect.stdout.txt",
+      "bytes": 2109,
+      "sha256": "650031367017d0636f82bf2dbe26c603b4aa1a61659dd6914974006d74db573d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-accept.json",
+      "bytes": 1279,
+      "sha256": "30ebbcde7affe43061132e5f76be729ee71d7b66e2b4534c52c9ee07304f5025"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-accept.stdout.txt",
+      "bytes": 1880,
+      "sha256": "db46b3716e54739d3ffc96c2d19914ec85c2ed39f58053cba21cf09d14cb60da"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-generate.json",
+      "bytes": 1713,
+      "sha256": "49c774f9fd94e7e2ab7172fdfb211e37253b8b70fb7b2325d68247755ebf577e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-generate.stdout.txt",
+      "bytes": 40,
+      "sha256": "08d6ccec5de1a1e9e0da7c1771419d28134d0f4f0a8e6fa60c2f55803bc534ed"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-inspect.json",
+      "bytes": 1235,
+      "sha256": "749f7fac3463bcda9ba1a43d9b24dde1fea0f83383dd33d3e91cd0649dda37b5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-keep-three-records-separate-inspect.stdout.txt",
+      "bytes": 2815,
+      "sha256": "97937b081181153de152ebffa44ff38f6fdccd9f32631c54a493eaa7083a7602"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-accept.json",
+      "bytes": 1275,
+      "sha256": "b91f8407df964075a11a82b183c9cf5bac09fa0b84594ee673dbfb008076361b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-accept.stdout.txt",
+      "bytes": 1584,
+      "sha256": "4d2cdf9590ec01b5875364f5222caed5e3309e3e86aafe87502810843c34185a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-generate.json",
+      "bytes": 1729,
+      "sha256": "7a9db4911482780ae75e7393c79f79a358b09908bfe1896423e963d20039565b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-generate.stdout.txt",
+      "bytes": 39,
+      "sha256": "b8105b749e4152c3733c80c619ea542e574a68e538d263ea96e68e002b8f03ca"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-inspect.json",
+      "bytes": 1231,
+      "sha256": "7b31525d471ded56c56efe58e2c22298baa47f50e0e942d7b1ebdaf6b9534c21"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-expression-third-gate-steward-returns-inspect.stdout.txt",
+      "bytes": 2170,
+      "sha256": "584855728d0a9e61bb03ff87b2fe277e284839c244249c730a0aedd4b65d0d63"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "434bd126104c9ef1c84b51ea5a4ac91cbd53307821639ec60af3a33c0bac810d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "d667cb539421350508c0a9f9f91aaef980625c5ae7d8e619b225ecea6c009423"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "ee166578b42542234823a8d654a011ae615457ab18c7e9bca793ce717c20a86d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-outline.yaml",
+      "bytes": 6876,
+      "sha256": "10973c91635fa3a7d0726a924c51f34dbf598aeb0a3da42611499a5c97faadcb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-plan-render.json",
+      "bytes": 1111,
+      "sha256": "4d44bc010219e371ab7810220d66133e8c0141e981acd04ebcfed3de77f691ee"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-plan-render.stdout.txt",
+      "bytes": 31125,
+      "sha256": "f005681af38342e0f7abc7e10d01ba8dbb8fa9d78feca6b8ccbafdcfbc0faadd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-a-note-about-the-note-accept.json",
+      "bytes": 1210,
+      "sha256": "bf66c5a9c384c1601633d88018db8f6a7c700951695bec7c1b90b325041c6633"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-a-note-about-the-note-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-a-note-about-the-note-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-keep-three-records-separate-accept.json",
+      "bytes": 1234,
+      "sha256": "1499669642fe568f84dadba36851730cc014c2a9ae4364f3537310d1734b27d6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-keep-three-records-separate-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-keep-three-records-separate-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-third-gate-steward-returns-accept.json",
+      "bytes": 1230,
+      "sha256": "3d3cb37d531a259a3a7889caeee3e495a772881a7b689183e0e3b72e7377e548"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-third-gate-steward-returns-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-scene-third-gate-steward-returns-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "0eebd163184de6b8d5c120e9cc530aefd7aa19da652f601e1876c9b5bc03c318"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "9b11857e0ad43310c87d0ac651d3fecef7f6f18430b9ed4e9c633674668e4ea8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "cc67e0da8e6280bb767fa8c579ba955727f45ac09a7b3e33aeec2ded8db417a2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-status.json",
+      "bytes": 1063,
+      "sha256": "83d0e105e604b0422c9981c08ad8c1791ad2c24b0a30f957e482ac72e9bb72a9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-status.stdout.txt",
+      "bytes": 5329,
+      "sha256": "8c39259c9524fcf1185b4301b8d06e4d6d59ba4e4f21af735d973af99a4b1a72"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "3b6025e7b8a38054ae0bad7001daeeeb0bd5dc584fd5de176ef93658639b1bba"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/chapter18-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "910f9ab218ab8f835fb284caaff9ff253f00fca0d553d012a74f917173bd5edc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/journey.json",
+      "bytes": 45922,
+      "sha256": "1449454a66e1bad69cb668659990039362e544e026e01ec664d1cb38270d3d8e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+      "bytes": 8178,
+      "sha256": "16deec0d060acaf04dcc18a64f07b832bc9caecbe73a1459edf85f49e791b2e6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 94377,
+      "sha256": "55c54ba9ec144f47d2bbcc982cb277b8c5387aa36599d69257d50b139bdcf681"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-tree-after-render.json",
+      "bytes": 89661,
+      "sha256": "973e1cfad18e74ff4a3c072a705eae8d51df183644022df9cb0b89e42495713e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-tree-before-render.json",
+      "bytes": 89661,
+      "sha256": "973e1cfad18e74ff4a3c072a705eae8d51df183644022df9cb0b89e42495713e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/scene-prose-inputs/a-note-about-the-note.md",
+      "bytes": 1465,
+      "sha256": "5758b4c0d1c9f6bad97ac4fbff6dc3a671a67abb76345f77703ae44afade1a85"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/scene-prose-inputs/keep-three-records-separate.md",
+      "bytes": 1331,
+      "sha256": "472f84a50a48b81fe9db090c4cc1524d47805c639245d272a44e8e622c55c423"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/scene-prose-inputs/third-gate-steward-returns.md",
+      "bytes": 1355,
+      "sha256": "691a539227fbedc1b712a7c2ae3d6c81d524c727cc02f835aceb53c841580bbb"
+    }
+  ]
+}

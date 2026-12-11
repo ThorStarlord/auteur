@@ -1,0 +1,21 @@
+﻿id: accept-one-record-review
+chapter_id: chapter_13
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor stores, notice table
+goal: Answer a neighboring gate group's question about a maintenance note.
+opposition: The current request covers one table review and grants no equipment access or future assistance.
+turn: The group asks for clarity about wording, not a diagnosis or visit.
+decision: Mara accepts one bounded discussion at the next community meeting and leaves later availability open.
+outcome: A current record review is scheduled without extending the prior local observation.
+knowledge:
+- The request is for one review of a short written note.
+- No gate visit or equipment access is requested.
+- Future assistance has not been requested or accepted.
+emotional_changes:
+- 'Mara: concerned that no shared watch was agreed -> cautiously willing to answer one current question'
+arc_realizations:
+- Mara accepts a purpose-bounded conversation rather than a continuing service.
+- Davin confirms the local tide observation does not authorize a cross-gate comparison.

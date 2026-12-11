@@ -1,0 +1,45 @@
+{
+  "candidate_id": "a-note-about-the-note:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "a-note-about-the-note",
+    "revision": 1,
+    "content_hash": "sha256:1301e8b54a7a34d410c5c827ea9554d8e9718c20f414b5615b2cdfe76b937740",
+    "path": "chapters\\18\\scenes\\a-note-about-the-note.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:828385bdf4f330d770a20b990ad6b33ebb07672daf49ac5a0f8fbfa5c2436d3e"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Residents distinguish a missing record detail from an unsafe gate or a shared procedure.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:5758b4c0d1c9f6bad97ac4fbff6dc3a671a67abb76345f77703ae44afade1a85",
+  "generated_at": "2026-12-06T20:56:39.411400+00:00",
+  "accepted_at": "2026-12-06T20:58:28.066665+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

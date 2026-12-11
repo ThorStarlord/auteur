@@ -1,0 +1,39 @@
+decision_id: book_candidate_decision_c7e92d6c47676ef337b184e29a22b202
+artifact_type: book_candidate_decision
+authority: decision
+lifecycle: decided
+candidate_id: book_candidate_bd3554410c25556babc9aa23a1acc520
+book_expression_id: book_01:expression_v025
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_521b960566230778
+source_plan_id: book_application_set_521b960566230778
+decision:
+  status: approved
+  reason: The line?s missing date is the story?s unresolved evidence boundary; this
+    title foregrounds that question without asserting who later copied or used the
+    mark.
+  decided_by: author
+  decided_at: '2026-12-08T11:49:52.058315+00:00'
+decision_sequence: 1
+supersedes: null
+source_candidate_id: book_candidate_bd3554410c25556babc9aa23a1acc520
+source_candidate_revision: 1
+source_candidate_hash: sha256:d3336f1537c09e01ea45e864bc6bc83925e77cd0ea39834f9605b288aad00e4a
+source_book_revision: 25
+source_book_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+transformation:
+  id: expression.decide_book_candidate
+  version: 1
+created_at: '2026-12-08T11:49:52.058315+00:00'
+decided_at: '2026-12-08T11:49:52.058315+00:00'
+freshness:
+  status: fresh
+  reasons: []
+accepted_source_id: book_accepted_title_v001_701040a8b62c164a
+accepted_source_path: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\reconciliation\accepted-sources\book_accepted_title_v001_701040a8b62c164a.yaml
+pointer_moved: true
+pointer:
+  owned_kind: title
+  element_id: book_01
+  current_revision: 1
+  current_accepted_source_id: book_accepted_title_v001_701040a8b62c164a

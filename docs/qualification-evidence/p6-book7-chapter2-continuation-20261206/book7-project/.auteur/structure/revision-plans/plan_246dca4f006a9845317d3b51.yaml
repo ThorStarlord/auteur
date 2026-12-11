@@ -1,0 +1,411 @@
+plan_id: plan_246dca4f006a9845317d3b51
+project: book7-project
+source_ids:
+- book7-evidence-bound-whole-story-v1
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:0a2eaa69e721fdda7a7c9fd05d7198819dd295b8934c9b0103d018c90cc79958
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\book7-project\structure\proposals\book7-whole-story.json
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.type
+    value: main_plot
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.author_text
+    value: Mara wants to discover why the harbor flood gate returns to its old stop
+      after each tide and give the neighbors a safe, visible explanation before the
+      next tide.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.checkable_claims
+    value:
+    - The accepted physical answer must follow from a copied mark, a fixed datum,
+      a retained alignment scratch, and a bounded one-tide comparison.
+    - The explanation distinguishes measured equipment behavior from any claim about
+      a person's intent or availability.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+- operation_id: op_3
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.author_text
+    value: The work notes record settings without distinguishing the replaceable bracket's
+      copied paint mark from the gate's fixed datum; the reset appears only under
+      tide pressure, so a casual inspection cannot establish what moved.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 3
+- operation_id: op_4
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.resistance.checkable_claims
+    value:
+    - The copied mark is visibly on a replaceable bracket.
+    - The mismatch between temporary mark and fixed datum remains available to the
+      reader before the answer is claimed.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 4
+- operation_id: op_5
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.author_text
+    value: Before the next tide, Mara must choose whether to report the old mark as
+      proof or arrange a qualified, purpose-bounded test that may delay a confident
+      repair but can show which reference moves.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 5
+- operation_id: op_6
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.conflict.checkable_claims
+    value:
+    - The test is limited to one stated purpose and interval.
+    - No prior offer or date check is treated as current consent or availability.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 6
+- operation_id: op_7
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.author_text
+    value: If the gate resets at the next high tide, water may reach shared ground-floor
+      stores and damage community records; if the neighbors overstate the evidence,
+      they may undermine trust in the maintenance process.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 7
+- operation_id: op_8
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.stakes.checkable_claims
+    value:
+    - Physical damage and trust are both tied to the observed reset and response.
+    - No resident is made a villain to raise the stakes.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 8
+- operation_id: op_9
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.author_text
+    value: Mara moves from treating copied alignment marks and inherited notes as
+      a settled setting to checking the fixed datum and recording a dated, bounded
+      test whose limits are explicit.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 9
+- operation_id: op_10
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.checkable_claims
+    value:
+    - The final account separates what the test shows about the collar from what it
+      cannot show about people.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 10
+- operation_id: op_11
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.thematic_function
+    value: Tests whether a community can act with care when its shared record states
+      exactly what the physical evidence establishes and leaves personal availability
+      to current choice.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 11
+- operation_id: op_12
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.threads
+    value:
+    - name: mara_evidence_craft
+      type: character_arc
+      want:
+        author_text: Mara wants a reliable explanation and repair plan before the
+          next tide.
+        checkable_claims:
+        - Mara follows the physical reference rather than treating a copied paint
+          mark as the fixed datum.
+      resistance:
+        author_text: The old notes look precise but omit which reference was copied;
+          admitting that gap can feel less decisive than acting on the familiar mark.
+        checkable_claims:
+        - Her uncertainty comes from the record and mechanism, not from a secret culprit.
+      conflict:
+        author_text: Mara must decide whether to present an apparently clear old note
+          or expose its limit and wait for a safe fixed-datum comparison.
+        checkable_claims:
+        - Her choice changes how the investigation tests the collar.
+      stakes:
+        author_text: If she overclaims, the neighbors may trust an unreliable repair
+          record; if she delays, the stores remain exposed to another reset.
+        checkable_claims:
+        - Both haste and delay carry a visible cost.
+      change:
+        author_text: She learns to treat a clear statement of what remains unknown
+          as part of competent maintenance, then uses the fixed datum and test date
+          to make the evidence reproducible.
+        checkable_claims:
+        - The final method is more precise than the copied-mark note without assigning
+          personal blame.
+      supports_main_by:
+      - pressures_change
+      - reveals
+      thematic_function: Mara's arc makes evidence calibration the personal cost of
+        solving the local mystery.
+    - name: davin_measurement_record
+      type: character_arc
+      want:
+        author_text: Davin, the harbor gate measurement specialist, wants a maintenance
+          record that can be trusted and used to protect the shared stores.
+        checkable_claims:
+        - He contributes measurement expertise and carries a distinct record-making
+          goal.
+      resistance:
+        author_text: A technically exact mark can still mislead when it does not identify
+          whether it refers to the fixed gate datum or to a copied bracket mark; a
+          public record must also avoid personal names and reasons.
+        checkable_claims:
+        - The record distinguishes equipment references while excluding identity,
+          motive, and availability.
+      conflict:
+        author_text: 'Davin must decide what a useful record should state: enough
+          about the datum, tide interval, and observed movement to support the mystery,
+          without turning absence or participation into a public claim about a resident.'
+        checkable_claims:
+        - The record keeps equipment facts separate from care offers.
+      stakes:
+        author_text: An unreadable note cannot protect the stores, while an overbroad
+          public record could expose private information or make a bounded test look
+          like a standing duty.
+        checkable_claims:
+        - Privacy and practical use both matter to his decision.
+      change:
+        author_text: Davin moves from treating a complete-looking log as self-explanatory
+          to recording its reference, interval, and limits so another person can audit
+          what the measurement proves.
+        checkable_claims:
+        - The final record enables understanding without recording private names or
+          reasons.
+      supports_main_by:
+      - complicates
+      - reveals
+      thematic_function: Davin's independent arc turns measurement precision into
+        a question of how much a shared record should claim.
+    - name: mara_davin_working_trust
+      type: relationship_arc
+      want:
+        author_text: Mara and Davin want the neighbors to have dependable information
+          about a gate that protects shared stores.
+        checkable_claims:
+        - Both characters need the mystery answered, but they contribute different
+          expertise.
+      resistance:
+        author_text: Mara prioritizes a safe physical comparison before the tide;
+          Davin insists the notes and final public record must name the measurement
+          reference and stop short of personal claims.
+        checkable_claims:
+        - Their disagreement is about evidence and its public use, not a villainous
+          motive.
+      conflict:
+        author_text: They must agree on a test that is safe and legible, and on a
+          record narrow enough to respect privacy while still letting the reader follow
+          the deduction.
+        checkable_claims:
+        - Each character changes the test or record rather than merely affirming the
+          other.
+      stakes:
+        author_text: If they cannot coordinate their physical and record knowledge,
+          the evidence may be missed or misrepresented before the next tide.
+        checkable_claims:
+        - Their cooperation affects both the answer and the neighbors' trust.
+      change:
+        author_text: They move from treating physical testing and careful recording
+          as competing priorities to checking each other's claims and jointly producing
+          a bounded, auditable account.
+        checkable_claims:
+        - The final cooperation preserves both safety and privacy.
+      supports_main_by:
+      - mirrors
+      - pressures_change
+      thematic_function: Their working trust shows that shared responsibility improves
+        when each person can challenge the limits of the other's evidence.
+    - name: fresh_ask_for_test
+      type: thematic_echo
+      want:
+        author_text: The neighbors need a safe access window for one tide-cycle test,
+          stated for its particular purpose and interval.
+        checkable_claims:
+        - The test arrangement is current and bounded to the named equipment task.
+      resistance:
+        author_text: 'Accepted Series history is planning context: Book 4 realization-bundle-rooms-in-common-book-4-open-square-v2
+          revision 1, fact book4-renewal-by-asking, requires a fresh ask for each
+          future interval; Book 5 realization-bundle-rooms-in-common-book-5-count-for-this-week
+          revision 1, fact book5-anonymous-offer-window, records an ended one-week
+          offer and a declined next interval; Book 6 realization-bundle-rooms-in-common-book-6-open-interval-v3
+          revision 1, fact book6-ren-check-is-not-standing, limits Ren to one date
+          confirmation when asked.'
+        checkable_claims:
+        - These exact accepted facts are planning context; none supplies current access,
+          a new offer, or a standing duty for this test.
+      conflict:
+        author_text: The neighbors must make a timely test plan without assuming an
+          earlier offer renews, without assigning Ren another check, and without creating
+          a new coverage-count dispute.
+        checkable_claims:
+        - Any person-specific access is separately current, purpose-bound, and voluntary;
+          if unavailable, the test waits.
+      stakes:
+        author_text: Assumed access would violate resident choice; an unsafe or unbounded
+          test would undermine trust; deferring a safe test may leave the stores exposed
+          to another reset.
+        checkable_claims:
+        - The story preserves the consequence of delay instead of making consent a
+          shortcut.
+      change:
+        author_text: 'The earlier fresh-ask obligation changes significance: first
+          it protected time-limited care from assumed renewal; here it also clarifies
+          that a physical test needs its own purpose and interval, without turning
+          the equipment practice into a Series-wide offer rule.'
+        checkable_claims:
+        - Book 7 explores this local possibility but does not answer the open Series
+          question about which shared practice carries resident-controlled choice
+          forward.
+      supports_main_by:
+      - complicates
+      - reveals
+      - pressures_change
+      thematic_function: Carries the earlier obligation into a new domain while leaving
+        the current Series-level shared-practice decision unresolved.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 12
+- operation_id: op_13
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.central_question
+    value: How can a community act on shared evidence without claiming more about
+      people than the evidence shows?
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 13
+- operation_id: op_14
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Trust grows when a record names its physical reference and limits, while
+      each person's permission remains current and purpose-bound.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 14
+- operation_id: op_15
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.motifs
+    value:
+    - copied paint mark
+    - fixed datum
+    - alignment scratch
+    - tide line
+    - dated test record
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 15
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:0a2eaa69e721fdda7a7c9fd05d7198819dd295b8934c9b0103d018c90cc79958
+  actual_hash: sha256:0a2eaa69e721fdda7a7c9fd05d7198819dd295b8934c9b0103d018c90cc79958
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-06T13:52:02.292150+00:00'
+updated_at: '2026-12-06T13:52:19.884694+00:00'

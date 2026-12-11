@@ -1,0 +1,8 @@
+event_id: evt_00534b3fceb45c40
+plan_id: plan_c36918cf27a5d09e6a98d959
+event_type: reevaluated
+timestamp: '2026-12-10T03:26:57.261459+00:00'
+data:
+  application_id: app_09abe357ac9a0ecc
+  resolved_count: 0
+  remaining_count: 0

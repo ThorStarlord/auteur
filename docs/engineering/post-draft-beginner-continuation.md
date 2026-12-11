@@ -8,6 +8,7 @@ additively on the contemporary Beginner Workspace contracts.
 ## Implemented boundary
 
 - artifact-derived post-draft review projection;
+- explicit source-bound execution of the existing Chapter critics for a current host-agent draft when a provider is configured;
 - matching validation evidence and bounded plan-alignment projection;
 - stale-upstream detection from draft metadata;
 - noncanonical retry/editing handoff;
@@ -25,6 +26,22 @@ The Beginner layer does not directly create `final.md` or mutate
 `bible.json`. Acceptance is delegated to the existing chapter acceptance
 handler. Derived planning, review, revision handoff, and browser state do not
 become canon merely because they are deterministic or persisted.
+
+The GET `/api/beginner/chapters/<chapter>/review` route remains read-only. When
+the Beginner server has a configured provider and the latest Working draft has
+matching byte and upstream fingerprints, the browser offers **Run Chapter
+critics**. Its POST sends the exact draft version and SHA-256. The server
+rechecks the draft and current story context, then reuses the existing five
+Chapter critics and writes the normal `validation_vN.json` artifact. A matching
+existing report is reused without another provider call. A changed draft or
+story input fails before promotion; the operation never accepts prose or writes
+`final.md` or Bible state.
+
+The browser identifies that the Working draft, Chapter outline, Blueprint, and
+Bible are sent to the configured provider. If no provider is configured, or the
+draft lacks current source metadata, the automated action is unavailable and
+the author may still read, revise, or explicitly accept through the existing
+owner path. Host-agent completion itself does not call the critics.
 
 ## Validation intent
 
@@ -268,3 +285,28 @@ L2/served Studio and governing validation remain unexecuted. The broader
 connected #673 and independent literary assessment remain distinct. Retain
 draft; no merge, release or real author canon transition. Resume the actual
 connected tests, not another speculative feature or isolated repetition.
+
+## Accepted Chapter 1 plan entry — 2026-12-10
+
+Actual Book 11 continuation exposed a Chapter 1 re-entry gap: its outline and
+prose are current accepted artifacts, but the project has no Beginner session
+for the earlier handoff. Starting a new Beginner session sends an already
+selected story back through Discovery choices that do not represent its
+accepted plan. Do not change the Story Identity, Blueprint, Chapter plan or
+prose to satisfy that session shape.
+
+The existing Chapter Structure owner may project Scene Realization drafts
+directly from a current accepted Chapter 1 outline. It must verify the outline
+through `ArtifactStore` as accepted, valid and fresh; keep the accepted plan
+byte-identical; retain source Scene IDs and the exact outline revision/hash in
+each draft projection; and refuse conflicting or stale projections. The
+existing Scene Realization handoff then binds each candidate to that plan and
+the current Chapter-owner-accepted prose. Scene Realization and Expression
+acceptance remain explicit. The existing Beginner-continuation path remains
+available and retains its current acceptance checks.
+
+This is a source-entry extension to the current Chapter/Scene owners. It adds
+no session, canonical owner, acceptance record, or new narrative meaning.
+Validation should cover an accepted Chapter 1 plan without a Beginner session,
+rejection of missing/stale plan authority, and the actual retained disposable
+Book 11 Chapter 1 sources.

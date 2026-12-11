@@ -1,0 +1,86 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Nessa tests the recurring lobby stripe with a plain card at the same solar angle, confirms the ribbed courtyard glass and stair rail explain its path, and keeps her work decision and relationship with Inez on terms she chooses.
+scenes:
+  - scene_id: recurring-stripe
+    pov_character: Nessa Flores
+    location: Common lobby
+    summary: At the late hour when the stripe returns, Nessa sees it end near a locked door and lists possible causes without treating its direction as evidence about a resident.
+    key_events:
+      - The stripe appears at the same late hour and seems to cross toward the locked door.
+      - Nessa considers light geometry and movement as competing explanations while identifying no person or private routine.
+    character_state_changes:
+      - character: Nessa Flores
+        field: location
+        before: start_location
+        after: Common lobby
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: Unease held in check by curiosity
+  - scene_id: invited-test
+    pov_character: Nessa Flores
+    location: Common lobby
+    summary: Nessa invites Inez to help compare the stripe in the empty lobby, and a plain card at the same solar angle reproduces its path without anyone crossing.
+    key_events:
+      - Nessa asks Inez to join this one test; the invitation grants no continuing role.
+      - Nessa positions a plain card at the recurring solar angle and sees the stripe reproduced.
+      - The test records the light and geometry only, without tracking residents or their movements.
+    character_state_changes: []
+    arc_advancements:
+      - character: Nessa Flores
+        milestone_touched: Commitment to search.
+        delta_pct: 25
+    estimated_tension: 5
+    emotional_tone: Pattern testing through chosen collaboration
+  - scene_id: repeatable-geometry
+    pov_character: Nessa Flores
+    location: Common lobby
+    summary: Nessa and Inez repeat the card test as the sunlight shifts and recognize the ribbed courtyard glass and stair rail as the repeatable source of the moving stripe.
+    key_events:
+      - The stripe changes with the solar angle rather than with a person crossing the lobby.
+      - The card reproduces the path through the courtyard glass and stair rail.
+      - The evidence resolves the mystery without identifying a watcher, culprit, or resident routine.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 6
+    emotional_tone: Recognition grounded in repeatable evidence
+  - scene_id: chosen-candor
+    pov_character: Nessa Flores
+    location: Common lobby
+    summary: Nessa keeps her interview and possible move undecided, names one question about the work decisions she would own, and accepts one further coffee with Inez without creating a standing obligation.
+    key_events:
+      - Nessa's interview preparation concerns her own desired work conditions and does not serve as a clue to the light.
+      - Nessa does not decide whether to take the job or move.
+      - Nessa and Inez mutually choose one further coffee; neither takes on a recurring duty.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: Chosen candor with earned trust
+arc_pushes:
+  - Nessa moves from observing the stripe to testing a repeatable explanation while keeping career choices hers.
+  - Inez participates only by invitation, and their next meeting is a mutual one-time choice.
+contract_compliance:
+  - rule: A real surveillance plot or an accusation based on the moving light alone.
+    how_honored: The cause is established through a repeatable card and solar-angle test; no watcher or accusation appears.
+  - rule: A mystery solved by interpreting Nessa's work materials, movements, or private behavior.
+    how_honored: The optical test resolves the mystery independently of Nessa's interview preparation or private choices.
+  - rule: A second version-history, laundry-count, or courtyard-water puzzle.
+    how_honored: The mystery uses the distinct light-and-geometry mechanism.
+  - rule: An interview outcome chosen to reward or punish Inez's friendship.
+    how_honored: Nessa leaves the job and move decisions open and hers.
+  - rule: A standing dinner plan or recurring resident role.
+    how_honored: Nessa and Inez choose one further coffee without a continuing obligation.
+  - rule: Make Nessa's possible job move the mystery and infer her intent from private signs.
+    how_honored: Nessa's work decision remains separate from the optical mystery.
+  - rule: Reuse the laundry counter, rain-garden seep, or theatre prompt-book version chain.
+    how_honored: The story uses a new optical mechanism.
+  - rule: Resolve the light through an unnamed resident's confession or a camera discovery.
+    how_honored: The card test and visible geometry establish the cause.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - unsupported surveillance conspiracy
+  - forced intimacy
+  - resident tracking
+estimated_chapter_tension: 5
+thematic_reinforcement: The repeatable light path separates observable evidence from assumptions about other people's private lives.
+conflict_report: null

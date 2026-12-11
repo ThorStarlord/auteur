@@ -1,0 +1,31 @@
+{
+  "captured_at": "2026-12-09T18:15:36.544031+00:00",
+  "python": "C:\\Python314\\python.exe",
+  "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "commands": [
+    {
+      "name": "status-book-v028",
+      "args": [
+        "status",
+        "--project",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr_file": "fresh-process-status-book-v028.stderr.txt"
+    },
+    {
+      "name": "workflow-next-book-v028",
+      "args": [
+        "workflow",
+        "next",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stderr_file": "fresh-process-workflow-next-book-v028.stderr.txt"
+    }
+  ]
+}

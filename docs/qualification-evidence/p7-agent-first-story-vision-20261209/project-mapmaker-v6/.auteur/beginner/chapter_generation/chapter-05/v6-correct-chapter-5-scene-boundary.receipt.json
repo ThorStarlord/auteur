@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "v6-correct-chapter-5-scene-boundary",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-v6-correct-chapter-5-scene-boundary",
+  "source_fingerprint": "b5e458742da78bc8d5d5bc42011b031c391c4e95832d4bb5333fea826346c155",
+  "request_id": "chapter-05-v6-correct-chapter-5-scene-boundary:6ec99d6f3194a6bc",
+  "request_sha256": "6ec99d6f3194a6bce39bdf0dddd90e0afb25632e3fa160685e723af634f0c749",
+  "artistic_goal": "Prepare a corrected candidate from the accepted Chapter plan. Preserve its two-scene sequence, all accepted facts, and unresolved chart and sibling questions. Put one scene break before the return to the crossing festival boards so the north-steps search is Scene 1 and the public-card wording is Scene 2. Do not repeat the worker arrival or ask the same card question twice. Keep the Chapter title outside the Scene prose.",
+  "draft_version": 3,
+  "candidate_sha256": "cbdaed4506ee0c0dc8d5439a96a780e51d71d05adbc506660bdaeb686c5f3908",
+  "response_sha256": "8fc844b4cdd5e24df2a8cd846f0e3011b748aa992edb614167877f478b72a2e5",
+  "response_file": "v6-correct-chapter-5-scene-boundary.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

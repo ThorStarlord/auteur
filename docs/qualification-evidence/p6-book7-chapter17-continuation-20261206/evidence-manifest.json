@@ -1,0 +1,582 @@
+{
+  "artifact_id": "p6-book7-chapter17-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "3ebd7cd72c196ce74980ea7915ea0f751119b939",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/a-third-gate-question.yaml",
+      "bytes": 1256,
+      "sha256": "5685f054f6ff967987c5922a9b9afc594cab3bbb6e70884842b3870a6f4413c2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/ask-what-was-measured.yaml",
+      "bytes": 1256,
+      "sha256": "892723541c8f4e3c82518e2d561fbdd79cf7a2bae1cfc5787f5db2bfeaf5fa8f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_17.yaml",
+      "bytes": 1879,
+      "sha256": "6b650436d5bfae3489451e776621bb347171734662b985e09ccee1b4dc0406e0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/a-third-gate-question/000001.yaml",
+      "bytes": 1256,
+      "sha256": "5685f054f6ff967987c5922a9b9afc594cab3bbb6e70884842b3870a6f4413c2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/ask-what-was-measured/000001.yaml",
+      "bytes": 1256,
+      "sha256": "892723541c8f4e3c82518e2d561fbdd79cf7a2bae1cfc5787f5db2bfeaf5fa8f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_17/000001.yaml",
+      "bytes": 1879,
+      "sha256": "6b650436d5bfae3489451e776621bb347171734662b985e09ccee1b4dc0406e0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/take-the-questions-back/000001.yaml",
+      "bytes": 1258,
+      "sha256": "e7ef11cf84523dca25c9015bbc72e72fc143cc8a6b10c4ab283c91c4c5d10961"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/.auteur/state/artifacts/take-the-questions-back.yaml",
+      "bytes": 1258,
+      "sha256": "e7ef11cf84523dca25c9015bbc72e72fc143cc8a6b10c4ab283c91c4c5d10961"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/book/expression/book_v017.md",
+      "bytes": 88545,
+      "sha256": "9146acd71538a316a40b557a451f2a885965bd4f4640f1d0070b4ac41b520902"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/book/expression/book_v017.yaml",
+      "bytes": 3867,
+      "sha256": "1ac293cd876f5db1ebbf4c12e735ac7f5143b44221233c2be70fffd1710ebb25"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 267,
+      "sha256": "16fdfd96c8aaddd5128feadef2534cc674813d41d865a75b42e64d1a3e9d84bb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/expression/accepted.yaml",
+      "bytes": 2183,
+      "sha256": "ca4aba5cafab6304c397bef5b5f24505befe439f916c775f2449bd9c6987c583"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/expression/chapter_v001.md",
+      "bytes": 5575,
+      "sha256": "e7fb15c26d145f0eccca7f562c6aa65ba64e34f6b09945a88c405fae6ff8dc0a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/expression/chapter_v001.yaml",
+      "bytes": 2183,
+      "sha256": "ca4aba5cafab6304c397bef5b5f24505befe439f916c775f2449bd9c6987c583"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/outline.yaml",
+      "bytes": 6578,
+      "sha256": "98d77727a9e2bec4f7913184d195175bd117a9ddbffc10a129b3146bfbeaab2a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/a-third-gate-question.yaml",
+      "bytes": 1155,
+      "sha256": "34fe2c439b28d0bd2c58fa75ef96126f6d4eaec6542ceefb2f4aea442efc0e35"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/a-third-gate-question/accepted.yaml",
+      "bytes": 1271,
+      "sha256": "2ea1920f8ff24c03db07340dc3ecfe642233e85ebee29ed27dd41e1031dbd5f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/a-third-gate-question/prose_v001.md",
+      "bytes": 1629,
+      "sha256": "d699fb3e8d0fe8178a049c54c49476f8bfd8c6a5861f6a895f2f9e3c7d048c49"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/a-third-gate-question/prose_v001.yaml",
+      "bytes": 1271,
+      "sha256": "2ea1920f8ff24c03db07340dc3ecfe642233e85ebee29ed27dd41e1031dbd5f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/ask-what-was-measured.yaml",
+      "bytes": 1538,
+      "sha256": "c15c219ce725ec7397b14857c1e6bcdd64e2a545bc00f07c0e0a5465e16fcb81"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/ask-what-was-measured/accepted.yaml",
+      "bytes": 1286,
+      "sha256": "5d15d1ef917ac93ebb9467ff3fa7d36f7132c7f0fe17f64b9f80ecce3e5785d5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/ask-what-was-measured/prose_v001.md",
+      "bytes": 1884,
+      "sha256": "f04d077b70189b3366c230a7975609872e324dad76afb179038d713eeead1042"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/ask-what-was-measured/prose_v001.yaml",
+      "bytes": 1286,
+      "sha256": "5d15d1ef917ac93ebb9467ff3fa7d36f7132c7f0fe17f64b9f80ecce3e5785d5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/take-the-questions-back.yaml",
+      "bytes": 1275,
+      "sha256": "c5bef0393e7c1e050a49d4c4efabd588621e3b804a222f4ea65ab5bafdb88835"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/take-the-questions-back/accepted.yaml",
+      "bytes": 1273,
+      "sha256": "04596436e15dcb916513b5acead5d8d5fbc423498e36ade07c729f139545e324"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/take-the-questions-back/prose_v001.md",
+      "bytes": 1682,
+      "sha256": "f72619d15a012e401e13b8234104d9e0e6807a8a69c1c20eb26900c478b9102b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/book7-project/chapters/17/scenes/take-the-questions-back/prose_v001.yaml",
+      "bytes": 1273,
+      "sha256": "04596436e15dcb916513b5acead5d8d5fbc423498e36ade07c729f139545e324"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "d1a848a051594e11f5b8004f0b16c28057c22807a280af77bb319717477e70e8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/capture_cli.py",
+      "bytes": 2491,
+      "sha256": "0aa0ccd140f64cfbc6e36cb75be2a47bbf553f7588085660902701cf759c3539"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/capture_project_delta.py",
+      "bytes": 5440,
+      "sha256": "9ac813840ef8c9abaede7e6bfeae152645ac0feff44b2c40dfa80ada4c1f33ac"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-compose.json",
+      "bytes": 1733,
+      "sha256": "3d672b0557320c1bb6a5c021c9852d8a7dc4097013e29a3b54386c1a5051e719"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "f897a0b37bd5d5c850933b8b1c993960c6db28adaaee9d860a0d12b5be6e9a74"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-inspect.json",
+      "bytes": 1171,
+      "sha256": "89ff5f4e5d014dd09a52a473888bd84dba2e2b3a11f2abfa0decb1f0d74fae10"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-book-expression-inspect.stdout.txt",
+      "bytes": 9984,
+      "sha256": "aaab5ad74641b786957d849225e4e1b8ccf5e97719227a95cd17949dbcf0962e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "ef094e690378a20e9d27e321bf5650ba65cf33482f2657aca969e838988849db"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-accept.stdout.txt",
+      "bytes": 2733,
+      "sha256": "5be179bafe70c498ee952ef98f48b4b3318779164feeae77d65b7c64b817a96c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "850e8032e67a8166981d53779a0da67d134534705211fbcea67864530bba6003"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "e5af7dc42e368a6cdbc152aab597e3471f37625ffd0a1913c8f93dfb66f5ec60"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "6742585c18fa375e265bd7f8142ea4cab5e7018ea9cc7d24b7ee24a503eb96b3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-chapter-expression-inspect.stdout.txt",
+      "bytes": 3053,
+      "sha256": "ecfdbc8485a937ce19cfcd103967186778c40dbcfe75e4812d4702ab2176b708"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-accept.json",
+      "bytes": 1255,
+      "sha256": "7384df765b92563c6d525490d1a4ee01868e24cb30cda2b5e57ae1269f430753"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-accept.stdout.txt",
+      "bytes": 1531,
+      "sha256": "3dd43718e5574dd76217e1e48623cebb6fb355c20ab138fd2f0be28c727ce43b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-generate.json",
+      "bytes": 1666,
+      "sha256": "23fabaca70051958b4601f61cf55c9552bd6859a75ec63912d01f3d7c1a09dc4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "497d7878dd781c5644c890717b63ccb982f36b62086212f2bc44d2ba87865c27"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-inspect.json",
+      "bytes": 1211,
+      "sha256": "83454a8798a38fb7adc7133de8ce270a3705d0113d97e6894aa60961b67b5070"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-a-third-gate-question-inspect.stdout.txt",
+      "bytes": 2102,
+      "sha256": "864f424aa31cfad89ab2d85821ee758a8508fc69ad020e0c6901224f7c293334"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-accept.json",
+      "bytes": 1255,
+      "sha256": "f1719cc0ea74de73a3ee949281694ffa3ff0d4540b845d9068d6975db822cfa8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-accept.stdout.txt",
+      "bytes": 1546,
+      "sha256": "e2d986242b41ecc69fb06dadefadb78d957c0537c7719b2ce77079d74114bdec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-generate.json",
+      "bytes": 1681,
+      "sha256": "141e2da881e238ae501c7e2fb4a6afb2e7e3211cd7de5fcb24f508ac9f70f202"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "8fd86aa0362f7c643994fd1ad0f40c64181023b6803cad50e7e53d8f85adf905"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-inspect.json",
+      "bytes": 1211,
+      "sha256": "91cfef4d84d083d52fa20470efc84658868fa4a5b28f9e604d2c1eccfb570415"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-ask-what-was-measured-inspect.stdout.txt",
+      "bytes": 2117,
+      "sha256": "0b07742848ce75abb3271d69b096d74ce67140b957aff22669a3bf74cd6c51a1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-accept.json",
+      "bytes": 1263,
+      "sha256": "a54305aa0641bf0d6a45f61e05d200b8e4f8d7cdd392c8a55c849183c573dc32"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-accept.stdout.txt",
+      "bytes": 1533,
+      "sha256": "d2be3223b840209b05d3626d91dc2d1118fbf087745f4cc5fd00b75d8d15c631"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-generate.json",
+      "bytes": 1672,
+      "sha256": "1f7ec24b378061fddd85c423d49849ef85e551e6a5bc0dedc9267156cc699170"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-generate.stdout.txt",
+      "bytes": 36,
+      "sha256": "c9ca1f8e0d00633db0f417edd147d24fdcbdfd32a54998ad396e37968612cff7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-inspect.json",
+      "bytes": 1219,
+      "sha256": "c5c544e11a2257677639276dc482125ed4f1e034e237e1ad620bb1e22469b151"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-expression-take-the-questions-back-inspect.stdout.txt",
+      "bytes": 2110,
+      "sha256": "3ae69165cadd87527b26e92303a4c68e2bd786effdf8f9cacd82b553d1a2c20e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "376aab8e82fb7302795a130691ce2f215e5db389862aee42a8722973d896e92d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "55c418a14fb7428c7e223303f0ca8566c9e67434dd8e831beead9b9c60355124"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "995bd42afffb1ed7bc527536291f87bf44b5052c2cf037a24faf97611ca91fc5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-outline.yaml",
+      "bytes": 6578,
+      "sha256": "98d77727a9e2bec4f7913184d195175bd117a9ddbffc10a129b3146bfbeaab2a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-plan-render.json",
+      "bytes": 1111,
+      "sha256": "4f8278fa633dbd6d1d1df28badd274231f0466ab9ba3e1d0e6ed2192e75adcf7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-plan-render.stdout.txt",
+      "bytes": 29361,
+      "sha256": "8a22b0da6de0c5bcd37b36f7b452896f6dca7787b13661e5fcb3046c94fbcb0c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-a-third-gate-question-accept.json",
+      "bytes": 1210,
+      "sha256": "8ccfccf0fb47b17afc4ce3679f14137316d38cbf486ce8f8cef6ebeb3414a88e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-a-third-gate-question-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-a-third-gate-question-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-ask-what-was-measured-accept.json",
+      "bytes": 1210,
+      "sha256": "283ab809cbcf258838aad7093a453b0846636736d719554149f88dcb94f44ba2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-ask-what-was-measured-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-ask-what-was-measured-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-take-the-questions-back-accept.json",
+      "bytes": 1218,
+      "sha256": "c398b61b5f2e32fb5c016eeeb36fa7b1d4737516555fb4f481f6cf48f305f6b6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-take-the-questions-back-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-scene-take-the-questions-back-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "aa8260bedb1488a497ef3e8e62dccfcac2f21375b2fadb56ffa0b1d2648fd883"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "b734756ba601ccf1aebc7fedd70b922684e2126a501a4f4371641c00fa44ef29"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "07d46a9bea39ddcca01e43f735a83d39eddb0e3b1b5276745629d589652b5dff"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-status.json",
+      "bytes": 1063,
+      "sha256": "b2699cef1aaa4d586d3ebb3e50e57ee71ab18558bbf50333f1ac247c3f6015c5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-status.stdout.txt",
+      "bytes": 5160,
+      "sha256": "7ab5a2f7354acc1def55dbecd4c4317a0ece21ed918f771b6f3278a2cc5b9c21"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "95a4c9a04f5eeaf5284028dd262417794b6306be56831513de3a5ca5632fb8d8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/chapter17-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "d7dccdb1151327c8b32d95ffa02d36bb9667a52547d27158f2e75536b9f62378"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/journey.json",
+      "bytes": 45541,
+      "sha256": "2b3d13390435e2c2d397f9d89dc18d89ff5c8778d9d5dfabe3b1a9fea22515af"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+      "bytes": 8028,
+      "sha256": "21e1eee635287202fa4318c9d9798aefea0e4508b4b23bee17b2b86bdb88b08f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 89661,
+      "sha256": "973e1cfad18e74ff4a3c072a705eae8d51df183644022df9cb0b89e42495713e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-tree-after-render.json",
+      "bytes": 84999,
+      "sha256": "b815fb1bfad288c08686b93ad29874f2dc1045b20f3f8af9de7fb993fdda6093"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-tree-before-render.json",
+      "bytes": 84999,
+      "sha256": "b815fb1bfad288c08686b93ad29874f2dc1045b20f3f8af9de7fb993fdda6093"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/scene-prose-inputs/a-third-gate-question.md",
+      "bytes": 1609,
+      "sha256": "007b7b3092ac0ed2c1ebd22afa7dda4c58696bb0d422bbccf99faf3caf29a2ac"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/scene-prose-inputs/ask-what-was-measured.md",
+      "bytes": 1864,
+      "sha256": "ef30c6a3a5054c6ebcf00d61fbea7513631e5d4746e69598bd233f89c07d00f4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/scene-prose-inputs/take-the-questions-back.md",
+      "bytes": 1666,
+      "sha256": "47bd7099f10e83d29eee7043d212b219b90ff6ff5f9649d2c3df7db25ba5916e"
+    }
+  ]
+}

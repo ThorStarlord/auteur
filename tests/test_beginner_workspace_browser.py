@@ -12,6 +12,7 @@ BROWSER_DIR = Path(__file__).resolve().parent.parent / "src" / "auteur" / "begin
 INDEX = BROWSER_DIR / "index.html"
 APP = BROWSER_DIR / "app.js"
 STYLES = BROWSER_DIR / "styles.css"
+PROJECTIONS = BROWSER_DIR.parent / "projections.py"
 
 FORBIDDEN_SEALED_STRINGS = ("six strangers", "killer never leaves")
 
@@ -50,6 +51,77 @@ def test_pending_quick_draft_exposes_safe_refresh_and_agent_handoff():
     assert "quickDraftPollGeneration" in js
     assert "document.hidden" in js
     assert ".quick-draft-host-controls" in css
+
+
+def test_chapter_continuation_uses_the_existing_host_agent_owner_path():
+    js = _read(APP)
+    assert 'data-chapter-launch="host-agent"' in js
+    assert 'projectedPrimary.action_id === "prepare-host-agent-chapter"' in js
+    assert "projectedPrimary.label" in js
+    assert "/chapter-generation/prepare" in js
+    assert "load_host_agent_request" in js
+    assert "build_host_agent_response" in js
+    assert "write_host_agent_response" in js
+    assert "--expected-session-version" in js
+    assert "data-chapter-agent-check" in js
+    assert "review.review_error" in js
+    assert "Automated review unavailable" in js
+    assert 'Use a configured provider instead' in js
+    assert 'data-chapter-launch="draft"' in js
+    assert 'data-testid="chapter-agent-handoff"' in js
+
+
+def test_chapter_n_continuation_shows_accepted_context_and_requires_plan_acceptance():
+    js = _read(APP)
+    assert "Accepted story outcomes" in js
+    assert "Accepted prose to carry forward" in js
+    assert "/plan/prepare" in js
+    assert "/plan/accept" in js
+    assert "/generation/prepare" in js
+    assert 'data-next-chapter-action="accept-plan"' in js
+    assert 'planning.outline_ready' in js
+    assert "Accept it to make it the current Chapter plan" in js
+    assert "Accept it to replace the stale current Chapter plan" in js
+    assert "python -m auteur.beginner.chapter_planning --project . --chapter " in js
+    assert "Check for Chapter plan" in js
+    assert 'JSON.stringify(payload.plan, null, 2)' not in js
+
+
+def test_browser_surfaces_explicit_blueprint_seed_before_chapter_work():
+    js = _read(APP)
+    assert 'available.indexOf("seed-blueprint") >= 0' in js
+    assert 'Create the working Blueprint' in js
+    assert 'data-continuation-action="seed-blueprint"' in js
+    assert 'sendAction("seed-blueprint"' in js
+    assert "accepted Story Identity" in js
+
+
+def test_book_length_is_optional_author_identity_with_provisional_seed_disclosure():
+    js = _read(APP)
+    assert 'id="book-length-panel"' in _read(INDEX)
+    assert 'id="book-length-choice"' in js
+    assert 'value: "short_story"' in js
+    assert 'value: "novella"' in js
+    assert 'value: "novel"' in js
+    assert 'value: "epic_novel"' in js
+    assert 'category: "BOOK_LENGTH"' in js
+    assert 'sendAction("add-dimension"' in js
+    assert "Story Identity review and acceptance make it canonical." in js
+    assert "only a planning default" in js
+
+
+def test_accepted_book_length_opens_identity_revision_through_existing_owner():
+    js = _read(APP)
+    assert 'id="open-book-length-revision"' in js
+    assert 'sendAction("open-revision"' in js
+    assert 'stage: "story_identity"' in js
+
+
+def test_stale_outline_has_an_explicit_refresh_and_review_action():
+    js = _read(APP)
+    assert "data-stale-outline-refresh" in js
+    assert 'sendAction("propose-outline"' in js
+    assert "continuation.outline_proposal" in js
 
 
 def test_browser_files_exist_and_nonempty():
@@ -460,10 +532,10 @@ def test_beginner_default_premise_to_prose_path_targets_eight_visible_interactio
         "Yes, keep going",
         "Use recommended story shape",
         "Plan Chapter 1 →",
-        "Draft Chapter 1 →",
+        "Ask your coding agent to draft Chapter 1",
     )
     assert len(default_path) == 8
-    combined = html + js
+    combined = html + js + _read(PROJECTIONS)
     for interaction in default_path:
         assert interaction in combined
 

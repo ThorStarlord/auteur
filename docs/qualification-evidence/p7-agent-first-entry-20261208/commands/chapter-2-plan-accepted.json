@@ -1,0 +1,8 @@
+﻿{
+    "chapter_index":  2,
+    "command_id":  "p7-ch2-plan-accept",
+    "status":  "accepted",
+    "accepted_snapshot_path":  ".auteur/beginner/chapter_planning/chapter-02/p7-ch2-plan.candidate.yaml",
+    "canonical_outline_path":  "chapters/02/outline.yaml",
+    "content_hash":  "d514c58eb0b84519ff622c892e0048f53e49988007c8e80e29b91232b5e91453"
+}

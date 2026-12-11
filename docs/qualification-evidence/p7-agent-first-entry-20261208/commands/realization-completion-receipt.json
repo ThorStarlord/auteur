@@ -1,0 +1,21 @@
+{
+  "completed_at": "2026-12-08T20:05:15.408268+00:00",
+  "source_commit": "1238b36c7a42cd545855163329e31fce2393cf7e",
+  "request_sha256": "3245ff648a918a35408c85212189a5a61a9903e667f34aa26c3cced2cfe97833",
+  "architecture_request_sha256": "78df5827ec30b01d511ab464f1eb0bb63dadf4fd551198e0bbe6e7a5aea7de28",
+  "response_sha256": "862e9850809d732266bbdd395254194022b1e4aa76439032a1620fc05010c7f8",
+  "candidate_sha256": "ef7960df953ab5ba98e808667a02f7b67fcaf40fee2d29d13e61b791e839b341",
+  "http_status": 200,
+  "status": "ready",
+  "element_count": 10,
+  "link_count": 7,
+  "focus_ids": [
+    "engine_investigation",
+    "engine_trust_exposure",
+    "engine_shared_coordination",
+    "engine_launch_window"
+  ],
+  "identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "authority": "Stored as noncanonical Story Realization proposal; no Identity, Structure, Realization, Expression, or acceptance record changed."
+}

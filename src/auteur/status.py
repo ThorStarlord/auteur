@@ -8,12 +8,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+import shlex
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import yaml
 
+from auteur.expression.book import BookExpressionStore
 from auteur.publish import PublishError, PublishingSnapshot
 
 
@@ -38,6 +40,35 @@ def _read_json(path: Path) -> dict[str, Any] | None:
         return json.loads(path.read_text(encoding="utf-8")) or {}
     except (FileNotFoundError, json.JSONDecodeError):
         return None
+
+
+def _reasoning_stage_complete(status: dict[str, Any]) -> bool:
+    """Return whether accepted Chapters cover the current planned work."""
+    blueprint = status.get("blueprint")
+    planned = blueprint.get("planned_chapters") if isinstance(blueprint, dict) else None
+    rows = status.get("chapters")
+    accepted: set[int] = set()
+    has_accepted = False
+    if isinstance(rows, list):
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            expression = row.get("expression")
+            chapter_id = row.get("chapter_id")
+            if not isinstance(expression, str) or not expression.lower().startswith("accepted"):
+                continue
+            has_accepted = True
+            if not isinstance(chapter_id, str):
+                continue
+            number = chapter_id.removeprefix("chapter_")
+            if number.isdigit():
+                accepted.add(int(number))
+
+    if not has_accepted:
+        return False
+    if type(planned) is not int or planned < 1:
+        return True
+    return all(number in accepted for number in range(1, planned + 1))
 
 
 def _publication_status(
@@ -130,9 +161,53 @@ def _artifact_status(path: Path) -> str:
     return f"{lifecycle}/{authority}"
 
 
+def _legacy_chapter_prose_status(project_root: Path, chapter_id: str) -> str:
+    """Report legacy Chapter prose separately from accepted Chapter Expression."""
+    chapter_dir = project_root / "chapters" / chapter_id
+    final_path = chapter_dir / "final.md"
+    if not final_path.is_file():
+        return "working" if any(chapter_dir.glob("draft_v*.md")) else "missing"
+
+    try:
+        chapter_index = int(chapter_id.removeprefix("chapter_"))
+    except ValueError:
+        return "unverified"
+
+    bible = _read_json(project_root / "bible.json") or {}
+    events = bible.get("events", [])
+    if not isinstance(events, list):
+        return "unverified"
+    manual_acceptances = [
+        event
+        for event in events
+        if isinstance(event, dict)
+        and event.get("chapter_index") == chapter_index
+        and isinstance(event.get("deltas"), dict)
+        and event["deltas"].get("manually_accepted") is True
+    ]
+    if not manual_acceptances:
+        return "unverified"
+    latest_acceptance = manual_acceptances[-1]
+    try:
+        current_hash = "sha256:" + hashlib.sha256(final_path.read_bytes()).hexdigest()
+    except OSError:
+        return "unverified"
+    return (
+        "accepted"
+        if latest_acceptance.get("accepted_content_sha256") == current_hash
+        else "unverified"
+    )
+
+
 def _chapter_status(project_root: Path, chapter_id: str) -> dict[str, Any]:
     """Gather status for a single chapter."""
-    result: dict[str, Any] = {"chapter_id": chapter_id, "expression": "missing", "reconciliation": "missing", "scenes": 0}
+    result: dict[str, Any] = {
+        "chapter_id": chapter_id,
+        "expression": "missing",
+        "prose": _legacy_chapter_prose_status(project_root, chapter_id),
+        "reconciliation": "missing",
+        "scenes": 0,
+    }
 
     for chap_dir in sorted(project_root.glob("chapters/*")):
         if not chap_dir.is_dir():
@@ -189,6 +264,7 @@ def _book_status(project_root: Path) -> dict[str, Any]:
         "latest_acceptance": None,
         "latest_completion": None,
         "accepted": False,
+        "proposal": None,
     }
 
     book_dir = project_root / "book" / "expression"
@@ -227,6 +303,50 @@ def _book_status(project_root: Path) -> dict[str, Any]:
             manuscripts = sorted(book_dir.glob("book_v*.md"))
             if manuscripts:
                 result["manuscript"] = f"exists ({manuscripts[-1].name})"
+
+    proposed_manifests = []
+    if book_dir.exists():
+        for path in book_dir.glob("book_v*.yaml"):
+            manifest = _read_yaml(path)
+            revision = manifest.get("revision") if manifest else None
+            if (
+                manifest
+                and manifest.get("lifecycle") == "proposed"
+                and type(revision) is int
+            ):
+                proposed_manifests.append((revision, path, manifest))
+
+    if proposed_manifests:
+        revision, manifest_path, manifest = max(
+            proposed_manifests, key=lambda item: item[0]
+        )
+        expression_id = manifest.get("book_expression_id")
+        try:
+            inspected = BookExpressionStore(project_root).inspect(expression_id)
+            freshness = inspected["freshness"]
+        except (
+            FileNotFoundError,
+            OSError,
+            AttributeError,
+            KeyError,
+            TypeError,
+            ValueError,
+            yaml.YAMLError,
+        ):
+            freshness = "unavailable"
+        manuscript_path = manifest_path.with_suffix(".md")
+        manuscript = manuscript_path.name if manuscript_path.exists() else "missing"
+        result["proposal"] = {
+            "expression_id": expression_id,
+            "revision": revision,
+            "freshness": freshness,
+            "manuscript": manuscript,
+        }
+        if not result["accepted"] and result["expression"] == "missing":
+            result["expression"] = f"proposed (rev {revision})"
+            result["manuscript"] = (
+                f"candidate ({manuscript})" if manuscript != "missing" else "missing"
+            )
 
     reconciliation_dir = _book_reconciliation_dir(project_root)
 
@@ -368,15 +488,112 @@ def _find_blocks(project_root: Path) -> list[dict[str, str]]:
     return blocks
 
 
-def _suggest_command(project_root: Path) -> str | None:
+def _beginner_workspace_progress(project_root: Path) -> dict[str, Any] | None:
+    """Project one unambiguous persisted Beginner workspace without changing it."""
+    from auteur.beginner.continuation import accepted_milestone_fingerprint
+    from auteur.beginner.persistence import BeginnerPersistenceError, BeginnerSessionStore
+    from auteur.beginner.workspace_index import list_workspace_summaries
+
+    root = Path(project_root).resolve()
+    summaries = list_workspace_summaries(root)
+    if not summaries:
+        return None
+    if len(summaries) > 1:
+        return {
+            "status": "ambiguous",
+            "workspace_ids": sorted(summary.workspace_id for summary in summaries),
+        }
+
+    summary = summaries[0]
+    try:
+        session = BeginnerSessionStore(root, summary.workspace_id).load()
+    except (BeginnerPersistenceError, OSError, ValueError):
+        return {
+            "status": "unavailable",
+            "workspace_id": summary.workspace_id,
+            "title": summary.title,
+        }
+
+    continuation = session.continuation
+    accepted_milestones = {
+        reference.milestone_id for reference in session.accepted_milestones
+    }
+    handoff = continuation.draft_handoff if continuation is not None else None
+    ready = (
+        (root / "blueprint.yaml").is_file()
+        and _read_yaml(root / "blueprint.yaml") is not None
+        and {"story_identity", "whole_story_structure"}.issubset(accepted_milestones)
+        and continuation is not None
+        and not continuation.stale
+        and continuation.outline_accepted
+        and continuation.chapter_plan_accepted
+        and continuation.scene_plans_accepted
+        and bool(continuation.scene_plans)
+        and handoff is not None
+        and handoff.status == "ready"
+        and handoff.chapter_index == 1
+        and handoff.source_fingerprint
+        == accepted_milestone_fingerprint(session.accepted_milestones)
+    )
+    chapter_one_accepted = (
+        ready and _legacy_chapter_prose_status(root, "01") == "accepted"
+    )
+
+    result: dict[str, Any] = {
+        "status": (
+            "chapter_accepted"
+            if chapter_one_accepted
+            else "chapter_draft_ready"
+            if ready
+            else "present"
+        ),
+        "workspace_id": summary.workspace_id,
+        "title": summary.title,
+        "session_version": session.session_version,
+        "accepted_milestones": sorted(accepted_milestones),
+    }
+    if ready:
+        result["chapter_index"] = 1
+    if ready and not chapter_one_accepted:
+        result["suggested_command"] = (
+            "python -m auteur.beginner.chapter_generation "
+            f"--project {shlex.quote(str(root))} --chapter 1 "
+            f"--workspace-id {summary.workspace_id} "
+            f"--expected-session-version {session.session_version} prepare "
+            f"--command-id workflow-chapter-01-{summary.workspace_id}-v{session.session_version}"
+        )
+    return result
+
+
+def _suggest_command(
+    project_root: Path,
+    beginner_workspace: dict[str, Any] | None = None,
+    book_status: dict[str, Any] | None = None,
+) -> str | None:
     """Suggest the next sensible CLI command based on project state."""
+    if (
+        isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "ambiguous"
+    ):
+        return None
+    if (
+        isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "chapter_draft_ready"
+        and isinstance(beginner_workspace.get("suggested_command"), str)
+    ):
+        return beginner_workspace["suggested_command"]
+
     bp_path = project_root / "blueprint.yaml"
-    identity_path = project_root / "story_identity.yaml"
+    identity_paths = [
+        project_root / "story_identity.yaml",
+        project_root / ".auteur" / "state" / "artifacts" / "story_identity.yaml",
+    ]
+    identity_path = next((path for path in identity_paths if _read_yaml(path)), None)
+    if identity_path is None:
+        return f"auteur story-discovery start --project {project_root}"
 
     if not bp_path.exists() or not bp_path.is_file():
-        if identity_path.exists():
-            return f"auteur blueprint init {identity_path} {project_root / 'blueprint.yaml'}"
-        return "auteur identity compile <story_identity.yaml> --output blueprint.yaml && auteur init <project_path> --from blueprint.yaml"
+        return f"auteur blueprint seed {identity_path} --output {bp_path}"
 
     chapter_dirs = sorted(project_root.glob("chapters/*"))
     has_accepted_chapters = False
@@ -389,10 +606,21 @@ def _suggest_command(project_root: Path) -> str | None:
     if not has_accepted_chapters:
         for ch in chapter_dirs:
             if ch.is_dir():
+                if _legacy_chapter_prose_status(project_root, ch.name) == "accepted":
+                    continue
                 try:
                     return f"auteur draft {int(ch.name)} --project {project_root}"
                 except ValueError:
                     return f"auteur draft {ch.name} --project {project_root}"
+        return None
+
+    proposal = book_status.get("proposal") if isinstance(book_status, dict) else None
+    if (
+        isinstance(proposal, dict)
+        and proposal.get("freshness") == "fresh"
+        and not book_status.get("accepted")
+    ):
+        return f"auteur workflow next {project_root}"
 
     book_acc = project_root / "book" / "expression" / "accepted.yaml"
     if not book_acc.exists():
@@ -544,12 +772,17 @@ def gather_status(project_root: Path) -> dict[str, Any]:
     # Compute chapter counts for stage status
     ch_accepted = 0
     ch_drafted = 0
+    chapters_with_content = 0
     if chapters:
         for ch in chapters:
             if isinstance(ch, dict):
-                if "accepted" in ch.get("expression", ""):
+                expression = ch.get("expression", "missing")
+                prose = ch.get("prose", "missing")
+                if expression != "missing" or prose != "missing":
+                    chapters_with_content += 1
+                if "accepted" in expression:
                     ch_accepted += 1
-                elif ch.get("expression", "missing") not in ("missing",):
+                elif expression != "missing":
                     ch_drafted += 1
 
     stages["structure"] = {
@@ -561,12 +794,25 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "detail": f"{scene_accepted} of {scene_total} scenes accepted" if scene_total > 0 else "no scenes",
     }
     stages["drafting"] = {
-        "complete": ch_drafted > 0 or ch_accepted > 0,
-        "detail": f"{ch_drafted + ch_accepted} chapters with content" if (ch_drafted + ch_accepted) > 0 else "no drafts",
+        "complete": chapters_with_content > 0,
+        "detail": f"{chapters_with_content} chapters with content" if chapters_with_content > 0 else "no drafts",
     }
+    reasoning_complete = _reasoning_stage_complete(
+        {"blueprint": blueprint_status, "chapters": chapters}
+    )
+    if planned_chapters > 0:
+        reasoning_detail = (
+            f"{ch_accepted} of {planned_chapters} planned Chapter"
+            f"{'s' if planned_chapters != 1 else ''} accepted"
+        )
+    elif ch_accepted > 0:
+        reasoning_detail = f"{ch_accepted} accepted Chapter{'s' if ch_accepted != 1 else ''}"
+    else:
+        total_decisions = lifecycle_data.get("total_decisions", 0)
+        reasoning_detail = f"{total_decisions} decisions tracked" if total_decisions > 0 else "not started"
     stages["reasoning"] = {
-        "complete": False,
-        "detail": f"{lifecycle_data.get('total_decisions', 0)} decisions tracked" if lifecycle_data.get("total_decisions", 0) > 0 else "not started",
+        "complete": reasoning_complete,
+        "detail": reasoning_detail,
     }
     stages["reconciliation"] = {
         "complete": reconciliation.get("status") == "completed",
@@ -606,14 +852,15 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         series = {"status": "unavailable", "error": str(exc)}
 
     # Find current stage
-    current = "publishing"
+    current = None
     for sk in ["identity","structure","realization","drafting","reasoning","reconciliation","acceptance","assembly","publishing"]:
         if not stages[sk]["complete"]:
             current = sk
             break
 
     # Suggested command
-    suggested = _suggest_command(root)
+    beginner_workspace = _beginner_workspace_progress(root)
+    suggested = _suggest_command(root, beginner_workspace, book)
     if series and series.get("next_command"):
         suggested = str(series["next_command"])
 
@@ -631,6 +878,7 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "chapters": chapters,
         "book": book,
         "series": series,
+        "beginner_workspace": beginner_workspace,
         "reconciliation": reconciliation,
         "lifecycle": lifecycle_data,
         "commitment": commitment_data,
@@ -668,7 +916,10 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     # Blueprint
     bp_s = status.get("blueprint", {})
     if bp_s.get("status") == "present":
-        ch_count = bp_s.get("chapters", bp_s.get("chapter_count", "?"))
+        ch_count = bp_s.get(
+            "planned_chapters",
+            bp_s.get("chapters", bp_s.get("chapter_count", "?")),
+        )
         lines.append(f"\nBlueprint: published ({ch_count} chapters planned)")
         if bp_s.get("published"):
             lines.append(f"  Published: {bp_s['published']}")
@@ -702,19 +953,50 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     chapters = status.get("chapters")
     if chapters:
         total = len(chapters)
-        accepted = sum(1 for ch in chapters if "accepted" in ch.get("expression", ""))
-        drafted = sum(1 for ch in chapters if ch.get("expression", "missing") not in ("missing", "accepted") and ch.get("expression") != "missing")
-        missing = sum(1 for ch in chapters if ch.get("expression", "missing") == "missing")
-        lines.append(f"\nChapters: {total} total ({accepted} accepted, {drafted} drafted, {missing} missing)")
+        expression_accepted = sum(
+            1 for ch in chapters if "accepted" in ch.get("expression", "")
+        )
+        expression_drafted = sum(
+            1
+            for ch in chapters
+            if ch.get("expression", "missing") != "missing"
+            and "accepted" not in ch.get("expression", "")
+        )
+        prose_accepted = sum(1 for ch in chapters if ch.get("prose") == "accepted")
+        prose_working = sum(
+            1 for ch in chapters if ch.get("prose") in {"working", "unverified"}
+        )
+        missing = sum(
+            1
+            for ch in chapters
+            if ch.get("expression", "missing") == "missing"
+            and ch.get("prose", "missing") == "missing"
+        )
+        lines.append(
+            f"\nChapters: {total} total ({expression_accepted} expression accepted, "
+            f"{expression_drafted} expression drafted, {prose_accepted} prose accepted, "
+            f"{prose_working} prose working or unverified, {missing} missing)"
+        )
         for ch in chapters:
             sc = ch.get("scenes", 0)
             expr = ch.get("expression", "missing")
+            prose = ch.get("prose", "missing")
             recon = ch.get("reconciliation", "not_started")
-            lines.append(f"  {ch['chapter_id']}:  {expr}, {sc} scenes, reconciliation: {recon}")
+            lines.append(
+                f"  {ch['chapter_id']}:  expression {expr}, prose {prose}, "
+                f"{sc} scenes, reconciliation: {recon}"
+            )
     # Book
     book = status.get("book", {})
     lines.append("\nBook:")
     lines.append(f"  Expression: {book.get('expression', 'missing')}")
+    proposal = book.get("proposal")
+    if isinstance(proposal, dict):
+        lines.append(
+            f"  Proposal: rev {proposal.get('revision', '?')} "
+            f"({proposal.get('freshness', 'unknown')}), candidate: "
+            f"{proposal.get('manuscript', 'missing')}"
+        )
     lines.append(f"  Acceptances: {book.get('acceptances', 0)}")
     if book.get("completions"):
         lines.append(f"  Completions: {book.get('completions', 0)}")
@@ -741,6 +1023,25 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
             lines.append(f"  {series['next_command']}")
         if series.get("error"):
             lines.append(f"  Detail: {series['error']}")
+
+    beginner_workspace = status.get("beginner_workspace")
+    if isinstance(beginner_workspace, dict):
+        workspace_status = beginner_workspace.get("status", "unavailable")
+        if workspace_status == "ambiguous":
+            ids = beginner_workspace.get("workspace_ids", [])
+            lines.append(f"\nBeginner workspace: choose a workspace ({', '.join(ids)})")
+        else:
+            lines.append(
+                "\nBeginner workspace: "
+                f"{beginner_workspace.get('title', beginner_workspace.get('workspace_id', 'unavailable'))} "
+                f"({workspace_status.replace('_', ' ')})"
+            )
+            if (
+                beginner_workspace.get("suggested_command")
+                and status.get("suggested_command")
+                == beginner_workspace["suggested_command"]
+            ):
+                lines.append(f"  Next: {beginner_workspace['suggested_command']}")
 
     # Reconciliation
     recon = status.get("reconciliation", {})

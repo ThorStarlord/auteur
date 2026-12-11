@@ -1,0 +1,245 @@
+proposal_id: book7-evidence-bound-whole-story-v1
+type: generation
+source_rule: accepted_book_direction:series-book-direction-7-cd37eccf680b@1; accepted_history:realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking,realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window,realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing
+source_domain: whole_story_structure
+summary: Develop the accepted Book 7 physical mystery into a source-bound whole-story
+  engine with independent Mara and Davin trajectories, a working relationship, and
+  a purpose-bounded test thread that changes the significance of the earlier fresh-ask
+  rule without answering the Series question.
+options:
+- id: evidence_bound_cooperation
+  summary: Mara leads a fair fixed-datum mystery while Davin makes the measurement
+    record usable without exposing personal information; their cooperation turns the
+    earlier fresh-ask rule into a boundary for one physical test.
+  tradeoffs: This connects the new equipment mystery to prior Series obligations and
+    gives both characters distinct changes. The exact collar repair, public-record
+    governance, and safe operating procedure remain unresolved for author review.
+  data:
+    story_engine:
+      main_thread:
+        type: main_plot
+        want:
+          author_text: Mara wants to discover why the harbor flood gate returns to
+            its old stop after each tide and give the neighbors a safe, visible explanation
+            before the next tide.
+          checkable_claims:
+          - The accepted physical answer must follow from a copied mark, a fixed datum,
+            a retained alignment scratch, and a bounded one-tide comparison.
+          - The explanation distinguishes measured equipment behavior from any claim
+            about a person's intent or availability.
+        resistance:
+          author_text: The work notes record settings without distinguishing the replaceable
+            bracket's copied paint mark from the gate's fixed datum; the reset appears
+            only under tide pressure, so a casual inspection cannot establish what
+            moved.
+          checkable_claims:
+          - The copied mark is visibly on a replaceable bracket.
+          - The mismatch between temporary mark and fixed datum remains available
+            to the reader before the answer is claimed.
+        conflict:
+          author_text: Before the next tide, Mara must choose whether to report the
+            old mark as proof or arrange a qualified, purpose-bounded test that may
+            delay a confident repair but can show which reference moves.
+          checkable_claims:
+          - The test is limited to one stated purpose and interval.
+          - No prior offer or date check is treated as current consent or availability.
+        stakes:
+          author_text: If the gate resets at the next high tide, water may reach shared
+            ground-floor stores and damage community records; if the neighbors overstate
+            the evidence, they may undermine trust in the maintenance process.
+          checkable_claims:
+          - Physical damage and trust are both tied to the observed reset and response.
+          - No resident is made a villain to raise the stakes.
+        change:
+          author_text: Mara moves from treating copied alignment marks and inherited
+            notes as a settled setting to checking the fixed datum and recording a
+            dated, bounded test whose limits are explicit.
+          checkable_claims:
+          - The final account separates what the test shows about the collar from
+            what it cannot show about people.
+        thematic_function: Tests whether a community can act with care when its shared
+          record states exactly what the physical evidence establishes and leaves
+          personal availability to current choice.
+      threads:
+      - name: mara_evidence_craft
+        type: character_arc
+        want:
+          author_text: Mara wants a reliable explanation and repair plan before the
+            next tide.
+          checkable_claims:
+          - Mara follows the physical reference rather than treating a copied paint
+            mark as the fixed datum.
+        resistance:
+          author_text: The old notes look precise but omit which reference was copied;
+            admitting that gap can feel less decisive than acting on the familiar
+            mark.
+          checkable_claims:
+          - Her uncertainty comes from the record and mechanism, not from a secret
+            culprit.
+        conflict:
+          author_text: Mara must decide whether to present an apparently clear old
+            note or expose its limit and wait for a safe fixed-datum comparison.
+          checkable_claims:
+          - Her choice changes how the investigation tests the collar.
+        stakes:
+          author_text: If she overclaims, the neighbors may trust an unreliable repair
+            record; if she delays, the stores remain exposed to another reset.
+          checkable_claims:
+          - Both haste and delay carry a visible cost.
+        change:
+          author_text: She learns to treat a clear statement of what remains unknown
+            as part of competent maintenance, then uses the fixed datum and test date
+            to make the evidence reproducible.
+          checkable_claims:
+          - The final method is more precise than the copied-mark note without assigning
+            personal blame.
+        supports_main_by:
+        - pressures_change
+        - reveals
+        thematic_function: Mara's arc makes evidence calibration the personal cost
+          of solving the local mystery.
+      - name: davin_measurement_record
+        type: character_arc
+        want:
+          author_text: Davin, the harbor gate measurement specialist, wants a maintenance
+            record that can be trusted and used to protect the shared stores.
+          checkable_claims:
+          - He contributes measurement expertise and carries a distinct record-making
+            goal.
+        resistance:
+          author_text: A technically exact mark can still mislead when it does not
+            identify whether it refers to the fixed gate datum or to a copied bracket
+            mark; a public record must also avoid personal names and reasons.
+          checkable_claims:
+          - The record distinguishes equipment references while excluding identity,
+            motive, and availability.
+        conflict:
+          author_text: 'Davin must decide what a useful record should state: enough
+            about the datum, tide interval, and observed movement to support the mystery,
+            without turning absence or participation into a public claim about a resident.'
+          checkable_claims:
+          - The record keeps equipment facts separate from care offers.
+        stakes:
+          author_text: An unreadable note cannot protect the stores, while an overbroad
+            public record could expose private information or make a bounded test
+            look like a standing duty.
+          checkable_claims:
+          - Privacy and practical use both matter to his decision.
+        change:
+          author_text: Davin moves from treating a complete-looking log as self-explanatory
+            to recording its reference, interval, and limits so another person can
+            audit what the measurement proves.
+          checkable_claims:
+          - The final record enables understanding without recording private names
+            or reasons.
+        supports_main_by:
+        - complicates
+        - reveals
+        thematic_function: Davin's independent arc turns measurement precision into
+          a question of how much a shared record should claim.
+      - name: mara_davin_working_trust
+        type: relationship_arc
+        want:
+          author_text: Mara and Davin want the neighbors to have dependable information
+            about a gate that protects shared stores.
+          checkable_claims:
+          - Both characters need the mystery answered, but they contribute different
+            expertise.
+        resistance:
+          author_text: Mara prioritizes a safe physical comparison before the tide;
+            Davin insists the notes and final public record must name the measurement
+            reference and stop short of personal claims.
+          checkable_claims:
+          - Their disagreement is about evidence and its public use, not a villainous
+            motive.
+        conflict:
+          author_text: They must agree on a test that is safe and legible, and on
+            a record narrow enough to respect privacy while still letting the reader
+            follow the deduction.
+          checkable_claims:
+          - Each character changes the test or record rather than merely affirming
+            the other.
+        stakes:
+          author_text: If they cannot coordinate their physical and record knowledge,
+            the evidence may be missed or misrepresented before the next tide.
+          checkable_claims:
+          - Their cooperation affects both the answer and the neighbors' trust.
+        change:
+          author_text: They move from treating physical testing and careful recording
+            as competing priorities to checking each other's claims and jointly producing
+            a bounded, auditable account.
+          checkable_claims:
+          - The final cooperation preserves both safety and privacy.
+        supports_main_by:
+        - mirrors
+        - pressures_change
+        thematic_function: Their working trust shows that shared responsibility improves
+          when each person can challenge the limits of the other's evidence.
+      - name: fresh_ask_for_test
+        type: thematic_echo
+        want:
+          author_text: The neighbors need a safe access window for one tide-cycle
+            test, stated for its particular purpose and interval.
+          checkable_claims:
+          - The test arrangement is current and bounded to the named equipment task.
+        resistance:
+          author_text: 'Accepted Series history is planning context: Book 4 realization-bundle-rooms-in-common-book-4-open-square-v2
+            revision 1, fact book4-renewal-by-asking, requires a fresh ask for each
+            future interval; Book 5 realization-bundle-rooms-in-common-book-5-count-for-this-week
+            revision 1, fact book5-anonymous-offer-window, records an ended one-week
+            offer and a declined next interval; Book 6 realization-bundle-rooms-in-common-book-6-open-interval-v3
+            revision 1, fact book6-ren-check-is-not-standing, limits Ren to one date
+            confirmation when asked.'
+          checkable_claims:
+          - These exact accepted facts are planning context; none supplies current
+            access, a new offer, or a standing duty for this test.
+        conflict:
+          author_text: The neighbors must make a timely test plan without assuming
+            an earlier offer renews, without assigning Ren another check, and without
+            creating a new coverage-count dispute.
+          checkable_claims:
+          - Any person-specific access is separately current, purpose-bound, and voluntary;
+            if unavailable, the test waits.
+        stakes:
+          author_text: Assumed access would violate resident choice; an unsafe or
+            unbounded test would undermine trust; deferring a safe test may leave
+            the stores exposed to another reset.
+          checkable_claims:
+          - The story preserves the consequence of delay instead of making consent
+            a shortcut.
+        change:
+          author_text: 'The earlier fresh-ask obligation changes significance: first
+            it protected time-limited care from assumed renewal; here it also clarifies
+            that a physical test needs its own purpose and interval, without turning
+            the equipment practice into a Series-wide offer rule.'
+          checkable_claims:
+          - Book 7 explores this local possibility but does not answer the open Series
+            question about which shared practice carries resident-controlled choice
+            forward.
+        supports_main_by:
+        - complicates
+        - reveals
+        - pressures_change
+        thematic_function: Carries the earlier obligation into a new domain while
+          leaving the current Series-level shared-practice decision unresolved.
+    theme:
+      central_question: How can a community act on shared evidence without claiming
+        more about people than the evidence shows?
+      thesis: Trust grows when a record names its physical reference and limits, while
+        each person's permission remains current and purpose-bound.
+      motifs:
+      - copied paint mark
+      - fixed datum
+      - alignment scratch
+      - tide line
+      - dated test record
+selection:
+  selected_option_id: evidence_bound_cooperation
+  custom_data: {}
+decision:
+  selected_option_id: evidence_bound_cooperation
+  custom_data: {}
+  status: accepted
+  author: simulated-author (disposable Book 7 product exercise)
+  references: []
+  accepted_at: '2026-12-06T13:51:49.223427Z'

@@ -1,0 +1,158 @@
+{
+  "book": {
+    "expression": "accepted (rev 2)",
+    "manuscript": "exists (book_book_01_v002_accepted.yaml)",
+    "acceptances": 1,
+    "completions": 1,
+    "latest_acceptance": "2026-12-10T09:03:02.519397+00:00",
+    "latest_completion": "2026-12-10T09:03:03.202769+00:00",
+    "accepted": true,
+    "proposal": {
+      "expression_id": "book_01:expression_v001",
+      "revision": 1,
+      "freshness": "fresh",
+      "manuscript": "book_v001.md"
+    },
+    "accepted_at": "2026-12-10T09:03:02.519222+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-10T09:03:59.435286+00:00"
+    }
+  },
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "04",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "05",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "06",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "07",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "08",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    }
+  ],
+  "workflow": {
+    "project_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella",
+    "current_stage": null,
+    "status_summary": "All workflow stages are complete.",
+    "stages": [
+      {
+        "stage": "identity",
+        "is_complete": true,
+        "current_artifact": "story_identity.yaml",
+        "blockers": []
+      },
+      {
+        "stage": "structure",
+        "is_complete": true,
+        "current_artifact": "blueprint.yaml",
+        "blockers": []
+      },
+      {
+        "stage": "realization",
+        "is_complete": true,
+        "current_artifact": "outline.yaml",
+        "blockers": []
+      },
+      {
+        "stage": "drafting",
+        "is_complete": true,
+        "current_artifact": "draft_v*.md",
+        "blockers": []
+      },
+      {
+        "stage": "reasoning",
+        "is_complete": true,
+        "current_artifact": null,
+        "blockers": []
+      },
+      {
+        "stage": "reconciliation",
+        "is_complete": true,
+        "current_artifact": null,
+        "blockers": []
+      },
+      {
+        "stage": "acceptance",
+        "is_complete": true,
+        "current_artifact": null,
+        "blockers": []
+      },
+      {
+        "stage": "assembly",
+        "is_complete": true,
+        "current_artifact": null,
+        "blockers": []
+      },
+      {
+        "stage": "publishing",
+        "is_complete": true,
+        "current_artifact": null,
+        "blockers": []
+      }
+    ],
+    "blockers": [],
+    "actions": [
+      {
+        "label": "All stages complete",
+        "command": "",
+        "authority": "read_only",
+        "description": "All workflow stages are complete.",
+        "auto_executable": false
+      }
+    ],
+    "lifecycle": {},
+    "commitment": {},
+    "errors": []
+  }
+}

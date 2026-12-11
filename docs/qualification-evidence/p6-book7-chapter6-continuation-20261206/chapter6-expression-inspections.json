@@ -1,0 +1,68 @@
+{
+  "source_head": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+  "inspections": [
+    {
+      "scene_id": "share-the-reading",
+      "argv": [
+        "expression",
+        "inspect",
+        "share-the-reading:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-expression-share-the-reading-inspect.stdout.txt",
+        "bytes": 2083,
+        "sha256": "7a9577a0c8773c36cf60c78377e908ee6a4bdab61cdfd1faea78b93058770698"
+      },
+      "stderr": {
+        "path": "chapter6-expression-share-the-reading-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "write-what-the-test-says",
+      "argv": [
+        "expression",
+        "inspect",
+        "write-what-the-test-says:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-expression-write-what-the-test-says-inspect.stdout.txt",
+        "bytes": 2135,
+        "sha256": "caf8283d33ff4809823ff53c9fa14c3c3c960b57872787c506736d7d968d2088"
+      },
+      "stderr": {
+        "path": "chapter6-expression-write-what-the-test-says-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-diagnostic-visit",
+      "argv": [
+        "expression",
+        "inspect",
+        "request-a-diagnostic-visit:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter6-expression-request-a-diagnostic-visit-inspect.stdout.txt",
+        "bytes": 2137,
+        "sha256": "446d4370542064d3f00b45c3af322a62ea836e43af3ffe9f907c3e6578e7a7b2"
+      },
+      "stderr": {
+        "path": "chapter6-expression-request-a-diagnostic-visit-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

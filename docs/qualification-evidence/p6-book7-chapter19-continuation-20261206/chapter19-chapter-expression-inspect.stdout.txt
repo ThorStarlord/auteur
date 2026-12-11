@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_19:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_19",
+      "revision": 1,
+      "content_hash": "sha256:ac2fadc7b963a5ff7786279a04e5bc38eb8dd44b35f7f308e232b28c2919edfc"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "ask-for-one-status",
+        "expression_candidate_id": "ask-for-one-status:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:c1ad96bcdb34fc7c7244ab94d72ef89f4dd639ee456215376423266f64c969be",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:7d6d5a7e97a0fd24d24c7e5dcc7f2d95c2b40ceb293c5425b5c7705124b12def",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "build-a-frame-without-a-finding",
+        "expression_candidate_id": "build-a-frame-without-a-finding:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:bb3c87867daa747150c0c61f867101af3ff0f396e7312f68648edc6510d4b5c2",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:1febd5672eb495c4d4a8a231070e9ccf2c7921b23b8ee749201e96b644a36541",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "three-cards-one-display",
+        "expression_candidate_id": "three-cards-one-display:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:fabcb88bd341eb58b695796d6ee6927393308b44b9c5f58c61b2476ae0fe30af",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:d2d33050cffed3452e221579c8e35de15f2fa55778cc6830cb04d12ca9f5d82a",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "ask-for-one-status",
+      "build-a-frame-without-a-finding",
+      "three-cards-one-display"
+    ],
+    "section_map": [
+      {
+        "section_id": "ask-for-one-status",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "build-a-frame-without-a-finding",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "three-cards-one-display",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:552840b50352c6a2efb607c0d4534d3cd5186bf17a49908e87644d953a3616f3",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": null,
+    "accepted_by": null
+  },
+  "status": {
+    "artifact_id": "chapter_19:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "draft",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

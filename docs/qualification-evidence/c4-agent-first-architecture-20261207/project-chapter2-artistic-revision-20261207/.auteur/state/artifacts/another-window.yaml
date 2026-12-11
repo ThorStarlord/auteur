@@ -1,0 +1,44 @@
+artifact_id: another-window
+artifact_type: scene_realization
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:329c2355a840a54549953aa8cdee56e1a89e54b2b678043f4f2e02d52030cc7e
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_08
+  projected_hash: sha256:3d187354a5b260222f231b5b364818a628fbc9911808003ea8848fc091cbb0f2
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_08
+  revision: null
+- artifact_id: chapter_08
+  artifact_type: chapter_outline
+  path: chapters\08\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:8c367e358efe6ec8e8abf01095b7b25b572299c6ad86999b5d9fc54b3b2ae5a1
+  full_content_hash: sha256:8c367e358efe6ec8e8abf01095b7b25b572299c6ad86999b5d9fc54b3b2ae5a1
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-08T01:16:50.724140+00:00'
+accepted_by: simulated-author
+rationale: Explicitly accepted the current Chapter 8 Scene projection after reviewing
+  its Chapter-plan provenance.

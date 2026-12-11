@@ -1,0 +1,333 @@
+{
+  "chapter_index": 4,
+  "scene": {
+    "scene_id": "scene_04_02",
+    "command_id": "p7-chapter-4-scene-02",
+    "request_path": ".auteur/beginner/scene_realization/chapter-04/scene_04_02/p7-chapter-4-scene-02.request.json",
+    "request_sha256": "c398324f0a64d30eb69d507f9c102afa862c6ff48a8ac74f743c8902f80cfbb5",
+    "source_excerpt_sha256": "80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d",
+    "candidate_sha256": "1f3610ef41be5151241bd29edb4d14ff899a76cfd7b8b7613eb33edea27ec49c",
+    "response_sha256": null,
+    "candidate_status": "awaiting_author_acceptance",
+    "acceptance": {
+      "chapter_index": 4,
+      "scene_id": "scene_04_02",
+      "accepted": true,
+      "replayed": false,
+      "revision": 1,
+      "content_hash": "sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  },
+  "served_projection": {
+    "chapter_index": 4,
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e",
+    "chapter_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+    "scenes": [
+      {
+        "scene_id": "scene_04_01",
+        "source_scene_id": "chapter-04-current-observation",
+        "projection_scene_id": "chapter-04-current-observation",
+        "plan": {
+          "scene_id": "chapter-04-current-observation",
+          "pov_character": "Iri",
+          "location": "harbor observation station",
+          "summary": "Iri and the harbor master compare a time-stamped observation of the two inlets. The present conditions differ, but neither the older record nor this single observation explains how the chart acquired its matching safe windows.",
+          "key_events": [
+            "Iri asks the harbor master to obtain a current observation before making a crossing claim.",
+            "They record the observation time and distinguish the two inlets.",
+            "The observed conditions differ, but the observation supplies no rule for translating the current reading into the chart's safe window.",
+            "Iri refuses to treat a present reading as an explanation of the earlier chart revision."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Iri",
+              "field": "evidence practice",
+              "before": "Has recorded a dated difference between the chart and an older tide record.",
+              "after": "Records a present observation with its time and limits, separate from both documents."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 6,
+          "emotional_tone": "alert restraint"
+        },
+        "status": "accepted",
+        "scene_status": "ready",
+        "health": "valid",
+        "freshness": "fresh",
+        "candidate": {
+          "command_id": "p7-chapter-4-scene-01-v2",
+          "candidate": {
+            "id": "scene_04_01",
+            "chapter_id": "chapter_04",
+            "status": "ready",
+            "narrative_position": 1,
+            "story_time": "present observation at the harbor station",
+            "temporal_relation": null,
+            "pov_character_id": "iri",
+            "participants": [
+              "iri",
+              "harbor_master"
+            ],
+            "goal": {
+              "actor_id": "iri",
+              "objective": "record current conditions and their limits without asking them to explain the chart",
+              "rationale": null
+            },
+            "opposition": {
+              "source_id": "evidence_limit",
+              "pressure": "the harbor master needs information for a crossing decision, while the observation cannot establish the chart basis or a safe window",
+              "rationale": null
+            },
+            "turn": {
+              "type": "discovery",
+              "event": "the two inlets show different present conditions, but no rule connects the observation to the chart window",
+              "impact": "the observation can be recorded as a bounded third source, not a crossing verdict"
+            },
+            "decision": {
+              "actor_id": "iri",
+              "choice": "record the conditions and limits separately and leave the route decision to the harbor master",
+              "rationale": null
+            },
+            "outcome": {
+              "result": "partial",
+              "knowledge_added": [
+                "The current conditions observed at the two inlets differ.",
+                "The station observation does not explain the chart revision or establish a safe crossing window."
+              ],
+              "knowledge_questioned": [
+                "What method or source produced the chart windows?",
+                "Which crossing window is safe?"
+              ],
+              "emotional_shifts": {},
+              "consequences": [
+                "The present observation is recorded with its time and source.",
+                "The chart update note remains the next requested source."
+              ],
+              "arc_beats_realized": []
+            },
+            "entry_state": {
+              "knowledge": [
+                {
+                  "what": "The older tide record is dated before the chart revision and lists separate windows.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current chart shows matching windows for both inlets.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                }
+              ],
+              "emotional": {}
+            },
+            "exit_state": {
+              "knowledge": [
+                {
+                  "what": "The older tide record is dated before the chart revision and lists separate windows.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current chart shows matching windows for both inlets.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current conditions observed at the two inlets differ.",
+                  "how_known": "perceived",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                },
+                {
+                  "what": "The station observation does not explain the chart revision or establish a safe crossing window.",
+                  "how_known": "inferred",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                }
+              ],
+              "emotional": {}
+            },
+            "realizes_arc_beats": [],
+            "setups_created": [],
+            "payoffs_triggered": [],
+            "notes": "No exact clock value, comparative risk scale, chart method, safe window, or route decision is established by this observation.",
+            "tags": []
+          },
+          "candidate_status": "accepted",
+          "request_id": "scene_04_01-p7-chapter-4-scene-01-v2:bc96458ce55d202b",
+          "request_sha256": "bc96458ce55d202b0666f6696c20e140199e6b6efe7621c77b70bddd136fcb04",
+          "outline_sha256": "sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e",
+          "chapter_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+          "excerpt_sha256": "f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3"
+        }
+      },
+      {
+        "scene_id": "scene_04_02",
+        "source_scene_id": "chapter-04-recording-limits",
+        "projection_scene_id": "chapter-04-recording-limits",
+        "plan": {
+          "scene_id": "chapter-04-recording-limits",
+          "pov_character": "Iri",
+          "location": "harbor workroom",
+          "summary": "Iri places the present observation beside the chart and older record. The three sources answer different questions, so she and the harbor master keep the crossing decision with him and continue seeking the update note.",
+          "key_events": [
+            "Iri compares the present observation with the two dated records without treating them as interchangeable.",
+            "The harbor master asks whether the new observation settles the crossing question.",
+            "Iri identifies what it can support and what remains unknown about the chart revision.",
+            "They keep the route decision open and continue the request for the chart's update note."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Iri",
+              "field": "response to uncertainty",
+              "before": "Uses a dated comparison while separating source age from present safety.",
+              "after": "Separates the current observation, the older record, and the chart revision as distinct evidence."
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 6,
+          "emotional_tone": "controlled dread"
+        },
+        "status": "accepted",
+        "scene_status": "ready",
+        "health": "valid",
+        "freshness": "fresh",
+        "candidate": {
+          "command_id": "p7-chapter-4-scene-02",
+          "candidate": {
+            "id": "scene_04_02",
+            "chapter_id": "chapter_04",
+            "status": "ready",
+            "narrative_position": 2,
+            "story_time": "after the station observation, in the harbor workroom",
+            "temporal_relation": null,
+            "pov_character_id": "iri",
+            "participants": [
+              "iri",
+              "harbor_master"
+            ],
+            "goal": {
+              "actor_id": "iri",
+              "objective": "preserve a truthful comparison and continue seeking the chart update note",
+              "rationale": null
+            },
+            "opposition": {
+              "source_id": "decision_pressure",
+              "pressure": "the families want an answer and the harbor master must decide what to do with the skiff while the evidence remains incomplete",
+              "rationale": null
+            },
+            "turn": {
+              "type": "revelation",
+              "event": "the older record, current chart, and present observation answer different questions and none explains the crossing window",
+              "impact": "Iri can state the limits and request the note without taking the harbor master?s decision authority"
+            },
+            "decision": {
+              "actor_id": "iri",
+              "choice": "record that the station observation does not establish the chart basis or safe crossing window, then ask the keeper for the update note",
+              "rationale": null
+            },
+            "outcome": {
+              "result": "partial",
+              "knowledge_added": [
+                "The chart update note remains unlocated."
+              ],
+              "knowledge_questioned": [
+                "What explains the duplicated chart windows?",
+                "Will the update note clarify the revision?"
+              ],
+              "emotional_shifts": {},
+              "consequences": [
+                "Iri asks the keeper for the update note.",
+                "The harbor master retains the route decision and asks for another observation if it can be made safely."
+              ],
+              "arc_beats_realized": []
+            },
+            "entry_state": {
+              "knowledge": [
+                {
+                  "what": "The older tide record is dated before the chart revision and lists separate windows.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current chart shows matching windows for both inlets.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current conditions observed at the two inlets differ.",
+                  "how_known": "perceived",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                },
+                {
+                  "what": "The station observation does not explain the chart revision or establish a safe crossing window.",
+                  "how_known": "inferred",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                }
+              ],
+              "emotional": {}
+            },
+            "exit_state": {
+              "knowledge": [
+                {
+                  "what": "The older tide record is dated before the chart revision and lists separate windows.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current chart shows matching windows for both inlets.",
+                  "how_known": "external_source",
+                  "degree": "certain",
+                  "source": "document"
+                },
+                {
+                  "what": "The current conditions observed at the two inlets differ.",
+                  "how_known": "perceived",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                },
+                {
+                  "what": "The station observation does not explain the chart revision or establish a safe crossing window.",
+                  "how_known": "inferred",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                },
+                {
+                  "what": "The chart update note remains unlocated.",
+                  "how_known": "learned",
+                  "degree": "certain",
+                  "source": "chapter_position"
+                }
+              ],
+              "emotional": {}
+            },
+            "realizes_arc_beats": [],
+            "setups_created": [],
+            "payoffs_triggered": [],
+            "notes": "The sources are not treated as contradictory because their bases and conditions are not known to be equivalent. Iri does not decide whether the skiff sails.",
+            "tags": []
+          },
+          "candidate_status": "accepted",
+          "request_id": "scene_04_02-p7-chapter-4-scene-02:c398324f0a64d30e",
+          "request_sha256": "c398324f0a64d30eb69d507f9c102afa862c6ff48a8ac74f743c8902f80cfbb5",
+          "outline_sha256": "sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e",
+          "chapter_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+          "excerpt_sha256": "80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d"
+        }
+      }
+    ],
+    "author_acceptance_required": true
+  }
+}

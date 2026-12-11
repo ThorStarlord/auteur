@@ -1,0 +1,39 @@
+candidate_id: scene_01_03:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: scene_01_03
+  revision: 1
+  content_hash: sha256:8edd718903d75bd1c989ae75268c605d3c76397bc070349782d655ca5dca2611
+  path: chapters\01\scenes\scene_01_03.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:feb8956d7a27bcb7104c22fc83f5b05fc2a79ad345042c8c51263d163fbe2515
+generated_at: '2026-12-07T06:44:33.366789+00:00'
+accepted_at: '2026-12-07T06:44:33.562720+00:00'
+accepted_by: simulated-author/auteur-installed-m1
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

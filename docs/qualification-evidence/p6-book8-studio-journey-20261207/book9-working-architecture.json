@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "book_number": 9,
+  "title": "The Missing Cue",
+  "function": {
+    "id": "book_function",
+    "text": "Inez and Nessa must trace why a marked prompt-book page points the staged reading to a line missing from the current script, then let Inez ask directly about Nessa's possible job move without turning incomplete signs into evidence about her plans.",
+    "refs": [{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"local_mystery_engine"}],
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "question": "Which rehearsal version explains the missing cue, and how can Inez ask for closeness without making Nessa's career decision hers to solve?",
+    "pressure": "Opening night is near, three volunteers had access to the prompt book, and a false accusation could harm the company. Inez also has incomplete signs about a possible move but no permission to infer what they mean."
+  },
+  "inherited": [{
+    "id": "evidence-before-attribution",
+    "text": "The Series owner's accepted history marks Book 8 fact realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-inez-tests-the-unit-before-attribution active: Inez asks what two records measure before attributing their difference. This working proposal carries that method into rehearsal records while treating it as a choice in this case, not a universal character rule.",
+    "refs": [{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"count_scope_preserves_privacy"}],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted"
+  }],
+  "engines": [
+    {
+      "id": "cue_version_engine",
+      "text": "A prompt page contains a cue absent from the current script. The visible page mark, its revision date and an archived rehearsal copy form one inspectable version chain; the chain reveals that an earlier performer-approved cut was not carried into the prompt book.",
+      "refs": [{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"mystery_genre"}],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "The marked prompt page and current script disagree before opening night, and three current volunteers plausibly had access.",
+      "choice": "Compare the physical mark, current script and archived rehearsal version before naming an explanation.",
+      "consequence": "The chain establishes that the prompt book retained a cue from a superseded version after a line was deliberately cut.",
+      "changed_state": "The cue can be corrected without treating the discrepancy as present-day sabotage or disclosing the former performer's identity or reason."
+    },
+    {
+      "id": "direct_ask_engine",
+      "text": "When Inez notices signs that Nessa may be considering work elsewhere, she can ask Nessa instead of investigating through notes, packing or other residents. Nessa controls what she shares and whether she decides to move.",
+      "refs": [{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"resident_choice_theme"}],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "Inez wants their new friendship to continue but has no reliable account of Nessa's work plans.",
+      "choice": "Ask directly, express that she values the friendship, and invite one dinner after the reading without asking Nessa to stay.",
+      "consequence": "Inez risks being vulnerable while leaving the career decision with Nessa.",
+      "changed_state": "They move beyond practical neighborliness for one chosen evening; no standing duty or career outcome is created."
+    }
+  ],
+  "agents": [
+    {"id":"inez_agent","name":"Inez Vale","name_source":{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},"text":"Inez wants a fair answer before opening night and must decide whether to ask Nessa directly about the possible job move. Her interpretation of records cannot establish another person's intentions.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"derived","epistemic_status":"asserted"},
+    {"id":"nessa_agent","name":"Nessa Flores","name_source":{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},"text":"Nessa may be considering a job move, but her plans are incomplete and belong to her. She can share only what she chooses and is not responsible for reassuring Inez by staying.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"derived","epistemic_status":"asserted"},
+    {"id":"volunteer_pool","text":"Three current volunteers plausibly had access to the prompt book. The working proposal keeps the access pool compact and lets version evidence identify the stage-manager role; it does not make any volunteer a saboteur.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"fair_time_clue"}],"attribution":"derived","epistemic_status":"asserted"}
+  ],
+  "choice": {
+    "id": "public_explanation_choice",
+    "text": "How should the company correct the cue while keeping the explanation useful and bounded?",
+    "refs": [{"kind":"series_node","id":"bounded_public_record"}],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "options": [
+      {"id":"neutral_version_correction","text":"Show the current script and dated rehearsal-version mark, correct the prompt-book cue, and say only that the earlier line was deliberately cut.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"derived","epistemic_status":"asserted"},
+      {"id":"identify_private_source","text":"Name the former performer and explain the private reason for the cut to make the correction feel complete.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"agent_proposed","epistemic_status":"hypothetical"}
+    ],
+    "chosen_option_id": "neutral_version_correction",
+    "costs_kept_visible": [
+      {"id":"cost_role_not_person","text":"A neutral correction may leave the former performer and private reason undisclosed, and may describe the stage-manager role without assigning a personal motive beyond honoring the approved cut.","refs":[{"kind":"series_node","id":"bounded_public_record"}],"attribution":"agent_proposed","epistemic_status":"asserted"},
+      {"id":"cost_inez_risk","text":"A direct invitation may feel vulnerable, and Nessa may still make a work decision that changes their proximity.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"derived","epistemic_status":"asserted"}
+    ],
+    "transformation": {"id":"evidence_habit_transforms","text":"Inez carries Book 8's specific practice of checking what a record measures into a different domain, then distinguishes evidence about a rehearsal version from evidence about Nessa's private intentions.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"count_scope_preserves_privacy"}],"attribution":"agent_proposed","epistemic_status":"asserted"}
+  },
+  "local_resolution": [
+    {"id":"cue_discrepancy_resolved","text":"The current script, marked prompt page and archived rehearsal copy establish that the prompt book retained the cue from a superseded version after a performer-approved cut. The cue is corrected; the former performer and private reason remain undisclosed.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"derived","epistemic_status":"asserted","closure":true},
+    {"id":"direct_invitation_resolved","text":"Inez asks Nessa directly about the possible job move, says she values their friendship, and invites one dinner after the reading. Nessa chooses what to share; the career decision stays open and no recurring obligation is created.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"resident_choice_theme"}],"attribution":"derived","epistemic_status":"asserted","closure":true}
+  ],
+  "series_consequences": [
+    {"id":"method_changes_domain","text":"The active Book 8 fact book8-inez-tests-the-unit-before-attribution gains a second, distinct significance: Inez applies a bounded evidence check to a production record, while the story keeps that method from becoming permission to infer a neighbor's plans.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"curious_reader"}],"attribution":"agent_proposed","epistemic_status":"asserted","kind":"changes"},
+    {"id":"privacy_commitment_preserved","text":"The cue explanation remains useful without identifying the former performer or disclosing a private reason; Nessa retains control of her career information and choice.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"resident_choice_theme"}],"attribution":"derived","epistemic_status":"asserted","kind":"preserves"}
+  ],
+  "later_possibilities": [],
+  "assumptions": [
+    {"id":"version_record_available","text":"A marked prompt page and archived rehearsal copy carry a legible version difference that the reader can inspect before the explanation.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"},{"kind":"series_node","id":"fair_time_clue"}],"attribution":"agent_proposed","epistemic_status":"asserted","reversal":"Reverse this assumption if the production has no verifiable dated version mark or archived copy; revise the clue chain before prose rather than resolving the mismatch by testimony alone."},
+    {"id":"single_dinner_is_enough","text":"One concrete dinner invitation can show Inez risking closeness without requiring a promise about Nessa's job or future availability.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"agent_proposed","epistemic_status":"asserted","reversal":"Reverse this assumption if the invitation reads as pressure to stay; make the invitation explicitly independent of Nessa's career decision or leave the relationship beat unresolved."}
+  ],
+  "alternatives": [],
+  "unresolved": [
+    {"id":"physical_mark_detail","text":"The exact mark and date that distinguish the superseded rehearsal page from the current script need to be selected and planted visibly before the reveal.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"agent_proposed","epistemic_status":"unresolved"},
+    {"id":"stage_manager_identity","text":"The accepted direction specifies a stage manager and three plausible volunteers but does not assign the role to Mara Costa, Rui Almeida or Tess Valente. Keep that mapping open until a fair clue sequence supports a choice.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"agent_proposed","epistemic_status":"unresolved"},
+    {"id":"invitation_wording","text":"The exact wording of Inez's direct question and dinner invitation remains open; it must express care without turning into a request that Nessa stay or decide now.","refs":[{"kind":"source_item","id":"series-book-direction-9-08f8f43c8a72"}],"attribution":"agent_proposed","epistemic_status":"unresolved"}
+  ],
+  "open_author_decisions": [],
+  "typed_edges": [
+    {"id":"mark_sets_up_reveal","source":"cue_version_engine","target":{"kind":"book_element","id":"cue_discrepancy_resolved"},"dependency":"sets_up","function":"The visible version mark and archived page set up the bounded explanation of the cue mismatch."},
+    {"id":"inherited_habit_pressures_ask","source":"evidence-before-attribution","target":{"kind":"book_element","id":"direct_ask_engine"},"dependency":"pressures","function":"The prior evidence habit pressures Inez to separate records from Nessa's intentions and ask directly."},
+    {"id":"choice_changes_public_scope","source":"public_explanation_choice","target":{"kind":"book_element","id":"privacy_commitment_preserved"},"dependency":"sets_up","function":"Choosing a neutral correction preserves privacy while resolving the cue."}
+  ]
+}

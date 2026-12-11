@@ -1,0 +1,28 @@
+id: file-the-local-record
+chapter_id: chapter_24
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Local gate group maintenance cabinet
+goal: File the bounded explanation where a future reader can find it.
+opposition: The record could be mistaken for an ongoing status or a standing review assignment.
+turn: Mara and Davin bring the assembled evidence chain to their own gate group for review.
+decision: The group approves filing this local record without making a cross-gate procedure or
+  assigning future upkeep.
+outcome: The solved mechanical question is preserved locally; personal authorship and future performance
+  remain open.
+knowledge:
+- The local file contains the copied mark, fixed datum, retained scratch, bounded comparison,
+  correction, and two natural observations.
+- The third group keeps its historical note and missing interval under its own authority.
+- The neighboring group keeps its paired readings separately.
+- No future inspection, review, or update duty was assigned.
+emotional_changes:
+- 'Mara: encouraged that the record explained the local finding without her reconstructing the
+  meetings -> at peace with a solved mechanical question and an unknown personal source.'
+- 'Davin: satisfied that the evidence chain is readable and the unknown source remains explicit
+  -> relieved that the local file can stand on its own without naming a future reviewer.'
+arc_realizations:
+- Mara states what the dated test establishes and what it cannot establish about people.
+- Davin keeps a public record distinct from personal identity and availability.

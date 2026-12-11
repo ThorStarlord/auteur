@@ -1,0 +1,45 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Turn the premise into an active problem: Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Iri carries the bounded chart account into the town, where the still-open rescue decision gives uncertainty immediate social consequences. She then commits to investigate how the matching entries came to be without selecting a cause or deciding whether the skiff should sail.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:006e03b77a7ed5e1ea8de0e44448e5cd1b5fc15ad368c0e322d5edf99c43c2a8"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Iri compares the harbor chart with an earlier tide record. The older record distinguishes the inlets, but it predates the latest chart and cannot establish which window is safe. She records the discrepancy and asks for a direct comparison before anyone treats it as an explanation.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77"
+    }
+  ],
+  "realized_tension": [
+    null,
+    5,
+    5
+  ]
+}

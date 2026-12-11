@@ -1,0 +1,40 @@
+candidate_id: assemble-the-evidence-chain:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: assemble-the-evidence-chain
+  revision: 1
+  content_hash: sha256:becb48d0ffc65f09689fd908507cd46bc3ae7906b35bb050e648d438c41d00da
+  path: chapters\24\scenes\assemble-the-evidence-chain.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:ee8d783a38c50b14df91df6cb8e9419f8cebb8417b7360345acdf4a76679a2f8
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the local mechanical explanation traceable while leaving the
+    mark author unknown.
+  content_boundaries: []
+content_hash: sha256:db9ed89867b07085bc46c2843f81d806feb1a38c5a8d43b87a5d34af5e9f0e88
+generated_at: '2026-12-06T22:20:09.560942+00:00'
+accepted_at: '2026-12-06T22:20:57.974061+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

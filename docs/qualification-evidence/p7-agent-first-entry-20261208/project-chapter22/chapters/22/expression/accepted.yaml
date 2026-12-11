@@ -1,0 +1,54 @@
+artifact_id: chapter_22:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_22
+  revision: 1
+  content_hash: sha256:12b2fbcec09160590d5d097fa6d518602e3f990915af2ef23c2cb6bce6abcb40
+source_chapter_prose:
+  path: chapters/22/final.md
+  exists: true
+  content_hash: sha256:bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b
+  title: '# Names in the Margin'
+source_scenes:
+- scene_id: ask-what-the-record-proves
+  expression_candidate_id: ask-what-the-record-proves:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:75354497db3cf42e130baa467b6c078f9349bd408535f5c90543169fe63a01c3
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:3fa6e345c2ed447bcd6fdb8096e5e50fce41b84993e21e7f4813bb6df00fb225
+  freshness: fresh
+  review_state: none
+- scene_id: sign-the-uncertainty
+  expression_candidate_id: sign-the-uncertainty:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:d410936bab659bc4cf9393e3ce4500c4b601abf5ebc3cf1f6384914bdcff827d
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:c17af3a5f0e1f5ce9f476ac8995f0863ef471f3dc0663c314e1d4ea0bc23eeb7
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- ask-what-the-record-proves
+- sign-the-uncertainty
+section_map:
+- section_id: chapter_22:title
+  kind: chapter_title
+- section_id: ask-what-the-record-proves
+  kind: scene
+  expression_revision: 1
+- section_id: sign-the-uncertainty
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:fe63080dd7fb1c4b0b261873abcf7af4d5d6a693242299e1da4682c5b58c86dc
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T17:17:06.085150+00:00'
+accepted_by: simulated-author-p7

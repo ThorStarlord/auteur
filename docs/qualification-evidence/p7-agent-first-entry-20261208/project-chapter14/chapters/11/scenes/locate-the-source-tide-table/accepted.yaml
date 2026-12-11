@@ -1,0 +1,39 @@
+candidate_id: locate-the-source-tide-table:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: locate-the-source-tide-table
+  revision: 1
+  content_hash: sha256:d39cad998c3488299dd7ebfeba9849f44badcc8609a65c1764095744de9f8d1d
+  path: chapters\11\scenes\locate-the-source-tide-table.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:76406335df41f29a7e770cb20394a5df5ed20aedb10683472766878a27374968
+generated_at: '2026-12-09T02:34:19.827435+00:00'
+accepted_at: '2026-12-09T02:34:21.260245+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

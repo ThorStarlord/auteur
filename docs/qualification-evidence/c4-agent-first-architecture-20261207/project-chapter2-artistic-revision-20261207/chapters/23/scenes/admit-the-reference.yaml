@@ -1,0 +1,60 @@
+id: scene_23_02
+chapter_id: chapter_23
+status: incomplete
+narrative_position: 2
+story_time: during_the_chart_room_review
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_23_01
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- passengers
+goal:
+  actor_id: lysa
+  objective: Record exactly what the clerk knows about the mark and its provisional
+    purpose.
+  rationale: A first-hand account can narrow authorship while the date and transfer
+    records remain incomplete.
+opposition:
+  source_id: external
+  pressure: Public suspicion pushes the clerk to turn an incomplete memory into a
+    date, motive, or complete account of the later copy.
+  rationale: The missing register details are still absent, even after the clerk identifies
+    her own action.
+turn:
+  type: revelation
+  event: The clerk says she drew the pale line on the earlier sheet as a provisional
+    comparison while using the recovered scale key.
+  impact: The author of the line is identified by first-hand testimony, while its
+    date and later handling remain unresolved.
+decision:
+  actor_id: lysa
+  choice: Keep the clerk?s admission distinct from what the use slip and transfer
+    records can establish.
+  rationale: The clerk can speak to her own action but cannot supply a missing date
+    or handoff.
+outcome:
+  result: partial
+  knowledge_added:
+  - The clerk says she drew the pale line as a provisional comparison mark, not a
+    route or safety mark.
+  - The clerk cannot date the act from the surviving register.
+  knowledge_questioned:
+  - Whether the use slip traveled with the earlier sheet or later copy.
+  - What later readers were told about the mark?s provisional purpose.
+  emotional_shifts: {}
+  consequences:
+  - The admission makes the clerk publicly identifiable as the mark?s author without
+    resolving the undocumented handling.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: admit-the-reference in the accepted Chapter 23 plan. Preserve
+  the distinction between the clerk''s direct account and undocumented date, handoff,
+  and later use.'
+tags: []

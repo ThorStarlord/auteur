@@ -1,0 +1,301 @@
+{
+  "responsibility": "Continue the disposable Book 7 through Chapter 8 using the accepted Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_commit": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+    "captured_branch_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 8,
+    "accepted_scenes": {
+      "total": 23,
+      "accepted": 23
+    },
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14.5"
+  },
+  "predecessor": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json",
+  "plan_continuity": {
+    "command": "auteur plan render blueprint.yaml 8 --project .",
+    "returncode": 0,
+    "captured_at_source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+    "stdout_encoding": "cp1252",
+    "continuity_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "accepted_prior_chapter_count": 7,
+    "blueprint_written": false,
+    "project_unchanged": true,
+    "evidence": "chapter8-plan-render.stdout.txt"
+  },
+  "chapter8": {
+    "outline": {
+      "path": "book7-project/chapters/08/outline.yaml",
+      "bytes": 6311,
+      "sha256": "5f8bf85b0da59848e34ac634fc7e5bc371b5b7be96eb292b179febd759147b52",
+      "artifact_id": "chapter_08",
+      "owner_command": "auteur state accept chapters/08/outline.yaml --type chapter_outline",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "cartographer_validation": "PASS",
+      "state_check": {
+        "exit_code": 0,
+        "errors": 0,
+        "warnings": 9,
+        "info": 3
+      },
+      "summary": "Mara and Davin compare the accepted pressure-phase readings, the collar's copied paint mark, the fixed datum, and the inspector's contact evidence. Together these observations support a mechanical explanation: the collar was set against a copied mark on its replaceable bracket, so ordinary tide pressure walks it back toward its old stop while the fixed datum remains stable. They share that explanation without assigning anyone intent, then obtain separate current authorization for one monitored collar realignment before the next tide."
+    },
+    "authoring": {
+      "outline_source": "host-agent response to the actual rendered Cartographer prompt; no external model call",
+      "scene_count": 3,
+      "accepted_by": "existing State and Expression owners; simulated-author acceptance was delegated",
+      "result": "Mara and Davin combine the copied bracket mark, fixed datum, retained scratch, one-tide comparison, and inspection findings into the mechanical explanation already specified by the whole-story intent. They obtain a new one-visit authorization for a specific collar realignment; it has not yet occurred."
+    },
+    "scenes": [
+      {
+        "scene_id": "align-the-references",
+        "realization": {
+          "path": "book7-project/chapters/08/scenes/align-the-references.yaml",
+          "bytes": 1444,
+          "sha256": "7a1bb64a27271820e0d3570ddf0c4ba888393d6a879d454d7d1c6fc57ea2ffec",
+          "artifact_id": "align-the-references",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:dd314a54608276838c6d813a479e953f44ea4355da66d779ddf9741ae6010d12"
+        },
+        "expression": {
+          "path": "book7-project/chapters/08/scenes/align-the-references/prose_v001.md",
+          "bytes": 1388,
+          "sha256": "a97ecb758e6e1c67f64d2acf79fa4ed987b36e58a777c6dee7da7a452f67fbd9",
+          "candidate_id": null,
+          "word_count": 238,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:6808e6757a7d3912cda72d7e79c3381c28b0bc5849fb6e8b8af708ad761f4bb9",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      },
+      {
+        "scene_id": "test-the-explanation-against-the-record",
+        "realization": {
+          "path": "book7-project/chapters/08/scenes/test-the-explanation-against-the-record.yaml",
+          "bytes": 1660,
+          "sha256": "e883967ab7d11b23104ee332feec67982aaa31fdf838202f00e3e46a1ca8462d",
+          "artifact_id": "test-the-explanation-against-the-record",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:2af9b2b5d33dc7f185b0bee19b66d432b6f99c99b90d6a8ce673d1d7b972c4db"
+        },
+        "expression": {
+          "path": "book7-project/chapters/08/scenes/test-the-explanation-against-the-record/prose_v001.md",
+          "bytes": 1402,
+          "sha256": "10658aad4d054f72fff0421fdbd0804be96e9f02e84235c606ff140a3df07f45",
+          "candidate_id": null,
+          "word_count": 231,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:e5abae8642d9d5ef3bc158940a89ab5bacad3189cbe44d737d7a6bb1df6c9213",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      },
+      {
+        "scene_id": "request-a-correction-window",
+        "realization": {
+          "path": "book7-project/chapters/08/scenes/request-a-correction-window.yaml",
+          "bytes": 1659,
+          "sha256": "f1985468dae9204739e5d9f431fbdd238604236c964b24aeb59ec488cbc094e5",
+          "artifact_id": "request-a-correction-window",
+          "artifact_type": "scene_realization",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:d571c1d5680554abbfa1a8f18cfa0ee6e010c2c8732210e58fdbeae94ea77ec2"
+        },
+        "expression": {
+          "path": "book7-project/chapters/08/scenes/request-a-correction-window/prose_v001.md",
+          "bytes": 1339,
+          "sha256": "0bda129c55e8f2dc277a9e0a16becf3311ef6d79e7cc2a67e86dac1c2773e18a",
+          "candidate_id": null,
+          "word_count": 225,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:8aa13ce76f0db86870db82c07a924747826cf2fa980863c740968ee6cd8dfa03",
+          "validation_findings": [],
+          "executor": {
+            "kind": "host-agent",
+            "provider": null,
+            "model": null
+          }
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_08:expression_v001",
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "accepted_by": "delegated-simulated-author",
+      "content_hash": "sha256:ddf3d103a64b0355097f5cc5530a071365fd242465b91e139946d6e4b6e4ae61",
+      "content_file": {
+        "path": "book7-project/chapters/08/expression/chapter_v001.md",
+        "bytes": 4551,
+        "sha256": "c30a436c46198334c37350e1aa28c2b79a56527e804ccf357194eec059e9a04d"
+      },
+      "source_order": [
+        "align-the-references",
+        "test-the-explanation-against-the-record",
+        "request-a-correction-window"
+      ],
+      "validation_findings": [],
+      "freshness_at_preaccept_inspection": "fresh",
+      "inspection_evidence": "chapter8-chapter-expression-inspect.stdout.txt",
+      "acceptance_evidence": "chapter8-chapter-expression-accept.stdout.txt"
+    },
+    "book_expression": {
+      "artifact_id": "book_01:expression_v008",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapter_count": 8,
+      "chapter_ids": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08"
+      ],
+      "stale_sources": [],
+      "manuscript_candidate": {
+        "path": "book/expression/book_v008.md",
+        "bytes": 57041,
+        "sha256": "1ed2b7abbc37796b0dd06280537781b70c6952abe0c6c533719a167cf7395ecd"
+      },
+      "accepted": false,
+      "assembly_complete": false,
+      "evidence": "chapter8-book-expression-inspect.stdout.txt"
+    },
+    "status_projection": {
+      "book": {
+        "expression": "proposed (rev 8)",
+        "manuscript": "candidate (book_v008.md)",
+        "acceptances": 0,
+        "completions": 0,
+        "latest_acceptance": null,
+        "latest_completion": null,
+        "accepted": false,
+        "proposal": {
+          "expression_id": "book_01:expression_v008",
+          "revision": 8,
+          "freshness": "fresh",
+          "manuscript": "book_v008.md"
+        },
+        "publication": {
+          "status": "not_published",
+          "formats": [],
+          "created_at": null
+        }
+      },
+      "stages": {
+        "identity": {
+          "complete": true,
+          "detail": "The Gate at Low Tide"
+        },
+        "structure": {
+          "complete": true,
+          "detail": "0 errors, 9 warnings"
+        },
+        "realization": {
+          "complete": true,
+          "detail": "23 of 23 scenes accepted"
+        },
+        "drafting": {
+          "complete": true,
+          "detail": "8 chapters with content"
+        },
+        "reasoning": {
+          "complete": false,
+          "detail": "not started"
+        },
+        "reconciliation": {
+          "complete": false,
+          "detail": "not_started"
+        },
+        "acceptance": {
+          "complete": false,
+          "detail": "0 acceptances"
+        },
+        "assembly": {
+          "complete": false,
+          "detail": "proposed (rev 8)"
+        },
+        "publishing": {
+          "complete": false,
+          "detail": "not published"
+        }
+      },
+      "evidence": "chapter8-status.stdout.txt"
+    },
+    "workflow_next": {
+      "action": {
+        "label": "Continue with Chapter 9",
+        "command": "auteur plan render blueprint.yaml 9",
+        "authority": "read_only",
+        "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+        "auto_executable": false
+      },
+      "executed": false,
+      "alerts": [],
+      "evidence": "chapter8-workflow-next.stdout.txt"
+    },
+    "project_delta": {
+      "file_count": 256,
+      "changed_or_added_count": 30,
+      "deleted_count": 0,
+      "path": "project-delta.json"
+    }
+  },
+  "evidence_limits": [
+    "This is one host-agent-authored continuation, not independent creative assessment or human UX qualification.",
+    "The Book Expression remains proposed and unaccepted; no reconciliation, completion, export, or Series import occurred.",
+    "The one-visit realignment is newly authorized but has not yet happened; future maintenance access remains separate.",
+    "This does not qualify C9/M5, M6, full application operation, or release readiness; no L3 or release qualification was run."
+  ],
+  "next_responsibility": "Continue Book 7 through Chapter 9 using the accepted whole-story Blueprint and current Chapter, Scene, Expression, and Book owners; then select the next warranted C1-C12 gap."
+}

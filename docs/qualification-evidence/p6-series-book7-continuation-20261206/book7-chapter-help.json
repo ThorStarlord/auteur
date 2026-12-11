@@ -1,0 +1,25 @@
+{
+  "name": "book7-chapter-help",
+  "captured_at": "2026-12-07T00:20:36.056587+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "chapter",
+    "--help"
+  ],
+  "returncode": 2,
+  "stdout": {
+    "path": "book7-chapter-help.stdout.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "book7-chapter-help.stderr.txt",
+    "bytes": 1159,
+    "sha256": "8daa771da4b4d2dff991c94d794f88cdd0e4b51c939083c835f0406379298f93"
+  }
+}

@@ -1,0 +1,43 @@
+artifact_id: two-notes-one-board
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:665bef596bec8cc2b2202d117d1a993efffa3f6d0fd04e62945bf5396f1fc492
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_16
+  projected_hash: sha256:7b088d11dfa4c49b24923ac677585e33001912c35844ffe1a5dc8f0058e1d0f9
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_16
+  revision: null
+- artifact_id: chapter_16
+  artifact_type: chapter_outline
+  path: chapters\16\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:b2ea9d8a71b027da92dabb9f260e814cc3c90a2c3089d09a832984338b3d3267
+  full_content_hash: sha256:b2ea9d8a71b027da92dabb9f260e814cc3c90a2c3089d09a832984338b3d3267
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

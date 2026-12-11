@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "v6-revise-chapter-8-length-and-scenes",
+  "chapter_index": 8,
+  "candidate_id": "chapter-08-v6-revise-chapter-8-length-and-scenes",
+  "source_fingerprint": "15550f341cf6562b4a5a1bdc015f12ab02d0a96b96c3c30cbcd130fa20d4de51",
+  "request_id": "chapter-08-v6-revise-chapter-8-length-and-scenes:d9075478e9edc555",
+  "request_sha256": "d9075478e9edc5557988f1ba2c8190fd233eae309da348e4d05c4ce61e5367a8",
+  "artistic_goal": "Expand the accepted two-scene Chapter plan into the target length, preserve the quiet Book ending, separate the after-festival record from the sibling keeping the shared copy, and leave the chart cause, route continuation, and sibling private need unresolved.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "ee7e267c4b1ceabfd6f2a36e2b40e2334627444a210ea3b03f407a1e4e208207",
+  "response_sha256": "90115ee00f5b79f91f875d68f550e39834d47b49cda21375c70de1637678c0a2",
+  "response_file": "v6-revise-chapter-8-length-and-scenes.response.json",
+  "provider": "host-agent/local-agent/gpt-6.2",
+  "elapsed_seconds": null
+}

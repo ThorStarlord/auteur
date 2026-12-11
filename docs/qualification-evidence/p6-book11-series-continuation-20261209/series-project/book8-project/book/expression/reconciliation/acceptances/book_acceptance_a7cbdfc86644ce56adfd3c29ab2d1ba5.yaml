@@ -1,0 +1,26 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_a7cbdfc86644ce56adfd3c29ab2d1ba5
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_ea103d7249574d6450e3fa4942cb3dec
+source_recomposition_id: book_recomposition_book_publication_5d89beb352643ce0
+accepted_book_expression_id: book_01:accepted_v003
+accepted_book_revision: 3
+previous_book_expression_id: book_01:accepted_v002
+previous_book_revision: 2
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v002
+  revision: 2
+accepted_book_owned_sources: []
+reason: Accept the punctuation-corrected Chapter Expression in the current Book snapshot
+  after exact recomposition.
+accepted_at: '2026-12-07T05:55:05.930157+00:00'
+pointer_transition:
+  previous_pointer_id: accepted_book_pointer_94103ac4016a97ea
+  current_pointer_id: accepted_book_pointer_cccdc054641b905f
+  previous_pointer_target: 2
+  current_pointer_target: 3
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

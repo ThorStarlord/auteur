@@ -1,0 +1,194 @@
+Series Map: Book 10
+
+Current constraints
+- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Why it matters now: Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9 direction history, so it remains a constraint on Book 10 planning.
+  Entry ID: fair_local_mystery
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+    - book-7-direction (revision 1)
+    - book-8-direction (revision 2)
+    - book-9-direction (revision 1)
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Why it matters now: Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9 direction history, so it remains a constraint on Book 10 planning.
+  Entry ID: permission_current_only
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+    - book-7-direction (revision 1)
+    - book-8-direction (revision 2)
+    - book-9-direction (revision 1)
+- Shared practices preserve the affected resident's choice and keep private details out of public display.
+  Why it matters now: Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7, Book 8, Book 9 direction history, so it remains a constraint on Book 10 planning.
+  Entry ID: resident_controlled_practice
+  Disposition: active
+  Source references:
+    - series-direction (revision 1)
+    - book-1-direction (revision 1)
+    - book-2-direction (revision 1)
+    - book-3-direction (revision 1)
+    - book-4-direction (revision 2)
+    - book-5-direction (revision 1)
+    - book-6-direction (revision 1)
+    - book-7-direction (revision 1)
+    - book-8-direction (revision 2)
+    - book-9-direction (revision 1)
+- Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent..
+  Why it matters now: Book 10 planning explicitly references accepted fact book9-inez-evidence-practice-extends-to-theatre; its current Inez Vale.response to a count discrepancy state is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent., so this current fact constrains Book 10.
+  Entry ID: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-evidence-practice-extends-to-theatre
+  Disposition: active
+  Source references:
+    - realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1, fact book9-inez-evidence-practice-extends-to-theatre)
+- Nessa.career decision is Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision..
+  Why it matters now: Book 10 planning explicitly references accepted fact book9-nessa-career-choice-remains-open; its current Nessa.career decision state is Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision., so this current fact constrains Book 10.
+  Entry ID: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-nessa-career-choice-remains-open
+  Disposition: active
+  Source references:
+    - realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1, fact book9-nessa-career-choice-remains-open)
+- Inez Vale and Nessa.shared plan is Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future..
+  Why it matters now: Book 10 planning explicitly references accepted fact book9-inez-nessa-choose-one-dinner; its current Inez Vale and Nessa.shared plan state is Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future., so this current fact constrains Book 10.
+  Entry ID: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-nessa-choose-one-dinner
+  Disposition: active
+  Source references:
+    - realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1, fact book9-inez-nessa-choose-one-dinner)
+
+Historical continuity
+- resident volunteer offer.repair_interval is confirmed open.
+  Why it matters now: Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-offer-remains)
+- Ren witness role.scope is record checks when asked.
+  Why it matters now: Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-witness-bounded)
+- shared-building rota.post_repair_renewal is unresolved.
+  Why it matters now: Accepted fact book3-post-repair-renewal-open is superseded for Book 10 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-post-repair-renewal-open)
+- post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Why it matters now: Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-rota-copy-source)
+- public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Why it matters now: Accepted fact book4-resident-controlled-grid is superseded for Book 10 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-resident-controlled-grid)
+- shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Why it matters now: Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking)
+- public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Why it matters now: Accepted fact book5-window-labeled-count is superseded for Book 10 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+- anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Why it matters now: Accepted fact book5-anonymous-offer-window is superseded for Book 10 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-anonymous-offer-window)
+- Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Why it matters now: Accepted fact book5-ren-date-check-boundary is superseded for Book 10 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-ren-date-check-boundary)
+- public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Why it matters now: Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-uncovered-interval-is-not-an-offer)
+- Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Why it matters now: Accepted fact book6-ren-check-is-not-standing is superseded for Book 10 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-ren-check-is-not-standing)
+- public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Why it matters now: Accepted fact book6-dates-suffice-without-a-name is superseded for Book 10 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-dates-suffice-without-a-name)
+- courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..
+  Why it matters now: Accepted fact book7-rain-garden-seep-identified sets current courtyard rain garden.observed water-loss cause to A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-7-quiet-basin-v1 (revision 1, fact book7-rain-garden-seep-identified)
+- anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..
+  Why it matters now: Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-7-quiet-basin-v1 (revision 1, fact book7-fresh-inspection-permission-ends)
+- Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..
+  Why it matters now: Accepted fact book7-ren-date-check-is-sufficient sets current Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-7-quiet-basin-v1 (revision 1, fact book7-ren-date-check-is-sufficient)
+- public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..
+  Why it matters now: Accepted fact book7-physical-record-needs-no-resident-name is superseded for Book 10 by current fact book8-public-note-defines-count-units, which sets public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..
+  Entry ID: realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-7-quiet-basin-v1 (revision 1, fact book7-physical-record-needs-no-resident-name)
+- shared washer.program-count discrepancy is The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed..
+  Why it matters now: Accepted fact book8-washer-program-count-explained sets current shared washer.program-count discrepancy to The manual and dated service record establish that the scheduled Tub Clean program falls inside the counter interval and accounts for one additional machine program. The sign-up remains a record of written resident washes and does not establish whether every wash was listed., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-washer-program-count-explained
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-8-extra-turn-v3 (revision 1, fact book8-washer-program-count-explained)
+- public count.necessary evidence is For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added..
+  Why it matters now: Accepted fact book8-public-note-defines-count-units sets current public count.necessary evidence to For Book 8's laundry-room notice, the washer total is labeled as machine programs, including tub-clean, while the sign-up is labeled as resident washes; no resident name, reason, or recurring attendance check is added., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-public-note-defines-count-units
+  Disposition: dormant
+  Source references:
+    - realization-bundle-rooms-in-common-book-8-extra-turn-v3 (revision 1, fact book8-public-note-defines-count-units)
+- Inez Vale.response to a count discrepancy is In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved..
+  Why it matters now: Accepted fact book8-inez-tests-the-unit-before-attribution is superseded for Book 10 by current fact book9-inez-evidence-practice-extends-to-theatre, which sets Inez Vale.response to a count discrepancy to In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent..
+  Entry ID: realization-bundle-rooms-in-common-book-8-extra-turn-v3@1/book8-inez-tests-the-unit-before-attribution
+  Disposition: superseded
+  Source references:
+    - realization-bundle-rooms-in-common-book-8-extra-turn-v3 (revision 1, fact book8-inez-tests-the-unit-before-attribution)
+- community-theatre cue discrepancy.cause and correction is The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason..
+  Why it matters now: Accepted fact book9-cue-version-discrepancy-resolved sets current community-theatre cue discrepancy.cause and correction to The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-cue-version-discrepancy-resolved
+  Disposition: irrelevant
+  Source references:
+    - realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1, fact book9-cue-version-discrepancy-resolved)
+- Inez Vale.response to another person's private intention is Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it..
+  Why it matters now: Accepted fact book9-inez-asks-about-nessas-private-intention sets current Inez Vale.response to another person's private intention to Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it., but Book 10 planning does not reference it, so it remains derived support only.
+  Entry ID: realization-bundle-rooms-in-common-book-9-missing-cue-v2@1/book9-inez-asks-about-nessas-private-intention
+  Disposition: irrelevant
+  Source references:
+    - realization-bundle-rooms-in-common-book-9-missing-cue-v2 (revision 1, fact book9-inez-asks-about-nessas-private-intention)

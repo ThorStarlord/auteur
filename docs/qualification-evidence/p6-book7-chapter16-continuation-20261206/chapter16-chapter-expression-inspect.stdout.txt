@@ -1,0 +1,4 @@
+Chapter chapter_16 | assembly revision 1 | draft | fresh | valid
+  two-notes-one-board -> prose_v001 (fresh)
+  separate-measurements -> prose_v001 (fresh)
+  display-without-merging -> prose_v001 (fresh)

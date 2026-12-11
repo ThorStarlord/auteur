@@ -1,0 +1,69 @@
+{
+  "product_use": "P6 Book 10 Direction: The Glass Hour",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project",
+  "book_expression_id": "book_01:expression_v002",
+  "book_expression_revision": 2,
+  "book_expression_lifecycle": "accepted",
+  "book_expression_freshness": "fresh",
+  "book_expression_transformation_version": 2,
+  "book_expression_content_hash": "sha256:885fbe028f6a5a339e16e2415e2ca58d9a5c783b6a2d8f3478d9c90bb847fb07",
+  "chapter_expression_id": "chapter_01:expression_v001",
+  "chapter_expression_lifecycle": "accepted",
+  "chapter_expression_freshness": "fresh",
+  "accepted_chapter_prose_sha256": "230a8169b73781c746ce1c07370f0ee5918d57410acd30c3cc858a774c5af9bb",
+  "book_export_sha256": "230a8169b73781c746ce1c07370f0ee5918d57410acd30c3cc858a774c5af9bb",
+  "book_export_equals_accepted_chapter_prose": true,
+  "single_rendered_title": true,
+  "export_word_count": 4069,
+  "local_export_file": "The-Glass-Hour-export-v2.md",
+  "scenes": {
+    "scene_01_01": {
+      "source_scene_id": "recurring-stripe",
+      "scene_revision": 2,
+      "scene_hash": "sha256:78b8a31da0d8a0e091d35a9d135f720117ae11dcf109a84a4efc62599944d0e2",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "recurring-stripe:prose_v001",
+      "expression_content_hash": "sha256:67a7a474b0c74801dad7c26ee78166f5d29c6d86320a69e29eb9816b2412aff5",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "expression_lifecycle": "accepted"
+    },
+    "scene_01_02": {
+      "source_scene_id": "invited-test",
+      "scene_revision": 2,
+      "scene_hash": "sha256:c8fce76b267c2034c6f93c38c4afb86f6277ec1e84fb516a1f48a49a7a2dcaa8",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "invited-test:prose_v001",
+      "expression_content_hash": "sha256:13902aec4357f9f583a89eae07f6f6e7853f592b895aee946199d73880c307c8",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "expression_lifecycle": "accepted"
+    },
+    "scene_01_03": {
+      "source_scene_id": "repeatable-geometry",
+      "scene_revision": 2,
+      "scene_hash": "sha256:2f5fd7fe6bfc223c7130e3278e89b1549758f0eafbee3e840cc567f100f71368",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "repeatable-geometry:prose_v001",
+      "expression_content_hash": "sha256:b3574ca1b19ef2e4d29f036fecfbd2e6cafb3b5e65fe6dbebfa4623e02d9197f",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "expression_lifecycle": "accepted"
+    },
+    "scene_01_04": {
+      "source_scene_id": "chosen-candor",
+      "scene_revision": 2,
+      "scene_hash": "sha256:069599a7577c34bdafc615c4673825743e43bd48bd1c49d50b5ada3f2b5ed545",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "chosen-candor:prose_v001",
+      "expression_content_hash": "sha256:8930d6dd1fac50695c08d3f4f805f270f78b7079f5fac32c021c7c901a441d00",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "expression_lifecycle": "accepted"
+    }
+  }
+}

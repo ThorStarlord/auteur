@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "v6-revise-chapter-4-depth",
+  "chapter_index": 4,
+  "candidate_id": "chapter-04-v6-revise-chapter-4-depth",
+  "source_fingerprint": "d7d1cef788b05f872e9efe8945300c0d2df640cac447f34e49e1ff783a6497d0",
+  "request_id": "chapter-04-v6-revise-chapter-4-depth:4784f5dc0d8cc45a",
+  "request_sha256": "4784f5dc0d8cc45a15e08c6b66c2cf4d3dab9f946981e2dfa5a8c1a5e56aec64",
+  "artistic_goal": "Revise the accepted Working draft through the Chapter owner to bring it within the approved target length while deepening the two planned scenes through consequential choices, concrete reader responses, and the Mapmaker and sibling negotiating what the shared record can responsibly claim. Preserve the existing conflict, POV, accepted facts, and unresolved route cause and sibling private need. Do not add scenes, resolve the route question, repeat the prior search-commitment milestone, or pad with paraphrase.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "5a4424bd9593316f54a5dec97f8ef096664bf9f1835fe255a733c399f5d6896a",
+  "response_sha256": "0fb43a8ac97d8c734aa006a4ed87389e59d8208bd11f32c3f1503300186e6d71",
+  "response_file": "v6-revise-chapter-4-depth.response.json",
+  "provider": "host-agent/active-agent-local/local-session",
+  "elapsed_seconds": null
+}

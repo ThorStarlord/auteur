@@ -466,13 +466,18 @@ def handle_init(blueprint: StoryBlueprint, project_path: Path, force: bool = Fal
 # ---------------------------------------------------------------------------
 
 
-def handle_plan(blueprint: StoryBlueprint, chapter_index: int) -> HandlerResult:
+def handle_plan(
+    blueprint: StoryBlueprint,
+    chapter_index: int,
+    *,
+    project_path: Path | None = None,
+) -> HandlerResult:
     """Render the cartographer prompt for a chapter (no LLM call).
 
     Returns PlanData with system_prompt and user_message.
     """
     try:
-        result = PipelineRunner(blueprint).plan_chapter(chapter_index)
+        result = PipelineRunner(blueprint).plan_chapter(chapter_index, project=project_path)
     except Exception as exc:
         return HandlerResult.failure(f"Failed to plan chapter: {exc}")
 
@@ -1372,6 +1377,8 @@ def handle_accept(
 
     latest = drafts[-1]
     project.write_final(chapter_index, latest.read_text(encoding="utf-8"))
+    final_path = chapter_dir / "final.md"
+    accepted_content_sha256 = "sha256:" + hashlib.sha256(final_path.read_bytes()).hexdigest()
 
     outline_path = chapter_dir / "outline.yaml"
     summary = ""
@@ -1387,6 +1394,7 @@ def handle_accept(
         chapter_index=chapter_index,
         summary=summary,
         deltas={"manually_accepted": True},
+        accepted_content_sha256=accepted_content_sha256,
     )
     if tension is not None:
         project.bible.record_tension(chapter_index, tension)

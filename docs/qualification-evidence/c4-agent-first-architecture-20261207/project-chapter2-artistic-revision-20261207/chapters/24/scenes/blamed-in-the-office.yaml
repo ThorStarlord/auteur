@@ -1,0 +1,56 @@
+id: scene_24_01
+chapter_id: chapter_24
+status: incomplete
+narrative_position: 1
+story_time: after_the_clerks_admission
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- master
+- keeper
+- passengers
+goal:
+  actor_id: lysa
+  objective: Keep the clerk?s direct account visible without turning it into a complete
+    verdict about the delays.
+  rationale: The posted statement is being treated as an explanation for events it
+    does not establish.
+opposition:
+  source_id: external
+  pressure: Waiting passengers collapse the clerk?s authorship of the mark, the missing
+    handoff, and the ferry?s decisions into one accusation.
+  rationale: They want a single cause for separate records and delays.
+turn:
+  type: discovery
+  event: The clerk confirms that she drew the pale line as a provisional comparison
+    while using the recovered key, but cannot place its date or account for its later
+    handoff.
+  impact: The admission establishes authorship of the mark while leaving its transfer
+    and later use unresolved.
+decision:
+  actor_id: lysa
+  choice: State the clerk?s account and distinguish it from the undocumented handoff
+    and the master?s departure decisions.
+  rationale: A direct statement should remain bounded by what the clerk and records
+    establish.
+outcome:
+  result: partial
+  knowledge_added:
+  - The clerk says she drew the pale line as a provisional comparison while using
+    the recovered scale key.
+  - The clerk cannot place the date or explain how the purpose left the later copy.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - Lysa proposes keeping the account and its limits with both chart sheets.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: blamed-in-the-office in the accepted Chapter 24 plan. Keep the
+  clerk?s statement, the missing handoff, and the master?s decisions separate.'
+tags: []

@@ -1,0 +1,7 @@
+{
+  "canonical": false,
+  "chapter_index": 12,
+  "decision": "Repair only the corrupted apostrophe and quotation-mark punctuation; preserve all words, events, and unresolved meanings.",
+  "route": "editing",
+  "source_draft": "draft_v2.md"
+}

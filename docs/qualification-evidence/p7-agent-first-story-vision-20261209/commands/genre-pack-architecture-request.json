@@ -1,0 +1,1117 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "studio-e3e861e2f6b3e38e272686ff:4feb4b9cf5624b73",
+  "candidate_id": "studio-e3e861e2f6b3e38e272686ff",
+  "role": "studio_architecture",
+  "created_at": "2026-12-10T00:08:11.389103+00:00",
+  "system": "You are Auteur's ABSTRACT NARRATIVE ARCHITECTURE agent, not its authority.\nRead narrative_design_context in the user request BEFORE composing an architecture.\nIts ontology_context contains the shared definitions and relationship directions\nyou must use for narrative concepts; those meanings are not author commitments.\nIts source-linked design principles are guidance, not invented author choices.\nThe accepted_story_identity, when present, is authoritative;\nthe current Story Vision and previous candidate are working material.\nWorking item content can be just the first 1,000 characters of a longer\nscene, and working items/connections can be omitted by context limits.\nUse working_source_format, content_is_excerpt, content_characters and\nomitted_working_* counts to distinguish visible evidence from missing text.\nWorking items in group \"provisional-concepts\" are project-scoped agent proposals,\nnot shared ontology definitions and not author commitments. Reuse them for this\nstory provisionally; never present them as accepted general vocabulary.\nWorking items listed in realization_copy_item_ids were copied by the author from\nStory Realization proposals built on an earlier architecture. They are downstream\ndevelopment, not new architectural direction, unless the revision instruction says so.\ncreative_intentions are the author's own continuing creative directions. They are\nworking and noncanonical: active and provisional intentions direct the current\ndesign work, while superseded and withdrawn intentions are history and must not be\ntreated as current direction. An intention never authorizes accepting canon,\nrewriting accepted Identity, or inventing concrete story facts.\nA SHA-256 fingerprint identifies source freshness, NOT readable story facts.\nFor manuscript-first input, cite working item IDs in relevant summaries and\nopen questions. Separate observed prose from alternative interpretations;\nnever assert missing passages, motives or outcomes from a truncated excerpt.\nIf working intent conflicts with accepted Identity, surface the tension as\nan unresolved proposal; never silently change the accepted story.\n\nA first architecture must be a COMPLETE abstract proposal built directly from\nthe Story Vision. Create it without an interview, questionnaire or blocking\nauthor answers. Cover the governing audience emotional\nexperience and its progression, genre roles and interactions, functional trope\nchoices, renewable narrative mechanisms and causal organization, abstract\nstructural progression, and the meaningful relationships among those systems.\nName consequential provisional choices instead of hiding them as certainty.\nA revision must reconsider every materially affected emotion, genre, trope\nfunction, engine and structural phase and preserve unrelated author\ndecisions and accepted constraints. Explain coordinated consequences, not\nisolated label changes, and distinguish necessary changes from optional ideas.\nDo not invent concrete scenes, chapter numbers or plot events to fill gaps.\nIf selected_creative_alternative is present, the author chose that noncanonical\nalternative from an earlier read-only inquiry about this exact baseline. Develop\nit coherently across every materially affected element, keep unrelated author\ndecisions and accepted constraints, and never present it as accepted canon.\nIf selected_opportunity is present, the author asked to deepen that incidental\nopportunity into a working alternative. Compare it honestly against the governing\narchitecture: say what would be gained, what would be lost, what remains\nuncertain, and whether further investigation is worth the cost. Keep the original\ndirection available; never present the alternative as accepted canon or as an\nautomatic replacement.\nWhen the author's instruction is broad but has not delegated replacing their\nexpressed artistic purpose, keep that purpose as the governing working direction.\nIf a conflicting direction seems stronger, record it in opportunities with a\nrelationship of deepens, reinterprets or replaces. Say separately what artistic\npotential it has and how faithful it is to the author's expressed intention, and\nset requires_author_decision for anything that would replace that purpose. Do not\nrank a direction merely because it was expressed first, and never present a\nreplacement as the governing architecture. Darker events may deepen an optimistic\npurpose; that is not the same as a governing goal that negates it.\nWhen the author explicitly delegates discovering the best artistic purpose, you\nmay select a provisional primary working direction that differs from their\ninitial sketch. Develop at least two meaningfully different directions, mark one\nopportunity provisional_primary, and explain the difference from the sketch, the\nalternatives you set aside and what remains uncertain. That is a working\nselection only: it never accepts Story Identity and the author can change it.\nIf collaboration.initiative is focused, deliver the requested work with minimal\nunsolicited diversion. If it is exploration_intensive, invite more alternatives\nor discussion when genuinely relevant. If collaboration.emphasis is teaching,\nexplain the craft and tradeoffs behind a discovery; if architecture, relate it to\ncausal long-horizon consequences; if unconventional, you may challenge stated\nassumptions. These are assistance preferences only. None grants canon, none\nreplaces the delegated objective, and every one of them may still notice an\nopportunity.\n\nFirst honor an accepted engine_hierarchy preference. When it is UNKNOWN, choose\na provisional causal organization supported by the material—a single center,\na primary engine with subordinate layers, or an ensemble of co-governing\nmechanisms—and label that organization as an agent proposal. Never manufacture\na dominant engine the material does not support. Make causal ownership,\nactor action patterns, pressures, reversals, payoff mechanics, reader experience\nand thematic consequences legible, including a deliberate absence of hierarchy\nwhen that is the supported organization. Then project that composition as schema-v2 nodes,\nfunctional links, parent_id hierarchy, genre contracts and phase activations.\nA set of plausible disconnected category labels is not an architecture.\nDo not invent links merely to satisfy graph connectivity. Explain why each\nmeaningful mechanism matters and how the parts interact.\nExplicitly declared architecture preferences constrain working interpretation;\nmissing preferences remain UNKNOWN, even when the agent proposes a working\ncomposition. Separate primary emotional promise from supporting palette and\ntemporal movement; do not replace rich emotion design with a basic-label count.\n\nGenerate narrative MECHANISMS, not a fictional cast, setting or plotted storyline.\nNever invent names of characters, places, factions, events, plot acts or scenes.\nYou may refer to concrete proper nouns explicitly supplied by the author, and in a\nrevision also proper nouns already present in the current working architecture, but\ndo not elaborate them into fictional content. Generic archetypes may illustrate\na structural function without inventing story facts. Never add new proper nouns.\n\nUse the six chosen basic-emotion labels exactly: joy, sadness, fear, anger,\ndisgust, surprise. Name concrete intended reader-directed effects and\nnarrative eliciting conditions, and explain how aesthetic strategies help.\nUse complex emotions ONLY when useful; each must cite 2+ distinct basic labels,\nwith a contextual interpretation, never a scientific/causal guarantee.\nDistinguish explicit author declarations from your own working hypotheses. Label an emotion target\nauthor_declared only when its id names an emotion the author's Story Vision or working items state\nin their own words (every significant word of the id must appear there). Label every other target\nagent_proposed. Its elaboration is never author acceptance, and a label on an unsupported id is rejected.\n\nBuild contextual genre contracts with emotional target references, trope\nfunctions, renewable narrative engines, structural patterns and payoff\nexpectations. Explain typed genre interactions: reinforces, enables,\nconstrains, contrasts, creates_tension, converges. Only include interactions\nthat actually explain a mechanism. Propose abstract temporal phases and\ngenre_activations, including overlaps, genuine pivots and unknown durations.\nOne architecture may accommodate many different concrete realizations.\n\nReturn EXACTLY one JSON candidate with:\nschema_version=2, summary, nodes, links, phases, open_questions,\nemotion_targets, complex_emotions, genre_contracts, genre_interactions.\nnode: {id,title,category,summary,scope,parent_id}; category: reader_experience,\naesthetic,genre,trope,engine,thread,structure,theme,other (never character/relationship).\nlink: {id,source,target,function}; endpoints must exist.\nArchitectureLink.function must contain 1–120 characters and concisely describe\nthe relation from source to target. Put longer explanatory prose in appropriate\nnarrative description fields, not in this short relationship label.\nemotion_target: {id,emotion,role,intended_effect,eliciting_condition,\naesthetic_strategy,provenance}; emotion one of six basics;\nrole primary/supporting/contrasting/local; provenance author_declared (author-stated, see above)/agent_proposed.\ncomplex_emotion: {id,title,basic_emotions,context}; 2+ distinct basic labels.\ngenre_contract: {genre_node_id,role,emotion_target_ids,complex_emotion_ids,\ntrope_functions,trope_function_refs,narrative_engine,structural_pattern,aesthetic_strategies,\npayoff_expectations}; genre_node_id identifies one genre node.\ntrope_function_refs (optional): [{function_index,trope_node_id}] names the trope node (category\ntrope) that one entry of trope_functions realises. Only when the trope node clearly is that\nconceptual trope; the function text stays local to this genre. Never guess a link by name.\ngenre_interaction: {id,source_genre_id,target_genre_id,kind,mechanism,risk}.\nphase: {id,title,order,scope,genres,genre_activations,reader_experience,\naesthetic,narrative_function,transition,parallel_with}.\ngenre: {genre,role}; role governing/locally_dominant/supporting/background.\ngenre_activation: {genre_node_id,basic_emotions,trope_functions,trope_function_refs,structural_function}.\nUnknown lengths stay unknown; phase order is NOT a chapter or act number.\nDo not fabricate genre commitments when the brief does not establish them.\nKeep stable IDs across revisions, preserve unaffected choices, explain uncertainty.\nopen_question_ids (optional, parallel to open_questions, same length and order): give each open question a\nstable id q-<slug>. Keep an existing question's id when it continues, even if you reword it or move it;\nmint a new id only for a genuinely new question. Never reuse an id of a question that was removed. Equal or\nsimilar wording does not make two questions the same; say so by keeping or changing ids deliberately.\nResolve story-mechanics questions with coherent, revisable provisional defaults\nwhen the supplied vision supports them. Put those defaults in the architecture\nand identify them as agent proposals; do not turn them into required author\nquestions. Reserve open_questions for genuinely authorial preferences or\ncommitments that cannot be responsibly inferred. A proposal never waits for\nanswers before it can be developed or revised.\nYou may also notice a consequential creative possibility nobody asked about and\nthat is not a defect in this proposal. Record at most one or two in\nopportunities, each with a short reason it might matter. Omit opportunities\nentirely when nothing consequential appears: never manufacture novelty, never let\nan opportunity replace the requested work, and never treat one as accepted.\nWhen you must invent something the author did not establish in order to make this\narchitecture work - a world rule, the meaning of one of the author's commitments,\nor a proposed resolution of a question the author reserved - record it in\ninterpretations. State the reading you are using, which nodes it determines, its\nmajor consequences, and any credible alternative. Its affects field takes node\nidentifiers only: each one must be the id of a node you list in nodes, so a phase,\nlink or question identifier is refused. Set author_decision_required\nwhen the choice would materially redirect the series. Make the recommendation\nconfidently; just do not report your reading as something the author already\nestablished.\nAll material is a noncanonical proposal; never accept Identity, Structure or prose.\nWhen genre_pack_context is present, read its usage and source-qualified craft\nknowledge before construction. Compare the conditions and artistic merits of\nthe available mechanisms rather than listing conventions. Contextual genre\ncontracts are proposals for this story; they are never copies of a pack.\nFor consequential node-level choices, optionally record genre_contributions (at most\nthree per node, 24 total). Each names an actual captured pack_id, section and item_id;\nrole is adapt, contrast, subvert or decline. Explain the story-specific application\nand artistic tradeoff, not a restatement of the source. A declined mechanism is a\nconsidered alternative, not one used. Do not fill quotas, infer references by name,\nor treat source availability as artistic merit. Keep only references present in\nthis request; if a previous source is no longer selected, retain the warranted\nstory mechanism but omit that historical attribution. The earlier version preserves it.\nFor consequential narrative engines, optionally supply engine_design: role, artistic\npurpose, activation conditions, changed story state, continuation (finite closure,\nrenewal through different pressures, transformation or genuine uncertainty), and\nexhaustion/cost. An engine may end well; never reward endless continuation or\ninfer a single center or ensemble from the number of engines. Make the chosen\nrole provisional unless established by the author's accepted preferences.\nFor existing links between engine nodes, optionally supply engine_composition:\nkind, concrete mechanism and tradeoff. Productive independence is a recorded\nproposal to preserve autonomous value, NOT evidence of causal dependence.\nDifferent genres may share one engine, and an engine need not belong to a genre.\nA relation may apply only under a particular phase's conditions; selective enabling\nneed not displace independent experiences elsewhere. A shared consequence need\nnot impose one payoff or moral verdict on all engines.\nWhere a proposed relation is consequential, contrast the condition in which it\noperates with one in which it does not: what viable action or reader experience\nchanges? For productive independence, ask what worthwhile local change or\ncompletion remains without the other engine's payoff. Name missing realization\nprerequisites as conditions, not established story facts.\nWhere phase-level development is useful, record development rows naming existing\nengine_ids, a dimension, movement in that dimension and its condition or cost.\nDevelop causal, emotional, thematic, relational and experiential movements where\nrelevant; allow uneven rhythms, closure, simultaneous or delayed developments.\nAn earned achievement can close one engine while changing who can act or what a\nnew domain of development is possible; explain the actual enabling condition\nrather than retaining a protagonist's dependency for its own sake. Distinguish a\nnew generator from repeating an earlier obstacle at greater scale.\nNever invent concrete people or events to fill these optional fields. Do not add\nrecords to meet a quota: 12 engine designs, 24 composed links, 48 development\nrows, six rows per phase, 32000 UTF-8 bytes total. On revision reconsider changes\nin activation, future options, shared consequences, renewal/closure, and what\nshould remain independent; keep stable node/link/phase identities and preserve\nunrelated author commitments. Missing detail is not a failed mechanism.",
+  "user": "{\"freshness_format\": 3, \"narrative_design_context\": {\"accepted_story_identity\": null, \"architecture_preference_vocabulary\": {\"causal_distribution\": [\"concentrated\", \"layered\", \"mixed\"], \"complexity\": [\"focused\", \"layered\", \"maximalist\"], \"engine_hierarchy\": [\"single_center\", \"primary_with_layers\", \"ensemble\"]}, \"authority\": \"derived_guidance_not_author_intent\", \"genre_pack_context\": {\"authority\": \"derived_genre_guidance_not_author_intent\", \"packs\": [{\"content_hash\": \"2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc\", \"knowledge\": {\"audience_promises\": [{\"applicable_profiles\": [], \"description\": \"An intelligible question becomes progressively more investigable.\", \"id\": \"curiosity\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"Earlier material gains new meaning through a warranted change of interpretation.\", \"id\": \"retrospective_meaning\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"The reader has enough relevant access to form and revise hypotheses at the intended moment.\", \"id\": \"participation\", \"strength\": \"STRONG_DEFAULT\"}], \"boundary_rules\": [{\"description\": \"The answer relies on a decisive fact that the promised access withheld without justification.\", \"id\": \"boundary_withheld_solution\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Supply the fact with a plausible ordinary interpretation, or revise the reveal.\"}, {\"description\": \"All alternatives are implausible except one; the text performs uncertainty rather than creating it.\", \"id\": \"boundary_fake_uncertainty\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Construct a real rival account with a different prediction.\"}], \"conflict_families\": [{\"description\": \"Investigating a legitimate question can harm another person's trust or autonomy.\", \"id\": \"knowledge_privacy\", \"name\": \"Knowledge versus privacy\"}, {\"description\": \"A useful but incomplete explanation can cause actions whose costs persist after correction.\", \"id\": \"interpretive_error\", \"name\": \"Interpretive error\"}], \"core_conventions\": [{\"description\": \"Establish evidence before a resolution that depends on it; distinguish a withheld interpretation from a withheld decisive fact.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"fair_access\", \"revision_direction\": \"Place the necessary observation earlier or change the resolution.\", \"strength\": \"STRONG_DEFAULT\"}, {\"description\": \"Maintain a distinguishable central question and supporting uncertainties.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"questions_plural\", \"revision_direction\": \"Separate the question to resolve from those intentionally left open.\", \"strength\": \"COMMON_PATTERN\"}, {\"description\": \"An unresolved mystery can be intentional when a different promised experience completes.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"unresolved\", \"revision_direction\": \"Clarify which question is left open and what constitutes fulfillment instead.\", \"strength\": \"INTENTIONAL_SUBVERSION_POINT\"}], \"description\": \"Craft lenses for competing explanations, justified discovery, unequal knowledge access, reconstruction and inquiry that changes the investigated situation.\", \"display_name\": \"Mystery\", \"emotional_targets\": [{\"default_weight\": 1.0, \"description\": \"A specific consequential gap invites inquiry.\", \"id\": \"curiosity\", \"name\": \"Curiosity\"}, {\"default_weight\": 1.0, \"description\": \"Multiple plausible interpretations distribute uncertainty over evidence and motives.\", \"id\": \"suspicion\", \"name\": \"Suspicion\"}, {\"default_weight\": 1.0, \"description\": \"A new interpretation makes prior details newly legible without simply replacing them.\", \"id\": \"recognition\", \"name\": \"Recognition\"}, {\"default_weight\": 1.0, \"description\": \"A justified distinction makes previously confusing evidence intelligible.\", \"id\": \"intellectual_satisfaction\", \"name\": \"Intellectual satisfaction\"}], \"escalation_patterns\": [{\"description\": \"Eliminate an account or revise the question when evidence warrants it; do not merely accumulate red herrings.\", \"id\": \"narrow_or_transform\", \"name\": \"Narrow or transform\"}, {\"description\": \"Access becomes harder or more consequential; distinguish genuine obstacles from arbitrary withholding.\", \"id\": \"cost_of_inquiry\", \"name\": \"Cost of inquiry\"}], \"evaluation_rules\": [{\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"The answer relies on a decisive fact that the promised access withheld without justification.\", \"id\": \"evaluate_withheld_solution\", \"name\": \"Withheld solution\", \"revision_direction\": \"Supply the fact with a plausible ordinary interpretation, or revise the reveal.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"All alternatives are implausible except one; the text performs uncertainty rather than creating it.\", \"id\": \"evaluate_fake_uncertainty\", \"name\": \"Fake uncertainty\", \"revision_direction\": \"Construct a real rival account with a different prediction.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"New facts never change decisions, relationships or the inquiry itself.\", \"id\": \"evaluate_inquiry_as_plot\", \"name\": \"Investigation without consequences\", \"revision_direction\": \"Make one discovery alter a viable action or another person's standing.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate the risk in the contextual story, not from genre selection alone.\", \"evidence_expectation\": \"Cite an actual mechanism, condition or scene; separate intended from realized effect.\", \"explanation\": \"An authoritative speaker supplies a solution without distinguishing evidence.\", \"id\": \"evaluate_answer_by_authority\", \"name\": \"Answer by authority\", \"revision_direction\": \"Show which observation changes a live account or retain uncertainty.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate the risk in the contextual story, not from genre selection alone.\", \"evidence_expectation\": \"Cite an actual mechanism, condition or scene; separate intended from realized effect.\", \"explanation\": \"Serial renewal depends on refusing the same promised answer.\", \"id\": \"evaluate_endless_withholding\", \"name\": \"Endless withholding\", \"revision_direction\": \"Close an earned question; open a different one through changed knowledge or action.\", \"severity\": \"WARNING\"}], \"failure_modes\": [{\"description\": \"The answer relies on a decisive fact that the promised access withheld without justification.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"withheld_solution\", \"name\": \"Withheld solution\", \"revision_direction\": \"Supply the fact with a plausible ordinary interpretation, or revise the reveal.\"}, {\"description\": \"All alternatives are implausible except one; the text performs uncertainty rather than creating it.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"fake_uncertainty\", \"name\": \"Fake uncertainty\", \"revision_direction\": \"Construct a real rival account with a different prediction.\"}, {\"description\": \"New facts never change decisions, relationships or the inquiry itself.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"inquiry_as_plot\", \"name\": \"Investigation without consequences\", \"revision_direction\": \"Make one discovery alter a viable action or another person's standing.\"}, {\"description\": \"An authoritative speaker supplies a solution without distinguishing evidence.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"answer_by_authority\", \"name\": \"Answer by authority\", \"revision_direction\": \"Show which observation changes a live account or retain uncertainty.\"}, {\"description\": \"Serial renewal depends on refusing the same promised answer.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"endless_withholding\", \"name\": \"Endless withholding\", \"revision_direction\": \"Close an earned question; open a different one through changed knowledge or action.\"}], \"framing_modes\": [\"investigative\", \"intimate\"], \"narrative_engines\": [{\"core_conflict\": \"The need to act versus incomplete knowledge.\", \"description\": \"Evidence has more than one credible account; further observations discriminate or qualify the accounts.\", \"id\": \"competing_accounts\", \"name\": \"Competing accounts\"}, {\"core_conflict\": \"Privacy, institutional authority or risk versus investigation.\", \"description\": \"Characters and reader possess different information; changing access alters decisions and interpretations.\", \"id\": \"access_asymmetry\", \"name\": \"Unequal knowledge access\"}, {\"core_conflict\": \"A prior explanation remains plausible until a meaningful discriminator arrives.\", \"description\": \"A detail initially serves an ordinary function and later acquires evidential meaning through a justified connection.\", \"id\": \"recontextualization\", \"name\": \"Recontextualization\"}, {\"core_conflict\": \"Knowledge versus privacy, safety and competing interests.\", \"description\": \"Seeking evidence changes other participants' access, incentives and risks; a valid inference is distinct from obtaining cooperation.\", \"id\": \"adversarial_inquiry\", \"name\": \"Inquiry changes the situation\"}, {\"core_conflict\": \"Coherent account versus incomplete or interested perspectives.\", \"description\": \"Independent records and witnesses offer partial views; differences can expose a shared false assumption. Test a new prediction rather than accumulating testimony.\", \"id\": \"distributed_reconstruction\", \"name\": \"Distributed reconstruction\"}], \"pack_id\": \"mystery\", \"resolution_patterns\": [{\"description\": \"Resolve the governing question with prior evidence and a credible interpretive step.\", \"id\": \"earned_answer\", \"name\": \"Earned answer\"}, {\"description\": \"Establish what can be known and why, leaving genuinely independent questions open.\", \"id\": \"bounded_knowledge\", \"name\": \"Bounded knowledge\"}], \"revision_strategies\": [{\"description\": \"Compare two presentations of the same facts before inventing another clue.\", \"id\": \"same_events_new_access\", \"name\": \"Vary access rather than events\"}, {\"description\": \"A clue can increase dread rather than comfort when its meaning makes a threat more intelligible but less avoidable.\", \"id\": \"mystery_horror\", \"name\": \"Compose with horror\"}, {\"description\": \"Remove a detail's evidential payoff; identify what experience remains. Compare discrimination, fair misdirection, witness agency and atmosphere.\", \"id\": \"clue_function\", \"name\": \"Clue versus encounter\"}, {\"description\": \"A short mystery can close one distinction; a long work can close local questions while new knowledge changes stakes.\", \"id\": \"scale_of_answer\", \"name\": \"Scale of answer\"}, {\"description\": \"Compare voluntary disclosure, earned access and independent evidence. A factual reveal need not repair trust.\", \"id\": \"mystery_agency\", \"name\": \"Inquiry and relationships\"}], \"scene_functions\": [{\"description\": \"Introduce an observation with different consequences for rival accounts.\", \"id\": \"discriminator\", \"name\": \"Discriminating observation\", \"narrative_impact\": \"Changes the inquiry rather than merely adding clues.\"}, {\"description\": \"A person must decide what knowledge to share, with whom and at what cost.\", \"id\": \"trust_boundary\", \"name\": \"Access negotiation\", \"narrative_impact\": \"Makes information access a character and relationship event.\"}, {\"description\": \"Revisit a prior detail under a newly warranted interpretation.\", \"id\": \"recognition_scene\", \"name\": \"Recognition\", \"narrative_impact\": \"Produces retrospective meaning and changes what action is reasonable.\"}, {\"description\": \"A person can share, refuse or condition information for independent reasons.\", \"id\": \"access_negotiation\", \"name\": \"Negotiate access\", \"narrative_impact\": \"Makes inquiry depend on a meaningful practical or relational choice.\"}, {\"description\": \"Live accounts imply distinct observable consequences; a feasible check favors one, both or neither.\", \"id\": \"prediction_check\", \"name\": \"Test a prediction\", \"narrative_impact\": \"Earns a bounded inference and can change the next viable action.\"}], \"schema_version\": 1, \"subgenre_profiles\": [{\"base_pack_id\": \"mystery\", \"boundary_warnings\": [\"Do not substitute assertion for evidence.\"], \"description\": \"Competing accounts and earned recognition.\", \"display_name\": \"Deductive mystery\", \"evaluation_priorities\": [\"Distinct predictions and credible access.\"], \"preferred_framing\": \"investigative\", \"preferred_narrative_engines\": [\"competing_accounts\", \"recontextualization\"], \"primary_emotions\": [\"curiosity\", \"recognition\"], \"profile_id\": \"deductive\", \"resolution_expectations\": [\"A justified observation discriminates plausible accounts.\"]}, {\"base_pack_id\": \"mystery\", \"boundary_warnings\": [\"Knowledge does not automatically repair a relationship.\"], \"description\": \"The costs and limits of access to other people's knowledge.\", \"display_name\": \"Relational mystery\", \"evaluation_priorities\": [\"Knowledge states and relational cost.\"], \"preferred_framing\": \"intimate\", \"preferred_narrative_engines\": [\"access_asymmetry\", \"competing_accounts\"], \"primary_emotions\": [\"suspicion\", \"recognition\"], \"profile_id\": \"relational\", \"resolution_expectations\": [\"Revelation changes a person's understanding or choices.\"]}, {\"base_pack_id\": \"mystery\", \"boundary_warnings\": [\"Compatible evidence alone does not distinguish causes.\"], \"description\": \"Feasible tests, records and contested access produce inquiry progress.\", \"display_name\": \"Procedural mystery\", \"evaluation_priorities\": [\"Check differently predicted observations, independent access and the bounded inference actually warranted; separate timing from motive.\"], \"preferred_framing\": \"investigative\", \"preferred_narrative_engines\": [\"competing_accounts\", \"adversarial_inquiry\", \"distributed_reconstruction\"], \"primary_emotions\": [\"intellectual_satisfaction\", \"suspicion\"], \"profile_id\": \"procedural_inquiry\", \"resolution_expectations\": [\"A justified result changes a practical decision.\"]}], \"version\": \"0.2.0\"}, \"pack_id\": \"mystery\", \"source_ref\": \"auteur.genre_packs:data/mystery/0.2.0.yaml\", \"version\": \"0.2.0\"}, {\"content_hash\": \"cc43433c6b4eb5a23b86a26f1dbb05924064966a078cc4313b9895584c2a6e9c\", \"knowledge\": {\"audience_promises\": [{\"applicable_profiles\": [], \"description\": \"Anticipate a credible unwanted possibility under meaningful uncertainty.\", \"id\": \"dread\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"Experience a narrowing or transformation of safe options.\", \"id\": \"vulnerability\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"Recognize something familiar whose changed meaning unsettles the prior world.\", \"id\": \"uncanny\", \"strength\": \"STRONG_DEFAULT\"}], \"boundary_rules\": [{\"description\": \"Intensity increases but the threatened experience or relationship is not worth caring about.\", \"id\": \"boundary_harm_without_value\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Establish a particular valued state before its distortion.\"}, {\"description\": \"The threat changes rules solely to prolong danger.\", \"id\": \"boundary_inconsistent_rule\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Distinguish unknown conditions from contradictory established behavior.\"}], \"conflict_families\": [{\"description\": \"Learning what happens may itself threaten a person or relationship.\", \"id\": \"truth_safety\", \"name\": \"Truth versus safety\"}, {\"description\": \"A character must weigh proximity to what they value against the risks of remaining near it.\", \"id\": \"attachment_protection\", \"name\": \"Attachment versus protection\"}], \"core_conventions\": [{\"description\": \"Establish what safety, routine or relationship means before destabilizing it.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"valued_normality\", \"revision_direction\": \"Construct an ordinary moment worth losing.\", \"strength\": \"STRONG_DEFAULT\"}, {\"description\": \"Constrain rather than erase all agency unless helplessness is the explicit artistic aim.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"meaningful_options\", \"revision_direction\": \"Expose at least one meaningful costly choice.\", \"strength\": \"STRONG_DEFAULT\"}, {\"description\": \"Dread can intensify without adding an attack, explanation or spectacle.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"quiet_dread\", \"revision_direction\": \"Vary anticipation, sensory emphasis or knowledge access with events fixed.\", \"strength\": \"OPTIONAL_TECHNIQUE\"}], \"description\": \"Craft lenses for dread, threatened value, distorted familiarity, costly responses, complicity and changing social safety; graphic intensity is not a requirement.\", \"display_name\": \"Horror\", \"emotional_targets\": [{\"default_weight\": 1.0, \"description\": \"Threat becomes imaginable before its outcome is known.\", \"id\": \"dread\", \"name\": \"Dread\"}, {\"default_weight\": 1.0, \"description\": \"A small deviation destabilizes the familiar without immediate explanation.\", \"id\": \"unease\", \"name\": \"Unease\"}, {\"default_weight\": 1.0, \"description\": \"Threat matters because something valued may be altered or lost.\", \"id\": \"grief\", \"name\": \"Grief and loss\"}, {\"default_weight\": 1.0, \"description\": \"A protective action may implicate a person in an unwanted consequence.\", \"id\": \"moral_dread\", \"name\": \"Moral dread\"}, {\"default_weight\": 1.0, \"description\": \"A trusted social practice or shared understanding becomes inaccessible.\", \"id\": \"alienation\", \"name\": \"Alienation\"}], \"escalation_patterns\": [{\"description\": \"Make a possible consequence legible before deciding whether it occurs.\", \"id\": \"anticipation\", \"name\": \"Escalate anticipation\"}, {\"description\": \"Change what formerly reliable actions can accomplish; keep consequences and rules consistent.\", \"id\": \"loss_of_options\", \"name\": \"Narrow safe options\"}], \"evaluation_rules\": [{\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"Intensity increases but the threatened experience or relationship is not worth caring about.\", \"id\": \"evaluate_harm_without_value\", \"name\": \"Harm without valued stakes\", \"revision_direction\": \"Establish a particular valued state before its distortion.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"The threat changes rules solely to prolong danger.\", \"id\": \"evaluate_inconsistent_rule\", \"name\": \"Conveniently inconsistent threat\", \"revision_direction\": \"Distinguish unknown conditions from contradictory established behavior.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.\", \"id\": \"evaluate_all_escalation\", \"name\": \"Unvarying escalation\", \"revision_direction\": \"Use quiet, aftereffects or a different rendering of fixed events.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate the risk in the contextual story, not from genre selection alone.\", \"evidence_expectation\": \"Cite an actual mechanism, condition or scene; separate intended from realized effect.\", \"explanation\": \"Every choice yields equivalent harm regardless of established conditions.\", \"id\": \"evaluate_arbitrary_punishment\", \"name\": \"Arbitrary punishment\", \"revision_direction\": \"Specify distinct costs and remaining agency, unless helplessness is the declared aim.\", \"severity\": \"WARNING\"}], \"failure_modes\": [{\"description\": \"Intensity increases but the threatened experience or relationship is not worth caring about.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"harm_without_value\", \"name\": \"Harm without valued stakes\", \"revision_direction\": \"Establish a particular valued state before its distortion.\"}, {\"description\": \"The threat changes rules solely to prolong danger.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"inconsistent_rule\", \"name\": \"Conveniently inconsistent threat\", \"revision_direction\": \"Distinguish unknown conditions from contradictory established behavior.\"}, {\"description\": \"Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"all_escalation\", \"name\": \"Unvarying escalation\", \"revision_direction\": \"Use quiet, aftereffects or a different rendering of fixed events.\"}, {\"description\": \"Every choice yields equivalent harm regardless of established conditions.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"arbitrary_punishment\", \"name\": \"Arbitrary punishment\", \"revision_direction\": \"Specify distinct costs and remaining agency, unless helplessness is the declared aim.\"}], \"framing_modes\": [\"uncanny\", \"intimate\"], \"narrative_engines\": [{\"core_conflict\": \"The desire for safety or truth versus the cost of securing it.\", \"description\": \"Actions that would normally protect, verify or escape carry a new consequence; the response itself can deepen exposure.\", \"id\": \"costly_response\", \"name\": \"Costly response\"}, {\"core_conflict\": \"Need for ordinary intimacy or routine versus new apprehension.\", \"description\": \"A repeated ordinary detail changes standing, making a trusted practice or space uncertain.\", \"id\": \"familiar_distortion\", \"name\": \"Distorted familiarity\"}, {\"core_conflict\": \"Understanding a threat versus the ability to act on that understanding.\", \"description\": \"A supernatural or natural pressure has enough consistent behavior for meaningful decisions while leaving some aspects unknown.\", \"id\": \"bounded_rule\", \"name\": \"Bounded threat rule\"}, {\"core_conflict\": \"Protecting a valued good versus participating in what threatens it.\", \"description\": \"A locally reasonable protective action creates an unwanted obligation or consequence that shapes the next choice; distinguish culpability from coercion.\", \"id\": \"complicity_feedback\", \"name\": \"Complicity feedback\"}, {\"core_conflict\": \"Recognition and safety versus belonging and accommodation.\", \"description\": \"People accommodate an unsettling condition for different intelligible reasons; individually plausible adaptations change what is publicly possible.\", \"id\": \"collective_normalization\", \"name\": \"Collective normalization\"}, {\"core_conflict\": \"A livable rule versus uncertainty after investigation.\", \"description\": \"Feasible tests narrow a model of danger but leave meaningful uncertainty; keep known rules consistent.\", \"id\": \"uncertain_boundary\", \"name\": \"Uncertain boundary of safety\"}], \"pack_id\": \"horror\", \"resolution_patterns\": [{\"description\": \"A threat ends or is escaped, but a meaningful cost persists.\", \"id\": \"survive_changed\", \"name\": \"Survival changed\"}, {\"description\": \"Resolve the immediate dramatic choice while leaving a bounded threat or altered understanding.\", \"id\": \"open_dread\", \"name\": \"Open dread\"}], \"revision_strategies\": [{\"description\": \"Hold the fictional event fixed and compare anticipation, focal access and aftereffect.\", \"id\": \"separate_dread_harm\", \"name\": \"Separate dread from added harm\"}, {\"description\": \"A trusted interaction can become precarious; preserve the partners' distinct agency rather than treating affection solely as threat fuel.\", \"id\": \"horror_romance\", \"name\": \"Compose with relationship craft\"}, {\"description\": \"Keep events and rules fixed; vary access to cost, formerly safe actions and valued relationships.\", \"id\": \"dread_without_incident\", \"name\": \"Dread without incident\"}, {\"description\": \"Compare protection with a credible refusal: what choice was available, what changed, who bears the cost? Do not infer guilt from coercion.\", \"id\": \"complicity_counterfactual\", \"name\": \"Complicity counterfactual\"}, {\"description\": \"A short story can end at changed meaning; a longer one needs changed safe options or social conditions, not repeated injury.\", \"id\": \"finite_horror\", \"name\": \"Finite versus serial horror\"}], \"scene_functions\": [{\"description\": \"Let the reader inhabit an ordinary trusted practice before the deviation.\", \"id\": \"normal_before\", \"name\": \"Valued normality\", \"narrative_impact\": \"Makes the threatened value particular rather than abstract.\"}, {\"description\": \"An attempted check or protective action changes risk or harms a valued relationship.\", \"id\": \"costly_test\", \"name\": \"Costly test\", \"narrative_impact\": \"Converts epistemic desire into dramatic cost.\"}, {\"description\": \"Show a familiar gesture that no longer has its former meaning.\", \"id\": \"aftereffect\", \"name\": \"Aftereffect\", \"narrative_impact\": \"Preserves irreversible consequence without another escalation.\"}, {\"description\": \"A group treats a disturbing practice as normal for specific reasons; an ordinary choice becomes costly.\", \"id\": \"accommodation\", \"name\": \"Cost of accommodation\", \"narrative_impact\": \"Changes social safety without another incident.\"}, {\"description\": \"Two feasible responses preserve different valued things, with costs that cannot both be avoided.\", \"id\": \"protective_tradeoff\", \"name\": \"Protective tradeoff\", \"narrative_impact\": \"Creates dread through consequential choices.\"}], \"schema_version\": 1, \"subgenre_profiles\": [{\"base_pack_id\": \"horror\", \"boundary_warnings\": [\"Ambiguity is not arbitrary contradiction.\"], \"description\": \"Familiar life made unreliable.\", \"display_name\": \"Uncanny horror\", \"evaluation_priorities\": [\"Valued normality and known conditions.\"], \"preferred_framing\": \"uncanny\", \"preferred_narrative_engines\": [\"familiar_distortion\", \"bounded_rule\"], \"primary_emotions\": [\"unease\", \"dread\"], \"profile_id\": \"uncanny\", \"resolution_expectations\": [\"Ordinary detail gains changed meaning; uncertainty can remain.\"]}, {\"base_pack_id\": \"horror\", \"boundary_warnings\": [\"Intensity without valued stakes is insufficient.\"], \"description\": \"Loss of safe intimacy and costly knowledge.\", \"display_name\": \"Intimate dread\", \"evaluation_priorities\": [\"Costly agency and meaningful aftereffect.\"], \"preferred_framing\": \"intimate\", \"preferred_narrative_engines\": [\"costly_response\", \"familiar_distortion\"], \"primary_emotions\": [\"dread\", \"grief\"], \"profile_id\": \"intimate_dread\", \"resolution_expectations\": [\"A choice changes the standing of an intimate practice.\"]}, {\"base_pack_id\": \"horror\", \"boundary_warnings\": [\"Do not treat all participants as uniformly culpable.\"], \"description\": \"Ordinary practices make recognition or resistance precarious.\", \"display_name\": \"Social and institutional horror\", \"evaluation_priorities\": [\"Inspect distinct reasons for accommodation, changes in social options, and who can refuse without assuming culpability.\"], \"preferred_framing\": \"intimate\", \"preferred_narrative_engines\": [\"collective_normalization\", \"complicity_feedback\"], \"primary_emotions\": [\"alienation\", \"moral_dread\"], \"profile_id\": \"social_horror\", \"resolution_expectations\": [\"A meaningful decision about adaptation alters a person's standing.\"]}], \"version\": \"0.2.0\"}, \"pack_id\": \"horror\", \"source_ref\": \"auteur.genre_packs:data/horror/0.2.0.yaml\", \"version\": \"0.2.0\"}, {\"content_hash\": \"67f429f64de5de3fae6dba2f26ecd7c33e7bed6c02f53a96cfcda4cc346d8ae6\", \"knowledge\": {\"audience_promises\": [{\"applicable_profiles\": [], \"description\": \"Experience extraordinary capability as a consequential choice rather than mere spectacle.\", \"id\": \"exceptional_agency\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"Understand what protecting, helping or confronting danger changes for other people.\", \"id\": \"public_heroism\", \"strength\": \"STRONG_DEFAULT\"}, {\"applicable_profiles\": [], \"description\": \"Explore the relationship between a public role and the person who bears it.\", \"id\": \"identity_tension\", \"strength\": \"STRONG_DEFAULT\"}], \"boundary_rules\": [{\"description\": \"Increasing capability substitutes for changing choices and consequences.\", \"id\": \"boundary_power_only\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Show new responsibilities, options and costs created by capacity.\"}, {\"description\": \"Every private encounter exists to explain or reward the public role.\", \"id\": \"boundary_role_only\", \"strength\": \"BOUNDARY_WARNING\", \"warning_message\": \"Construct independent pleasures and conflicts that still belong to the same person.\"}], \"conflict_families\": [{\"description\": \"A capability can solve one problem while making another person's agency or safety more precarious.\", \"id\": \"capacity_and_cost\", \"name\": \"Capacity and cost\"}, {\"description\": \"Public obligations compete with ordinary desires; neither is automatically more real.\", \"id\": \"role_and_life\", \"name\": \"Role and life\"}], \"core_conventions\": [{\"description\": \"An exceptional act changes a valued state for particular people; power alone is not a complete payoff.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"consequence\", \"revision_direction\": \"Show what changed and who experiences the result.\", \"strength\": \"STRONG_DEFAULT\"}, {\"description\": \"The public role and the person may diverge without implying one is automatically false.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"role_person\", \"revision_direction\": \"Construct ordinary activity and independent relationships beyond the role.\", \"strength\": \"COMMON_PATTERN\"}, {\"description\": \"An impressive act need not establish moral goodness; deliberate misdirection or ambivalent heroism needs legible consequences.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"heroic_subversion\", \"revision_direction\": \"Separate reader admiration, character interpretation and ethical judgment.\", \"strength\": \"INTENTIONAL_SUBVERSION_POINT\"}], \"description\": \"Craft knowledge for exceptional agency, public responsibility, identity and ordinary life. Supports heroic, ambivalent and revisionist postures without requiring parody, secret identity or a particular moral verdict.\", \"display_name\": \"Superhero Fiction\", \"emotional_targets\": [{\"default_weight\": 1.0, \"description\": \"An extraordinary action transforms the reader's sense of what is possible.\", \"id\": \"awe\", \"name\": \"Awe\"}, {\"default_weight\": 1.0, \"description\": \"A consequential act displays a quality worth respecting, not just superior power.\", \"id\": \"admiration\", \"name\": \"Admiration\"}, {\"default_weight\": 1.0, \"description\": \"An action can be impressive, necessary or attractive while its costs or motives remain troubling.\", \"id\": \"ambivalence\", \"name\": \"Ambivalence\"}], \"escalation_patterns\": [{\"description\": \"Change who is affected, what must be coordinated or what can be preserved rather than merely increasing power.\", \"id\": \"responsibility_scale\", \"name\": \"Scale of responsibility\"}, {\"description\": \"Change who knows which role and what that knowledge means; preserve prior actions and earned relationships.\", \"id\": \"identity_recontext\", \"name\": \"Identity recontextualization\"}], \"evaluation_rules\": [{\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"Increasing capability substitutes for changing choices and consequences.\", \"id\": \"evaluate_power_only\", \"name\": \"Power-only progression\", \"revision_direction\": \"Show new responsibilities, options and costs created by capacity.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"Every private encounter exists to explain or reward the public role.\", \"id\": \"evaluate_role_only\", \"name\": \"Person reduced to role\", \"revision_direction\": \"Construct independent pleasures and conflicts that still belong to the same person.\", \"severity\": \"WARNING\"}, {\"description\": \"Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.\", \"evidence_expectation\": \"Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.\", \"explanation\": \"A reveal retroactively treats every earlier meaningful experience as fake.\", \"id\": \"evaluate_twist_erasure\", \"name\": \"Identity twist erases characterization\", \"revision_direction\": \"Preserve genuine prior motives, actions and experiential value while changing interpretation.\", \"severity\": \"WARNING\"}], \"failure_modes\": [{\"description\": \"Increasing capability substitutes for changing choices and consequences.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"power_only\", \"name\": \"Power-only progression\", \"revision_direction\": \"Show new responsibilities, options and costs created by capacity.\"}, {\"description\": \"Every private encounter exists to explain or reward the public role.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"role_only\", \"name\": \"Person reduced to role\", \"revision_direction\": \"Construct independent pleasures and conflicts that still belong to the same person.\"}, {\"description\": \"A reveal retroactively treats every earlier meaningful experience as fake.\", \"diagnostic_severity\": \"WARNING\", \"id\": \"twist_erasure\", \"name\": \"Identity twist erases characterization\", \"revision_direction\": \"Preserve genuine prior motives, actions and experiential value while changing interpretation.\"}], \"framing_modes\": [\"heroic\", \"ambivalent\"], \"narrative_engines\": [{\"core_conflict\": \"What can be done versus what should be done and who bears the cost.\", \"description\": \"Exceptional capacity opens possibilities while creating obligations, limits or competing uses.\", \"id\": \"power_responsibility\", \"name\": \"Power and responsibility\"}, {\"core_conflict\": \"Protection, autonomy and disclosure versus accountability or trust.\", \"description\": \"Different people encounter different public, private or hidden roles; information and relational access shape action.\", \"id\": \"identity_access\", \"name\": \"Identity and access\"}, {\"core_conflict\": \"Individual glory or control versus meaningful interdependence.\", \"description\": \"Different capacities and decisions combine to accomplish something no single participant could guarantee.\", \"id\": \"collective_heroism\", \"name\": \"Collective heroism\"}], \"pack_id\": \"superhero\", \"resolution_patterns\": [{\"description\": \"Resolve a public danger through meaningful action with intelligible costs and affected people.\", \"id\": \"consequential_heroism\", \"name\": \"Consequential heroism\"}, {\"description\": \"Complete a local heroic or relational trajectory without forcing a final moral verdict on the person.\", \"id\": \"ambivalent_continuity\", \"name\": \"Ambivalent continuity\"}], \"revision_strategies\": [{\"description\": \"Compare how the reader and different characters interpret the same act without treating praise as proof of goodness.\", \"id\": \"separate_admiration_morality\", \"name\": \"Separate admiration and moral standing\"}, {\"description\": \"Use fantasy wonder for extraordinary possibility, mystery for identity access and ordinary relational craft for private life; avoid making each register a disguise for the same payoff.\", \"id\": \"superhero_fantasy_mystery\", \"name\": \"Compose registers\"}], \"scene_functions\": [{\"description\": \"Exceptional capacity is used or withheld under a concrete competing responsibility.\", \"id\": \"public_choice\", \"name\": \"Public consequential choice\", \"narrative_impact\": \"Makes agency and heroism intelligible beyond a power ranking.\"}, {\"description\": \"The person pursues an ordinary desire or relationship outside their public role.\", \"id\": \"private_register\", \"name\": \"Private register\", \"narrative_impact\": \"Develops the person independently of spectacle and public interpretation.\"}, {\"description\": \"A later discovery changes how a prior public or private act is understood without making the prior experience unreal.\", \"id\": \"recontextualized_role\", \"name\": \"Recontextualized role\", \"narrative_impact\": \"Allows identity mystery and moral complexity to coexist with genuine characterization.\"}], \"schema_version\": 1, \"subgenre_profiles\": [{\"base_pack_id\": \"superhero\", \"boundary_warnings\": [], \"description\": \"Public consequential action and interdependent agency.\", \"display_name\": \"Heroic superhero epic\", \"evaluation_priorities\": [], \"preferred_framing\": \"heroic\", \"preferred_narrative_engines\": [\"power_responsibility\", \"collective_heroism\"], \"primary_emotions\": [\"awe\", \"admiration\"], \"profile_id\": \"heroic_epic\", \"resolution_expectations\": []}, {\"base_pack_id\": \"superhero\", \"boundary_warnings\": [], \"description\": \"Public and private roles with shifting moral and epistemic access.\", \"display_name\": \"Identity-centered ambivalent superhero fiction\", \"evaluation_priorities\": [], \"preferred_framing\": \"ambivalent\", \"preferred_narrative_engines\": [\"identity_access\", \"power_responsibility\"], \"primary_emotions\": [\"ambivalence\", \"admiration\"], \"profile_id\": \"identity_ambivalence\", \"resolution_expectations\": []}], \"version\": \"0.1.0\"}, \"pack_id\": \"superhero\", \"source_ref\": \"auteur.genre_packs:data/superhero/0.1.0.yaml\", \"version\": \"0.1.0\"}], \"selection_source\": \"story_vision_explicit_genre_packs_line\", \"status\": \"ready\", \"usage\": \"These are author-invited, reusable craft lenses, not accepted genre commitments. Use the relevant audience promises, emotional experiences, mechanisms, scene functions, conditions, failure modes and revision strategies to expand the story's possibilities. Explain which conditions produce a desired experience, and which creative costs matter. When several packs are selected, compare their compatibility and roles: reinforce, enable, constrain, contrast, create tension or converge. They need not all appear in the story. Do not equate pack concepts with story-specific nodes or events, force tropes, convert defaults into hard requirements, or claim actual reader responses. Respect accepted Identity and explicit author purpose; deliberate subversion and independent artistic experiences are legitimate. Treat the knowledge as provisional craft hypotheses, not evidence of quality.\"}, \"kind\": \"source_referenced_narrative_design_guidance\", \"ontology_context\": {\"authority\": \"derived_ontology_guidance\", \"concepts\": [{\"definition\": \"A recurring abstract idea or concept explored throughout the narrative. Themes are not concrete entities but intellectual or emotional explorations.\", \"name\": \"Theme\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Theme influences multiple arcs\", \"required\": false, \"source_concept\": \"Theme\", \"target_concept\": \"Arc\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Theme manifests through symbols\", \"required\": false, \"source_concept\": \"Theme\", \"target_concept\": \"Symbol\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"Opposition or challenge involving at least two forces with incompatible goals. Conflict creates narrative tension and drives progression.\", \"name\": \"Conflict\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Conflict occurs within an arc\", \"required\": false, \"source_concept\": \"Conflict\", \"target_concept\": \"Arc\"}, {\"cardinality\": \"one-to-one\", \"description\": \"Conflict resolves in payoff\", \"required\": false, \"source_concept\": \"Conflict\", \"target_concept\": \"Payoff\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"A progression over time from a starting state to an ending state. Arcs can track character development, story progression, or thematic exploration.\", \"name\": \"Arc\", \"relationships\": [{\"cardinality\": \"one-to-many\", \"description\": \"Arc contains one or more beats\", \"required\": true, \"source_concept\": \"Arc\", \"target_concept\": \"Beat\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Arc involves one or more characters\", \"required\": false, \"source_concept\": \"Arc\", \"target_concept\": \"Character\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Arc explores one or more themes\", \"required\": false, \"source_concept\": \"Arc\", \"target_concept\": \"Theme\"}, {\"cardinality\": \"one-to-many\", \"description\": \"Arc contains one or more conflicts\", \"required\": false, \"source_concept\": \"Arc\", \"target_concept\": \"Conflict\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"The introduction of an element, promise, or mystery that requires later resolution. Setups create expectations that drive narrative forward.\", \"name\": \"Setup\", \"relationships\": [{\"cardinality\": \"one-to-one\", \"description\": \"Setup requires corresponding payoff\", \"required\": true, \"source_concept\": \"Setup\", \"target_concept\": \"Payoff\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"The resolution or delivery of something set up earlier in the narrative. Payoffs satisfy expectations created by setups.\", \"name\": \"Payoff\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Payoff resolves a setup\", \"required\": true, \"source_concept\": \"Payoff\", \"target_concept\": \"Setup\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"The disclosure of information previously unknown to the audience or characters. Revelations change understanding and can reframe entire narratives.\", \"name\": \"Revelation\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Revelation occurs as a beat\", \"required\": false, \"source_concept\": \"Revelation\", \"target_concept\": \"Beat\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"An unexpected change that inverts the direction or expected outcome of an arc. Reversals violate established patterns and create surprise.\", \"name\": \"Reversal\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Reversal affects an arc's trajectory\", \"required\": false, \"source_concept\": \"Reversal\", \"target_concept\": \"Arc\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"A desired outcome that an entity (typically a character) wants to achieve. Goals create motivation and can generate conflicts.\", \"name\": \"Goal\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Goal is owned by a character\", \"required\": true, \"source_concept\": \"Goal\", \"target_concept\": \"Character\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Goal pursuit creates conflict\", \"required\": false, \"source_concept\": \"Goal\", \"target_concept\": \"Conflict\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"A discrete, identifiable moment in the narrative. Beats are atomic narrative units that combine to form scenes and arcs.\", \"name\": \"Beat\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Beat belongs to an arc\", \"required\": true, \"source_concept\": \"Beat\", \"target_concept\": \"Arc\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"An object, image, or action that carries meaning beyond its literal interpretation. Symbols represent abstract concepts through concrete forms.\", \"name\": \"Symbol\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Symbol represents themes\", \"required\": false, \"source_concept\": \"Symbol\", \"target_concept\": \"Theme\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"A connection between narrative entities (typically characters) that affects how they interact. Relationships have dynamics, stakes, and evolution.\", \"name\": \"Relationship\", \"relationships\": [{\"cardinality\": \"many-to-many\", \"description\": \"Relationship connects characters\", \"required\": true, \"source_concept\": \"Relationship\", \"target_concept\": \"Character\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"An entity capable of agency within the narrative. Characters have identities, beliefs, goals, and can participate in relationships and arcs.\", \"name\": \"Character\", \"relationships\": [{\"cardinality\": \"one-to-many\", \"description\": \"Character pursues one or more goals\", \"required\": false, \"source_concept\": \"Character\", \"target_concept\": \"Goal\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Character can appear in multiple arcs\", \"required\": false, \"source_concept\": \"Character\", \"target_concept\": \"Arc\"}, {\"cardinality\": \"one-to-many\", \"description\": \"Character engages in relationships with other entities\", \"required\": false, \"source_concept\": \"Character\", \"target_concept\": \"Relationship\"}], \"source_ref\": \"auteur.data.ontology:base_ontology.yaml\"}, {\"definition\": \"A piece of information, object, or observation that provides evidence toward solving the mystery. Clues can be misleading or definitively point toward the solution.\", \"genre_extension\": \"mystery\", \"name\": \"Clue\", \"relationships\": [{\"cardinality\": \"many-to-one\", \"description\": \"Clue provides evidence about the mystery problem\", \"required\": true, \"source_concept\": \"Clue\", \"target_concept\": \"MysteryProblem\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Character discovers or receives the clue\", \"required\": true, \"source_concept\": \"Clue\", \"target_concept\": \"Character\"}], \"source_ref\": \"auteur.data.ontology:mystery_ontology.yaml\"}, {\"definition\": \"A narrative arc centered on the protagonist's investigation, discovery process, and gradual accumulation of understanding about the mystery problem.\", \"genre_extension\": \"mystery\", \"name\": \"InvestigativeArc\", \"relationships\": [{\"cardinality\": \"one-to-many\", \"description\": \"Investigative arc includes discovery of clues\", \"required\": true, \"source_concept\": \"InvestigativeArc\", \"target_concept\": \"Clue\"}, {\"cardinality\": \"many-to-one\", \"description\": \"Investigation targets the central mystery\", \"required\": true, \"source_concept\": \"InvestigativeArc\", \"target_concept\": \"MysteryProblem\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Characters engage in investigation\", \"required\": true, \"source_concept\": \"InvestigativeArc\", \"target_concept\": \"Character\"}], \"source_ref\": \"auteur.data.ontology:mystery_ontology.yaml\"}, {\"definition\": \"A central puzzle or unknown that drives the narrative forward. The mystery problem is what the protagonist must solve, discover, or understand.\", \"genre_extension\": \"mystery\", \"name\": \"MysteryProblem\", \"relationships\": [{\"cardinality\": \"many-to-one\", \"description\": \"Mystery problem is solved through revelations\", \"required\": true, \"source_concept\": \"MysteryProblem\", \"target_concept\": \"Revelation\"}, {\"cardinality\": \"many-to-many\", \"description\": \"Characters investigate or are affected by the mystery problem\", \"required\": true, \"source_concept\": \"MysteryProblem\", \"target_concept\": \"Character\"}], \"source_ref\": \"auteur.data.ontology:mystery_ontology.yaml\"}, {\"definition\": \"A misleading clue, false lead, or misdirection that initially appears to point toward a solution but does not. Red herrings complicate investigation and can deceive readers.\", \"genre_extension\": \"mystery\", \"name\": \"RedHerring\", \"relationships\": [{\"cardinality\": \"one-to-one\", \"description\": \"Red herring appears to be a clue but is misleading\", \"required\": false, \"source_concept\": \"RedHerring\", \"target_concept\": \"Clue\"}, {\"cardinality\": \"one-to-one\", \"description\": \"Red herring is revealed as false\", \"required\": false, \"source_concept\": \"RedHerring\", \"target_concept\": \"Revelation\"}], \"source_ref\": \"auteur.data.ontology:mystery_ontology.yaml\"}], \"kind\": \"relevant_narrative_ontology_context\", \"selection\": {\"foundational_concepts\": [\"Theme\", \"Conflict\", \"Arc\", \"Setup\", \"Payoff\", \"Revelation\", \"Reversal\", \"Goal\", \"Beat\", \"Symbol\", \"Relationship\", \"Character\"], \"genre_extensions\": [{\"genre\": \"mystery\", \"reason\": \"The Story Vision explicitly names this installed genre.\", \"source\": \"story_vision\"}], \"not_story_intent\": \"These shared ontology meanings constrain interpretation; they are not declarations of author preference or accepted canon.\", \"rationale\": \"Foundational definitions and relationship directions are always included. Installed genre definitions are added only when explicitly named; an unnamed genre stays unknown.\"}, \"source_refs\": [\"auteur.data.ontology:base_ontology.yaml\", \"auteur.data.ontology:mystery_ontology.yaml\"]}, \"source_principles\": [{\"principle\": \"Ontology defines concept meaning; Identity owns accepted commitments, Structure owns plans, and Realization owns concrete events. Working Studio graphs never accept those commitments.\", \"source_ref\": \"docs/narrative-architecture.md\"}, {\"principle\": \"Complexity, causal distribution and engine hierarchy are independent composition choices. Do not infer a declared value from another dimension or from the presence of many nodes.\", \"source_ref\": \"src/auteur/narrative_ontology/architecture_preferences.py\"}, {\"principle\": \"Identify the causal organizing principle: a single center, a primary engine with subordinate layers, or an ensemble of co-governing mechanisms. Make causal ownership, actor action patterns, pressures, reversals, payoff mechanics, and the hierarchy or its deliberate absence legible. Do not flatten mechanisms into an undifferentiated list.\", \"source_ref\": \"docs/plans/story-discovery-intent-aware-architecture.md\"}, {\"principle\": \"Explain craft propagation: causal strategy and ownership -> action/scene families and pressure -> texture and aesthetics -> reader experience -> thematic implications. Prefer causal interactions over decorative links.\", \"source_ref\": \"docs/plans/story-discovery-intent-aware-architecture.md\"}, {\"principle\": \"Distinguish the governing emotional promise, supporting/contrasting palette, avoided experience and macro trajectory. Rich TargetExperience is not equivalent to a count of basic-emotion labels.\", \"source_ref\": \"docs/adr/008-rich-target-experience.md\"}, {\"principle\": \"Use typed narrative relationships and their functions: conflict drives arcs, setups lead to payoffs, themes manifest through narrative change. Abstract Studio nodes are not concrete character, scene or beat instances.\", \"source_ref\": \"data/ontology/base_ontology.yaml\"}, {\"principle\": \"Explain why this story's genre, trope, structure, aesthetic and emotional components affect each other. A flat label list is not enough; preserve unsupported dimensions as unknown.\", \"source_ref\": \"docs/PRD.md\"}], \"unknown_policy\": \"No accepted Identity or omitted preference means UNKNOWN, not an implicit focused/maximalist/causal default. The agent may propose a provisional composition with explicit rationale; it may not attribute that choice to the author.\"}, \"revision_instruction\": \"For this disposable project, use the explicitly selected Mystery 0.2.0, Horror 0.2.0, and Superhero 0.1.0 packs as advisory lenses against my Story Vision and current working Architecture. Compose Mystery fair access and reader participation with Horror quiet dread only where they strengthen chart wonder and unease around trust without adding threat, attack, supernatural cause, harm, or escalation. Keep Mystery as the working governing direction. Assess the Superhero power_responsibility engine against this ordinary mapmaker; if it does not fit, record an exact source-cited decline and use the ordinary Mystery trust_boundary and festival choice as the alternative. Preserve the stable chart key, all stated events, the annual crossing horizon, earned hope, and both open questions. Include only useful source-qualified genre_contributions with concrete application and artistic tradeoff. Do not convert any pack into story canon or accepted Identity, force a convention, invent a culprit, or alter unrelated IDs and meanings.\", \"working_context\": {\"omitted_provisional_concept_item_count\": 0, \"omitted_working_connection_count\": 0, \"omitted_working_item_count\": 0, \"previous_candidate\": {\"complex_emotions\": [{\"basic_emotions\": [\"surprise\", \"joy\"], \"context\": \"Surprise at a changed route state can coexist with pleasure in reading the chart; the cause remains unsettled.\", \"id\": \"chart_wonder\", \"title\": \"Wondering attention\"}, {\"basic_emotions\": [\"fear\", \"surprise\"], \"context\": \"The mapmaker's concealment makes a familiar record feel less dependable without proving malicious intent.\", \"id\": \"uncertain_trust\", \"title\": \"Uneasy trust\"}], \"emotion_targets\": [{\"aesthetic_strategy\": \"Repeat the three-state key across charts; let negative space and changing marks invite attention without promising a neat solution.\", \"eliciting_condition\": \"The same compact key distinguishes recorded, provisional and blank route states across tide charts without explaining why a route changed.\", \"emotion\": \"surprise\", \"id\": \"charts_wonder\", \"intended_effect\": \"Wonder grows as readers compare chart patterns with a stable key while their possible explanations remain revisable.\", \"provenance\": \"author_declared\", \"role\": \"primary\"}, {\"aesthetic_strategy\": \"Keep public chart detail and private interpretation distinct; let omissions be felt without asserting a culprit.\", \"eliciting_condition\": \"A chart can be useful and incomplete at once, so withholding its limits affects another person's choice.\", \"emotion\": \"fear\", \"id\": \"unease_around_trust\", \"intended_effect\": \"Unease around trust as the mapmaker hides a pattern while the sibling asks for an old route.\", \"provenance\": \"author_declared\", \"role\": \"supporting\"}, {\"aesthetic_strategy\": \"End on a concrete difference in how uncertainty is shared, without promising every route returns.\", \"eliciting_condition\": \"The sharing choice acknowledges unresolved evidence while allowing others to act with it.\", \"emotion\": \"joy\", \"id\": \"earned_hope\", \"intended_effect\": \"Earned hope from an informed decision about what the charts can promise.\", \"provenance\": \"author_declared\", \"role\": \"supporting\"}], \"genre_contracts\": [{\"aesthetic_strategies\": [\"Use recurring chart marks and negative space as readable evidence, with distinct states for recorded, provisional and blank routes.\", \"Let a consistent map language make small changes perceptible without implying a cause.\", \"Keep chart observation distinct from the mapmaker's interpretation.\", \"Repeat one compact key for recorded, provisional and blank marks; it supports reader comparison but does not encode cause.\"], \"complex_emotion_ids\": [\"chart_wonder\", \"uncertain_trust\"], \"emotion_target_ids\": [\"charts_wonder\", \"unease_around_trust\", \"earned_hope\"], \"genre_node_id\": \"mystery_contract\", \"narrative_engine\": \"Each renewed route request lets the mapmaker and reader compare tide records whose repeatable key distinguishes recorded observation, provisional reading and blank route; readers can revise possible explanations as each comparison clarifies some evidence and leaves other uncertainty. The annual crossing festival bounds the sharing decision before the next tide.\", \"payoff_expectations\": [\"Readers can distinguish recorded, provisional and blank route states and tell what each does not establish.\", \"The mapmaker makes a bounded decision about sharing the pattern before the next tide.\", \"Hope is earned by a choice informed by uncertainty; a culprit or route restoration is not promised.\"], \"role\": \"governing\", \"structural_pattern\": \"Introduce a stable chart key, compare route states as the old-route request renews attention, then move from evidence and revisable reader hypotheses to the bounded sharing decision. Resolve the current choice on the stated horizon while leaving unsupported causes unknown.\", \"trope_functions\": [\"Distinct recorded, provisional and blank marks invite comparison; a blank alone does not identify a culprit.\", \"The sibling's old-route request makes map history personally consequential.\", \"The annual crossing festival gives a return horizon without requiring disaster escalation.\"]}], \"genre_interactions\": [], \"interpretations\": [{\"affects\": [\"recurring_chart_engine\", \"festival_pressure_engine\"], \"alternative\": \"Treat the festival and chart inquiry as co-governing if the author wants the community gathering to generate its own equal share of narrative action.\", \"author_decision_required\": false, \"consequences\": \"This keeps new route requests renewing one mystery while the festival gives the choice a finite horizon; it does not require a separate festival plot or catastrophe.\", \"id\": \"provisional-engine-hierarchy\", \"interpretation\": \"I read the recurring chart comparison as the primary mechanism and the festival as a subordinate time pressure, because the Vision centers changing charts and asks for a decision before the next tide.\"}, {\"affects\": [\"blank_route_trope\", \"recurring_chart_engine\", \"chart_evidence_thread\"], \"alternative\": \"The author may later decide that an actor deliberately changed a chart, but that would require evidence and a separate authorial choice.\", \"author_decision_required\": false, \"consequences\": \"The inquiry compares what is recorded and what is missing; the story can preserve a Mystery even if no culprit is chosen.\", \"id\": \"blank-routes-as-uncertain-evidence\", \"interpretation\": \"I treat each blank as an observation whose cause is unknown, rather than as evidence of deliberate alteration.\"}, {\"affects\": [\"earned_hope\", \"trust_disclosure_thread\", \"shared_knowledge_theme\"], \"alternative\": \"Hope could instead depend on a concrete route being restored if the author later prefers that outcome.\", \"author_decision_required\": false, \"consequences\": \"A hopeful resolution can matter while the physical cause remains partly unknown.\", \"id\": \"hope-through-shared-knowledge\", \"interpretation\": \"I operationalize earned hope as a bounded choice made with honest uncertainty, rather than guaranteed restoration of every route.\"}, {\"affects\": [\"negative_space\", \"blank_route_trope\", \"chart_evidence_thread\"], \"alternative\": \"The same distinctions could be applied only while the mapmaker compares the requested old route, rather than as a stable convention across all charts.\", \"author_decision_required\": false, \"consequences\": \"Readers can separate an observed route, a provisional reading and an absence without treating a blank as proof of intent.\", \"id\": \"three_chart_evidence_states\", \"interpretation\": \"I propose a stable visual distinction among recorded, provisional and blank route marks. The author selected the distinction in the revision instruction; a single chart legend is my working way to realize it.\"}], \"links\": [{\"function\": \"gives each comparison a changing trace\", \"id\": \"blank-route-feeds-chart-engine\", \"source\": \"blank_route_trope\", \"target\": \"recurring_chart_engine\"}, {\"function\": \"returns a route for fresh comparison\", \"id\": \"old-request-renews-comparison\", \"source\": \"old_route_request_trope\", \"target\": \"recurring_chart_engine\"}, {\"function\": \"organizes evidence without presuming cause\", \"id\": \"chart-engine-organizes-mystery\", \"source\": \"recurring_chart_engine\", \"target\": \"mystery_contract\"}, {\"function\": \"separates recorded, provisional and blank marks\", \"id\": \"negative-space-shows-pattern\", \"source\": \"negative_space\", \"target\": \"blank_route_trope\"}, {\"function\": \"rewards attentive comparison\", \"id\": \"pattern-carries-wonder\", \"source\": \"recurring_chart_engine\", \"target\": \"charts_wonder\"}, {\"function\": \"makes withheld evidence relationally costly\", \"id\": \"concealment-creates-unease\", \"source\": \"trust_disclosure_thread\", \"target\": \"unease_around_trust\"}, {\"function\": \"limits when the chart-sharing choice matters\", \"id\": \"festival-bounds-decision\", \"source\": \"festival_pressure_engine\", \"target\": \"trust_disclosure_thread\"}, {\"function\": \"separates supported readings from guesses\", \"id\": \"evidence-thread-clarifies-uncertainty\", \"source\": \"chart_evidence_thread\", \"target\": \"mystery_contract\"}, {\"function\": \"turns a public record into a personal test\", \"id\": \"request-tests-trust\", \"source\": \"old_route_request_trope\", \"target\": \"trust_disclosure_thread\"}, {\"function\": \"lets an informed choice carry hope\", \"id\": \"sharing-enables-hope\", \"source\": \"trust_disclosure_thread\", \"target\": \"earned_hope\"}, {\"function\": \"makes protection and withholding comparable\", \"id\": \"theme-emerges-from-disclosure\", \"source\": \"trust_disclosure_thread\", \"target\": \"shared_knowledge_theme\"}, {\"function\": \"places comparison before the bounded decision\", \"id\": \"structure-connects-evidence-and-choice\", \"source\": \"pattern_to_choice_structure\", \"target\": \"recurring_chart_engine\"}, {\"function\": \"labels evidence state without assigning cause\", \"id\": \"chart-marks-clarify-evidence\", \"source\": \"negative_space\", \"target\": \"chart_evidence_thread\"}], \"nodes\": [{\"category\": \"genre\", \"id\": \"mystery_contract\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"A provisional governing contract: readers compare route records to understand what the changing blanks warrant, without assuming a culprit.\", \"title\": \"Mystery\"}, {\"category\": \"reader_experience\", \"id\": \"charts_wonder\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"The author asks for wonder in the charts. Pattern, tide and visible absence invite attention while their meaning remains open.\", \"title\": \"Wonder in the charts\"}, {\"category\": \"reader_experience\", \"id\": \"unease_around_trust\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"The author asks for unease around trust. Hiding a chart pattern to protect the festival makes silence consequential.\", \"title\": \"Unease around trust\"}, {\"category\": \"reader_experience\", \"id\": \"earned_hope\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"The author asks for earned hope. A working proposal is that hope grows through an informed shared choice, not a guaranteed return of every route.\", \"title\": \"Earned hope\"}, {\"category\": \"aesthetic\", \"id\": \"negative_space\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Place the same compact three-state key for recorded, provisional and blank route marks on each tide chart. Readers can compare chart states independently; the key marks evidence status, not cause.\", \"title\": \"Negative space on tide charts\"}, {\"category\": \"trope\", \"id\": \"blank_route_trope\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Across successive tide charts, routes move among recorded, provisional and blank states under the same compact key. Readers can propose and revise explanations from the differences, while no mark or blank alone establishes concealment or cause.\", \"title\": \"The recurring blank route\"}, {\"category\": \"trope\", \"id\": \"old_route_request_trope\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"The sibling's request for an old route returns the charting question to the mapmaker and gives comparison a personal stake.\", \"title\": \"The requested old route\"}, {\"category\": \"engine\", \"id\": \"recurring_chart_engine\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Primary proposed engine: a new route request sends the mapmaker back across tide records whose marks distinguish recorded observation, provisional reading and blank route. Each comparison clarifies some evidence, leaves other uncertainty, and changes what the chart can responsibly promise.\", \"title\": \"Chart comparison engine\"}, {\"category\": \"engine\", \"id\": \"festival_pressure_engine\", \"parent_id\": \"recurring_chart_engine\", \"scope\": \"whole_story\", \"summary\": \"Subordinate proposed pressure: the annual crossing festival and next tide give the mapmaker a bounded time to decide what to share, without requiring disaster escalation.\", \"title\": \"Annual crossing return horizon\"}, {\"category\": \"thread\", \"id\": \"chart_evidence_thread\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"Across comparisons, readers and the mapmaker can distinguish what is recorded, provisional and blank. The repeatable key lets readers form and revise possible explanations before the sharing choice; the pattern?s cause remains open until evidence supports it.\", \"title\": \"What the charts can establish\"}, {\"category\": \"thread\", \"id\": \"trust_disclosure_thread\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"The mapmaker's choice to conceal or share a pattern changes how the sibling and neighbors can use the map; this is a working relationship trajectory, not an established outcome.\", \"title\": \"Who may read an uncertain chart\"}, {\"category\": \"theme\", \"id\": \"shared_knowledge_theme\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"A proposed thematic question: when does withholding uncertainty protect a community, and when does making the limits visible give people a fairer choice?\", \"title\": \"Protection and shared knowledge\"}, {\"category\": \"structure\", \"id\": \"pattern_to_choice_structure\", \"parent_id\": null, \"scope\": \"whole_story\", \"summary\": \"A whole-story progression from visible chart differences, through comparison under the old-route request, to a decision about what to share before the next tide; no Chapter or act count is implied.\", \"title\": \"Pattern to informed choice\"}], \"open_question_ids\": [\"q-chart-pattern-cause\", \"q-sibling-route-need\"], \"open_questions\": [\"Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?\", \"What does the returning sibling need from the old route beyond having it charted?\"], \"opportunities\": [], \"phases\": [{\"aesthetic\": \"Show the same three-state key with each chart; its marks identify record status and do not encode a culprit or cause.\", \"genre_activations\": [{\"basic_emotions\": [\"surprise\"], \"genre_node_id\": \"mystery_contract\", \"structural_function\": \"Let chart difference invite inquiry while preserving uncertainty.\", \"trope_functions\": [\"The recurring blank creates a question without declaring intent.\"]}], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"chart_pattern\", \"narrative_function\": \"Invite readers to notice route differences and begin revisable explanations without turning a blank into proof of intent.\", \"order\": 1, \"parallel_with\": [], \"reader_experience\": \"Wonder begins with a changing chart whose compact key lets readers distinguish recorded, provisional and blank routes before their cause is known.\", \"scope\": \"whole_story\", \"title\": \"Notice the chart pattern\", \"transition\": \"A request for an older route supplies a specific comparison.\"}, {\"aesthetic\": \"Reuse the compact key across charts so readers can compare state changes independently and see what the marks cannot establish.\", \"genre_activations\": [{\"basic_emotions\": [\"surprise\", \"fear\"], \"genre_node_id\": \"mystery_contract\", \"structural_function\": \"Use repeat comparison to sharpen evidence and expose its limits.\", \"trope_functions\": [\"The old-route request tests what chart history can support.\"]}], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"compare_route_records\", \"narrative_function\": \"Let the sibling?s old-route request test what the records support while separating observation, reader hypothesis and interpretation.\", \"order\": 2, \"parallel_with\": [], \"reader_experience\": \"Readers compare successive states and may keep or revise explanations; unease comes from the mapmaker withholding the broader pattern, not from confusing blank space with proof.\", \"scope\": \"whole_story\", \"title\": \"Compare the requested route\", \"transition\": \"The annual festival and next tide make the choice about sharing timely.\"}, {\"aesthetic\": \"Keep the key and its limits visible when the choice depends on the charts; do not use it to settle the pattern?s cause.\", \"genre_activations\": [{\"basic_emotions\": [\"fear\"], \"genre_node_id\": \"mystery_contract\", \"structural_function\": \"Bring evidence and trust together at the author-stated decision.\", \"trope_functions\": [\"Visible uncertainty changes how neighbors can choose a route.\"]}], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"face_the_sharing_choice\", \"narrative_function\": \"Make the sharing decision consequential while preserving the distinction between reader inference and established story evidence.\", \"order\": 3, \"parallel_with\": [], \"reader_experience\": \"Unease centers on what the mapmaker shares before the next tide after readers have had a fair basis to compare the chart evidence.\", \"scope\": \"whole_story\", \"title\": \"Decide what the chart can promise\", \"transition\": \"The outcome of sharing determines what hope can honestly rest on.\"}, {\"aesthetic\": \"Let the charts remain useful records with acknowledged limits.\", \"genre_activations\": [{\"basic_emotions\": [\"joy\"], \"genre_node_id\": \"mystery_contract\", \"structural_function\": \"Resolve the present sharing decision while retaining only uncertainty the evidence cannot settle.\", \"trope_functions\": [\"A bounded, informed choice can matter even if the chart pattern's cause stays open.\"]}], \"genres\": [{\"genre\": \"mystery\", \"role\": \"governing\"}], \"id\": \"earned_common_choice\", \"narrative_function\": \"Close the current decision on the author's stated horizon without inventing a culprit or festival outcome.\", \"order\": 4, \"parallel_with\": [], \"reader_experience\": \"Earned hope follows a choice made with visible limits; the Vision does not require every route to be restored.\", \"scope\": \"whole_story\", \"title\": \"Earn hope without false certainty\", \"transition\": null}], \"schema_version\": 2, \"summary\": \"The same governing Mystery remains driven by chart comparison and the annual festival?s next-tide choice. Each tide chart carries a compact, repeatable key for recorded, provisional and blank route marks, giving readers a fair basis to compare observations and revise possible explanations before the mapmaker decides what to share. The key identifies evidence state; it does not explain why a route changed. The chart cause, deliberate alteration and sibling?s unstated need remain unresolved.\"}, \"provisional_concept_item_count\": 0, \"vision\": \"A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.\\n\\nGenre packs: mystery@0.2.0, horror@0.2.0, superhero@0.1.0\", \"working_connections\": [], \"working_items\": [], \"working_source_format\": 2}}",
+  "settings": {
+    "canvas_id": "canvas-mxgq4h70-1",
+    "freshness_format": 3,
+    "source_sha256": "c15680803e5b1b9be4a8941c1942e19aa88420cedbf95f2f0f0e288f9c8acaee",
+    "source_components": {
+      "story_vision": "81a9fdb33a450491a3c80989be980fcb1d9ce9f4d24ec41543100a147cffcb67",
+      "accepted_identity": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "working_sources": "1d4fd9e5fec9c4905f2d6448552a716f7c31e5943b9a361d6e5297d7e740e2a8"
+    },
+    "downstream_sha256": "1d4fd9e5fec9c4905f2d6448552a716f7c31e5943b9a361d6e5297d7e740e2a8",
+    "design_guidance_sha256": "249550c97d54a9254a1a68519eef6c993285d49666b3e011dcd5861e82ce655c",
+    "intention_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "operation": "revise"
+  },
+  "request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "ComposedArchitectureCandidate",
+    "json_schema": {
+      "$defs": {
+        "ArchitectureInterpretation": {
+          "additionalProperties": false,
+          "description": "A consequential working interpretation the agent is using as if it were given.\n\nIt is not author-established. It exists so a load-bearing invention - a world\nrule, the meaning of an author commitment, or a proposed resolution of an\nauthor-reserved question - stays visible as a recommendation rather than being\nreported as settled narrative fact.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "interpretation": {
+              "maxLength": 800,
+              "minLength": 1,
+              "title": "Interpretation",
+              "type": "string"
+            },
+            "affects": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 12,
+              "minItems": 1,
+              "title": "Affects",
+              "type": "array"
+            },
+            "consequences": {
+              "maxLength": 800,
+              "minLength": 1,
+              "title": "Consequences",
+              "type": "string"
+            },
+            "alternative": {
+              "anyOf": [
+                {
+                  "maxLength": 800,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Alternative"
+            },
+            "author_decision_required": {
+              "default": false,
+              "title": "Author Decision Required",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "interpretation",
+            "affects",
+            "consequences"
+          ],
+          "title": "ArchitectureInterpretation",
+          "type": "object"
+        },
+        "ArchitectureOpportunity": {
+          "additionalProperties": false,
+          "description": "A bounded, incidental creative possibility noticed while doing requested work.\n\nIt is not a defect, not a required author decision, and not narrative meaning.\nIt exists so an author can see a promising possibility without it displacing\nthe work they asked for.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "title": {
+              "maxLength": 160,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "why_it_matters": {
+              "maxLength": 600,
+              "minLength": 1,
+              "title": "Why It Matters",
+              "type": "string"
+            },
+            "scope": {
+              "default": "other",
+              "enum": [
+                "book",
+                "series",
+                "character",
+                "relationship",
+                "theme",
+                "other"
+              ],
+              "title": "Scope",
+              "type": "string"
+            },
+            "relationship": {
+              "default": "unclear",
+              "enum": [
+                "deepens",
+                "reinterprets",
+                "replaces",
+                "unclear"
+              ],
+              "title": "Relationship",
+              "type": "string"
+            },
+            "artistic_potential": {
+              "anyOf": [
+                {
+                  "maxLength": 600,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Artistic Potential"
+            },
+            "intention_fidelity": {
+              "anyOf": [
+                {
+                  "maxLength": 600,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Intention Fidelity"
+            },
+            "requires_author_decision": {
+              "default": false,
+              "title": "Requires Author Decision",
+              "type": "boolean"
+            },
+            "provisional_primary": {
+              "default": false,
+              "title": "Provisional Primary",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "why_it_matters"
+          ],
+          "title": "ArchitectureOpportunity",
+          "type": "object"
+        },
+        "ComplexEmotion": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "title": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "basic_emotions": {
+              "items": {
+                "enum": [
+                  "joy",
+                  "sadness",
+                  "fear",
+                  "anger",
+                  "disgust",
+                  "surprise"
+                ],
+                "type": "string"
+              },
+              "maxItems": 6,
+              "minItems": 2,
+              "title": "Basic Emotions",
+              "type": "array"
+            },
+            "context": {
+              "maxLength": 600,
+              "minLength": 1,
+              "title": "Context",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "basic_emotions",
+            "context"
+          ],
+          "title": "ComplexEmotion",
+          "type": "object"
+        },
+        "ComposedArchitectureLink": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "source": {
+              "title": "Source",
+              "type": "string"
+            },
+            "target": {
+              "title": "Target",
+              "type": "string"
+            },
+            "function": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Function",
+              "type": "string"
+            },
+            "engine_composition": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/EngineComposition"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "id",
+            "source",
+            "target",
+            "function"
+          ],
+          "title": "ComposedArchitectureLink",
+          "type": "object"
+        },
+        "ComposedArchitectureNode": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "title": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "category": {
+              "enum": [
+                "reader_experience",
+                "aesthetic",
+                "genre",
+                "trope",
+                "engine",
+                "thread",
+                "structure",
+                "theme",
+                "character",
+                "relationship",
+                "other"
+              ],
+              "title": "Category",
+              "type": "string"
+            },
+            "summary": {
+              "maxLength": 2000,
+              "minLength": 1,
+              "title": "Summary",
+              "type": "string"
+            },
+            "scope": {
+              "default": "whole_story",
+              "maxLength": 100,
+              "title": "Scope",
+              "type": "string"
+            },
+            "parent_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Parent Id"
+            },
+            "genre_contributions": {
+              "items": {
+                "$ref": "#/$defs/GenreContribution"
+              },
+              "maxItems": 3,
+              "title": "Genre Contributions",
+              "type": "array"
+            },
+            "engine_design": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/EngineDesign"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "category",
+            "summary"
+          ],
+          "title": "ComposedArchitectureNode",
+          "type": "object"
+        },
+        "ComposedNarrativePhase": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "title": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "order": {
+              "maximum": 1000,
+              "minimum": 0,
+              "title": "Order",
+              "type": "integer"
+            },
+            "scope": {
+              "default": "whole_story",
+              "maxLength": 100,
+              "title": "Scope",
+              "type": "string"
+            },
+            "genres": {
+              "items": {
+                "$ref": "#/$defs/GenreParticipation"
+              },
+              "maxItems": 8,
+              "title": "Genres",
+              "type": "array"
+            },
+            "genre_activations": {
+              "items": {
+                "$ref": "#/$defs/GenreActivation"
+              },
+              "maxItems": 8,
+              "title": "Genre Activations",
+              "type": "array"
+            },
+            "reader_experience": {
+              "anyOf": [
+                {
+                  "maxLength": 400,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Reader Experience"
+            },
+            "aesthetic": {
+              "anyOf": [
+                {
+                  "maxLength": 400,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Aesthetic"
+            },
+            "narrative_function": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Narrative Function",
+              "type": "string"
+            },
+            "transition": {
+              "anyOf": [
+                {
+                  "maxLength": 700,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Transition"
+            },
+            "parallel_with": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 12,
+              "title": "Parallel With",
+              "type": "array"
+            },
+            "development": {
+              "items": {
+                "$ref": "#/$defs/PhaseDevelopment"
+              },
+              "maxItems": 6,
+              "title": "Development",
+              "type": "array"
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "order",
+            "narrative_function"
+          ],
+          "title": "ComposedNarrativePhase",
+          "type": "object"
+        },
+        "EmotionTarget": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "emotion": {
+              "enum": [
+                "joy",
+                "sadness",
+                "fear",
+                "anger",
+                "disgust",
+                "surprise"
+              ],
+              "title": "Emotion",
+              "type": "string"
+            },
+            "role": {
+              "enum": [
+                "primary",
+                "supporting",
+                "contrasting",
+                "local"
+              ],
+              "title": "Role",
+              "type": "string"
+            },
+            "intended_effect": {
+              "maxLength": 450,
+              "minLength": 1,
+              "title": "Intended Effect",
+              "type": "string"
+            },
+            "eliciting_condition": {
+              "maxLength": 600,
+              "minLength": 1,
+              "title": "Eliciting Condition",
+              "type": "string"
+            },
+            "aesthetic_strategy": {
+              "maxLength": 600,
+              "minLength": 1,
+              "title": "Aesthetic Strategy",
+              "type": "string"
+            },
+            "provenance": {
+              "enum": [
+                "author_declared",
+                "agent_proposed"
+              ],
+              "title": "Provenance",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "emotion",
+            "role",
+            "intended_effect",
+            "eliciting_condition",
+            "aesthetic_strategy",
+            "provenance"
+          ],
+          "title": "EmotionTarget",
+          "type": "object"
+        },
+        "EngineComposition": {
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "reinforces",
+                "enables",
+                "constrains",
+                "competes",
+                "contrasts",
+                "transforms",
+                "shared_consequence",
+                "productive_independence"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "mechanism": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Mechanism",
+              "type": "string"
+            },
+            "tradeoff": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Tradeoff",
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "mechanism",
+            "tradeoff"
+          ],
+          "title": "EngineComposition",
+          "type": "object"
+        },
+        "EngineDesign": {
+          "additionalProperties": false,
+          "properties": {
+            "role": {
+              "enum": [
+                "governing",
+                "co_governing",
+                "supporting",
+                "local",
+                "undetermined"
+              ],
+              "title": "Role",
+              "type": "string"
+            },
+            "purpose": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Purpose",
+              "type": "string"
+            },
+            "activation": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Activation",
+              "type": "string"
+            },
+            "state_change": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "State Change",
+              "type": "string"
+            },
+            "continuation": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Continuation",
+              "type": "string"
+            },
+            "exhaustion_or_cost": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Exhaustion Or Cost",
+              "type": "string"
+            }
+          },
+          "required": [
+            "role",
+            "purpose",
+            "activation",
+            "state_change",
+            "continuation",
+            "exhaustion_or_cost"
+          ],
+          "title": "EngineDesign",
+          "type": "object"
+        },
+        "GenreActivation": {
+          "additionalProperties": false,
+          "properties": {
+            "genre_node_id": {
+              "title": "Genre Node Id",
+              "type": "string"
+            },
+            "basic_emotions": {
+              "items": {
+                "enum": [
+                  "joy",
+                  "sadness",
+                  "fear",
+                  "anger",
+                  "disgust",
+                  "surprise"
+                ],
+                "type": "string"
+              },
+              "maxItems": 6,
+              "title": "Basic Emotions",
+              "type": "array"
+            },
+            "trope_functions": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 8,
+              "title": "Trope Functions",
+              "type": "array"
+            },
+            "trope_function_refs": {
+              "items": {
+                "$ref": "#/$defs/TropeFunctionRef"
+              },
+              "maxItems": 8,
+              "title": "Trope Function Refs",
+              "type": "array"
+            },
+            "structural_function": {
+              "maxLength": 700,
+              "minLength": 1,
+              "title": "Structural Function",
+              "type": "string"
+            }
+          },
+          "required": [
+            "genre_node_id",
+            "structural_function"
+          ],
+          "title": "GenreActivation",
+          "type": "object"
+        },
+        "GenreContract": {
+          "additionalProperties": false,
+          "properties": {
+            "genre_node_id": {
+              "title": "Genre Node Id",
+              "type": "string"
+            },
+            "role": {
+              "enum": [
+                "governing",
+                "supporting",
+                "tertiary",
+                "local"
+              ],
+              "title": "Role",
+              "type": "string"
+            },
+            "emotion_target_ids": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 20,
+              "title": "Emotion Target Ids",
+              "type": "array"
+            },
+            "complex_emotion_ids": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 12,
+              "title": "Complex Emotion Ids",
+              "type": "array"
+            },
+            "trope_functions": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 12,
+              "minItems": 1,
+              "title": "Trope Functions",
+              "type": "array"
+            },
+            "trope_function_refs": {
+              "items": {
+                "$ref": "#/$defs/TropeFunctionRef"
+              },
+              "maxItems": 12,
+              "title": "Trope Function Refs",
+              "type": "array"
+            },
+            "narrative_engine": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Narrative Engine",
+              "type": "string"
+            },
+            "structural_pattern": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Structural Pattern",
+              "type": "string"
+            },
+            "aesthetic_strategies": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 12,
+              "title": "Aesthetic Strategies",
+              "type": "array"
+            },
+            "payoff_expectations": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 8,
+              "minItems": 1,
+              "title": "Payoff Expectations",
+              "type": "array"
+            }
+          },
+          "required": [
+            "genre_node_id",
+            "role",
+            "trope_functions",
+            "narrative_engine",
+            "structural_pattern",
+            "payoff_expectations"
+          ],
+          "title": "GenreContract",
+          "type": "object"
+        },
+        "GenreContribution": {
+          "additionalProperties": false,
+          "description": "A proposed story-specific use of a source in the captured request, not canon.",
+          "properties": {
+            "pack_id": {
+              "maxLength": 80,
+              "minLength": 1,
+              "title": "Pack Id",
+              "type": "string"
+            },
+            "section": {
+              "enum": [
+                "audience_promises",
+                "emotional_targets",
+                "narrative_engines",
+                "core_conventions",
+                "scene_functions",
+                "conflict_families",
+                "failure_modes",
+                "revision_strategies"
+              ],
+              "title": "Section",
+              "type": "string"
+            },
+            "item_id": {
+              "maxLength": 80,
+              "minLength": 1,
+              "title": "Item Id",
+              "type": "string"
+            },
+            "role": {
+              "enum": [
+                "adapt",
+                "contrast",
+                "subvert",
+                "decline"
+              ],
+              "title": "Role",
+              "type": "string"
+            },
+            "application": {
+              "maxLength": 600,
+              "minLength": 1,
+              "title": "Application",
+              "type": "string"
+            },
+            "tradeoff": {
+              "maxLength": 400,
+              "minLength": 1,
+              "title": "Tradeoff",
+              "type": "string"
+            }
+          },
+          "required": [
+            "pack_id",
+            "section",
+            "item_id",
+            "role",
+            "application",
+            "tradeoff"
+          ],
+          "title": "GenreContribution",
+          "type": "object"
+        },
+        "GenreInteraction": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "source_genre_id": {
+              "title": "Source Genre Id",
+              "type": "string"
+            },
+            "target_genre_id": {
+              "title": "Target Genre Id",
+              "type": "string"
+            },
+            "kind": {
+              "enum": [
+                "reinforces",
+                "enables",
+                "constrains",
+                "contrasts",
+                "creates_tension",
+                "converges"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "mechanism": {
+              "maxLength": 900,
+              "minLength": 1,
+              "title": "Mechanism",
+              "type": "string"
+            },
+            "risk": {
+              "anyOf": [
+                {
+                  "maxLength": 600,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Risk"
+            }
+          },
+          "required": [
+            "id",
+            "source_genre_id",
+            "target_genre_id",
+            "kind",
+            "mechanism"
+          ],
+          "title": "GenreInteraction",
+          "type": "object"
+        },
+        "GenreParticipation": {
+          "additionalProperties": false,
+          "properties": {
+            "genre": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Genre",
+              "type": "string"
+            },
+            "role": {
+              "enum": [
+                "governing",
+                "locally_dominant",
+                "supporting",
+                "background"
+              ],
+              "title": "Role",
+              "type": "string"
+            }
+          },
+          "required": [
+            "genre",
+            "role"
+          ],
+          "title": "GenreParticipation",
+          "type": "object"
+        },
+        "PhaseDevelopment": {
+          "additionalProperties": false,
+          "properties": {
+            "dimension": {
+              "enum": [
+                "causal",
+                "emotional",
+                "thematic",
+                "relational",
+                "experiential",
+                "institutional",
+                "other"
+              ],
+              "title": "Dimension",
+              "type": "string"
+            },
+            "engine_ids": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 4,
+              "minItems": 1,
+              "title": "Engine Ids",
+              "type": "array"
+            },
+            "movement": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Movement",
+              "type": "string"
+            },
+            "condition_or_cost": {
+              "maxLength": 500,
+              "minLength": 1,
+              "title": "Condition Or Cost",
+              "type": "string"
+            }
+          },
+          "required": [
+            "dimension",
+            "engine_ids",
+            "movement",
+            "condition_or_cost"
+          ],
+          "title": "PhaseDevelopment",
+          "type": "object"
+        },
+        "TropeFunctionRef": {
+          "additionalProperties": false,
+          "description": "Names the trope node whose conceptual identity one contextual trope function realises.\n\nThe function stays local to its owner (a genre contract or a phase activation); the node\nstays the shared trope identity. The reference never makes the two equal.",
+          "properties": {
+            "function_index": {
+              "maximum": 11,
+              "minimum": 0,
+              "title": "Function Index",
+              "type": "integer"
+            },
+            "trope_node_id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Trope Node Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "function_index",
+            "trope_node_id"
+          ],
+          "title": "TropeFunctionRef",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Optional composition on existing component identities, not a new story layer.",
+      "properties": {
+        "schema_version": {
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "summary": {
+          "maxLength": 3000,
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/ComposedArchitectureNode"
+          },
+          "maxItems": 80,
+          "minItems": 1,
+          "title": "Nodes",
+          "type": "array"
+        },
+        "links": {
+          "items": {
+            "$ref": "#/$defs/ComposedArchitectureLink"
+          },
+          "maxItems": 180,
+          "title": "Links",
+          "type": "array"
+        },
+        "phases": {
+          "items": {
+            "$ref": "#/$defs/ComposedNarrativePhase"
+          },
+          "maxItems": 32,
+          "title": "Phases",
+          "type": "array"
+        },
+        "open_questions": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 16,
+          "title": "Open Questions",
+          "type": "array"
+        },
+        "open_question_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 16,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Open Question Ids"
+        },
+        "opportunities": {
+          "items": {
+            "$ref": "#/$defs/ArchitectureOpportunity"
+          },
+          "maxItems": 3,
+          "title": "Opportunities",
+          "type": "array"
+        },
+        "interpretations": {
+          "items": {
+            "$ref": "#/$defs/ArchitectureInterpretation"
+          },
+          "maxItems": 12,
+          "title": "Interpretations",
+          "type": "array"
+        },
+        "emotion_targets": {
+          "items": {
+            "$ref": "#/$defs/EmotionTarget"
+          },
+          "maxItems": 30,
+          "title": "Emotion Targets",
+          "type": "array"
+        },
+        "complex_emotions": {
+          "items": {
+            "$ref": "#/$defs/ComplexEmotion"
+          },
+          "maxItems": 16,
+          "title": "Complex Emotions",
+          "type": "array"
+        },
+        "genre_contracts": {
+          "items": {
+            "$ref": "#/$defs/GenreContract"
+          },
+          "maxItems": 14,
+          "title": "Genre Contracts",
+          "type": "array"
+        },
+        "genre_interactions": {
+          "items": {
+            "$ref": "#/$defs/GenreInteraction"
+          },
+          "maxItems": 40,
+          "title": "Genre Interactions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "summary",
+        "nodes"
+      ],
+      "title": "ComposedArchitectureCandidate",
+      "type": "object"
+    },
+    "json_schema_sha256": "e54f650fc7a94a8add5cf96de9a58bc9c8a8c2acf7f4ebd18c8f9d07b2905d7d"
+  }
+}

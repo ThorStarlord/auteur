@@ -1,0 +1,39 @@
+candidate_id: two-records:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: two-records
+  revision: 1
+  content_hash: sha256:fd414127ba72d4efc2e12f01bf77ae0133b79359c6e4d409c94416d16b357865
+  path: chapters\24\scenes\two-records.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:7e095981e6554691b1c545459af1cdfbe5e6388de938e7d9766b427570bbac05
+generated_at: '2026-12-08T10:57:38.963166+00:00'
+accepted_at: '2026-12-08T10:57:41.317373+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

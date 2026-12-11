@@ -1,0 +1,142 @@
+{
+  "initial_premise": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.",
+  "author_refinement": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+  "initial_recommendation_id": "discovery:5c568f254c151a0e",
+  "initial_directions": [
+    {
+      "direction_id": "direction:2ea10c981ac9f427",
+      "title": "The unraveling case",
+      "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The truth will surface, and knowing it will cost the protagonist something.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The truth is buried under misdirection and self-protection."
+      ],
+      "risks": [
+        "The need for certainty against the cost of exposure."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    {
+      "direction_id": "direction:26bb9af24f5c04ca",
+      "title": "The inward cost",
+      "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The protagonist's own fear and self-protection."
+      ],
+      "risks": [
+        "The need to act against the fear of what acting will cost."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    }
+  ],
+  "refined_recommendation_id": "discovery:b6626fe1700ae303",
+  "supersedes_recommendation_id": "discovery:5c568f254c151a0e",
+  "refined_directions": [
+    {
+      "direction_id": "direction:4103e2679907a171",
+      "title": "The inward cost",
+      "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The protagonist's own fear and self-protection."
+      ],
+      "risks": [
+        "The need to act against the fear of what acting will cost."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    {
+      "direction_id": "direction:a1d290a6501fbb56",
+      "title": "The outward reckoning",
+      "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The pressure must be answered in the world, not only inside the protagonist.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The world pushes back harder with every move."
+      ],
+      "risks": [
+        "The cost of acting against the cost of doing nothing."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    }
+  ],
+  "selected_direction": {
+    "direction_id": "direction:4103e2679907a171",
+    "title": "The inward cost",
+    "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+    "recommended": false,
+    "selected": false,
+    "tradeoffs": [
+      "The protagonist's own fear and self-protection."
+    ],
+    "risks": [
+      "The need to act against the fear of what acting will cost."
+    ],
+    "authority_status": "DERIVED / NOT CANON"
+  },
+  "direction_acceptance": null,
+  "accepted_story_direction_milestones": [
+    {
+      "milestone_id": "story_direction",
+      "revision": {
+        "artifact_id": "beginner:workspace-c2-genre-aligned-discovery:story_direction",
+        "revision": 1
+      },
+      "accepted_content": "{\"direction_id\":\"direction:4103e2679907a171\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The protagonist accepts a changed self to move forward.\",\"conflict\":\"The need to act against the fear of what acting will cost.\",\"resistance\":\"The protagonist's own fear and self-protection.\",\"stakes\":\"The protagonist's sense of who they are.\",\"want\":\"Resolve the pressure without losing themselves.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"curiosity\",\"primary_emotional_promise\":\"curiosity\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"The inward cost\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:6cb38fb2649ebe77\"}",
+      "fingerprint": "2431ec9fb02551870c856e754e71dd92ac1bbad92933011cbdeea04d938aa3cb",
+      "selected_option": "direction:4103e2679907a171"
+    }
+  ],
+  "accepted_story_identity_milestones": [],
+  "fresh_reentry_primary_surface": "story_identity",
+  "fresh_reentry_identity_candidate": {
+    "direction_id": "direction:4103e2679907a171",
+    "title": "The inward cost",
+    "core_answer": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.",
+    "story_type": {
+      "medium": "novel",
+      "mode": "other",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": null
+    },
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "rising",
+      "secondary": [],
+      "avoid": [],
+      "primary_emotional_promise": "curiosity",
+      "secondary_palette": [],
+      "avoided_experiences": [],
+      "emotional_trajectory": null,
+      "genre_emotion_stack": null,
+      "pov_experience_contracts": null
+    },
+    "central_engine": {
+      "want": "Resolve the pressure without losing themselves.",
+      "resistance": "The protagonist's own fear and self-protection.",
+      "conflict": "The need to act against the fear of what acting will cost.",
+      "stakes": "The protagonist's sense of who they are.",
+      "change": "The protagonist accepts a changed self to move forward."
+    },
+    "source_component_ids": [],
+    "authority_status": "PROPOSED / NOT CANON"
+  },
+  "fresh_reentry_canonical_refs": [
+    {
+      "milestone_id": "story_direction",
+      "revision": {
+        "artifact_id": "beginner:workspace-c2-genre-aligned-discovery:story_direction",
+        "revision": 1
+      },
+      "accepted_content": "{\"direction_id\":\"direction:4103e2679907a171\",\"identity_candidate\":{\"alternatives\":[],\"architecture_preferences\":null,\"author_overrides\":[],\"best_basis\":\"genre_aligned\",\"central_engine\":{\"change\":\"The protagonist accepts a changed self to move forward.\",\"conflict\":\"The need to act against the fear of what acting will cost.\",\"resistance\":\"The protagonist's own fear and self-protection.\",\"stakes\":\"The protagonist's sense of who they are.\",\"want\":\"Resolve the pressure without losing themselves.\"},\"characters\":[],\"confidence\":null,\"core_answer\":\"After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\",\"genre_contract_snapshot\":{\"audience_product\":\"Intellectual satisfaction, epistemic certainty, revelation.\",\"common_failure_modes\":[\"The detective spends more time in therapy than investigating clues\",\"The puzzle is resolved by a magic coincidence rather than deduction\"],\"core_truth\":\"The truth exists, can be discovered through logic, and has a cost.\",\"default_engine_biases\":[\"Deductive logic and plot progression are primary; interiority serves clue logic\"],\"display_name\":\"Mystery\",\"forbidden_mismatches\":[\"no logical explanation\",\"unsolvable puzzle\",\"the real mystery is forgiving oneself\",\"random culprit introduced at the last minute without clues\"],\"genre_id\":\"mystery\",\"optional_tropes\":[\"noir detective\",\"locked room puzzle\",\"unreliable witness\"],\"primary_excitement_beats\":[\"the crime or puzzle presented\",\"red herring or false lead\",\"key clue discovered\",\"the detective endangered or high stakes\",\"the final revelation or confrontation\"],\"psychology_budget\":{\"character_texture\":\"encouraged\",\"level\":\"functional\",\"motivation_clarity\":\"required\",\"psychological_depth\":\"optional\",\"reason\":\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"},\"recommended_subversions\":[\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"],\"required_tropes\":[\"clue logic\",\"clever deduction\",\"suspect pool\"],\"scope_profile\":{\"cast_load\":\"medium\",\"compression_strategies\":[\"Use a compact suspect pool.\",\"Limit clue logic to one central chain.\",\"Avoid parallel timelines unless length expands.\"],\"default_length\":\"novel\",\"expansion_strategies\":[\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"],\"mechanical_load\":\"medium\",\"minimum_viable_length\":\"short_story\",\"narrative_runway\":\"medium\",\"natural_lengths\":[\"short_story\",\"novella\",\"novel\"],\"recommended_complexity\":\"standard\",\"scope_failure_modes\":[\"Too many suspects for the chosen length.\",\"Layered clue logic has no room for fair setup and payoff.\"],\"worldbuilding_load\":\"low\"},\"setup_contract\":{\"baseline_world_establishment\":\"required\",\"compression_strategies\":[\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"],\"emotional_runway\":\"medium\",\"forbidden_shortcuts\":[\"Stating the crime's significance without showing why the community/victim mattered\"],\"minimum_setup_beats\":[\"Establish the detective's context or state of the world\",\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\",\"Establish the legitimacy of the investigation\"],\"relationship_establishment\":\"optional\"}},\"genre_profile\":null,\"hard_constraints\":[],\"not_this\":[],\"open_questions\":[],\"recommendation_mode\":\"open_ended\",\"rejected_directions\":[],\"story_type\":{\"genre\":\"mystery\",\"length_class\":null,\"medium\":\"novel\",\"mode\":\"other\",\"subgenres\":[],\"target_audience\":\"adult\"},\"target_experience\":{\"avoid\":[],\"avoided_experiences\":[],\"emotional_trajectory\":null,\"genre_emotion_stack\":null,\"pov_experience_contracts\":null,\"primary\":\"curiosity\",\"primary_emotional_promise\":\"curiosity\",\"progression\":\"rising\",\"secondary\":[],\"secondary_palette\":[]},\"title\":\"The inward cost\",\"why_this_is_best\":null},\"source_analysis_id\":\"analysis:fallback:6cb38fb2649ebe77\"}",
+      "fingerprint": "2431ec9fb02551870c856e754e71dd92ac1bbad92933011cbdeea04d938aa3cb",
+      "selected_option": "direction:4103e2679907a171"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+artifact_id: scene_01_04
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7ba44495b97aef456d682694f53db512b2dbd1b193164245296c7fd536780ef0
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:3e032d71e0573a594655e74015ca0468d7206ef40aba3215f8b910b8f5dfeb7f
+  fields:
+  - chapters.chapter_01
+  revision: null
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:875052a8f9f7b549f5e474e4e03bbeb65e62b360068d16b0c94435cbe74ff251
+  full_content_hash: sha256:875052a8f9f7b549f5e474e4e03bbeb65e62b360068d16b0c94435cbe74ff251
+  fields: []
+  revision: 2
+- artifact_id: scene_01_03
+  artifact_type: scene_realization
+  path: chapters\01\scenes\scene_01_03.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:586188be48f5f818a6be7da99719609fa1a10aecc1b2d56a2dca29fdea66ad98
+  full_content_hash: sha256:586188be48f5f818a6be7da99719609fa1a10aecc1b2d56a2dca29fdea66ad98
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author/auteur-session
+rationale: Accept this scene transition as the concrete event and state represented
+  by its accepted Chapter outline and prose.

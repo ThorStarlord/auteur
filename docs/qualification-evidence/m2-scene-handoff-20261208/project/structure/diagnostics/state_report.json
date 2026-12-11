@@ -1,0 +1,115 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Detective' has no character identity defined.",
+      "evidence": [
+        "character.name = Detective",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Detective' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Culprit' has no character identity defined.",
+      "evidence": [
+        "character.name = Culprit",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Culprit' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.motifs_unrepresented",
+      "message": "None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.",
+      "evidence": [
+        "theme.motifs = ['clues', 'secrets', 'shadows']",
+        "No motif terms found in story engine author_text, thematic functions, or character data."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate one or more motifs into thread thematic_functions or character milestones.",
+          "Revise the motif list to match the actual thematic levers of the story."
+        ],
+        "challenge_intent": [
+          "Keep motifs abstract if they function as author-guiding themes rather than explicit narrative signals."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.target_experience_disconnected",
+      "message": "The primary target experience ('dread') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.",
+      "evidence": [
+        "target_experience.primary = dread",
+        "theme.thesis = The pursuit of Uncover what actually\u2026 leads to The need for certainty\u2026, resulting in The protagonist accepts an\u2026.",
+        "main_thread.conflict = The need for certainty against the cost of exposure."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Reference the target experience emotion in the theme thesis or main conflict.",
+          "Align the central question to interrogate the promised experience."
+        ],
+        "challenge_intent": [
+          "Keep disconnected if the thesis operates as a philosophical counterpoint to the emotional promise."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "theme",
+      "rule": "theme.thesis_looks_auto_generated",
+      "message": "The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.",
+      "evidence": [
+        "theme.thesis = The pursuit of Uncover what actually\u2026 leads to The need for certainty\u2026, resulting in The protagonist accepts an\u2026.",
+        "thesis matches the auto-compile template pattern"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Rewrite the thesis as a direct, opinionated statement of the story's argument.",
+          "Use the central question and motifs as raw material for the thesis."
+        ],
+        "challenge_intent": [
+          "Keep the generated thesis if it genuinely captures the intended argument."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "representation",
+      "rule": "representation.outline_missing",
+      "message": "Layer 7 (Scene Representation) validation was skipped because no outline was provided. Run with --outline <path> to validate scene carrier state against the Bible.",
+      "evidence": [],
+      "repair_options": {
+        "preserve_intent": [],
+        "challenge_intent": []
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}

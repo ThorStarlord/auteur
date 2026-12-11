@@ -1,0 +1,17 @@
+{
+  "authority": "delegated simulated-author decision in a disposable Series project",
+  "source_candidate": "book11-candidates\\book11-story-identity-revision2.yaml",
+  "source_candidate_sha256": "bd15af895e538cbaa5fb05cb8aaa462895c51d3be868bd2e5dc95032cc97f7db",
+  "revised_identity_input": "book11-candidates\\book11-story-identity-novella-author-input.yaml",
+  "book_direction_input": "commands\\book11-direction-novella-input.yaml",
+  "selected_scope": "novella",
+  "evidence": {
+    "source": "book11-project/structure/diagnostics/structure_report.json",
+    "observations": [
+      "The one-Chapter short story compresses both declared character arcs to 100% per Chapter.",
+      "The Mystery genre contract requires a medium emotional runway; diagnostics flag short-story setup as insufficient for that contract."
+    ]
+  },
+  "rationale": "A novella provides runway for the fair physical clue chain and one completed relationship change while keeping Book 11 compact.",
+  "acceptance_boundary": "The revised Identity remains noncanonical until the existing Series Book Direction and Identity owners accept it."
+}

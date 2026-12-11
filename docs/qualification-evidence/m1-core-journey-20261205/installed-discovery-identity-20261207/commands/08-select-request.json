@@ -1,0 +1,9 @@
+﻿{
+    "workspace_id":  "workspace-c2-discovery-fixed-20261207",
+    "expected_session_version":  6,
+    "command_id":  "http-select-structure-8-6",
+    "payload":  {
+                    "card_id":  "structure.escalation-pattern",
+                    "option":  "Steadily rising pressure"
+                }
+}

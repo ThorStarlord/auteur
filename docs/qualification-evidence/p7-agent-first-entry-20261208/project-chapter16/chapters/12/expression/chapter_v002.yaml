@@ -1,0 +1,59 @@
+artifact_id: chapter_12:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_12
+  revision: 1
+  content_hash: sha256:67ce0953e0430de368497496ed2ef165326190c307dff24247ce4cfd40069b8b
+source_scenes:
+- scene_id: locate-the-chart-transfer-record
+  expression_candidate_id: locate-the-chart-transfer-record:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:8d05df7324c7fb8bef6bdc198d5d1cf198f27fb1c270f06d0e967bc89393bba5
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:252a56a7f30ab386b150725078f9facbd54bdbffed95d5fea8d0ad737606684e
+  freshness: fresh
+  review_state: none
+- scene_id: separate-record-from-accusation
+  expression_candidate_id: separate-record-from-accusation:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:563ab3170033ae0dfaf5673d1e899880c17b2834225355239825581b512886f0
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:04811e473fffcf9ad75f43749fca8a209bad651c3451fb5a2d703a66f906b674
+  freshness: fresh
+  review_state: none
+- scene_id: state-the-limit-to-families
+  expression_candidate_id: state-the-limit-to-families:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:9e2a22b33c9a6ab191588b98652c97a813fa38780408209357dc9464940436b1
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:048ba4dc2b209a77de7deaed5af7351d9b9cd6b935e54faaf062f421697daf9d
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- locate-the-chart-transfer-record
+- separate-record-from-accusation
+- state-the-limit-to-families
+section_map:
+- section_id: locate-the-chart-transfer-record
+  kind: scene
+  expression_revision: 2
+- section_id: separate-record-from-accusation
+  kind: scene
+  expression_revision: 1
+- section_id: state-the-limit-to-families
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:68e9eff42c9a4d7eab5651323de9b2239de1316bdd9a1b4e3ed29ee2794b0d12
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T03:41:31.995115+00:00'
+accepted_by: simulated-author

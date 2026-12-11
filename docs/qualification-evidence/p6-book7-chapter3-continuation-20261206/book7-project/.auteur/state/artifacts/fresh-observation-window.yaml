@@ -1,0 +1,43 @@
+artifact_id: fresh-observation-window
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:0aaae2dc6790f7ffb8c9ce8e6cd4e3a06dc29191a4b9164fd548ed3d6c7d19ef
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_02
+  projected_hash: sha256:5f728795d3d280251f6fb8936f478b09aa6bc15231b223c153caca736338b687
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_02
+  revision: null
+- artifact_id: chapter_02
+  artifact_type: chapter_outline
+  path: chapters\02\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:4f77d51b61e6f403984146f863602ef1a5eb77c5eb5ac8e89e5003b9d3861681
+  full_content_hash: sha256:4f77d51b61e6f403984146f863602ef1a5eb77c5eb5ac8e89e5003b9d3861681
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

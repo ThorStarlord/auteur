@@ -1,0 +1,39 @@
+candidate_id: outer-marker:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: outer-marker
+  revision: 1
+  content_hash: sha256:9ddc3b489a421a455c1b43ba6fa1b9b93468f943f1082abdc5045c7765fc177f
+  path: chapters\15\scenes\outer-marker.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:8d8f475b8690691f8b56dd4fdd939de42e77bf7a4954e64c026591ad325a61a4
+generated_at: '2026-12-08T05:19:22.080175+00:00'
+accepted_at: '2026-12-08T05:19:37.341246+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

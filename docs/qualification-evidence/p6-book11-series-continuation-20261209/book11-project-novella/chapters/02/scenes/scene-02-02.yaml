@@ -1,0 +1,105 @@
+id: scene_02_02
+chapter_id: chapter_02
+status: ready
+narrative_position: 2
+story_time: Chapter 2, same morning; after the first walkway comparison
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_02_01
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- nessa_flores
+goal:
+  actor_id: inez_vale
+  objective: Record the next movement accurately and receive Nessa's freely offered
+    observation without extending it into a request.
+  rationale: A second observation may help describe sequence, while Nessa's participation
+    remains her choice.
+opposition:
+  source_id: inez_vale
+  pressure: Inez would benefit from another controlled reading, but asking Nessa to
+    stay or repeat herself could turn one passing contribution into an obligation;
+    gust timing also remains variable.
+  rationale: The evidence and the relationship both need bounded interpretation.
+turn:
+  type: discovery
+  event: Nessa independently says that the hand-held ribbon moved before the courtyard
+    ribbon turned back.
+  impact: Her one public observation adds a bounded account of sequence, but does
+    not establish why the readings differ.
+decision:
+  actor_id: inez_vale
+  choice: Record Nessa's source and exact scope, tell her she has enough for this
+    pass, and let her continue on her way.
+  rationale: An observation can be received without asking for further time or assigning
+    future work.
+outcome:
+  result: partial
+  knowledge_added:
+  - During a later gust, the hand-held ribbon moved before the courtyard ribbon turned
+    back while the vane held its previous angle.
+  - Nessa freely reported that she saw the hand-held ribbon move before the courtyard
+    ribbon turned back.
+  knowledge_questioned:
+  - A second observer's agreement proves the physical cause or makes Nessa responsible
+    for continuing the observations.
+  emotional_shifts:
+    inez_vale: guardedness eases into tentative ease while her evidentiary boundary
+      remains intact
+  consequences:
+  - Any next comparison remains Inez's choice and does not depend on Nessa returning.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: In one gust on the public walkway, the hand-held ribbon and visible vane
+      pointed west while the courtyard ribbon curled inward.
+    how_known: perceived
+    degree: probable
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: cautious curiosity
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: In one gust on the public walkway, the hand-held ribbon and visible vane
+      pointed west while the courtyard ribbon curled inward.
+    how_known: perceived
+    degree: probable
+    source: chapter_position
+  - what: During a later gust, the hand-held ribbon moved before the courtyard ribbon
+      turned back while the vane held its previous angle.
+    how_known: perceived
+    degree: probable
+    source: chapter_position
+  - what: Nessa freely reported that she saw the hand-held ribbon move before the
+      courtyard ribbon turned back.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  emotional:
+    curiosity:
+      state: tentative ease with the cause still open
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Only the public observation is attributed to Nessa. No career choice, private
+  intention, continuing role, or access to private/roof spaces is inferred.
+tags:
+- shared-observation
+- bounded-evidence
+- relationship-boundary

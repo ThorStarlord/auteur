@@ -1,0 +1,39 @@
+candidate_id: departure-under-observation:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: departure-under-observation
+  revision: 1
+  content_hash: sha256:95f74fd91e8858f9769c6c118ac1ab262aab601a684ee6049b292eb9d087902c
+  path: chapters\22\scenes\departure-under-observation.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:edda0b2bafe546711fb740b7c4e89824c9b753730710ebe040662c29ae4109e1
+generated_at: '2026-12-08T09:17:19.634800+00:00'
+accepted_at: '2026-12-08T09:17:42.346437+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,42 @@
+{
+  "request_sha256": "d1277aacc712f78eae7de3686f3fc1f868fd4a75d85b6d3988c9ee9dd48148ca",
+  "http_status": 200,
+  "projection_status": "ready",
+  "authority": "noncanonical_inquiry",
+  "hypotheses": [
+    {
+      "id": "h1",
+      "title": "Side-by-side proof boundaries",
+      "divergence_axis": "reader_emotion"
+    },
+    {
+      "id": "h2",
+      "title": "A route read in tide time",
+      "divergence_axis": "structure"
+    }
+  ],
+  "recorded_observations": [
+    {
+      "kind": "node",
+      "id": "chart_evidence_thread",
+      "claim": "The working Architecture records natural route change and deliberate alteration as competing accounts; distinct recorded, provisional and blank marks may qualify either account without making concealment the answer.",
+      "sourceRef": "nodes/9",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    },
+    {
+      "kind": "node",
+      "id": "charts_wonder",
+      "claim": "The working Architecture records wonder in the charts as an author-requested experience whose patterns and visible absence remain worth noticing beyond clue delivery.",
+      "sourceRef": "nodes/1",
+      "observed_in": "current_architecture",
+      "interpretation_status": "agent_claim_not_causal_proof"
+    }
+  ],
+  "context_pack_ids": [
+    "mystery",
+    "fantasy"
+  ],
+  "page_errors": [],
+  "provider_called": false
+}

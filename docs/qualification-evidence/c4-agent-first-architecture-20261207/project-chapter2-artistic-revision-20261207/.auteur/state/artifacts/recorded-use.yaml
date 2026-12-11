@@ -1,0 +1,44 @@
+artifact_id: recorded-use
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:13fe330ce2889eb3c344d993b44c2d83b075cc3e193caad40efa6097069cc94d
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_19
+  projected_hash: sha256:db571982b755771e7de6fff1038e31cb4e927e64715887393232f10776aa6bf7
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_19
+  revision: null
+- artifact_id: chapter_19
+  artifact_type: chapter_outline
+  path: chapters\19\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:082571cd42f9f6d2269bce64e25145c9c6c23459f6c694858877df8761b69375
+  full_content_hash: sha256:082571cd42f9f6d2269bce64e25145c9c6c23459f6c694858877df8761b69375
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accepted projection of the accepted Chapter 19 plan; omitted Scene structure
+  remains open.

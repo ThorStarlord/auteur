@@ -1,0 +1,21 @@
+{
+  "reviewer": "simulated-author in this delegated disposable-project journey",
+  "chapter_index": 2,
+  "draft_path": "chapters/02/draft_v1.md",
+  "draft_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "word_count": 2911,
+  "request_sha256": "1cb40d76138d25064cb632ed7693884c07566f551614786980d8a7cea6b3915c",
+  "checks": {
+    "accepted_outline_and_both_scenes_followed": true,
+    "close_third_person_through_iri": true,
+    "selected_chapter_1_expression_carried_forward": true,
+    "cause_culprit_chart_mechanics_and_skiff_outcome_remain_open": true,
+    "no_new_named_characters_or_unaccepted_character_facts": true,
+    "word_count_within_requested_20_percent_tolerance": [
+      2880,
+      4320
+    ],
+    "automated_critic": "not run; no provider call made"
+  },
+  "decision": "accept as Chapter 2 final through existing Chapter owner"
+}

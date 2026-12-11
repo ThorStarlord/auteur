@@ -1,0 +1,196 @@
+{
+  "artifact_id": "p6-book7-chapter11-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 10 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 339,
+  "reconstructed_predecessor_file_count": 311,
+  "changed_or_added_count": 29,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_11.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "e0fe00836bcdccc19a5cf71a443d5932104287da0cbe22d46225d0f89e56534e"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/leave-the-next-watch-open.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "0dc46f9d94a417b67410b55d86f14e47098ff27bc2e7ca75e6a4775476e4aaf2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/post-the-bounded-note.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "2779229d4d45d898b374e85bf03113f76494b342f74618d49b3b00d6d1bf1837"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_11/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "e0fe00836bcdccc19a5cf71a443d5932104287da0cbe22d46225d0f89e56534e"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/leave-the-next-watch-open/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "0dc46f9d94a417b67410b55d86f14e47098ff27bc2e7ca75e6a4775476e4aaf2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/post-the-bounded-note/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "2779229d4d45d898b374e85bf03113f76494b342f74618d49b3b00d6d1bf1837"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/separate-result-from-duty/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "c0e2b207bf36b36a9007933f91c40c242f0fc3562934c5173f9873402b0de3c2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/separate-result-from-duty.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "c0e2b207bf36b36a9007933f91c40c242f0fc3562934c5173f9873402b0de3c2"
+    },
+    {
+      "path": "book7-project/book/expression/book_v011.md",
+      "change": "added",
+      "bytes": 67826,
+      "sha256": "af061d1194ef9980dc94820fb489497ba287294ec52351e40a521cdd019f6e4f"
+    },
+    {
+      "path": "book7-project/book/expression/book_v011.yaml",
+      "change": "added",
+      "bytes": 2619,
+      "sha256": "4d848f35ff1333f39d967c3cb81fd7857661cff8e76028270642d88c0ebd4663"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 183,
+      "sha256": "2d0d9c0b739dda05dffba03828c696e13efe2e541d51cf4f34afbc03f9e0b82b"
+    },
+    {
+      "path": "book7-project/chapters/11/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2207,
+      "sha256": "c24fb04b60821f9adc71c9cc602c8e819bf6feb185fdb8f8563d7ac0d6868b12"
+    },
+    {
+      "path": "book7-project/chapters/11/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3178,
+      "sha256": "1e9ad9b28d0132f3d69d0edc291be7cab5d6fa6218afa8421b88d9531a8c9d9f"
+    },
+    {
+      "path": "book7-project/chapters/11/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2207,
+      "sha256": "c24fb04b60821f9adc71c9cc602c8e819bf6feb185fdb8f8563d7ac0d6868b12"
+    },
+    {
+      "path": "book7-project/chapters/11/outline.yaml",
+      "change": "added",
+      "bytes": 5852,
+      "sha256": "fb46a4b0a5f6540fa6efc53e6690af081bfcaaa35c8b58e8b1476e5469810fbc"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/leave-the-next-watch-open.yaml",
+      "change": "added",
+      "bytes": 1240,
+      "sha256": "62d3b5dd7b789391566056857ec18c1df71e7a1f79a4323671856be82d26f4c5"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/leave-the-next-watch-open/accepted.yaml",
+      "change": "added",
+      "bytes": 1342,
+      "sha256": "7d7bd26f58226dd11aad8fbc018b7a480f9242a77fd1f8f1d5caee64d154245f"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/leave-the-next-watch-open/prose_v001.md",
+      "change": "added",
+      "bytes": 999,
+      "sha256": "99bedfbcf0ae55352547b124c3c3fa977afd7df2f1cb1611b75d22d3ce4508d2"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/leave-the-next-watch-open/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1342,
+      "sha256": "7d7bd26f58226dd11aad8fbc018b7a480f9242a77fd1f8f1d5caee64d154245f"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note.yaml",
+      "change": "added",
+      "bytes": 1173,
+      "sha256": "334fbac2e78e8351119e80539b87af33b9b6fefa65bac4635a2e63f009e9fd98"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note/accepted.yaml",
+      "change": "added",
+      "bytes": 1314,
+      "sha256": "a4cbe16dc3cf94819e2aec214fc01341a2b9ec3df30842a800f11d4acafbe71a"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note/prose_v001.md",
+      "change": "added",
+      "bytes": 696,
+      "sha256": "cad62f912ad503097fd756bec9c50f7971e9b6c2adfc065ecead161e616d66e4"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1243,
+      "sha256": "79c2a8071edfefff00c69bc76d78b8f7178cbb90829608a744e135214dcb9374"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note/prose_v002.md",
+      "change": "added",
+      "bytes": 863,
+      "sha256": "33193a10db0606363c42c7e52b3284b388f2f9fc10be4435702493eb39cd4b72"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/post-the-bounded-note/prose_v002.yaml",
+      "change": "added",
+      "bytes": 1314,
+      "sha256": "a4cbe16dc3cf94819e2aec214fc01341a2b9ec3df30842a800f11d4acafbe71a"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/separate-result-from-duty.yaml",
+      "change": "added",
+      "bytes": 1367,
+      "sha256": "c16c593fd8b6e4fc7dfdba23a6374f3196cc82159347dde242cdf6ef5a60f82f"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/separate-result-from-duty/accepted.yaml",
+      "change": "added",
+      "bytes": 1318,
+      "sha256": "d5977d015fb99aee66608946bd96204cb51342da1c6c69a7033a8688693c2a6f"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/separate-result-from-duty/prose_v001.md",
+      "change": "added",
+      "bytes": 930,
+      "sha256": "1ec392185049ed416ae4677b72a99362fceb84ee38670347350373bce4266a24"
+    },
+    {
+      "path": "book7-project/chapters/11/scenes/separate-result-from-duty/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1318,
+      "sha256": "d5977d015fb99aee66608946bd96204cb51342da1c6c69a7033a8688693c2a6f"
+    }
+  ]
+}

@@ -4,9 +4,12 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
+
+import yaml
 
 from auteur.bard import draft_chapter as bard_draft
 from auteur.bible import StoryBible
@@ -28,6 +31,17 @@ class CandidateDraftResult:
     validation_passed: bool
 
 
+@dataclass(frozen=True)
+class CandidateReviewResult:
+    chapter_index: int
+    draft_version: int
+    draft_path: Path
+    validation_path: Path
+    candidate_sha256: str
+    report: ValidationReport
+    reused: bool
+
+
 def _draft_version(path: Path) -> int:
     return int(path.stem.removeprefix("draft_v"))
 
@@ -39,41 +53,55 @@ def _write_json_atomic(path: Path, payload: dict[str, Any]) -> None:
     temporary.replace(path)
 
 
-def _outline_from_continuation(continuation: ContinuationState) -> dict[str, Any]:
+def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[str, Any]:
     plan = continuation.chapter_plan
     if plan is None or not continuation.chapter_plan_accepted:
         raise ValueError("accept the Chapter 1 plan before drafting")
     if not continuation.scene_plans or not continuation.scene_plans_accepted:
         raise ValueError("accept the Chapter 1 scene plans before drafting")
-    return {
-        "scope": "chapter",
-        "chapter_index": 1,
-        "chapter_summary": plan.what_changes,
-        "scenes": [
+    assert continuation.outline_proposal is not None
+    outline_chapter = continuation.outline_proposal.chapters[0]
+    source_outline = outline_chapter.source_cartographer_outline or {}
+    scenes = []
+    for scene in continuation.scene_plans:
+        source_scene = scene.source_cartographer_scene or {}
+        source_events = source_scene.get("key_events", [])
+        key_events = list(scene.key_events)
+        if not key_events and isinstance(source_events, list):
+            key_events = [event for event in source_events if isinstance(event, str)]
+        if not key_events:
+            key_events = [scene.important_change]
+        scenes.append(
             {
+                **source_scene,
                 "scene_id": scene.scene_id,
                 "pov_character": scene.pov,
-                "location": "",
+                "location": scene.location or source_scene.get("location") or "",
                 "summary": scene.purpose,
-                "key_events": [scene.important_change],
-                "character_state_changes": [],
-                "arc_advancements": [],
-                "estimated_tension": None,
+                "key_events": key_events,
+                "character_state_changes": source_scene.get("character_state_changes", []),
+                "arc_advancements": source_scene.get("arc_advancements", []),
+                "estimated_tension": source_scene.get("estimated_tension"),
                 "emotional_tone": scene.ending_state,
                 "entry_state": scene.entry_state,
                 "immediate_goal": scene.immediate_goal,
                 "conflict": scene.conflict,
                 "continuity_constraints": list(scene.continuity_constraints),
             }
-            for scene in continuation.scene_plans
-        ],
-        "arc_pushes": [],
-        "contract_compliance": [],
-        "expected_elements_touched": [],
-        "forbidden_tropes_avoided": [],
-        "estimated_chapter_tension": None,
-        "thematic_reinforcement": plan.reader_feels,
-        "conflict_report": None,
+        )
+    return {
+        **source_outline,
+        "scope": "chapter",
+        "chapter_index": 1,
+        "chapter_summary": plan.what_changes,
+        "scenes": scenes,
+        "arc_pushes": source_outline.get("arc_pushes", []),
+        "contract_compliance": source_outline.get("contract_compliance", []),
+        "expected_elements_touched": source_outline.get("expected_elements_touched", []),
+        "forbidden_tropes_avoided": source_outline.get("forbidden_tropes_avoided", []),
+        "estimated_chapter_tension": source_outline.get("estimated_chapter_tension"),
+        "thematic_reinforcement": source_outline.get("thematic_reinforcement") or plan.reader_feels,
+        "conflict_report": source_outline.get("conflict_report"),
     }
 
 
@@ -127,7 +155,7 @@ def draft_candidate_chapter(
 
     project_root = Path(project_root)
     project = _project_for_candidate(project_root)
-    outline = _outline_from_continuation(continuation)
+    outline = outline_from_accepted_continuation(continuation)
     project.write_outline(1, outline)
 
     receipt_path = project_root / ".auteur" / "beginner" / "drafting" / f"{command_id}.json"
@@ -185,10 +213,14 @@ def draft_candidate_chapter(
         project.write_draft(1, version, prose)
 
     meta_path = chapter_dir / f"{draft_path.stem}.meta.json"
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    upstream_fingerprint = chapter_review_upstream_fingerprint(project_root, 1)
     _write_json_atomic(
         meta_path,
         {
             "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "upstream_fingerprint": upstream_fingerprint,
             "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
             "status": "validation_pending",
         },
@@ -209,13 +241,124 @@ def draft_candidate_chapter(
         meta_path,
         {
             "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "upstream_fingerprint": upstream_fingerprint,
             "validation_artifact": validation_path.name,
+            "reviewed_candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "reviewed_upstream_fingerprint": upstream_fingerprint,
             "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
             "status": "validated",
         },
     )
     _write_json_atomic(receipt_path, {**receipt, "status": "complete", "validation_passed": report.passed})
     return CandidateDraftResult(1, draft_path, validation_path, report.passed)
+
+
+def review_candidate_chapter(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    draft_version: int,
+    candidate_sha256: str,
+    llm: LLMClient,
+) -> CandidateReviewResult:
+    """Run the existing Chapter critics on the exact current Working draft."""
+    if type(chapter_index) is not int or chapter_index < 1:
+        raise ValueError("chapter_index must be positive")
+    if type(draft_version) is not int or draft_version < 1:
+        raise ValueError("draft_version must be positive")
+    if not isinstance(candidate_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", candidate_sha256):
+        raise ValueError("candidate_sha256 must be a lowercase SHA-256 digest")
+
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    root = Path(project_root).resolve()
+    project = Project.load(root)
+    chapter_dir = project.chapter_dir(chapter_index)
+    draft_path = chapter_dir / f"draft_v{draft_version}.md"
+    if not draft_path.is_file():
+        raise FileNotFoundError(f"Chapter draft does not exist: {draft_path.name}")
+    drafts = sorted(chapter_dir.glob("draft_v*.md"), key=_draft_version)
+    if not drafts or drafts[-1] != draft_path:
+        raise ValueError("only the latest Working Chapter draft can be reviewed")
+
+    draft_bytes = draft_path.read_bytes()
+    current_candidate_sha = hashlib.sha256(draft_bytes).hexdigest()
+    if current_candidate_sha != candidate_sha256:
+        raise ValueError("Chapter draft candidate changed; reload its current review before retrying")
+    final_path = chapter_dir / "final.md"
+    if final_path.is_file() and final_path.read_bytes() == draft_bytes:
+        raise ValueError("the latest Chapter draft is already accepted")
+
+    metadata_path = draft_path.with_suffix(".meta.json")
+    if not metadata_path.is_file():
+        raise ValueError("Chapter draft has no source freshness metadata; prepare a fresh draft before review")
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    if not isinstance(metadata, dict):
+        raise ValueError("Chapter draft metadata is invalid")
+    if metadata.get("candidate_sha256") != current_candidate_sha:
+        raise ValueError("Chapter draft metadata does not match its current bytes")
+    upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
+    if metadata.get("upstream_fingerprint") != upstream_fingerprint:
+        raise ValueError("Chapter draft is stale against the current story context")
+
+    validation_path = chapter_dir / f"validation_v{draft_version}.json"
+    if validation_path.is_file():
+        if (
+            metadata.get("reviewed_candidate_sha256") != current_candidate_sha
+            or metadata.get("reviewed_upstream_fingerprint") != upstream_fingerprint
+        ):
+            raise ValueError("a different or stale review already exists for this draft version")
+        report = ValidationReport.model_validate_json(validation_path.read_text(encoding="utf-8"))
+        return CandidateReviewResult(
+            chapter_index, draft_version, draft_path, validation_path,
+            current_candidate_sha, report, True,
+        )
+
+    outline_path = chapter_dir / "outline.yaml"
+    if not outline_path.is_file():
+        raise FileNotFoundError(f"Chapter outline does not exist: {outline_path}")
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    if not isinstance(outline, dict):
+        raise ValueError("Chapter outline is invalid")
+
+    report = _run_critics_via_runtime(
+        draft=draft_bytes.decode("utf-8"),
+        outline=outline,
+        blueprint=project.blueprint,
+        bible=project.bible,
+        chapter_index=chapter_index,
+        iteration=draft_version,
+        llm=llm,
+        report_dir=root / ".auteur" / "reasoning",
+    )
+
+    latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    if (
+        hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
+        or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
+        or not isinstance(latest_metadata, dict)
+        or latest_metadata.get("candidate_sha256") != current_candidate_sha
+        or latest_metadata.get("upstream_fingerprint") != upstream_fingerprint
+    ):
+        raise RuntimeError("Chapter or story context changed while its review was running")
+
+    project.write_validation(chapter_index, draft_version, report)
+    _write_json_atomic(
+        metadata_path,
+        {
+            **latest_metadata,
+            "candidate_sha256": current_candidate_sha,
+            "upstream_fingerprint": upstream_fingerprint,
+            "validation_artifact": validation_path.name,
+            "reviewed_candidate_sha256": current_candidate_sha,
+            "reviewed_upstream_fingerprint": upstream_fingerprint,
+            "status": "validated",
+        },
+    )
+    return CandidateReviewResult(
+        chapter_index, draft_version, draft_path, validation_path,
+        current_candidate_sha, report, False,
+    )
 
 
 def accept_beginner_chapter(project_root: Path, chapter_index: int) -> Any:

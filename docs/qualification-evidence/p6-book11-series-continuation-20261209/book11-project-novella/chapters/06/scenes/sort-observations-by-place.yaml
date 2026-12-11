@@ -1,0 +1,125 @@
+id: scene_06_01
+chapter_id: chapter_06
+status: ready
+narrative_position: 1
+story_time: Chapter 6, at the adjoining public walkway by the courtyard gate
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Add the accepted fixed-view observation to her existing map while preserving
+    each note's place, sequence, and source limits.
+  rationale: The earlier map predates the fixed-view comparison, and Nessa's one observation
+    came from a separate source.
+opposition:
+  source_id: external
+  pressure: The notes were made on different passes, and approximate times do not
+    establish one shared instant.
+  rationale: Putting separate entries on one page could make them appear more simultaneous
+    than they were.
+turn:
+  type: discovery
+  event: Inez adds the Chapter 5 fixed-view entry to the existing map and keeps Nessa's
+    earlier sequence note visibly separate from her own observations.
+  impact: The record now includes the fixed view without treating it or Nessa's sentence
+    as causal confirmation.
+decision:
+  actor_id: inez_vale
+  choice: Use the existing notebook map, mark the source and limits beside each observation,
+    and arrange no new test or request for another observer.
+  rationale: The accepted notes can be organized without extending anyone's one-time
+    contribution into a duty.
+outcome:
+  result: partial
+  knowledge_added:
+  - The existing map now includes the Chapter 5 fixed-view observation with its attention
+    and sequence limits.
+  - Nessa's single earlier observation remains an independent, bounded source rather
+    than confirmation of a cause.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: careful concentration becomes methodical caution
+  consequences:
+  - The Chapter 5 observation can be compared on the same page as earlier locations
+    without erasing its distinct vantage.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: Inez's accepted notes record observations from the courtyard, threshold,
+      and adjoining public walkway at different positions or intervals, not as one
+      simultaneous measurement.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Nessa once said the hand-held ribbon moved before the courtyard ribbon turned
+      back during one earlier public observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: Inez already has a hand-drawn map that keeps the courtyard, walkway, and
+      threshold distinct.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: careful concentration
+      intensity: moderate
+      rationale: Inez is organizing accepted notes rather than beginning another observation.
+exit_state:
+  knowledge:
+  - what: Inez's accepted notes record observations from the courtyard, threshold,
+      and adjoining public walkway at different positions or intervals, not as one
+      simultaneous measurement.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Nessa once said the hand-held ribbon moved before the courtyard ribbon turned
+      back during one earlier public observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: Inez already has a hand-drawn map that keeps the courtyard, walkway, and
+      threshold distinct.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The Chapter 5 fixed-view note records the three objects in one view, but
+      Inez's attention moved and their exact simultaneity was not established.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Nessa's earlier sentence records only the movement order she chose to share
+      during one observation.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The existing map now includes the Chapter 5 fixed-view observation with
+      its attention and sequence limits.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: Nessa's single earlier observation remains an independent, bounded source
+      rather than confirmation of a cause.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: methodical caution
+      intensity: moderate
+      rationale: The page is easier to compare, but the observations retain their
+        separate limits.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The exact accepted Chapter passage adds the fixed-view entry to an existing
+  map; it does not introduce a new measurement, observer, or causal finding. Candidate
+  wording revised after the owner validation rejected a missing exact exit-state carry-forward;
+  no narrative facts or source spans changed.
+tags:
+- accepted-notes
+- source-limits
+- public-ground

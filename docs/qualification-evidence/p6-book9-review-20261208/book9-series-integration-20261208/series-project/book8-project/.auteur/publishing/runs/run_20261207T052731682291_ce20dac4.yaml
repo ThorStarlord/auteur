@@ -1,0 +1,22 @@
+run_type: publishing_run
+snapshot_id: pub_d1ba56538e628bf2
+source_book:
+  book_expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:73b0842331a77a904b4649d5e4ef532545ab94c0789f485738ed838dee6b3955
+title: The Extra Turn
+author: Unknown Author
+formats:
+- html
+- epub
+renderers:
+- format: html
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb\book8-project\exports\book.html
+  output_hash: sha256:ca717d6f529cc39538e23b8d4ea0205c3bd3baea966124c8e3a26e54cd60351f
+- format: epub
+  version: 1
+  output_path: C:\Users\Admin\AppData\Local\Temp\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb\book8-project\exports\book.epub
+  output_hash: sha256:2ee1063eed06667ed22e10f089c7effd3106ea120cffde7d6112e4d15af84e3d
+  chapter_count: 1
+created_at: '2026-12-07T05:27:31.682291+00:00'

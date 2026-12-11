@@ -1,0 +1,32 @@
+{
+  "responsibility": "Expose later-Book planning from existing Studio Series context",
+  "issue": 706,
+  "implementation_commit": "44509fe9219a1f83ec77812bb680020fd5f84484",
+  "entry": "Studio Series context, with explicit Book number, plain-language intent, and selected accepted-history facts",
+  "served_routes": [
+    "GET /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/planning",
+    "POST /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/planning"
+  ],
+  "owner_path": "SeriesVerticalSliceService.enter_repeated_book_planning -> build_global_map -> derive_focus_from_global_map",
+  "authority_boundary": "The intent and derived Map/Focus remain noncanonical. The route does not accept Book Direction, Identity, Blueprint, Prose, or a Series outcome.",
+  "freshness_repair": "Compare current ordered accepted-history source references with the prior Map as well as the revisions already present in that Map. Newly accepted sources invalidate the old Map/Focus before a submission can proceed.",
+  "verification": [
+    {
+      "command": "pytest tests/test_beginner_studio_series_planning.py tests/test_beginner_studio_series_context.py",
+      "result": "15 passed"
+    },
+    {
+      "command": "pytest tests/test_beginner_studio_atelier_series_browser.py",
+      "result": "13 passed"
+    },
+    {
+      "command": "pytest tests/test_series_vertical_slice_global_map.py tests/test_series_repeated_map_focus.py",
+      "result": "91 passed"
+    },
+    {
+      "command": "ruff on changed Python files; node --check studio.js and studio_atelier.js; git diff --check",
+      "result": "passed"
+    }
+  ],
+  "claim_ceiling": "Focused exact-source and served-browser evidence. Not full regression, release qualification, human usability, or joint C1-C12/M6 completion."
+}

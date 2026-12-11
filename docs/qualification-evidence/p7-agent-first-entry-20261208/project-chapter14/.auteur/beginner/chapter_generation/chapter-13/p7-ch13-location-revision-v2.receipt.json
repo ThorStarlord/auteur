@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "p7-ch13-location-revision-v2",
+  "chapter_index": 13,
+  "candidate_id": "chapter-13-p7-ch13-location-revision-v2",
+  "source_fingerprint": "c3f96e8a8c1b3c93dca283c56cec3fcd2ef85cd8247434857d9de3b9a4ce207b",
+  "request_id": "chapter-13-p7-ch13-location-revision-v2:2f43e91a0f2db949",
+  "request_sha256": "2f43e91a0f2db94948b14ce0530c15fa7831500de3192a6ee65877110e9a4a8c",
+  "artistic_goal": "Replace every remaining incidental \"chart room\" reference with wording anchored to the accepted harbor office, chart, or desk; preserve every other sentence and narrative fact unchanged.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "2a555a0421dacbf60b78cfa67588c0754f53bf8be5c9ad26db9687c68163da18",
+  "response_sha256": "6fda7d04c6d05851963feacfec54c4e3757678e1db989a3eff086728339fa428",
+  "response_file": "p7-ch13-location-revision-v2.response.json",
+  "provider": "host-agent/Codex host agent/GPT-6.2",
+  "elapsed_seconds": null
+}

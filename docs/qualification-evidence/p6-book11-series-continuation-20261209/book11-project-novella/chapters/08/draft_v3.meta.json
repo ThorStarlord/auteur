@@ -1,0 +1,14 @@
+{
+  "chapter_index": 8,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+  "generation_request_id": "chapter-08-book11-chapter08-revision-weather-map-20261210:e3f4da1a9c0ae3a9",
+  "generation_request_sha256": "e3f4da1a9c0ae3a9286fae4686a060a1c3b9a980bc44835f31f49e6828962701",
+  "generation_response_sha256": "40b44b008f51964b70470cbacb546fbfe536003b7f8a3a73c4da07cfe74a5c39",
+  "generation_source_fingerprint": "eb366df6d0563e1eacaa943c48fc47013cc14473480ec06964e00b91950908b0",
+  "upstream_fingerprint": "bab97e77d910a1e496b7b610fe434f6770311f44d39cd88aa59fcbfe5e38a114",
+  "generation_backend": "host-agent",
+  "generation_runtime": "native-development",
+  "generation_model": "GPT-6"
+}

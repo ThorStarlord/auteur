@@ -1,0 +1,22 @@
+id: name-the-test
+chapter_id: chapter_04
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, records table
+goal: Decide what a pressure-phase comparison can establish without changing the gate.
+opposition: The still-water observation left the moving reference unknown, and the prior access window ended.
+turn: A time-marked comparison of the fixed datum and replaceable collar during one pressure phase can answer the equipment question without making a claim about a person.
+decision: Mara keeps the gate untouched and prepares a fresh request with one purpose, interval, and stop condition.
+outcome: A bounded test protocol is ready to request; no cause or repair is established.
+knowledge:
+- The fixed datum and replaceable collar are distinct physical references.
+- The historical register does not identify which reference its copied values used.
+- No pressure-phase measurement has been made.
+emotional_changes:
+- Mara: impatience -> disciplined caution
+- Davin: confidence in the log -> humility about its missing reference
+arc_realizations:
+- Mara treats the accepted record gap as a limit to work within rather than a reason to guess.
+- Davin makes precision depend on naming the reference and interval.

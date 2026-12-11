@@ -1,0 +1,46 @@
+candidate_id: keep-three-records-separate:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: keep-three-records-separate
+  revision: 1
+  content_hash: sha256:dfb453a12c5793dc3de28c4360e2650dd4baeb48e7878defcf1378160fae5c37
+  path: chapters\18\scenes\keep-three-records-separate.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:f9ae021a5bb20d3e4540e02c4e8c4f9876de6bfcba44298fc7929d16cad9eeca
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The public board shows three separately owned records and leaves
+    the third gate's condition open.
+  content_boundaries: []
+content_hash: sha256:472f84a50a48b81fe9db090c4cc1524d47805c639245d272a44e8e622c55c423
+generated_at: '2026-12-06T20:57:00.146102+00:00'
+accepted_at: '2026-12-06T20:58:32.161334+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

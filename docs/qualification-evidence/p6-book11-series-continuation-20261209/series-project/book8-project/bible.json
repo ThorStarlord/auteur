@@ -1,0 +1,25 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez begins with a one-cycle mismatch between a washer's display and the resident wash sign-up. She tests the machine's visible Tub Clean indicator against a dated maintenance notice, then helps Nessa label what the counter measures without naming or monitoring residents. Ren remains a neighbor, not a recurring verifier.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:8095ec9da764a3f41904ef4e7266311357597e93b7c840a88485b8487558ee51"
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Inez begins with a one-cycle mismatch between a washer's display and the resident wash sign-up. She tests the machine's visible Tub Clean indicator against a dated maintenance notice, then helps Nessa label what the counter measures without naming or monitoring residents. Ren remains a neighbor, not a recurring verifier.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:ec44a91bb9b4789c970244bd23e16ae231ebb2aca7f39d19094e2e068a2fd4eb"
+    }
+  ],
+  "realized_tension": []
+}

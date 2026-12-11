@@ -1,0 +1,40 @@
+candidate_id: fixture-inspection:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: fixture-inspection
+  revision: 2
+  content_hash: sha256:c6853d9107fd9542c26089f698379105759364cf036ca19cc97beb865f232e2a
+  path: chapters\02\scenes\fixture-inspection.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:d3213b6113450526b58448584cd79373c4ca40c63cab961906941a26a9e626b1
+expression_constraints:
+  pov: Nessa Flores
+  tense: past
+  narrative_distance: third_person_limited
+  voice_id: null
+  target_effect: Quiet, evidence-bounded observation; no confirmed repair before the
+    full bounded retest.
+  content_boundaries: []
+content_hash: sha256:7d1475a032401f329b6cbf45b8ad9198f97073c5c3753aedcbf214223a34a0a9
+generated_at: '2026-12-09T21:27:06.983847+00:00'
+accepted_at: '2026-12-09T21:27:07.453628+00:00'
+accepted_by: author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

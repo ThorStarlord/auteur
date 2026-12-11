@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book8-ch1-expand",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book8-ch1-expand",
+  "source_fingerprint": "772f720515ae021956af50a9a52000180486659891993631433af33123e15daf",
+  "request_id": "chapter-01-book8-ch1-expand:09e82c13677b3099",
+  "request_sha256": "09e82c13677b309906fc1a33c6ea1ebf5ceab723795113b5c7154fdd6aa31d88",
+  "artistic_goal": "Expand Chapter 1 from 2,502 words toward the Blueprint's 5,000-word short-story target, reaching 4,000 to 4,400 words. Preserve the four accepted outline scenes and their order, the chosen TUB CLEAN indicator, the dated maintenance evidence, the posted wording, the distinction between machine programs and resident washes, and the uncertainty about whether every resident wash is on the sheet. Deepen only within these scenes through Inez's limited perspective, concrete room and machine detail, restrained dialogue, and character responses. Add no scene, named neighbor, culprit, surveillance, new rule, or recurring personal duty; Ren's help and Nessa's notice stay bounded to this question.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "8095ec9da764a3f41904ef4e7266311357597e93b7c840a88485b8487558ee51",
+  "response_sha256": "29c174fa7b8d5d10cae69d6d26c1c84b2026acadb9b26723dae3079600f3f3de",
+  "response_file": "book8-ch1-expand.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

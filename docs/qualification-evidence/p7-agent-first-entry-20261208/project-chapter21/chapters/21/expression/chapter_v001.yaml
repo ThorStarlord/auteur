@@ -1,0 +1,54 @@
+artifact_id: chapter_21:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_21
+  revision: 1
+  content_hash: sha256:834c4fce290b77e2b7335ec1b7f10a57d94866f0c8ac3b4674153a44ffd0241f
+source_chapter_prose:
+  path: chapters/21/final.md
+  exists: true
+  content_hash: sha256:bc91ca8ce8766b43296a9fa9b1ae3676632b24d67095c3f38c814a5045b6e362
+  title: '# The Window Closes'
+source_scenes:
+- scene_id: close-the-launch-window
+  expression_candidate_id: close-the-launch-window:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:165d885fcc58be81785882859c897b5f9653c3208fcc3937e31fa55a2b5e6dc0
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:635c5b6fb7f8fea152a7a0aa778f5917327f01300019db93d7483266fa3e91de
+  freshness: fresh
+  review_state: none
+- scene_id: record-the-limit
+  expression_candidate_id: record-the-limit:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:2fc5098fec8b0fe567104c09a6ac0d3b009e13f619819e2bc17e43237ad5a980
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6c7c0541fa959264a74402a8d11db79755cd5cf151aa4c3baf48a2057b69adf5
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- close-the-launch-window
+- record-the-limit
+section_map:
+- section_id: chapter_21:title
+  kind: chapter_title
+- section_id: close-the-launch-window
+  kind: scene
+  expression_revision: 1
+- section_id: record-the-limit
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:39c5ed33db6fc9cb80b5b86ff5fd623cb8cd4aa6eb5747f0394000627249a887
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T16:22:13.329378+00:00'
+accepted_by: p7-simulated-author

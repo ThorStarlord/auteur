@@ -1,0 +1,29 @@
+{
+  "name": "chapter23-chapter-expression-inspect",
+  "captured_at": "2026-12-06T22:05:48.224340+00:00",
+  "source_head": "3545f375274cfee3834d16a41c2ab9dedf7cb7d8",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "inspect-chapter",
+    "chapter_23:expression_v001",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter23-chapter-expression-inspect.stdout.txt",
+    "bytes": 3077,
+    "sha256": "230c97229eff54aaf827fd1626a234a0d5d5f0ddef6068afdeebd6108c8687f1"
+  },
+  "stderr": {
+    "path": "chapter23-chapter-expression-inspect.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

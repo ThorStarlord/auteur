@@ -1,0 +1,108 @@
+{
+  "chapter_index": 25,
+  "chapter_expression_id": "chapter_25:expression_v002",
+  "chapter_expression_revision": 2,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_25:expression_v002",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c",
+  "clean_export_sha256": "3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c",
+  "clean_export_matches_accepted_final": true,
+  "normalized_final_bytes": 16349,
+  "source_order": [
+    "sheets-at-rest",
+    "account-with-limits",
+    "no-verdict"
+  ],
+  "scene_realizations": [
+    {
+      "scene_id": "sheets-at-rest",
+      "source_revision": 1,
+      "source_content_hash": "sha256:89099f8c019dd1b726b1ecc3e4a78c4a54e29cf5e01ba2f5d961e3582e6b4106",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "account-with-limits",
+      "source_revision": 1,
+      "source_content_hash": "sha256:5cc03b7e48fd5cacaeaabba7f4923766d2021d35a6cd97d782811e9f7664ab99",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "no-verdict",
+      "source_revision": 1,
+      "source_content_hash": "sha256:69e69bffb305992cab4dc50ae9386c9d267607b766ecf7fa113f41be39dc0c9e",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "scene_expressions": [
+    {
+      "scene_id": "sheets-at-rest",
+      "candidate_id": "sheets-at-rest:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:cf56c4fbb0279e988e11e7f360bd150e142e7ae0d31fdc8c85e0a4ddb2033708",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "account-with-limits",
+      "candidate_id": "account-with-limits:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:bc6a2377416154091c85acae049cda402f15e3b216ea6b7cb3780c8aa7a4d46b",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "no-verdict",
+      "candidate_id": "no-verdict:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:c2a52b00a833021148a6b417406f3c956db2f3b976974eb0612b63298f5adb24",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    }
+  ],
+  "source_ranges": [
+    {
+      "scene_id": "sheets-at-rest",
+      "source_start_byte": 0,
+      "source_end_byte": 4526,
+      "source_text_sha256": "cf56c4fbb0279e988e11e7f360bd150e142e7ae0d31fdc8c85e0a4ddb2033708",
+      "normalized_scene_expression_sha256": "cf56c4fbb0279e988e11e7f360bd150e142e7ae0d31fdc8c85e0a4ddb2033708",
+      "raw_scene_expression_file_sha256": "e741a0494f5321ecd0d9e3843541eaeab7bf284344a6487f416209844dfbef15",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "account-with-limits",
+      "source_start_byte": 4526,
+      "source_end_byte": 10221,
+      "source_text_sha256": "bc6a2377416154091c85acae049cda402f15e3b216ea6b7cb3780c8aa7a4d46b",
+      "normalized_scene_expression_sha256": "bc6a2377416154091c85acae049cda402f15e3b216ea6b7cb3780c8aa7a4d46b",
+      "raw_scene_expression_file_sha256": "052eb57509c77df4cf712dafda639ec808c8c57fc7d814dd5200b68d5baf1405",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "no-verdict",
+      "source_start_byte": 10221,
+      "source_end_byte": 16349,
+      "source_text_sha256": "c2a52b00a833021148a6b417406f3c956db2f3b976974eb0612b63298f5adb24",
+      "normalized_scene_expression_sha256": "c2a52b00a833021148a6b417406f3c956db2f3b976974eb0612b63298f5adb24",
+      "raw_scene_expression_file_sha256": "45f18e5865dbe7a8b2436d801521180d1123cd21c54943991dcccc0dc29add37",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    }
+  ],
+  "partition_basis": "Exact contiguous UTF-8 byte ranges in LF-normalized accepted Chapter text; newline normalization only.",
+  "reconstructs_accepted_chapter_exactly": true
+}

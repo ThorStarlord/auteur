@@ -1,0 +1,78 @@
+{
+  "artifact_id": "chapter_06:expression_v001",
+  "artifact_type": "expression_chapter",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "derived",
+  "review_state": "none",
+  "source_chapter": {
+    "artifact_id": "chapter_06",
+    "revision": 1,
+    "content_hash": "sha256:72e46e5c800124ba2d56d68d892abd0830d44f83ed79d9f3740775e0e7713abc"
+  },
+  "source_scenes": [
+    {
+      "scene_id": "share-the-reading",
+      "expression_candidate_id": "share-the-reading:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:ea9dc206904aa161f045ea4a82121e52c66d4f2253b62cca9455847c86d3c45e",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:9e42fee72d5d71941435243d3f447e643d4f1775c80fa7852959c979989d1809",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "write-what-the-test-says",
+      "expression_candidate_id": "write-what-the-test-says:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:b226c241e27c932371d50fd573c1c7e2e89b0ce111febd93c2182962337b4344",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:563d162060a8c1b01815f0dc906ff48879ee15fca20a6e84227e1127a78052c2",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "request-a-diagnostic-visit",
+      "expression_candidate_id": "request-a-diagnostic-visit:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:3fed8f85d96153fa9eaec76321c02b8f149039a39e9c317c597fadf213735ef9",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:0e66e08c364f61b8631cdf1a718c334f8058c3e07227faaca5cb551aa1991609",
+      "freshness": "fresh",
+      "review_state": "none"
+    }
+  ],
+  "transitions": [],
+  "transition_source_hash": null,
+  "source_order": [
+    "share-the-reading",
+    "write-what-the-test-says",
+    "request-a-diagnostic-visit"
+  ],
+  "section_map": [
+    {
+      "section_id": "share-the-reading",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "write-what-the-test-says",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "request-a-diagnostic-visit",
+      "kind": "scene",
+      "expression_revision": 1
+    }
+  ],
+  "content_hash": "sha256:7a231793224b1686714e0d5de4aef960a764783c138cc572288cd9bf42f7570d",
+  "transformation": {
+    "id": "expression.compose_chapter",
+    "version": 1,
+    "executor": "deterministic"
+  },
+  "validation_findings": [],
+  "accepted_at": "2026-12-06T17:56:29.785422+00:00",
+  "accepted_by": "delegated-simulated-author"
+}

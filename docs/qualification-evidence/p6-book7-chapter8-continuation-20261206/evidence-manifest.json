@@ -1,0 +1,462 @@
+{
+  "artifact_id": "p6-book7-chapter8-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/align-the-references.yaml",
+      "bytes": 1255,
+      "sha256": "f08ba5876ab7910c905ea7b1419fa8446fa6aeb104fa6c76dc690893e45fa668"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_08.yaml",
+      "bytes": 1879,
+      "sha256": "def9f380eaef8ab7b97db0f682e61d4383bd48e1d1bc5be726229046913b776b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/request-a-correction-window.yaml",
+      "bytes": 1262,
+      "sha256": "43dc282fe849d9d368786dc376374558de566a24878de53a7511a670b54e439b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/align-the-references/000001.yaml",
+      "bytes": 1255,
+      "sha256": "f08ba5876ab7910c905ea7b1419fa8446fa6aeb104fa6c76dc690893e45fa668"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_08/000001.yaml",
+      "bytes": 1879,
+      "sha256": "def9f380eaef8ab7b97db0f682e61d4383bd48e1d1bc5be726229046913b776b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/request-a-correction-window/000001.yaml",
+      "bytes": 1262,
+      "sha256": "43dc282fe849d9d368786dc376374558de566a24878de53a7511a670b54e439b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/test-the-explanation-against-the-record/000001.yaml",
+      "bytes": 1274,
+      "sha256": "f3443e1c3d9e320b3342e3db64c0f2894028220e139cbfd30553909457836789"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/.auteur/state/artifacts/test-the-explanation-against-the-record.yaml",
+      "bytes": 1274,
+      "sha256": "f3443e1c3d9e320b3342e3db64c0f2894028220e139cbfd30553909457836789"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/book/expression/book_v008.md",
+      "bytes": 57041,
+      "sha256": "1ed2b7abbc37796b0dd06280537781b70c6952abe0c6c533719a167cf7395ecd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/book/expression/book_v008.yaml",
+      "bytes": 1995,
+      "sha256": "090a6d929308679102e1c946f00b7a44f85b4c34cb3c09d528e6243d0974242b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 141,
+      "sha256": "7466fcc10941e5e307c52b7609b199332449d7540d5f08bc54a90d23413c2efb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/expression/accepted.yaml",
+      "bytes": 2267,
+      "sha256": "c72fb0e474227cb9123d883ea70d6cb1ba53b160dd5497c88d415d00e9259350"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/expression/chapter_v001.md",
+      "bytes": 4551,
+      "sha256": "c30a436c46198334c37350e1aa28c2b79a56527e804ccf357194eec059e9a04d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/expression/chapter_v001.yaml",
+      "bytes": 2267,
+      "sha256": "c72fb0e474227cb9123d883ea70d6cb1ba53b160dd5497c88d415d00e9259350"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/outline.yaml",
+      "bytes": 6311,
+      "sha256": "5f8bf85b0da59848e34ac634fc7e5bc371b5b7be96eb292b179febd759147b52"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/align-the-references/accepted.yaml",
+      "bytes": 1310,
+      "sha256": "f5a4bae343b99c510d10c355af1817593da84df1ae8f3d4871c4f8f9c8d103e1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/align-the-references/prose_v001.md",
+      "bytes": 1388,
+      "sha256": "a97ecb758e6e1c67f64d2acf79fa4ed987b36e58a777c6dee7da7a452f67fbd9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/align-the-references/prose_v001.yaml",
+      "bytes": 1310,
+      "sha256": "f5a4bae343b99c510d10c355af1817593da84df1ae8f3d4871c4f8f9c8d103e1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/align-the-references.yaml",
+      "bytes": 1444,
+      "sha256": "7a1bb64a27271820e0d3570ddf0c4ba888393d6a879d454d7d1c6fc57ea2ffec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/request-a-correction-window/accepted.yaml",
+      "bytes": 1300,
+      "sha256": "8c29377262d1a89558c476b34c0e4d4a62df463f1b256fc04db3ea7ed5fd16eb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/request-a-correction-window/prose_v001.md",
+      "bytes": 1339,
+      "sha256": "0bda129c55e8f2dc277a9e0a16becf3311ef6d79e7cc2a67e86dac1c2773e18a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/request-a-correction-window/prose_v001.yaml",
+      "bytes": 1300,
+      "sha256": "8c29377262d1a89558c476b34c0e4d4a62df463f1b256fc04db3ea7ed5fd16eb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/request-a-correction-window.yaml",
+      "bytes": 1659,
+      "sha256": "f1985468dae9204739e5d9f431fbdd238604236c964b24aeb59ec488cbc094e5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/test-the-explanation-against-the-record/accepted.yaml",
+      "bytes": 1340,
+      "sha256": "10a2c93bcadbd48be7cf0e40212df45593b7946891a5f9006c45eba4840ae234"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/test-the-explanation-against-the-record/prose_v001.md",
+      "bytes": 1402,
+      "sha256": "10658aad4d054f72fff0421fdbd0804be96e9f02e84235c606ff140a3df07f45"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/test-the-explanation-against-the-record/prose_v001.yaml",
+      "bytes": 1340,
+      "sha256": "10a2c93bcadbd48be7cf0e40212df45593b7946891a5f9006c45eba4840ae234"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/chapters/08/scenes/test-the-explanation-against-the-record.yaml",
+      "bytes": 1660,
+      "sha256": "e883967ab7d11b23104ee332feec67982aaa31fdf838202f00e3e46a1ca8462d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/working/host-agent/chapter-08/align-the-references.txt",
+      "bytes": 1388,
+      "sha256": "a97ecb758e6e1c67f64d2acf79fa4ed987b36e58a777c6dee7da7a452f67fbd9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/working/host-agent/chapter-08/request-a-correction-window.txt",
+      "bytes": 1339,
+      "sha256": "0bda129c55e8f2dc277a9e0a16becf3311ef6d79e7cc2a67e86dac1c2773e18a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project/working/host-agent/chapter-08/test-the-explanation-against-the-record.txt",
+      "bytes": 1402,
+      "sha256": "10658aad4d054f72fff0421fdbd0804be96e9f02e84235c606ff140a3df07f45"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "36ecf1380675385f0952c5abc1106a317d09310db6560712a469736cc5900f5b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-book-expression-inspect.stdout.txt",
+      "bytes": 4999,
+      "sha256": "e8f1fe7ccc8de6601adb1c1e8763ba5d17994b38a5f64787423b983a5e7d566a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-book-status-workflow.json",
+      "bytes": 6698,
+      "sha256": "e102e0d2479dc40ebb1cacec178d4ae23a8a43251454c164f78f5e2305025681"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-accept.stdout.txt",
+      "bytes": 2817,
+      "sha256": "3da96d802f7b373b2f0de50753f3e19e7388e4d1d661d70533f2d615a3e23da0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "8e0ebe1970ffa99dc1102853ee7b6d317a8058b5c4e1b8628a0a535994908142"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-chapter-expression-inspect.stdout.txt",
+      "bytes": 3137,
+      "sha256": "a059dccc7e115b7dd645c5ca8c9dc0ab773256e8dded8a9e690308661e83823f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-acceptances.json",
+      "bytes": 2356,
+      "sha256": "b9cc8803ea1c7097db3ede6f20a94d0f828b5755b67cd7c2bfa3a5d2ef886c05"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-accept.stdout.txt",
+      "bytes": 1570,
+      "sha256": "72ef245ac0a37a3ca10bc2f532b412a750a3c7b6941340e0ffa2b24ebee83eb9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-generate.stdout.txt",
+      "bytes": 33,
+      "sha256": "93fe2eee6458cf599db6956bf64a460b3b864eb80f10e4885d2eba5d54eb44dc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-align-the-references-inspect.stdout.txt",
+      "bytes": 2138,
+      "sha256": "2c508ca56242d48b5ebf0fa583cd6b43ecef35d828572adaa521402c5bed02bf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-generation.json",
+      "bytes": 4135,
+      "sha256": "61e275bb5adba4ddf5d2438fc768aa6780b6ca374db676c7105c5121d4d54ce6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-inspections.json",
+      "bytes": 2197,
+      "sha256": "5bdb044a73ce03d9e840b10de43c929346ef079f41cb92da04bf297e3f5aa39a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-accept.stdout.txt",
+      "bytes": 1560,
+      "sha256": "5baefeea1b2c484d13a5b6b019ccda89726d764f983e17901402096125fc5449"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-generate.stdout.txt",
+      "bytes": 40,
+      "sha256": "71205ee3f531e840f3ef77ac27ad3284499fcf9e62285af5aea60b5e98d4532c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-request-a-correction-window-inspect.stdout.txt",
+      "bytes": 2149,
+      "sha256": "b32e5a2a5987b0b1237cd0c5a2d5947a9a506208aeb03f7b21ef04b99bfd2c1f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-accept.stdout.txt",
+      "bytes": 1600,
+      "sha256": "75b5b96c5d8f87aa7ed9f4bf547bbc24856b388374ad59c8e788b77638a6e109"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-generate.stdout.txt",
+      "bytes": 52,
+      "sha256": "ff0aa2e91764af112b98735f560d174283f10483bd6f50ef4396d54b707bce65"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-expression-test-the-explanation-against-the-record-inspect.stdout.txt",
+      "bytes": 2225,
+      "sha256": "e11918e1217a2591588f8edf621d871eabecbdc720656972f56c1d2ea21d0105"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-outline-acceptance.json",
+      "bytes": 1264,
+      "sha256": "8d8b6214ea358a8e92cab8aa175f5d05082e06e4d2721d80699535d88a8c84f2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "dde01beb5443e0457f9d48d26aebdc2aff3ad957628ab1ce45973d31f971e4c7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-plan-render.json",
+      "bytes": 947,
+      "sha256": "6f40d07e72bf2667e84b8c8c473166a285907771d1b8e780f1716cf4a9b64811"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-plan-render.stdout.txt",
+      "bytes": 14600,
+      "sha256": "6adbcfaaefc17555ecffc4b4a8abfcce25b9cfeab0f2a0842a523f94e9b748cb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-preacceptance-checks.json",
+      "bytes": 1432,
+      "sha256": "a7ef47def39bf7a542d91a4b1c07af798e227920bdfa3cba2f9b4d8a58bfcae6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-acceptances.json",
+      "bytes": 2212,
+      "sha256": "b20cc2b2d08ca438f236a251d982cc96b1dc01946e3c1553c08477ea86c0e51c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-align-the-references-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-align-the-references-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-request-a-correction-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-request-a-correction-window-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-test-the-explanation-against-the-record-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-scene-test-the-explanation-against-the-record-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-status.stdout.txt",
+      "bytes": 3635,
+      "sha256": "9f306eeeda33c6edc511322a0777527af15a9a69a9a2963aca9c62fbdad49c95"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/chapter8-workflow-next.stdout.txt",
+      "bytes": 777,
+      "sha256": "265fa756b4f754c090a1a32b8a9d54c2c52ee79640d8a929b3a33e717c90c9a2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/journey.json",
+      "bytes": 12286,
+      "sha256": "af95daafc3fd40b84b1b0101c601d9126d69b4e8caebe9ec656b2db859668dd6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+      "bytes": 8053,
+      "sha256": "b551de71a6ba3d1219a9e1d73458a1df1f3ed1067f634e42248e5e6e50649885"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/scene-prose-inputs/align-the-references.md",
+      "bytes": 1388,
+      "sha256": "a97ecb758e6e1c67f64d2acf79fa4ed987b36e58a777c6dee7da7a452f67fbd9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/scene-prose-inputs/request-a-correction-window.md",
+      "bytes": 1339,
+      "sha256": "0bda129c55e8f2dc277a9e0a16becf3311ef6d79e7cc2a67e86dac1c2773e18a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/scene-prose-inputs/test-the-explanation-against-the-record.md",
+      "bytes": 1402,
+      "sha256": "10658aad4d054f72fff0421fdbd0804be96e9f02e84235c606ff140a3df07f45"
+    }
+  ]
+}

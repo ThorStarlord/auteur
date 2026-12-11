@@ -1,0 +1,681 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "scene_03_02-book11-ch03-scene02:d97e17b0f3e86b1d",
+  "candidate_id": "scene_03_02-book11-ch03-scene02",
+  "role": "scene_realization",
+  "created_at": "2026-12-10T04:28:12.777200+00:00",
+  "system": "You propose one Chapter-scoped Layer 3 Scene Realization for author review. The accepted Scene Plan is structural intention; the accepted prose is evidence of what happened. Do not let prose silently revise the plan or invent unsupported times, choices, turns, knowledge, or state changes. Preserve uncertainty in notes. Return a SceneOutline JSON object matching the provided output contract. Use status 'ready' only when the prose supports every required field; otherwise return a structurally valid 'incomplete' SceneOutline. This is a working proposal and must not be treated as accepted canon.",
+  "user": "Chapter: 03; canonical Scene ID: scene_03_02.\n\nAccepted Scene Plan SHA-256: sha256:a40c217f925212b6f84ca3bd4b77f0feef80207664517a453bfa7461f2123b4d\n\nAccepted Chapter prose SHA-256: 00e20b50daccb978305ee029b2dbae073570b2cb0cf452dc39c1bd7e2c12ce7d\n\nAccepted Scene Plan (planning intent):\n{\n  \"scene_id\": \"scene-03-02\",\n  \"pov_character\": \"Inez Vale\",\n  \"location\": \"adjoining public walkway and shared courtyard threshold\",\n  \"summary\": \"Inez carries the same narrow ribbon between the public walkway and the courtyard threshold at a steady height. In one brief sequence it points west on the open side and curls back toward the courtyard wall inside the gate, while the visible vane holds west; the readings suggest a local difference but do not control for timing or establish its cause.\",\n  \"key_events\": [\n    \"Inez observes the same hand-held ribbon at the public walkway and then at the shared courtyard threshold, keeping its height and her notes consistent.\",\n    \"A gust moves the ribbon west on the open side and curls it toward the inner wall after she moves to the threshold; the fixed courtyard ribbon also turns inward.\",\n    \"She records the sequence and places without treating the visible vane or either ribbon as a verdict.\",\n    \"She notes that timing and the vane's response remain possible confounds, so the neighboring parapet remains a hypothesis rather than a named answer.\"\n  ],\n  \"character_state_changes\": [\n    {\n      \"character\": \"Inez Vale\",\n      \"field\": \"interpretation of the mismatch\",\n      \"before\": \"A single open-side comparison suggests that location may matter.\",\n      \"after\": \"A second bounded observation strengthens the location question but still does not distinguish a local eddy from timing or instrument behavior.\"\n    }\n  ],\n  \"arc_advancements\": [],\n  \"estimated_tension\": 4,\n  \"emotional_tone\": \"alert uncertainty\"\n}\n\nExact passage selected from accepted Chapter prose:\nThe open side of the gate let the morning reach the paving without passing first through the courtyard. Inez stood at the cross she had drawn on the page and let the folded strip hang from her fingers. She kept her elbow near her body and her wrist level with the lower rail inside the courtyard. The cloth did not brush the wall or her coat. She looked down at it before looking up at the vane.\n\nThe arrow was visible against the sky, although its narrow edge made the direction difficult to name with confidence. Inez did not try to guess an angle. She wrote westward, from the walkway. Through the gate, the fixed ribbon showed only in part. It lay against the rail, its red end almost hidden by the post. She noted the obstruction beside the second place on the page.\n\nA few minutes passed without a useful breeze. The strip hung down. The vane did not shift. The courtyard ribbon remained close to the rail. She did not call the quiet a shared reading. The objects could be still for different reasons, and her view of the fixed cloth was incomplete. She kept the pencil resting on the page.\n\nThe first clear gust came from beyond the open paving. Leaves scraped along the path. The cloth in Inez's hand streamed west, its end held taut for a moment before relaxing. The vane turned a fraction and settled west. Inside the gate, the fixed ribbon lifted from the rail and curled toward the inner wall. The three movements were near enough together to register, but not close enough to become one measurement.\n\nInez waited for the cloth to stop moving before she wrote. She made three short marks: hand west; vane westward; fixed strip inward. Then she added the time and the place. She did not write same gust without qualification. Her eyes had traveled across three points. The sequence mattered, and she could not pretend she had watched all of them at the same instant.\n\nThe fixed ribbon fell back against the rail. The vane held its last position. Inez looked at the cloth in her hand and kept her wrist where it was. She felt the urge to improve the reading by adjusting her grip. She let the end hang instead. If she changed her method after seeing the result, she would add another difference to the comparison.\n\nShe had one open-side reading. The next mark on the page was inside the gate. She folded the cloth over one finger and walked the few paces to the threshold without winding it around her wrist. The movement took longer than the path deserved. She could feel the air change against her cheek before she reached the rail, though she could not say whether the change belonged to the gate, the wall, or the gust ending.\n\nAt the threshold she set her feet beside the second cross. The courtyard ribbon rested where she could see more of it. The vane remained in view above the roofline, westward from this angle. She held the same strip at the same height. The post, the wall, and her own shoulder were closer now. She moved the cloth a little away from her coat but did not raise or lower it.\n\nA second breath of wind came through the courtyard entrance. The held ribbon turned inward toward the wall. The fixed ribbon lifted from the rail and curled in the same general direction. Above them, the vane appeared to hold west. Inez watched the ends settle before she wrote. The sequence was short: ribbon in hand, fixed ribbon, vane. The order could be part of the observation, but it also meant that her attention had moved among them.\n\nShe recorded the second place beneath the first. Same cloth. Same height. Courtyard threshold. The end curled inward. Fixed ribbon also turned inward. Vane held west, from this view. The time was later. She put a small bracket around the two entries and wrote pair, not match. The word seemed to preserve the difference without making the two readings compete.\n\nFor a moment she considered whether the first gust had lasted long enough to connect the places. It had begun before she moved, but she had not followed it with an instrument. By the time she reached the gate, it might have weakened or shifted. The second breath could have belonged to the same passing movement or a new one. Her page could not settle that. She added timing uncertain rather than stretching the word same across the two locations.\n\nNothing in the note said that the vane was correct. Nothing said that the courtyard ribbon was wrong. The cloth she carried had answered to air at one point, then to air at another. The fixed strip had answered from its rail. The vane had turned above a roof she could see only from below. The results suggested that place mattered. They did not tell her how.\n\nThe parapet edge showed over the roofline. From the courtyard threshold, Inez could see only a short length of its cap and one corner against the sky. It did not move. The ribbon curled toward the wall as before, but a single curve could make any nearby edge look like an explanation. She could not see a path in the air, and she had no reason to pretend that the shape above her drew one.\n\nShe looked from the parapet to the gate, then to the red strip on the rail. A wall might shelter one place and leave another open. A corner might bend a current. The wind might also have changed while she crossed the paving. She wrote two words in the margin: location, timing. She did not place a check beside either one.\n\nThe difference between seeing a possible cause and proving it was less like a gap than a border. She could stand at the threshold and look up. She could not step onto the roof or into a maintenance space, and no part of the question required her to. The public and shared ground offered enough evidence to keep exploring. If it did not, the limit would remain a limit, not an invitation to cross it.\n\nShe kept her hand steady until the loose end fell slack. Its movement had been slight. The cloth could have turned because the breeze curled around the gate, or because her fingers changed angle by a fraction. The fixed ribbon's movement made the first possibility more interesting; it did not make her hand irrelevant. She would rather record both than make her own presence disappear from the observation.\n\nThe page was beginning to look less like a set of answers than a map of their sources. The open path had let her see the vane clearly and the fixed ribbon partly. The threshold had made the courtyard strip visible and brought the wall closer. Her hand was a third place, though it traveled with her. Each view had provided something and withheld something else.\n\nShe drew a small box around the two positions. Inside the first, she marked the westward strip. Inside the second, she sketched a curl toward the inner wall. She kept the boxes separate. No arrow ran between them. The drawing was not meant to show how air traveled from one point to another. It showed where she had stood when she wrote each line.\n\nThe sketch suggested a question about the neighboring parapet. Its edge sat beyond the roofline, near the direction where the courtyard strip had turned. The relation was visually tempting. Inez wrote possibility beside the line, then crossed out the word because it looked too much like an answer. She replaced it with: visible edge; relationship unknown. The words occupied more space, but they asked less of the page.\n\nShe thought of the different explanations again. A vane could catch or respond slowly. A ribbon could be poorly placed. The courtyard could shelter a local pocket of air. A gust could change in the time it took her to move. More than one of these could be true. The pair of readings had made the position question stronger, not the other explanations weaker.\n\nThe fixed ribbon settled and stayed against the rail. Inez did not wait for another gust to confirm it. She had chosen one check, and the pair of places had given her enough to write. More time might produce more observations, but without a new reason or a different method, it could also produce a longer version of the same uncertainty.\n\nShe turned the notebook sideways and reviewed the two rows. The first did not need to be corrected by the second. West on the open side; inward at the threshold. The positions were close. The times were not identical. The vane held west in each view, though its movement could be hard to separate from the angle of her sight. The fixed strip moved inward near its rail. These were the facts as she had seen them.\n\nShe wrote one sentence under the box: the same ribbon turned differently at the courtyard threshold; timing remained uncontrolled. Then she added: location may matter. The word may did not weaken the record. It made the sentence match the evidence.\n\nNessa's note sat on the facing page. The one in your hand moved first. Inez kept it apart from the new pair. Nessa had noticed a sequence on the walkway and offered it without an explanation. It could help her remember what had happened, but it did not make Nessa part of today's comparison. Inez was glad to have heard it. She did not turn gladness into a reason to ask for more.\n\nA breeze crossed the courtyard, barely strong enough to lift the fixed strip. It moved once, then settled. Inez was tempted to include it, but she had not placed herself at either mark or kept the ribbon at the same height. She left it out. An observation was not useful because it happened near the question. It became useful when she could say what she had done and what she had seen.\n\nThe temptation to draw a clean cause returned as she looked at the edge of the neighboring building. If a parapet redirected the prevailing breeze, the inward curl might be the beginning of a pattern. The idea joined the observations more elegantly than instrument lag or timing. Elegance had never made a clue fair. She wrote no cause selected at the bottom of the page and let the line stand.\n\nThe morning had given her one comparison, not the recognition promised by the story's eventual answer. That was enough to make the search more exact. She had not discovered what the air did around the parapet. She had noticed that the two locations did not report the same movement under the brief conditions she had observed. If she wanted to know why, the next question would need to separate position from time more carefully.\n\nThat next question could wait. She did not write a date beside it. A note to herself was not a recurring task, and she did not owe the building a daily report. The ribbon belonged in her pocket. The courtyard had no claim on her attention after she chose to leave.\n\nShe lowered her arm and folded the strip along its crease. A breeze touched the cloth through her fingers and pushed the loose end against her palm. The pressure was too small to point. It reminded her that even the simplest instrument had a body holding it, a height, a direction, a sleeve, a coat, and a person deciding when to look.\n\nShe put the ribbon away before it could brush the rail. The movement was ordinary, no more conclusive than the gust had been. Inez did not need to turn every gesture into evidence. She had the pair of observations she had come to make, and she had written the limits next to them.\n\nAt the gate, she took a last look at the courtyard ribbon. Its red end rested against the rail. The vane remained above it, a narrow mark that could not tell her what the air had done lower down. Behind the roofline, the neighboring parapet was still partly visible. The arrangement looked more connected now, but connection was the very thing she needed to test rather than assume.\n\nShe closed the notebook. The open path and the shared courtyard were close enough to cross in seconds, yet each offered a different view. She had changed her position and held the ribbon as steady as she could. The result did not tell her why one place curled and the other streamed. It told her what she could ask next without asking anything of a resident.\n\nInez stepped back onto the public paving and let the gate fall into its frame. She had made the comparison she chose to make. She had not taken the roof as a shortcut, asked Nessa to return, or mistaken a neat line on a page for a cause. The question remained open, but it had narrowed to a place and a timing she could name.\n\nOn the way home, she did not rehearse the answer. She remembered the cloth turning west, then inward; the fixed strip curling by its rail; the vane holding one direction from below. Three observations, each with a different source. In her notebook she had left the space between them visible. For now, she could live with that space. It was not empty. It was where the next fair question would begin.\n\nAuthor's revision instruction:\nUse the exact accepted passage and its accepted Scene Plan. For Scene 1, record only Inez's chosen bounded method. For Scene 2, record the single pair of ground-level observations and keep timing and the physical cause unresolved. Do not infer resident intent, roof access, or continuing work for Nessa.\n\nThere is no previous Scene Realization candidate.\n\nReturn the SceneOutline JSON object only. Do not return prose or a second Scene.",
+  "settings": {
+    "temperature": 0.2,
+    "max_tokens": 6000
+  },
+  "request_sha256": "d97e17b0f3e86b1dea4b21b0633f43107f6aee267fbe4611431f665ef36fe9fd",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "Layer 3 Scene Realization",
+    "json_schema": {
+      "$defs": {
+        "ArcBeatRealization": {
+          "description": "Represents how an arc beat is realized in a scene outcome.\n\nAttributes:\n    beat_id: ID of the arc beat being realized (required)\n    degree: Degree of realization (full, partial, implied, deferred)",
+          "properties": {
+            "beat_id": {
+              "description": "ID of the arc beat being realized",
+              "title": "Beat Id",
+              "type": "string"
+            },
+            "degree": {
+              "description": "Degree of realization",
+              "enum": [
+                "full",
+                "partial",
+                "implied",
+                "deferred"
+              ],
+              "title": "Degree",
+              "type": "string"
+            }
+          },
+          "required": [
+            "beat_id",
+            "degree"
+          ],
+          "title": "ArcBeatRealization",
+          "type": "object"
+        },
+        "Decision": {
+          "description": "Represents a critical decision made within a scene.\n\nA decision is a choice point where a character commits to a course of action.\nIt captures what they chose and why.\n\nAttributes:\n    actor_id: Character ID making the decision (required)\n    choice: What they choose (required)\n    rationale: Why they choose it (optional, for coherence and motivation)",
+          "properties": {
+            "actor_id": {
+              "description": "Character ID making the decision",
+              "title": "Actor Id",
+              "type": "string"
+            },
+            "choice": {
+              "description": "What they choose (description)",
+              "title": "Choice",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they choose it (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "actor_id",
+            "choice"
+          ],
+          "title": "Decision",
+          "type": "object"
+        },
+        "EmotionalState": {
+          "description": "A semantic emotional state at a point in the narrative.\n\nDefines emotions as semantic labels (guarded, suspicious, etc.) rather\nthan numeric scales (1-10). Intensity modulates the state but does not\nreplace it. This preserves semantic boundary #5: emotions are directional\nand semantic, not numeric.\n\nAttributes:\n    state: Semantic emotional label (author-defined, e.g., \"guarded\",\n        \"suspicious\", \"certain\", \"vulnerable\", etc.)\n    intensity: How strong this emotion is (one of:\n        'low' - present but subtle,\n        'moderate' - noticeable but controlled,\n        'high' - dominant, affecting decisions)\n    rationale: Optional author note explaining why this emotion exists\n        at this point in the scene (for author clarity only)",
+          "example": {
+            "intensity": "high",
+            "rationale": "Character suspects the protagonist is lying",
+            "state": "guarded"
+          },
+          "properties": {
+            "state": {
+              "description": "Semantic emotional label (author-defined)",
+              "minLength": 1,
+              "title": "State",
+              "type": "string"
+            },
+            "intensity": {
+              "default": "moderate",
+              "description": "Strength of this emotion",
+              "enum": [
+                "low",
+                "moderate",
+                "high"
+              ],
+              "title": "Intensity",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Author note explaining this emotional state",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "state"
+          ],
+          "title": "EmotionalState",
+          "type": "object"
+        },
+        "EntryState": {
+          "description": "State of knowledge and emotions at the start of a scene.\n\nAll fields are optional because scenes can start empty. As a scene develops,\nknowledge is added and emotions shift. The entry state establishes what\nthe character(s) knew or felt *before* the dramatic action began.\n\nAttributes:\n    knowledge: List of facts known at scene start (can be empty)\n    emotional: Dict mapping emotion names to their states at scene start\n        (can be empty)",
+          "example": {
+            "emotional": {
+              "suspicion": {
+                "intensity": "moderate",
+                "state": "suspicious"
+              }
+            },
+            "knowledge": [
+              {
+                "degree": "certain",
+                "how_known": "external_source",
+                "source": "character_id",
+                "what": "The victim was found at midnight"
+              }
+            ]
+          },
+          "properties": {
+            "knowledge": {
+              "description": "Facts known at scene start",
+              "items": {
+                "$ref": "#/$defs/KnowledgeFact"
+              },
+              "title": "Knowledge",
+              "type": "array"
+            },
+            "emotional": {
+              "additionalProperties": {
+                "$ref": "#/$defs/EmotionalState"
+              },
+              "description": "Emotional states at scene start (emotion name → state)",
+              "title": "Emotional",
+              "type": "object"
+            }
+          },
+          "title": "EntryState",
+          "type": "object"
+        },
+        "ExitState": {
+          "description": "State of knowledge and emotions at the end of a scene.\n\nWhen a scene reaches 'ready' status, the exit state must be fully defined.\nThis captures what the character(s) know and feel after the scene's dramatic\naction. Entry state + scene action = exit state.\n\nAttributes:\n    knowledge: List of facts known at scene end (union of entry + learned)\n    emotional: Dict mapping emotion names to their states at scene end",
+          "example": {
+            "emotional": {
+              "suspicion": {
+                "intensity": "high",
+                "rationale": "Scene revealed critical evidence",
+                "state": "certain"
+              }
+            },
+            "knowledge": [
+              {
+                "degree": "certain",
+                "how_known": "external_source",
+                "source": "character_id",
+                "what": "The victim was found at midnight"
+              },
+              {
+                "degree": "probable",
+                "how_known": "inferred",
+                "source": "inference",
+                "what": "The killer wore gloves to avoid leaving fingerprints"
+              }
+            ]
+          },
+          "properties": {
+            "knowledge": {
+              "description": "Facts known at scene end (entry + newly learned)",
+              "items": {
+                "$ref": "#/$defs/KnowledgeFact"
+              },
+              "title": "Knowledge",
+              "type": "array"
+            },
+            "emotional": {
+              "additionalProperties": {
+                "$ref": "#/$defs/EmotionalState"
+              },
+              "description": "Emotional states at scene end (emotion name → state)",
+              "title": "Emotional",
+              "type": "object"
+            }
+          },
+          "title": "ExitState",
+          "type": "object"
+        },
+        "Goal": {
+          "description": "Represents a goal pursued within a scene.\n\nA goal is what an actor wants to accomplish in the scene. It provides the\nmotivation and direction for the scene's dramatic action.\n\nAttributes:\n    actor_id: Character ID of the actor pursuing the goal (required)\n    objective: What they want to accomplish (required)\n    rationale: Why they want it (optional, for clarity and coherence checking)",
+          "properties": {
+            "actor_id": {
+              "description": "Character ID pursuing the goal",
+              "title": "Actor Id",
+              "type": "string"
+            },
+            "objective": {
+              "description": "What they want to accomplish",
+              "title": "Objective",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they want it (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "actor_id",
+            "objective"
+          ],
+          "title": "Goal",
+          "type": "object"
+        },
+        "KnowledgeFact": {
+          "description": "A single fact known or learned during or before a scene.\n\nTracks not just what is known, but how it became known and with what\ncertainty. Preserves the author's intent about knowledge mechanics.\n\nAttributes:\n    what: Description of what is known (author-written)\n    how_known: Mechanism by which knowledge was acquired (one of:\n        'learned' - direct experience/discovery,\n        'perceived' - sensory observation,\n        'inferred' - logical deduction,\n        'external_source' - told by another character or document)\n    degree: Author's certainty about this knowledge (one of:\n        'certain' - verified fact,\n        'probable' - likely but not proven,\n        'suspected' - plausible but uncertain,\n        'questioned' - actively doubted or contradicted)\n    source: Where this fact originated (one of:\n        'chapter_position' - reference to chapter scene (e.g., \"Chapter 2, Scene 3\"),\n        'character_id' - which character revealed this,\n        'document' - found in a document or letter,\n        'inference' - derived by logical chain)",
+          "example": {
+            "degree": "certain",
+            "how_known": "learned",
+            "source": "character_id",
+            "what": "The victim was poisoned with arsenic"
+          },
+          "properties": {
+            "what": {
+              "description": "Description of what is known",
+              "minLength": 1,
+              "title": "What",
+              "type": "string"
+            },
+            "how_known": {
+              "description": "Mechanism by which knowledge was acquired",
+              "enum": [
+                "learned",
+                "perceived",
+                "inferred",
+                "external_source"
+              ],
+              "title": "How Known",
+              "type": "string"
+            },
+            "degree": {
+              "default": "probable",
+              "description": "Author's certainty about this knowledge",
+              "enum": [
+                "certain",
+                "probable",
+                "suspected",
+                "questioned"
+              ],
+              "title": "Degree",
+              "type": "string"
+            },
+            "source": {
+              "description": "Origin point of this fact",
+              "enum": [
+                "chapter_position",
+                "character_id",
+                "document",
+                "inference"
+              ],
+              "title": "Source",
+              "type": "string"
+            }
+          },
+          "required": [
+            "what",
+            "how_known",
+            "source"
+          ],
+          "title": "KnowledgeFact",
+          "type": "object"
+        },
+        "Opposition": {
+          "description": "Represents opposition or obstacles within a scene.\n\nOpposition is what blocks the goal: another character, external force, or\ninternal conflict. It creates the dramatic tension.\n\nAttributes:\n    source_id: Character ID or \"external\" for non-character opposition (required)\n    pressure: What they do to block or resist (required)\n    rationale: Why they oppose (optional, for coherence checking)",
+          "properties": {
+            "source_id": {
+              "description": "Character ID or 'external' for non-character opposition",
+              "title": "Source Id",
+              "type": "string"
+            },
+            "pressure": {
+              "description": "What they do to block or resist",
+              "title": "Pressure",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they oppose (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "source_id",
+            "pressure"
+          ],
+          "title": "Opposition",
+          "type": "object"
+        },
+        "Outcome": {
+          "description": "Represents the result and consequences of a scene's dramatic action.\n\nAn outcome captures what actually happens as a result of goal/opposition/turn/decision,\nincluding knowledge gained, emotional changes, and ripple effects.\n\nAttributes:\n    result: Success level (success, partial, failure)\n    knowledge_added: List of new facts learned in the scene\n    knowledge_questioned: List of facts no longer trusted\n    emotional_shifts: Dict mapping character emotions to new states\n    consequences: List of ripple effects forward in the story\n    arc_beats_realized: List of arc beat realizations",
+          "properties": {
+            "result": {
+              "description": "Success level of the scene's action",
+              "enum": [
+                "success",
+                "partial",
+                "failure"
+              ],
+              "title": "Result",
+              "type": "string"
+            },
+            "knowledge_added": {
+              "description": "New facts learned in the scene",
+              "items": {
+                "type": "string"
+              },
+              "title": "Knowledge Added",
+              "type": "array"
+            },
+            "knowledge_questioned": {
+              "description": "Facts no longer trusted",
+              "items": {
+                "type": "string"
+              },
+              "title": "Knowledge Questioned",
+              "type": "array"
+            },
+            "emotional_shifts": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "How emotions changed for characters",
+              "title": "Emotional Shifts",
+              "type": "object"
+            },
+            "consequences": {
+              "description": "Ripple effects forward in the story",
+              "items": {
+                "type": "string"
+              },
+              "title": "Consequences",
+              "type": "array"
+            },
+            "arc_beats_realized": {
+              "description": "Arc beats realized in this scene",
+              "items": {
+                "$ref": "#/$defs/ArcBeatRealization"
+              },
+              "title": "Arc Beats Realized",
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "Outcome",
+          "type": "object"
+        },
+        "SceneStatus": {
+          "description": "Scene development stage: draft → incomplete → ready.",
+          "enum": [
+            "draft",
+            "incomplete",
+            "ready"
+          ],
+          "title": "SceneStatus",
+          "type": "string"
+        },
+        "TemporalRelation": {
+          "additionalProperties": false,
+          "description": "Scene temporal positioning within chapter narrative.",
+          "properties": {
+            "parallel_with": {
+              "description": "Scene IDs that happen simultaneously (must be mutual)",
+              "items": {
+                "type": "string"
+              },
+              "title": "Parallel With",
+              "type": "array"
+            },
+            "follows_scene": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Scene ID that must resolve before this begins",
+              "title": "Follows Scene"
+            }
+          },
+          "title": "TemporalRelation",
+          "type": "object"
+        },
+        "Turn": {
+          "description": "Represents a turning point or plot development within a scene.\n\nA turn is an event that changes the situation: a discovery, reversal, decision,\nrevelation, or complication. It's the moment that matters.\n\nAttributes:\n    type: Type of turn (discovery, reversal, decision, revelation, complication)\n    event: What actually happens (required)\n    impact: How it changes the situation (required)",
+          "properties": {
+            "type": {
+              "description": "Type of turn event",
+              "enum": [
+                "discovery",
+                "reversal",
+                "decision",
+                "revelation",
+                "complication"
+              ],
+              "title": "Type",
+              "type": "string"
+            },
+            "event": {
+              "description": "What actually happens",
+              "title": "Event",
+              "type": "string"
+            },
+            "impact": {
+              "description": "How it changes the situation",
+              "title": "Impact",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "event",
+            "impact"
+          ],
+          "title": "Turn",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Main container for Layer 3 scene realization.\n\nPreserves semantic boundaries:\n1. Owns chapter_id (parent reference, not ownership of content)\n2. References arc beats (not ownership)\n3. Unique narrative_position within chapter\n4. Knowledge handled separately (Task 6)\n5. Emotional states defined later (Task 2)\n\nStatus progression controls field requirements:\n- draft: minimal (id, chapter_id)\n- incomplete: core structure\n- ready: full validation-ready scene",
+      "properties": {
+        "id": {
+          "description": "Scene ID in scene_XX_YY format (XX=chapter, YY=sequence)",
+          "title": "Id",
+          "type": "string"
+        },
+        "chapter_id": {
+          "description": "Parent chapter ID (e.g., 'chapter_01'). Ownership boundary.",
+          "title": "Chapter Id",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/SceneStatus",
+          "default": "draft",
+          "description": "Development stage: draft|incomplete|ready"
+        },
+        "narrative_position": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Unique position within chapter (not incremented for parallel scenes)",
+          "title": "Narrative Position"
+        },
+        "story_time": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "When scene occurs (flexible format: 'day_3_evening' or datetime)",
+          "title": "Story Time"
+        },
+        "temporal_relation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TemporalRelation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "How this scene relates temporally to others"
+        },
+        "pov_character_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Whose perspective/POV this scene is told from. Identity reference.",
+          "title": "Pov Character Id"
+        },
+        "participants": {
+          "description": "Character IDs present in this scene. Can be empty in draft.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Participants",
+          "type": "array"
+        },
+        "goal": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Goal"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Goal pursued in scene (actor, objective, rationale)"
+        },
+        "opposition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Opposition"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Opposition/obstacles (source, pressure, rationale)"
+        },
+        "turn": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Turn"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Turning point or discovery (type, event, impact)"
+        },
+        "decision": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Decision"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Critical decision made (actor, choice, rationale)"
+        },
+        "outcome": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Outcome"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Result and consequences (result, knowledge, emotions, consequences)"
+        },
+        "entry_state": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EntryState"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Knowledge and emotional state at scene start"
+        },
+        "exit_state": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExitState"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Knowledge and emotional state at scene end"
+        },
+        "realizes_arc_beats": {
+          "description": "Arc beats realized in this scene with degree of realization",
+          "items": {
+            "$ref": "#/$defs/ArcBeatRealization"
+          },
+          "title": "Realizes Arc Beats",
+          "type": "array"
+        },
+        "setups_created": {
+          "description": "Setup elements created in this scene (narrative hooks)",
+          "items": {
+            "type": "string"
+          },
+          "title": "Setups Created",
+          "type": "array"
+        },
+        "payoffs_triggered": {
+          "description": "Setup IDs from earlier scenes that are paid off here",
+          "items": {
+            "type": "string"
+          },
+          "title": "Payoffs Triggered",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "description": "Drafting notes, author intent, or structural notes",
+          "title": "Notes",
+          "type": "string"
+        },
+        "tags": {
+          "description": "Categorical tags (e.g., 'reveal', 'climax')",
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "chapter_id"
+      ],
+      "title": "SceneOutline",
+      "type": "object"
+    },
+    "json_schema_sha256": "51c2f074e767cdde0bd60bdcd1bf5065702a7598273a040765fecdcaeaf17edb"
+  }
+}

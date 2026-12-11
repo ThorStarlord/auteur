@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 24,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "After the clerk's admission, waiting passengers treat her as responsible for every delay and demand a definitive judgment. Lysa, the master, the clerk, and the keeper separate the clerk's account of drawing the provisional line from the undated transfer and the master's independent sailing decisions, then prepare a note that will remain with both chart sheets. Lysa signs it publicly, accepting that its limits may be read as an excuse while the missing handoff remains open.",
+      "tension": 8
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "28ea6761664d98571eebc3e67255c33918f27c1842a72dee844796a18853c3df",
+  "chapter_index": 24,
+  "command_id": "c4-simulated-author-keep-chapter24-20261208-accept",
+  "status": "complete"
+}

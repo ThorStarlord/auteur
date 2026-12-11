@@ -1,0 +1,40 @@
+candidate_id: close-the-visit:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: close-the-visit
+  revision: 1
+  content_hash: sha256:c9c224cba144e993ed082dbfcf12dd52ba1dd3eb0e072e7ea23d1ec451cd7767
+  path: chapters\07\scenes\close-the-visit.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:363c79eaa14b99355af283f42efe75335c2777c7f2b3b48cea1000f578172f9d
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Close the visit and share an accurate finding that does not imply
+    diagnosis or renewed access.
+  content_boundaries: []
+content_hash: sha256:913f343d154e3e4e47700e5d15b17399a03b3a439a18e617cf4fe9e7a4e5b2b4
+generated_at: '2026-12-06T18:10:52.452922+00:00'
+accepted_at: '2026-12-06T18:11:33.305962+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

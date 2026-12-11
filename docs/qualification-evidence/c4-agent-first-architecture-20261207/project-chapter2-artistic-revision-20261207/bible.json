@@ -1,0 +1,251 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Turn the premise into an active problem: Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:e413177a64b704381e80c7247763e2f697aea40bf1a91ace586292abb590bf01"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Lysa receives an independent reading before the ferry's next bell. It gives her a new observation but cannot distinguish deliberate alteration, a dangerous choice, or a mistaken record. She commits to tracing how the chart and ledger were made and compared before naming a cause or a culprit.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Before the ferry's next decision, Lysa follows the ledger's receipt dates to an earlier chart sheet and compares it with the later copy. The paper trail narrows where the disputed mark traveled but cannot show whether it was deliberate, a safety choice, or an error, so Lysa gives the ferry master and waiting passengers a bounded account of what the records establish.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:955ee59b397f7c5b52ff63d8b24b0c1ad39450f0cd311445c3af150cd718ed01"
+    },
+    {
+      "chapter_index": 4,
+      "summary": "Lysa follows the missing scale reference through a separate index and finds a record for a key kept apart from the chart papers, but no key, handler, or link to the pale line. She reports that narrower record trail without deciding whether the mark was deliberate, a safety choice, or a mistake, while the ferry master sets a firm limit on further delay.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:478871de68ac032a10c2b9b19dea9d32d2acb7a47a3cb52e7c36cd6840bb19e1"
+    },
+    {
+      "chapter_index": 5,
+      "summary": "A second harbor register dates the separate scale-key reference earlier than the index does. Lysa records the conflicting sources without connecting either date to a chart transfer; the ferry master allows one final bounded interval to compare them, leaving the sailing decision and all three causal readings open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:2030438278f92795f42e8b668cb2ed1267197ac0f47c919d72dd80cdd0de1d1e"
+    },
+    {
+      "chapter_index": 6,
+      "summary": "Lysa uses the final bounded interval to compare what the two register dates can actually prove, then finds they cannot establish when the scale-key reference reached the chart or whether the pale line is reliable. At the next bell she recommends holding the ferry for an independent reading, and the master delays departure while the cause and the danger remain unresolved.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc"
+    },
+    {
+      "chapter_index": 7,
+      "summary": "Lysa retrieves the separately stored scale key and obtains an independent reading of the pale chart line. The reading narrows what the line can represent but cannot establish how or why it was placed; while the ferry remains held, the departure window passes and the master records the cost without treating it as a safety verdict.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116"
+    },
+    {
+      "chapter_index": 8,
+      "summary": "Lysa and the survey clerk compare the pale line across the earlier chart sheet and later copy using the recovered scale key. The comparison confirms the line is present on both sheets but still fits either border reference; when the next departure window arrives without a unique reading, the master records another held crossing without declaring the chart safe or dangerous.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:222221d773137e3e3fac122b8aba64953b0e021b46b54e8d6d5ad4f652e39b7f"
+    },
+    {
+      "chapter_index": 9,
+      "summary": "Lysa traces the later chart copy to a separate order register, which confirms a copy commission but leaves the copyist and border instructions unrecorded. The clerk requests the retained order sleeve while the master sets the next departure window as the last hold absent evidence that changes his decision; Lysa reports the limits without selecting a cause or safety verdict.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149"
+    },
+    {
+      "chapter_index": 10,
+      "summary": "Lysa and the survey clerk open the retained order sleeve and find a return slip that names the earlier chart sheet as the listed source for the later copy, while leaving the copyist and border instruction blank. Lysa records the narrower provenance finding under her own name for the ferry master, who keeps the final departure decision in his hands because the slip does not establish the line's origin or safety.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b25fa77ae9f0ba5636fa9615a7935e37b593763067b404fd208b6a32d0070fae"
+    },
+    {
+      "chapter_index": 11,
+      "summary": "Lysa follows the earlier sheet's catalog mark into a movement register and finds a chart-room checkout carrying an identification mark the survey clerk recognizes as her own. The clerk confirms a later comparison use but cannot date the recorded handling or connect it to the pale line; Lysa reports the access evidence without accusing her or making a safety claim before the master's final departure decision.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:be4fc36b455e372ef90adb0dcc6aeff5e8e986fe17c95d8d9d2408ce934b7ae3"
+    },
+    {
+      "chapter_index": 12,
+      "summary": "At the next departure window, Lysa and the survey clerk compare a fresh, independently recorded outer-post reading with the pale line using the recovered scale key. The reading fits one border reference for that moment, narrowing the present observation without establishing the line's origin, its earlier use, or the safety of the crossing; the master records the limited result and keeps the ferry held through the current window.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:86aa5db1ed50bba0cbac062fa55a36d72aab40555d226560275c043b49a938bc"
+    },
+    {
+      "chapter_index": 13,
+      "summary": "Before the master's final departure window, Lysa checks whether the recovered scale key's surviving calibration record supports carrying the latest one-border fit backward to the disputed chart. The record preserves the key's present setting but no earlier baseline, so it cannot date or explain the pale line. Lysa signs a public supplement separating the current comparison from historical provenance and safety; the master keeps the final sailing decision in his own ledger.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:18039c20060d8517cd173b0066d1e51e46e4aa2cec6ab488489d49233a324ff4"
+    },
+    {
+      "chapter_index": 14,
+      "summary": "At the final departure window, an independent inner-post reading fits the opposite border under the key's present setting, but it was made at a different time and cannot resolve the chart's historical meaning or route safety. Lysa reports the distinction; the master chooses to depart under his own authority, and Lysa boards to witness and record what happens without claiming the chart is safe.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1a68d2e7eae7ccbe7a36400136520058189c2a25e4d51d156594649dbfdd36ba"
+    },
+    {
+      "chapter_index": 15,
+      "summary": "Lysa witnesses the ferry pass the outer post and records a visible wind change and the master's small course correction as separate, timed observations. The ferry continues without incident, but one crossing cannot establish that the disputed chart was historically correct or that later crossings are safe. The master records his operational choice; Lysa keeps her account bounded to what she saw.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b50b7a8d68dca55190df2832b84f5f434fce750573cc65644a2926220bf9a5e6"
+    },
+    {
+      "chapter_index": 16,
+      "summary": "The ferry completes this passage and reaches its landing without incident. Lysa records the arrival as the bounded outcome of the master's choice, while the master enters the correction and arrival under his own authority. The uneventful trip settles what happened on this crossing but does not explain the chart's history or establish safety for another one.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a44c48c256a9aec39827da3479d6f13a585e68611fecc7ec08092865856b6aee"
+    },
+    {
+      "chapter_index": 17,
+      "summary": "At the far landing, Lysa compares the master's separate entries for the course correction and arrival with her timed witness notes. The records confirm the sequence of this crossing while preserving their different authority and leaving the chart's history unresolved. When a passenger asks whether the crossing answers the question of a return trip, Lysa gives only the account the evidence supports, accepting that a careful answer may not provide the reassurance requested.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:931884e9022dbaf9fbaedfa7fd137a57a7691c84669bb6916f49346eeb15e109"
+    },
+    {
+      "chapter_index": 18,
+      "summary": "Lysa asks the master whether he used the disputed chart when he corrected the ferry's course. He says the action followed what he saw on the water rather than a fresh chart reading, narrowing the basis of that decision without settling the chart's history or safety. Lysa records his statement under his authority and carries forward a more precise question for the documentary search.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502"
+    },
+    {
+      "chapter_index": 19,
+      "summary": "Using the earlier sheet's catalog mark, Lysa and the survey clerk find a use slip that describes the pale line as a provisional reference to compare with a current outer-post observation. The slip has no date, receiving mark, or link showing whether its instruction traveled with the later copy. Lysa records the stated use and the missing handoff separately, leaving the chart's origin, cause, and safety open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:e6212b980b9dbfa4407016ff487fb3509222277043c9f1adad66d0a3e7049568"
+    },
+    {
+      "chapter_index": 20,
+      "summary": "Lysa and the survey clerk place the Chapter 12 comparison record beside the undated use slip. Their procedure is compatible with the slip's instruction, but neither record links the two; Lysa signs a public supplement that keeps the comparison and the missing handoff separate.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:959739563804c539cee74d13d8f603b0d9216c8fdf354407078a326e621cc951"
+    },
+    {
+      "chapter_index": 21,
+      "summary": "After the signed addendum is excerpted in the ferry office, waiting passengers treat the survey clerk's limited confirmation of the Chapter 12 comparison as proof that she followed the undated use slip. Lysa corrects that inference in public, then gives the master a usable present-tense recommendation without turning the missing handoff into a culprit or safety verdict. The master records the source of his next departure decision, while Lysa accepts being named as the person who would not certify the old line.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:fac03c0905846670f36c8c4908c88711401a6236a9ce337f3acd0e4d21f53511"
+    },
+    {
+      "chapter_index": 22,
+      "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:211e0debb6d6dc17d93f1339deb434e3939598607ce3e01757f23b69ae3783b1"
+    },
+    {
+      "chapter_index": 22,
+      "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4"
+    },
+    {
+      "chapter_index": 23,
+      "summary": "After the first crossing, Lysa asks the survey clerk directly who placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional comparison mark while using the recovered scale key, but cannot date the act or establish whether the mark's purpose traveled with the later copy. Lysa publishes the admission beside the surviving records; passengers treat it as a verdict, and she accepts the cost of naming what the clerk said without claiming more.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:262d14db52802844535aa36167fe39f25c39bfba10d3651f404695f6c09047df"
+    },
+    {
+      "chapter_index": 23,
+      "summary": "After the first crossing, Lysa asks the survey clerk directly who placed the pale line on the earlier sheet. The clerk admits she drew it as a provisional comparison mark while using the recovered scale key, but cannot date the act or establish whether the mark's purpose traveled with the later copy. Lysa publishes the admission beside the surviving records; passengers treat it as a verdict, and she accepts the cost of naming what the clerk said without claiming more.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654"
+    },
+    {
+      "chapter_index": 24,
+      "summary": "After the clerk's admission, waiting passengers treat her as responsible for every delay and demand a definitive judgment. Lysa, the master, the clerk, and the keeper separate the clerk's account of drawing the provisional line from the undated transfer and the master's independent sailing decisions, then prepare a note that will remain with both chart sheets. Lysa signs it publicly, accepting that its limits may be read as an excuse while the missing handoff remains open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:28ea6761664d98571eebc3e67255c33918f27c1842a72dee844796a18853c3df"
+    },
+    {
+      "chapter_index": 25,
+      "summary": "Lysa closes the bounded public account of the chart search: the clerk has named herself as the hand that drew the pale line for provisional comparison, while the date and later handoff remain undocumented. She records that result without turning it into a verdict about the lost crossings, and accepts that an honest ending cannot restore what the delays cost or answer what the records do not show.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c"
+    }
+  ],
+  "realized_tension": [
+    null,
+    6,
+    5,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    9,
+    8,
+    8,
+    5
+  ]
+}

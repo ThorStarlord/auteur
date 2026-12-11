@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 7,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the harbor master consult the winter-series routing index and find a route entry sending the revision packet to the North Signal Station log. The entry identifies a destination and date but names no recipient and says nothing about the packet's contents or review, so they agree to seek the station record before drawing a conclusion.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+  "chapter_index": 7,
+  "command_id": "p7-chapter-7-keep-v1",
+  "status": "complete"
+}

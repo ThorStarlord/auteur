@@ -1,0 +1,22 @@
+{
+  "repository_head": "b4012bf700db030d3a8667d3b66e3bfb5579df5b",
+  "package_source": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\src\\auteur\\__init__.py",
+  "request_id": "chapter-01-glass-hour-ch1-generation:6009469ac56bfb84",
+  "request_sha256": "6009469ac56bfb844798a76a1f45e063ac090e29b10ea9822bccabc783d49d74",
+  "response_backend": "host-agent",
+  "response_runtime": "UNAVAILABLE",
+  "response_model": "UNAVAILABLE",
+  "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\chapters\\01\\draft_v1.md",
+  "draft_sha256": "7e37023b896ce4e2689c68ab38a2a85b9c3832cab28b214831e331a9c5553dbd",
+  "draft_word_count": 4051,
+  "owner_result": {
+    "chapter_index": 1,
+    "draft_version": 1,
+    "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\chapters\\01\\draft_v1.md",
+    "metadata_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\chapters\\01\\draft_v1.meta.json",
+    "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\.auteur\\beginner\\chapter_generation\\chapter-01\\glass-hour-ch1-generation.response.json",
+    "candidate_sha256": "7e37023b896ce4e2689c68ab38a2a85b9c3832cab28b214831e331a9c5553dbd",
+    "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+    "elapsed_seconds": null
+  }
+}

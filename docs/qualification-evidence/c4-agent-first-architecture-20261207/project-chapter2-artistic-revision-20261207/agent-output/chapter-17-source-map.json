@@ -1,0 +1,58 @@
+{
+  "chapter_expression_id": "chapter_17:expression_v001",
+  "chapter_expression_lifecycle": "accepted",
+  "chapter_expression_health": "valid",
+  "chapter_expression_freshness": "fresh",
+  "chapter_expression_content_hash": "sha256:abf2a336aa4d012694f9ea710da43c73e650e85f9447da47a4ea76a4697b76f4",
+  "source_order": [
+    "separate-records",
+    "return-question"
+  ],
+  "accepted_final_sha256": "931884e9022dbaf9fbaedfa7fd137a57a7691c84669bb6916f49346eeb15e109",
+  "accepted_word_count": 3008,
+  "reconstructs_accepted_chapter_exactly": true,
+  "partition_basis": "Exact contiguous UTF-8 byte ranges in accepted Chapter Scene order; Scene partitions are separated by the accepted two-newline Chapter delimiter.",
+  "delimiter": {
+    "source_start": 5838,
+    "source_end": 5840,
+    "text": "\\n\\n"
+  },
+  "scenes": [
+    {
+      "scene_id": "separate-records",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:7b33d02452c8661a815f23415472242c69a2f2ca67d160de63bca334647f68e7",
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "separate-records:prose_v001",
+      "expression_content_hash": "sha256:d932bfb190ccccdcc5de2cc9b9a073e85658911be8f8a9a6b3a77a8ccd329c7b",
+      "expression_revision": 1,
+      "expression_lifecycle": "accepted",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "words": 1062,
+      "source_start": 0,
+      "source_end": 5838,
+      "source_text_sha256": "d932bfb190ccccdcc5de2cc9b9a073e85658911be8f8a9a6b3a77a8ccd329c7b"
+    },
+    {
+      "scene_id": "return-question",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:e0a815a9fc6fa3b74c06a8a89c7f847156acc93733549ad01085132c4e1716c6",
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "return-question:prose_v001",
+      "expression_content_hash": "sha256:27b90edffb2524feb4d61de4954f4ca389144dae6c1e82b61f88efb397b02ef8",
+      "expression_revision": 1,
+      "expression_lifecycle": "accepted",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "words": 1946,
+      "source_start": 5840,
+      "source_end": 16749,
+      "source_text_sha256": "27b90edffb2524feb4d61de4954f4ca389144dae6c1e82b61f88efb397b02ef8"
+    }
+  ]
+}

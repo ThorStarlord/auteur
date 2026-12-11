@@ -1,0 +1,40 @@
+candidate_id: limits-on-the-notice:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: limits-on-the-notice
+  revision: 1
+  content_hash: sha256:0cdf79e8634e27e424ff6217bc405f50c5bed96e382d40b759a02d8131556632
+  path: chapters\02\scenes\limits-on-the-notice.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:918152945aa1a8ceda58732fc7da94c922e4e14cb413337b176517d1b7cd0497
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Show how an accurate public note stays useful without making claims
+    about people.
+  content_boundaries: []
+content_hash: sha256:7e723d8f3fa153253c875cab4eabbb5a6f24d735b0ce5aa1aa3c659086bee01a
+generated_at: '2026-12-06T15:38:39.444183+00:00'
+accepted_at: '2026-12-06T15:39:05.883574+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

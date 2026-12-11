@@ -1,0 +1,4 @@
+Chapter chapter_11 | assembly revision 1 | draft | fresh | valid
+  leave-the-next-watch-open -> prose_v001 (fresh)
+  separate-result-from-duty -> prose_v001 (fresh)
+  post-the-bounded-note -> prose_v002 (fresh)

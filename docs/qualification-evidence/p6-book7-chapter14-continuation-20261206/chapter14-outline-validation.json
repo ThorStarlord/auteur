@@ -1,0 +1,28 @@
+{
+  "name": "chapter14-outline-validation",
+  "captured_at": "2026-12-06T19:49:43.729780+00:00",
+  "source_head": "107294993b7ea7b0ca2e197564c9ab5609aec33c",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "cartographer",
+    "validate",
+    "chapters/14/outline.yaml",
+    "--blueprint",
+    "blueprint.yaml"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter14-outline-validation.stdout.txt",
+    "bytes": 53,
+    "sha256": "31be4a71e18dfb8720ba10961c539389a4405b66878e9162db84ef4a1a998de6"
+  },
+  "stderr": {
+    "path": "chapter14-outline-validation.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

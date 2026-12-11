@@ -1,0 +1,22 @@
+id: request-the-window
+chapter_id: chapter_04
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, request desk
+goal: Obtain current permission for one monitored pressure-phase comparison.
+opposition: The previous one-tide authorization covered a different observation and does not grant another window.
+turn: The current equipment authority answers the fresh request with permission limited to the stated pressure phase, with no adjustments.
+decision: Mara accepts only the written, one-time scope and does not treat it as general access or resident participation.
+outcome: One monitored equipment-observation window is authorized; no standing permission or physical result is created.
+knowledge:
+- The previous access window ended and does not renew itself.
+- Current permission covers one pressure-phase equipment comparison only.
+- The authorization does not establish any resident's availability or intent.
+emotional_changes:
+- Mara: exposed uncertainty -> cautious relief
+- Davin: urgency -> focus on the stated limits
+arc_realizations:
+- Mara asks again instead of treating the prior offer as current consent.
+- Davin distinguishes permission for one equipment test from permission for future work.

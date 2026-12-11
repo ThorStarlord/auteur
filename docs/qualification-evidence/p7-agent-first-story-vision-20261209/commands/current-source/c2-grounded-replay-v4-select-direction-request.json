@@ -1,0 +1,8 @@
+{
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "expected_session_version": 2,
+  "command_id": "c2-grounded-replay-v4-select-trust-sharing",
+  "payload": {
+    "direction_id": "direction:6fbdcde22f1d271c"
+  }
+}

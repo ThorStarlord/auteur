@@ -1,0 +1,10 @@
+{
+  "chapter_index": 2,
+  "scene_id": "scene_02_02",
+  "command_id": "p7-ch2-investigation-scene-realization",
+  "request_id": "scene_02_02-p7-ch2-investigation-scene-realization:2a89f55fa7e21471",
+  "request_sha256": "2a89f55fa7e21471709b65ca832aa40a1a12dd61a5e8bfc66eb83cd639d1577d",
+  "request_path": ".auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization.request.json",
+  "response_path": ".auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization.response.json",
+  "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_02_02 from the exact request at .auteur/beginner/scene_realization/chapter-02/scene_02_02/p7-ch2-investigation-scene-realization.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+}

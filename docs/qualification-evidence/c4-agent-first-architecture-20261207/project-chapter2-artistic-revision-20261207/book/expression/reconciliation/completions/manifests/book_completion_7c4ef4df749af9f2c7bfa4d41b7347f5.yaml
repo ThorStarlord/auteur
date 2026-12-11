@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_7c4ef4df749af9f2c7bfa4d41b7347f5
+source_acceptance_id: book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\reconciliation\completions\book_completion_7c4ef4df749af9f2c7bfa4d41b7347f5.yaml
+  manifest: docs\qualification-evidence\c4-agent-first-architecture-20261207\project-chapter2-artistic-revision-20261207\book\expression\reconciliation\completions\manifests\book_completion_7c4ef4df749af9f2c7bfa4d41b7347f5.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

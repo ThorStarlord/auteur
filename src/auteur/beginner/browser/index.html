@@ -16,6 +16,7 @@
       <p id="workspace-meta" aria-live="polite"></p>
     </div>
     <button id="home-button" type="button" hidden>Home</button>
+    <a id="studio-button" href="/studio.html" hidden>Open in Living Story Studio</a>
   </header>
 
   <section id="home-surface" class="home-surface" aria-label="Auteur Home">
@@ -179,6 +180,53 @@
           <p id="post-draft-status" class="hint"></p>
           <p><strong>Recommended next step:</strong> <span id="post-draft-next-action"></span></p>
           <div id="post-draft-evidence"></div>
+          <section id="scene-realization-handoff" class="review-panel" hidden aria-label="Scene Realization handoff">
+            <h4>Make what happened in the Scene explicit</h4>
+            <p class="hint">Your accepted Chapter plan describes intent. Your accepted Chapter prose records what happened. Ask your agent to reconcile one planned Scene, review the proposed facts, and accept them here.</p>
+            <div id="scene-realization-scenes"></div>
+            <label for="scene-realization-scene">Planned Scene</label>
+            <select id="scene-realization-scene"></select>
+            <label id="scene-realization-passage-label" for="scene-realization-passage" hidden>Exact passage from the accepted Chapter</label>
+            <textarea id="scene-realization-passage" rows="5" hidden aria-describedby="scene-realization-passage-help"></textarea>
+            <p id="scene-realization-passage-help" class="hint" hidden>For a Chapter with multiple planned Scenes, select or paste the exact contiguous passage this Scene realizes.</p>
+            <label for="scene-realization-instruction">Clarification for your agent (optional)</label>
+            <textarea id="scene-realization-instruction" rows="2" maxlength="4000"></textarea>
+            <div class="surface-actions">
+              <button id="scene-realization-prepare" type="button" class="continue-button">Prepare a Scene Realization request</button>
+            </div>
+            <p id="scene-realization-status" class="hint" role="status" aria-live="polite"></p>
+            <section id="scene-realization-agent-handoff" hidden>
+              <p><strong>Give this request to your agent.</strong> The request is source-bound and does not accept story facts.</p>
+              <textarea id="scene-realization-agent-message" rows="3" readonly aria-label="Message for your agent"></textarea>
+              <button id="scene-realization-copy-message" type="button">Copy agent message</button>
+              <label for="scene-realization-response">Host-agent response JSON</label>
+              <textarea id="scene-realization-response" rows="5" spellcheck="false"></textarea>
+              <button id="scene-realization-review-response" type="button">Review proposal</button>
+            </section>
+            <section id="scene-realization-candidate" hidden aria-label="Proposed Scene Realization">
+              <h5>Proposed Scene facts</h5>
+              <p id="scene-realization-candidate-status" class="hint"></p>
+              <pre id="scene-realization-candidate-body"></pre>
+              <button id="scene-realization-accept" type="button" class="continue-button">Accept this Scene Realization</button>
+            </section>
+          </section>
+          <p id="post-draft-review-provider-note" class="hint" hidden>Sends this Working draft, its Chapter outline, Blueprint, and Bible to your configured provider to run Auteur's Chapter critics.</p>
+          <div class="surface-actions">
+            <button id="post-draft-run-review" type="button" hidden>Run Chapter critics</button>
+          </div>
+          <section id="artistic-revision-panel" class="review-panel" hidden aria-label="Focused artistic revision">
+            <h4>Revise this specific Working draft</h4>
+            <p class="hint">Choose any relevant accepted earlier passage and state the artistic aim. The Chapter owner will prepare a source-bound request and create a new Working version; this does not accept story facts.</p>
+            <div id="artistic-revision-expression-options"></div>
+            <label for="artistic-revision-goal">Artistic aim for this revision</label>
+            <textarea id="artistic-revision-goal" rows="3" maxlength="2000" aria-describedby="artistic-revision-goal-help"></textarea>
+            <p id="artistic-revision-goal-help" class="hint">The aim guides this revision only. It does not change accepted Story Identity, Structure, or Chapter facts.</p>
+            <div class="surface-actions">
+              <button id="artistic-revision-prepare" type="button" class="continue-button">Prepare focused revision request</button>
+            </div>
+            <p id="artistic-revision-status" class="hint" role="status" aria-live="polite"></p>
+            <div id="artistic-revision-handoff" aria-live="polite"></div>
+          </section>
           <section id="post-draft-reconcile" class="reconcile-new-elements" hidden>
             <p class="card-position">Auteur noticed the story changed while you were writing</p>
             <h4>What should Auteur do with the new material?</h4>
@@ -218,6 +266,8 @@
         </div>
         <p><strong>Continue:</strong> <span id="book-next-story-action"></span></p>
         <button id="book-open-current-chapter" type="button" class="continue-button" hidden>Open current Chapter</button>
+        <button id="book-review-copy" type="button" class="continue-button" hidden>Download a copy to review</button>
+        <p id="book-review-copy-status" class="hint" role="status" aria-live="polite"></p>
 
         <details aria-label="Technical Book details" id="book-technical-details">
           <summary>Show details</summary>
@@ -229,6 +279,12 @@
           <div id="book-publication-status"></div>
           <p class="hint" id="book-authority-status"></p>
         </details>
+      </section>
+
+      <section aria-label="Book length" class="review-panel" id="book-length-panel" hidden>
+        <p class="card-position">One optional author decision</p>
+        <h2>Choose this Book’s length</h2>
+        <div id="book-length-body"></div>
       </section>
 
       <details id="refinement-panel" aria-label="Refine story interpretation" class="composition-panel">

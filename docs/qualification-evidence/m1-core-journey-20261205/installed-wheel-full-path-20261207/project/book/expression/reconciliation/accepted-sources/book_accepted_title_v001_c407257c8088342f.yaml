@@ -1,0 +1,20 @@
+accepted_source_id: book_accepted_title_v001_c407257c8088342f
+artifact_type: accepted_book_owned_source
+owned_kind: title
+authority: accepted
+lifecycle: accepted
+book_expression_id: book_01:expression_v001
+target_id: book_01
+revision: 1
+source_decision_id: book_candidate_decision_e338b1a1b7bee4b3138a99914fef5ab0
+source_candidate_id: book_candidate_7739b55c46dfc2f9f90fa943e934380c
+candidate_type: book_title_rendering_candidate
+publication_id: book_publication_015c39b0ff7b541b
+source_book_revision: 1
+source_book_hash: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+original: The Wrong Wind
+proposed: A Mark in the Wind
+transformation:
+  id: expression.accept_book_owned_source
+  version: 1
+created_at: '2026-12-07T06:49:59.656188+00:00'

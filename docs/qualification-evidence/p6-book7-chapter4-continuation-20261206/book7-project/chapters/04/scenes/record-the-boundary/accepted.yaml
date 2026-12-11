@@ -1,0 +1,40 @@
+candidate_id: record-the-boundary:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: record-the-boundary
+  revision: 1
+  content_hash: sha256:fa5a6bcb80550eedd0127912e850b45a463165c61f6b949aa76ce5c8b09c4877
+  path: chapters\04\scenes\record-the-boundary.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:c76da9331fc19ffc890f862e2a89814c823b1ff49ef858ce0d3070e21d33fdf8
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Show the shared record carry both the authorized scope and the limits
+    of what the future reading can prove.
+  content_boundaries: []
+content_hash: sha256:215f4454fc1e70893c8d4e84b98ac268036b8ac131f9a6757759793c71e4ba2c
+generated_at: '2026-12-06T17:08:50.911370+00:00'
+accepted_at: '2026-12-06T17:09:34.518273+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

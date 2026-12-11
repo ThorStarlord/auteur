@@ -1,0 +1,70 @@
+plan_id: plan_64b5c86907d52e97804e3067
+project: book8-project
+source_ids:
+- repair_8_theme_thesis_looks_auto_generated
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:ba6ba1fae62112e61309eee692d8e8932b380ecca555fad67552ad8e44f95876
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb\book8-project\structure\proposals\repair_8_theme_thesis_looks_auto_generated.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.central_question
+    value: Which visible indicator lets the reader distinguish the scheduled clean
+      cycle from a resident wash before the explanation?
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Curiosity becomes care when a shared count names its unit before anyone
+      infers who acted; machine evidence can clarify its purpose without turning private
+      use into public evidence.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.motifs
+    value:
+    - cycle
+    - maintenance notice
+    - label
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:ba6ba1fae62112e61309eee692d8e8932b380ecca555fad67552ad8e44f95876
+  actual_hash: sha256:ba6ba1fae62112e61309eee692d8e8932b380ecca555fad67552ad8e44f95876
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-07T04:13:35.374823+00:00'
+updated_at: '2026-12-07T04:14:02.382569+00:00'

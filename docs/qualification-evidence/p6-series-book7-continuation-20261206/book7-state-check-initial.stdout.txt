@@ -1,0 +1,53 @@
++--- Story State Report ---------------------------------------+
+| Project: auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464 |
++-------------------------------------------------------+
+
+Story scope (1 finding)
+  WARNING: The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.
+    Evidence:
+      - genre = Mystery
+      - emotional_runway = medium
+      - length_class = short_story
+
+Core conflict (4 findings)
+  WARNING: Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).
+    Evidence:
+      - source: characters[1].undergoes_central_change
+      - value: Ren Ito
+  WARNING: Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).
+    Evidence:
+      - source: characters[2].undergoes_central_change
+      - value: Nessa Flores
+  WARNING: Character 'Inez Vale' has no character identity defined.
+    Evidence:
+      - character.name = Inez Vale
+      - character.identity is absent
+  WARNING: Character 'Culprit' has no character identity defined.
+    Evidence:
+      - character.name = Culprit
+      - character.identity is absent
+
+Scene outline (1 finding)
+  WARNING: Layer 7 (Scene Representation) validation was skipped because no outline was provided. Run with --outline <path> to validate scene carrier state against the Bible.
+
+Theme (4 findings)
+  WARNING: None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.
+    Evidence:
+      - theme.motifs = ['clues', 'secrets', 'shadows']
+      - No motif terms found in story engine author_text, thematic functions, or character data.
+  INFO: The emotional act tones do not reference the central thematic question. The dramatic arc may feel disconnected from the thematic inquiry.
+    Evidence:
+      - theme.central_question = What visible physical clue makes the water's route fair to infer?
+      - per_act_tones = ['Setup: Curiosity: Establishing the initial situation and the core desire: Inez wants to find why the courtyard rain basin falls….', 'Confrontation: Uncertainty: Rising conflict driven by the core resistance: Rainfall, evaporation, an unrecorded visit, and a leak….', 'Resolution: Recognition: The final confrontation, high stakes, and the ultimate transformation: Inez learns to follow water and dates before inferring a….']
+  INFO: The primary target experience ('curiosity') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.
+    Evidence:
+      - target_experience.primary = curiosity
+      - theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….
+      - main_thread.conflict = Nessa wants the garden to remain useful while protecting the unnamed resident's choice. Inez needs observations that distinguish a physical seep from use. Ren can confirm one posted date when asked, but he will not become an ongoing verifier.
+  WARNING: The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.
+    Evidence:
+      - theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….
+      - thesis matches the auto-compile template pattern
+
+10 findings total (0 error(s), 8 warning(s)).
+State report written to C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\structure\diagnostics\state_report.json

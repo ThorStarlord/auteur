@@ -1,0 +1,36 @@
+proposal_id: repair_7_theme_central_question_disconnected
+type: repair
+source_rule: theme.central_question_disconnected
+source_domain: structure
+summary: "info diagnostic theme.central_question_disconnected in report context theme:\
+  \ The emotional act tones do not reference the central thematic question. The dramatic\
+  \ arc may feel disconnected from the thematic inquiry. Evidence: theme.central_question\
+  \ = What visible physical clue makes the water's route fair to infer?; per_act_tones\
+  \ = ['Setup: Curiosity: Establishing the initial situation and the core desire:\
+  \ Inez wants to find why the courtyard rain basin falls\u2026.', 'Confrontation:\
+  \ Uncertainty: Rising conflict driven by the core resistance: Rainfall, evaporation,\
+  \ an unrecorded visit, and a leak\u2026.', 'Resolution: Recognition: The final confrontation,\
+  \ high stakes, and the ultimate transformation: Inez learns to follow water and\
+  \ dates before inferring a\u2026.']"
+options:
+- id: preserve_intent_1
+  summary: Integrate a reference to the central question into one or more act tone
+    descriptions.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: preserve_intent_2
+  summary: Ensure each act's emotional work serves the thematic question.
+  tradeoffs: Preserve-intent repair. Keeps the declared target experience and constraints
+    unless the author edits the proposal data.
+  data: {}
+- id: challenge_intent_1
+  summary: Keep act tones independent if the thematic question operates at a meta
+    level above act emotion.
+  tradeoffs: Challenge-intent repair. Reconsiders a higher-level intent or constraint
+    before the author edits the proposal data.
+  data: {}
+selection:
+  selected_option_id: ''
+  custom_data: {}
+decision: null

@@ -1,0 +1,43 @@
+{
+  "workspace_id_reused": "book11-chapter05-realization",
+  "chapter_accepted": true,
+  "projection_scenes": [
+    {
+      "scene_id": "scene_06_01",
+      "status": "draft",
+      "health": "valid",
+      "freshness": "unknown"
+    },
+    {
+      "scene_id": "scene_06_02",
+      "status": "draft",
+      "health": "valid",
+      "freshness": "unknown"
+    }
+  ],
+  "source_hash": "a2c3c72b41da2f84f63ffd1180fd2a8eb2b995e1c9548e66ebe13e978ae8b513",
+  "scene01_excerpt_sha256": "ee255ec5a728d90449c4c21ce9a222ad1d8e77f61b119b104b8d28163d501310",
+  "scene01_chars": 5714,
+  "scene01_request": {
+    "chapter_index": 6,
+    "scene_id": "scene_06_01",
+    "command_id": "book11-ch06-scene01-20261210",
+    "request_id": "scene_06_01-book11-ch06-scene01-20261210:2c690844d9d9b1f6",
+    "request_sha256": "2c690844d9d9b1f6258eecac9b8b09b46483aeeb21f8eab0eceed76939504784",
+    "request_path": ".auteur/beginner/scene_realization/chapter-06/scene_06_01/book11-ch06-scene01-20261210.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-06/scene_06_01/book11-ch06-scene01-20261210.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_06_01 from the exact request at .auteur/beginner/scene_realization/chapter-06/scene_06_01/book11-ch06-scene01-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+  },
+  "scene02_excerpt_sha256": "d44ec044c58ba60021b3c3d7c31758203bb28287b8478b5c3c7be433b7e9ae4b",
+  "scene02_chars": 14660,
+  "scene02_request": {
+    "chapter_index": 6,
+    "scene_id": "scene_06_02",
+    "command_id": "book11-ch06-scene02-20261210",
+    "request_id": "scene_06_02-book11-ch06-scene02-20261210:1786ffba9b57925b",
+    "request_sha256": "1786ffba9b57925b1a611cc57b42b2945764bdb5ecbec0c286c686f6fee8f2ed",
+    "request_path": ".auteur/beginner/scene_realization/chapter-06/scene_06_02/book11-ch06-scene02-20261210.request.json",
+    "response_path": ".auteur/beginner/scene_realization/chapter-06/scene_06_02/book11-ch06-scene02-20261210.response.json",
+    "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_06_02 from the exact request at .auteur/beginner/scene_realization/chapter-06/scene_06_02/book11-ch06-scene02-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+  }
+}

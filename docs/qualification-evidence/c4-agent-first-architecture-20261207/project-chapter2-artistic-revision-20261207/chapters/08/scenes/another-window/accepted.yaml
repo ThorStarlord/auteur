@@ -1,0 +1,44 @@
+candidate_id: another-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: another-window
+  revision: 2
+  content_hash: sha256:329c2355a840a54549953aa8cdee56e1a89e54b2b678043f4f2e02d52030cc7e
+  path: chapters\08\scenes\another-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:9ccd66328c6c44db296e89e642ad06cfaa2ee7fb3319ac0adfd639fe0923aae2
+generated_at: '2026-12-08T01:09:20.488163+00:00'
+accepted_at: '2026-12-08T01:16:52.588732+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: revalidated
+  by: simulated-author
+  at: '2026-12-08T01:16:51.526707+00:00'
+  source_revision: 2
+  source_hash: sha256:329c2355a840a54549953aa8cdee56e1a89e54b2b678043f4f2e02d52030cc7e
+realization_evidence: {}
+rejection: null
+reviewed_source: null

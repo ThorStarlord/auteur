@@ -1,0 +1,64 @@
+{
+  "chapter_expression_id": "chapter_10:expression_v001",
+  "chapter_expression_lifecycle": "accepted",
+  "chapter_expression_health": "valid",
+  "chapter_expression_freshness": "fresh",
+  "chapter_expression_content_hash": "sha256:b4a964bf87ed068bac0e708436de3092bd76b99634bb1d0cbe097165bc1ae92a",
+  "chapter_expression_validation_findings": [],
+  "source_order": [
+    "source-slip",
+    "signed-limits"
+  ],
+  "accepted_final_sha256": "b25fa77ae9f0ba5636fa9615a7935e37b593763067b404fd208b6a32d0070fae",
+  "accepted_word_count": 2913,
+  "reconstructs_accepted_chapter_exactly": true,
+  "partition_basis": "Exact contiguous UTF-8 byte ranges in accepted Chapter Scene order; the two Scene partitions are separated by the accepted two-newline Chapter delimiter.",
+  "scenes": [
+    {
+      "scene_id": "source-slip",
+      "canonical_scene_id": "source-slip",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:7fb96fab803ea9b3f69abad7b03f8ac5c74e5d6a78583ff47d20069fbbe436fa",
+      "dependencies": [
+        "blueprint",
+        "chapter_10"
+      ],
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "source-slip:prose_v001",
+      "expression_content_hash": "sha256:b04f8e6f010caea4e9b9c956a218fbb81dcae909b2b1586e9b547bbb28914177",
+      "words": 1875,
+      "validation_findings": [],
+      "expression_lifecycle": "accepted",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "source_start": 0,
+      "source_end": 10259,
+      "source_text_sha256": "b04f8e6f010caea4e9b9c956a218fbb81dcae909b2b1586e9b547bbb28914177"
+    },
+    {
+      "scene_id": "signed-limits",
+      "canonical_scene_id": "signed-limits",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:4c0fd0e656200e198b9fd96c77ca909e4455f561a243045798372a86d30be611",
+      "dependencies": [
+        "blueprint",
+        "chapter_10"
+      ],
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "signed-limits:prose_v001",
+      "expression_content_hash": "sha256:e96277ab5c4633dcd8557f9f44b0e72264b1743b0231887cf64df90998ebaea0",
+      "words": 1038,
+      "validation_findings": [],
+      "expression_lifecycle": "accepted",
+      "expression_health": "valid",
+      "expression_freshness": "fresh",
+      "source_start": 10261,
+      "source_end": 16026,
+      "source_text_sha256": "e96277ab5c4633dcd8557f9f44b0e72264b1743b0231887cf64df90998ebaea0"
+    }
+  ]
+}

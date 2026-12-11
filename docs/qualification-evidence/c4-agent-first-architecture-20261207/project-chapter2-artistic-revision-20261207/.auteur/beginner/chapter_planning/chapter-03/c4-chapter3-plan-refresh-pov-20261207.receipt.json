@@ -1,0 +1,27 @@
+{
+  "status": "accepted",
+  "chapter_index": 3,
+  "command_id": "c4-chapter3-plan-refresh-pov-20261207",
+  "candidate_id": "c4-chapter3-plan-refresh-pov-20261207",
+  "request_id": "chapter-03-plan-c4-chapter3-plan-refresh-pov-20261207:a6b95e7a85a82395",
+  "request_sha256": "a6b95e7a85a8239549bc9e3c793be738b685d1de0385efd7ebb755852c598308",
+  "source_fingerprint": "f2eb84e3c9cd1e62cc6b26f45ccdcc5145fcc8e6a120df6ca8e0a4189be69e7c",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-03/c4-chapter3-plan-refresh-pov-20261207.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-03/c4-chapter3-plan-refresh-pov-20261207.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-03/c4-chapter3-plan-refresh-pov-20261207.candidate.yaml",
+  "candidate_sha256": "742f70db8537edad5d696538137b0b126e31924299187b9b4d6df9b167103df8",
+  "response_sha256": "a780539e55ddb226dfcb97284d6fff82685c6f6359bb9ead4f80b6b6400f1b1f",
+  "acceptance_command_id": "accept-c4-chapter3-plan-refresh-pov-20261207",
+  "accepted_artifact_id": "chapter_03",
+  "accepted_revision": 3,
+  "accepted_artifact_content_hash": "sha256:205dd0a9fe6268ece24ed2edb093e42b67847c1e500e0448e4438f2e68a0b446",
+  "accepted_content_sha256": "742f70db8537edad5d696538137b0b126e31924299187b9b4d6df9b167103df8"
+}

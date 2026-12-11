@@ -1,0 +1,274 @@
+{
+  "scene_02_01": {
+    "request_id": "scene_02_01-book11-ch02-scene01:3a01ae059df6c511",
+    "request_sha256": "3a01ae059df6c511cad5b43875e483ef9cfb5f018d5abd8364915bf25cd5077a",
+    "response": {
+      "schema": "auteur_host_agent_response_v1",
+      "request_id": "scene_02_01-book11-ch02-scene01:3a01ae059df6c511",
+      "candidate_id": "scene_02_01-book11-ch02-scene01",
+      "request_sha256": "3a01ae059df6c511cad5b43875e483ef9cfb5f018d5abd8364915bf25cd5077a",
+      "text": "{\"id\":\"scene_02_01\",\"chapter_id\":\"chapter_02\",\"status\":\"ready\",\"narrative_position\":1,\"story_time\":\"Chapter 2, same morning; the first walkway comparison\",\"temporal_relation\":null,\"pov_character_id\":\"inez_vale\",\"participants\":[\"inez_vale\"],\"goal\":{\"actor_id\":\"inez_vale\",\"objective\":\"Compare the hand-held ribbon, courtyard ribbon, and visible vane from the public walkway.\",\"rationale\":\"Test the mismatch from ground level without choosing a cause in advance.\"},\"opposition\":{\"source_id\":\"external\",\"pressure\":\"Intermittent gusts and different observation positions make the readings difficult to compare directly.\",\"rationale\":\"The instruments do not share a height or location, and the gusts do not arrive as controlled trials.\"},\"turn\":{\"type\":\"discovery\",\"event\":\"During one gust, the hand-held ribbon and visible vane point west while the courtyard ribbon curls inward.\",\"impact\":\"The difference may depend on observation position, but this reading does not identify its cause.\"},\"decision\":{\"actor_id\":\"inez_vale\",\"choice\":\"Record each observation with its location and keep the physical explanation open.\",\"rationale\":\"One approximate gust is not enough to establish a fault or a single cause.\"},\"outcome\":{\"result\":\"partial\",\"knowledge_added\":[\"In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.\"],\"knowledge_questioned\":[\"This single comparison identifies a faulty vane or establishes one physical cause for the mismatch.\"],\"emotional_shifts\":{\"inez_vale\":\"attentive curiosity becomes more cautious as she records the limits of the reading\"},\"consequences\":[\"A later comparison can examine position and timing without treating any one reading as a verdict.\"],\"arc_beats_realized\":[]},\"entry_state\":{\"knowledge\":[{\"what\":\"From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.\",\"how_known\":\"perceived\",\"degree\":\"certain\",\"source\":\"chapter_position\"}],\"emotional\":{\"curiosity\":{\"state\":\"attentive curiosity\",\"intensity\":\"moderate\",\"rationale\":null}}},\"exit_state\":{\"knowledge\":[{\"what\":\"From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.\",\"how_known\":\"perceived\",\"degree\":\"certain\",\"source\":\"chapter_position\"},{\"what\":\"In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.\",\"how_known\":\"perceived\",\"degree\":\"probable\",\"source\":\"chapter_position\"}],\"emotional\":{\"curiosity\":{\"state\":\"cautious curiosity\",\"intensity\":\"moderate\",\"rationale\":null}}},\"realizes_arc_beats\":[],\"setups_created\":[],\"payoffs_triggered\":[],\"notes\":\"The accepted passage supports a ground-level comparison only. It does not establish a roof or maintenance entry, instrument fault, or airflow cause.\",\"tags\":[\"comparison\",\"bounded-evidence\"]}",
+      "backend": "host-agent",
+      "runtime": "Codex",
+      "model": "GPT-6",
+      "completed_at": "2026-12-10T04:11:53.058446+00:00",
+      "elapsed_seconds": null
+    },
+    "completion": {
+      "chapter_index": 2,
+      "scene_id": "scene_02_01",
+      "command_id": "book11-ch02-scene01",
+      "candidate": {
+        "id": "scene_02_01",
+        "chapter_id": "chapter_02",
+        "status": "ready",
+        "narrative_position": 1,
+        "story_time": "Chapter 2, same morning; the first walkway comparison",
+        "temporal_relation": null,
+        "pov_character_id": "inez_vale",
+        "participants": [
+          "inez_vale"
+        ],
+        "goal": {
+          "actor_id": "inez_vale",
+          "objective": "Compare the hand-held ribbon, courtyard ribbon, and visible vane from the public walkway.",
+          "rationale": "Test the mismatch from ground level without choosing a cause in advance."
+        },
+        "opposition": {
+          "source_id": "external",
+          "pressure": "Intermittent gusts and different observation positions make the readings difficult to compare directly.",
+          "rationale": "The instruments do not share a height or location, and the gusts do not arrive as controlled trials."
+        },
+        "turn": {
+          "type": "discovery",
+          "event": "During one gust, the hand-held ribbon and visible vane point west while the courtyard ribbon curls inward.",
+          "impact": "The difference may depend on observation position, but this reading does not identify its cause."
+        },
+        "decision": {
+          "actor_id": "inez_vale",
+          "choice": "Record each observation with its location and keep the physical explanation open.",
+          "rationale": "One approximate gust is not enough to establish a fault or a single cause."
+        },
+        "outcome": {
+          "result": "partial",
+          "knowledge_added": [
+            "In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward."
+          ],
+          "knowledge_questioned": [
+            "This single comparison identifies a faulty vane or establishes one physical cause for the mismatch."
+          ],
+          "emotional_shifts": {
+            "inez_vale": "attentive curiosity becomes more cautious as she records the limits of the reading"
+          },
+          "consequences": [
+            "A later comparison can examine position and timing without treating any one reading as a verdict."
+          ],
+          "arc_beats_realized": []
+        },
+        "entry_state": {
+          "knowledge": [
+            {
+              "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+              "how_known": "perceived",
+              "degree": "certain",
+              "source": "chapter_position"
+            }
+          ],
+          "emotional": {
+            "curiosity": {
+              "state": "attentive curiosity",
+              "intensity": "moderate",
+              "rationale": null
+            }
+          }
+        },
+        "exit_state": {
+          "knowledge": [
+            {
+              "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+              "how_known": "perceived",
+              "degree": "certain",
+              "source": "chapter_position"
+            },
+            {
+              "what": "In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.",
+              "how_known": "perceived",
+              "degree": "probable",
+              "source": "chapter_position"
+            }
+          ],
+          "emotional": {
+            "curiosity": {
+              "state": "cautious curiosity",
+              "intensity": "moderate",
+              "rationale": null
+            }
+          }
+        },
+        "realizes_arc_beats": [],
+        "setups_created": [],
+        "payoffs_triggered": [],
+        "notes": "The accepted passage supports a ground-level comparison only. It does not establish a roof or maintenance entry, instrument fault, or airflow cause.",
+        "tags": [
+          "comparison",
+          "bounded-evidence"
+        ]
+      },
+      "candidate_status": "awaiting_author_acceptance",
+      "candidate_sha256": "d86e664084aca3143e81759aca3e616ff81fd7c0ec110e166e8354d680ff11cd",
+      "replayed": false
+    },
+    "knowledge_validation": {
+      "valid": true,
+      "violations": []
+    }
+  },
+  "scene_02_02": {
+    "request_id": "scene_02_02-book11-ch02-scene02:8de60b39b2bd9bdd",
+    "request_sha256": "8de60b39b2bd9bdd5baf06a8414150146110c963f6b84a0f18b930a73c438842",
+    "response": {
+      "schema": "auteur_host_agent_response_v1",
+      "request_id": "scene_02_02-book11-ch02-scene02:8de60b39b2bd9bdd",
+      "candidate_id": "scene_02_02-book11-ch02-scene02",
+      "request_sha256": "8de60b39b2bd9bdd5baf06a8414150146110c963f6b84a0f18b930a73c438842",
+      "text": "{\"id\":\"scene_02_02\",\"chapter_id\":\"chapter_02\",\"status\":\"ready\",\"narrative_position\":2,\"story_time\":\"Chapter 2, same morning; after the first walkway comparison\",\"temporal_relation\":{\"parallel_with\":[],\"follows_scene\":\"scene_02_01\"},\"pov_character_id\":\"inez_vale\",\"participants\":[\"inez_vale\",\"nessa_flores\"],\"goal\":{\"actor_id\":\"inez_vale\",\"objective\":\"Record the next movement accurately and receive Nessa's freely offered observation without extending it into a request.\",\"rationale\":\"A second observation may help describe sequence, while Nessa's participation remains her choice.\"},\"opposition\":{\"source_id\":\"inez_vale\",\"pressure\":\"Inez would benefit from another controlled reading, but asking Nessa to stay or repeat herself could turn one passing contribution into an obligation; gust timing also remains variable.\",\"rationale\":\"The evidence and the relationship both need bounded interpretation.\"},\"turn\":{\"type\":\"discovery\",\"event\":\"Nessa independently says that the hand-held ribbon moved before the courtyard ribbon turned back.\",\"impact\":\"Her one public observation adds a bounded account of sequence, but does not establish why the readings differ.\"},\"decision\":{\"actor_id\":\"inez_vale\",\"choice\":\"Record Nessa's source and exact scope, tell her she has enough for this pass, and let her continue on her way.\",\"rationale\":\"An observation can be received without asking for further time or assigning future work.\"},\"outcome\":{\"result\":\"partial\",\"knowledge_added\":[\"During a later gust, the hand-held ribbon moved before the courtyard ribbon turned back while the vane held its previous angle.\",\"Nessa freely reported that she saw the hand-held ribbon move before the courtyard ribbon turned back.\"],\"knowledge_questioned\":[\"A second observer's agreement proves the physical cause or makes Nessa responsible for continuing the observations.\"],\"emotional_shifts\":{\"inez_vale\":\"guardedness eases into tentative ease while her evidentiary boundary remains intact\"},\"consequences\":[\"Any next comparison remains Inez's choice and does not depend on Nessa returning.\"],\"arc_beats_realized\":[]},\"entry_state\":{\"knowledge\":[{\"what\":\"From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.\",\"how_known\":\"perceived\",\"degree\":\"certain\",\"source\":\"chapter_position\"},{\"what\":\"In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.\",\"how_known\":\"perceived\",\"degree\":\"probable\",\"source\":\"chapter_position\"}],\"emotional\":{\"curiosity\":{\"state\":\"cautious curiosity\",\"intensity\":\"moderate\",\"rationale\":null}}},\"exit_state\":{\"knowledge\":[{\"what\":\"From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.\",\"how_known\":\"perceived\",\"degree\":\"certain\",\"source\":\"chapter_position\"},{\"what\":\"In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.\",\"how_known\":\"perceived\",\"degree\":\"probable\",\"source\":\"chapter_position\"},{\"what\":\"During a later gust, the hand-held ribbon moved before the courtyard ribbon turned back while the vane held its previous angle.\",\"how_known\":\"perceived\",\"degree\":\"probable\",\"source\":\"chapter_position\"},{\"what\":\"Nessa freely reported that she saw the hand-held ribbon move before the courtyard ribbon turned back.\",\"how_known\":\"external_source\",\"degree\":\"probable\",\"source\":\"character_id\"}],\"emotional\":{\"curiosity\":{\"state\":\"tentative ease with the cause still open\",\"intensity\":\"moderate\",\"rationale\":null}}},\"realizes_arc_beats\":[],\"setups_created\":[],\"payoffs_triggered\":[],\"notes\":\"Only the public observation is attributed to Nessa. No career choice, private intention, continuing role, or access to private/roof spaces is inferred.\",\"tags\":[\"shared-observation\",\"bounded-evidence\",\"relationship-boundary\"]}",
+      "backend": "host-agent",
+      "runtime": "Codex",
+      "model": "GPT-6",
+      "completed_at": "2026-12-10T04:11:53.822776+00:00",
+      "elapsed_seconds": null
+    },
+    "completion": {
+      "chapter_index": 2,
+      "scene_id": "scene_02_02",
+      "command_id": "book11-ch02-scene02",
+      "candidate": {
+        "id": "scene_02_02",
+        "chapter_id": "chapter_02",
+        "status": "ready",
+        "narrative_position": 2,
+        "story_time": "Chapter 2, same morning; after the first walkway comparison",
+        "temporal_relation": {
+          "parallel_with": [],
+          "follows_scene": "scene_02_01"
+        },
+        "pov_character_id": "inez_vale",
+        "participants": [
+          "inez_vale",
+          "nessa_flores"
+        ],
+        "goal": {
+          "actor_id": "inez_vale",
+          "objective": "Record the next movement accurately and receive Nessa's freely offered observation without extending it into a request.",
+          "rationale": "A second observation may help describe sequence, while Nessa's participation remains her choice."
+        },
+        "opposition": {
+          "source_id": "inez_vale",
+          "pressure": "Inez would benefit from another controlled reading, but asking Nessa to stay or repeat herself could turn one passing contribution into an obligation; gust timing also remains variable.",
+          "rationale": "The evidence and the relationship both need bounded interpretation."
+        },
+        "turn": {
+          "type": "discovery",
+          "event": "Nessa independently says that the hand-held ribbon moved before the courtyard ribbon turned back.",
+          "impact": "Her one public observation adds a bounded account of sequence, but does not establish why the readings differ."
+        },
+        "decision": {
+          "actor_id": "inez_vale",
+          "choice": "Record Nessa's source and exact scope, tell her she has enough for this pass, and let her continue on her way.",
+          "rationale": "An observation can be received without asking for further time or assigning future work."
+        },
+        "outcome": {
+          "result": "partial",
+          "knowledge_added": [
+            "During a later gust, the hand-held ribbon moved before the courtyard ribbon turned back while the vane held its previous angle.",
+            "Nessa freely reported that she saw the hand-held ribbon move before the courtyard ribbon turned back."
+          ],
+          "knowledge_questioned": [
+            "A second observer's agreement proves the physical cause or makes Nessa responsible for continuing the observations."
+          ],
+          "emotional_shifts": {
+            "inez_vale": "guardedness eases into tentative ease while her evidentiary boundary remains intact"
+          },
+          "consequences": [
+            "Any next comparison remains Inez's choice and does not depend on Nessa returning."
+          ],
+          "arc_beats_realized": []
+        },
+        "entry_state": {
+          "knowledge": [
+            {
+              "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+              "how_known": "perceived",
+              "degree": "certain",
+              "source": "chapter_position"
+            },
+            {
+              "what": "In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.",
+              "how_known": "perceived",
+              "degree": "probable",
+              "source": "chapter_position"
+            }
+          ],
+          "emotional": {
+            "curiosity": {
+              "state": "cautious curiosity",
+              "intensity": "moderate",
+              "rationale": null
+            }
+          }
+        },
+        "exit_state": {
+          "knowledge": [
+            {
+              "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+              "how_known": "perceived",
+              "degree": "certain",
+              "source": "chapter_position"
+            },
+            {
+              "what": "In one gust on the public walkway, the hand-held ribbon and visible vane pointed west while the courtyard ribbon curled inward.",
+              "how_known": "perceived",
+              "degree": "probable",
+              "source": "chapter_position"
+            },
+            {
+              "what": "During a later gust, the hand-held ribbon moved before the courtyard ribbon turned back while the vane held its previous angle.",
+              "how_known": "perceived",
+              "degree": "probable",
+              "source": "chapter_position"
+            },
+            {
+              "what": "Nessa freely reported that she saw the hand-held ribbon move before the courtyard ribbon turned back.",
+              "how_known": "external_source",
+              "degree": "probable",
+              "source": "character_id"
+            }
+          ],
+          "emotional": {
+            "curiosity": {
+              "state": "tentative ease with the cause still open",
+              "intensity": "moderate",
+              "rationale": null
+            }
+          }
+        },
+        "realizes_arc_beats": [],
+        "setups_created": [],
+        "payoffs_triggered": [],
+        "notes": "Only the public observation is attributed to Nessa. No career choice, private intention, continuing role, or access to private/roof spaces is inferred.",
+        "tags": [
+          "shared-observation",
+          "bounded-evidence",
+          "relationship-boundary"
+        ]
+      },
+      "candidate_status": "awaiting_author_acceptance",
+      "candidate_sha256": "06dd93694118e543c4c955c2601c3e752cf50ec597c80ecf3ca0db8205a2a587",
+      "replayed": false
+    },
+    "knowledge_validation": {
+      "valid": true,
+      "violations": []
+    }
+  }
+}

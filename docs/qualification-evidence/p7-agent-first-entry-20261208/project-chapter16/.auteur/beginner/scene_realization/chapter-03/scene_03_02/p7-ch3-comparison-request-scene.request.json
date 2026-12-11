@@ -1,0 +1,681 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "scene_03_02-p7-ch3-comparison-request-scene:8c4ded85f245c77a",
+  "candidate_id": "scene_03_02-p7-ch3-comparison-request-scene",
+  "role": "scene_realization",
+  "created_at": "2026-12-08T22:09:26.308689+00:00",
+  "system": "You propose one Chapter-scoped Layer 3 Scene Realization for author review. The accepted Scene Plan is structural intention; the accepted prose is evidence of what happened. Do not let prose silently revise the plan or invent unsupported times, choices, turns, knowledge, or state changes. Preserve uncertainty in notes. Return a SceneOutline JSON object matching the provided output contract. Use status 'ready' only when the prose supports every required field; otherwise return a structurally valid 'incomplete' SceneOutline. This is a working proposal and must not be treated as accepted canon.",
+  "user": "Chapter: 03; canonical Scene ID: scene_03_02.\n\nAccepted Scene Plan SHA-256: sha256:a29db7fc193b6d62d109da74b1666f5e2fb0824f2b29bae381e7d97852b4106d\n\nAccepted Chapter prose SHA-256: a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77\n\nAccepted Scene Plan (planning intent):\n{\n  \"scene_id\": \"chapter-03-comparison-request\",\n  \"pov_character\": \"Iri\",\n  \"location\": \"harbor workroom\",\n  \"summary\": \"Iri asks for a direct comparison between the earlier record and the chart revision, but the missing update note leaves the timing and cause open. She and the harbor master agree to seek a current observation before making a crossing claim.\",\n  \"key_events\": [\n    \"Iri compares the record date with the current chart date.\",\n    \"The available copy does not show who made the later change or why.\",\n    \"The harbor master keeps the crossing decision open rather than treating the older record as proof of safety.\",\n    \"Iri requests a current observation and preserves the dated discrepancy for the next comparison.\"\n  ],\n  \"character_state_changes\": [\n    {\n      \"character\": \"Iri\",\n      \"field\": \"response to incomplete evidence\",\n      \"before\": \"Wants the source record to explain the matching entries.\",\n      \"after\": \"Treats the dated difference as a lead and seeks a present observation before drawing a conclusion.\"\n    }\n  ],\n  \"arc_advancements\": [],\n  \"estimated_tension\": 5,\n  \"emotional_tone\": \"uneasy purpose\"\n}\n\nExact passage selected from accepted Chapter prose:\nThe workroom was warmer. The harbor master moved the chart away from the lamp so its surface would not curl. Iri placed her notebook beside it and read the two entries aloud. The older record belonged to a time before the revision. The chart belonged to a time after it. The update note was not in the ledger.\n\n\"If the chart was corrected, the different windows may no longer apply,\" he said.\n\n\"Or the chart may have copied something incorrectly.\"\n\n\"Or the revision may have had a reason we have not found.\"\n\n\"Yes.\"\n\nThe three sentences did not cancel one another. Iri wrote them in the margin as possibilities, not findings. Beside them she added a fourth line: a current observation is needed before either record can be used as a safety claim.\n\nThe harbor master rested both hands on the table. \"The families will hear that there are two records. They will ask why one says one thing and the chart another.\"\n\n\"We can tell them what each record says and when it was made.\"\n\n\"That leaves them with the same question.\"\n\n\"It leaves the question where it belongs.\"\n\nHe looked toward the closed door. On the other side, the town was still waiting for a decision. \"If I ask for a current observation, it will cost time.\"\n\n\"If we do not ask, we will not know whether either entry describes today.\"\n\n\"You want the observation before the launch?\"\n\nIri almost answered yes. The word arrived with the comfort of a clean instruction. She let it wait. The harbor master had the route to choose, the crew to consider, and a time he could not move. Her job was to say what the record could support, not to take his decision from him.\n\n\"I want one if there is time to get it safely,\" she said. \"I cannot tell you that it will settle the choice.\"\n\nHe nodded, but did not write anything. \"I will see what can be observed from the station.\"\n\n\"And I will ask the keeper for the update sheet.\"\n\n\"If there is one.\"\n\n\"If there is one.\"\n\nIri turned her notebook so he could read the two columns. The dates were clear. The windows were different. The reason for the later chart was not. She left space below the missing update note for whatever evidence came next.\n\nThe harbor master picked up the chart but not the ledger. He would ask whether a current observation was possible at the station. Iri would request the missing update note. Neither could promise the other what they would find.\n\nFor the first time, the gap between the records felt like a place they could work in. It was not an explanation, and it was not safe ground. But it had a date, a source, and a missing update note they could ask for by name.\n\n\nAuthor's revision instruction:\nRepresent only this accepted prose and the accepted Chapter plan. Keep cause, current safety, culprit, and crossing outcome unresolved.\n\nThere is no previous Scene Realization candidate.\n\nReturn the SceneOutline JSON object only. Do not return prose or a second Scene.",
+  "settings": {
+    "temperature": 0.2,
+    "max_tokens": 6000
+  },
+  "request_sha256": "8c4ded85f245c77a41da1a94d0e9f7810bad6977b41e0bdb7cee699705c3771b",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "Layer 3 Scene Realization",
+    "json_schema": {
+      "$defs": {
+        "ArcBeatRealization": {
+          "description": "Represents how an arc beat is realized in a scene outcome.\n\nAttributes:\n    beat_id: ID of the arc beat being realized (required)\n    degree: Degree of realization (full, partial, implied, deferred)",
+          "properties": {
+            "beat_id": {
+              "description": "ID of the arc beat being realized",
+              "title": "Beat Id",
+              "type": "string"
+            },
+            "degree": {
+              "description": "Degree of realization",
+              "enum": [
+                "full",
+                "partial",
+                "implied",
+                "deferred"
+              ],
+              "title": "Degree",
+              "type": "string"
+            }
+          },
+          "required": [
+            "beat_id",
+            "degree"
+          ],
+          "title": "ArcBeatRealization",
+          "type": "object"
+        },
+        "Decision": {
+          "description": "Represents a critical decision made within a scene.\n\nA decision is a choice point where a character commits to a course of action.\nIt captures what they chose and why.\n\nAttributes:\n    actor_id: Character ID making the decision (required)\n    choice: What they choose (required)\n    rationale: Why they choose it (optional, for coherence and motivation)",
+          "properties": {
+            "actor_id": {
+              "description": "Character ID making the decision",
+              "title": "Actor Id",
+              "type": "string"
+            },
+            "choice": {
+              "description": "What they choose (description)",
+              "title": "Choice",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they choose it (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "actor_id",
+            "choice"
+          ],
+          "title": "Decision",
+          "type": "object"
+        },
+        "EmotionalState": {
+          "description": "A semantic emotional state at a point in the narrative.\n\nDefines emotions as semantic labels (guarded, suspicious, etc.) rather\nthan numeric scales (1-10). Intensity modulates the state but does not\nreplace it. This preserves semantic boundary #5: emotions are directional\nand semantic, not numeric.\n\nAttributes:\n    state: Semantic emotional label (author-defined, e.g., \"guarded\",\n        \"suspicious\", \"certain\", \"vulnerable\", etc.)\n    intensity: How strong this emotion is (one of:\n        'low' - present but subtle,\n        'moderate' - noticeable but controlled,\n        'high' - dominant, affecting decisions)\n    rationale: Optional author note explaining why this emotion exists\n        at this point in the scene (for author clarity only)",
+          "example": {
+            "intensity": "high",
+            "rationale": "Character suspects the protagonist is lying",
+            "state": "guarded"
+          },
+          "properties": {
+            "state": {
+              "description": "Semantic emotional label (author-defined)",
+              "minLength": 1,
+              "title": "State",
+              "type": "string"
+            },
+            "intensity": {
+              "default": "moderate",
+              "description": "Strength of this emotion",
+              "enum": [
+                "low",
+                "moderate",
+                "high"
+              ],
+              "title": "Intensity",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Author note explaining this emotional state",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "state"
+          ],
+          "title": "EmotionalState",
+          "type": "object"
+        },
+        "EntryState": {
+          "description": "State of knowledge and emotions at the start of a scene.\n\nAll fields are optional because scenes can start empty. As a scene develops,\nknowledge is added and emotions shift. The entry state establishes what\nthe character(s) knew or felt *before* the dramatic action began.\n\nAttributes:\n    knowledge: List of facts known at scene start (can be empty)\n    emotional: Dict mapping emotion names to their states at scene start\n        (can be empty)",
+          "example": {
+            "emotional": {
+              "suspicion": {
+                "intensity": "moderate",
+                "state": "suspicious"
+              }
+            },
+            "knowledge": [
+              {
+                "degree": "certain",
+                "how_known": "external_source",
+                "source": "character_id",
+                "what": "The victim was found at midnight"
+              }
+            ]
+          },
+          "properties": {
+            "knowledge": {
+              "description": "Facts known at scene start",
+              "items": {
+                "$ref": "#/$defs/KnowledgeFact"
+              },
+              "title": "Knowledge",
+              "type": "array"
+            },
+            "emotional": {
+              "additionalProperties": {
+                "$ref": "#/$defs/EmotionalState"
+              },
+              "description": "Emotional states at scene start (emotion name → state)",
+              "title": "Emotional",
+              "type": "object"
+            }
+          },
+          "title": "EntryState",
+          "type": "object"
+        },
+        "ExitState": {
+          "description": "State of knowledge and emotions at the end of a scene.\n\nWhen a scene reaches 'ready' status, the exit state must be fully defined.\nThis captures what the character(s) know and feel after the scene's dramatic\naction. Entry state + scene action = exit state.\n\nAttributes:\n    knowledge: List of facts known at scene end (union of entry + learned)\n    emotional: Dict mapping emotion names to their states at scene end",
+          "example": {
+            "emotional": {
+              "suspicion": {
+                "intensity": "high",
+                "rationale": "Scene revealed critical evidence",
+                "state": "certain"
+              }
+            },
+            "knowledge": [
+              {
+                "degree": "certain",
+                "how_known": "external_source",
+                "source": "character_id",
+                "what": "The victim was found at midnight"
+              },
+              {
+                "degree": "probable",
+                "how_known": "inferred",
+                "source": "inference",
+                "what": "The killer wore gloves to avoid leaving fingerprints"
+              }
+            ]
+          },
+          "properties": {
+            "knowledge": {
+              "description": "Facts known at scene end (entry + newly learned)",
+              "items": {
+                "$ref": "#/$defs/KnowledgeFact"
+              },
+              "title": "Knowledge",
+              "type": "array"
+            },
+            "emotional": {
+              "additionalProperties": {
+                "$ref": "#/$defs/EmotionalState"
+              },
+              "description": "Emotional states at scene end (emotion name → state)",
+              "title": "Emotional",
+              "type": "object"
+            }
+          },
+          "title": "ExitState",
+          "type": "object"
+        },
+        "Goal": {
+          "description": "Represents a goal pursued within a scene.\n\nA goal is what an actor wants to accomplish in the scene. It provides the\nmotivation and direction for the scene's dramatic action.\n\nAttributes:\n    actor_id: Character ID of the actor pursuing the goal (required)\n    objective: What they want to accomplish (required)\n    rationale: Why they want it (optional, for clarity and coherence checking)",
+          "properties": {
+            "actor_id": {
+              "description": "Character ID pursuing the goal",
+              "title": "Actor Id",
+              "type": "string"
+            },
+            "objective": {
+              "description": "What they want to accomplish",
+              "title": "Objective",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they want it (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "actor_id",
+            "objective"
+          ],
+          "title": "Goal",
+          "type": "object"
+        },
+        "KnowledgeFact": {
+          "description": "A single fact known or learned during or before a scene.\n\nTracks not just what is known, but how it became known and with what\ncertainty. Preserves the author's intent about knowledge mechanics.\n\nAttributes:\n    what: Description of what is known (author-written)\n    how_known: Mechanism by which knowledge was acquired (one of:\n        'learned' - direct experience/discovery,\n        'perceived' - sensory observation,\n        'inferred' - logical deduction,\n        'external_source' - told by another character or document)\n    degree: Author's certainty about this knowledge (one of:\n        'certain' - verified fact,\n        'probable' - likely but not proven,\n        'suspected' - plausible but uncertain,\n        'questioned' - actively doubted or contradicted)\n    source: Where this fact originated (one of:\n        'chapter_position' - reference to chapter scene (e.g., \"Chapter 2, Scene 3\"),\n        'character_id' - which character revealed this,\n        'document' - found in a document or letter,\n        'inference' - derived by logical chain)",
+          "example": {
+            "degree": "certain",
+            "how_known": "learned",
+            "source": "character_id",
+            "what": "The victim was poisoned with arsenic"
+          },
+          "properties": {
+            "what": {
+              "description": "Description of what is known",
+              "minLength": 1,
+              "title": "What",
+              "type": "string"
+            },
+            "how_known": {
+              "description": "Mechanism by which knowledge was acquired",
+              "enum": [
+                "learned",
+                "perceived",
+                "inferred",
+                "external_source"
+              ],
+              "title": "How Known",
+              "type": "string"
+            },
+            "degree": {
+              "default": "probable",
+              "description": "Author's certainty about this knowledge",
+              "enum": [
+                "certain",
+                "probable",
+                "suspected",
+                "questioned"
+              ],
+              "title": "Degree",
+              "type": "string"
+            },
+            "source": {
+              "description": "Origin point of this fact",
+              "enum": [
+                "chapter_position",
+                "character_id",
+                "document",
+                "inference"
+              ],
+              "title": "Source",
+              "type": "string"
+            }
+          },
+          "required": [
+            "what",
+            "how_known",
+            "source"
+          ],
+          "title": "KnowledgeFact",
+          "type": "object"
+        },
+        "Opposition": {
+          "description": "Represents opposition or obstacles within a scene.\n\nOpposition is what blocks the goal: another character, external force, or\ninternal conflict. It creates the dramatic tension.\n\nAttributes:\n    source_id: Character ID or \"external\" for non-character opposition (required)\n    pressure: What they do to block or resist (required)\n    rationale: Why they oppose (optional, for coherence checking)",
+          "properties": {
+            "source_id": {
+              "description": "Character ID or 'external' for non-character opposition",
+              "title": "Source Id",
+              "type": "string"
+            },
+            "pressure": {
+              "description": "What they do to block or resist",
+              "title": "Pressure",
+              "type": "string"
+            },
+            "rationale": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Why they oppose (optional)",
+              "title": "Rationale"
+            }
+          },
+          "required": [
+            "source_id",
+            "pressure"
+          ],
+          "title": "Opposition",
+          "type": "object"
+        },
+        "Outcome": {
+          "description": "Represents the result and consequences of a scene's dramatic action.\n\nAn outcome captures what actually happens as a result of goal/opposition/turn/decision,\nincluding knowledge gained, emotional changes, and ripple effects.\n\nAttributes:\n    result: Success level (success, partial, failure)\n    knowledge_added: List of new facts learned in the scene\n    knowledge_questioned: List of facts no longer trusted\n    emotional_shifts: Dict mapping character emotions to new states\n    consequences: List of ripple effects forward in the story\n    arc_beats_realized: List of arc beat realizations",
+          "properties": {
+            "result": {
+              "description": "Success level of the scene's action",
+              "enum": [
+                "success",
+                "partial",
+                "failure"
+              ],
+              "title": "Result",
+              "type": "string"
+            },
+            "knowledge_added": {
+              "description": "New facts learned in the scene",
+              "items": {
+                "type": "string"
+              },
+              "title": "Knowledge Added",
+              "type": "array"
+            },
+            "knowledge_questioned": {
+              "description": "Facts no longer trusted",
+              "items": {
+                "type": "string"
+              },
+              "title": "Knowledge Questioned",
+              "type": "array"
+            },
+            "emotional_shifts": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "How emotions changed for characters",
+              "title": "Emotional Shifts",
+              "type": "object"
+            },
+            "consequences": {
+              "description": "Ripple effects forward in the story",
+              "items": {
+                "type": "string"
+              },
+              "title": "Consequences",
+              "type": "array"
+            },
+            "arc_beats_realized": {
+              "description": "Arc beats realized in this scene",
+              "items": {
+                "$ref": "#/$defs/ArcBeatRealization"
+              },
+              "title": "Arc Beats Realized",
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "title": "Outcome",
+          "type": "object"
+        },
+        "SceneStatus": {
+          "description": "Scene development stage: draft → incomplete → ready.",
+          "enum": [
+            "draft",
+            "incomplete",
+            "ready"
+          ],
+          "title": "SceneStatus",
+          "type": "string"
+        },
+        "TemporalRelation": {
+          "additionalProperties": false,
+          "description": "Scene temporal positioning within chapter narrative.",
+          "properties": {
+            "parallel_with": {
+              "description": "Scene IDs that happen simultaneously (must be mutual)",
+              "items": {
+                "type": "string"
+              },
+              "title": "Parallel With",
+              "type": "array"
+            },
+            "follows_scene": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Scene ID that must resolve before this begins",
+              "title": "Follows Scene"
+            }
+          },
+          "title": "TemporalRelation",
+          "type": "object"
+        },
+        "Turn": {
+          "description": "Represents a turning point or plot development within a scene.\n\nA turn is an event that changes the situation: a discovery, reversal, decision,\nrevelation, or complication. It's the moment that matters.\n\nAttributes:\n    type: Type of turn (discovery, reversal, decision, revelation, complication)\n    event: What actually happens (required)\n    impact: How it changes the situation (required)",
+          "properties": {
+            "type": {
+              "description": "Type of turn event",
+              "enum": [
+                "discovery",
+                "reversal",
+                "decision",
+                "revelation",
+                "complication"
+              ],
+              "title": "Type",
+              "type": "string"
+            },
+            "event": {
+              "description": "What actually happens",
+              "title": "Event",
+              "type": "string"
+            },
+            "impact": {
+              "description": "How it changes the situation",
+              "title": "Impact",
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "event",
+            "impact"
+          ],
+          "title": "Turn",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Main container for Layer 3 scene realization.\n\nPreserves semantic boundaries:\n1. Owns chapter_id (parent reference, not ownership of content)\n2. References arc beats (not ownership)\n3. Unique narrative_position within chapter\n4. Knowledge handled separately (Task 6)\n5. Emotional states defined later (Task 2)\n\nStatus progression controls field requirements:\n- draft: minimal (id, chapter_id)\n- incomplete: core structure\n- ready: full validation-ready scene",
+      "properties": {
+        "id": {
+          "description": "Scene ID in scene_XX_YY format (XX=chapter, YY=sequence)",
+          "title": "Id",
+          "type": "string"
+        },
+        "chapter_id": {
+          "description": "Parent chapter ID (e.g., 'chapter_01'). Ownership boundary.",
+          "title": "Chapter Id",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/SceneStatus",
+          "default": "draft",
+          "description": "Development stage: draft|incomplete|ready"
+        },
+        "narrative_position": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Unique position within chapter (not incremented for parallel scenes)",
+          "title": "Narrative Position"
+        },
+        "story_time": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "When scene occurs (flexible format: 'day_3_evening' or datetime)",
+          "title": "Story Time"
+        },
+        "temporal_relation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TemporalRelation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "How this scene relates temporally to others"
+        },
+        "pov_character_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Whose perspective/POV this scene is told from. Identity reference.",
+          "title": "Pov Character Id"
+        },
+        "participants": {
+          "description": "Character IDs present in this scene. Can be empty in draft.",
+          "items": {
+            "type": "string"
+          },
+          "title": "Participants",
+          "type": "array"
+        },
+        "goal": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Goal"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Goal pursued in scene (actor, objective, rationale)"
+        },
+        "opposition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Opposition"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Opposition/obstacles (source, pressure, rationale)"
+        },
+        "turn": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Turn"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Turning point or discovery (type, event, impact)"
+        },
+        "decision": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Decision"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Critical decision made (actor, choice, rationale)"
+        },
+        "outcome": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Outcome"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Result and consequences (result, knowledge, emotions, consequences)"
+        },
+        "entry_state": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EntryState"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Knowledge and emotional state at scene start"
+        },
+        "exit_state": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExitState"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Knowledge and emotional state at scene end"
+        },
+        "realizes_arc_beats": {
+          "description": "Arc beats realized in this scene with degree of realization",
+          "items": {
+            "$ref": "#/$defs/ArcBeatRealization"
+          },
+          "title": "Realizes Arc Beats",
+          "type": "array"
+        },
+        "setups_created": {
+          "description": "Setup elements created in this scene (narrative hooks)",
+          "items": {
+            "type": "string"
+          },
+          "title": "Setups Created",
+          "type": "array"
+        },
+        "payoffs_triggered": {
+          "description": "Setup IDs from earlier scenes that are paid off here",
+          "items": {
+            "type": "string"
+          },
+          "title": "Payoffs Triggered",
+          "type": "array"
+        },
+        "notes": {
+          "default": "",
+          "description": "Drafting notes, author intent, or structural notes",
+          "title": "Notes",
+          "type": "string"
+        },
+        "tags": {
+          "description": "Categorical tags (e.g., 'reveal', 'climax')",
+          "items": {
+            "type": "string"
+          },
+          "title": "Tags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "chapter_id"
+      ],
+      "title": "SceneOutline",
+      "type": "object"
+    },
+    "json_schema_sha256": "51c2f074e767cdde0bd60bdcd1bf5065702a7598273a040765fecdcaeaf17edb"
+  }
+}

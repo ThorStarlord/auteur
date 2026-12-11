@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Mapping
 
+from auteur.blueprint import LengthClass
 from auteur.identity import StoryIdentity
 
 from .contracts import (
@@ -35,17 +36,52 @@ def _candidate_for(
     dimension: WorkingDimension,
     vocabulary: Mapping[str, tuple[str, ...]],
 ) -> tuple[str, str, MappingStrength, MappingDisposition] | None:
-    if dimension.category is DimensionCategory.PRIMARY_ENGINE:
+    if dimension.category is DimensionCategory.BOOK_LENGTH:
+        normalized = "_".join(
+            dimension.label.casefold().replace("-", " ").replace("_", " ").split()
+        )
+        try:
+            length = LengthClass(normalized)
+        except ValueError:
+            candidate = None
+        else:
+            candidate = (
+                (
+                    "story_type.length_class",
+                    length.value,
+                    MappingStrength.DIRECT_DOMAIN_MAPPING,
+                    MappingDisposition.MAPS_TO_CANON,
+                )
+                if length is not LengthClass.SERIES
+                else None
+            )
+    elif dimension.category is DimensionCategory.PRIMARY_ENGINE:
+        engine_genre = _ENGINE_GENRE.get(dimension.label)
         candidate = (
-            "story_type.genre",
-            _ENGINE_GENRE.get(dimension.label, "other"),
-            MappingStrength.DIRECT_DOMAIN_MAPPING,
-            MappingDisposition.MAPS_TO_CANON,
+            (
+                "story_type.genre",
+                engine_genre,
+                MappingStrength.DIRECT_DOMAIN_MAPPING,
+                MappingDisposition.MAPS_TO_CANON,
+            )
+            if engine_genre is not None
+            else None
+        )
+    elif dimension.category is DimensionCategory.RELATIONSHIP_THEMATIC:
+        label = dimension.label.casefold()
+        candidate = (
+            (
+                "target_experience.primary",
+                "jealous uncertainty",
+                MappingStrength.SUPPORTED_CONTRIBUTION,
+                MappingDisposition.CONTRIBUTES_TO_CANON,
+            )
+            if "betray" in label or "jealous" in label
+            else None
         )
     else:
         candidate = {
             DimensionCategory.SETTING_WORLD: ("story_type.subgenres", "superhero", MappingStrength.SUPPORTED_CONTRIBUTION, MappingDisposition.CONTRIBUTES_TO_CANON),
-            DimensionCategory.RELATIONSHIP_THEMATIC: ("target_experience.primary", "jealous uncertainty", MappingStrength.SUPPORTED_CONTRIBUTION, MappingDisposition.CONTRIBUTES_TO_CANON),
             DimensionCategory.EMOTIONAL_AESTHETIC: ("target_experience.primary", "jealous uncertainty", MappingStrength.SUPPORTED_CONTRIBUTION, MappingDisposition.CONTRIBUTES_TO_CANON),
         }.get(dimension.category)
     if candidate is None:
@@ -76,7 +112,7 @@ def map_dimension(
                 evidence_class=EvidenceClass.AUTHOR_CONFIRMED_DECISION,
                 disposition=MappingDisposition.GUIDANCE_CONTEXT,
                 review_status=MappingReviewStatus.PROPOSED,
-                rationale="The current canonical vocabulary has no legal destination for this dimension.",
+                rationale="This dimension does not support a specific canonical value yet, so it remains contextual guidance.",
                 unmapped_remainder=(dimension.label,),
             ),
         )

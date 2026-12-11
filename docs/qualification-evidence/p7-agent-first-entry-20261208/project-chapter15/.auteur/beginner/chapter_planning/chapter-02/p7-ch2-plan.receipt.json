@@ -1,0 +1,25 @@
+{
+  "status": "accepted",
+  "chapter_index": 2,
+  "command_id": "p7-ch2-plan",
+  "candidate_id": "p7-ch2-plan",
+  "request_id": "chapter-02-plan-p7-ch2-plan:85af964e6f1e62a8",
+  "request_sha256": "85af964e6f1e62a82feb39ed9cad93b5228da9217a945af4bd0e372e252ad864",
+  "source_fingerprint": "66ab2f1e7c61875f2a472a68c6b907521d58630948fd18f41fb6d4c59d8e5a32",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-02/p7-ch2-plan.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-02/p7-ch2-plan.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-02/p7-ch2-plan.candidate.yaml",
+  "candidate_sha256": "d514c58eb0b84519ff622c892e0048f53e49988007c8e80e29b91232b5e91453",
+  "response_sha256": "654a2f373118b4c508a3f86a61725b548dee0e0c043b339f0c83bf6a92892cd9",
+  "acceptance_command_id": "p7-ch2-plan-accept",
+  "accepted_artifact_id": "chapter_02",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:c96abccbc55e3abb56273cd8cd513c0343b4d173648c12f96807bced78e0052d",
+  "accepted_content_sha256": "d514c58eb0b84519ff622c892e0048f53e49988007c8e80e29b91232b5e91453"
+}

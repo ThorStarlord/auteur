@@ -1,0 +1,40 @@
+candidate_id: leave-the-next-measurement-local:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: leave-the-next-measurement-local
+  revision: 1
+  content_hash: sha256:e3ba6408a7ac7c0e08f7cac6e961724d5860f8db2c5fcb58d4563dcea0279fc8
+  path: chapters\14\scenes\leave-the-next-measurement-local.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:5178333373d9d247c006e72d9f1e2f3734daae403414c9efd1fdf4ea3a22958c
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The neighboring group chooses its own bounded authority question;
+    future participation remains open.
+  content_boundaries: []
+content_hash: sha256:71660c9d868e055b51ecc445f8572d3b117649e569996156e5a9a74859646db4
+generated_at: '2026-12-06T19:53:35.760284+00:00'
+accepted_at: '2026-12-06T19:53:59.547519+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

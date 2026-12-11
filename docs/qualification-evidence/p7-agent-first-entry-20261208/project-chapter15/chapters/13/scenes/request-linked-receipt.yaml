@@ -1,0 +1,162 @@
+id: scene_13_03
+chapter_id: chapter_13
+status: ready
+narrative_position: 3
+story_time: morning records exchange before afternoon dispatch at the harbor office
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+goal:
+  actor_id: iri
+  objective: Request the receipt counterfoil linked to the preparation order and record
+    what can be learned from the outgoing bundle.
+  rationale: Trace delivery without treating a counterfoil that has not yet been located
+    as proof of loss or concealment.
+opposition:
+  source_id: external
+  pressure: The linked counterfoil is held with weekly outgoing records and has not
+    been produced during the current exchange.
+  rationale: Filing time and receipt status are not established by the preparation
+    register alone.
+turn:
+  type: complication
+  event: The clerk agrees to search the referenced weekly bundle but cannot produce
+    the counterfoil during the current exchange.
+  impact: The search has a concrete next source, while receipt, chart contents, comparison,
+    and handling remain unresolved.
+decision:
+  actor_id: harbor_master
+  choice: Tell the families the chart remains under review and keep the crossing decision
+    in his own authority while the counterfoil is sought.
+  rationale: No verified safe window is available from the records found so far.
+outcome:
+  result: partial
+  knowledge_added:
+  - The preparation register cross-references a receipt counterfoil held with weekly
+    outgoing records.
+  - The clerk agrees to search the referenced weekly bundle but has not produced the
+    counterfoil.
+  - The counterfoil and any completed chart comparison remain unverified.
+  - The harbor master keeps the chart under review and retains the crossing decision;
+    no safe window has been verified.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: measured persistence
+    harbor_master: burdened cooperation
+  consequences:
+  - Search the weekly outgoing bundle and, if needed, the following return book for
+    the linked counterfoil.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The separate inlet labels on the copy order match the distinct labels in
+      the certified source table.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order does not contain the chart or a signed comparison against the
+      source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master accepts that the order alone does not establish correct
+      copying or his personal review.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  emotional:
+    resolve:
+      state: deliberate restraint
+      intensity: moderate
+      rationale: null
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The separate inlet labels on the copy order match the distinct labels in
+      the certified source table.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order does not contain the chart or a signed comparison against the
+      source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master accepts that the order alone does not establish correct
+      copying or his personal review.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The preparation register cross-references a receipt counterfoil held with
+      weekly outgoing records.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The clerk agrees to search the referenced weekly bundle but has not produced
+      the counterfoil.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil and any completed chart comparison remain unverified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master keeps the chart under review and retains the crossing
+      decision; no safe window has been verified.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  emotional:
+    resolve:
+      state: measured persistence
+      intensity: moderate
+      rationale: null
+    trust:
+      state: burdened cooperation
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- Search the weekly outgoing bundle for the linked receipt counterfoil.
+payoffs_triggered: []
+notes: No counterfoil has been produced yet. Its current absence does not establish
+  that it was lost or concealed; the finished chart, comparison, handler, cause, intent,
+  and safe crossing window remain unresolved.
+tags:
+- investigation
+- records
+- authority

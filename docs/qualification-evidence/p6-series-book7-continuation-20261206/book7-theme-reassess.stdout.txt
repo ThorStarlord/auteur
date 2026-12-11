@@ -1,0 +1,12 @@
+{
+  "application_id": "app_c4dd23780de01797",
+  "plan_id": "plan_2e7c5c13147b5d9448ea4afe",
+  "authority_status": "DERIVED REASSESSMENT / READ ONLY",
+  "mutates_story": false,
+  "quality_score": null,
+  "assessment_status": "resolved",
+  "source_rule": "theme.thesis_looks_auto_generated",
+  "matching_diagnostics": [],
+  "reason": "Canonical Structure analyzer no longer emits 'theme.thesis_looks_auto_generated'.",
+  "claim_scope": "This is only an exact diagnostic-rule reassessment; it is not a story-quality score and does not prove that the revision caused the result."
+}

@@ -1,0 +1,59 @@
+artifact_id: chapter_08:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_08
+  revision: 1
+  content_hash: sha256:03e975a81bc41b8914fcb483e229ce97007389262a1f4451e828b7d6b798c711
+source_scenes:
+- scene_id: station-log-entry
+  expression_candidate_id: station-log-entry:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:927f18b4ff0e360de4044e27d40249c1031076834793b5f41f64e56b9eed2164
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:e47a14b3c9aa561f33c8dd760be7aaceb594420178a88514fe8fec318a446f77
+  freshness: fresh
+  review_state: none
+- scene_id: clarification-request
+  expression_candidate_id: clarification-request:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:02a714652219aefe1b8c80f2d16f139b4c27ec240df4eae814b7598848353c4c
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:de8defd3ee7a64e05fd7cb99c9aea4ea60749445828dfe75c3af704752f1d12b
+  freshness: fresh
+  review_state: none
+- scene_id: record-the-trust-cost
+  expression_candidate_id: record-the-trust-cost:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:8e48ba84b5c18208671384d4264a9c4eb355864f5500b321e25777db7d54e033
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:91bf02a9740f156ac1e3d764a406c248fd40739f33a8090e5fdfc84d98fb2322
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- station-log-entry
+- clarification-request
+- record-the-trust-cost
+section_map:
+- section_id: station-log-entry
+  kind: scene
+  expression_revision: 1
+- section_id: clarification-request
+  kind: scene
+  expression_revision: 1
+- section_id: record-the-trust-cost
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:451ccdad2155bbbe3b2db144109f02a28a4c82af99945fa6046bda171d5d398f
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T01:06:07.897763+00:00'
+accepted_by: simulated-author

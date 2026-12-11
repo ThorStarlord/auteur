@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book7-ch1-scene-boundaries",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book7-ch1-scene-boundaries",
+  "source_fingerprint": "e8536d6803e2dd08a010c6e6a537329c3ba4e91d3768b8db68c98f9960f57bc8",
+  "request_id": "chapter-01-book7-ch1-scene-boundaries:481e894f1e095b48",
+  "request_sha256": "481e894f1e095b489ce19a3929c661895687045f589845cdfbdb35f5ef53dde8",
+  "artistic_goal": "Separate the four accepted outline scenes visibly with a scene break before the timed paper-wick test. Preserve all existing prose, events, POV, and authority boundaries.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "46215cb1ddd7627040c512579d3b99f97b4f0910774b3e2070a59b8ba5482190",
+  "response_sha256": "23aecbafa96cebd9236d5b9c23fddb7a67e7923f2c76ef1e6db1070bd5d58ff4",
+  "response_file": "book7-ch1-scene-boundaries.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

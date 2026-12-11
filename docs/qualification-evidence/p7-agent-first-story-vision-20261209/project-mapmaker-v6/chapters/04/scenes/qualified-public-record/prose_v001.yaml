@@ -1,0 +1,39 @@
+candidate_id: qualified-public-record:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: qualified-public-record
+  revision: 1
+  content_hash: sha256:7db15e9f68ae2bcb497e3b7e9b72b0cf9c09fa8c7f1e09d3f701195da3bccd26
+  path: chapters\04\scenes\qualified-public-record.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:2732aff20aaf1ca52be4f28533887e8f4ca6fb9b29403cdece39dcdd1bcb19ad
+generated_at: '2026-12-10T16:05:24.613488+00:00'
+accepted_at: '2026-12-10T16:05:25.029455+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

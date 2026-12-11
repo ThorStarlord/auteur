@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 22,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "At the next departure window, a fresh present observation gives the master a basis for one crossing while the disputed historical chart still explains neither the pale line nor its handling. Under public pressure to turn Lysa's signed account into a verdict, she keeps those questions separate, records the limit under her own name, and chooses to travel on the master's current decision. The master makes and records the operational call himself; the crossing proceeds without resolving the historical mystery.",
+      "tension": 9
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "211e0debb6d6dc17d93f1339deb434e3939598607ce3e01757f23b69ae3783b1",
+  "chapter_index": 22,
+  "command_id": "c4-simulated-author-review-chapter22-20261208-accept",
+  "status": "complete"
+}

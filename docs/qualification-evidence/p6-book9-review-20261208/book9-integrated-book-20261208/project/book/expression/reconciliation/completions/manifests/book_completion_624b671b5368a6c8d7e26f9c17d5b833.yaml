@@ -1,0 +1,11 @@
+artifact_type: book_completion_transaction_manifest
+completion_id: book_completion_624b671b5368a6c8d7e26f9c17d5b833
+source_acceptance_id: book_acceptance_b5136ea8157a1f2a04738050197d6c44
+staged_artifacts:
+- completion_record.yaml
+targets:
+  completion_record: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book9-review-20261208\book9-integrated-book-20261208\project\book\expression\reconciliation\completions\book_completion_624b671b5368a6c8d7e26f9c17d5b833.yaml
+  manifest: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book9-review-20261208\book9-integrated-book-20261208\project\book\expression\reconciliation\completions\manifests\book_completion_624b671b5368a6c8d7e26f9c17d5b833.yaml
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

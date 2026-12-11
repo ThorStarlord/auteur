@@ -1,0 +1,21 @@
+﻿id: leave-the-next-watch-open
+chapter_id: chapter_11
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor stores, notice table
+goal: Respond to a neighbor's request for a recurring watch while protecting the stores.
+opposition: One successful tide does not establish long-term performance or either character's future availability.
+turn: Mara hears her own urge to promise another watch and recognizes that it would turn concern into an assumed duty.
+decision: She asks that any later need be raised when its interval is current and leaves the next watch undecided.
+outcome: The neighbor understands that the one-tide observation does not schedule another one.
+knowledge:
+- The public observation did not include a controlled equipment measurement.
+- The earlier equipment visit has ended and does not authorize another visit.
+- A future request must have a current purpose and interval.
+emotional_changes:
+- 'Mara: relieved by the dry stores but ready to promise more protection -> cautiously willing to leave a future watch open'
+arc_realizations:
+- Mara separates care for the shared stores from an assumed recurring personal duty.
+- Davin states that public observation did not reopen the service area.

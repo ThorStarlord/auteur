@@ -1,0 +1,14 @@
+{
+  "chapter_index": 3,
+  "draft_version": 4,
+  "status": "working",
+  "candidate_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+  "generation_request_id": "chapter-03-p7-chapter-3-scene-bound-revision:b5ff6aac4446d169",
+  "generation_request_sha256": "b5ff6aac4446d169469242390bca5826502cdae0bf645d9714829be4d1256274",
+  "generation_response_sha256": "950750f232eac9b72b7150ab0376f73249298dbb36a5d4485df4d6dfb0b995f0",
+  "generation_source_fingerprint": "fc97e59a1dd5930e7d3f5928a34031938eef07c89124c982da8752c7e1b5c0a8",
+  "upstream_fingerprint": "8711fe71fd77b8bcf7fc17219faf8a32ef0c36313182b3019fda915c5fb27bdd",
+  "generation_backend": "host-agent",
+  "generation_runtime": "current-authoring-session",
+  "generation_model": "host-authored-scene-bound-revision"
+}

@@ -1,0 +1,31 @@
+A knock sounded on the open door. The mapmaker covered neither sheet.
+
+The sibling stood with a folded cloth under one arm. Their gaze moved from the dates to the unfinished route, then back again.
+
+?Could you chart the old route??
+
+?Before the next tide??
+
+?Before it.?
+
+The mapmaker waited. There was room to ask what the sibling needed the route for. The question rose and settled without being spoken. A request could be answered without making a private reason part of the record.
+
+?I can copy the marks that are supported,? the mapmaker said. ?I can leave the rest open.?
+
+The sibling looked at the blank stretch. ?Will it be clear which is which??
+
+?It can be.?
+
+That was not the same as making the route complete. The mapmaker took a clean sheet from the stack and set it between them. They copied the first mark, checked its date, then copied the next. At the place where the old line continued and the newer record did not, the mapmaker stopped the stroke. They drew a small border around the empty space, not a path through it.
+
+The sibling watched the pencil move. They did not ask for an explanation the mapmaker could not give. The mapmaker did not ask for a promise about how the copy would be used.
+
+When the page was finished, the sibling held it by its edges. The marked route was shorter than the old one. The open part was larger than either of them had wanted it to be, but it was visible.
+
+?Is this enough to start with?? the sibling asked.
+
+?It is enough to show what we know.?
+
+The sibling folded the page along its blank margin and tucked it beneath the cloth. They thanked the mapmaker, then left for the festival boards without saying more.
+
+The mapmaker returned to the two charts. The matching marks remained where they had been. So did the gap. Outside, the bell sounded once again, this time with an answer from somewhere along the harbor. The mapmaker wrote the date beneath the copy and left the cause line empty.

@@ -1,0 +1,85 @@
+plan_id: plan_a48ae78638461b535e459c11
+project: auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1
+source_ids:
+- book6-connected-whole-story-copy-repair-20261206
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:09f951b776a8195b18328e1c96fcdf1ac7f12297f03c259b1406d7688c4ea16d
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-book6-studio-20261206-1b07cda69b1740c7b553be99418a6bb1\structure\proposals\book6-connected-whole-story-copy-repair.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Curiosity becomes recognition when a dated record separates what is covered
+      from what remains the resident's choice.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.want.checkable_claims
+    value:
+    - Inez investigates why an uncovered interval and a later invitation are being
+      read as the same promise, without seeking the offerer's identity.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.change.checkable_claims
+    value:
+    - Inez accepts the record's limits as sufficient evidence.
+    - Nessa separates covered intervals, open squares, and later invitations.
+    - Ren's bounded date check motivates shared verification without recurring personal
+      duty.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+- operation_id: op_3
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: story_engine.main_thread.thematic_function
+    value: Curiosity earns recognition when the dated record distinguishes current
+      coverage, an open square, and a later invitation while leaving the resident's
+      choice private.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 3
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:09f951b776a8195b18328e1c96fcdf1ac7f12297f03c259b1406d7688c4ea16d
+  actual_hash: sha256:09f951b776a8195b18328e1c96fcdf1ac7f12297f03c259b1406d7688c4ea16d
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-06T09:25:45.597569+00:00'
+updated_at: '2026-12-06T09:26:06.033588+00:00'

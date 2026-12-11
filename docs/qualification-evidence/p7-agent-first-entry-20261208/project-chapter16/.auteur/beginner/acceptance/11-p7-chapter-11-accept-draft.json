@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 11,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "At the North Signal Station, Iri and the harbor master locate the dated source tide table named in the retained station copy. Its two inlet entries are distinct, and a separate copying instruction says to preserve them independently; the table does not show when the office chart acquired duplicate windows or who prepared the later chart.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "467e05ac3181ea9145a788718c5d9864545427b16b2d1ba3d7b2cda6563ff84e",
+  "chapter_index": 11,
+  "command_id": "p7-chapter-11-accept-draft",
+  "status": "complete"
+}

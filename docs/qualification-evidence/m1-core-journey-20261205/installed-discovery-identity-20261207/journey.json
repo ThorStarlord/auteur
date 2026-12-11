@@ -1,0 +1,54 @@
+﻿{
+  "record": "installed-discovery-identity-structure",
+  "date": "2026-12-07",
+  "source_commit": "04e97a515e4bb27a6f3eefb6d71c9a3e42d26c31",
+  "source_wheel": {
+    "filename": "auteur-1.0.0-py3-none-any.whl",
+    "sha256": "89584967fc2f601adfb50841e20bbb39d2fff102ee769c303d25131c973cb7d7"
+  },
+  "runtime": {
+    "python": "3.12.8",
+    "auteur_version": "1.0.0",
+    "import_identity": "isolated venv Lib/site-packages/auteur/__init__.py",
+    "provider": "none",
+    "server": "installed package; local HTTP; legacy default deterministic architecture and Discovery"
+  },
+  "journey": {
+    "premise": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.",
+    "guidance_genre": "mystery",
+    "selected_direction": "The outward reckoning",
+    "accepted_by_existing_owners": [
+      "story_direction",
+      "story_identity",
+      "whole_story_structure"
+    ],
+    "identity_path": "project/story_identity.yaml",
+    "identity_sha256": "40EBCB374C799E6472BD68AF1AF85501F52A9940A38AB6ED08591CF8CBD44348",
+    "structure_acceptance_command": "http-accept-structure-13",
+    "structure_fingerprint": "35c2fd974c07902a",
+    "fresh_process_recovery": {
+      "identity_and_direction": "session version 6",
+      "identity_direction_and_structure": "session version 14",
+      "navigator": "Structure complete; next action propose-outline"
+    },
+    "post_structure_working_continuation": {
+      "outline_chapters": 1,
+      "outline_accepted": true,
+      "chapter_plan_accepted": true,
+      "scene_plan_proposed": true,
+      "scene_plan_accepted": false,
+      "next_step": "prepare-draft-handoff"
+    }
+  },
+  "observed_defect_and_repair": {
+    "old_behavior": "After the accepted Story Direction, the empty-composition default path produced no mapping preview and the existing Identity acceptance owner returned HTTP 422.",
+    "repair": "On truly empty composition only, the application now previews the selected Discovery Identity candidate. Existing composition dimensions, unmapped remainders, or tensions remain fail-closed.",
+    "regression_test": "tests/test_beginner_workspace_server.py exercises the actual default-server HTTP path through the owner acceptance and canonical file write."
+  },
+  "limits": [
+    "This is a bounded local HTTP installed-package path, not browser UI or human usability evidence.",
+    "The accepted Identity retained story_type.genre=other despite guidance_genre=mystery in source commit 04e97a5; this is the observed handoff gap repaired by a later source commit and preserved as historical evidence.",
+    "A one-Chapter opening outline and plan were accepted as working continuation; no Chapter owner draft, prose, Book acceptance, or export was performed.",
+    "This does not qualify the complete 1.0 support envelope, M1, C2, C3, M6, or a release."
+  ]
+}

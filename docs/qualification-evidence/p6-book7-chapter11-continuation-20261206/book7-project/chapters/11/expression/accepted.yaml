@@ -1,0 +1,59 @@
+artifact_id: chapter_11:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_11
+  revision: 1
+  content_hash: sha256:f1f90ee013c728a58507212e98fa1d568fcb768d96047e52877ff30d8a88307e
+source_scenes:
+- scene_id: leave-the-next-watch-open
+  expression_candidate_id: leave-the-next-watch-open:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:f44302f3a5268cfce8d17c21820f48182c7e85e3c537b96df78346635dda0ea7
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:57b504373db297b92b7964e59ceed82a4af15383357d665ba3296124de099f9c
+  freshness: fresh
+  review_state: none
+- scene_id: separate-result-from-duty
+  expression_candidate_id: separate-result-from-duty:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:d0396316c9b20559d4bbc8b5cf9e7357bb81dc9dbb5e81c1b94723ffa2f5679d
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:06d488fbb2def13449ae50fe83eaa21beda04685532a7645a45e78721a8ade72
+  freshness: fresh
+  review_state: none
+- scene_id: post-the-bounded-note
+  expression_candidate_id: post-the-bounded-note:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:b2d5e5e19fbe1ef201f105f3e21d543e83b6f0a8ad67c22f390e81fade8868d4
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:e6bef4bc89dd01cfd3b254f134fbd974ac36476e3e235aa15b0303a4ff5afa6b
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- leave-the-next-watch-open
+- separate-result-from-duty
+- post-the-bounded-note
+section_map:
+- section_id: leave-the-next-watch-open
+  kind: scene
+  expression_revision: 1
+- section_id: separate-result-from-duty
+  kind: scene
+  expression_revision: 1
+- section_id: post-the-bounded-note
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:38dcade74a25666dee5ec45a8550388c1b1adad090f5a5ce7d5f513f2725e85c
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T19:12:55.893203+00:00'
+accepted_by: delegated-simulated-author

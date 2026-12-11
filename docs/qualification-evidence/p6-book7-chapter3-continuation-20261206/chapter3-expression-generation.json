@@ -1,0 +1,53 @@
+{
+  "source_commit": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null
+  },
+  "scenes": [
+    {
+      "scene_id": "compare-the-register",
+      "command": "auteur expression generate chapters/03/scenes/compare-the-register.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter3-continuation-20261206\\scene-prose-inputs\\compare-the-register.md --pov Mara --tense past --narrative-distance close --target-effect Make the missing reference in the inherited register concrete without implying cause. --executor-kind host-agent",
+      "returncode": 0,
+      "input_path": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/scene-prose-inputs/compare-the-register.md",
+      "input_sha256": "dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2",
+      "input_bytes": 1934,
+      "stdout": "compare-the-register:prose_v001\r\n",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+      "output_exists": true,
+      "output_sha256": "1e8c5dd8caaa0ae14ccf83cd64826e0ffaef116624781d897a19ccc532d705f8",
+      "output_bytes": 1949,
+      "metadata_exists": true
+    },
+    {
+      "scene_id": "test-the-wording",
+      "command": "auteur expression generate chapters/03/scenes/test-the-wording.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter3-continuation-20261206\\scene-prose-inputs\\test-the-wording.md --pov Davin --tense past --narrative-distance close --target-effect Show why exact-looking records cannot distinguish the two physical references. --executor-kind host-agent",
+      "returncode": 0,
+      "input_path": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/scene-prose-inputs/test-the-wording.md",
+      "input_sha256": "29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747",
+      "input_bytes": 1881,
+      "stdout": "test-the-wording:prose_v001\r\n",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+      "output_exists": true,
+      "output_sha256": "4f89f12a707df65b0a48f2e5ef7c61acac799b73ed85b8b8a5fdb0d0ad89280d",
+      "output_bytes": 1894,
+      "metadata_exists": true
+    },
+    {
+      "scene_id": "separate-the-evidence",
+      "command": "auteur expression generate chapters/03/scenes/separate-the-evidence.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter3-continuation-20261206\\scene-prose-inputs\\separate-the-evidence.md --pov Mara --tense past --narrative-distance close --target-effect Carry the evidence limit into a next question without renewing permission or deciding a repair. --executor-kind host-agent",
+      "returncode": 0,
+      "input_path": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/scene-prose-inputs/separate-the-evidence.md",
+      "input_sha256": "82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a",
+      "input_bytes": 1963,
+      "stdout": "separate-the-evidence:prose_v001\r\n",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+      "output_exists": true,
+      "output_sha256": "613228ab35486188cf54d0a3e69f86f62083c9fbb7648417573e9be30c3ec5e1",
+      "output_bytes": 1976,
+      "metadata_exists": true
+    }
+  ]
+}

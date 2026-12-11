@@ -1,0 +1,69 @@
+artifact_id: scene_01_02
+artifact_type: scene_realization
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:17cc37591bc406451ae002336c18d2a0191b74438474e0f7f5d9ef2b9d1fa8fb
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_01
+  projected_hash: sha256:1b4552fc072d0972a10f2feb3167858246609417c17894e7949a43cda5ac54d0
+  full_content_hash: sha256:a406a75a629ea19bd67ed9333aceae368ab09e35d8905be26d853e0f57fb3ba4
+  fields:
+  - chapters.chapter_01
+  revision: null
+- artifact_id: scene_01_01
+  artifact_type: scene_realization
+  path: chapters\01\scenes\scene_01_01.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:97de0298631c3c760d742f470fdff75391ec6b91d7160bd47ef35d6db487da8b
+  full_content_hash: sha256:97de0298631c3c760d742f470fdff75391ec6b91d7160bd47ef35d6db487da8b
+  fields: []
+  revision: 1
+- artifact_id: chapter_01
+  artifact_type: chapter_outline
+  path: chapters\01\outline.yaml
+  kind: structural
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:5b295d94200ca54fed0be267ea01476bd990301e134c69a5b6b9cdc81d238e22
+  full_content_hash: sha256:5b295d94200ca54fed0be267ea01476bd990301e134c69a5b6b9cdc81d238e22
+  fields: []
+  revision: null
+- artifact_id: chapter_01_accepted_prose
+  artifact_type: accepted_chapter_prose
+  path: chapters\01\final.md
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:301a3d38e4606545167cbed4bb7ecd78a6b509783bc114b81cea2f2a9d48325c
+  full_content_hash: sha256:301a3d38e4606545167cbed4bb7ecd78a6b509783bc114b81cea2f2a9d48325c
+  fields: []
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-10T15:27:12.141939+00:00'
+accepted_by: author
+rationale: Accepted after review in the Beginner Scene Realization handoff.

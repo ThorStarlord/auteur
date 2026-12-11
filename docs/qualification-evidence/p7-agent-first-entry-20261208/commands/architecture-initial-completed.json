@@ -1,0 +1,608 @@
+{
+  "status": "ready",
+  "changed_sources": [],
+  "downstream_changed": false,
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\" --canvas story-vision-mystery show",
+    "resume": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\" --canvas story-vision-mystery resume",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A provisional whole-story Mystery architecture with evidence-led investigation as the primary engine and shared action under uncertainty as a subordinate layer. A disputed harbor wind chart starts a repeatable cycle: fair clues revise what can be believed; changing confidence alters what the town can responsibly say or do together; the response can change trust and access to further evidence. The winter-ferry launch compresses that cycle. The architecture preserves the accepted promise of rising dread and leaves the chart's mechanics, causal responsibility, and outcome open.",
+    "nodes": [
+      {
+        "id": "genre_mystery",
+        "title": "Governing Mystery",
+        "category": "genre",
+        "summary": "The governing promise is an answerable question about why the harbor wind chart gives two neighboring inlets the same safe crossing window. A fair-clue process should let evidence, rather than coincidence or withheld essentials, resolve the competing explanations.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "reader_dread",
+        "title": "Rising dread under shared uncertainty",
+        "category": "reader_experience",
+        "summary": "Dread rises as the gap between what is known and what people need to decide narrows. The reader should feel the cost of coordinating or speaking before certainty, without being promised a particular disaster or outcome.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_investigation",
+        "title": "Primary engine: evidence-led investigation",
+        "category": "engine",
+        "summary": "The investigator wants to uncover what happened. Each meaningful clue changes the relative credibility of deliberate alteration, a copied or misread marker, and other still-open explanations. The primary change is accepting an unwelcome truth and acting on it; the answer remains earned through evidence.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_trust_exposure",
+        "title": "Resistance through trust and exposure",
+        "category": "engine",
+        "summary": "A subordinate resistance pattern within the investigation: the need for certainty presses against the cost of exposure. Misdirection or self-protection can complicate what is available to judge, and the truth may change the investigator's judgment of someone trusted. No responsible party or motive is selected.",
+        "scope": "whole_story",
+        "parent_id": "engine_investigation"
+      },
+      {
+        "id": "engine_shared_coordination",
+        "title": "Subordinate engine: action before certainty",
+        "category": "engine",
+        "summary": "Changing confidence in the chart's explanation changes whether people can act together and what the town can responsibly tell families before the truth is settled. Choices about provisional communication can affect trust and the conditions for further evidence; their concrete form remains open.",
+        "scope": "whole_story",
+        "parent_id": "engine_investigation"
+      },
+      {
+        "id": "engine_launch_window",
+        "title": "Finite launch window",
+        "category": "engine",
+        "summary": "The stated dusk launch is a bounded time window that compresses investigation and coordination. Its exact hazard, route mechanics, and effect on the opportunity to intervene remain undecided.",
+        "scope": "whole_story",
+        "parent_id": "engine_investigation"
+      },
+      {
+        "id": "evidence_chart",
+        "title": "Wind chart as disputed evidence",
+        "category": "other",
+        "summary": "The chart is both the record whose reliability is in question and a basis for a consequential shared decision. The duplicated safe-crossing window is the supplied discrepancy; how it arose and how it can be tested are open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trope_fair_clues",
+        "title": "Fair-clue logic",
+        "category": "trope",
+        "summary": "Make observations and their limits legible enough that a reader can test live explanations. The eventual account should follow from evidence available to the investigation, with interpretation distinguishable from fact.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trope_competing_explanations",
+        "title": "Competing causal explanations",
+        "category": "trope",
+        "summary": "Keep more than one account plausible for a time, including human alteration and error, while giving each a fair evidentiary test. A turn should revise what the evidence supports rather than merely delay an answer.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "aesthetic_visible_reasoning",
+        "title": "Visible evidence and inference",
+        "category": "aesthetic",
+        "summary": "Show what is observed, what is inferred, and what remains uncertain. Let pressure grow from changing evidence and the launch window rather than concealed facts or an invented hazard.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "structure_evidence_to_shared_account",
+        "title": "Evidence to shared account and action",
+        "category": "structure",
+        "summary": "Progress from a chart discrepancy through fair tests of competing accounts, into a narrowing window where uncertainty changes coordination, then toward an evidence-grounded explanation and a response. The town's account to families and the final outcome remain authorial choices.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "theme_truth_collective_action",
+        "title": "Truth in collective action",
+        "category": "theme",
+        "summary": "A provisional thematic direction: truth matters through what people can responsibly share and do together, especially when certainty arrives later than the need to act. This does not settle whether the truth should be disclosed, withheld, or acted on in any particular way.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "mystery_organizes_investigation",
+        "source": "genre_mystery",
+        "target": "engine_investigation",
+        "function": "The governing Mystery organizes the story around an answer reached through evidence."
+      },
+      {
+        "id": "chart_opens_inquiry",
+        "source": "evidence_chart",
+        "target": "engine_investigation",
+        "function": "The duplicated crossing window makes the chart's reliability answerable."
+      },
+      {
+        "id": "fair_clues_test_accounts",
+        "source": "trope_fair_clues",
+        "target": "trope_competing_explanations",
+        "function": "Legible evidence lets the reader compare explanations fairly."
+      },
+      {
+        "id": "fair_clues_advance_inquiry",
+        "source": "trope_fair_clues",
+        "target": "engine_investigation",
+        "function": "Each clue changes what the investigation can responsibly infer."
+      },
+      {
+        "id": "competing_accounts_sustain_dread",
+        "source": "trope_competing_explanations",
+        "target": "reader_dread",
+        "function": "Unsettled but testable causes keep action uncertain as time narrows."
+      },
+      {
+        "id": "investigation_exposes_trust_cost",
+        "source": "engine_investigation",
+        "target": "engine_trust_exposure",
+        "function": "Greater certainty can raise the cost of judging someone trusted."
+      },
+      {
+        "id": "self_protection_resists_inquiry",
+        "source": "engine_trust_exposure",
+        "target": "engine_investigation",
+        "function": "Misdirection and self-protection can keep evidence contested."
+      },
+      {
+        "id": "evidence_changes_shared_action",
+        "source": "engine_investigation",
+        "target": "engine_shared_coordination",
+        "function": "Changing confidence alters what people can say or do together."
+      },
+      {
+        "id": "coordination_changes_evidence_conditions",
+        "source": "engine_shared_coordination",
+        "target": "engine_investigation",
+        "function": "Responses to provisional accounts can affect trust and evidence access."
+      },
+      {
+        "id": "launch_compresses_inquiry",
+        "source": "engine_launch_window",
+        "target": "engine_investigation",
+        "function": "The stated launch bounds the time available to test explanations."
+      },
+      {
+        "id": "launch_raises_dread",
+        "source": "engine_launch_window",
+        "target": "reader_dread",
+        "function": "The shrinking window makes unresolved knowledge consequential."
+      },
+      {
+        "id": "investigation_shapes_progression",
+        "source": "engine_investigation",
+        "target": "structure_evidence_to_shared_account",
+        "function": "Revised explanations carry evidence toward an account and response."
+      },
+      {
+        "id": "coordination_shapes_progression",
+        "source": "engine_shared_coordination",
+        "target": "structure_evidence_to_shared_account",
+        "function": "Pressure to act or speak can precede settled truth."
+      },
+      {
+        "id": "progression_realizes_theme",
+        "source": "structure_evidence_to_shared_account",
+        "target": "theme_truth_collective_action",
+        "function": "The explanation matters through its effects on shared action."
+      },
+      {
+        "id": "visible_reasoning_enables_fairness",
+        "source": "aesthetic_visible_reasoning",
+        "target": "trope_fair_clues",
+        "function": "Readable evidence lets the reader evaluate deductions."
+      },
+      {
+        "id": "mystery_promises_dreadful_uncertainty",
+        "source": "genre_mystery",
+        "target": "reader_dread",
+        "function": "A fair answer remains uncertain while shared decisions approach."
+      }
+    ],
+    "phases": [
+      {
+        "id": "phase_discrepancy",
+        "title": "A shared record becomes uncertain",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Establish why the chart is relied on, then make its duplicated window an answerable discrepancy."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Give the reader a baseline for judging the chart's reliability without explaining the discrepancy."
+          }
+        ],
+        "reader_experience": "Unease begins when a relied-on record cannot safely be taken at face value.",
+        "aesthetic": "Make the supplied discrepancy visible while keeping cause and mechanics open.",
+        "narrative_function": "Open the investigation with the chart discrepancy and the need to learn what can responsibly be trusted.",
+        "transition": "The inquiry moves from noticing the discrepancy to testing explanations against evidence.",
+        "parallel_with": []
+      },
+      {
+        "id": "phase_test_accounts",
+        "title": "Evidence revises the live account",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Let fair clues strengthen, limit, or contradict live explanations.",
+              "Keep distinct causal accounts testable until evidence supports a resolution."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              },
+              {
+                "function_index": 1,
+                "trope_node_id": "trope_competing_explanations"
+              }
+            ],
+            "structural_function": "Advance through changes in what can be inferred rather than accumulating clues without consequence."
+          }
+        ],
+        "reader_experience": "Dread rises as each clue narrows some possibilities without yet settling what people should do.",
+        "aesthetic": "Keep evidence separate from inference and make any reversal retrospectively fair.",
+        "narrative_function": "Use a repeatable clue-and-revision cycle while preserving the author's open causal alternatives.",
+        "transition": "As confidence changes, the investigation begins to affect what can be shared and coordinated.",
+        "parallel_with": []
+      },
+      {
+        "id": "phase_coordination_under_uncertainty",
+        "title": "The need to speak arrives before certainty",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Keep the account evidence-bound while making the social cost of uncertainty legible."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Make uncertainty change whether people can act together and what the town can tell families before the truth is settled."
+          }
+        ],
+        "reader_experience": "The reader feels the pressure of speaking responsibly while important facts remain unsettled.",
+        "aesthetic": "Distinguish a provisional account from a verified explanation; do not imply a chosen answer.",
+        "narrative_function": "Bring the accepted collective decision pressure into the causal spine without deciding the town's message or response.",
+        "transition": "The approaching launch reduces the time available for both investigation and coordination.",
+        "parallel_with": []
+      },
+      {
+        "id": "phase_narrowing_window",
+        "title": "The launch compresses the choice",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Make a current best explanation matter to action even while its limits remain visible."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_competing_explanations"
+              }
+            ],
+            "structural_function": "Convert the stated dusk launch into a bounded decision window without inventing a hazard or intervention."
+          }
+        ],
+        "reader_experience": "Dread peaks as the chance to investigate or coordinate may narrow before certainty arrives.",
+        "aesthetic": "Compress time through the supplied launch window and the changing evidence, not an invented emergency.",
+        "narrative_function": "Force an author-selected response to incomplete knowledge before the launch, with the precise stakes and consequence unresolved.",
+        "transition": "The explanation and its chosen consequence become answerable through the final evidence and action.",
+        "parallel_with": []
+      },
+      {
+        "id": "phase_explanation_and_response",
+        "title": "Truth becomes a consequential response",
+        "order": 4,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [
+              "fear"
+            ],
+            "trope_functions": [
+              "Pay off the investigation with an explanation traceable to clues already made legible."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Resolve the evidence question and show how the accepted truth informs a response, without prescribing the outcome."
+          }
+        ],
+        "reader_experience": "Earn intellectual resolution while keeping the emotional and civic consequence grounded in what the author chooses.",
+        "aesthetic": "Make the account traceable to earlier evidence and keep its interpretation distinct from what was proved.",
+        "narrative_function": "Carry the investigation toward an explanation, an unwelcome truth the investigator must face, and a chosen response that makes the truth matter beyond private knowledge.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "What exact chart or marker mechanics created the duplicated safe-crossing window, and what evidence can establish that?",
+      "Was the chart deliberately altered, copied or misread, or made unreliable in another way?",
+      "What does the town decide to tell the families before the truth is settled?",
+      "What outcome and action follow once the investigator accepts the unwelcome truth?"
+    ],
+    "open_question_ids": [
+      "q-chart-mechanics",
+      "q-cause-of-discrepancy",
+      "q-family-account",
+      "q-outcome-and-action"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "dread_as_joint_action_pressure",
+        "interpretation": "I read the accepted primary experience of dread as fear of needing to coordinate and speak before evidence can settle, rather than fear of a specified physical catastrophe.",
+        "affects": [
+          "reader_dread",
+          "engine_shared_coordination",
+          "engine_launch_window",
+          "structure_evidence_to_shared_account"
+        ],
+        "consequences": "The emotional progression can rise through uncertainty, trust, and the approaching need to act together; no hazard, loss, or final choice is assumed.",
+        "alternative": "Dread could center more on the investigator's private judgment of someone trusted, with collective coordination playing a smaller role.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [
+      {
+        "id": "fear_under_shared_uncertainty",
+        "emotion": "fear",
+        "role": "primary",
+        "intended_effect": "Translate the accepted promise of rising dread into fear of acting together on an account that the evidence has not yet settled.",
+        "eliciting_condition": "The duplicated chart window remains unexplained while a launch approaches and the town needs to decide what can responsibly be said to families.",
+        "aesthetic_strategy": "Show the evidence and its limits plainly; let the remaining time and changing confidence carry pressure without guaranteeing harm.",
+        "provenance": "agent_proposed"
+      }
+    ],
+    "complex_emotions": [
+      {
+        "id": "dread_before_shared_decision",
+        "title": "Dread before a shared decision",
+        "basic_emotions": [
+          "fear",
+          "sadness"
+        ],
+        "context": "A contextual reading of dread: fear that an unresolved account may limit joint action, accompanied by concern for families awaiting an explanation. This does not assume injury, loss, or a particular response."
+      }
+    ],
+    "genre_contracts": [
+      {
+        "genre_node_id": "genre_mystery",
+        "role": "governing",
+        "emotion_target_ids": [
+          "fear_under_shared_uncertainty"
+        ],
+        "complex_emotion_ids": [
+          "dread_before_shared_decision"
+        ],
+        "trope_functions": [
+          "Fair clues let the reader test the live explanations and distinguish observation from inference.",
+          "Competing causal accounts stay plausible only while evidence supports them; the answer is earned rather than withheld."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "trope_fair_clues"
+          },
+          {
+            "function_index": 1,
+            "trope_node_id": "trope_competing_explanations"
+          }
+        ],
+        "narrative_engine": "Investigate why the chart gives two inlets the same safe crossing window, revise explanations through fair clues, and carry changing confidence into what the town can say or do together before the winter-ferry launch. The investigation is primary; trust and shared coordination are subordinate pressures.",
+        "structural_pattern": "Discrepancy in a relied-on record -> fair tests of competing accounts -> uncertainty changes shared communication and action -> launch window narrows -> evidence-grounded explanation and author-chosen response.",
+        "aesthetic_strategies": [
+          "Keep observation, interpretation, and provisional public account distinct.",
+          "Let each clue change the live explanation or the confidence attached to it.",
+          "Use the supplied launch window to raise pressure without inventing mechanics or consequences."
+        ],
+        "payoff_expectations": [
+          "Resolve the chart discrepancy through clues the reader can follow, while preserving the author's choice of cause until the evidence warrants it.",
+          "Show how the investigator's accepted truth informs a shared response and what is told to families, leaving the exact outcome authorial."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "candidate_request_sha256": "e5a37c6a2daec45e6a53c83accc7f860cc3653d2586b131512b3fe3f7370ebc1",
+  "review": null,
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": "accepted_story_identity",
+      "commitments": {
+        "central_engine": {
+          "change": "The protagonist accepts an unwelcome truth and acts on it.",
+          "conflict": "The need for certainty against the cost of exposure.",
+          "resistance": "The truth is buried under misdirection and self-protection.",
+          "stakes": "The protagonist's judgment of someone they trusted.",
+          "want": "Uncover what actually happened."
+        },
+        "target_experience": {
+          "avoid": [],
+          "avoided_experiences": [],
+          "primary": "dread",
+          "primary_emotional_promise": "dread",
+          "progression": "rising",
+          "secondary": [],
+          "secondary_palette": []
+        },
+        "story_type": {
+          "genre": "mystery",
+          "medium": "novel",
+          "mode": "other",
+          "subgenres": [],
+          "target_audience": "adult"
+        }
+      }
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "aesthetic_visible_reasoning",
+        "engine_investigation",
+        "engine_launch_window",
+        "engine_shared_coordination",
+        "engine_trust_exposure",
+        "evidence_chart",
+        "genre_mystery",
+        "reader_dread",
+        "structure_evidence_to_shared_account",
+        "theme_truth_collective_action",
+        "trope_competing_explanations",
+        "trope_fair_clues"
+      ],
+      "links": [
+        "chart_opens_inquiry",
+        "competing_accounts_sustain_dread",
+        "coordination_changes_evidence_conditions",
+        "coordination_shapes_progression",
+        "evidence_changes_shared_action",
+        "fair_clues_advance_inquiry",
+        "fair_clues_test_accounts",
+        "investigation_exposes_trust_cost",
+        "investigation_shapes_progression",
+        "launch_compresses_inquiry",
+        "launch_raises_dread",
+        "mystery_organizes_investigation",
+        "mystery_promises_dreadful_uncertainty",
+        "progression_realizes_theme",
+        "self_protection_resists_inquiry",
+        "visible_reasoning_enables_fairness"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "What exact chart or marker mechanics created the duplicated safe-crossing window, and what evidence can establish that?",
+        "Was the chart deliberately altered, copied or misread, or made unreliable in another way?",
+        "What does the town decide to tell the families before the truth is settled?",
+        "What outcome and action follow once the investigator accepts the unwelcome truth?"
+      ]
+    }
+  },
+  "collaboration": null,
+  "opportunities": {
+    "authority": "noncanonical_opportunity",
+    "count": 0,
+    "items": [],
+    "comparison": {
+      "governing_purpose_authority": "author_expressed",
+      "alternative_count": 0,
+      "alternatives": [],
+      "requires_author_decision": [],
+      "provisional_primary": null,
+      "working_selection_is_not_acceptance": true,
+      "note": "Artistic potential and intention fidelity are separate claims. An alternative is not better because it is more developed, and the expressed direction is not superior because it came first. Any alternative that would replace the author's purpose requires an explicit author decision. A provisional primary direction is a working selection under delegated goal discovery, never accepted Story Identity."
+    },
+    "note": "Incidental creative possibilities the agent noticed while doing the requested work. They are not defects, not required author decisions, and not accepted narrative meaning. Ignoring them is a complete response."
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 1,
+    "items": [
+      {
+        "id": "dread_as_joint_action_pressure",
+        "interpretation": "I read the accepted primary experience of dread as fear of needing to coordinate and speak before evidence can settle, rather than fear of a specified physical catastrophe.",
+        "affects": [
+          "reader_dread",
+          "engine_shared_coordination",
+          "engine_launch_window",
+          "structure_evidence_to_shared_account"
+        ],
+        "consequences": "The emotional progression can rise through uncertainty, trust, and the approaching need to act together; no hazard, loss, or final choice is assumed.",
+        "alternative": "Dread could center more on the investigator's private judgment of someone trusted, with collective coordination playing a smaller role.",
+        "author_decision_required": false
+      }
+    ],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [],
+  "question_changes": null
+}

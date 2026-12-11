@@ -1,0 +1,87 @@
+﻿{
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book9-project-20261208\\book9-project",
+  "gathered_at": "2026-12-08T15:52:52.735485+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "short_story",
+    "title": "The Missing Cue"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 1
+  },
+  "structure_diagnostics": null,
+  "scenes": {},
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Missing Cue"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "not diagnosed"
+    },
+    "realization": {
+      "complete": false,
+      "detail": "no scenes"
+    },
+    "drafting": {
+      "complete": false,
+      "detail": "no drafts"
+    },
+    "reasoning": {
+      "complete": false,
+      "detail": "0 of 1 planned Chapter accepted"
+    },
+    "reconciliation": {
+      "complete": false,
+      "detail": "not_started"
+    },
+    "acceptance": {
+      "complete": false,
+      "detail": "0 acceptances"
+    },
+    "assembly": {
+      "complete": false,
+      "detail": "missing"
+    },
+    "publishing": {
+      "complete": false,
+      "detail": "not published"
+    }
+  },
+  "current_stage": "realization",
+  "chapters": null,
+  "book": {
+    "expression": "missing",
+    "manuscript": "missing",
+    "acceptances": 0,
+    "completions": 0,
+    "latest_acceptance": null,
+    "latest_completion": null,
+    "accepted": false,
+    "proposal": null,
+    "publication": {
+      "status": "not_published",
+      "formats": [],
+      "created_at": null
+    }
+  },
+  "series": null,
+  "beginner_workspace": null,
+  "reconciliation": {
+    "status": "not_started",
+    "inspection": null,
+    "publication": null,
+    "acceptance": null,
+    "completion": null
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": null
+}

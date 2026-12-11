@@ -155,6 +155,7 @@ class TestDetectStages:
     def test_reasoning_stage(self, accepted_project: Path) -> None:
         stages = detect_stages(accepted_project)
         assert stages[4].is_complete  # reasoning (has accepted)
+        assert current_stage(stages) == WorkflowStage.RECONCILIATION
 
     def test_reconciled_stage(self, reconciled_project: Path) -> None:
         stages = detect_stages(reconciled_project)
@@ -264,6 +265,39 @@ class TestRecommendActions:
         actions = recommend_actions(stages)
         assert any("Draft" in a.label for a in actions)
 
+    def test_partially_accepted_planned_book_routes_to_next_chapter(self, tmp_path: Path) -> None:
+        from auteur.status import gather_status
+
+        from auteur.workflow.models import WorkflowStage
+
+        root = tmp_path / "partial_book"
+        _write_yaml(root / "story_identity.yaml", {"title": "Test"})
+        _write_yaml(root / "blueprint.yaml", {
+            "project_identity": {"title": "Test", "genre": "mystery"},
+            "chapters": [],
+            "structure": {"estimated_chapters": 3},
+        })
+        _write_yaml(root / "chapters" / "01" / "expression" / "accepted.yaml", {
+            "revision": 1, "source_chapter": {"artifact_id": "chapter_01"},
+        })
+        _write_yaml(root / "chapters" / "01" / "outline.yaml", {"chapter_index": 1})
+        _write_text(root / "chapters" / "01" / "draft_v1.md", "# Chapter 1")
+
+        status = gather_status(root)
+        stages = detect_stages(root, status=status)
+        actions = recommend_actions(stages, status=status, project_root=root)
+
+        assert status["stages"]["reasoning"]["complete"] is False
+        assert current_stage(stages) == WorkflowStage.REASONING
+        assert not stages[5].is_complete
+        assert not any(
+            blocker.category == BlockerCategory.UNRESOLVED_RECONCILIATION
+            for blocker in stages[5].blockers
+        )
+        assert actions[0].label == "Continue with Chapter 2"
+        assert actions[0].command == "auteur plan render blueprint.yaml 2"
+
+
     def test_all_complete_no_actions(self) -> None:
         from auteur.workflow.models import StageProgress, WorkflowStage
         stages = [
@@ -288,3 +322,113 @@ class TestRecommendActions:
         from auteur.workflow.rules import _recommend_impact_actions
         actions = _recommend_impact_actions(None)
         assert actions == []
+
+
+def _book_workflow_project(tmp_path: Path) -> Path:
+    root = tmp_path / "book_workflow"
+    _write_yaml(root / "story_identity.yaml", {"title": "Test"})
+    _write_yaml(root / "blueprint.yaml", {
+        "project_identity": {"title": "Test", "genre": "mystery"},
+        "chapters": [{"index": 1, "title": "Chapter 1"}],
+    })
+    _write_yaml(root / "chapters" / "01" / "outline.yaml", {"chapter_index": 1})
+    _write_text(root / "chapters" / "01" / "draft_v1.md", "# Chapter 1")
+    _write_yaml(root / "chapters" / "01" / "expression" / "accepted.yaml", {
+        "revision": 1, "source_chapter": {"artifact_id": "chapter_01"},
+    })
+    _write_yaml(root / "book" / "expression" / "accepted.yaml", {"revision": 1})
+    return root
+
+
+def test_new_book_acceptance_routes_to_completion_with_real_acceptance_id(tmp_path: Path) -> None:
+    import shlex
+
+    from auteur.cli_parser import build_parser
+    from auteur.workflow.models import WorkflowStage
+
+    root = _book_workflow_project(tmp_path)
+    acceptance_id = "book_acceptance_1234567890abcdef1234567890abcdef"
+    _write_yaml(
+        root / "book" / "expression" / "reconciliation" / "acceptances" / f"{acceptance_id}.yaml",
+        {"acceptance_id": acceptance_id},
+    )
+    _write_yaml(
+        root / "book" / "expression" / "accepted-book-pointer.yaml",
+        {"acceptance_id": acceptance_id},
+    )
+    status = {
+        "blocks": [],
+        "blueprint": {"planned_chapters": 1},
+        "chapters": [{"chapter_id": "chapter_01", "expression": "accepted (rev 1)"}],
+        "book": {
+            "accepted": True,
+            "acceptances": 1,
+            "publication": {"status": "not_published", "formats": []},
+        },
+        # The status projection truncates IDs for display; the current pointer
+        # remains the source for the complete owner ID used by the command.
+        "reconciliation": {"status": "accepted", "acceptance": acceptance_id[:32]},
+    }
+
+    stages = detect_stages(root, status=status)
+    actions = recommend_actions(stages, status=status, project_root=root)
+
+    assert current_stage(stages) == WorkflowStage.ASSEMBLY
+    action = next(action for action in actions if action.label == "Complete assembly")
+    assert acceptance_id in action.command
+    parsed = build_parser().parse_args(shlex.split(action.command)[1:])
+    assert parsed.expression_command == "complete-book-reconciliation"
+    assert parsed.acceptance_id == acceptance_id
+
+
+def test_completed_and_published_book_has_no_stale_assembly_action(tmp_path: Path) -> None:
+    root = _book_workflow_project(tmp_path)
+    _write_yaml(
+        root / "book" / "expression" / "reconciliation" / "completions" / "book_completion_001.yaml",
+        {"completion_id": "book_completion_001"},
+    )
+    status = {
+        "blocks": [],
+        "blueprint": {"planned_chapters": 1},
+        "chapters": [{"chapter_id": "chapter_01", "expression": "accepted (rev 1)"}],
+        "book": {
+            "accepted": True,
+            "acceptances": 1,
+            "publication": {"status": "published", "formats": ["html", "epub"]},
+        },
+        "reconciliation": {"status": "completed", "completion": "book_completion_001"},
+    }
+
+    stages = detect_stages(root, status=status)
+    actions = recommend_actions(stages, status=status, project_root=root)
+
+    assert current_stage(stages) is None
+    assert all(stage.is_complete for stage in stages)
+    assert not any(action.label == "Complete assembly" for action in actions)
+    assert not any("publishing release" in action.command for action in actions)
+
+
+def test_unpublished_book_recommends_local_html_epub_command(tmp_path: Path) -> None:
+    import shlex
+
+    from auteur.cli_parser import build_parser
+    from auteur.workflow.models import StageProgress, WorkflowStage
+
+    stages = [
+        StageProgress(stage=stage, is_complete=True)
+        for stage in WorkflowStage
+    ]
+    stages[-1].is_complete = False
+    status = {
+        "book": {"publication": {"status": "not_published", "formats": []}},
+    }
+
+    action = next(
+        action
+        for action in recommend_actions(stages, status=status)
+        if action.label == "Export accepted Book locally"
+    )
+    parsed = build_parser().parse_args(shlex.split(action.command)[1:])
+
+    assert parsed.command == "publish"
+    assert parsed.format == "html,epub"

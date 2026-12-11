@@ -1,0 +1,59 @@
+artifact_id: chapter_23:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_23
+  revision: 1
+  content_hash: sha256:deba30da3701c0d8d55412a7269042d90c8ff19fa2fb435b2b7604e9e980493e
+source_scenes:
+- scene_id: two-tides-are-not-a-promise
+  expression_candidate_id: two-tides-are-not-a-promise:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:01530b2be00ca09ef2d9bb31253dd83218111f7d58d5f822944cf12df0474642
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:cbf261168f0260bcad5e8e47f361adf6c8fbfa796c36e1b73186bae6e911d391
+  freshness: fresh
+  review_state: none
+- scene_id: make-the-legend-small
+  expression_candidate_id: make-the-legend-small:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e42c4c847b8f6bfc9010bc5e6027f64d7bf41ea50f8e20b52b4adec163bba3d6
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:c8dd9b7c64adc187bd530ba2301db409409a44a62d03ae0bba88b60ce1b67a2c
+  freshness: fresh
+  review_state: none
+- scene_id: each-card-stays-its-own
+  expression_candidate_id: each-card-stays-its-own:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:250dc7d511cb300952f1b7cc07d52c8d19fe8f758d2e190243d8c720cd31d5c2
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:dd7fcdd3dc8ac03db02c2fcc9f29373fe2ce718983db4d592205d55c549aebf7
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- two-tides-are-not-a-promise
+- make-the-legend-small
+- each-card-stays-its-own
+section_map:
+- section_id: two-tides-are-not-a-promise
+  kind: scene
+  expression_revision: 1
+- section_id: make-the-legend-small
+  kind: scene
+  expression_revision: 1
+- section_id: each-card-stays-its-own
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:df9512efcf26f2a3295aa1e0b1378a03c1cf62211b8a81a81ce8d0cfcd4b068c
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T22:06:07.519167+00:00'
+accepted_by: delegated-simulated-author

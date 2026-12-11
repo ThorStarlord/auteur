@@ -1,0 +1,38 @@
+{
+  "name": "chapter14-expression-one-position-is-not-movement-generate",
+  "captured_at": "2026-12-06T19:53:17.803283+00:00",
+  "source_head": "107294993b7ea7b0ca2e197564c9ab5609aec33c",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "expression",
+    "generate",
+    "chapters/14/scenes/one-position-is-not-movement.yaml",
+    "--text-file",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter14-continuation-20261206\\scene-prose-inputs\\one-position-is-not-movement.md",
+    "--pov",
+    "Davin",
+    "--tense",
+    "past",
+    "--narrative-distance",
+    "close",
+    "--target-effect",
+    "A named reference clarifies one position while the absent baseline keeps movement unproven.",
+    "--executor-kind",
+    "host-agent"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter14-expression-one-position-is-not-movement-generate.stdout.txt",
+    "bytes": 41,
+    "sha256": "f89d69d9455b94341e9f3b18df5ac5b2febbab9ca681039e92e2224f21d9a6cd"
+  },
+  "stderr": {
+    "path": "chapter14-expression-one-position-is-not-movement-generate.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

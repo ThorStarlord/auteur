@@ -1,0 +1,43 @@
+id: scene_05_01
+chapter_id: chapter_05
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-05-01\ncanonical_scene_id: scene_05_01\naccepted_plan_path: chapters/05/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_05\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:2221c2fd71b2d8d2ac94737d2eeec80323472c2186c5d10f9e0c27a7243c6ad6\nplan_request_id:\
+  \ chapter-05-plan-c4-chapter5-plan-20261207:7cdf72e98fe6f150\nplan_request_sha256:\
+  \ 7cdf72e98fe6f150b3cbb6629d55dba4dc4eaee3aca79dcccab6c18ccc9f7001\nscene_plan:\n\
+  \  scene_id: scene-05-01\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: Lysa and the ledger keeper check the next older register against the\
+  \ separate\n    scale-key entry. A matching reference appears with a date before\
+  \ the earlier sheet\n    returned, in conflict with the later date in the index,\
+  \ but the register does\n    not describe a transfer or name a handler.\n  key_events:\n\
+  \  - The keeper locates the same scale-key reference in a different harbor register.\n\
+  \  - Lysa records the older date and the index date in separate columns with their\n\
+  \    source pages.\n  - The register gives no recipient, chart number, or movement\
+  \ connecting the key\n    to either sheet.\n  character_state_changes:\n  - character:\
+  \ Lysa\n    field: investigation\n    before: the separate key entry has one date\
+  \ in the index and no known handler\n    after: a second register gives a conflicting\
+  \ date for the same reference, without\n      recording a transfer\n  arc_advancements:\
+  \ []\n  estimated_tension: 6\n  emotional_tone: A second record changes the chronology\
+  \ but not the explanation.\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

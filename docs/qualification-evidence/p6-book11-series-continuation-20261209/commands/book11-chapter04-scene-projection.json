@@ -1,0 +1,13 @@
+{
+  "chapter_index": 4,
+  "chapter_outline_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\04\\outline.yaml",
+  "scene_paths": [
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\04\\scenes\\scene-04-01.yaml",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella\\chapters\\04\\scenes\\scene-04-02.yaml"
+  ],
+  "scene_id_map": {
+    "scene-04-01": "scene_04_01",
+    "scene-04-02": "scene_04_02"
+  },
+  "continuation_fingerprint": "d53044a116874f33c8469356c06af8cfc0962c05bf669e5eb15b82fab2f02e71"
+}

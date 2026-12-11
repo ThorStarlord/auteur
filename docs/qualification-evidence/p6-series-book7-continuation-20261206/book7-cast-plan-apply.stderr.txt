@@ -1,0 +1,17 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 222, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 179, in main
+    return dispatch(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli_dispatch.py", line 858, in dispatch
+    print(f"  {status} {tr.target_id}: {tr.before_hash[:12]} -> {tr.after_hash[:12] if tr.after_hash else 'FAILED'}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>

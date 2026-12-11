@@ -1,0 +1,218 @@
+{
+  "project": ".",
+  "gathered_at": "2026-12-06T20:40:51.387205+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "procedural",
+    "medium": "novel",
+    "title": "The Gate at Low Tide"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 25
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 9,
+    "total": 12
+  },
+  "scenes": {
+    "total": 50,
+    "accepted": 50
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Gate at Low Tide"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 9 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "50 of 50 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "17 chapters with content"
+    },
+    "reasoning": {
+      "complete": false,
+      "detail": "not started"
+    },
+    "reconciliation": {
+      "complete": false,
+      "detail": "not_started"
+    },
+    "acceptance": {
+      "complete": false,
+      "detail": "0 acceptances"
+    },
+    "assembly": {
+      "complete": false,
+      "detail": "proposed (rev 17)"
+    },
+    "publishing": {
+      "complete": false,
+      "detail": "not published"
+    }
+  },
+  "current_stage": "reasoning",
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "04",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "05",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "06",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "07",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "08",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "09",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "10",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "11",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "12",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "13",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "14",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "15",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "16",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    },
+    {
+      "chapter_id": "17",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 3
+    }
+  ],
+  "book": {
+    "expression": "proposed (rev 17)",
+    "manuscript": "candidate (book_v017.md)",
+    "acceptances": 0,
+    "completions": 0,
+    "latest_acceptance": null,
+    "latest_completion": null,
+    "accepted": false,
+    "proposal": {
+      "expression_id": "book_01:expression_v017",
+      "revision": 17,
+      "freshness": "fresh",
+      "manuscript": "book_v017.md"
+    },
+    "publication": {
+      "status": "not_published",
+      "formats": [],
+      "created_at": null
+    }
+  },
+  "series": null,
+  "reconciliation": {
+    "status": "not_started",
+    "inspection": null,
+    "publication": null,
+    "acceptance": null,
+    "completion": null
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": "auteur expression compose-book --project . --chapter chapter_01 --chapter chapter_02 --title \"My Novel\""
+}

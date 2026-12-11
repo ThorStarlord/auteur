@@ -1,0 +1,81 @@
+{
+  "evidence_type": "current_source_read_only_reentry_of_completed_multichapter_book",
+  "recorded_at": "2026-12-08",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "head": "67c77416bafd255852f0cb148c712767f863cc24",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "remote_main_at_reentry": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "remote_branch_at_reentry": "67c77416bafd255852f0cb148c712767f863cc24",
+    "python": "3.14.3",
+    "runtime": "C:/Python314/python.exe with PYTHONPATH pinned to the current worktree src directory",
+    "package_import": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+    "prior_construction_source": "b802b310f9f15e10bebda05615314082b3e4ddc0",
+    "prior_source_is_ancestor": true,
+    "source_files_changed_since_construction": [
+      "src/auteur/beginner/browser/app.js",
+      "src/auteur/beginner/browser/index.html",
+      "src/auteur/beginner/chapter_generation.py",
+      "src/auteur/beginner/scene_realization_handoff.py",
+      "src/auteur/beginner/server.py",
+      "src/auteur/expression/pilot.py",
+      "src/auteur/series/working_book_architecture.py"
+    ]
+  },
+  "project": {
+    "retained_disposable_project": "../c4-agent-first-architecture-20261207/project-chapter2-artistic-revision-20261207",
+    "modified_by_this_reentry": false,
+    "story_identity_title": "The outward reckoning",
+    "accepted_book_title": "The Line Without a Date",
+    "planned_chapters": 25,
+    "accepted_chapter_expressions": 25,
+    "accepted_scene_realizations": 59,
+    "accepted_book_expression": "book_01:accepted_v026",
+    "accepted_book_revision": 26,
+    "accepted_book_content_sha256": "43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578",
+    "book_acceptance_id": "book_acceptance_39e46792e18f0122ddb5b9bd53ecbe8f",
+    "book_completion_count": 1,
+    "publication_formats": ["html", "epub"]
+  },
+  "reentry": {
+    "commands": [
+      {
+        "command": "auteur status --project <project> --json",
+        "exit_code": 0,
+        "output": "status.json",
+        "output_sha256": "50a93b6223d47527f9c2d4ba5df0537adedc50de1dc74537a23afdff28b65251"
+      },
+      {
+        "command": "auteur workflow status <project> --json",
+        "exit_code": 0,
+        "output": "workflow-status.json",
+        "output_sha256": "282b5d57a59682c664da4951acc6d429564a18c56f09966b16d7fac4ed08aeb3"
+      },
+      {
+        "command": "auteur workflow next <project> --json",
+        "exit_code": 0,
+        "output": "workflow-next.json",
+        "output_sha256": "8bf8bdc971b7fceaf57a1ccda17c4cc20750ad96e7e9d5d4415c21ef55a27ed"
+      }
+    ],
+    "current_stage": null,
+    "book_status": "accepted (revision 26)",
+    "reconciliation": "completed",
+    "publication_status": "published html and epub",
+    "structure_diagnostics": {"errors": 0, "warnings": 4, "total": 5},
+    "stale_artifacts": [],
+    "blocks": [],
+    "workflow_status": "All workflow stages are complete.",
+    "workflow_errors": [],
+    "workflow_next": "All stages complete; no action executed.",
+    "nonblocking_working_proposal": "The unaccepted book_01:expression_v023 proposal is stale; the accepted v026 pointer remains current.",
+    "stderr": "The known Pydantic warning about StructuredConstraint.schema shadowing a BaseModel attribute appeared in each fresh process."
+  },
+  "construction_evidence": {
+    "prior_journey": "../c4-agent-first-architecture-20261207/journey.json",
+    "prior_construction_result": "The 25-Chapter Book underwent Chapter decisions, a meaningful title edit, source reconciliation with 27 exact matches and zero residuals, explicit Book acceptance/completion, and local HTML/EPUB publication at ancestor source b802b310.",
+    "current_reentry_scope": "Read-only current-source status, workflow-status, and workflow-next against the retained accepted project; no republishing or Chapter reconstruction was performed."
+  },
+  "claim_ceiling": "This verifies recovery of one completed 25-Chapter Book through the exact current candidate source, including accepted Book, reconciliation, local publication state, and complete workflow projection. The full construction and exports were performed at ancestor b802b310, not repeated at 67c77416. This does not establish joint C1-C12/M6, full M4 integration across C11, full regression, or release qualification."
+}

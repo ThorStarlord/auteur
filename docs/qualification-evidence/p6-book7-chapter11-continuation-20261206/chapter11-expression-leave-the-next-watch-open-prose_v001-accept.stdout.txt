@@ -1,0 +1,45 @@
+{
+  "candidate_id": "leave-the-next-watch-open:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "leave-the-next-watch-open",
+    "revision": 1,
+    "content_hash": "sha256:57b504373db297b92b7964e59ceed82a4af15383357d665ba3296124de099f9c",
+    "path": "chapters\\11\\scenes\\leave-the-next-watch-open.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:970871fa607f39a2aa7444e3c33fd7107c0abb27ee9c6064b46a89028fd4fe78"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "A quiet request for continuing help presses against Mara's wish to protect the stores; she leaves future availability current and undecided.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:f44302f3a5268cfce8d17c21820f48182c7e85e3c537b96df78346635dda0ea7",
+  "generated_at": "2026-12-06T19:10:17.844880+00:00",
+  "accepted_at": "2026-12-06T19:11:55.943021+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

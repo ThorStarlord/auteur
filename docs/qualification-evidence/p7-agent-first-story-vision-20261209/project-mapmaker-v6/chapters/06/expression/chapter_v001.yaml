@@ -1,0 +1,54 @@
+artifact_id: chapter_06:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_06
+  revision: 1
+  content_hash: sha256:08de9f0b449655ed71bb0d7bce75bc0e82ead14560aa40cdb35ea4b4d1db78d0
+source_chapter_prose:
+  path: chapters/06/final.md
+  exists: true
+  content_hash: sha256:3212cb6f62e373b1f9efc1410fd614967f031ce44f5c8988fbafc8324de5808a
+  title: '# Where the Copy Stops'
+source_scenes:
+- scene_id: quiet-review
+  expression_candidate_id: quiet-review:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:1fcf374dea8ab5c78eb5ddee69621bf1df2203bf1b5797240843f4bc3ebaa0fa
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ea71ee535440c140396308ba41cc452aa212b17ccfc483741711202946b697dc
+  freshness: fresh
+  review_state: none
+- scene_id: festival-preparation
+  expression_candidate_id: festival-preparation:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:6105cf22b1944f7004c51cebf388e3919348320429c52f4716b6012c83a5fe56
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:0c05c06b9dd955eed588df7fdccd2f4e3a3aa7ea2cc85481e15fe624bad8a351
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- quiet-review
+- festival-preparation
+section_map:
+- section_id: chapter_06:title
+  kind: chapter_title
+- section_id: quiet-review
+  kind: scene
+  expression_revision: 1
+- section_id: festival-preparation
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:48ca0f4d4fc29803fbc5cdcba21cb8a3f943a34b1f69828310da193f835787e2
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T17:16:37.935785+00:00'
+accepted_by: simulated-author

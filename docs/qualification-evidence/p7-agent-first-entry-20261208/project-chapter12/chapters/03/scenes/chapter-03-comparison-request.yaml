@@ -1,0 +1,93 @@
+id: scene_03_02
+chapter_id: chapter_03
+status: ready
+narrative_position: 2
+story_time: Before the winter ferry launch at dusk; exact time unspecified
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: Agree on what evidence can be requested before making a crossing claim.
+  rationale: null
+opposition:
+  source_id: external
+  pressure: The missing update note leaves the timing and cause of the chart revision
+    unresolved while a launch decision is approaching.
+  rationale: null
+turn:
+  type: discovery
+  event: Iri and the harbor master identify a current observation and the update note
+    as distinct next evidence requests.
+  impact: The chart discrepancy becomes a dated question for further comparison, not
+    a safety answer.
+decision:
+  actor_id: iri
+  choice: Request a current observation if it can be obtained safely and ask the record
+    keeper for the update note.
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added:
+  - The older record predates the current chart and cannot settle present safety.
+  - A current observation is needed before either record is used as a safety claim.
+  knowledge_questioned:
+  - The older record alone establishes which crossing window is safe.
+  emotional_shifts:
+    iri: moves from seeking a conclusive answer toward a bounded comparison
+  consequences:
+  - A direct comparison and current observation can be pursued without deciding the
+    crossing.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current chart lists the same safe crossing window for both neighboring
+      inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The earlier record lists distinct windows and predates the current chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    caution:
+      state: careful uncertainty
+      intensity: moderate
+      rationale: The chart does not establish why the entries match.
+exit_state:
+  knowledge:
+  - what: The current chart lists the same safe crossing window for both neighboring
+      inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The earlier record lists distinct windows and predates the current chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older record predates the current chart and cannot settle present safety.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: A current observation is needed before either record is used as a safety
+      claim.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    caution:
+      state: directed inquiry
+      intensity: moderate
+      rationale: Iri records what the dated evidence supports and leaves the cause
+        open.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The scene keeps the chart cause, applicability of the old windows, and crossing
+  decision open.
+tags:
+- dated-discrepancy
+- open-mystery

@@ -1,0 +1,66 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: >-
+  Inez finds that the shared courtyard ribbon and the rooftop weather vane appear
+  to point in different directions. She checks the ribbon's tie and watches the
+  mismatch recur, but keeps the two observations separate instead of inferring
+  that anyone moved the vane. She decides to compare the courtyard with the
+  adjoining public walkway before naming a cause.
+scenes:
+  - scene_id: scene-01-01
+    pov_character: Inez Vale
+    location: shared courtyard
+    summary: >-
+      In a quiet morning breeze, Inez sees the fixed courtyard ribbon pull one
+      way while the visible rooftop vane points another. She checks the ribbon
+      from the ground and records what each instrument shows, without treating
+      the difference as evidence about a resident.
+    key_events:
+      - The courtyard ribbon and rooftop vane give visibly different directions.
+      - Inez checks the ribbon's fastening from the shared courtyard.
+      - She records the two observations by location and leaves the cause open.
+    character_state_changes:
+      - character: Inez Vale
+        field: investigative judgment
+        before: A visible mismatch invites a quick explanation.
+        after: The mismatch is a question that needs a fair comparison.
+    estimated_tension: 3
+    emotional_tone: curious, restrained
+  - scene_id: scene-01-02
+    pov_character: Inez Vale
+    location: shared courtyard
+    summary: >-
+      A second gust repeats the disagreement. Inez realizes that checking the
+      ribbon's fastening cannot explain what the two locations report, so she
+      plans a same-time comparison from the public walkway with a hand-held
+      ribbon, without entering the roof or maintenance area.
+    key_events:
+      - A second gust leaves the two observations in disagreement.
+      - Inez declines to call the vane faulty or moved without comparison.
+      - She chooses a ground-level comparison from the adjoining public walkway.
+    character_state_changes:
+      - character: Inez Vale
+        field: next investigative action
+        before: Observe the mismatch from the courtyard.
+        after: Compare the courtyard with the public walkway.
+    estimated_tension: 4
+    emotional_tone: patient curiosity
+arc_pushes:
+  - Inez chooses evidence bounded by public observation rather than a claim about a resident.
+contract_compliance:
+  - rule: Resolve the discrepancy through fair, visible comparison from shared or public ground-level places.
+    how_honored: Chapter 1 records the mismatch and prepares a walkway comparison without roof access.
+  - rule: Do not use resident identities, schedules, private reasons, or private spaces as evidence.
+    how_honored: No resident is treated as a suspect and no private information is sought.
+  - rule: Keep the explanation as a local airflow effect rather than resident tampering.
+    how_honored: The chapter leaves the cause open and does not introduce a human suspect.
+expected_elements_touched:
+  - A visible discrepancy between two airflow observations
+  - Inez's fair, bounded investigative method
+forbidden_tropes_avoided:
+  - resident culprit or suspect pool
+  - roof or maintenance-area entry
+  - private behavior used as evidence
+estimated_chapter_tension: 4
+thematic_reinforcement: >-
+  Incomplete observations are not claims about the people who share a place.

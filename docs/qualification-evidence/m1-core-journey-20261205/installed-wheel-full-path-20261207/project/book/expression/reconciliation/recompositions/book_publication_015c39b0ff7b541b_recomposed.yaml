@@ -1,0 +1,44 @@
+recomposition_id: book_recomposition_book_publication_015c39b0ff7b541b
+artifact_type: book_reconciliation_recomposition
+authority: derived
+lifecycle: proposed
+role: reconciliation_recomposition
+canonical: false
+book_expression_id: book_01:expression_v001:recomposition
+source_book_expression: book_01:expression_v001
+source_book_revision: 1
+content_hash: sha256:40454761246740990972b3b4b3b12e2c3cd551ce31643b4a4fa630feaec17377
+title_rendering: A Mark in the Wind
+separator: '---'
+order:
+- chapter_01
+chapters:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:6c29d9296180f596dff1eae50d794256bacb1173041e96cebfad5597baf99d5b
+insertions: []
+source_pointers:
+  chapters:
+  - chapter_id: chapter_01
+    pointer_id: chapter_01:expression_v001
+  book_owned:
+    separator_pointer_id: null
+    order_pointer_id: null
+    title_rendering_pointer_id: book_pointer_title_87aa5a1a62206b6c
+    inserted_material_pointer_ids: []
+inspection_id: inspection_20261207064901838673
+publication_id: book_publication_015c39b0ff7b541b
+recomposed_at: '2026-12-07T06:50:36.440087+00:00'
+provenance:
+  method: pointer_based_recomposition
+  transformation:
+    id: expression.recompose_book_from_accepted_sources
+    version: 1
+  book_revision_at_approval:
+  - owned_kind: title
+    target_id: book_01
+    book_revision_at_approval: 1
+    book_hash_at_approval: sha256:e5b5312ae8f99b4df7ba13e6c80338832d0a6ed2dcb76cda1e7a1b2d34f91539
+  validation_status: fresh
+  accepted_book_pointer_changed: false

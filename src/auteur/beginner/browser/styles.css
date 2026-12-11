@@ -808,6 +808,7 @@ summary:focus-visible {
 
 .recent-story-card button,
 #home-button,
+#studio-button,
 #refresh-stories {
   padding: 0.45rem 0.75rem;
   border: 1px solid var(--card-border);
@@ -815,6 +816,10 @@ summary:focus-visible {
   background: #fff;
   color: var(--ink);
   cursor: pointer;
+}
+
+#studio-button {
+  text-decoration: none;
 }
 
 .advanced-open {
@@ -877,6 +882,35 @@ summary:focus-visible {
 
 .chapter-draft {
   margin: 1rem 0;
+}
+
+.chapter-context-card,
+.chapter-plan-card,
+.chapter-agent-handoff {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line, #d8d3c7);
+  border-radius: 0.75rem;
+  background: var(--paper-raised, #fffdf8);
+}
+
+.chapter-context-card h4,
+.chapter-context-card h5,
+.chapter-plan-card h4,
+.chapter-agent-handoff h4 {
+  margin-top: 0;
+}
+
+.chapter-context-source {
+  margin: 0.5rem 0;
+}
+
+.chapter-agent-handoff textarea {
+  width: 100%;
+  min-height: 12rem;
+  font: inherit;
+  line-height: 1.45;
+  resize: vertical;
 }
 
 .draft-prose {

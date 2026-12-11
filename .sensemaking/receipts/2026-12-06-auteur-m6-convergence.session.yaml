@@ -1,0 +1,769 @@
+artifact_id: sensemaking_session_receipt
+schema_version: 1
+session_ref: 2026-12-06-auteur-m6-convergence
+state: in_progress
+created_at: "2026-12-06T13:14:15Z"
+updated_at: "2026-12-07T18:40:39Z"
+target_repository: ThorStarlord/auteur
+source_identity:
+  start_ref: 005e8edc132a70408d1cb81759a9ca1e3c50072a
+  end_ref: null
+  worktree_clean_at_end: null
+skill_identity:
+  load_mode: manual_explicit_load
+  sensemaking_source_ref: null
+goal:
+  statement: Progressively develop Auteur toward M6, beginning with native integration in issue 673 and continuing through the next warranted product gap.
+  source: owner_message
+  source_ref: Autonomous Auteur Product Construction and Convergence Mission; issue 673
+delegation:
+  granted: [read, local_write, run_local_commands, commit, push, open_pr, merge, tracker_write]
+  withheld: [release, deploy, external_publication, knowledge_edit]
+continuity:
+  resumes: 2026-12-05-auteur-product-convergence
+  campaign_ref: null
+  resolves_questions: []
+responsibilities:
+  - id: R-1
+    responsibility: Complete independent disposable Book 7 Chapter 25 and Book lifecycle through native owners
+    capability: existing Auteur product owners and mission-selected responsibility
+    status: completed
+    reason: The independent disposable Book 7 reached 25 accepted Chapters, 71 accepted Scenes, explicit Book-owner acceptance at revision 26, completed reconciliation, and local HTML/EPUB export. A post-completion stale workflow action was repaired and focused tests pass. This project is not the separate Series Books 3-6 project.
+    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/book7-project, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/project-delta.json, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/03/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid outline
+      - command: auteur state check . --outline chapters/03/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v003 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-3
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 4
+      - command: auteur cartographer validate chapters/04/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid accepted outline
+      - command: auteur state check . --outline chapters/04/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v004 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-4
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 4 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 5
+      - command: auteur cartographer validate chapters/05/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid accepted outline
+      - command: auteur state check . --outline chapters/05/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_05:expression_v001 --project . --json
+        result: PASS; fresh and valid before Chapter Expression acceptance
+      - command: auteur expression inspect-book book_01:expression_v005 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-5
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 5 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 6
+      - command: auteur cartographer validate chapters/06/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 6 outline
+      - command: auteur state check . --outline chapters/06/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings, before and after outline acceptance
+      - command: auteur expression inspect-chapter chapter_06:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before Chapter Expression acceptance
+      - command: auteur expression accept-chapter chapter_06:expression_v001 --project . --by delegated-simulated-author
+        result: PASS; Chapter Expression accepted through its existing owner
+      - command: auteur expression inspect-book book_01:expression_v006 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-6
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 6 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 7
+      - command: auteur cartographer validate chapters/07/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 7 outline
+      - command: state check . --outline chapters/07/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings, before and after outline acceptance
+      - command: auteur expression inspect-chapter chapter_07:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before Chapter Expression acceptance
+      - command: auteur expression accept-chapter chapter_07:expression_v001 --project . --by delegated-simulated-author
+        result: PASS; Chapter Expression accepted through its existing owner
+      - command: auteur expression inspect-book book_01:expression_v007 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-7
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 7 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 8
+      - command: auteur cartographer validate chapters/08/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 8 outline
+      - command: state check . --outline chapters/08/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings, before and after outline acceptance
+      - command: auteur expression inspect-chapter chapter_08:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before Chapter Expression acceptance
+      - command: auteur expression accept-chapter chapter_08:expression_v001 --project . --by delegated-simulated-author
+        result: PASS; Chapter Expression accepted through its existing owner
+      - command: auteur expression inspect-book book_01:expression_v008 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-8
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 8 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 9
+      - command: auteur cartographer validate chapters/09/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 9 outline
+      - command: state check . --outline chapters/09/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings, before and after outline acceptance
+      - command: auteur expression inspect-chapter chapter_09:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before Chapter Expression acceptance
+      - command: auteur expression accept-chapter chapter_09:expression_v001 --project . --by delegated-simulated-author
+        result: PASS; Chapter Expression accepted through its existing owner
+      - command: auteur expression inspect-book book_01:expression_v009 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-9
+      - command: auteur status --project . --json
+        result: PASS; proposed revision 9 is fresh, manuscript is a candidate, acceptance and assembly remain incomplete
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 10
+  - id: R-11
+    responsibility: Build and retain Book 7 Chapter 10 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Accepted Chapter 10 records one bounded natural-tide observation after the authorized collar adjustment; the fresh proposed Book Expression includes Chapters 1-10.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/10/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 10 outline
+      - command: auteur state check . --outline chapters/10/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_10:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before acceptance
+      - command: auteur expression inspect-book book_01:expression_v010 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-10
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 11
+  - id: R-12
+    responsibility: Build and retain Book 7 Chapter 11 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Accepted Chapter 11 carries the one-tide result into a local record without assigning a standing personal watch; the Book owner composed fresh proposed book_01:expression_v011 from eleven accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 11 --project .
+        result: PASS; read-only render included accepted Chapters 1-10 and left the 311-file disposable project unchanged
+      - command: auteur cartographer validate chapters/11/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 11 outline
+      - command: auteur state check . --outline chapters/11/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_11:expression_v001 --project .
+        result: PASS; fresh and valid; accepted by delegated simulated author through the Chapter owner
+      - command: auteur expression inspect-book book_01:expression_v011 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-11
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 12
+  - id: R-13
+    responsibility: Build and retain Book 7 Chapter 12 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Accepted midpoint Chapter 12 uses the unresolved Series-thread question to stage a cross-gate watch proposal without assuming evidence transfer or personal availability; the Book owner composed fresh proposed book_01:expression_v012 from twelve accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 12 --project .
+        result: PASS; read-only render included accepted Chapters 1-11 and left the 339-file disposable project unchanged
+      - command: auteur cartographer validate chapters/12/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 12 outline at target tension 7
+      - command: auteur state check . --outline chapters/12/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_12:expression_v001 --project .
+        result: PASS; fresh and valid; accepted by delegated simulated author through the Chapter owner
+      - command: auteur expression inspect-book book_01:expression_v012 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-12
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 13
+  - id: R-25
+    responsibility: Build and retain Book 7 Chapter 24 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: A neighbor can read the local mechanical explanation without reconstructing meetings; the gate group approves its own bounded record, while authorship and future responsibility remain open. The Book owner composed a fresh proposal from 24 accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/24/outline.yaml --blueprint blueprint.yaml
+        result: PASS; corrected outline is valid and accepted as revision 3 through State
+      - command: auteur expression inspect-chapter chapter_24:expression_v001 --project .
+        result: PASS; fresh Chapter Expression from three accepted Scene Expressions; accepted through the Chapter Expression owner
+      - command: auteur expression inspect-book book_01:expression_v024 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-24 with no stale sources
+      - command: auteur state check . --outline chapters/24/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 25
+      - command: Chapter 24 captured CLI attempts
+        result: 31 of 35 invocations returned 0; four initial malformed-outline or inspect-subcommand attempts were retained and corrected/retried successfully
+  - id: R-24
+    responsibility: Build and retain Book 7 Chapter 23 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Each gate group separately controls its card beneath a small shared legend, preserving record limits and future choice without an all-clear or assigned upkeep.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 23 --project .
+        result: PASS; read-only render left the 628-file disposable project unchanged
+      - command: auteur cartographer validate chapters/23/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 23 outline accepted through State
+      - command: auteur state check . --outline chapters/23/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v023 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-23 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 24
+  - id: R-23
+    responsibility: Build and retain Book 7 Chapter 22 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The high-tide observation lets the protagonists state a dated fixed-datum result while leaving mark authorship and other gates outside its scope; the Book owner composed a fresh proposal from twenty-two accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 22 --project .
+        result: PASS; read-only render left the 602-file disposable project unchanged
+      - command: auteur cartographer validate chapters/22/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 22 outline accepted through State
+      - command: auteur state check . --outline chapters/22/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v022 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-22 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 23
+      - command: expression inspect scene candidates
+        result: Three initial attempts used unsupported --json and exited 2; documented inspect retries returned fresh, valid candidates, which were accepted through the existing Expression owner.
+  - id: R-22
+    responsibility: Build and retain Book 7 Chapter 21 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Residents use the dated record limits to choose a precaution without converting either gate?s evidence into a shared status or personal duty; the Book owner composed a fresh proposal from twenty-one accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 21 --project .
+        result: PASS; read-only render left the 576-file disposable project unchanged
+      - command: auteur cartographer validate chapters/21/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 21 outline accepted through State
+      - command: auteur state check . --outline chapters/21/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v021 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-21 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 22
+      - command: expression generation for keep-the-gates-separate
+        result: The first PowerShell argument-quoting attempt exited 2; a quote-safe retry exited 0, was inspected fresh and valid, and was accepted through the same Expression owner.
+  - id: R-21
+    responsibility: Build and retain Book 7 Chapter 20 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The groups distinguish record date from observation period and approve their own dated cards; the Book owner composed a fresh proposal from twenty accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 20 --project .
+        result: PASS; read-only render left the 550-file disposable project unchanged
+      - command: auteur cartographer validate chapters/20/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 20 outline
+      - command: auteur state check . --outline chapters/20/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_20:expression_v001 --project . --json
+        result: PASS; accepted Chapter Expression is fresh
+      - command: auteur expression inspect-book book_01:expression_v020 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-20 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 21
+  - id: R-20
+    responsibility: Build and retain Book 7 Chapter 19 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The three gate groups try a common display frame for their separately owned records without adding a safety status or future review role; the Book owner composed a fresh proposal from nineteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/19/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 19 outline
+      - command: auteur state check . --outline chapters/19/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_19:expression_v001 --project .
+        result: PASS; fresh and valid with three accepted scene expressions; Chapter Expression accepted through the existing owner
+      - command: auteur expression inspect-book book_01:expression_v019 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-19 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 20
+  - id: R-19
+    responsibility: Build and retain Book 7 Chapter 18 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The third gate group authorizes an annotation describing the limits of its historical note without making a present safety finding; the Book owner composed a fresh proposal from eighteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/18/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 18 outline
+      - command: auteur state check . --outline chapters/18/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_18:expression_v001 --project .
+        result: PASS; fresh and valid with three accepted scene expressions; Chapter Expression accepted through the existing owner
+      - command: auteur expression inspect-book book_01:expression_v018 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-18 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 19
+  - id: R-18
+    responsibility: Build and retain Book 7 Chapter 17 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: A visitor from a third gate group carries evidence questions to its own equipment steward; the Book owner composed a fresh proposed expression from seventeen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/17/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 17 outline
+      - command: auteur state check . --outline chapters/17/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_17:expression_v001 --project .
+        result: PASS; fresh and valid with three accepted scene expressions; Chapter Expression accepted through the existing owner
+      - command: auteur expression inspect-book book_01:expression_v017 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-17 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 18
+  - id: R-17
+    responsibility: Build and retain Book 7 Chapter 16 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The two gate groups share separately owned records without merging their evidence or assigning Mara and Davin as reviewers; the Book owner composed fresh proposed book_01:expression_v016 from sixteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 16 --project .
+        result: PASS; read-only render included accepted Chapters 1-15 and left the 446-file disposable project unchanged
+      - command: auteur cartographer validate chapters/16/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 16 outline
+      - command: auteur state check . --outline chapters/16/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_16:expression_v001 --project .
+        result: PASS; fresh and valid; accepted through the Chapter Expression owner
+      - command: auteur expression inspect-book book_01:expression_v016 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-16 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 17
+  - id: R-16
+    responsibility: Build and retain Book 7 Chapter 15 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The neighboring group makes its own paired observation; Mara and Davin resist a broader safety claim or borrowed review authority. The Book owner composed fresh proposed book_01:expression_v015 from fifteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 15 --project .
+        result: PASS; read-only render included accepted Chapters 1-14 and left the 418-file disposable project unchanged
+      - command: auteur cartographer validate chapters/15/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 15 outline
+      - command: auteur state check . --outline chapters/15/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression reject report-the-paired-reading:prose_v001 --project . --by delegated-simulated-author
+        result: PASS; rejected the draft for a missing closing quotation mark
+      - command: auteur expression inspect-chapter chapter_15:expression_v001 --project .
+        result: PASS; fresh and valid with accepted prose_v002 for the corrected scene; accepted through the Chapter Expression owner
+      - command: auteur expression inspect-book book_01:expression_v015 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-15 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 16
+  - id: R-15
+    responsibility: Build and retain Book 7 Chapter 14 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Accepted Chapter 14 advances the neighboring group's own bounded evidence review without transferring the local gate diagnosis; the Book owner composed fresh proposed book_01:expression_v014 from fourteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 14 --project .
+        result: PASS; read-only render included accepted Chapters 1-13 and left the 391-file disposable project unchanged
+      - command: auteur cartographer validate chapters/14/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 14 outline
+      - command: auteur state check . --outline chapters/14/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_14:expression_v001 --project .
+        result: PASS; fresh and valid before acceptance; accepted through the Chapter Expression owner
+      - command: auteur expression inspect-book book_01:expression_v014 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-14 with no stale sources
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 15
+  - id: R-14
+    responsibility: Build and retain Book 7 Chapter 13 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: Accepted Chapter 13 applies a single current record review to the open cross-gate practice question without transferring the local mechanical explanation; the Book owner composed fresh proposed book_01:expression_v013 from thirteen accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur plan render blueprint.yaml 13 --project .
+        result: PASS; read-only render included accepted Chapters 1-12 and left the 365-file disposable project unchanged
+      - command: auteur cartographer validate chapters/13/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid Chapter 13 outline
+      - command: auteur state check . --outline chapters/13/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_13:expression_v001 --project .
+        result: PASS; fresh and valid; accepted by delegated simulated author through the Chapter owner
+      - command: auteur expression inspect-book book_01:expression_v013 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-13
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 14
+  - id: R-10
+    responsibility: Build and retain Book 7 Chapter 9 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The accepted project-bound Cartographer context informed a new outline, three accepted Scene Realizations and Expressions, an accepted Chapter Expression, and a fresh partial Book composition from nine Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/09/outline.yaml --blueprint blueprint.yaml
+        result: PASS
+      - command: state check . --outline chapters/09/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_09:expression_v001 --project . --json
+        result: PASS; fresh and valid before acceptance
+      - command: auteur expression inspect-book book_01:expression_v009 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-9
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 10
+  - id: R-9
+    responsibility: Build and retain Book 7 Chapter 8 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The accepted project-bound Cartographer context informed a new outline, three accepted Scene Realizations and Expressions, an accepted Chapter Expression, and a fresh partial Book composition from eight Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/08/outline.yaml --blueprint blueprint.yaml
+        result: PASS
+      - command: state check . --outline chapters/08/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_08:expression_v001 --project . --json
+        result: PASS; fresh and valid before acceptance
+      - command: auteur expression inspect-book book_01:expression_v008 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-8
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 9
+  - id: R-8
+    responsibility: Build and retain Book 7 Chapter 7 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The accepted project-bound Cartographer context informed a new outline, three accepted Scene Realizations and Expressions, an accepted Chapter Expression, and a fresh partial Book composition from seven Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/07/outline.yaml --blueprint blueprint.yaml
+        result: PASS
+      - command: state check . --outline chapters/07/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_07:expression_v001 --project . --json
+        result: PASS; fresh and valid before acceptance
+      - command: auteur expression inspect-book book_01:expression_v007 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-7
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 8
+  - id: R-7
+    responsibility: Build and retain Book 7 Chapter 6 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The accepted project-bound Cartographer context informed a new outline, three accepted Scene Realizations and Expressions, an accepted Chapter Expression, and a fresh partial Book composition from six Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/06/outline.yaml --blueprint blueprint.yaml
+        result: PASS
+      - command: state check . --outline chapters/06/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_06:expression_v001 --project . --json
+        result: PASS; fresh and valid before acceptance
+      - command: auteur expression inspect-book book_01:expression_v006 --project . --json
+        result: PASS; fresh proposed candidate from accepted Chapters 1-6
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 7
+  - id: R-2
+    responsibility: Repair public Impact CLI dispatch discovered during the Book 7 journey
+    capability: ordinary_coding
+    status: completed
+    reason: The public CLI now reaches the existing Impact handlers and rejects unknown Impact commands.
+    artifact_refs: [src/auteur/cli_dispatch.py, tests/impact/test_impact_cli.py]
+    validation:
+      - command: PYTHONPATH=src py -3.14 -m pytest tests/impact/test_impact_cli.py tests/impact/test_workflow_integration.py tests/test_workflow_cli.py -q
+        result: PASS
+      - command: py -3.14 -m ruff check src/auteur/cli_dispatch.py tests/impact/test_impact_cli.py --ignore E701,E702
+        result: PASS
+  - id: R-3
+    responsibility: Route partially accepted planned Books to the next Chapter and keep state-check output usable in CP1252 consoles
+    capability: ordinary_coding
+    status: completed
+    reason: Workflow no longer treats one accepted Chapter as whole-Book readiness for reconciliation; state-check's static box drawing caused a Windows console crash and is now ASCII-safe.
+    artifact_refs: [src/auteur/workflow/rules.py, src/auteur/cli_formatters.py, tests/test_workflow_rules.py, tests/test_story_state_commands.py]
+    validation:
+      - command: PYTHONPATH=src py -3.14 -m pytest [16 changed-boundary files] -k 'not grouped_report_shows_layer_headers' -q
+        result: PASS; 334 selected tests passed; the excluded failure was reproduced on exact base 005e8edc132a70408d1cb81759a9ca1e3c50072a
+      - command: py -3.14 -m ruff check changed Python files --ignore E701,E702
+        result: PASS; 14 files
+      - command: git diff --check
+        result: PASS
+      - command: state check subprocess with PYTHONIOENCODING=cp1252 and PYTHONUTF8 unset
+        result: PASS; expected diagnostic exit code 4, report printed without encoding error
+  - id: R-4
+    responsibility: Build and retain Book 7 Chapter 2 through existing author acceptance interfaces
+    capability: native product use
+    status: completed
+    reason: The accepted whole-story Structure informed the next Chapter outline; actual CLI owners accepted its outline, three Scene Realizations, three Scene Expressions, Chapter Expression, and fresh partial Book composition.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/evidence-manifest.json]
+    validation:
+      - command: auteur cartographer validate chapters/02/outline.yaml --blueprint blueprint.yaml
+        result: PASS
+      - command: auteur state check . --outline chapters/02/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-book book_01:expression_v002 --project . --json
+        result: PASS; fresh, proposed, two accepted Chapter inputs, no stale sources
+  - id: R-5
+    responsibility: Project the latest proposed Book Expression and source freshness in author-facing status
+    capability: ordinary_coding
+    status: completed
+    reason: The live Book 7 status previously hid a fresh proposed Book manuscript as missing; the read-only projection now identifies the proposal without claiming Book acceptance.
+    artifact_refs: [src/auteur/status.py, tests/test_status_publication_projection.py, docs/engine-v1-workflow.md, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/journey.json]
+    validation:
+      - command: PYTHONPATH=worktree/src python -m pytest tests/test_status_publication_projection.py -q
+        result: PASS; focused status/publication projection suite
+      - command: PYTHONPATH=worktree/src python -m pytest tests/test_workflow_cli.py tests/test_release_integrity.py -q
+        result: PASS; 44 tests
+      - command: ruff check src/auteur/status.py tests/test_status_publication_projection.py
+        result: PASS
+      - command: source-bound auteur status --project . --json on disposable Book 7
+        result: PASS; proposed Book Expression is fresh and assembly remains incomplete
+  - id: R-6
+    responsibility: Build and retain Book 7 Chapter 5 through the existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The accepted project-bound Cartographer context informed a new outline, three accepted Scene Realizations and Expressions, and a fresh Chapter Expression; the Book owner recomposed a fresh proposal from all five accepted Chapters.
+    artifact_refs: [docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/evidence-manifest.json, docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json]
+    validation:
+      - command: auteur cartographer validate chapters/05/outline.yaml --blueprint blueprint.yaml
+        result: PASS; valid outline
+      - command: state check . --outline chapters/05/outline.yaml
+        result: PASS; 0 errors, 9 warnings, 3 information findings
+      - command: auteur expression inspect-chapter chapter_05:expression_v001 --project . --json
+        result: PASS; fresh and valid with no validation findings before acceptance
+      - command: auteur expression accept-chapter chapter_05:expression_v001 --project . --by delegated-simulated-author
+        result: PASS; Chapter Expression accepted through its existing owner
+      - command: auteur expression inspect-book book_01:expression_v005 --project . --json
+        result: PASS; fresh proposed Book Expression includes accepted Chapters 1-5
+      - command: auteur workflow next . --json
+        result: PASS; action is Continue with Chapter 6
+  - id: R-26
+    responsibility: Repair stale author-facing workflow projection after accepted Book completion
+    capability: ordinary_coding
+    status: completed
+    reason: Current Book acceptance, reconciliation completion, and publication status now drive the workflow projection; a completed Book no longer routes to placeholder assembly or an invalid release command.
+    artifact_refs: [src/auteur/workflow/rules.py, tests/test_workflow_rules.py, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/journey.json]
+    validation:
+      - command: PYTHONPATH=worktree/src python -m pytest tests/test_workflow_rules.py tests/test_workflow_engine.py -q
+        result: PASS; exit 0
+      - command: python -m ruff check src/auteur/workflow/rules.py tests/test_workflow_rules.py
+        result: PASS
+      - command: git diff --check on changed source, test, and operational-status files
+        result: PASS; exact captured outputs and retained project bytes were checked separately against recorded hashes
+      - command: workflow next . --json on the disposable completed Book 7 project
+        result: PASS; All stages complete
+  - id: R-27
+    responsibility: Construct and retain a subsequent Series Book through existing narrative, literary, reconciliation, acceptance, and Series owners
+    capability: native product use
+    status: completed
+    reason: The disposable Book The Quiet Basin was accepted as a reconciled Book source, imported with exact acceptance and content provenance, and used for four accepted Series outcomes. Fresh-process Series review was fresh and clear with zero warnings; Book 8 accepted-facts recovered the Book 7 source and outcomes.
+    artifact_refs: [docs/qualification-evidence/p6-series-book7-continuation-20261206/journey.json, docs/qualification-evidence/p6-series-book7-continuation-20261206/retained-manifest.json, docs/qualification-evidence/p6-series-book7-continuation-20261206/book7-final-verification.json]
+    validation:
+      - command: existing Auteur CLI Identity, Structure, Chapter, Realization, Expression, Book reconciliation, Book acceptance, and Series owner flows
+        result: PASS; accepted four-scene Book and four sourced Series outcomes; exact comparison had zero residuals
+      - command: fresh-process Series review and next-Book accepted-facts inspection
+        result: PASS; fresh, clear, zero continuity warnings; Book 8 view recovers Book 7 source and outcomes
+      - command: python -m pytest -o addopts= tests/test_structure_revision_plan_fail_closed.py -q
+        result: PASS; 6 passed in 10.73s, exit code 0; pytest printed a Windows temp-pointer cleanup PermissionError after completion
+      - command: python -m ruff check changed source, test, and evidence Python files
+        result: PASS
+      - command: git diff --check on changed source, test, and operational-status files
+        result: PASS; exact captured outputs and retained project bytes were checked separately against recorded hashes
+  - id: R-28
+    responsibility: Exercise the installed Story Discovery path through accepted Structure and Chapter planning
+    capability: native product use
+    status: completed
+    reason: The 3c4a575e wheel carried Mystery guidance into accepted Identity and ran through owner-accepted Structure, Outline, Chapter plan, Scene plan, and a ready draft handoff. It exposed that accepted Structure answers were absent from the downstream planning constraints.
+    artifact_refs: [docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/manifest.json]
+    validation:
+      - command: installed Python 3.12.8 default Beginner HTTP server, no provider
+        result: PASS through session version 20 and ready Chapter 1 draft handoff; accepted Structure choices were not propagated by that wheel
+      - command: fresh server-process read of accepted project
+        result: PASS; version 13 recovered Story Direction, Identity, and whole-story Structure
+  - id: R-29
+    responsibility: Carry accepted whole-story Structure choices through Chapter planning and drafting handoff
+    capability: ordinary_coding
+    status: completed
+    reason: OutlineProposal now projects the latest owner-accepted Structure answers; ScenePlan carries them as continuity constraints and the Chapter drafting outline receives them. The Browser planning details display the accepted choices. Canonical state remains owner-controlled.
+    artifact_refs: [src/auteur/beginner/continuation.py, src/auteur/beginner/continuation_workflow.py, src/auteur/beginner/drafting.py, src/auteur/beginner/browser/app.js, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-structure-handoff-20261207/journey.json]
+    validation:
+      - command: focused source continuation, server, application, browser, contextual continuation, and JavaScript tests
+        result: PASS; 15 passed in 10.73 seconds, exit 0
+      - command: Ruff on changed Python files; Node syntax check on installed app.js; git diff --check
+        result: PASS
+      - command: installed wheel from 581c98307fa07fd02bb87552b546680d385eeaf4 in isolated Python 3.12.8
+        result: PASS; pip check clean; default HTTP journey reached ready draft handoff; fresh server process recovered exact Structure and Scene constraints at session version 20
+      - command: installed browser assets
+        result: PASS; /beginner.html and /app.js served; Structure-choice display marker present
+  - id: R-30
+    responsibility: Complete the substantive disposable Book 7 Chapter 25 editorial revision through existing narrative and literary owners
+    capability: native product use
+    status: completed
+    reason: The provenance-correct Scene v003 and accepted Chapter Expression v004 informed Book revision 28; exact reconciliation had 27 matches and zero residuals, completion was recorded, and local Markdown/HTML/EPUB exports succeeded.
+    artifact_refs: [STATUS.md, docs/qualification-evidence/p6-book7-editorial-revision-20261207/journey.json, docs/qualification-evidence/p6-book7-editorial-revision-20261207/reconciled-v028/comparison.yaml, docs/qualification-evidence/p6-book7-editorial-revision-20261207/reconciled-v028/completion.yaml]
+    validation:
+      - command: Chapter 25 Scene Expression and Chapter Expression existing-owner acceptance
+        result: PASS; executor provenance is host-agent and Chapter Expression v004 is accepted
+      - command: Book recomposition, exact comparison, acceptance, completion, and local Markdown/HTML/EPUB export
+        result: PASS; 27 exact matches, zero residuals, Book revision 28 accepted and completed
+  - id: R-31
+    responsibility: Connect later Chapter planning, explicit plan acceptance, and Chapter drafting through the served Beginner path
+    capability: ordinary_coding and native product use
+    status: completed
+    reason: The Chapter N path uses Cartographer host-agent request/response, validates a proposal without canon mutation, accepts through ArtifactStore only after author action, and gates both served and CLI drafting on current accepted upstream source hashes. Acceptance retries verify the historical accepted revision and immutable proposal snapshot, separately from the current canonical outline; stale accepted plans can be replaced through a new proposal and explicit acceptance. Projection rejects an external outline symlink before contextual reads.
+    artifact_refs: [src/auteur/beginner/chapter_planning.py, src/auteur/beginner/server.py, src/auteur/beginner/browser/app.js, tests/test_beginner_chapter_n_planning.py, docs/qualification-evidence/p6-book7-editorial-revision-20261207/journey.json]
+    validation:
+      - command: PYTHONPATH=src python -m pytest -o addopts= -q tests/test_beginner_chapter_n_planning.py tests/test_beginner_chapter_generation_handoff.py tests/test_beginner_workspace_server.py tests/test_beginner_workspace_browser.py tests/test_chapter_generation.py
+        result: PASS; 121 passed, 1 skipped because Windows could not create a file symlink for the projection containment test, 1 existing Pydantic warning, exit code 0; Windows temp-pointer cleanup PermissionError printed after completion
+      - command: Ruff on changed Python source and tests; Node syntax check on Beginner app.js; git diff --check
+        result: PASS
+      - command: Served Chapter N plan, host-agent response, explicit acceptance, Chapter Generation prepare, stale-context server and CLI rejection, acceptance replay after context change, and stale-plan replacement
+        result: PASS through the real server and existing owners; live visual browser interaction not verified
+  - id: R-32
+    responsibility: Connect Beginner's current Chapter handoff to the existing status and workflow entry points
+    capability: ordinary_coding
+    status: completed
+    reason: A persisted single Beginner workspace with accepted Identity, whole-story Structure, and fresh Chapter plans now projects an explicit non-auto-executable Chapter Generation command through status and workflow. Multiple workspaces remain ambiguous rather than receiving a guessed command.
+    artifact_refs: [src/auteur/status.py, src/auteur/workflow/rules.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json]
+    validation:
+      - command: Focused status, workflow, and Beginner handoff pytest slice
+        result: PASS; 90 passed, exit code 0; Windows temp-pointer cleanup PermissionError printed after completion
+      - command: Ruff on changed source and test files; git diff --check
+        result: PASS
+      - command: Exact-head isolated wheel installed into Python 3.12.8 and pip check
+        result: PASS; wheel SHA-256 a70146720255558c5f72186ae16197161685b902c3202ae5ec00fda2583c1976; import resolved to site-packages; pip check clean
+  - id: R-33
+    responsibility: Exercise the installed status/workflow Chapter handoff through the existing Chapter Generation owner
+    capability: native product use
+    status: completed
+    reason: The exact installed wheel agreed with status/workflow projection, prepared a real Chapter request through the existing owner, and kept accepted Identity, Blueprint, and Beginner session hashes unchanged. The candidate remains pending with no response or prose.
+    artifact_refs: [docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/commands/12-installed-workflow-projection.json]
+    validation:
+      - command: Installed status and workflow next on the disposable accepted workspace
+        result: PASS; both expose the same non-auto-executable Chapter 1 owner command
+      - command: Installed Chapter Generation owner command
+        result: PASS; request role chapter_generation, exit 0, request SHA 5d9986fc328274ce118b85bcbca3864113251974aa6b0473cecdbad3888b3ed9
+      - command: Before/after accepted-source and session fingerprint comparison
+        result: PASS; Identity, Blueprint, and workspace session hashes are byte-identical; no final Chapter Expression exists
+  - id: R-34
+    responsibility: Exercise the installed agent-first Story Vision to whole-story Architecture revision and Story Realization handoff
+    capability: native product use
+    status: completed
+    reason: One working Story Vision with no prebuilt graph produced a source-bound full working Architecture. A natural-language revision was staged, reviewed, explicitly applied only to working Architecture, and reopened; the separate Realization owner admitted concrete alternatives linked to the selected engine components. Accepted Identity, Blueprint, and all non-Studio project files stayed byte-identical.
+    artifact_refs: [docs/qualification-evidence/c4-agent-first-architecture-20261207/journey.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/01-initial-architecture-and-revision-request.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/03-revision-applied.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/05-fresh-process-reopen.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/07-realization-served-completion.json]
+    validation:
+      - command: Installed Architecture host-agent request/response and natural-language revision over served HTTP
+        result: PASS; initial 12 nodes/12 links/5 phases; applied 12 nodes/13 links/5 phases; fresh Python process and server recovered the applied candidate
+      - command: Installed Story Realization request/response over served HTTP
+        result: PASS; request be0a014fc2a8243635975e8b5078be00ddc6cbe33c8a802d802e5382890fe4d5; 8 source-linked elements and 5 links; both focused engine nodes covered; response accepted as noncanonical working material
+      - command: Canonical and non-Studio project fingerprint comparison
+        result: PASS; accepted Identity, Blueprint, and non-Studio project tree unchanged
+      - command: Human visual-browser walkthrough, independent creative assessment, and complete Book construction
+        result: NOT PERFORMED; remains outside this journey's claim ceiling
+  - id: R-35
+    responsibility: Exercise installed Chapter 1 and Chapter 2 planning, drafting, and acceptance with prior accepted prose in context
+    capability: native product use
+    status: completed
+    reason: On a disposable Mystery continuation, the actual Chapter Generation and Chapter Planning owners produced and accepted two Chapters. The full accepted Chapter 1 text reached Chapter 2 planning and drafting. Explicit keep-and-reconcile acceptance preserved the unresolved causal alternatives and left accepted Identity and Blueprint unchanged.
+    artifact_refs: [docs/qualification-evidence/c4-agent-first-architecture-20261207/journey.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/13-installed-chapter-completed.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/15-installed-chapter-accepted-and-reconciled.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/16-installed-chapter2-request-prepared.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/18-installed-chapter2-plan-accepted.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/20-installed-chapter2-draft-completed.json, docs/qualification-evidence/c4-agent-first-architecture-20261207/commands/21-installed-chapter2-accepted-and-reconciled.json]
+    validation:
+      - command: Installed Beginner Chapter Generation completion and explicit acceptance for Chapters 1 and 2
+        result: PASS through actual owners; Chapter 1 2,900 words and Chapter 2 2,935 words; both accepted final hashes match their Working drafts
+      - command: Installed Chapter 2 planning with accepted Chapter 1 text
+        result: PASS; full accepted prose present in the planning request and later drafting request; accepted two-Scene plan preserves all three unresolved causal alternatives
+      - command: Chapter review projection before acceptance
+        result: INCOMPLETE; review artifact missing for both drafts and Scene alignment unobservable without explicit Scene headings; simulated author made the explicit keep-and-reconcile decision through the existing acceptance route
+      - command: Accepted Identity and Blueprint comparison
+        result: PASS; both hashes unchanged
+  - id: R-36
+    responsibility: Suppress the Beginner Chapter 1 generation handoff after its prose is accepted
+    capability: ordinary_coding
+    status: completed
+    reason: The prior installed wheel still reported chapter_draft_ready and suggested Chapter 1 preparation after the existing acceptance owner wrote final.md. The status projection now recognizes accepted Chapter 1 prose and omits the stale command.
+    artifact_refs: [src/auteur/status.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/commands/05-build-install-validation.json]
+    validation:
+      - command: Focused status, workflow, Beginner handoff, and status publication pytest slice
+        result: PASS, exit code 0; Windows pytest temp-pointer PermissionError printed during atexit cleanup after completion
+      - command: Ruff and git diff --check
+        result: PASS; Ruff clean; diff check clean with receipt CRLF normalization warning
+      - command: Build and install wheel from source commit ac32d04dbe8c1d981815d91652b9f7ab5768b558
+        result: PASS; wheel SHA-256 344d7d703ee50d15b596695ad3d69f53198404019d3ed0065046e72ed6b71a11; built using Python 3.14.3/hatchling 1.31.0 and installed under Python 3.12.8; import resolved to site-packages; pip check clean
+      - command: Compare status/workflow through the prior installed wheel and new exact-source wheel on the same accepted disposable project
+        result: PASS; old wheel showed chapter_draft_ready and a Chapter 1 command; new wheel showed chapter_accepted and null suggested_command; workflow action list stayed the same
+findings:
+  - id: F-1
+    statement: Public `auteur impact` subcommands previously returned success without output because the top-level dispatcher never called the existing handler.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/cli_dispatch.py, tests/impact/test_impact_cli.py]
+    disposition: resolved
+  - id: F-2
+    statement: Workflow treated any accepted Chapter as readiness for whole-Book reconciliation, producing a placeholder manuscript action while 24 planned Chapters remained.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/workflow/rules.py, tests/test_workflow_rules.py, docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/workflow-next.json]
+    disposition: resolved
+  - id: F-3
+    statement: "`auteur state check` raised UnicodeEncodeError on its unconditional box-drawing header in a CP1252 console."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/cli_formatters.py, tests/test_story_state_commands.py, docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/chapter2-state-check.txt]
+    disposition: resolved
+  - id: F-4
+    statement: "auteur status hid a current fresh proposed Book Expression when no Book had yet been accepted, presenting the Book as missing and omitting proposal freshness."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, tests/test_status_publication_projection.py, docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/chapter4-status.stdout.txt]
+    disposition: resolved
+  - id: F-5
+    statement: The earlier selected agent-first Studio journey now has retained evidence for a real host-agent request/response, natural-language revision, refreshed projections, fresh-process recovery, and Realization Check/Apply; human usability and complete C11 remain open.
+    epistemic_status: OBSERVED
+    evidence_refs: [STATUS.md, docs/qualification-evidence/c11-studio-story-vision-journey-20261205/journey.json]
+    disposition: resolved
+  - id: F-6
+    statement: After Book 7 reconciliation and publication completed, workflow next still recommended Complete assembly with a placeholder acceptance ID.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/workflow/rules.py, tests/test_workflow_rules.py, docs/qualification-evidence/p6-book7-chapter25-continuation-20261206/journey.json]
+    disposition: resolved
+  - id: F-7
+    statement: "The default no-provider Discovery path returned no mapping preview for an accepted candidate when the working composition was genuinely empty, so the Identity owner rejected the transition."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/application.py, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-identity-20261207/journey.json]
+    disposition: resolved
+  - id: F-8
+    statement: "The no-provider Discovery candidate ignored supported Mystery guidance and proposed genre=other despite guidance_genre=mystery."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/discovery.py, src/auteur/beginner/application.py, tests/test_beginner_discovery.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json]
+    disposition: resolved
+  - id: F-9
+    statement: "Accepted whole-story Structure answers were stored in the owner milestone but not propagated into OutlineProposal or ScenePlan continuity constraints for the subsequent Chapter draft."
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/continuation_workflow.py, tests/test_beginner_workspace_server.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-guidance-20261207/journey.json, docs/qualification-evidence/m1-core-journey-20261205/installed-structure-handoff-20261207/journey.json]
+    disposition: resolved
+  - id: F-10
+    statement: Scene alignment inference treated unheaded prose as if sentence-position alignment were reliable, so ambiguity could be misrepresented as a scene match.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/post_draft.py, tests/test_beginner_post_draft.py, "commit:8a8e3b92"]
+    disposition: resolved
+  - id: F-11
+    statement: When accepted Story Identity was absent, the status suggestion did not route the author back to Story Discovery before downstream structure work.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, tests/test_status_publication_projection.py, "commit:ff9291e5"]
+    disposition: resolved
+  - id: F-12
+    statement: Installed `status` and `workflow next` omitted the ready Beginner-to-Chapter Generation owner handoff even when one workspace had fresh accepted Identity, whole-story Structure, and Chapter plans.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, src/auteur/workflow/rules.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-discovery-chapter-continuation-20261207/journey.json]
+    disposition: resolved
+  - id: F-13
+    statement: After an accepted Beginner Chapter 1 had created final.md, installed status still projected chapter_draft_ready and repeated its Chapter Generation command.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/status.py, tests/test_beginner_chapter_generation_handoff.py, docs/qualification-evidence/m1-core-journey-20261205/installed-status-after-acceptance-20261207/journey.json]
+    disposition: resolved
+open_questions: []
+stop:
+  disposition: IN_PROGRESS
+  reason: The mission remains in progress; C1-C12 have not been jointly reconciled on one exact integrated supported baseline, and C9/M5 remains open.
+next:
+  warranted_responsibility: >-
+    On the disposable Mystery project, continue from the two explicitly accepted Chapters by using the existing Chapter Structure, Scene Realization, Scene Expression, Chapter Expression, and Book Expression owners to establish the smallest coherent accepted Book candidate. Preserve the three unresolved causal readings and keep every Layer 1/2/3 acceptance through its existing owner. Investigate the missing post-draft review artifact at its lowest owning boundary if it prevents meaningful review or revision.
+  blocked_on: []
+persistence: pending
+claim_ceiling: >-
+  Issue #673 is closed at its bounded P1 native-execution evidence ceiling. The disposable 25-Chapter Book 7 now has a provenance-correct accepted Chapter 25 revision, Book revision 28, exact reconciliation with zero residuals, completed reconciliation, and verified local exports. The current branch has an installed Chapter 1/2 authoring continuation with full prior accepted text reaching later planning/drafting, and the accepted-Chapter duplicate status command is corrected and verified from an exact-source installed wheel. Chapter review artifacts remain missing on this continuation, Scene/Chapter/Book Expression assembly is not completed here, and the evidence does not establish the full M1 support envelope, complete C4/C7/M4 or C9/M5, joint C1-C12 completion, M6, human usability, independent creative effectiveness, L3 regression, or release qualification.
+action_authorized_by_receipt: false
+immutable: false

@@ -1,0 +1,44 @@
+artifact_id: scene-03-02
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:aefca629d2391882afacedea0bcbfdc56aa541aeeb4f84b1ee32272e08155bfe
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_03
+  projected_hash: sha256:416897f7efc2ed487f5f7c4aead83a6ca81ed016760e7e767488df7f99b65059
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_03
+  revision: null
+- artifact_id: chapter_03
+  artifact_type: chapter_outline
+  path: chapters\03\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4
+  full_content_hash: sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4
+  fields: []
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accept the Working Scene projection of the current Chapter 3 plan; all
+  causal readings remain open.

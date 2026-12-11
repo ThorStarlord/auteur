@@ -1,0 +1,81 @@
+{
+  "structural_forces": {
+    "want": "To prevent a cascading failure",
+    "resistance": "The situation deteriorates faster than solutions arrive",
+    "conflict": "Solving one problem creates a worse one",
+    "stakes": "Everything the protagonist has built or loves",
+    "change": "The protagonist accepts necessary losses",
+    "rationale": "Forces synthesized to honor target experience 'tension', genre 'mystery', and scope 'medium'. Archetype fitted to mode constraints."
+  },
+  "main_thread": {
+    "name": "main_plot",
+    "thread_type": "main_plot",
+    "want": "To prevent a cascading failure",
+    "function": "Drives causality, escalation, and the primary emotional arc",
+    "carriers": [
+      "Detective"
+    ],
+    "confidence": 0.95,
+    "rationale": "Main thread carriers the protagonist's central want and embodies the story's primary conflict."
+  },
+  "subordinate_threads": [
+    {
+      "name": "Detective_arc",
+      "thread_type": "character_arc",
+      "want": "Detective wants their choices to lead toward this change: The protagonist accepts necessary losses",
+      "function": "pressures_change",
+      "carriers": [
+        "Detective"
+      ],
+      "confidence": 0.85,
+      "rationale": "Character arc thread tracks Detective's internal transformation."
+    },
+    {
+      "name": "Detective_Culprit_rivalry",
+      "thread_type": "relationship_arc",
+      "want": "Negotiate the dynamic between Detective and Culprit",
+      "function": "contrasts",
+      "carriers": [
+        "Detective",
+        "Culprit"
+      ],
+      "confidence": 0.7,
+      "rationale": "The rivalry between Detective and Culprit shapes how the main conflict develops."
+    },
+    {
+      "name": "thematic_echo",
+      "thread_type": "thematic_echo",
+      "want": "To embody the central thematic question through repeated pattern and reflection",
+      "function": "reveals",
+      "carriers": [
+        "Detective"
+      ],
+      "confidence": 0.6,
+      "rationale": "Thematic echo thread uses motifs and patterns across carriers to deepen exploration of the central question."
+    },
+    {
+      "name": "Culprit_pressure",
+      "thread_type": "mystery",
+      "want": "Counter the threat posed by Culprit",
+      "function": "escalates",
+      "carriers": [
+        "Culprit",
+        "Culprit_faction"
+      ],
+      "confidence": 0.75,
+      "rationale": "Antagonist Culprit thread escalates pressure on the main thread."
+    }
+  ],
+  "generation_method": "target-experience-driven",
+  "constraints_honored": [
+    "Target experience: tension",
+    "Genre: mystery",
+    "Mode: other",
+    "Scope: medium"
+  ],
+  "potential_issues": [
+    "Generated threads are archetypal and should be refined against specific premise and characters.",
+    "Thread confidence scores reflect generic patterns; custom adjustments recommended.",
+    "Subordinate threads may need customization based on author intent."
+  ]
+}

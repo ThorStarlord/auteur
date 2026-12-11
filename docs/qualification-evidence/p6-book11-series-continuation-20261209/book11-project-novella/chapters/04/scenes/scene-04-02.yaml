@@ -1,0 +1,136 @@
+id: scene_04_02
+chapter_id: chapter_04
+status: ready
+narrative_position: 2
+story_time: Chapter 4 same morning, during the public-ground comparison
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_04_01
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Make one bounded comparison with the same hand-held ribbon near the visible
+    parapet edge and at the courtyard threshold.
+  rationale: A place-specific check may sharpen the question without assigning blame.
+opposition:
+  source_id: external
+  pressure: The gust changes while Inez crosses between the open walkway and threshold,
+    and her sightline shifts with her position.
+  rationale: She cannot make the two readings simultaneous or control every part of
+    the air.
+turn:
+  type: discovery
+  event: The hand-held ribbon streams west on the open side and curls inward at the
+    threshold, while the comparison also changes position and time.
+  impact: The local-turn possibility becomes more specific, but the observation cannot
+    establish the parapet as its cause.
+decision:
+  actor_id: inez_vale
+  choice: Record each place and the interval, then reserve one final fixed-view comparison
+    rather than repeat the same uncontrolled crossing.
+  rationale: The next observation must change a condition she can name and must remain
+    finite.
+outcome:
+  result: partial
+  knowledge_added:
+  - During one bounded near-edge comparison, the hand-held ribbon streamed west on
+    the open side and curled inward at the courtyard threshold after Inez crossed
+    between positions.
+  - The comparison changed position and time together, so it does not establish that
+    the parapet caused the inward turn.
+  knowledge_questioned:
+  - The inward curl at the threshold alone proves that the parapet redirects the prevailing
+    breeze.
+  emotional_shifts:
+    inez_vale: concentrated uncertainty gathers into determined restraint
+  consequences:
+  - Inez plans one final finite comparison from a fixed public-ground view; no continuing
+    duty or repair request is created.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The dated observations do not compare the walkway and threshold at the same
+      instant.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The visible neighboring parapet is a testable location hypothesis, not a
+      proven airflow path.
+    how_known: inferred
+    degree: suspected
+    source: inference
+  emotional:
+    curiosity:
+      state: concentrated uncertainty
+      intensity: moderate
+      rationale: A location hypothesis is now testable but unproven.
+exit_state:
+  knowledge:
+  - what: From the courtyard, the vane pointed west while the fixed ribbon streamed
+      east on an earlier observation.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: On the earlier walkway comparison, Inez's hand-held ribbon and the visible
+      vane pointed west while the fixed courtyard ribbon curled inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Nessa said the hand-held ribbon moved before the courtyard strip turned
+      back during one earlier observation.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The dated observations do not compare the walkway and threshold at the same
+      instant.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The visible neighboring parapet is a testable location hypothesis, not a
+      proven airflow path.
+    how_known: inferred
+    degree: suspected
+    source: inference
+  - what: During one bounded near-edge comparison, the hand-held ribbon streamed west
+      on the open side and curled inward at the courtyard threshold after Inez crossed
+      between positions.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The comparison changed position and time together, so it does not establish
+      that the parapet caused the inward turn.
+    how_known: inferred
+    degree: certain
+    source: inference
+  emotional:
+    curiosity:
+      state: determined restraint
+      intensity: moderate
+      rationale: The evidence sharpens the question but does not settle it.
+realizes_arc_beats: []
+setups_created:
+- one final finite fixed-view comparison
+payoffs_triggered: []
+notes: The accepted passage records one finite near-edge crossing. Position and timing
+  changed together; the parapet remains a hypothesis and no cause is accepted.
+tags:
+- bounded-observation
+- epistemic-limit
+- midpoint-commitment

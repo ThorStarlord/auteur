@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+  "chapter_index": 1,
+  "command_id": "m2-scene-handoff-current-owner-acceptance",
+  "status": "complete"
+}

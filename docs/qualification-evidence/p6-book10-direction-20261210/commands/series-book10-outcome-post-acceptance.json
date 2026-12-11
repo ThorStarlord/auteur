@@ -1,0 +1,36 @@
+{
+  "bundle_id": "realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7",
+  "artifact_id": "realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7",
+  "book_number": 10,
+  "source_book_expression": {
+    "book_number": 10,
+    "book_id": "book_01",
+    "revision": 3,
+    "expression_id": "book_01:accepted_v003",
+    "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "source_receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1"
+  },
+  "resolved_commitment_ids": [],
+  "state_version": 8,
+  "state_key": "Inez Vale and Nessa.shared plan",
+  "state_value": "Nessa and Inez choose one coffee after her interview only if both still want it; no recurring arrangement is made.",
+  "canonical_state_conflicts": [],
+  "realization_impact": {
+    "artifact_id": "realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7",
+    "health": "valid",
+    "freshness": "fresh",
+    "semantic_impact": "clear",
+    "reconciliation_required": false
+  },
+  "current_book_expression_source": {
+    "book_number": 10,
+    "book_id": "book_01",
+    "revision": 3,
+    "expression_id": "book_01:accepted_v003",
+    "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "source_receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1"
+  },
+  "impact_is_current_and_clear": true
+}

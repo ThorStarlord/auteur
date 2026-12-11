@@ -107,6 +107,11 @@
     }else if(outcomes&&outcomes.state==='unreadable'){
       out.push({owner:'series_outcomes',tone:'bad',text:'Accepted Book outcomes could not be read.'});
     }
+    var proposals=s.series_outcome_proposals;
+    if(proposals&&proposals.state==='available'){
+      var pending=(proposals.proposals||[]).filter(function(item){return item.state==='proposal_noncanonical';}).length;
+      if(pending)out.push({owner:'series_outcome_proposals',tone:'warn',text:plural(pending,'unaccepted Book outcome proposal')});
+    }
     return out;
   }
   function workingBooks(ctx){return books(ctx).filter(function(b){return b.state==='working';});}
@@ -144,9 +149,20 @@
     if(src.content_hash)parts.push(shortHash(src.content_hash));
     return parts.join(' · ');
   }
+  function expressionSource(ctx,bookNumber){
+    var rows=sources(ctx).book_expression_sources;
+    return rows&&(rows.books||[]).find(function(item){return item.book_number===bookNumber;})||null;
+  }
+  function outcomeProposals(ctx,bookNumber){
+    var source=sources(ctx).series_outcome_proposals;
+    return source&&(source.proposals||[]).filter(function(item){
+      return item.candidate&&item.candidate.book_number===bookNumber;
+    })||[];
+  }
 
   global.AuteurAtelierSeries={forNode:forNode,count:count,refSummary:refSummary,bookFreshness:bookFreshness,refStanding:refStanding,
     directionBookFreshness:directionBookFreshness,outcomeFreshness:outcomeFreshness,projectSummary:projectSummary,workingBooks:workingBooks,
-    hypothesisDraft:hypothesisDraft,unreadableBooks:unreadableBooks,proposalNote:proposalNote,sourceLine:sourceLine,shortHash:shortHash,plural:plural,
+    hypothesisDraft:hypothesisDraft,unreadableBooks:unreadableBooks,proposalNote:proposalNote,sourceLine:sourceLine,
+    expressionSource:expressionSource,outcomeProposals:outcomeProposals,shortHash:shortHash,plural:plural,
     COLLECTION:COLLECTION,AUTHORITY:AUTHORITY,DEPENDENCY:DEPENDENCY};
 })(window);

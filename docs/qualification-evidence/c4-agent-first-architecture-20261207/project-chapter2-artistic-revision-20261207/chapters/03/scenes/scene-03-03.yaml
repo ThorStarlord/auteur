@@ -1,0 +1,43 @@
+id: scene_03_03
+chapter_id: chapter_03
+status: draft
+narrative_position: 3
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-03-03\ncanonical_scene_id: scene_03_03\naccepted_plan_path: chapters/03/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_03\naccepted_plan_revision: 2\naccepted_plan_content_hash:\
+  \ sha256:f72a7a507f3606484c112e57e26606165b5451dfeff4156473e7a2f3e4e7bfc4\nplan_request_id:\
+  \ chapter-03-plan-c4-chapter3-plan-refresh-20261207:f2457f3a89a88abd\nplan_request_sha256:\
+  \ f2457f3a89a88abdf5b44db1751c310031f733a398b76eab9432c06033bed322\nscene_plan:\n\
+  \  scene_id: scene-03-03\n  pov_character: Lysa\n  location: ferry gangplank\n \
+  \ summary: Before the next bell, Lysa reports the recovered sheet and the limits\
+  \ of\n    its provenance to the master and waiting passengers. She does not call\
+  \ the chart\n    safe or dangerous; the master must decide whether the documented\
+  \ uncertainty justifies\n    another delay.\n  key_events:\n  - Lysa states what\
+  \ the earlier sheet adds and what it cannot establish about the\n    disputed mark.\n\
+  \  - She identifies the recommendation as her request and leaves the sailing decision\n\
+  \    with the master.\n  - The master keeps the ferry tied for one further bell\
+  \ while Lysa continues tracing\n    the missing scale reference.\n  character_state_changes:\n\
+  \  - character: Lysa\n    field: public_responsibility\n    before: reporting a\
+  \ new observation without a recommendation\n    after: making the limits and cost\
+  \ of her request public\n  arc_advancements:\n  - character: Lysa\n    milestone_touched:\
+  \ Commitment to search\n    delta_pct: 0\n  estimated_tension: 6\n  emotional_tone:\
+  \ The evidence is clearer, while the decision remains costly.\nprojection:\n  id:\
+  \ beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version: 1\n\
+  \  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

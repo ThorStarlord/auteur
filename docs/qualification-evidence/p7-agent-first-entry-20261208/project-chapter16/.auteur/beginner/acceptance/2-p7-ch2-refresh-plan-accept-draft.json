@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "chapter_index": 2,
+  "command_id": "p7-ch2-refresh-plan-accept-draft",
+  "status": "complete"
+}

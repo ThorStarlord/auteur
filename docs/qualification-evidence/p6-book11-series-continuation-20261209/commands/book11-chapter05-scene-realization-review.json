@@ -1,0 +1,469 @@
+{
+  "chapter_index": 5,
+  "chapter_accepted": true,
+  "outline_sha256": "sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd",
+  "chapter_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+  "scenes": [
+    {
+      "scene_id": "scene_05_01",
+      "source_scene_id": "scene-05-01",
+      "projection_scene_id": "scene-05-01",
+      "plan": {
+        "scene_id": "scene-05-01",
+        "pov_character": "Inez Vale",
+        "location": "shared courtyard gate and adjoining public walkway",
+        "summary": "Inez chooses the ground-level point she described in her notebook, checking that she can see the courtyard ribbon and the vane without moving her feet. She keeps the same hand-held strip at the same low height and writes the view's limits before watching for one useful gust.",
+        "key_events": [
+          "Inez checks the fixed public-ground sightline from which the parapet edge, courtyard ribbon, and vane are visible.",
+          "She uses the same hand-held ribbon and notebook, keeps the ribbon below window height, and records what the gate and roofline obscure.",
+          "She chooses one bounded interval and does not add equipment, another observer, or a repeated schedule."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "investigative method",
+            "before": "Her nearest-edge comparison changed position and time together.",
+            "after": "She chooses a fixed view that removes her own movement between the visible observations while preserving the remaining limits."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "focused anticipation"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": {
+        "command_id": "book11-ch05-scene01",
+        "candidate": {
+          "id": "scene_05_01",
+          "chapter_id": "chapter_05",
+          "status": "ready",
+          "narrative_position": 1,
+          "story_time": "Chapter 5 morning, at the courtyard gate before the bounded gust",
+          "temporal_relation": null,
+          "pov_character_id": "inez_vale",
+          "participants": [
+            "inez_vale"
+          ],
+          "goal": {
+            "actor_id": "inez_vale",
+            "objective": "Set up one fair comparison from a fixed public-ground view without adding equipment or another observer.",
+            "rationale": "Her earlier near-edge check changed her position and the time of observation together."
+          },
+          "opposition": {
+            "source_id": "external",
+            "pressure": "The gate and roofline clip parts of the view, the three objects sit at different distances, and a fixed stance cannot make her attention simultaneous.",
+            "rationale": "The new vantage removes one source of change while preserving other limits."
+          },
+          "turn": {
+            "type": "discovery",
+            "event": "Inez recognizes that one public-ground position can keep the courtyard ribbon and vane in the same frame without her moving, although she must still shift her attention.",
+            "impact": "The fixed view can narrow the comparison without turning it into simultaneous measurement or proof of a cause."
+          },
+          "decision": {
+            "actor_id": "inez_vale",
+            "choice": "Record the sightline limits, choose one finite interval, and remain at the selected point for no more than one useful gust.",
+            "rationale": "A bounded check can refine the question without repeating it until the result feels certain."
+          },
+          "outcome": {
+            "result": "partial",
+            "knowledge_added": [
+              "From the selected public-ground position, Inez can keep the courtyard ribbon and visible vane within one frame, although the gate and roofline obscure parts of the view.",
+              "A fixed position removes Inez's movement between the observations, but her attention still shifts among objects at different distances."
+            ],
+            "knowledge_questioned": [],
+            "emotional_shifts": {
+              "inez_vale": "determined restraint becomes focused anticipation"
+            },
+            "consequences": [
+              "One bounded fixed-view observation is prepared; no equipment, additional observer, or repeat schedule is added."
+            ],
+            "arc_beats_realized": []
+          },
+          "entry_state": {
+            "knowledge": [
+              {
+                "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "On the earlier walkway comparison, Inez's hand-held ribbon and the visible vane pointed west while the fixed courtyard ribbon curled inward.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "Nessa said the hand-held ribbon moved before the courtyard strip turned back during one earlier observation.",
+                "how_known": "external_source",
+                "degree": "probable",
+                "source": "character_id"
+              },
+              {
+                "what": "The dated observations do not compare the walkway and threshold at the same instant.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The visible neighboring parapet is a testable location hypothesis, not a proven airflow path.",
+                "how_known": "inferred",
+                "degree": "suspected",
+                "source": "inference"
+              },
+              {
+                "what": "During one bounded near-edge comparison, the hand-held ribbon streamed west on the open side and curled inward at the courtyard threshold after Inez crossed between positions.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The comparison changed position and time together, so it does not establish that the parapet caused the inward turn.",
+                "how_known": "inferred",
+                "degree": "certain",
+                "source": "inference"
+              }
+            ],
+            "emotional": {
+              "curiosity": {
+                "state": "determined restraint",
+                "intensity": "moderate",
+                "rationale": "The evidence sharpens the question but does not settle it."
+              }
+            }
+          },
+          "exit_state": {
+            "knowledge": [
+              {
+                "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "On the earlier walkway comparison, Inez's hand-held ribbon and the visible vane pointed west while the fixed courtyard ribbon curled inward.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "Nessa said the hand-held ribbon moved before the courtyard strip turned back during one earlier observation.",
+                "how_known": "external_source",
+                "degree": "probable",
+                "source": "character_id"
+              },
+              {
+                "what": "The dated observations do not compare the walkway and threshold at the same instant.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The visible neighboring parapet is a testable location hypothesis, not a proven airflow path.",
+                "how_known": "inferred",
+                "degree": "suspected",
+                "source": "inference"
+              },
+              {
+                "what": "During one bounded near-edge comparison, the hand-held ribbon streamed west on the open side and curled inward at the courtyard threshold after Inez crossed between positions.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The comparison changed position and time together, so it does not establish that the parapet caused the inward turn.",
+                "how_known": "inferred",
+                "degree": "certain",
+                "source": "inference"
+              },
+              {
+                "what": "From the selected public-ground position, Inez can keep the courtyard ribbon and visible vane within one frame, although the gate and roofline obscure parts of the view.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "A fixed position removes Inez's movement between the observations, but her attention still shifts among objects at different distances.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              }
+            ],
+            "emotional": {
+              "curiosity": {
+                "state": "focused anticipation",
+                "intensity": "moderate",
+                "rationale": "The one fixed-view interval is ready, but the evidence remains open."
+              }
+            }
+          },
+          "realizes_arc_beats": [],
+          "setups_created": [
+            "one bounded fixed-view interval"
+          ],
+          "payoffs_triggered": [],
+          "notes": "This scene establishes conditions and waits; the single useful gust occurs in Scene 2. The fixed view does not make the three observations simultaneous.",
+          "tags": [
+            "fixed-view",
+            "bounded-observation",
+            "evidence-limits"
+          ]
+        },
+        "candidate_status": "awaiting_author_acceptance",
+        "request_id": "scene_05_01-book11-ch05-scene01:d0f9e5b4cffcd80c",
+        "request_sha256": "d0f9e5b4cffcd80c6d221545a4852f27ca412f867b68fe70e3d3735123f4992f",
+        "outline_sha256": "sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd",
+        "chapter_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+        "excerpt_sha256": "9c870a7b83e5b5333aa2bc08cc1b3b0593b455a729590042abdf08ecb9fdea06"
+      }
+    },
+    {
+      "scene_id": "scene_05_02",
+      "source_scene_id": "scene-05-02",
+      "projection_scene_id": "scene-05-02",
+      "plan": {
+        "scene_id": "scene-05-02",
+        "pov_character": "Inez Vale",
+        "location": "adjoining public walkway",
+        "summary": "During one gust, Inez watches from the fixed point as the hand-held ribbon streams west, the courtyard ribbon curls inward, and the vane appears to hold west. The pattern is easier to compare without crossing between locations, but her attention still moves among three different objects.",
+        "key_events": [
+          "Inez remains at the selected public-ground point and observes only one bounded gust.",
+          "The hand-held ribbon streams west while the fixed courtyard ribbon turns inward; the visible vane appears to hold west, though she cannot place every movement at the same instant.",
+          "She records the sequence and sightline limits without naming the parapet as a proven cause or the vane as faulty.",
+          "She decides the fixed-view pattern strengthens the location question but does not justify a repair request or another uncontrolled repeat."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Inez Vale",
+            "field": "interpretation of the location difference",
+            "before": "A near-edge comparison suggests the threshold changes the reading, but Inez crossed between observations.",
+            "after": "The apparent difference persists from one fixed view, while attention and instrument response remain possible confounds."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "alert uncertainty"
+      },
+      "status": "draft",
+      "scene_status": "draft",
+      "health": "valid",
+      "freshness": "unknown",
+      "candidate": {
+        "command_id": "book11-ch05-scene02",
+        "candidate": {
+          "id": "scene_05_02",
+          "chapter_id": "chapter_05",
+          "status": "ready",
+          "narrative_position": 2,
+          "story_time": "Chapter 5 morning, during the single bounded gust from the adjoining public walkway",
+          "temporal_relation": {
+            "parallel_with": [],
+            "follows_scene": "scene_05_01"
+          },
+          "pov_character_id": "inez_vale",
+          "participants": [
+            "inez_vale"
+          ],
+          "goal": {
+            "actor_id": "inez_vale",
+            "objective": "Observe one bounded gust from the fixed point and record what the three visible indicators show.",
+            "rationale": "The fixed view removes her crossing between locations, one source of confusion in the prior comparison."
+          },
+          "opposition": {
+            "source_id": "external",
+            "pressure": "Her attention must move among a close hand-held strip, a partly obscured courtyard ribbon, and a distant vane; the view still cannot establish exact simultaneity.",
+            "rationale": "A single location narrows the comparison but does not remove perceptual limits."
+          },
+          "turn": {
+            "type": "discovery",
+            "event": "During one gust, the hand-held ribbon streams west, the courtyard ribbon turns inward, and the vane appears to remain west while Inez stays in place.",
+            "impact": "The difference persists without movement between positions, but the sequence of her attention leaves timing and cause unresolved."
+          },
+          "decision": {
+            "actor_id": "inez_vale",
+            "choice": "Record that the location difference persists in a fixed view and make no repair request or causal claim.",
+            "rationale": "The observation strengthens the question but does not show why the indicators differ or establish that the vane is faulty."
+          },
+          "outcome": {
+            "result": "partial",
+            "knowledge_added": [
+              "During one bounded gust from the fixed public-ground view, the hand-held ribbon streamed west, the courtyard ribbon turned inward, and the vane appeared to hold west.",
+              "The apparent difference persisted from one fixed view, but Inez could not attend to all three objects at the same instant."
+            ],
+            "knowledge_questioned": [],
+            "emotional_shifts": {
+              "inez_vale": "focused anticipation settles into concentrated uncertainty"
+            },
+            "consequences": [
+              "The location difference is a stronger unresolved question; no repair request, proven airflow path, or further uncontrolled repetition follows."
+            ],
+            "arc_beats_realized": []
+          },
+          "entry_state": {
+            "knowledge": [
+              {
+                "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "On the earlier walkway comparison, Inez's hand-held ribbon and the visible vane pointed west while the fixed courtyard ribbon curled inward.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "Nessa said the hand-held ribbon moved before the courtyard strip turned back during one earlier observation.",
+                "how_known": "external_source",
+                "degree": "probable",
+                "source": "character_id"
+              },
+              {
+                "what": "The dated observations do not compare the walkway and threshold at the same instant.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The visible neighboring parapet is a testable location hypothesis, not a proven airflow path.",
+                "how_known": "inferred",
+                "degree": "suspected",
+                "source": "inference"
+              },
+              {
+                "what": "During one bounded near-edge comparison, the hand-held ribbon streamed west on the open side and curled inward at the courtyard threshold after Inez crossed between positions.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The comparison changed position and time together, so it does not establish that the parapet caused the inward turn.",
+                "how_known": "inferred",
+                "degree": "certain",
+                "source": "inference"
+              },
+              {
+                "what": "From the selected public-ground position, Inez can keep the courtyard ribbon and visible vane within one frame, although the gate and roofline obscure parts of the view.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "A fixed position removes Inez's movement between the observations, but her attention still shifts among objects at different distances.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              }
+            ],
+            "emotional": {
+              "curiosity": {
+                "state": "focused anticipation",
+                "intensity": "moderate",
+                "rationale": "The planned bounded observation is beginning."
+              }
+            }
+          },
+          "exit_state": {
+            "knowledge": [
+              {
+                "what": "From the courtyard, the vane pointed west while the fixed ribbon streamed east on an earlier observation.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "On the earlier walkway comparison, Inez's hand-held ribbon and the visible vane pointed west while the fixed courtyard ribbon curled inward.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "Nessa said the hand-held ribbon moved before the courtyard strip turned back during one earlier observation.",
+                "how_known": "external_source",
+                "degree": "probable",
+                "source": "character_id"
+              },
+              {
+                "what": "The dated observations do not compare the walkway and threshold at the same instant.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The visible neighboring parapet is a testable location hypothesis, not a proven airflow path.",
+                "how_known": "inferred",
+                "degree": "suspected",
+                "source": "inference"
+              },
+              {
+                "what": "During one bounded near-edge comparison, the hand-held ribbon streamed west on the open side and curled inward at the courtyard threshold after Inez crossed between positions.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The comparison changed position and time together, so it does not establish that the parapet caused the inward turn.",
+                "how_known": "inferred",
+                "degree": "certain",
+                "source": "inference"
+              },
+              {
+                "what": "From the selected public-ground position, Inez can keep the courtyard ribbon and visible vane within one frame, although the gate and roofline obscure parts of the view.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "A fixed position removes Inez's movement between the observations, but her attention still shifts among objects at different distances.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "During one bounded gust from the fixed public-ground view, the hand-held ribbon streamed west, the courtyard ribbon turned inward, and the vane appeared to hold west.",
+                "how_known": "perceived",
+                "degree": "certain",
+                "source": "chapter_position"
+              },
+              {
+                "what": "The apparent difference persisted from one fixed view, but Inez could not attend to all three objects at the same instant.",
+                "how_known": "learned",
+                "degree": "certain",
+                "source": "chapter_position"
+              }
+            ],
+            "emotional": {
+              "curiosity": {
+                "state": "concentrated uncertainty",
+                "intensity": "moderate",
+                "rationale": "The repeated difference is clearer, but the physical cause remains open."
+              }
+            }
+          },
+          "realizes_arc_beats": [],
+          "setups_created": [],
+          "payoffs_triggered": [
+            "one bounded fixed-view interval"
+          ],
+          "notes": "Only one gust is observed. The prose preserves the visible sequence and uncertainty; it does not establish local airflow, a faulty vane, or exact simultaneity.",
+          "tags": [
+            "fixed-view",
+            "single-gust",
+            "unresolved-cause"
+          ]
+        },
+        "candidate_status": "awaiting_author_acceptance",
+        "request_id": "scene_05_02-book11-ch05-scene02:f50b3bba1f5ef497",
+        "request_sha256": "f50b3bba1f5ef49774a9eb38c7184df8a549657316090e88b73b49ab9f0da40b",
+        "outline_sha256": "sha256:7eddea8e13378dbd2460a4aac3e4fc14edad928e9049e6fc83fd6b991670cbcd",
+        "chapter_sha256": "41af473b36974f28c94109cd44b5a0cd25aadb117bb5eb763296a6ef2e2b5808",
+        "excerpt_sha256": "e4cf97e69c22889e8f483adb39b0fad4bb2e942909812b83152bd50d7dd8b1b1"
+      }
+    }
+  ],
+  "author_acceptance_required": true
+}

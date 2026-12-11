@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 4,
+      "latest_draft_name": "draft_v5.md",
+      "summary": "Lysa follows the missing scale reference through a separate index and finds a record for a key kept apart from the chart papers, but no key, handler, or link to the pale line. She reports that narrower record trail without deciding whether the mark was deliberate, a safety choice, or a mistake, while the ferry master sets a firm limit on further delay.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v5.md",
+  "candidate_sha256": "478871de68ac032a10c2b9b19dea9d32d2acb7a47a3cb52e7c36cd6840bb19e1",
+  "chapter_index": 4,
+  "command_id": "c4-simulated-author-accept-chapter4-20261207",
+  "status": "complete"
+}

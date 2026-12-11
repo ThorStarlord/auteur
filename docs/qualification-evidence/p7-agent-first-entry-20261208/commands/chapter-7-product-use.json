@@ -1,0 +1,256 @@
+{
+  "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+  "workspace_id": "workspace-p7-vision",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "accepted_story_identity_and_blueprint_unchanged": true,
+  "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "chapter_07": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-07-plan-p7-chapter-7-plan:30932a667f2338c7",
+      "request_sha256": "30932a667f2338c7b95628accfd41bf5bbd3eca828a30816dffccaa4fd48595e",
+      "source_fingerprint": "a37b413fe6db4685f242431836a2593defd0c04bd3f55d70f2a128e75e290169",
+      "candidate_sha256": "bed0c19ebd3a900c3c71d392c4488e1d04c4c6bdfe75395f2f15b73b56d66082",
+      "accepted_artifact_id": "chapter_07",
+      "accepted_revision": 1,
+      "accepted_artifact_content_hash": "sha256:4767ccf4ec9d1caaf54ab6c329162f741c496285e87f5c4092f28560f80e1f4b",
+      "accepted_prior_chapters": 6
+    },
+    "draft": {
+      "status": "complete",
+      "generation_request_id": "chapter-07-p7-chapter-7-draft-v1:699e710e097e7ed4",
+      "generation_request_sha256": "699e710e097e7ed45ce3f35c46ee6f617cf2db0b27d9d944012aeebd1d6d54f4",
+      "generation_source_fingerprint": "02f7dab63bd622fbadca9710eb0aefb15b564d499b9c5dbee858fdf8d7a713f3",
+      "candidate_sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+      "accepted": true,
+      "accepted_by_owner": true,
+      "acceptance_command_id": "p7-chapter-7-keep-v1",
+      "sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+      "word_count": 2377,
+      "provider": "host-agent/Codex/GPT-6",
+      "blocking_findings": [],
+      "warnings": [],
+      "creative_discoveries_after_repair": [],
+      "stale_after_scene_acceptance": false,
+      "formal_critic_artifact_available": false,
+      "plan_alignment": {
+        "status": "unobservable",
+        "planned_scene_count": 3,
+        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+      },
+      "review_limit": "No formal critic artifact; the prose did not use Scene headings, so plan alignment remained unobservable by heading count."
+    },
+    "scene_realizations_and_expressions": [
+      {
+        "scene_id": "scene_07_01",
+        "source_scene_id": "chapter-07-winter-index",
+        "scene_realization": {
+          "command_id": "p7-ch7-scene-01-v1",
+          "request_id": "scene_07_01-p7-ch7-scene-01-v1:8675c8694c5c203b",
+          "request_sha256": "8675c8694c5c203b018f5d47f79ac1cc0ea984dc468be8963acab5c86e8bc497",
+          "excerpt_sha256": "8be5d2bced0c9526ea4a659a6558c9e9bd953d2d3128380f2f87735de307d7b5",
+          "candidate_sha256": "3b6c63ceb834192a0dc85e70e77f7538620e6fb5f2dc1210a9204801c30ed076",
+          "accepted_content_hash": "sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976",
+          "accepted": true,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid",
+          "knowledge_violations": []
+        },
+        "scene_expression": {
+          "candidate_id": "chapter-07-winter-index:prose_v002",
+          "revision": 2,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "review_state": "none",
+          "content_hash": "sha256:ce0460a6ab9b249cd31f36e144699ae7110d29caefc267fc18c27f6d0a0e980a",
+          "validation_findings": [],
+          "accepted_by": "simulated-author",
+          "word_count": 618
+        }
+      },
+      {
+        "scene_id": "scene_07_02",
+        "source_scene_id": "chapter-07-station-route",
+        "scene_realization": {
+          "command_id": "p7-ch7-scene-02-v1",
+          "request_id": "scene_07_02-p7-ch7-scene-02-v1:8e8a814efd9ebc64",
+          "request_sha256": "8e8a814efd9ebc64c7fa1e801bd8209e601ba4e2429e1016f8b0b4af8c96f8b8",
+          "excerpt_sha256": "cb65513e9d5d4b339185171fb8a0d8c89942152774720a4777911d03c432b440",
+          "candidate_sha256": "b5ed8bbc13a54aad47d4af8cd68ae3d157b1aef6cb81f0031331c02af01547c2",
+          "accepted_content_hash": "sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e",
+          "accepted": true,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid",
+          "knowledge_violations": []
+        },
+        "scene_expression": {
+          "candidate_id": "chapter-07-station-route:prose_v002",
+          "revision": 2,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "review_state": "none",
+          "content_hash": "sha256:510b354f04d59d38f03df0d41001cfc567a82077f9f632e20bac255094ba89bf",
+          "validation_findings": [],
+          "accepted_by": "simulated-author",
+          "word_count": 646
+        }
+      },
+      {
+        "scene_id": "scene_07_03",
+        "source_scene_id": "chapter-07-next-record",
+        "scene_realization": {
+          "command_id": "p7-ch7-scene-03-v1",
+          "request_id": "scene_07_03-p7-ch7-scene-03-v1:7293d5a010604006",
+          "request_sha256": "7293d5a010604006fd28eb80682c0ecd497b009ffc4a0eb5d16e5ee3d8371c87",
+          "excerpt_sha256": "212ec0ade60bbd151db99dd3a168a03610489cfbfec682f42a1371ea556aeb7c",
+          "candidate_sha256": "9ef8122bfd05a9f1e4d97f9c0c563b8231aabf0fb3bd8068ecc05760cde81e19",
+          "accepted_content_hash": "sha256:3d0f9f59cd0697482c86ee1ba4c03618ca6ef7392610a1e0984f06a2ce601264",
+          "accepted": true,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid",
+          "knowledge_violations": []
+        },
+        "scene_expression": {
+          "candidate_id": "chapter-07-next-record:prose_v002",
+          "revision": 2,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "review_state": "none",
+          "content_hash": "sha256:22db188102b3a3a64d4043c2a4bc2d39e64c975c56a7e78a68487a72ab5211f9",
+          "validation_findings": [],
+          "accepted_by": "simulated-author",
+          "word_count": 1109
+        }
+      }
+    ],
+    "chapter_expression": {
+      "id": "chapter_07:expression_v001",
+      "lifecycle": "accepted",
+      "accepted_by": "simulated-author",
+      "health": "valid",
+      "freshness": "fresh",
+      "content_hash": "sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79",
+      "source_order": [
+        "chapter-07-winter-index",
+        "chapter-07-station-route",
+        "chapter-07-next-record"
+      ],
+      "word_count": 2400
+    },
+    "book_v007": {
+      "id": "book_01:expression_v007",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07"
+      ],
+      "export": "export/seven-chapter-working-book-v007.md",
+      "export_sha256": "0e28d6970575ae6b20a76f48b8eeadc778acdcd0a6fa0f87586c0d56da5b411a",
+      "export_word_count": 21661,
+      "accepted": false,
+      "completed": false,
+      "published": false
+    }
+  },
+  "fresh_process_recovery": {
+    "processes": 5,
+    "all_exit_codes_zero": true,
+    "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "current_stage": "reasoning",
+    "accepted_chapters": "7 of 25 planned Chapters accepted",
+    "accepted_scene_count": 16,
+    "proposed_book": "book_01:expression_v007",
+    "book_freshness": "fresh",
+    "structure_errors": 0,
+    "structure_warnings": 4,
+    "workflow_blockers": [],
+    "workflow_errors": [],
+    "next_action": {
+      "label": "Continue with Chapter 8",
+      "command": "auteur plan render blueprint.yaml 8",
+      "authority": "read_only",
+      "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+      "auto_executable": false
+    },
+    "warning": "Project schema v0 is older than current v1; no migration was applied.",
+    "evidence": "commands/fresh-process-product-recovery-chapter7.json"
+  },
+  "implementation": {
+    "finding_1": "Markdown chapter titles and action phrases ending in place nouns produced false additive-discovery hints.",
+    "repair_1": "Named-entity extraction ignores Markdown heading lines; location phrase extraction stops at the internal preposition 'through'.",
+    "finding_2": "Creating current-Chapter Scene Realizations after accepted prose changed its upstream fingerprint and marked the prose stale.",
+    "repair_2": "The current Chapter's Scene Realizations are excluded from its prose freshness fingerprint; prior accepted Chapter context remains tracked.",
+    "code_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e"
+  },
+  "validation": {
+    "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "l1_command": "python -m pytest tests/test_beginner_post_draft.py tests/test_creative_divergence_relevance.py tests/test_beginner_post_draft_server.py -q -rA",
+    "l1_collected": 31,
+    "l1_passed": 31,
+    "l1_skipped": 0,
+    "l1_xfailed": 0,
+    "l1_xpassed": 0,
+    "l1_failed": 0,
+    "l1_errors": 0,
+    "ruff": "passed",
+    "git_diff_check": "passed",
+    "environment_note": "Pytest exited 0, then Windows emitted the known shared pytest-current cleanup PermissionError."
+  },
+  "product_state": {
+    "accepted_chapters_of_25": 7,
+    "accepted_scene_realizations": 16,
+    "book_proposal": "fresh seven-Chapter proposal; unaccepted and incomplete",
+    "open_story_questions": [
+      "chart cause",
+      "safe crossing window",
+      "culprit",
+      "rescue skiff outcome"
+    ],
+    "formal_critic": "unavailable for Chapter 7",
+    "plan_alignment": "unobservable by explicit headings",
+    "schema_warning": "project schema v0 versus current v1; no migration"
+  },
+  "obligations_advanced": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C11"
+  ],
+  "claim_ceiling": [
+    "Candidate-branch implementation only; PR #703 remains open and draft.",
+    "The disposable journey has seven of 25 planned Chapters, 16 accepted Scene Realizations, and a fresh proposed but unaccepted Book v007; this does not establish Book completion or C7/M4.",
+    "C1-C12/M6 are not jointly reconciled. Human usability, independent creative effectiveness, full L3 regression, and release qualification are not established.",
+    "Chapter 7 has no formal critic artifact, and the prose Scene count is unobservable by heading count.",
+    "Project schema v0 is older than v1; no migration was applied."
+  ],
+  "next_responsibility": "Continue from the fresh-process workflow action to Chapter 8 through the existing Chapter planning owner; preserve accepted Story Identity and Blueprint and keep the chart cause, safe crossing window, culprit, and skiff outcome open.",
+  "snapshot": {
+    "path": "project-chapter7/",
+    "files": 420,
+    "lock_files_excluded": 25,
+    "manifest": "commands/project-chapter7-snapshot.json",
+    "manifest_sha256": "e20bc2fdd2c77a20eeadf918db695bf0da129e55a81ad3b0d7509e1dcd30ddda",
+    "byte_identical_non_lock_files": true,
+    "prior_snapshot": "project-chapter6/ retained"
+  }
+}

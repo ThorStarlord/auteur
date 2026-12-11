@@ -1,0 +1,40 @@
+candidate_id: close-the-local-account:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: close-the-local-account
+  revision: 1
+  content_hash: sha256:47fabb62ba0adc94de84923715acada2be2b2726f9a2293c5c97b93187a9a4c9
+  path: chapters\25\scenes\close-the-local-account.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:fc30fe507972ceed99745ac3cc37cd3d19f260a634d6053f46ec86a2eac625f7
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: End on earned local relief without promising future performance or
+    availability.
+  content_boundaries: []
+content_hash: sha256:fcd75584ee8fa1d6a24d668cd4da7e3491b9ddd490165aea5d71e8a76be00e32
+generated_at: '2026-12-07T13:22:58.221712+00:00'
+accepted_at: '2026-12-07T13:23:20.071075+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

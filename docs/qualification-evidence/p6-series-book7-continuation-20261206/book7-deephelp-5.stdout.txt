@@ -1,0 +1,12 @@
+usage: auteur expression accept-chapter [-h] --project PROJECT [--by BY]
+                                        [--allow-review]
+                                        chapter_expression
+
+positional arguments:
+  chapter_expression
+
+options:
+  -h, --help          show this help message and exit
+  --project PROJECT
+  --by BY
+  --allow-review

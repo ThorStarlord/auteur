@@ -1,0 +1,51 @@
+{
+  "candidate_id": "rooms-in-common-book-9-missing-cue-v2",
+  "book_number": 9,
+  "summary": "Book 9 resolves the cue mismatch through version evidence and extends Inez's established Book 8 evidence practice into a different domain. Inez asks Nessa directly about her possible move; Nessa's decision remains open, and they choose one dinner without creating an obligation.",
+  "transitions": [
+    {
+      "transition_id": "book9-cue-version-discrepancy-resolved",
+      "subject": "community-theatre cue discrepancy",
+      "attribute": "cause and correction",
+      "before": null,
+      "after": "The prompt sheet was an R2 page carried forward after the performer-requested line cut for R3. The pause remains; the stage manager replaces the old sheet with a current cue that marks the pause, while the former page is archived without identifying the performer or private reason.",
+      "explanation": "The accepted Book compares R2 and R3 pages, dated archive copies, handoff notes and printer marks; it confirms the earlier cut, retained beat and corrected cue sheet without restoring the line or assigning an unsupported motive."
+    },
+    {
+      "transition_id": "book9-inez-evidence-practice-extends-to-theatre",
+      "subject": "Inez Vale",
+      "attribute": "response to a count discrepancy",
+      "before": "In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved.",
+      "after": "In Book 8, Inez asks what the machine display and sign-up each measure before attributing their difference to a resident; she accepts the dated maintenance explanation for one program and leaves the completeness of all resident washes unresolved. In Book 9, she carries that bounded evidence practice into the theatre: she compares R2 and R3 records, corrects the cue sheet without assigning an unsupported motive, and asks Nessa directly about a possible move rather than inferring her intent.",
+      "explanation": "The Book 9 Expression explicitly connects Inez's earlier Book 8 practice to the new version-history mystery, then distinguishes evidence about the page from Nessa's private decision."
+    },
+    {
+      "transition_id": "book9-inez-asks-about-nessas-private-intention",
+      "subject": "Inez Vale",
+      "attribute": "response to another person's private intention",
+      "before": null,
+      "after": "Inez asks Nessa directly whether she is considering a job move and lets Nessa choose how much to share; Inez leaves the decision with Nessa rather than inferring or steering it.",
+      "explanation": "The accepted ending shows Inez asking instead of treating signs as proof, and waiting without pressing for an answer or preferred outcome."
+    },
+    {
+      "transition_id": "book9-nessa-career-choice-remains-open",
+      "subject": "Nessa",
+      "attribute": "career decision",
+      "before": null,
+      "after": "Nessa is considering a job interview but has not decided whether she would take a role or move; she chooses what to share, and Inez does not press for a decision.",
+      "explanation": "The accepted ending records Nessa's interview and uncertainty while preserving her choice and leaving the future outcome unresolved."
+    },
+    {
+      "transition_id": "book9-inez-nessa-choose-one-dinner",
+      "subject": "Inez Vale and Nessa",
+      "attribute": "shared plan",
+      "before": null,
+      "after": "Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future.",
+      "explanation": "The accepted Book depicts a specific mutual invitation and leaves any continuing relationship or obligation undecided."
+    }
+  ],
+  "source_refs": [
+    {"artifact_id": "book-9-direction", "revision": 1}
+  ],
+  "resolved_commitment_ids": []
+}

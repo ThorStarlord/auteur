@@ -1,0 +1,23 @@
+pointer_id: accepted_book_pointer_cad08ed2878b38a5
+artifact_type: accepted_book_pointer
+authority: pointer
+lifecycle: current
+book_id: book_01
+current_revision: 2
+target: book_book_01_v002_accepted.yaml
+accepted_book_expression_id: book_01:accepted_v002
+content_hash: sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4
+acceptance_id: book_acceptance_b5136ea8157a1f2a04738050197d6c44
+previous_pointer_id: null
+source_comparison_id: book_comparison_bc27d3356a38a7e02dcf1a31cd438591
+source_recomposition_id: book_recomposition_book_publication_f6ed616645d0011d
+updated_at: '2026-12-08T17:37:12.536894+00:00'
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1
+history:
+- revision: 2
+  accepted_book_expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_b5136ea8157a1f2a04738050197d6c44
+  content_hash: sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4
+  moved_at: '2026-12-08T17:37:12.536894+00:00'

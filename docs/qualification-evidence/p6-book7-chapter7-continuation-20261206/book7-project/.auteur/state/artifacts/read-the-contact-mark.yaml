@@ -1,0 +1,43 @@
+artifact_id: read-the-contact-mark
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:505c87d9bf03f95233d3e4eb755358ebc7e1890dfb193e4a0c03b916cc659902
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_07
+  projected_hash: sha256:78e1fdf087efa07b965909d6372fef2093c2baf91f830f4383b5c5441d22d992
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_07
+  revision: null
+- artifact_id: chapter_07
+  artifact_type: chapter_outline
+  path: chapters\07\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:d714368973a16c12db4afbe6d5a49abab083e9f90441afa75c2a96e2fef4aab5
+  full_content_hash: sha256:d714368973a16c12db4afbe6d5a49abab083e9f90441afa75c2a96e2fef4aab5
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

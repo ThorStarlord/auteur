@@ -1,0 +1,3 @@
+Book 9 outcome proposal saved.
+Candidate ID: rooms-in-common-book-9-missing-cue-v1
+Declared Series Book 9 Book Expression source: project Book book_01, book_01:accepted_v002 (revision 2, acceptance book_acceptance_b5136ea8157a1f2a04738050197d6c44, sha256:1646fa147218c2d33a4fb8ce5f1ec8497526cc14090ed39eac46b43f0663c2e4)

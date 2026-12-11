@@ -1,0 +1,194 @@
+{
+  "artifact_id": "p6-book7-chapter21-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 602,
+  "reconstructed_predecessor_file_count": 576,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/act-on-the-limit.yaml",
+      "change": "added",
+      "bytes": 1251,
+      "sha256": "bf3bc70913bc4d769873d42a64c76e68afac4b4ba21523c1031b8970ce7c54c8"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_21.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "cea880f38a83b817792990c397f82e2cea635edd3e86b26e8f37428f6092c411"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/keep-the-gates-separate.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "5c3d7749bfd45b20efd7271648bac03dc7c81d619aec768dc63385ed94b234c9"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/question-before-the-tide.yaml",
+      "change": "added",
+      "bytes": 1259,
+      "sha256": "40de0a51c288f5a6c6d4c260a6ce31258fe7b25a1cd8375049439d72f00ee461"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/act-on-the-limit/000001.yaml",
+      "change": "added",
+      "bytes": 1251,
+      "sha256": "bf3bc70913bc4d769873d42a64c76e68afac4b4ba21523c1031b8970ce7c54c8"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_21/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "cea880f38a83b817792990c397f82e2cea635edd3e86b26e8f37428f6092c411"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/keep-the-gates-separate/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "5c3d7749bfd45b20efd7271648bac03dc7c81d619aec768dc63385ed94b234c9"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/question-before-the-tide/000001.yaml",
+      "change": "added",
+      "bytes": 1259,
+      "sha256": "40de0a51c288f5a6c6d4c260a6ce31258fe7b25a1cd8375049439d72f00ee461"
+    },
+    {
+      "path": "book7-project/book/expression/book_v021.md",
+      "change": "added",
+      "bytes": 105518,
+      "sha256": "d780c28bbe9915e94c75c83a9bd0c0a754464b9e60bb94593cada3367674271b"
+    },
+    {
+      "path": "book7-project/book/expression/book_v021.yaml",
+      "change": "added",
+      "bytes": 4699,
+      "sha256": "3814ef314efe247039df6743bac7dca5621762b6c2eb1362425c004f1b29ca66"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 323,
+      "sha256": "00498b976b3956f8d1f5b610921303289e3070bac350c7f40c058058e913c25f"
+    },
+    {
+      "path": "book7-project/chapters/21/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2175,
+      "sha256": "005183ec82a89a6723010c465ec1b6862d48b3ad6636172921575d37525b29e5"
+    },
+    {
+      "path": "book7-project/chapters/21/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3624,
+      "sha256": "78a9235bdc3a5cee0b8b47ee8412f55f2c20a5625c15b45585b872c2f752c75d"
+    },
+    {
+      "path": "book7-project/chapters/21/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2175,
+      "sha256": "005183ec82a89a6723010c465ec1b6862d48b3ad6636172921575d37525b29e5"
+    },
+    {
+      "path": "book7-project/chapters/21/outline.yaml",
+      "change": "added",
+      "bytes": 7760,
+      "sha256": "0703f84e0834417ef7db2c946f63fbc3bf7c8f029be2e5b6fc0b0d02b69fffbe"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/act-on-the-limit.yaml",
+      "change": "added",
+      "bytes": 1719,
+      "sha256": "338ce2e81a801d9c8baec041084ee275388fcc202eb4091f79fb3978227d1c3c"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/act-on-the-limit/accepted.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "85ce315108e844cded4b5906dc14c1170697627ea41a4eb417a3361cde774aed"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/act-on-the-limit/prose_v001.md",
+      "change": "added",
+      "bytes": 1005,
+      "sha256": "3f2f1fd9a4c3b9902618f4a5d162c24a0d3f6f4974b4c6db721ce6490a9b2846"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/act-on-the-limit/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1255,
+      "sha256": "85ce315108e844cded4b5906dc14c1170697627ea41a4eb417a3361cde774aed"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/keep-the-gates-separate.yaml",
+      "change": "added",
+      "bytes": 1725,
+      "sha256": "1f12884f48178cce20ec8be97e25e177a3322d6d3c6fd2004c7d418efc0be8b9"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/keep-the-gates-separate/accepted.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "167b9534408336bf5dc64e291e4fdf0248321de9a67d9c4051ad372d2690de9d"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/keep-the-gates-separate/prose_v001.md",
+      "change": "added",
+      "bytes": 1135,
+      "sha256": "0adaf86109134fd2ebe6989cbe8cc9fd35f4ff0f54c85add81cad4b406c369a6"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/keep-the-gates-separate/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "167b9534408336bf5dc64e291e4fdf0248321de9a67d9c4051ad372d2690de9d"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/question-before-the-tide.yaml",
+      "change": "added",
+      "bytes": 1308,
+      "sha256": "52c222e5f071a25ca53960c63d1875e60c33507bab463903fb33d46629d1e624"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/question-before-the-tide/accepted.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "92b6cc734647a6ed567a2f8bae9ad0f66643943b7d36673c627755c6d7d38c96"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/question-before-the-tide/prose_v001.md",
+      "change": "added",
+      "bytes": 1114,
+      "sha256": "4c91383ce3a2fdb55e2e23a7c0c893f42bfbb3ba56b9991dfe50411af2af2026"
+    },
+    {
+      "path": "book7-project/chapters/21/scenes/question-before-the-tide/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1268,
+      "sha256": "92b6cc734647a6ed567a2f8bae9ad0f66643943b7d36673c627755c6d7d38c96"
+    }
+  ]
+}

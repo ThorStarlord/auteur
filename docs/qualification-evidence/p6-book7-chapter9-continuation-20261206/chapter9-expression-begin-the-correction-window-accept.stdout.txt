@@ -1,0 +1,45 @@
+{
+  "candidate_id": "begin-the-correction-window:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "begin-the-correction-window",
+    "revision": 1,
+    "content_hash": "sha256:af6faca1cca529033862b9ece82e656c368a9ef2ccd5f16b622c4bdb7ba79862",
+    "path": "chapters\\09\\scenes\\begin-the-correction-window.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:065dc97fcee130653f5871347af5cc383a02fdd8f22fd6551322b9c6cf5d4135"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Begin the single authorized collar realignment without widening access or touching other equipment.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:91dcdbe063edb60246dbf04c4a92ebd7c57c9d3cdd521acd079db5065d5b6a63",
+  "generated_at": "2026-12-06T18:30:58.065287+00:00",
+  "accepted_at": "2026-12-06T18:31:25.563195+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

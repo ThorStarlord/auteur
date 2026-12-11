@@ -1421,6 +1421,57 @@ def test_realization_acceptance_validates_book_dependency_revision(
     assert service.store.artifact_store.current(artifact_id) is None
 
 
+def test_realization_acceptance_rejects_book_direction_from_earlier_series(
+    tmp_path: Path,
+) -> None:
+    service = SeriesVerticalSliceService(tmp_path)
+    accept_archive_book(service)
+    candidate = service.propose_realization(load_realization_candidate())
+
+    accepted_series = service.load_accepted_series_direction()
+    assert accepted_series is not None
+    revised_series = service.propose_series_direction(
+        accepted_series.direction.model_copy(
+            update={"title": "Archive of Lies: Revised"}
+        )
+    )
+    service.accept_series_direction(
+        revised_series.proposal_id, accepted_by="archive-author"
+    )
+
+    with pytest.raises(ValueError, match="not current against the accepted Series Direction"):
+        service.accept_realization(candidate.candidate_id, accepted_by="author")
+
+    assert service.store.load_accepted_realization_bundles() == []
+    assert service.load_canonical_state() == vertical_slice_models.CanonicalState(
+        state_version=0
+    )
+
+
+def test_realization_proposal_rejects_book_direction_from_earlier_series(
+    tmp_path: Path,
+) -> None:
+    service = SeriesVerticalSliceService(tmp_path)
+    accept_archive_book(service)
+    accepted_series = service.load_accepted_series_direction()
+    assert accepted_series is not None
+    revised_series = service.propose_series_direction(
+        accepted_series.direction.model_copy(
+            update={"title": "Archive of Lies: Revised"}
+        )
+    )
+    service.accept_series_direction(
+        revised_series.proposal_id, accepted_by="archive-author"
+    )
+
+    with pytest.raises(ValueError, match="not current against the accepted Series Direction"):
+        service.propose_realization(load_realization_candidate())
+
+    assert not service.store.realization_candidate_path(
+        "recovered-founding-ledger"
+    ).exists()
+
+
 def test_accepted_realization_requires_matching_current_metadata(
     tmp_path: Path,
 ) -> None:

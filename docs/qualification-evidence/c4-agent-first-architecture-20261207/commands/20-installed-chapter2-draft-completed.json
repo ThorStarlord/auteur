@@ -1,0 +1,19 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "request": {
+    "role": "chapter_generation",
+    "request_id": "chapter-02-c4-chapter2-draft-after-accepted-plan:50bab5f5ad0d4397",
+    "request_sha256": "50bab5f5ad0d4397ae46fbc08fb6fe02405bfbed6f09934099e674a18e23bc87",
+    "response_envelope_sha256": "33143d95c80e56508738d4e1b2b8a8f2c76bc631296c6b7f2945a1469452e186"
+  },
+  "result": {
+    "status": "working",
+    "chapter_index": 2,
+    "draft_version": 1,
+    "draft_path": "chapters/02/draft_v1.md",
+    "draft_sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa",
+    "word_count": 2935,
+    "accepted": false,
+    "final_md_created": false
+  }
+}

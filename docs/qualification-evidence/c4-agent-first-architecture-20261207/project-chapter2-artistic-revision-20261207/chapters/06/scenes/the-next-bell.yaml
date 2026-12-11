@@ -1,0 +1,113 @@
+id: scene_06_03
+chapter_id: chapter_06
+status: ready
+narrative_position: 3
+story_time: At the next bell
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_06_02
+pov_character_id: lysa
+participants:
+- lysa
+- ferry_master
+- deckhand
+goal:
+  actor_id: lysa
+  objective: Give the ferry master an actionable recommendation without overstating
+    what the records prove.
+  rationale: The master must decide with the available evidence at the bell.
+opposition:
+  source_id: external
+  pressure: The departure deadline arrives without an independent reading, and holding
+    the ferry makes passengers wait.
+  rationale: The master retains the sailing decision while evidence remains incomplete.
+turn:
+  type: decision
+  event: Lysa publicly recommends a hold, and the master delays departure pending
+    an independent reading.
+  impact: The ferry remains moored and the cost of the recommendation becomes visible
+    to waiting passengers.
+decision:
+  actor_id: lysa
+  choice: Sign and state publicly that departure should wait for an independent reading.
+  rationale: Neither the dates nor the chart copies establish safety or cause.
+outcome:
+  result: partial
+  knowledge_added:
+  - The master chooses to hold the ferry until an independent reading.
+  - Lysa publicly accepts responsibility for her recommendation.
+  knowledge_questioned:
+  - The available comparison can settle the sailing decision or identify the chart
+    cause.
+  emotional_shifts:
+    lysa: accepts public scrutiny for the bounded recommendation
+  consequences:
+  - The ferry remains at the gangplank; passengers wait while the independent reading
+    remains pending.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The comparison cannot distinguish deliberate alteration, a safety choice,
+      or a copying mistake.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: No independent reading has arrived before the next bell.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    lysa:
+      state: resolved
+      intensity: moderate
+      rationale: Lysa is prepared to make the recommendation public.
+exit_state:
+  knowledge:
+  - what: The comparison cannot distinguish deliberate alteration, a safety choice,
+      or a copying mistake.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: No independent reading has arrived before the next bell.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The master chooses to hold the ferry until an independent reading.
+    how_known: perceived
+    degree: certain
+    source: character_id
+  - what: Lysa publicly accepts responsibility for her recommendation.
+    how_known: perceived
+    degree: certain
+    source: character_id
+  emotional:
+    lysa:
+      state: exposed
+      intensity: moderate
+      rationale: The recommendation carries a visible public cost.
+realizes_arc_beats: []
+setups_created:
+- An independent reading is still needed before departure.
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ the-next-bell\ncanonical_scene_id: scene_06_03\naccepted_plan_path: chapters/06/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_06\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:57b0af297af5e147428408e8445f50c388b0da1fdfe28ce4631c7b0352bbab27\nplan_request_id:\
+  \ chapter-06-plan-c4-chapter6-plan-arc-crosswalk-20261207:552759c4fa3f8997\nplan_request_sha256:\
+  \ 552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3\nscene_plan:\n\
+  \  scene_id: the-next-bell\n  pov_character: Lysa\n  location: winter ferry gangplank\n\
+  \  summary: At the next bell the master asks whether the comparison clears the chart\n\
+  \    for use. Lysa recommends holding departure until an independent reading is\
+  \ available;\n    the master keeps the ferry moored, making the delay and her signed\
+  \ recommendation\n    visible to the waiting passengers without declaring what altered\
+  \ the chart.\n  key_events:\n  - The next bell sounds before Lysa can establish\
+  \ a transfer or certify the pale\n    line.\n  - Lysa signs a bounded recommendation\
+  \ to hold the ferry pending an independent reading,\n    naming no culprit or cause.\n\
+  \  - The master delays departure and keeps the ferry at the gangplank; passengers\
+  \ see\n    Lysa take public responsibility for the recommendation.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 7\n  emotional_tone: resolve\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

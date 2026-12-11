@@ -1,0 +1,116 @@
+﻿scope: chapter
+chapter_index: 12
+chapter_summary: >-
+  At a neighborhood discussion, a request to copy the gate's one-tide note into a
+  shared watch schedule turns local relief into a dispute about evidence, safety,
+  and who may be named as available. Mara wants the stores protected, while Davin
+  insists that an equipment result cannot establish a general method or personal
+  duty. They leave the cross-gate practice unresolved and keep the current note
+  bounded to this gate and interval.
+scenes:
+  - scene_id: propose-a-shared-watch
+    pov_character: Mara
+    location: Shared ground-floor stores, community table
+    summary: >-
+      A neighbor brings a copy of the one-tide note and proposes using it at the
+      other gates with a recurring watch list. Mara sees the appeal of a visible
+      routine but points out that this result concerns one collar, one viewpoint,
+      and one tide.
+    key_events:
+      - A neighbor proposes copying the local note and setting a recurring watch across gates.
+      - Mara names the limited equipment result and its single tide interval.
+      - Davin says another gate's references and access conditions have not been assessed here.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: relieved by one dry tide and eager for a repeatable safeguard
+        after: concerned that quick transfer could overstate what the local result supports
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps a one-gate observation from becoming a cross-gate guarantee.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concerned and alert
+  - scene_id: dispute-the-public-roster
+    pov_character: Davin
+    location: Shared ground-floor stores, community table
+    summary: >-
+      The discussion shifts to whether the public note should include names and
+      expected times. One neighbor argues that a visible roster would help protect
+      the stores; another resists having personal availability recorded as a duty.
+      Davin keeps the equipment note separate, while Mara struggles to answer the
+      practical safety concern without promising other people's time.
+    key_events:
+      - A neighbor asks for names and scheduled times on a shared watch list.
+      - Another resident objects to personal availability being posted as an obligation.
+      - Mara acknowledges the safety concern but declines to assign anyone a future interval.
+      - Davin separates equipment observations from any current, voluntary request.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: certain that personal details do not belong in the equipment record
+        after: aware that neighbors also need a safe way to know who has chosen to attend
+      - character: Mara
+        field: emotional
+        before: ready to accept a recurring watch as practical protection
+        after: caught between immediate reassurance and resident-controlled choice
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Separates a useful equipment record from a voluntary attendance choice.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: Holds the safety need open without assigning other residents' availability.
+        delta_pct: 0
+    estimated_tension: 8
+    emotional_tone: tense and divided
+  - scene_id: table-the-cross-gate-question
+    pov_character: Mara
+    location: Shared ground-floor stores, community table
+    summary: >-
+      With no agreement on a roster, Mara keeps the note specific to the repaired
+      gate and its single observed tide. The group leaves the broader practice for
+      a later discussion; no next watch is scheduled, and the question of how to
+      share care across gates remains unresolved.
+    key_events:
+      - Mara marks the copy as local evidence rather than a general gate procedure.
+      - Davin leaves names and future attendance blank.
+      - A neighbor agrees to carry the broader question to a later meeting without treating that as a commitment.
+      - The group leaves the next watch and future equipment access undecided.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: pressured to settle the question so the stores feel protected
+        after: willing to leave the process unresolved until its scope and participants are current
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Preserves the local result while leaving the wider shared practice open.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps equipment evidence apart from names and future availability.
+        delta_pct: 0
+    estimated_tension: 7
+    emotional_tone: unresolved and watchful
+arc_pushes:
+  - The one-tide result prompts a concrete proposal to share the record practice across gates.
+  - Mara and Davin surface the conflict between practical safety information and personal availability.
+  - The group keeps the result local and leaves cross-gate practice and the next watch unresolved.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The disagreement concerns how to record and share one observed mechanical result; no motive is assigned.
+  - rule: No villain reveal.
+    how_honored: Residents disagree about record scope and attendance without becoming suspects or antagonists.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The proposed roster is not treated as permission or as a commitment by any resident.
+  - rule: No Series-ending resolution.
+    how_honored: No cross-gate practice is adopted and the wider question remains open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or personal duty
+  - Series-ending resolution
+estimated_chapter_tension: 7
+thematic_reinforcement: >-
+  Shared evidence can help people act, but transferring it into a routine requires
+  separate attention to what is known and who has chosen to participate.
+conflict_report: null

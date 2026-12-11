@@ -1,0 +1,39 @@
+candidate_id: missed-crossing:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: missed-crossing
+  revision: 1
+  content_hash: sha256:d6030f57b7a192b9ae4eadeefdbe9e77572dbe81c62fde0441b717b2db24b4c7
+  path: chapters\07\scenes\missed-crossing.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: active-coding-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:ad99259f29123c1015ec5c3bdaa860c6225a63fe2ae6f9a20c590bbaa6ee1430
+generated_at: '2026-12-08T00:34:01.915981+00:00'
+accepted_at: '2026-12-08T00:35:03.282105+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

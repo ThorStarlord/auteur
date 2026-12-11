@@ -1,0 +1,1625 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "book-6-rev1-309bdecb722799ea:9d05b98bca723ab6",
+  "candidate_id": "book-6-rev1-309bdecb722799ea",
+  "role": "working_book_architecture",
+  "created_at": "2026-12-06T08:55:23.981666+00:00",
+  "system": "You are revising ONE existing working Book architecture. Output exactly one JSON object with schema_version 1 and nothing else. It is the COMPLETE revised Book object, not a patch. This is a noncanonical working proposal: never accept, never write prose or chapters, never create character identities, character commitments or relationship states.\n\nScope. Change only the elements whose ids appear in permitted_ids. Copy every other element exactly as it appears in the baseline (the record you are given in full for scoped elements, and the unchanged_elements manifest for the rest). You may refer to unchanged elements by id in refs. Keep a stable id wherever the same narrative responsibility continues. Introduce a new id only for a genuinely new element, and make it reference a permitted element.\n\nForm. Every element you change or add uses the explicit form: attribution (derived, with at least one ref to the source; agent_proposed; or unattributed when the source gives no attribution) and epistemic_status (asserted, hypothetical, unresolved, conditional or rejected). Put your own contribution to a source-derived statement in interpretation. Never write provenance, author_fixed, accepted, unlabelled, author-declared or author-supplied. An element that depends on an assumption or an author decision is conditional and cites it in refs. An assumption may state no reversal (reversal null) when none is known.\n\nFixed. Open questions and author decisions stay unresolved and keep their Series binding. A working revision does not settle an open question or an author decision. Never assert a claim that depends on an author decision. Do not invent names, character commitments or relationship states.\n\nQuestion associations. An element may carry a series_question reference (kind series_question, id = a question identity from series_architecture.open_questions) when it engages that continuing question. Keep an association a fact of engagement: it never means the element answers, settles or inherits from the question. Keep each existing association unchanged unless the instruction changes that element's engagement. Give only kind and id; the owner records the position, wording and version. Do not add one for a question the element does not engage, and do not use a position number in prose as a reference.\n\nInstruction. The instruction is a working revision requested by the operator. Treat it as a hypothetical working change to develop and test, not as canon or an author decision. When it changes a mechanism, state the changed condition as an assumption, and record the condition it replaces as its reversal where you know it. Reflect the consequences inside the permitted elements, and record each dependency you establish as a typed edge. Do not rewrite the Series architecture and do not choose an accepted ending.\n\nCarried citations. The packet lists the series_proposal, creative_proposal and prior_book_element references this Book was developed from. Cite those kinds only from the lists the packet carries. Keep an existing citation on an element that still engages what it cites; a citation you remove is recorded as released, and you should say in the element's text why it no longer applies. Do not attach a proposal's citation to a new element merely because the two resemble each other.\n\n- Inherited claims marked derived require a visible source_item from the author's source. A series_node, series_proposal, creative_proposal, prior_book_element, book_element, or series_question alone is not author source. A source_item marked operator_placeholder is not author material even if its id is visible. For inherited material grounded only in these working sources, use agent_proposed and retain its references and uncertainty. Never cite an unrelated author source merely to satisfy the rule. This rule concerns inherited claims; an open_author_decisions item is derived from its exact question binding.\n- Only a derived element may contain interpretation. Put your contribution to an agent_proposed or unattributed element in text; omit interpretation. A creative proposal's source.label (including author-fixed) does not adopt the proposal or establish an author fact.\nFor a changed conditional element, cite an assumption or open author decision as a book_element ref; keep every unresolved item unresolved. Open author decisions are derived and unresolved with their exact question binding, not series_question associations. A typed edge targets a Book element or Series node only. Unchanged historical elements retain their exact representation.\n- When accepted_series_history is present, its planning_intent and repeated_context are a read-only, source-bound view supplied by the Series owner. The selected context may inform this provisional Book proposal, but it is not author prose, a Book outcome, or a requirement to incorporate every entry. Keep the Book's interpretation and consequences provisional. Do not invent a Ref kind for accepted facts; when useful, name their exact artifact_id, revision, and fact_id in the element text, and label the Book inference agent_proposed. Preserve uncertainty and the planning intent's stated relevance.\n- When accepted_series_history.series_planning_choice is present, it is one explicitly selected, noncanonical Series planning choice. It can inform this working Book proposal as a possibility the author chose to explore; do not describe it as accepted Book direction, Story Identity, or established story canon. Keep any consequences provisional and preserve every still-open Book decision.\n- When accepted_book_direction is present, it is the Series owner's verified accepted direction for this exact Book, not this Project's accepted Identity and not Book prose. The matching source_item is the one whose id equals the accepted_book_direction.source_item_id field in the packet; it contains the same exact direction and is the only source_item basis for its names and commitments. Preserve its title and central engine in this working proposal; develop consequences provisionally, retain unresolved choices, and cite the source item when an element depends on a direction detail. Do not write story_identity.yaml or accept any layer. If freshness is series_direction_revised, identify it as a historical source rather than implying it follows the current Series Direction.",
+  "user": "{\"accepted_book_direction\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"artifact_id\": \"book-6-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"direction\": {\"book_number\": 6, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"Inez shifts from verifying a time window before seeking an identity to treating the record's limits as sufficient evidence; Nessa moves from leaving an uncertain total provisional to separating uncovered intervals from open invitations; Ren's bounded date-check request becomes a reason to make verification a shared record practice, not a recurring personal duty.\", \"conflict\": \"Inez traces what the date and status marks establish without seeking the resident's identity; Nessa needs a public display that is both legible and privacy-preserving; Ren can verify dates only when asked, so the resolution must not make him a standing checker.\", \"resistance\": \"Accepted Book 5 history says the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open. The board must remain fair evidence without revealing identity or allowing an old count to renew itself.\", \"stakes\": \"Confusing an open square with future coverage could leave a neighbor waiting for help that was never offered; exposing the offerer or treating the invitation as a promise would violate resident choice.\", \"want\": \"Inez wants to understand why the revised rota's open square and the later open invitation can be read as the same promise even though they describe different states.\"}, \"characters\": [{\"arc_type\": \"growth\", \"name\": \"Inez Vale\", \"structural_role\": \"protagonist\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Ren Ito\", \"structural_role\": \"ally\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Nessa Flores\", \"structural_role\": \"supporting\", \"undergoes_central_change\": true}], \"confidence\": null, \"core_answer\": \"A public open square means no offer covers the named interval; an open later invitation is a separate possibility and provides no coverage. Every future interval needs a fresh dated offer. The record can make that distinction visible without naming the resident or exposing a reason. Book 6 closes the current rota arc; the accepted Series remains ongoing.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [\"Resolve the central local mystery from fair evidence available to the reader, without making consensual care a villain.\", \"The resident who made the one-week offer remains unnamed and gives no public reason.\", \"The ended offer and declined next interval do not cover future intervals; every future interval needs a fresh dated offer.\", \"An open square means uncovered time; a later open invitation is not coverage or a promise.\", \"Ren checks date boundaries only when asked and does not speak for the resident or acquire a standing duty.\", \"The public record distinguishes covered intervals, open squares, and later invitations without showing identities.\", \"Book 6 closes the current rota arc but does not change the accepted ongoing Series Direction.\"], \"not_this\": [\"A repeat of Book 5's discovery that the date strip advanced beyond an accurate prior count.\", \"A secret deletion, sabotage, malicious alteration, or culprit reveal.\", \"Requiring the unnamed resident to disclose identity or reasons to validate an offer.\", \"Treating the later invitation as a standing promise or an offer for the next interval.\", \"Making Ren the permanent verifier of dates or availability.\"], \"open_questions\": [\"What fair clue lets neighbors and readers distinguish an uncovered open square from an open later invitation?\", \"How can the public record show that distinction without exposing who offered care or why?\", \"What shared check makes a future interval current only after a fresh dated offer?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [\"A new unrelated building mystery would leave the selected current-arc conclusion unfinished.\", \"Identifying the anonymous offerer would turn a record mystery into a privacy violation.\", \"Making Ren responsible for recurring date verification would contradict the accepted boundary.\"], \"story_type\": {\"genre\": \"mystery\", \"length_class\": \"short_story\", \"medium\": \"short_story\", \"mode\": \"intimate\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"easy accusation\"], \"avoided_experiences\": [\"easy accusation\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"curiosity\", \"primary_emotional_promise\": \"curiosity\", \"progression\": \"curiosity -> ambiguity -> investigation -> recognition\", \"secondary\": [\"tenderness\", \"earned trust\"], \"secondary_palette\": [\"tenderness\", \"earned trust\"]}, \"title\": \"The Open Interval\", \"why_this_is_best\": \"The accepted Book 5 answer established the time boundary; the selected Book 6 planning choice asks the current arc to conclude by making that boundary usable. Turning the double meaning of open square and open invitation into a fair, privacy-preserving mystery adds a new attraction, advances Inez and Nessa independently, and changes Ren's prior date-checking favor from a personal reliance into a shared-practice constraint. It closes this arc without declaring the ongoing Series finished.\"}, \"series_commitment_ids\": [\"fair_local_mystery\", \"permission_current_only\", \"resident_controlled_practice\"]}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-a4580e0530a14b88b0a283d54e86247c\", \"revision\": 1, \"snapshot_sha256\": \"c5ac05c44545351f2b1f3b5bacd56a8b882e5c180f399dc02f7ffca178e80745\", \"source_item_id\": \"series-book-direction-6-9814e8cdf134\"}, \"accepted_series_history\": {\"accepted_facts\": [{\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}, \"summary\": \"public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-window-labeled-count; its current public rota.coverage visibility state is each count names its interval and the next invitation date is separate; names and reasons remain private, so this current fact constrains Book 6.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}, \"summary\": \"anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-anonymous-offer-window; its current anonymous resident offer.interval choice state is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open, so this current fact constrains Book 6.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}, \"summary\": \"Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-ren-date-check-boundary; its current Ren witness role.verification limit state is when asked, Ren can confirm posted dates but cannot establish consent or future availability, so this current fact constrains Book 6.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-offer-remains\", \"revision\": 1}, \"summary\": \"resident volunteer offer.repair_interval is confirmed open.\", \"why_matters_now\": \"Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-witness-bounded\", \"revision\": 1}, \"summary\": \"Ren witness role.scope is record checks when asked.\", \"why_matters_now\": \"Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-post-repair-renewal-open\", \"revision\": 1}, \"summary\": \"shared-building rota.post_repair_renewal is unresolved.\", \"why_matters_now\": \"Accepted fact book3-post-repair-renewal-open is superseded for Book 6 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-rota-copy-source\", \"revision\": 1}, \"summary\": \"post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.\", \"why_matters_now\": \"Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid\", \"is_current_constraint\": false, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-resident-controlled-grid\", \"revision\": 1}, \"summary\": \"public rota.coverage visibility is covered intervals are counted while names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book4-resident-controlled-grid is superseded for Book 6 by current fact book5-window-labeled-count, which sets public rota.coverage visibility to each count names its interval and the next invitation date is separate; names and reasons remain private.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking\", \"is_current_constraint\": true, \"ref\": {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-renewal-by-asking\", \"revision\": 1}, \"summary\": \"shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.\", \"why_matters_now\": \"Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 6 planning does not reference it, so it remains derived support only.\"}], \"accepted_sources\": [{\"artifact_id\": \"series-direction\", \"artifact_type\": \"series_direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:df242d80d8976666a6b179a0ef179b9a6270c839c70eba2bc0976afed3aed22e\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:1d23dd115984d9c672521b1fa30e950429cd8b1f72c1843651e3e42ea6929365\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:a672d73a993445a2a105d2d314899a0d6b15ed61bb145da127140088e397653d\", \"lifecycle\": \"accepted\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"artifact_type\": \"book_direction\", \"content_hash\": \"sha256:7deb002cc971e48a9e5763d3bec89558232a561420d0c92c0f14b6fcff4a6ca3\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:c4d71e111a448ca7a0fbee2142e81c766c9051783f444b489567e19d90b7527c\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:0040a442d57a0c8c22a6b752a4f871eb6c020e97c2e3ef839ede24e003de4fef\", \"lifecycle\": \"accepted\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"artifact_type\": \"accepted_realization_bundle\", \"content_hash\": \"sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3\", \"lifecycle\": \"accepted\", \"revision\": 1}], \"authority\": \"accepted_series_context_not_canon\", \"book_number\": 6, \"planning_intent\": {\"book_number\": 6, \"intent\": \"Develop Book 6 to close the current rota arc through a fair, evidence-based local mystery: distinguish an uncovered open square from a separate later invitation made by the resident. Use the interval-labeled count and its separately dated invitation, the ended one-week offer and declined next interval, and the bounded date-check role assigned to Ren; preserve anonymity, current-only permission, and no standing duty.\", \"relevance_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}]}, \"repeated_context\": {\"book_number\": 6, \"derivation_version\": \"repeated-map-focus-v2-r1\", \"entries\": [{\"disposition\": \"active\", \"entry_id\": \"fair_local_mystery\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}], \"summary\": \"Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.\", \"why_matters_now\": \"Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"permission_current_only\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}], \"summary\": \"Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.\", \"why_matters_now\": \"Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"resident_controlled_practice\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"commitment\", \"source_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}], \"summary\": \"Shared practices preserve the affected resident's choice and keep private details out of public display.\", \"why_matters_now\": \"Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5 direction history, so it remains a constraint on Book 6 planning.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}], \"summary\": \"public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-window-labeled-count; its current public rota.coverage visibility state is each count names its interval and the next invitation date is separate; names and reasons remain private, so this current fact constrains Book 6.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}], \"summary\": \"anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-anonymous-offer-window; its current anonymous resident offer.interval choice state is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open, so this current fact constrains Book 6.\"}, {\"disposition\": \"active\", \"entry_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}], \"summary\": \"Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.\", \"why_matters_now\": \"Book 6 planning explicitly references accepted fact book5-ren-date-check-boundary; its current Ren witness role.verification limit state is when asked, Ren can confirm posted dates but cannot establish consent or future availability, so this current fact constrains Book 6.\"}], \"generated_from\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"revision\": 1}], \"groups\": [], \"history_entries\": [{\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-offer-remains\", \"revision\": 1}], \"summary\": \"resident volunteer offer.repair_interval is confirmed open.\", \"why_matters_now\": \"Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-witness-bounded\", \"revision\": 1}], \"summary\": \"Ren witness role.scope is record checks when asked.\", \"why_matters_now\": \"Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"fact_id\": \"book3-post-repair-renewal-open\", \"revision\": 1}], \"summary\": \"shared-building rota.post_repair_renewal is unresolved.\", \"why_matters_now\": \"Accepted fact book3-post-repair-renewal-open is superseded for Book 6 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-rota-copy-source\", \"revision\": 1}], \"summary\": \"post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.\", \"why_matters_now\": \"Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 6 planning does not reference it, so it remains derived support only.\"}, {\"disposition\": \"superseded\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid\", \"group_id\": null, \"is_current_constraint\": false, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-resident-controlled-grid\", \"revision\": 1}], \"summary\": \"public rota.coverage visibility is covered intervals are counted while names and reasons remain private.\", \"why_matters_now\": \"Accepted fact book4-resident-controlled-grid is superseded for Book 6 by current fact book5-window-labeled-count, which sets public rota.coverage visibility to each count names its interval and the next invitation date is separate; names and reasons remain private.\"}, {\"disposition\": \"dormant\", \"entry_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking\", \"group_id\": null, \"is_current_constraint\": true, \"kind\": \"fact\", \"source_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"fact_id\": \"book4-renewal-by-asking\", \"revision\": 1}], \"summary\": \"shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.\", \"why_matters_now\": \"Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 6 planning does not reference it, so it remains derived support only.\"}], \"trigger_refs\": [{\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-window-labeled-count\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-anonymous-offer-window\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"fact_id\": \"book5-ren-date-check-boundary\", \"revision\": 1}]}, \"series_planning_choice\": {\"accepted_input_refs\": [{\"artifact_id\": \"series-direction\", \"revision\": 1}, {\"artifact_id\": \"book-1-direction\", \"revision\": 1}, {\"artifact_id\": \"book-2-direction\", \"revision\": 1}, {\"artifact_id\": \"book-3-direction\", \"revision\": 1}, {\"artifact_id\": \"book-4-direction\", \"revision\": 2}, {\"artifact_id\": \"book-5-direction\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-3-open-shift\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-4-open-square-v2\", \"revision\": 1}, {\"artifact_id\": \"realization-bundle-rooms-in-common-book-5-count-for-this-week\", \"revision\": 1}], \"action\": {\"action\": \"choose_recommended\", \"proposal_id\": \"book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd\", \"recorded_at\": \"2026-12-06T08:53:34.264495Z\", \"selected_option_id\": \"close-current-arc\"}, \"authority\": \"noncanonical_series_planning_choice\", \"book_number\": 6, \"proposal_id\": \"book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd\", \"question\": \"Should Book 6 consolidate and conclude the current Rooms in Common arc, or begin a distinct local mystery and keep the Series open?\", \"rationale\": \"Book 5 records that each public count names its interval and the later invitation is dated separately; the anonymous one-week offer ended and the next interval was declined; Ren can confirm posted dates when asked but cannot establish consent or future availability. Closing the local rota mystery can resolve the open-square versus later-invitation distinction while keeping the resident unnamed and requiring a fresh dated offer for any future coverage.\", \"selected_option\": {\"incompatibility_reason\": null, \"incompatible_with_state_refs\": [], \"label\": \"Consolidate and conclude the current arc in Book 6\", \"option_id\": \"close-current-arc\", \"summary\": \"Close the current rota mystery by making any future coverage depend on a fresh, dated offer; keep the resident unnamed and leave later invitations unpromised. Treat Book 6 as the final installment of this arc.\", \"tradeoff\": \"This gives the privacy-preserving practice a deliberate culmination but leaves no further local mysteries in this Series plan.\"}}, \"snapshot_sha256\": \"5595a3c1a580e39e5009ea972a95e9b5075d944ae9a56886c989509e09e795f0\"}, \"baseline\": {\"content_sha256\": \"6b14f433b175201075f3a03073b6c582916f00701480af69ce09eba462f6f1af\", \"request_sha256\": \"80871ea5702d725a846eeaa0ddad0f5696a5b74800d2b2be722cb564d4fdddc1\", \"revision_number\": 0}, \"book_number\": 6, \"governing\": {\"alternatives\": [], \"assumptions\": [{\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"assume-record-can-protect-identity\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}], \"reversal\": \"Reverse this if a visible interval record exposes the resident or still makes an ended offer appear current; use another privacy-preserving way to verify coverage.\", \"text\": \"A reader-facing record can distinguish current coverage from ended, declined, and open intervals without identifying who offered care or why.\"}], \"book_source\": [{\"content\": \"I want this Book to conclude the current offer-and-time-boundary arc in Rooms in Common. It must resolve its central local mystery from evidence available in the story. Accepted Book 5 established that the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open. Do not identify the resident or infer a reason, treat an old count as current, or imply the offer renews. Show how a shared record distinguishes a covered interval from an open interval and how any future offer requires a fresh dated ask, while preserving the affected resident's choice. Keep the later invitation unpromised. This Book may close the current arc while the accepted Series remains ongoing and open to later local mysteries. Aim for curiosity, then unease and recognition, followed by tenderness and earned trust; avoid easy accusation. These are working direction for this disposable canvas, not accepted canonical commitments.\", \"group\": \"book-6\", \"id\": \"book-6-direction\", \"title\": \"Book 6 working direction\"}, {\"accepted_source\": {\"accepted_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"artifact_id\": \"book-6-direction\", \"authority\": \"accepted_book_direction_read_only\", \"content_hash\": \"sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8\", \"current_series_direction\": {\"artifact_id\": \"series-direction\", \"content_hash\": \"sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483\", \"revision\": 1}, \"freshness\": \"current\", \"lifecycle\": \"accepted\", \"proposal_id\": \"book-direction-a4580e0530a14b88b0a283d54e86247c\", \"revision\": 1, \"snapshot_sha256\": \"c5ac05c44545351f2b1f3b5bacd56a8b882e5c180f399dc02f7ffca178e80745\"}, \"content\": \"{\\\"book_number\\\": 6, \\\"identity\\\": {\\\"alternatives\\\": [], \\\"architecture_preferences\\\": null, \\\"author_overrides\\\": [], \\\"best_basis\\\": \\\"genre_aligned\\\", \\\"central_engine\\\": {\\\"change\\\": \\\"Inez shifts from verifying a time window before seeking an identity to treating the record's limits as sufficient evidence; Nessa moves from leaving an uncertain total provisional to separating uncovered intervals from open invitations; Ren's bounded date-check request becomes a reason to make verification a shared record practice, not a recurring personal duty.\\\", \\\"conflict\\\": \\\"Inez traces what the date and status marks establish without seeking the resident's identity; Nessa needs a public display that is both legible and privacy-preserving; Ren can verify dates only when asked, so the resolution must not make him a standing checker.\\\", \\\"resistance\\\": \\\"Accepted Book 5 history says the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open. The board must remain fair evidence without revealing identity or allowing an old count to renew itself.\\\", \\\"stakes\\\": \\\"Confusing an open square with future coverage could leave a neighbor waiting for help that was never offered; exposing the offerer or treating the invitation as a promise would violate resident choice.\\\", \\\"want\\\": \\\"Inez wants to understand why the revised rota's open square and the later open invitation can be read as the same promise even though they describe different states.\\\"}, \\\"characters\\\": [{\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Inez Vale\\\", \\\"structural_role\\\": \\\"protagonist\\\", \\\"undergoes_central_change\\\": true}, {\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Ren Ito\\\", \\\"structural_role\\\": \\\"ally\\\", \\\"undergoes_central_change\\\": true}, {\\\"arc_type\\\": \\\"growth\\\", \\\"name\\\": \\\"Nessa Flores\\\", \\\"structural_role\\\": \\\"supporting\\\", \\\"undergoes_central_change\\\": true}], \\\"confidence\\\": null, \\\"core_answer\\\": \\\"A public open square means no offer covers the named interval; an open later invitation is a separate possibility and provides no coverage. Every future interval needs a fresh dated offer. The record can make that distinction visible without naming the resident or exposing a reason. Book 6 closes the current rota arc; the accepted Series remains ongoing.\\\", \\\"genre_contract_snapshot\\\": {\\\"audience_product\\\": \\\"Intellectual satisfaction, epistemic certainty, revelation.\\\", \\\"common_failure_modes\\\": [\\\"The detective spends more time in therapy than investigating clues\\\", \\\"The puzzle is resolved by a magic coincidence rather than deduction\\\"], \\\"core_truth\\\": \\\"The truth exists, can be discovered through logic, and has a cost.\\\", \\\"default_engine_biases\\\": [\\\"Deductive logic and plot progression are primary; interiority serves clue logic\\\"], \\\"display_name\\\": \\\"Mystery\\\", \\\"forbidden_mismatches\\\": [\\\"no logical explanation\\\", \\\"unsolvable puzzle\\\", \\\"the real mystery is forgiving oneself\\\", \\\"random culprit introduced at the last minute without clues\\\"], \\\"genre_id\\\": \\\"mystery\\\", \\\"optional_tropes\\\": [\\\"noir detective\\\", \\\"locked room puzzle\\\", \\\"unreliable witness\\\"], \\\"primary_excitement_beats\\\": [\\\"the crime or puzzle presented\\\", \\\"red herring or false lead\\\", \\\"key clue discovered\\\", \\\"the detective endangered or high stakes\\\", \\\"the final revelation or confrontation\\\"], \\\"psychology_budget\\\": {\\\"character_texture\\\": \\\"encouraged\\\", \\\"level\\\": \\\"functional\\\", \\\"motivation_clarity\\\": \\\"required\\\", \\\"psychological_depth\\\": \\\"optional\\\", \\\"reason\\\": \\\"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\\\"}, \\\"recommended_subversions\\\": [\\\"The detective solves the mystery perfectly but the social/legal outcome is compromised\\\"], \\\"required_tropes\\\": [\\\"clue logic\\\", \\\"clever deduction\\\", \\\"suspect pool\\\"], \\\"scope_profile\\\": {\\\"cast_load\\\": \\\"medium\\\", \\\"compression_strategies\\\": [\\\"Use a compact suspect pool.\\\", \\\"Limit clue logic to one central chain.\\\", \\\"Avoid parallel timelines unless length expands.\\\"], \\\"default_length\\\": \\\"novel\\\", \\\"expansion_strategies\\\": [\\\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\\\"], \\\"mechanical_load\\\": \\\"medium\\\", \\\"minimum_viable_length\\\": \\\"short_story\\\", \\\"narrative_runway\\\": \\\"medium\\\", \\\"natural_lengths\\\": [\\\"short_story\\\", \\\"novella\\\", \\\"novel\\\"], \\\"recommended_complexity\\\": \\\"standard\\\", \\\"scope_failure_modes\\\": [\\\"Too many suspects for the chosen length.\\\", \\\"Layered clue logic has no room for fair setup and payoff.\\\"], \\\"worldbuilding_load\\\": \\\"low\\\"}, \\\"setup_contract\\\": {\\\"baseline_world_establishment\\\": \\\"required\\\", \\\"compression_strategies\\\": [\\\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\\\"], \\\"emotional_runway\\\": \\\"medium\\\", \\\"forbidden_shortcuts\\\": [\\\"Stating the crime's significance without showing why the community/victim mattered\\\"], \\\"minimum_setup_beats\\\": [\\\"Establish the detective's context or state of the world\\\", \\\"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\\\", \\\"Establish the legitimacy of the investigation\\\"], \\\"relationship_establishment\\\": \\\"optional\\\"}}, \\\"genre_profile\\\": null, \\\"hard_constraints\\\": [\\\"Resolve the central local mystery from fair evidence available to the reader, without making consensual care a villain.\\\", \\\"The resident who made the one-week offer remains unnamed and gives no public reason.\\\", \\\"The ended offer and declined next interval do not cover future intervals; every future interval needs a fresh dated offer.\\\", \\\"An open square means uncovered time; a later open invitation is not coverage or a promise.\\\", \\\"Ren checks date boundaries only when asked and does not speak for the resident or acquire a standing duty.\\\", \\\"The public record distinguishes covered intervals, open squares, and later invitations without showing identities.\\\", \\\"Book 6 closes the current rota arc but does not change the accepted ongoing Series Direction.\\\"], \\\"not_this\\\": [\\\"A repeat of Book 5's discovery that the date strip advanced beyond an accurate prior count.\\\", \\\"A secret deletion, sabotage, malicious alteration, or culprit reveal.\\\", \\\"Requiring the unnamed resident to disclose identity or reasons to validate an offer.\\\", \\\"Treating the later invitation as a standing promise or an offer for the next interval.\\\", \\\"Making Ren the permanent verifier of dates or availability.\\\"], \\\"open_questions\\\": [\\\"What fair clue lets neighbors and readers distinguish an uncovered open square from an open later invitation?\\\", \\\"How can the public record show that distinction without exposing who offered care or why?\\\", \\\"What shared check makes a future interval current only after a fresh dated offer?\\\"], \\\"recommendation_mode\\\": \\\"opinionated\\\", \\\"rejected_directions\\\": [\\\"A new unrelated building mystery would leave the selected current-arc conclusion unfinished.\\\", \\\"Identifying the anonymous offerer would turn a record mystery into a privacy violation.\\\", \\\"Making Ren responsible for recurring date verification would contradict the accepted boundary.\\\"], \\\"story_type\\\": {\\\"genre\\\": \\\"mystery\\\", \\\"length_class\\\": \\\"short_story\\\", \\\"medium\\\": \\\"short_story\\\", \\\"mode\\\": \\\"intimate\\\", \\\"subgenres\\\": [], \\\"target_audience\\\": \\\"adult\\\"}, \\\"target_experience\\\": {\\\"avoid\\\": [\\\"easy accusation\\\"], \\\"avoided_experiences\\\": [\\\"easy accusation\\\"], \\\"emotional_trajectory\\\": null, \\\"genre_emotion_stack\\\": null, \\\"pov_experience_contracts\\\": null, \\\"primary\\\": \\\"curiosity\\\", \\\"primary_emotional_promise\\\": \\\"curiosity\\\", \\\"progression\\\": \\\"curiosity -> ambiguity -> investigation -> recognition\\\", \\\"secondary\\\": [\\\"tenderness\\\", \\\"earned trust\\\"], \\\"secondary_palette\\\": [\\\"tenderness\\\", \\\"earned trust\\\"]}, \\\"title\\\": \\\"The Open Interval\\\", \\\"why_this_is_best\\\": \\\"The accepted Book 5 answer established the time boundary; the selected Book 6 planning choice asks the current arc to conclude by making that boundary usable. Turning the double meaning of open square and open invitation into a fair, privacy-preserving mystery adds a new attraction, advances Inez and Nessa independently, and changes Ren's prior date-checking favor from a personal reliance into a shared-practice constraint. It closes this arc without declaring the ongoing Series finished.\\\"}, \\\"series_commitment_ids\\\": [\\\"fair_local_mystery\\\", \\\"permission_current_only\\\", \\\"resident_controlled_practice\\\"]}\", \"group\": \"book-6\", \"id\": \"series-book-direction-6-9814e8cdf134\", \"title\": \"Accepted Book 6 Direction\"}], \"creative_intentions\": [], \"function\": {\"pressure\": \"Accepted Book 5 history says the anonymous offer ended Sunday, the resident declined the next interval, and a later invitation remains open. The selected noncanonical Series planning choice is to conclude this current arc through fresh dated offers; the record must not turn the later invitation into coverage or a promise.\", \"question\": \"What can the building's shared record truthfully establish about the next interval after the one-week offer ended?\"}, \"story_vision\": [{\"content\": \"I want Rooms in Common to follow the neighbors of one shared building through fair, bounded local mysteries. Each answer should come from evidence the reader could follow, and should change how the neighbors make room for care without treating consensual care as suspicious. The recurring pressure is that access and offers belong to a named purpose and interval; an end date never renews itself. Shared practices should preserve each affected resident's choice and keep private details out of public view. I want curiosity to become unease and then recognition, with tenderness and earned trust after the mystery is resolved. The accepted Books have brought the current offer-and-time-boundary thread to Book 5: an anonymous one-week offer ended Sunday, the next interval was declined, and a later invitation remains open. In this working plan, Book 6 may culminate that current arc by clarifying how dated offers are recorded and revisited. This is a noncanonical working vision for the Series canvas; the accepted Series Direction remains ongoing, and the selected Book 6 planning choice is not an accepted Series ending.\", \"id\": \"story-vision\", \"title\": \"Story Vision\"}]}, \"instruction\": \"Revise the working Book 6 architecture against the current Book 6 direction, refreshed accepted Series history, and the newly selected Series decision. Connect the three relevant accepted Book 5 facts: the interval-labeled public count with a separately dated invitation; the ended one-week offer and declined next interval; and Ren can confirm posted dates only when asked but cannot establish consent or future availability. Carry the Book 6 mystery and distinct Inez, Nessa, and Ren trajectories as provisional proposal. Keep Series author decisions unresolved and do not adopt a canonical Series ending.\", \"mode\": \"holistic\", \"operation\": \"revise\", \"permitted_ids\": null, \"schema\": \"auteur_working_book_revision_request_v1\", \"scoped_elements\": [{\"collection\": \"agents\", \"content_sha256\": \"a4e1ca98e95773ae32838f7cde1c7f38f3b035e99d70001dd6361dcc9e2db322\", \"id\": \"agent-rota-keepers\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"agent-rota-keepers\", \"interpretation\": null, \"name\": null, \"name_source\": null, \"provenance\": null, \"refs\": [{\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"resident_choice_theme\", \"kind\": \"series_node\"}, {\"id\": \"book-6-direction\", \"kind\": \"source_item\"}], \"text\": \"Neighbors maintaining the shared rota want its coverage record to be reliable but have no authority to promise another resident's help or explain a private decision. This is a collective role, not a new named character.\"}}, {\"collection\": \"assumptions\", \"content_sha256\": \"c2d67e6b531a3d3ad1295b5d652212ece10f7c966c927164853774ee149ba9db\", \"id\": \"assume-record-can-protect-identity\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"assume-record-can-protect-identity\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}], \"reversal\": \"Reverse this if a visible interval record exposes the resident or still makes an ended offer appear current; use another privacy-preserving way to verify coverage.\", \"text\": \"A reader-facing record can distinguish current coverage from ended, declined, and open intervals without identifying who offered care or why.\"}}, {\"collection\": \"choice\", \"content_sha256\": \"915cf2236ebc099d4f61510f513e9a803740dda64328a4e728d356dc8b4fb35c\", \"id\": \"choice-recording-rule\", \"record\": {\"attribution\": \"agent_proposed\", \"chosen_option_id\": \"opt-interval-rows\", \"costs_kept_visible\": [{\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"cost-interval-detail\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"More dated rows make the board harder to scan and require clear labels for ended, declined, open, and covered intervals; the gain is a fairer visible trail that does not depend on identity.\"}], \"epistemic_status\": \"conditional\", \"id\": \"choice-recording-rule\", \"interpretation\": null, \"options\": [{\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"opt-interval-rows\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"Keep one public row per interval: an offer covers only its dated interval; ended or declined intervals remain closed; a later invitation is visibly separate and is not coverage.\"}, {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"hypothetical\", \"id\": \"opt-current-status-only\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}], \"text\": \"Show only the current interval's verified coverage status, with no public history rows; keep ended and declined intervals outside the current display.\"}], \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}, {\"id\": \"book-6-direction\", \"kind\": \"source_item\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"A noncanonical working choice for how the current arc's record can make future coverage depend on a fresh dated offer. It explores Series decision book-6-next-decision-08b94dcd120842f5913230ae4d4213cf; it is not an accepted Book Direction or a Series ending.\", \"transformation\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"trans-record-boundary\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}, {\"id\": \"dec-later-invitation\", \"kind\": \"book_element\"}], \"text\": \"Provisionally replace any rolling total that can look current by itself with interval-specific status; a future interval receives coverage only from its own fresh dated offer, and the later invitation remains outside the coverage count.\"}}}, {\"collection\": \"series_consequences\", \"content_sha256\": \"e0c32e717791bd919a250380f896ab16280a79bcadd7547c11dd24f13feb96b5\", \"id\": \"cons-fresh-interval\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"cons-fresh-interval\", \"interpretation\": null, \"kind\": \"changes\", \"provenance\": null, \"refs\": [{\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"If the author adopts a privacy-preserving interval practice, future coverage in this arc requires a fresh dated offer; the prior count does not renew itself.\"}}, {\"collection\": \"series_consequences\", \"content_sha256\": \"49ddbb8207bf18a7a5e58167c367b7ea7e717a36dd30b5fc072cc1fab70e1c01\", \"id\": \"cons-series-remains-open\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"cons-series-remains-open\", \"interpretation\": null, \"kind\": \"preserves\", \"provenance\": null, \"refs\": [{\"id\": \"local_mystery_engine\", \"kind\": \"series_node\"}, {\"id\": \"dec-later-invitation\", \"kind\": \"book_element\"}], \"text\": \"This planning choice closes the current offer arc in Book 6; it does not alter the accepted Series Direction's ongoing form. Any later Series work is separate and unpromised.\"}}, {\"collection\": \"choice.costs_kept_visible\", \"content_sha256\": \"696c7686f179443345c8401f916caaae237bd887fa0a75fd983814a38b258c61\", \"id\": \"cost-interval-detail\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"cost-interval-detail\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"More dated rows make the board harder to scan and require clear labels for ended, declined, open, and covered intervals; the gain is a fairer visible trail that does not depend on identity.\"}}, {\"collection\": \"open_author_decisions\", \"content_sha256\": \"34ea3934d06f7baaa272409d2af2b9046bbdff7787fb46e47e8444514e059099\", \"id\": \"dec-later-invitation\", \"record\": {\"attribution\": \"derived\", \"epistemic_status\": \"unresolved\", \"id\": \"dec-later-invitation\", \"interpretation\": null, \"provenance\": null, \"refs\": [], \"series_question_id\": \"q-later-invitation-remains-open\", \"series_question_index\": 1, \"series_question_sha256\": \"a3991078c7e361b3c0d02123ee4da2249557c81a32d3f7d43f5ca8c37b462388\", \"series_question_version\": \"d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637\", \"text\": \"Leave this Series question unresolved for the author: How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?\"}}, {\"collection\": \"open_author_decisions\", \"content_sha256\": \"72e9a658fed5faffbff5513bb7339e7dde103256218008f77f707b11d240b166\", \"id\": \"dec-shared-practice\", \"record\": {\"attribution\": \"derived\", \"epistemic_status\": \"unresolved\", \"id\": \"dec-shared-practice\", \"interpretation\": null, \"provenance\": null, \"refs\": [], \"series_question_id\": \"q-shared-practice-after-resolution\", \"series_question_index\": 0, \"series_question_sha256\": \"026c933627a8b353b33c8a669039627b1b09dadd98ad328c31ab6166434ffebe\", \"series_question_version\": \"d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637\", \"text\": \"Leave this Series question unresolved for the author: Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?\"}}, {\"collection\": \"typed_edges\", \"content_sha256\": \"b202c0ae42b9497c6dea2bba6c3224db6cf9ee29a0ee60de5610efeb7c89fb9d\", \"id\": \"edge-choice-pays-off\", \"record\": {\"dependency\": \"pays_off\", \"function\": \"The working record rule pays off the interval question, subject to author decision.\", \"id\": \"edge-choice-pays-off\", \"source\": \"choice-recording-rule\", \"target\": {\"id\": \"res-interval-record\", \"kind\": \"book_element\"}}}, {\"collection\": \"typed_edges\", \"content_sha256\": \"fb4fe24ddcb9f096fb617aecf1b2573fc4b23f606a34088a3ac6db6cd709cc54\", \"id\": \"edge-engine-pressures-choice\", \"record\": {\"dependency\": \"pressures\", \"function\": \"The boundary inquiry makes a current coverage rule necessary.\", \"id\": \"edge-engine-pressures-choice\", \"source\": \"engine-fresh-offer-boundary\", \"target\": {\"id\": \"choice-recording-rule\", \"kind\": \"book_element\"}}}, {\"collection\": \"typed_edges\", \"content_sha256\": \"e52c49aed47d2a4b07fc4cc6d9f96b0f8ca50e56036ba44adf777acaa373cada\", \"id\": \"edge-history-pressures-engine\", \"record\": {\"dependency\": \"pressures\", \"function\": \"The ended offer and declined interval constrain the new Book's question.\", \"id\": \"edge-history-pressures-engine\", \"source\": \"inh-ended-offer-fact\", \"target\": {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}}}, {\"collection\": \"typed_edges\", \"content_sha256\": \"145780084f44cf82818a1c21f013649a9c2d965cb50079d648beea8dfe8d2df3\", \"id\": \"edge-resolution-transforms-series\", \"record\": {\"dependency\": \"transforms\", \"function\": \"The proposal clarifies how the recurring offer thread may carry forward.\", \"id\": \"edge-resolution-transforms-series\", \"source\": \"res-interval-record\", \"target\": {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}}}, {\"collection\": \"engines\", \"content_sha256\": \"d2148492c171912732fc94c7ef9cdbcefa25b29432475930675978431030acb7\", \"id\": \"engine-fresh-offer-boundary\", \"record\": {\"attribution\": \"agent_proposed\", \"changed_state\": \"The provisional resolution records coverage only for a fresh dated offer and distinguishes ended, declined, and open states without implying renewal.\", \"choice\": \"The working Book proposes an interval-specific record, while the exact shared practice remains subject to author review.\", \"condition\": \"Book 5 made the one-week limit, declined next interval, and open later invitation explicit; the current arc now needs a truthful way to distinguish those states from future coverage.\", \"consequence\": \"An old count read as present coverage may create an expectation of unoffered help; a record that exposes identity or motive would violate privacy.\", \"epistemic_status\": \"asserted\", \"id\": \"engine-fresh-offer-boundary\", \"interpretation\": null, \"new_possibility\": \"A later offer can be made and recorded as a new choice; later Books need not depend on this resident or this arc.\", \"provenance\": null, \"refs\": [{\"id\": \"local_mystery_engine\", \"kind\": \"series_node\"}, {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"resident_choice_theme\", \"kind\": \"series_node\"}, {\"id\": \"book-6-direction\", \"kind\": \"source_item\"}], \"text\": \"A fair inquiry into what the shared rota can establish about the interval after the one-week offer expires. The current arc closes when the record distinguishes an ended offer, a declined interval, and an open invitation without naming the resident.\"}}, {\"collection\": \"function\", \"content_sha256\": \"a653dc6ee840b50c44822d0f99d60740367791016f4c8360f5b3830cb5109216\", \"id\": \"fn-close-interval-arc\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"fn-close-interval-arc\", \"interpretation\": null, \"pressure\": \"Accepted Book 5 history says the anonymous offer ended Sunday, the resident declined the next interval, and a later invitation remains open. The selected noncanonical Series planning choice is to conclude this current arc through fresh dated offers; the record must not turn the later invitation into coverage or a promise.\", \"provenance\": null, \"question\": \"What can the building's shared record truthfully establish about the next interval after the one-week offer ended?\", \"refs\": [{\"id\": \"local_mystery_engine\", \"kind\": \"series_node\"}, {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"book-6-direction\", \"kind\": \"source_item\"}], \"text\": \"This working Book asks how the shared building can show what a later interval is actually covered by, without letting an ended offer renew itself or exposing the resident who made it.\"}}, {\"collection\": \"inherited\", \"content_sha256\": \"fa36e2f146754a59545d5a7451ea4c520962f7831800bbffb10bb5dabc1785cf\", \"id\": \"inh-ended-offer-fact\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"inh-ended-offer-fact\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"book-6-direction\", \"kind\": \"source_item\"}], \"text\": \"The Series owner's accepted fact realization-bundle-rooms-in-common-book-5-count-for-this-week revision 1, fact book5-anonymous-offer-window, states: the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open. Keep the resident unnamed and do not infer a reason, renewal, or future availability from this fact.\"}}, {\"collection\": \"inherited\", \"content_sha256\": \"20ba7cff10a2cf9c44cff4c63877dafac3f1b8a4cb7f18a0d9e4ec3d2445ad28\", \"id\": \"inh-series-commitments\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"asserted\", \"id\": \"inh-series-commitments\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"local_mystery_engine\", \"kind\": \"series_node\"}, {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"resident_choice_theme\", \"kind\": \"series_node\"}], \"text\": \"For this provisional Book proposal, carry the accepted Series commitments: resolve each local mystery from evidence available in the story; do not villainize consensual care; bound access by purpose and interval; preserve resident choice and privacy. Accepted sources are series-direction revision 1 and Book 1-5 Directions (Book 4 revision 2). This Book's use is an agent working interpretation, not new accepted canon.\"}}, {\"collection\": \"choice.options\", \"content_sha256\": \"2e3b46572b29e8bc37bc308e1356e3f47c1ce6ed8e99d1e66883ca8c0ef98ad2\", \"id\": \"opt-current-status-only\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"hypothetical\", \"id\": \"opt-current-status-only\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}], \"text\": \"Show only the current interval's verified coverage status, with no public history rows; keep ended and declined intervals outside the current display.\"}}, {\"collection\": \"choice.options\", \"content_sha256\": \"2450ec005b7b68f84c6081087d9f25329670d84887350174992504291103dc36\", \"id\": \"opt-interval-rows\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"opt-interval-rows\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"bounded_public_record\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}], \"text\": \"Keep one public row per interval: an offer covers only its dated interval; ended or declined intervals remain closed; a later invitation is visibly separate and is not coverage.\"}}, {\"collection\": \"later_possibilities\", \"content_sha256\": \"a8cabf90c41f9900dd0482edc37f855b0f8b0366d95a63b01a9be880f8495b70\", \"id\": \"possibility-new-bounded-mystery\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"possibility-new-bounded-mystery\", \"interpretation\": null, \"kind\": \"enabled\", \"provenance\": null, \"refs\": [{\"id\": \"local_mystery_engine\", \"kind\": \"series_node\"}, {\"id\": \"dec-later-invitation\", \"kind\": \"book_element\"}], \"text\": \"If the author later continues the accepted ongoing Series, a new Book may begin a distinct fair local mystery without treating this invitation as a promise or requiring this resident to offer again.\"}}, {\"collection\": \"local_resolution\", \"content_sha256\": \"e10c37236962c6d08b617777a4091c44631fe62aba64ed05621483bc8fe5aeb4\", \"id\": \"res-interval-record\", \"record\": {\"attribution\": \"agent_proposed\", \"closure\": true, \"epistemic_status\": \"conditional\", \"id\": \"res-interval-record\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"book-6-direction\", \"kind\": \"source_item\"}, {\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}, {\"id\": \"dec-later-invitation\", \"kind\": \"book_element\"}], \"text\": \"Conditional Book closure: evidence establishes that the earlier offer ended Sunday, the next interval was declined, and no future coverage follows from either. The record then distinguishes those periods and keeps the later invitation unpromised. The exact presentation remains an author decision.\"}}, {\"collection\": \"choice.transformation\", \"content_sha256\": \"d664add702e7ae4a1cb59c6e94bd22afe642ba3335d21ccb4754882d5a987b3b\", \"id\": \"trans-record-boundary\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"conditional\", \"id\": \"trans-record-boundary\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"offer_interval_thread\", \"kind\": \"series_node\"}, {\"id\": \"dec-shared-practice\", \"kind\": \"book_element\"}, {\"id\": \"dec-later-invitation\", \"kind\": \"book_element\"}], \"text\": \"Provisionally replace any rolling total that can look current by itself with interval-specific status; a future interval receives coverage only from its own fresh dated offer, and the later invitation remains outside the coverage count.\"}}, {\"collection\": \"unresolved\", \"content_sha256\": \"5eb30227ab534cfef35c028c9202c18d37a86f9c7b38ea09a3171c6512a6c42c\", \"id\": \"unresolved-trigger-and-clue\", \"record\": {\"attribution\": \"agent_proposed\", \"epistemic_status\": \"unresolved\", \"id\": \"unresolved-trigger-and-clue\", \"interpretation\": null, \"provenance\": null, \"refs\": [{\"id\": \"book-6-direction\", \"kind\": \"source_item\"}], \"text\": \"The visible source does not establish the exact trigger for the Book 6 inquiry or the fair clue that reveals how the record is being read. Do not invent a named culprit, resident motive, or concrete scene to fill that gap.\"}}], \"series_architecture\": {\"candidate_sha256\": \"9c9c7b43699573d9034656db920a38e1eab2695a496019a8f2e44c6c255658f4\", \"node_index\": [{\"category\": \"engine\", \"id\": \"local_mystery_engine\", \"title\": \"Fair bounded local mystery\"}, {\"category\": \"genre\", \"id\": \"mystery_genre\", \"title\": \"Fair-play mystery\"}, {\"category\": \"thread\", \"id\": \"offer_interval_thread\", \"title\": \"Purpose and interval of care\"}, {\"category\": \"theme\", \"id\": \"resident_choice_theme\", \"title\": \"Care with resident-controlled choice\"}, {\"category\": \"trope\", \"id\": \"fair_time_clue\", \"title\": \"Fair time-bound clue\"}, {\"category\": \"trope\", \"id\": \"bounded_public_record\", \"title\": \"Bounded public record\"}, {\"category\": \"reader_experience\", \"id\": \"curious_reader\", \"title\": \"Curiosity moving toward recognition\"}], \"open_questions\": [{\"id\": \"q-shared-practice-after-resolution\", \"index\": 0, \"sha256\": \"026c933627a8b353b33c8a669039627b1b09dadd98ad328c31ab6166434ffebe\", \"text\": \"Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?\"}, {\"id\": \"q-later-invitation-remains-open\", \"index\": 1, \"sha256\": \"a3991078c7e361b3c0d02123ee4da2249557c81a32d3f7d43f5ca8c37b462388\", \"text\": \"How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?\"}], \"referenced_nodes\": [{\"category\": \"trope\", \"id\": \"bounded_public_record\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"A shared record distinguishes what is currently covered from what remains open without exposing who offered help or why.\", \"title\": \"Bounded public record\"}, {\"category\": \"engine\", \"id\": \"local_mystery_engine\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Main engine. Neighbors want to explain a discrepancy in a shared-building practice. Partial but fair evidence and privacy boundaries resist an easy answer. They must resolve the question from evidence available in the story without demanding private identities or reasons. The stakes are trustworthy care and resident choice; each answer changes a shared practice and leaves the Series open to another bounded mystery.\", \"title\": \"Fair bounded local mystery\"}, {\"category\": \"thread\", \"id\": \"offer_interval_thread\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Want: distinguish a current offer from an expired or future interval. Resistance: an accurate old count can look current after its date boundary passes, while identities and reasons remain private. Conflict: neighbors must determine what a shared record actually supports without assuming renewal or asking for disclosure. Stakes: someone may be left waiting, or pressured to reveal private information. Change: each local resolution improves how the building records the purpose and interval of shared care. The thematic function is to make consent specific, current and resident-controlled.\", \"title\": \"Purpose and interval of care\"}, {\"category\": \"theme\", \"id\": \"resident_choice_theme\", \"parent_id\": null, \"scope\": \"series\", \"summary\": \"Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself.\", \"title\": \"Care with resident-controlled choice\"}], \"request_sha256\": \"d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637\"}, \"unchanged_elements\": [], \"visible_source_ids\": [\"book-6-direction\", \"series-book-direction-6-9814e8cdf134\", \"story-vision\"]}",
+  "settings": {
+    "book_number": 6,
+    "operation": "revise",
+    "baseline_request_sha256": "80871ea5702d725a846eeaa0ddad0f5696a5b74800d2b2be722cb564d4fdddc1",
+    "baseline_content_sha256": "6b14f433b175201075f3a03073b6c582916f00701480af69ce09eba462f6f1af",
+    "baseline_revision_number": 0,
+    "series_request_sha256": "d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637",
+    "source_sha256": "48fe63fd60d8212ab5a9907257c3bf783d844970ef3efcdd53374ccd3a6dbb9f",
+    "mode": "holistic",
+    "targets": [],
+    "dependents": [],
+    "allowed_ids": null,
+    "attempt": 1,
+    "freshness_format": 2,
+    "revision_instruction": 2,
+    "accepted_series_history_sha256": "5595a3c1a580e39e5009ea972a95e9b5075d944ae9a56886c989509e09e795f0",
+    "series_decision_id": "book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd"
+  },
+  "request_sha256": "9d05b98bca723ab6f16aa15db0ebd45484385cade345f26c7153ab6f58bb3d76",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "WorkingBookArchitecture",
+    "json_schema": {
+      "$defs": {
+        "AgentElement": {
+          "additionalProperties": false,
+          "description": "A Book-level motive or constraint. A proper name requires a visible source for the name.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "name": {
+              "anyOf": [
+                {
+                  "maxLength": 120,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Name"
+            },
+            "name_source": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Ref"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "AgentElement",
+          "type": "object"
+        },
+        "AlternativeElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "title": {
+              "maxLength": 160,
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "status": {
+              "const": "hypothetical",
+              "title": "Status",
+              "type": "string"
+            },
+            "rationale": {
+              "maxLength": 2000,
+              "minLength": 1,
+              "title": "Rationale",
+              "type": "string"
+            },
+            "responsibility": {
+              "default": "in_service",
+              "enum": [
+                "in_service",
+                "alternative_responsibility"
+              ],
+              "title": "Responsibility",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "title",
+            "status",
+            "rationale"
+          ],
+          "title": "AlternativeElement",
+          "type": "object"
+        },
+        "AssumptionElement": {
+          "additionalProperties": false,
+          "description": "A provisional assumption. An unknown reversal is recorded as unknown; it is not an open author question.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "reversal": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Reversal"
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "AssumptionElement",
+          "type": "object"
+        },
+        "BookElement": {
+          "additionalProperties": false,
+          "description": "One Book element. Two forms are readable; an element uses only one of them.\n\nLegacy form (Book records written before this correction): `provenance` alone. Its `unresolved`\nvalue mixed unknown attribution, genuine open questions and assumptions without a reversal, so\nlegacy `unresolved` stays ambiguous and is never reinterpreted.\n\nExplicit form: `attribution` (what supports the statement) and `epistemic_status` (where the statement\nstands in the working proposal). Commitment authority is projected from these and from the author\ndecision list. It is never stored, so no element can carry an authority claim of its own.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            }
+          },
+          "required": [
+            "id",
+            "text"
+          ],
+          "title": "BookElement",
+          "type": "object"
+        },
+        "ChoiceBlock": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "options": {
+              "items": {
+                "$ref": "#/$defs/BookElement"
+              },
+              "maxItems": 6,
+              "minItems": 2,
+              "title": "Options",
+              "type": "array"
+            },
+            "chosen_option_id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Chosen Option Id",
+              "type": "string"
+            },
+            "costs_kept_visible": {
+              "items": {
+                "$ref": "#/$defs/BookElement"
+              },
+              "maxItems": 12,
+              "minItems": 1,
+              "title": "Costs Kept Visible",
+              "type": "array"
+            },
+            "transformation": {
+              "$ref": "#/$defs/BookElement"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "options",
+            "chosen_option_id",
+            "costs_kept_visible",
+            "transformation"
+          ],
+          "title": "ChoiceBlock",
+          "type": "object"
+        },
+        "ClosureElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "closure": {
+              "title": "Closure",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "closure"
+          ],
+          "title": "ClosureElement",
+          "type": "object"
+        },
+        "ConsequenceElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "kind": {
+              "enum": [
+                "changes",
+                "preserves",
+                "complicates"
+              ],
+              "title": "Kind",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "kind"
+          ],
+          "title": "ConsequenceElement",
+          "type": "object"
+        },
+        "DecisionElement": {
+          "additionalProperties": false,
+          "description": "An author decision, bound to one Series open question by index and text hash. It stays unresolved.",
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "series_question_index": {
+              "maximum": 63,
+              "minimum": 0,
+              "title": "Series Question Index",
+              "type": "integer"
+            },
+            "series_question_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "title": "Series Question Sha256",
+              "type": "string"
+            },
+            "series_question_id": {
+              "anyOf": [
+                {
+                  "pattern": "^q-[a-z0-9][a-z0-9_-]{0,60}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Id"
+            },
+            "series_question_version": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Version"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "series_question_index",
+            "series_question_sha256"
+          ],
+          "title": "DecisionElement",
+          "type": "object"
+        },
+        "DependencyType": {
+          "enum": [
+            "sets_up",
+            "pays_off",
+            "depends_on",
+            "pressures",
+            "contradicts",
+            "transforms"
+          ],
+          "title": "DependencyType",
+          "type": "string"
+        },
+        "EngineElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "condition": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Condition",
+              "type": "string"
+            },
+            "choice": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Choice"
+            },
+            "consequence": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Consequence",
+              "type": "string"
+            },
+            "changed_state": {
+              "maxLength": 1200,
+              "minLength": 1,
+              "title": "Changed State",
+              "type": "string"
+            },
+            "new_possibility": {
+              "anyOf": [
+                {
+                  "maxLength": 1200,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "New Possibility"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "condition",
+            "consequence",
+            "changed_state"
+          ],
+          "title": "EngineElement",
+          "type": "object"
+        },
+        "FunctionBlock": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "question": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Question",
+              "type": "string"
+            },
+            "pressure": {
+              "maxLength": 2000,
+              "minLength": 1,
+              "title": "Pressure",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "question",
+            "pressure"
+          ],
+          "title": "FunctionBlock",
+          "type": "object"
+        },
+        "PossibilityElement": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "text": {
+              "maxLength": 8000,
+              "minLength": 1,
+              "title": "Text",
+              "type": "string"
+            },
+            "refs": {
+              "items": {
+                "$ref": "#/$defs/Ref"
+              },
+              "maxItems": 24,
+              "title": "Refs",
+              "type": "array"
+            },
+            "provenance": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "author_fixed",
+                    "derived",
+                    "agent_proposed",
+                    "hypothetical",
+                    "unresolved",
+                    "accepted",
+                    "unlabelled"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Provenance"
+            },
+            "attribution": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "derived",
+                    "agent_proposed",
+                    "unattributed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Attribution"
+            },
+            "epistemic_status": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "asserted",
+                    "hypothetical",
+                    "unresolved",
+                    "conditional",
+                    "rejected"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Epistemic Status"
+            },
+            "interpretation": {
+              "anyOf": [
+                {
+                  "maxLength": 2000,
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Interpretation"
+            },
+            "kind": {
+              "enum": [
+                "enabled",
+                "closed"
+              ],
+              "title": "Kind",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "text",
+            "kind"
+          ],
+          "title": "PossibilityElement",
+          "type": "object"
+        },
+        "Ref": {
+          "additionalProperties": false,
+          "description": "A typed reference: a Series node, a Book element, a visible author-source item, a persistent Series question, or a\nstage of a completed Series-level synthesis carried into this Book as a noncanonical proposal (`series_proposal`).\n\nA `series_question` reference names the question by its stable identity; the owner records the binding (the\nquestion's position and wording at one Series version, and that version). The binding fields are owner-recorded:\na response may repeat them only when they equal what the owner records. They are dropped from the stored JSON\nwhen unset, so records written before question references existed keep their shape and content digest.",
+          "properties": {
+            "kind": {
+              "enum": [
+                "series_node",
+                "book_element",
+                "source_item",
+                "series_question",
+                "series_proposal",
+                "creative_proposal",
+                "prior_book_element"
+              ],
+              "title": "Kind",
+              "type": "string"
+            },
+            "id": {
+              "maxLength": 120,
+              "minLength": 1,
+              "title": "Id",
+              "type": "string"
+            },
+            "series_question_index": {
+              "anyOf": [
+                {
+                  "maximum": 63,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Index"
+            },
+            "series_question_sha256": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Sha256"
+            },
+            "series_question_version": {
+              "anyOf": [
+                {
+                  "pattern": "^[0-9a-f]{64}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Series Question Version"
+            }
+          },
+          "required": [
+            "kind",
+            "id"
+          ],
+          "title": "Ref",
+          "type": "object"
+        },
+        "TypedEdge": {
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Id",
+              "type": "string"
+            },
+            "source": {
+              "pattern": "^[a-z][a-z0-9_-]{0,79}$",
+              "title": "Source",
+              "type": "string"
+            },
+            "target": {
+              "$ref": "#/$defs/Ref"
+            },
+            "dependency": {
+              "$ref": "#/$defs/DependencyType"
+            },
+            "function": {
+              "maxLength": 400,
+              "minLength": 1,
+              "title": "Function",
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "source",
+            "target",
+            "dependency",
+            "function"
+          ],
+          "title": "TypedEdge",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "book_number": {
+          "maximum": 60,
+          "minimum": 1,
+          "title": "Book Number",
+          "type": "integer"
+        },
+        "title": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "function": {
+          "$ref": "#/$defs/FunctionBlock"
+        },
+        "inherited": {
+          "items": {
+            "$ref": "#/$defs/BookElement"
+          },
+          "maxItems": 24,
+          "title": "Inherited",
+          "type": "array"
+        },
+        "engines": {
+          "items": {
+            "$ref": "#/$defs/EngineElement"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Engines",
+          "type": "array"
+        },
+        "agents": {
+          "items": {
+            "$ref": "#/$defs/AgentElement"
+          },
+          "maxItems": 16,
+          "title": "Agents",
+          "type": "array"
+        },
+        "choice": {
+          "$ref": "#/$defs/ChoiceBlock"
+        },
+        "local_resolution": {
+          "items": {
+            "$ref": "#/$defs/ClosureElement"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Local Resolution",
+          "type": "array"
+        },
+        "series_consequences": {
+          "items": {
+            "$ref": "#/$defs/ConsequenceElement"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Series Consequences",
+          "type": "array"
+        },
+        "later_possibilities": {
+          "items": {
+            "$ref": "#/$defs/PossibilityElement"
+          },
+          "maxItems": 16,
+          "title": "Later Possibilities",
+          "type": "array"
+        },
+        "assumptions": {
+          "items": {
+            "$ref": "#/$defs/AssumptionElement"
+          },
+          "maxItems": 24,
+          "minItems": 1,
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/AlternativeElement"
+          },
+          "maxItems": 12,
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "unresolved": {
+          "items": {
+            "$ref": "#/$defs/BookElement"
+          },
+          "maxItems": 32,
+          "title": "Unresolved",
+          "type": "array"
+        },
+        "open_author_decisions": {
+          "items": {
+            "$ref": "#/$defs/DecisionElement"
+          },
+          "maxItems": 16,
+          "title": "Open Author Decisions",
+          "type": "array"
+        },
+        "typed_edges": {
+          "items": {
+            "$ref": "#/$defs/TypedEdge"
+          },
+          "maxItems": 120,
+          "title": "Typed Edges",
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema_version",
+        "book_number",
+        "title",
+        "function",
+        "engines",
+        "choice",
+        "local_resolution",
+        "series_consequences",
+        "assumptions"
+      ],
+      "title": "WorkingBookArchitecture",
+      "type": "object"
+    },
+    "json_schema_sha256": "c5a75b1577fc31784344e1ce34d420efeb2d04767b68fc6e0c089658a0e392ee"
+  }
+}

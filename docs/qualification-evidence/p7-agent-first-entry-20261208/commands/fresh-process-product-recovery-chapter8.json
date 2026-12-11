@@ -1,0 +1,330 @@
+{
+  "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
+  "python": "C:\\Python314\\python.exe",
+  "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "processes": [
+    {
+      "command": [
+        "auteur.cli",
+        "status",
+        "--json",
+        "--project",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      ],
+      "exit_code": 0,
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "result": {
+        "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "gathered_at": "2026-12-09T01:10:04.281894+00:00",
+        "identity": {
+          "status": "present",
+          "genre": "mystery",
+          "mode": "other",
+          "medium": "novel",
+          "title": "The unraveling case"
+        },
+        "blueprint": {
+          "status": "present",
+          "chapters": 0,
+          "planned_chapters": 25
+        },
+        "structure_diagnostics": {
+          "errors": 0,
+          "warnings": 4,
+          "total": 5
+        },
+        "scenes": {
+          "total": 19,
+          "accepted": 19
+        },
+        "stages": {
+          "identity": {
+            "complete": true,
+            "detail": "The unraveling case"
+          },
+          "structure": {
+            "complete": true,
+            "detail": "0 errors, 4 warnings"
+          },
+          "realization": {
+            "complete": true,
+            "detail": "19 of 19 scenes accepted"
+          },
+          "drafting": {
+            "complete": true,
+            "detail": "8 chapters with content"
+          },
+          "reasoning": {
+            "complete": false,
+            "detail": "8 of 25 planned Chapters accepted"
+          },
+          "reconciliation": {
+            "complete": false,
+            "detail": "not_started"
+          },
+          "acceptance": {
+            "complete": false,
+            "detail": "0 acceptances"
+          },
+          "assembly": {
+            "complete": false,
+            "detail": "proposed (rev 8)"
+          },
+          "publishing": {
+            "complete": false,
+            "detail": "not published"
+          }
+        },
+        "current_stage": "reasoning",
+        "chapters": [
+          {
+            "chapter_id": "01",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 1
+          },
+          {
+            "chapter_id": "02",
+            "expression": "accepted (rev 2)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "03",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "04",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "05",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          },
+          {
+            "chapter_id": "06",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          },
+          {
+            "chapter_id": "07",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          },
+          {
+            "chapter_id": "08",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          }
+        ],
+        "book": {
+          "expression": "proposed (rev 8)",
+          "manuscript": "candidate (book_v008.md)",
+          "acceptances": 0,
+          "completions": 0,
+          "latest_acceptance": null,
+          "latest_completion": null,
+          "accepted": false,
+          "proposal": {
+            "expression_id": "book_01:expression_v008",
+            "revision": 8,
+            "freshness": "fresh",
+            "manuscript": "book_v008.md"
+          },
+          "publication": {
+            "status": "not_published",
+            "formats": [],
+            "created_at": null
+          }
+        },
+        "series": null,
+        "beginner_workspace": {
+          "status": "chapter_accepted",
+          "workspace_id": "workspace-p7-vision",
+          "title": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri…",
+          "session_version": 22,
+          "accepted_milestones": [
+            "story_direction",
+            "story_identity",
+            "whole_story_structure"
+          ],
+          "chapter_index": 1
+        },
+        "reconciliation": {
+          "status": "not_started",
+          "inspection": null,
+          "publication": null,
+          "acceptance": null,
+          "completion": null
+        },
+        "lifecycle": {},
+        "commitment": {},
+        "stale": [],
+        "blocks": [],
+        "suggested_command": "auteur workflow next C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      }
+    },
+    {
+      "command": [
+        "auteur.cli",
+        "workflow",
+        "status",
+        "--json",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      ],
+      "exit_code": 0,
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "result": {
+        "project_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "current_stage": "reasoning",
+        "status_summary": "Current stage: reasoning",
+        "stages": [
+          {
+            "stage": "identity",
+            "is_complete": true,
+            "current_artifact": "story_identity.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "structure",
+            "is_complete": true,
+            "current_artifact": "blueprint.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "realization",
+            "is_complete": true,
+            "current_artifact": "outline.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "drafting",
+            "is_complete": true,
+            "current_artifact": "draft_v*.md",
+            "blockers": []
+          },
+          {
+            "stage": "reasoning",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "reconciliation",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "acceptance",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "assembly",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "publishing",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          }
+        ],
+        "blockers": [],
+        "actions": [
+          {
+            "label": "Continue with Chapter 9",
+            "command": "auteur plan render blueprint.yaml 9",
+            "authority": "read_only",
+            "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+            "auto_executable": false
+          }
+        ],
+        "lifecycle": {
+          "total_decisions": 0,
+          "by_stage": {},
+          "simulated": 0,
+          "in_portfolio": 0,
+          "under_review": 0,
+          "accepted": 0,
+          "committed": 0,
+          "diverged": 0,
+          "with_gaps": 0
+        },
+        "commitment": {
+          "has_latest": false,
+          "latest_commitment_id": "",
+          "total_commitments": 0
+        },
+        "errors": []
+      }
+    },
+    {
+      "command": [
+        "auteur.cli",
+        "workflow",
+        "next",
+        "--json",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      ],
+      "exit_code": 0,
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "result": {
+        "action": "WorkflowAction(label='Continue with Chapter 9', command='auteur plan render blueprint.yaml 9', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)",
+        "executed": false,
+        "alerts": [],
+        "action_details": {
+          "label": "Continue with Chapter 9",
+          "command": "auteur plan render blueprint.yaml 9",
+          "authority": "read_only",
+          "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+          "auto_executable": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "accepted_chapters": 8,
+    "planned_chapters": 25,
+    "accepted_scenes": 19,
+    "book_expression": "proposed (rev 8)",
+    "book_accepted": false,
+    "structure_diagnostics": {
+      "errors": 0,
+      "warnings": 4,
+      "total": 5
+    },
+    "workflow_blockers": [],
+    "workflow_errors": [],
+    "next_action": {
+      "label": "Continue with Chapter 9",
+      "command": "auteur plan render blueprint.yaml 9",
+      "authority": "read_only",
+      "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+      "auto_executable": false
+    },
+    "schema_warning": null
+  }
+}

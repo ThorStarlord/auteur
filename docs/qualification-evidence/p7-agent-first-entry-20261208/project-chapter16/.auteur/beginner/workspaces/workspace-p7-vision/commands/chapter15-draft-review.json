@@ -1,0 +1,28 @@
+{
+  "chapter_index": 15,
+  "source_draft": "draft_v1.md",
+  "draft_version": 1,
+  "draft_sha256": "6125a264532c0ffadbfa2f31754696bb7161cd032c54d548a0f70046bb16f2bc",
+  "production_status": "candidate_draft",
+  "accepted": false,
+  "review_available": false,
+  "review_artifact": null,
+  "review_error": "review artifact missing for draft_v1",
+  "blocking_findings": [],
+  "warnings": [],
+  "plan_alignment": {
+    "status": "unobservable",
+    "planned_scene_count": 3,
+    "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+  },
+  "accepted_input_refs": [],
+  "recommended_next_action": "Review the draft before keeping or revising it.",
+  "stale": false,
+  "review_stale": false,
+  "review_action_ready": true,
+  "creative_discoveries": [],
+  "reconciliation_available": false,
+  "automated_review_available": false,
+  "formal_critic_artifact": "unavailable; no provider configured",
+  "review_source": "served current-source GET /api/beginner/chapters/15/review"
+}

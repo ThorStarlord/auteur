@@ -1,0 +1,59 @@
+artifact_id: chapter_10:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_10
+  revision: 1
+  content_hash: sha256:e7b761ffb69c97fc7dd1081c02a6bd6d27a01c1a228a30278bfb4df4b70d2f09
+source_scenes:
+- scene_id: take-the-public-position
+  expression_candidate_id: take-the-public-position:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:23978e537274ce44628934ad8fa619380e23694603006f78ecf7ef1c06823166
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9e7aa9e4d5290da61790b24c28274b3a1509133501b0484f3981e96dc85b8195
+  freshness: fresh
+  review_state: none
+- scene_id: watch-the-high-water
+  expression_candidate_id: watch-the-high-water:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:b9121a4546517bfdda5fa4bc9f4e518926a73d0ab928c24de213e494f1d51d06
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ffdfb2b8475abc1310d756ed64bf3f8722089840067d232a9b8a4c29fd858b07
+  freshness: fresh
+  review_state: none
+- scene_id: report-one-tide
+  expression_candidate_id: report-one-tide:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:290ae6583ffc5e4f6476b8e23ebbe94dc508dcacfff6b681765135a7bf4d6aa2
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:1924b8da6b4fda96e7f9577466d9652e0dc6608fd021bd810c6e4da58d14f6a3
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- take-the-public-position
+- watch-the-high-water
+- report-one-tide
+section_map:
+- section_id: take-the-public-position
+  kind: scene
+  expression_revision: 1
+- section_id: watch-the-high-water
+  kind: scene
+  expression_revision: 1
+- section_id: report-one-tide
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:14c5ef8fb47e84b80193324a9782bfd588c6b17ffea2ec3a219a0cc432353459
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T18:43:05.117022+00:00'
+accepted_by: delegated-simulated-author

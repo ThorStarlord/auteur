@@ -224,6 +224,28 @@ def test_pilot_dependencies_are_inferred_on_acceptance(tmp_path: Path) -> None:
     assert {item.artifact_id for item in scene_metadata.dependencies} == {"blueprint", "chapter_07"}
 
 
+def test_scene_dependency_resolves_numbered_chapter_outline_directory(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    outline = project / "chapters" / "01" / "outline.yaml"
+    scene = project / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    outline.parent.mkdir(parents=True)
+    scene.parent.mkdir()
+    write_yaml(outline, {"scope": "chapter", "chapter_index": 1, "scenes": []})
+    write_yaml(scene, {"id": "scene_01_01", "chapter_id": "chapter_01", "outcome": "reference remains uncertain"})
+    store = ArtifactStore(project)
+    store.accept(outline, "chapter_outline")
+
+    metadata = store.accept(scene, "scene_realization")
+
+    assert metadata is not None
+    assert len(metadata.dependencies) == 1
+    dependency = metadata.dependencies[0]
+    assert dependency.artifact_id == "chapter_01"
+    assert dependency.path == "chapters\\01\\outline.yaml"
+    assert dependency.revision == 1
+    assert dependency.full_content_hash == store.content_hash(outline)
+
+
 def test_acceptance_never_overwrites_source_content(tmp_path: Path) -> None:
     store, identity, _, _, _ = make_pilot(tmp_path)
     original = identity.read_text(encoding="utf-8")
@@ -244,6 +266,54 @@ def test_duplicate_artifact_ids_are_invalid(tmp_path: Path) -> None:
     store, identity, _, _, _ = make_pilot(tmp_path)
     write_yaml(identity.parent / "duplicate.yaml", {"id": "story_identity"})
     assert store.status(identity, "story_identity").health == "invalid"
+
+
+def test_preserved_pre_provenance_chapter_outline_does_not_duplicate_active_plan(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    outline = project / "chapters" / "01" / "outline.yaml"
+    snapshot = outline.with_name("chapter_outline_before_source_provenance.yaml")
+    outline.parent.mkdir(parents=True)
+    write_yaml(outline, {"id": "chapter_01", "chapter_index": 1, "scenes": []})
+    write_yaml(snapshot, {"id": "chapter_01", "chapter_index": 1, "scenes": []})
+    store = ArtifactStore(project)
+    store.accept(outline, "chapter_outline", accepted_by="simulated-author")
+
+    assert store.status(outline, "chapter_outline").health == "valid"
+
+
+def test_status_many_scans_project_once_and_matches_individual_status(
+    tmp_path: Path,
+    monkeypatch,
+) -> None:
+    store, identity, blueprint, _, _ = make_pilot(tmp_path)
+    original_rglob = Path.rglob
+    scans = 0
+
+    def count_project_yaml_scans(path: Path, pattern: str):
+        nonlocal scans
+        if path == store.project and pattern == "*.yaml":
+            scans += 1
+        return original_rglob(path, pattern)
+
+    monkeypatch.setattr(Path, "rglob", count_project_yaml_scans)
+    statuses = store.status_many(
+        [(identity, "story_identity"), (blueprint, "blueprint")]
+    )
+
+    assert scans == 1
+    assert statuses[identity].health == store.status(identity, "story_identity").health
+    assert statuses[blueprint].freshness == store.status(blueprint, "blueprint").freshness
+
+
+def test_status_many_rechecks_duplicate_ids_on_each_call(tmp_path: Path) -> None:
+    store, identity, _, _, _ = make_pilot(tmp_path)
+
+    assert store.status_many([(identity, "story_identity")])[identity].health == "valid"
+    write_yaml(identity.parent / "duplicate.yaml", {"id": "story_identity"})
+
+    assert store.status_many([(identity, "story_identity")])[identity].health == "invalid"
 
 
 def test_projection_metadata_and_emotional_core_projection(tmp_path: Path) -> None:
@@ -335,6 +405,36 @@ def test_impossible_knowledge_is_invalid_after_predecessor_revision(tmp_path: Pa
     status = store.status(current, "scene_realization")
     assert status.freshness == "stale"
     assert any("impossible_knowledge" in reason for reason in status.invalid_reasons)
+
+
+def test_scene_dependency_resolves_canonical_id_in_projected_scene_filename(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    previous = project / "chapters" / "02" / "scenes" / "festival-board.yaml"
+    current = project / "chapters" / "02" / "scenes" / "dated-records.yaml"
+    previous.parent.mkdir(parents=True)
+    write_yaml(previous, {"id": "scene_02_01", "chapter_id": "chapter_02"})
+    write_yaml(
+        current,
+        {
+            "id": "scene_02_02",
+            "chapter_id": "chapter_02",
+            "temporal_relation": {"follows_scene": "scene_02_01"},
+        },
+    )
+
+    state_order = [
+        dependency
+        for dependency in ArtifactStore(project)._infer_dependencies(
+            current, "scene_realization"
+        )
+        if dependency.kind is DependencyKind.STATE_ORDER
+    ]
+
+    assert len(state_order) == 1
+    assert state_order[0].artifact_id == "scene_02_01"
+    assert state_order[0].path == previous
 
 
 def test_state_adopt_and_status_cli(tmp_path: Path, capsys) -> None:

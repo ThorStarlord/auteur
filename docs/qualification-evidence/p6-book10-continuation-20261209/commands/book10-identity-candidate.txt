@@ -1,0 +1,3 @@
+Identity candidate written: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-identity-candidate.yaml
+Source record written: C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-identity-candidate.yaml.source.json
+The candidate is noncanonical; accept it through the Identity owner.

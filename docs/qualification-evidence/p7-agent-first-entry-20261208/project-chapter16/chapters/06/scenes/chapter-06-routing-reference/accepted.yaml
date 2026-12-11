@@ -1,0 +1,45 @@
+candidate_id: chapter-06-routing-reference:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-06-routing-reference
+  revision: 1
+  content_hash: sha256:f7e07d8f1a36ec633ff0d995cd89757a95f9d6c9396ce61853cae3e1fe751a75
+  path: chapters\06\scenes\chapter-06-routing-reference.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:7c98444381d3fb960d59f303055c9cf18f4ff5a450af8e268d9bb2cf5776248e
+generated_at: '2026-12-08T23:48:14.185294+00:00'
+accepted_at: '2026-12-08T23:48:14.973719+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

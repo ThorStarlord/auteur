@@ -1,0 +1,8 @@
+usage: auteur book [-h] {build} ...
+
+positional arguments:
+  {build}
+    build     Compile a BookPlan YAML file.
+
+options:
+  -h, --help  show this help message and exit

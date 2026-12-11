@@ -1,0 +1,21 @@
+{
+  "chapter_index": 3,
+  "acceptance": {
+    "status": "accepted",
+    "command_id": "p7-accept-chapter-3-plan",
+    "content_hash": "e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+    "accepted_plan_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\chapters\\03\\outline.yaml"
+  },
+  "structure_projection": {
+    "chapter_outline_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\chapters\\03\\outline.yaml",
+    "scene_paths": [
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\chapters\\03\\scenes\\chapter-03-record-room.yaml",
+      "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\chapters\\03\\scenes\\chapter-03-comparison-request.yaml"
+    ],
+    "scene_id_map": {
+      "chapter-03-record-room": "scene_03_01",
+      "chapter-03-comparison-request": "scene_03_02"
+    },
+    "continuation_fingerprint": "73622c0d09132332a9b15d4ecd4284a4681dc030b58a895f8488745888a2b9c8"
+  }
+}

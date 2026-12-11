@@ -1,0 +1,26 @@
+{
+  "name": "book7-identity-validate",
+  "captured_at": "2026-12-06T23:51:50.250845+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "identity",
+    "validate",
+    "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-identity-candidate.yaml"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "book7-identity-validate.stdout.txt",
+    "bytes": 382,
+    "sha256": "0bbd516b2717c2a825d90a048ff0470ecad00b93e8152361d5f362b3fe7af2d5"
+  },
+  "stderr": {
+    "path": "book7-identity-validate.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

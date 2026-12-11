@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter10-generation-context-20261207",
+  "chapter_index": 10,
+  "candidate_id": "chapter-10-c4-chapter10-generation-context-20261207",
+  "source_fingerprint": "5d49934493fff9b85c0ca4b1277deefb10405fff756c9cbb405440bc1f24a089",
+  "request_id": "chapter-10-c4-chapter10-generation-context-20261207:ebaaebb60fdf7cfb",
+  "request_sha256": "ebaaebb60fdf7cfbf93096c40ee317b1bbdd8355c93177a0b136d5d90d9a6ef4",
+  "artistic_goal": "Render the source-slip discovery through restrained close third; keep a listed copy source distinct from proof of the line's origin, give Lysa's signed public account material weight, and leave the ferry decision with the master.",
+  "draft_version": 1,
+  "candidate_sha256": "b25fa77ae9f0ba5636fa9615a7935e37b593763067b404fd208b6a32d0070fae",
+  "response_sha256": "a2ba03bffbaa1f0f4b9dfd05fa4f0a90414323e82fb57831eaa80debb798c5e0",
+  "response_file": "c4-chapter10-generation-context-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

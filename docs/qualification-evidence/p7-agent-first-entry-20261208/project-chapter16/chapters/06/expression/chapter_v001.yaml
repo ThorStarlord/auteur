@@ -1,0 +1,59 @@
+artifact_id: chapter_06:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_06
+  revision: 1
+  content_hash: sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2
+source_scenes:
+- scene_id: chapter-06-receiving-book
+  expression_candidate_id: chapter-06-receiving-book:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:58d6e047d595786839ef556deec77a849a2c50f165a51757a73af5a6940249e3
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ad04c2f6c796837beebf0f6d1a21212f2a8ee87b1a9bd3c54f80b97fc66ef4ae
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-06-receipt-and-review
+  expression_candidate_id: chapter-06-receipt-and-review:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:f28746daf96069a5aef886632aa8698296da895f7378fce6647cdd1af1455142
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:fad3dc2be7f6737ffe4216beb796d739b3c8433b0ea019e9092e6abf86da1aaa
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-06-routing-reference
+  expression_candidate_id: chapter-06-routing-reference:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:7c98444381d3fb960d59f303055c9cf18f4ff5a450af8e268d9bb2cf5776248e
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:f7e07d8f1a36ec633ff0d995cd89757a95f9d6c9396ce61853cae3e1fe751a75
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- chapter-06-receiving-book
+- chapter-06-receipt-and-review
+- chapter-06-routing-reference
+section_map:
+- section_id: chapter-06-receiving-book
+  kind: scene
+  expression_revision: 1
+- section_id: chapter-06-receipt-and-review
+  kind: scene
+  expression_revision: 1
+- section_id: chapter-06-routing-reference
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T23:48:18.492910+00:00'
+accepted_by: simulated-author

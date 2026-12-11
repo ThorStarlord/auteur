@@ -1,0 +1,16 @@
+[
+  {
+    "scene_id": "scene_08_01",
+    "source_path": "commands\\book11-chapter08-scene_08_01-expression-source.md",
+    "source_sha256": "2fa380f6d32b55c8be962695e48745d71bb43e26313b793eccd8103b8ff9ea85",
+    "bytes": 10284,
+    "question_marks_in_metadata_files": null
+  },
+  {
+    "scene_id": "scene_08_02",
+    "source_path": "commands\\book11-chapter08-scene_08_02-expression-source.md",
+    "source_sha256": "5a1e6be53c8e551d6ab04ae9252fedfc332b5181329617537091b01bfd4737a5",
+    "bytes": 11241,
+    "question_marks_in_metadata_files": null
+  }
+]

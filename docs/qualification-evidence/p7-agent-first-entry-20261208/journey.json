@@ -1,0 +1,2432 @@
+{
+  "title": "P7 agent-first Book completion through Chapter 25",
+  "captured_at": "2026-12-09T19:15:13.025890+00:00",
+  "repository": {
+    "root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+    "git_common_dir": "H:/GithubRepositories/auteur/.git",
+    "branch": "codex/series-book7-20261206",
+    "source_commit": "d954f206941a9827150bd1820c27ad9291949649",
+    "integrated_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pr": 703,
+    "pr_state": "open_draft",
+    "local_code_head": "d954f206941a9827150bd1820c27ad9291949649"
+  },
+  "execution": {
+    "python": "C:\\Python314\\python.exe",
+    "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "disposable_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+    "workspace_id": "workspace-p7-vision",
+    "project_snapshot": "project-chapter25/",
+    "product_journey_source_commit": "d954f206941a9827150bd1820c27ad9291949649"
+  },
+  "journey": {
+    "entry": "one Story Vision, no manual graph construction required",
+    "architecture": "accepted Story Direction and Identity with a working whole-work Architecture candidate/revision retained in the evidence folder; no claim that the Architecture was accepted.",
+    "accepted_work": {
+      "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+      "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+      "chapter_01": {
+        "prose": "accepted",
+        "scene_count": 1,
+        "chapter_expression": "accepted v001"
+      },
+      "chapter_02": {
+        "plan_lifecycle": "accepted",
+        "plan_freshness": "fresh",
+        "plan_sha256": "sha256:9efa9214e1597bcfc9fb0a7201fe95d4a99365b300dabe4a04425eeba6a015e3",
+        "draft_version": 2,
+        "prose_lifecycle": "accepted",
+        "prose_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+        "scene_realizations": [
+          {
+            "scene_id": "scene_02_01",
+            "source_scene_id": "chapter-02-town-account",
+            "status": "accepted",
+            "scene_status": "ready",
+            "health": "valid",
+            "freshness": "fresh",
+            "candidate_status": "accepted",
+            "candidate_request_sha256": "7488af0d55cc12f1f89deb8a0063448ce5e7bbe87a1d2150c8b877deedcdd285"
+          },
+          {
+            "scene_id": "scene_02_02",
+            "source_scene_id": "chapter-02-investigation-commitment",
+            "status": "accepted",
+            "scene_status": "ready",
+            "health": "valid",
+            "freshness": "fresh",
+            "candidate_status": "accepted",
+            "candidate_request_sha256": "d9d63ec262eaf09430b678d3bb3a12baca690366ac9edbb07f38f7d8ce1ba341"
+          }
+        ],
+        "chapter_expression": {
+          "id": "chapter_02:expression_v002",
+          "lifecycle": "accepted",
+          "freshness": "fresh",
+          "content_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b"
+        }
+      }
+    },
+    "book_expression": {
+      "id": "book_01:expression_v029",
+      "lifecycle": "accepted",
+      "freshness": "fresh",
+      "chapters": 25,
+      "accepted_chapter_expressions": 25,
+      "export": ".auteur/exports/book-v029-clean.md",
+      "export_bytes": 422688,
+      "export_sha256": "552ac6ae63c81e7d602ec1e9dcaf5d7483f8d33c8be6c6d51ad6e0be46e0bf41",
+      "export_whitespace_word_count": 75294,
+      "internal_auteur_markers_absent": true,
+      "book_acceptance": {
+        "artifact_id": "book_01:accepted_v030",
+        "revision": 30,
+        "lifecycle": "accepted",
+        "content_hash": "sha256:171eff0f1b11e2455ca4ba504ecf0f73fbe06cd2b64508c984dc1e5e4df3780c",
+        "pointer_id": "accepted_book_pointer_1dfef5a0fbcf121e",
+        "acceptance_id": "book_acceptance_f6d2ad01c8fb535a3aa982e4a37e624e",
+        "previous_expression": "book_01:expression_v029"
+      },
+      "reconciliation": {
+        "status": "completed",
+        "completion_id": "book_completion_bb549592252ddb567e02f9826b424971",
+        "inspection_id": "inspection_20261209185536398783",
+        "routing_id": "routing_inspection_20261209185536398783",
+        "application_set_id": "book_application_set_2e51606cc5161992",
+        "publication_id": "book_publication_2e51606cc5161992",
+        "recomposition_id": "book_recomposition_book_publication_2e51606cc5161992",
+        "comparison_id": "book_comparison_acfc197c898043b1b4656693a45444b2",
+        "exact_match": true,
+        "residual_counts": {
+          "exact_match": 27,
+          "book_owned": 0,
+          "chapter_owned": 0,
+          "structural": 0,
+          "marker": 0,
+          "unresolved": 0
+        },
+        "formal_completion_accepted": true,
+        "canonical_story_identity_mutation": false
+      },
+      "local_publication": {
+        "status": "published locally",
+        "snapshot_id": "pub_4ab441d9bc16c8c9",
+        "formats": [
+          "html",
+          "epub"
+        ],
+        "html": {
+          "path": ".auteur/exports/book-v030/book.html",
+          "bytes": 462746,
+          "sha256": "d49e54901c500d8aed18cf149dd0c33fe5e5d34baf6b8b5420a77a3e5a30a8a4",
+          "internal_auteur_markers_absent": true
+        },
+        "epub": {
+          "path": ".auteur/exports/book-v030/book.epub",
+          "bytes": 472658,
+          "sha256": "df13e72238bcf27636238c37fa6ced8d392ed1e9182aacc98ca42f1570fddd52",
+          "zip_entries": 30,
+          "container_present": true,
+          "package_present": true
+        }
+      },
+      "completion_accepted": true,
+      "reconciliation_complete": true,
+      "published_locally": true
+    },
+    "authorial_limits": [
+      "The disposable Mystery Book now has all 25 planned Chapters and 63 accepted Scenes; Book reconciliation and formal completion acceptance completed through existing owners.",
+      "Story Identity and Blueprint remain unchanged. The open chart handler, exact mechanics, station return reader or contents, and any future crossing outcome remain unresolved.",
+      "Chapter, Scene, Scene Expression, Chapter Expression, Book Expression, Book reconciliation, formal Book completion acceptance, and local publication used their existing owners and explicit simulated-author acceptance interfaces.",
+      "Book Expression v029 is fresh and accepted from 25 accepted Chapter Expressions. Book accepted_v030 preserves the exact v029 content hash; reconciliation comparison is an exact match with zero residuals.",
+      "Chapter 25 has no formal critic artifact or configured-provider critique. The plan owner accepted a plan with a small input-encoding punctuation defect; no direct artifact repair or semantic change was made.",
+      "The project schema remains v0 against current v1; no migration was applied. A previously retained proposal v011 is stale, but the current Book acceptance is v030 and fresh process status reports zero stale list items and zero blocks.",
+      "This is a bounded disposable-product-use result, not human usability, independent creative effectiveness, full L3 regression, release qualification, or joint C1-C12/M6 evidence."
+    ],
+    "chapter_03": {
+      "plan_lifecycle": "accepted",
+      "plan_freshness": "fresh at acceptance",
+      "plan_sha256": "sha256:e941bb6b14f14b68f26e1c6e689a88795d808435fe5ad8c18c4895d469df1543",
+      "draft_version": 4,
+      "prose_lifecycle": "accepted",
+      "prose_freshness": "fresh",
+      "prose_sha256": "a20820ee9590ccc1b7981ace4ce6c740bbef4ee9d87235858bffa869711faf77",
+      "unsupported_page_detail_removed_via_generation_owner": true,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_03_01",
+          "source_scene_id": "chapter-03-record-room",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "fe60cfd85c7f649b9db9dc6a150118acf91128b56ebdf74f053e6eca4295b7b2"
+        },
+        {
+          "scene_id": "scene_03_02",
+          "source_scene_id": "chapter-03-comparison-request",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "8c4ded85f245c77a41da1a94d0e9f7810bad6977b41e0bdb7cee699705c3771b"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "chapter-03-record-room",
+          "candidate_id": "chapter-03-record-room:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:c98205adb44e35651c90a415d898516b7d6af54f4d3e8adc08b2882f15741028"
+        },
+        {
+          "source_scene_id": "chapter-03-comparison-request",
+          "candidate_id": "chapter-03-comparison-request:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:d2924a07ec5e1b09eed534490a2d7861a927c7211a643db3aa9f92e8f2efaa0a"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_03:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449"
+      },
+      "review_limit": "Draft metadata is fresh and accepted; no formal critic artifact exists for draft_v4."
+    },
+    "chapter_04": {
+      "plan_lifecycle": "accepted",
+      "plan_freshness": "fresh",
+      "plan_request_sha256": "65c05b81b1a3bc1abe4bf26b0f277ec040011a3d2b4d264a9512367556e57ace",
+      "plan_content_hash": "sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e",
+      "draft_version": 3,
+      "prose_lifecycle": "accepted",
+      "prose_sha256": "62c64913a198ce570aac673aa46094855f0fd438d6be4f5b57bd8423a2e67c6f",
+      "prose_rebound_byte_identical": true,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_04_01",
+          "source_scene_id": "chapter-04-current-observation",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-chapter-4-scene-01-v2",
+          "request_id": "scene_04_01-p7-chapter-4-scene-01-v2:bc96458ce55d202b",
+          "request_sha256": "bc96458ce55d202b0666f6696c20e140199e6b6efe7621c77b70bddd136fcb04",
+          "response_sha256": "0e3f1a2cd55b6b274717656bcc99202060d9bae371825b903a4c76136a7d9058",
+          "candidate_sha256": "330534c02340adbf48384513f6d092b2c935251df2f013cfd83e29c9dd840da6",
+          "accepted_content_hash": "sha256:2a31ad6e1550ff0dc78ec33b4f9afa806b9158e20e0bb0de7faa501d7c8e3658",
+          "scene_expression": {
+            "candidate_id": "chapter-04-current-observation:prose_v001",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3"
+          }
+        },
+        {
+          "scene_id": "scene_04_02",
+          "source_scene_id": "chapter-04-recording-limits",
+          "status": "accepted",
+          "scene_status": "ready",
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-chapter-4-scene-02",
+          "request_id": "scene_04_02-p7-chapter-4-scene-02:c398324f0a64d30e",
+          "request_sha256": "c398324f0a64d30eb69d507f9c102afa862c6ff48a8ac74f743c8902f80cfbb5",
+          "response_sha256": "bf98716ae464b2c352bcb906a9ea58d7670acf302a90d115c1bbec1c1d69a004",
+          "candidate_sha256": "1f3610ef41be5151241bd29edb4d14ff899a76cfd7b8b7613eb33edea27ec49c",
+          "accepted_content_hash": "sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab",
+          "scene_expression": {
+            "candidate_id": "chapter-04-recording-limits:prose_v001",
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d"
+          }
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_04:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "content_hash": "sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328"
+      },
+      "review_limit": "Draft v3 has no formal critic artifact."
+    },
+    "chapter_04_projection_route": {
+      "observed_gap": "After accepting Chapter 4 plan and prose, served Scene Realization GET required an explicit Chapter Structure projection helper.",
+      "repair_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
+      "repair": "Added POST /api/beginner/workspaces/<workspace>/chapters/<n>/scene-realization/project; the Studio calls it before reading later-Chapter Scene state. It only creates unaccepted derived Scene drafts from a current accepted plan.",
+      "evidence": "tests/test_beginner_scene_realization_handoff.py::test_served_scene_realization_handoff_supports_accepted_chapter_n"
+    },
+    "chapter_05": {
+      "plan_request_id": "chapter-05-plan-p7-chapter-5-plan:cdccfc48c5993d32",
+      "plan_request_sha256": "cdccfc48c5993d32bc0af892817db1f050d4a86c3d4b882fd6f38a170688d2d4",
+      "plan_candidate_sha256": "5031a14efd7d749a175a3c0335fba63ad1d23336114720e4cfa84d734e22357c",
+      "draft_request_id": "chapter-05-p7-chapter-5-draft-v1:6be4a35e52b19d37",
+      "draft_request_sha256": "6be4a35e52b19d37866353ebc6ef99f237b9222effed0d5c279865a513a71ecf",
+      "draft_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+      "draft_word_count": 3084,
+      "prose_lifecycle": "accepted",
+      "scene_realization_count": 3,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_05_01",
+          "status": "accepted",
+          "request_id": "scene_05_01-p7-ch5-scene-01-v1:d10b08223505ebbd",
+          "request_sha256": "d10b08223505ebbd8cd9c429d52cb28e23b7d3764fc7cac4039f25bfe09cc1d6",
+          "candidate_sha256": "49ec2723e5b5ad99b28ff91721bc3906bf3e431eebd6a64e5f3f5fb8a4012469"
+        },
+        {
+          "scene_id": "scene_05_02",
+          "status": "accepted",
+          "request_id": "scene_05_02-p7-ch5-scene-02-v1:dc051ae8d2585e91",
+          "request_sha256": "dc051ae8d2585e9164487b8a21573c899f8b0d04fc4a65b808a28bd43e20e403",
+          "candidate_sha256": "340a10290aa9995365aed31f26fad69478fec6ca62b008c9ca3b8f1f9790c8cc"
+        },
+        {
+          "scene_id": "scene_05_03",
+          "status": "accepted",
+          "request_id": "scene_05_03-p7-ch5-scene-03-v1:8772af5d73b36b7d",
+          "request_sha256": "8772af5d73b36b7dd969f68aae96307b127f681b106624c1e60fab51dfd3aa54",
+          "candidate_sha256": "4d62fc58bc31c4bad238a8677102b0bca92dd5e836982173457c524392a9dab7"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_05:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh"
+      },
+      "book_v005": {
+        "path": "export/five-chapter-working-book-v005.md",
+        "sha256": "33fb54c53a8081ad13bd2b76b8812d19ce765452305d11b5f0bbd62334fbb24e",
+        "word_count": 16269,
+        "lifecycle": "proposed",
+        "accepted": false,
+        "completed": false
+      },
+      "provider_identity_limit": "host-agent/UNAVAILABLE/UNAVAILABLE"
+    },
+    "chapter_06": {
+      "plan_lifecycle": "accepted",
+      "plan_request_id": "chapter-06-plan-p7-chapter-6-plan:46b0a50ecfc5dce0",
+      "plan_request_sha256": "46b0a50ecfc5dce02635072f44cbfda8a913a655b1307e461b8ffe1476c6c430",
+      "plan_source_fingerprint": "55f6ec5acb7449912ca107036547e654aac62f869894dec9e146fcb2ed602be4",
+      "plan_candidate_sha256": "ed2d1f5c656fea5c50a7e7f7724d1bd1f63bb7caa8beca261e117e4a98858d67",
+      "accepted_plan_content_hash": "sha256:a75148132df774146ff9bdfb1749fcf5e085db2411f39d255631189faf4e87e2",
+      "draft_lifecycle": "accepted",
+      "draft_sha256": "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+      "draft_word_count": 3017,
+      "draft_generation_request_id": "chapter-06-p7-chapter-6-draft-v1:541c8f7a7281fdcd",
+      "draft_generation_request_sha256": "541c8f7a7281fdcd3d782ee821edc65c682ffee689b38577dd180c91ded1b0b2",
+      "review_limit": "No formal critic artifact; prose structure remained unobservable by heading count. Manual comparison to the accepted plan preceded explicit Chapter-owner acceptance.",
+      "scene_realizations": [
+        {
+          "scene_id": "scene_06_01",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_06_01-p7-ch6-scene-01-v1:3325d88b6e86438a",
+          "request_sha256": "3325d88b6e86438ab4b96339df914e53f85d9466ef7be4045fd0efe93066dd8f",
+          "candidate_sha256": "b40772051f048c044ac84af4f896b5f9aa7a83bfd652e34d18a3c40dcc052e3f",
+          "accepted_content_hash": "sha256:ad04c2f6c796837beebf0f6d1a21212f2a8ee87b1a9bd3c54f80b97fc66ef4ae"
+        },
+        {
+          "scene_id": "scene_06_02",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_06_02-p7-ch6-scene-02-v1:88c21f6757520c56",
+          "request_sha256": "88c21f6757520c56dcdcc953a6d9c3b003441d89df21ef3f386d7ca52f6e331a",
+          "candidate_sha256": "db7ffc58feeb28feec0e740e5f7b1ed9e69a17f4289f4084064244c64ebef490",
+          "accepted_content_hash": "sha256:fad3dc2be7f6737ffe4216beb796d739b3c8433b0ea019e9092e6abf86da1aaa"
+        },
+        {
+          "scene_id": "scene_06_03",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_06_03-p7-ch6-scene-03-v1:9efe7ac9c5318580",
+          "request_sha256": "9efe7ac9c53185802f8d377ce52be57cff186fb4d3f70cb040f07875ababd900",
+          "candidate_sha256": "7b4f6fdd74d53bd7faf59a41b5ed00fcec5625651d1d1a2e922e3664b8cf6e56",
+          "accepted_content_hash": "sha256:f7e07d8f1a36ec633ff0d995cd89757a95f9d6c9396ce61853cae3e1fe751a75"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "chapter-06-receiving-book",
+          "candidate_id": "chapter-06-receiving-book:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": []
+        },
+        {
+          "source_scene_id": "chapter-06-receipt-and-review",
+          "candidate_id": "chapter-06-receipt-and-review:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "source_scene_id": "chapter-06-routing-reference",
+          "candidate_id": "chapter-06-routing-reference:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning"
+            }
+          ]
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_06:expression_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39"
+      },
+      "book_v006": {
+        "id": "book_01:expression_v006",
+        "path": "export/six-chapter-working-book-v006.md",
+        "sha256": "4b31b5ae5983cda6dfd2183eda1ca8a95278add0e7ccf8d43f16715cd44adeb1",
+        "word_count": 19287,
+        "lifecycle": "proposed",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06"
+        ],
+        "accepted": false,
+        "completed": false
+      }
+    },
+    "chapter_07": {
+      "plan_lifecycle": "accepted",
+      "plan_request_id": "chapter-07-plan-p7-chapter-7-plan:30932a667f2338c7",
+      "plan_request_sha256": "30932a667f2338c7b95628accfd41bf5bbd3eca828a30816dffccaa4fd48595e",
+      "plan_source_fingerprint": "a37b413fe6db4685f242431836a2593defd0c04bd3f55d70f2a128e75e290169",
+      "plan_candidate_sha256": "bed0c19ebd3a900c3c71d392c4488e1d04c4c6bdfe75395f2f15b73b56d66082",
+      "accepted_plan_content_hash": "sha256:4767ccf4ec9d1caaf54ab6c329162f741c496285e87f5c4092f28560f80e1f4b",
+      "draft_lifecycle": "accepted",
+      "draft_sha256": "edb1d5ac0068367fa8dea5c638067f7d34a694d4fd3564945b224d8f40d2a160",
+      "draft_word_count": 2377,
+      "draft_generation_request_id": "chapter-07-p7-chapter-7-draft-v1:699e710e097e7ed4",
+      "draft_generation_request_sha256": "699e710e097e7ed45ce3f35c46ee6f617cf2db0b27d9d944012aeebd1d6d54f4",
+      "review_limit": "No formal critic artifact; the prose did not use Scene headings, so plan alignment remained unobservable by heading count.",
+      "review_after_scene_acceptance": {
+        "accepted": true,
+        "stale": false,
+        "blocking_findings": [],
+        "warnings": [],
+        "creative_discoveries": [],
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        }
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_07_01",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_07_01-p7-ch7-scene-01-v1:8675c8694c5c203b",
+          "request_sha256": "8675c8694c5c203b018f5d47f79ac1cc0ea984dc468be8963acab5c86e8bc497",
+          "candidate_sha256": "3b6c63ceb834192a0dc85e70e77f7538620e6fb5f2dc1210a9204801c30ed076",
+          "accepted_content_hash": "sha256:2fe6959aeee581d7dda46dbf2535636cc9465bb2c001b1306ead5bb5e9a5a976",
+          "knowledge_validator": "valid"
+        },
+        {
+          "scene_id": "scene_07_02",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_07_02-p7-ch7-scene-02-v1:8e8a814efd9ebc64",
+          "request_sha256": "8e8a814efd9ebc64c7fa1e801bd8209e601ba4e2429e1016f8b0b4af8c96f8b8",
+          "candidate_sha256": "b5ed8bbc13a54aad47d4af8cd68ae3d157b1aef6cb81f0031331c02af01547c2",
+          "accepted_content_hash": "sha256:a4a25357eb81335c1f06c5c9c10c9331a1db41b8e2195909c7bc7f9d5662b47e",
+          "knowledge_validator": "valid"
+        },
+        {
+          "scene_id": "scene_07_03",
+          "status": "accepted",
+          "freshness": "fresh",
+          "health": "valid",
+          "request_id": "scene_07_03-p7-ch7-scene-03-v1:7293d5a010604006",
+          "request_sha256": "7293d5a010604006fd28eb80682c0ecd497b009ffc4a0eb5d16e5ee3d8371c87",
+          "candidate_sha256": "9ef8122bfd05a9f1e4d97f9c0c563b8231aabf0fb3bd8068ecc05760cde81e19",
+          "accepted_content_hash": "sha256:3d0f9f59cd0697482c86ee1ba4c03618ca6ef7392610a1e0984f06a2ce601264",
+          "knowledge_validator": "valid"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "chapter-07-winter-index",
+          "candidate_id": "chapter-07-winter-index:prose_v002",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:ce0460a6ab9b249cd31f36e144699ae7110d29caefc267fc18c27f6d0a0e980a",
+          "validation_findings": []
+        },
+        {
+          "source_scene_id": "chapter-07-station-route",
+          "candidate_id": "chapter-07-station-route:prose_v002",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:510b354f04d59d38f03df0d41001cfc567a82077f9f632e20bac255094ba89bf",
+          "validation_findings": []
+        },
+        {
+          "source_scene_id": "chapter-07-next-record",
+          "candidate_id": "chapter-07-next-record:prose_v002",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:22db188102b3a3a64d4043c2a4bc2d39e64c975c56a7e78a68487a72ab5211f9",
+          "validation_findings": []
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_07:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "content_hash": "sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79"
+      },
+      "book_v007": {
+        "id": "book_01:expression_v007",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07"
+        ],
+        "export": "export/seven-chapter-working-book-v007.md",
+        "export_sha256": "0e28d6970575ae6b20a76f48b8eeadc778acdcd0a6fa0f87586c0d56da5b411a",
+        "export_word_count": 21661,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
+    },
+    "chapter_08": {
+      "plan": {
+        "status": "accepted",
+        "request_id": "chapter-08-plan-p7-chapter-8-plan:21c46525b595a447",
+        "request_sha256": "21c46525b595a447f7f861d77464d9f296c929c2687562a21673a3e36fa6659f",
+        "source_fingerprint": "361b27f702112308763fa563f3c28e39b87f463e903c682197fda67c47a00f2c",
+        "candidate_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+        "accepted_artifact_id": "chapter_08",
+        "accepted_revision": 1,
+        "accepted_artifact_content_hash": "sha256:03e975a81bc41b8914fcb483e229ce97007389262a1f4451e828b7d6b798c711",
+        "accepted_content_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+        "accepted_prior_chapters": 7
+      },
+      "draft": {
+        "status": "complete",
+        "request_id": "chapter-08-p7-chapter-8-draft-v1:9f015d4bcff10c4a",
+        "request_sha256": "9f015d4bcff10c4ac96e2d1fa3d3801e939fb533bc50cd8b062c85bed36ec1c1",
+        "candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+        "provider": "host-agent/Codex host agent/GPT-6.2",
+        "word_count": 3111,
+        "accepted": true,
+        "accepted_by_owner": true,
+        "acceptance_command_id": "p7-chapter-8-keep-v1",
+        "acceptance_candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+        "blocking_findings": [],
+        "warnings": [],
+        "stale_after_scene_acceptance": false,
+        "formal_critic_artifact_available": false,
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        },
+        "creative_discoveries": []
+      },
+      "scene_realization_first_candidates_rejected_by_owner": [
+        {
+          "scene_id": "scene_08_01",
+          "command_id": "p7-ch8-scene-01-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "knowledge_gap",
+              "fact": "The receiver mark is too faint to identify, and the log does not show who reviewed the packet.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station winter log has a dated arrival entry matching the route code.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        },
+        {
+          "scene_id": "scene_08_02",
+          "command_id": "p7-ch8-scene-02-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "inconsistent_entry_exit",
+              "fact": "The station log records an arrival but no identifiable receiver.",
+              "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+              "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The harbor master identifies the initials as his but does not remember the response or whether a revised table accompanied it.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station log links a later request for clarification of the duplicated crossing window to the packet reference.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        },
+        {
+          "scene_id": "scene_08_03",
+          "command_id": "p7-ch8-scene-03-v1",
+          "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+          "violations": [
+            {
+              "type": "inconsistent_entry_exit",
+              "fact": "The harbor master recognizes the station clarification request as his, but does not recall the response.",
+              "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+              "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The return entry does not name the contents or recipient.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            },
+            {
+              "type": "knowledge_gap",
+              "fact": "The station return register links the packet reference to an item sent to the harbor office on a later date.",
+              "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+              "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+            }
+          ]
+        }
+      ],
+      "scene_realizations_and_expressions": [
+        {
+          "scene_id": "scene_08_01",
+          "slug": "station-log-entry",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-01-v1",
+              "candidate_sha256": "8448a037390bb4622b40440706fc90f917512b13e33be2be851b57d274676904",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-01-v2",
+              "request_id": "scene_08_01-p7-ch8-scene-01-v2:35f224c8653d185d",
+              "request_sha256": "35f224c8653d185dc33efbdb66fbb3cb93f5716a140c4d83a22894fec2134ffe",
+              "candidate_sha256": "07a236983be03675ee33f682b50f848f471abd1fd59e462c4d79466ac77e5a28",
+              "accepted_content_hash": "sha256:e47a14b3c9aa561f33c8dd760be7aaceb594420178a88514fe8fec318a446f77",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "station-log-entry:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:927f18b4ff0e360de4044e27d40249c1031076834793b5f41f64e56b9eed2164",
+            "validation_findings": [],
+            "word_count": 960
+          }
+        },
+        {
+          "scene_id": "scene_08_02",
+          "slug": "clarification-request",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-02-v1",
+              "candidate_sha256": "2c4c1149c201801d509c76b60d480a229884c0304a87aeb4ff81c4de4694eec3",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-02-v2",
+              "request_id": "scene_08_02-p7-ch8-scene-02-v2:051866ee13c230da",
+              "request_sha256": "051866ee13c230da6c4ba0dde84b960be5ca109011014ade567b7e411ae2d0c9",
+              "candidate_sha256": "ecc1b1d9a6f63ec52f28d7dd5bb692d4c73877db6f1419c626ff392fab55b65b",
+              "accepted_content_hash": "sha256:de8defd3ee7a64e05fd7cb99c9aea4ea60749445828dfe75c3af704752f1d12b",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "clarification-request:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:02a714652219aefe1b8c80f2d16f139b4c27ec240df4eae814b7598848353c4c",
+            "validation_findings": [],
+            "word_count": 842
+          }
+        },
+        {
+          "scene_id": "scene_08_03",
+          "slug": "record-the-trust-cost",
+          "realization": {
+            "first_candidate": {
+              "command_id": "p7-ch8-scene-03-v1",
+              "candidate_sha256": "2c7a151ed9005af0c5081df403e491459de9e5c7ad2283edc87b6449062a2b12",
+              "validation_rejected": true
+            },
+            "accepted_candidate": {
+              "command_id": "p7-ch8-scene-03-v2",
+              "request_id": "scene_08_03-p7-ch8-scene-03-v2:b682d7cd40455f32",
+              "request_sha256": "b682d7cd40455f322e91bd74c81ab881039c8f9da9506a61800837e7e2a452bc",
+              "candidate_sha256": "d459083eae7ce1ff0343c7b5209b75441febb5f07d6587843bff1fde95fe6bb7",
+              "accepted_content_hash": "sha256:91bf02a9740f156ac1e3d764a406c248fd40739f33a8090e5fdfc84d98fb2322",
+              "accepted_revision": 1,
+              "lifecycle": "accepted",
+              "health": "valid",
+              "freshness": "fresh"
+            }
+          },
+          "expression": {
+            "candidate_id": "record-the-trust-cost:prose_v001",
+            "revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh",
+            "content_hash": "sha256:8e48ba84b5c18208671384d4264a9c4eb355864f5500b321e25777db7d54e033",
+            "validation_findings": [],
+            "word_count": 1305
+          }
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_08:expression_v001",
+        "revision": 1,
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid",
+        "review_state": "none",
+        "content_hash": "sha256:451ccdad2155bbbe3b2db144109f02a28a4c82af99945fa6046bda171d5d398f",
+        "scene_order": [
+          "station-log-entry",
+          "clarification-request",
+          "record-the-trust-cost"
+        ]
+      },
+      "book_v008": {
+        "id": "book_01:expression_v008",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08"
+        ],
+        "export": "export/eight-chapter-working-book-v008.md",
+        "export_sha256": "e09bd0ea3ee00813dfb6b7502e90523d905bdfd9223b11c563b88ac77bef1696",
+        "export_word_count": 24766,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
+    },
+    "chapter_09": {
+      "plan_lifecycle": "accepted",
+      "plan_request_id": "chapter-09-plan-p7-chapter-9-plan:492294dcd2456060",
+      "plan_request_sha256": "492294dcd2456060d7275b35e4ff378376439430e8565cd03de6cf7cf00a59e4",
+      "accepted_plan_content_hash": "sha256:cd8c2445813fe57914840c3921278327ee687b10cbcb2cbb11b8c8ae7b95753d",
+      "draft_lifecycle": "accepted",
+      "draft_sha256": "4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d",
+      "draft_word_count": 3013,
+      "acceptance_command_id": "p7-chapter-9-keep-intentional-accept",
+      "review_available": false,
+      "review_stale": false,
+      "blocking_findings": [],
+      "warnings": [],
+      "creative_discoveries": [
+        {
+          "kind": "place",
+          "classification": "additive_discovery",
+          "label": "Possible new place",
+          "value": "a room",
+          "confidence": "heuristic"
+        },
+        {
+          "kind": "place",
+          "classification": "additive_discovery",
+          "label": "Possible new place",
+          "value": "inland road",
+          "confidence": "heuristic"
+        }
+      ],
+      "plan_alignment": {
+        "status": "unobservable",
+        "planned_scene_count": 3,
+        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+      },
+      "scene_realization_count": 3,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_09_01",
+          "source_scene_id": "return-register-entry",
+          "command_id": "p7-ch9-scene-01-v1",
+          "request_id": "scene_09_01-p7-ch9-scene-01-v1:c73b059d82436cff",
+          "request_sha256": "c73b059d82436cff26c2b5cf912b6fee5908d8e6dc0c211d68e9c158cb8b61a7",
+          "candidate_sha256": "cb5b555141199bedcc23626ca21cd335f0ea792d01adf72b8bfef95f9dc27049",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:a9b59dff5ed72668f859f12e0103304807ad502422629383c0dbb398f06c8d1d",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_09_02",
+          "source_scene_id": "match-the-office-receipt",
+          "command_id": "p7-ch9-scene-02-v1",
+          "request_id": "scene_09_02-p7-ch9-scene-02-v1:d62a11be5b21cccc",
+          "request_sha256": "d62a11be5b21cccc5e626838bd72d2a389415705d5b3a3b0743063b754baec08",
+          "candidate_sha256": "5553a5ba7c905a8e4602cd792186eda1ac97320a75a3bf97ac048a5121c6e0e4",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:9071d5d36ad9fe5ab6eb89c279341993a6ecef67e207bd07b21e1e97cec5dc88",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_09_03",
+          "source_scene_id": "write-the-limitation",
+          "command_id": "p7-ch9-scene-03-v1",
+          "request_id": "scene_09_03-p7-ch9-scene-03-v1:d3b0145973367878",
+          "request_sha256": "d3b0145973367878a8f4a7bcf29909c7de48c466cd5cd75d4f01969daaaa88d3",
+          "candidate_sha256": "e759a5a334739a98fc9ffa9b9dbb387997d8a9fb8d8ed50cc3f14f506b675c3b",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:b62118c18e882b12589b171519e583437bd93536b20f781449d177a762097baa",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "return-register-entry",
+          "candidate_id": "return-register-entry:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:e4c4ebd47cf7271921f5ee75cee9828c17d43dd530f43637a8d9f6f9d5745971",
+          "realization_content_hash": "sha256:a9b59dff5ed72668f859f12e0103304807ad502422629383c0dbb398f06c8d1d"
+        },
+        {
+          "source_scene_id": "match-the-office-receipt",
+          "candidate_id": "match-the-office-receipt:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:91e56256ce10a849d996c62ce301e07cc70f72c8d9bda95581cc0261cfc62e31",
+          "realization_content_hash": "sha256:9071d5d36ad9fe5ab6eb89c279341993a6ecef67e207bd07b21e1e97cec5dc88"
+        },
+        {
+          "source_scene_id": "write-the-limitation",
+          "candidate_id": "write-the-limitation:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:22a0f7fc73b877342ebcb5abb956cdfe2cb1ec7e37fd343aacb50072520365cf",
+          "realization_content_hash": "sha256:b62118c18e882b12589b171519e583437bd93536b20f781449d177a762097baa"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_09:expression_v001",
+        "revision": 1,
+        "lifecycle": "accepted",
+        "authority": "derived",
+        "freshness": "fresh",
+        "content_hash": "sha256:af7463e1560e08fcb41ecef93c14a215476bfdae3134673a5e8b838bc0862219",
+        "scene_order": [
+          "return-register-entry",
+          "match-the-office-receipt",
+          "write-the-limitation"
+        ]
+      },
+      "book_v009": {
+        "id": "book_01:expression_v009",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08",
+          "chapter_09"
+        ],
+        "export": "export/nine-chapter-working-book-v009.md",
+        "export_sha256": "ba39866c99d6a1099fb5bdae45a0e4c95c62d421a9b9ac20b5e3e13b851b13f9",
+        "export_word_count": 27780,
+        "export_bytes": 156068,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
+    },
+    "chapter_10": {
+      "plan_lifecycle": "accepted",
+      "plan_request_id": "chapter-10-plan-p7-chapter-10-plan:00f9e394be1678d0",
+      "plan_request_sha256": "00f9e394be1678d0bc135ff5d9866131f9254b0aae9334622d79065b5e012b4d",
+      "accepted_plan_content_hash": "sha256:8525c3fee47eb0bb880be97c09798c39d331d2f1ea892b79876be713dfd0494e",
+      "draft_lifecycle": "accepted",
+      "draft_sha256": "b91c5ff5cfb36655f2a3f045f6132d8f0fb43e34f3e55dbf7347f3dde2be5e55",
+      "draft_word_count": 3328,
+      "acceptance_command_id": "p7-chapter-10-accept-draft",
+      "review_available": false,
+      "review_stale": false,
+      "blocking_findings": [],
+      "warnings": [],
+      "creative_discoveries": [],
+      "plan_alignment": {
+        "status": "unobservable",
+        "planned_scene_count": 3,
+        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+      },
+      "scene_realization_count": 3,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_10_01",
+          "source_scene_id": "trace-the-correspondence-file",
+          "command_id": "p7-ch10-scene-01-v1",
+          "request_id": "scene_10_01-p7-ch10-scene-01-v1:3e8df8e03bd4074c",
+          "request_sha256": "3e8df8e03bd4074cdb512802f89f5698e9e57d1dd4297f9d851f419d51fc2eeb",
+          "candidate_sha256": "d3a1582917ea01a79bdb8e4e9a1c9d1f40a3e4e5811fd4181172ec93b479ca7f",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_10_02",
+          "source_scene_id": "read-the-station-copy",
+          "command_id": "p7-ch10-scene-02-v1",
+          "request_id": "scene_10_02-p7-ch10-scene-02-v1:2cefab84188a448d",
+          "request_sha256": "2cefab84188a448de0a7bd166b9c93a1c682b862ed85d271451371a816f395ab",
+          "candidate_sha256": "b096a6d01e40a18dfdb434fe9b8792c8fc94fbcb34d8deda0f795801b56ca812",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:ba365641a85ac92deecce795ee0e06f352f0a8ca56fe333163d2c49b07ae6413",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_10_03",
+          "source_scene_id": "mark-the-unanswered-comparison",
+          "command_id": "p7-ch10-scene-03-v1",
+          "request_id": "scene_10_03-p7-ch10-scene-03-v1:d3cd91e394c45070",
+          "request_sha256": "d3cd91e394c450706bc6b3728582d8b42bd7401f9f4b2929abe3d101042bd670",
+          "candidate_sha256": "c30a5bfdf6bd791d13ea33f0e9ce2f668cbb343ad08ea14c30a57f8ea6c0eefc",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "trace-the-correspondence-file",
+          "candidate_id": "trace-the-correspondence-file:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:20ae22e7125df1865c8363f01ad157307eadb6429098339c787473f192272322",
+          "realization_content_hash": "sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025"
+        },
+        {
+          "source_scene_id": "read-the-station-copy",
+          "candidate_id": "read-the-station-copy:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:9f405212fbad8964a22865d3b6d540b93f2e760a22cf19dd4893ad3caaf079b8",
+          "realization_content_hash": "sha256:ba365641a85ac92deecce795ee0e06f352f0a8ca56fe333163d2c49b07ae6413"
+        },
+        {
+          "source_scene_id": "mark-the-unanswered-comparison",
+          "candidate_id": "mark-the-unanswered-comparison:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:80fd81d8498c81803482e0f20932c438ae17e90e42d0129e0974fc7bcf74443d",
+          "realization_content_hash": "sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_10:expression_v001",
+        "revision": 1,
+        "lifecycle": "accepted",
+        "authority": "derived",
+        "freshness": "fresh",
+        "content_hash": "sha256:9380b768b2981b139dad5377293a82d99ebcd3c11ef2193af298b4d44377515e",
+        "scene_order": [
+          "trace-the-correspondence-file",
+          "read-the-station-copy",
+          "mark-the-unanswered-comparison"
+        ]
+      },
+      "book_v010": {
+        "id": "book_01:expression_v010",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08",
+          "chapter_09",
+          "chapter_10"
+        ],
+        "export": "export/ten-chapter-working-book-v010.md",
+        "export_sha256": "a998b32f3cfea11f110c986e4e61282983284be73a934d44fb368c51c0d84b85",
+        "export_word_count": 31105,
+        "export_bytes": 174925,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
+    },
+    "chapter_11": {
+      "plan_lifecycle": "accepted",
+      "plan_request_id": "chapter-11-plan-p7-chapter-11-plan:0342a08be3c3d756",
+      "plan_request_sha256": "0342a08be3c3d756ae57665b95b11baadd7d2f04bda8ed01faec691bf03362c0",
+      "accepted_plan_content_hash": "sha256:4e2bb810c4e8fa3660b1b91db83df719e49ec98b43a8afd60f9a9e8a706f5486",
+      "draft_lifecycle": "accepted",
+      "draft_sha256": "467e05ac3181ea9145a788718c5d9864545427b16b2d1ba3d7b2cda6563ff84e",
+      "draft_word_count": 3298,
+      "acceptance_command_id": "p7-chapter-11-accept-draft",
+      "review_available": false,
+      "review_stale": false,
+      "blocking_findings": [],
+      "warnings": [],
+      "creative_discoveries": [],
+      "plan_alignment": {
+        "status": "unobservable",
+        "planned_scene_count": 3,
+        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+      },
+      "scene_realization_count": 3,
+      "scene_realizations": [
+        {
+          "scene_id": "scene_11_01",
+          "source_scene_id": "locate-the-source-tide-table",
+          "command_id": "p7-ch11-scene-01-v1",
+          "request_id": "scene_11_01-p7-ch11-scene-01-v1:37d14e98be7f9dc5",
+          "request_sha256": "37d14e98be7f9dc570fd5972dffaa608ddd6bd385b57b33e6a44f000ffc2a9d8",
+          "candidate_sha256": "775842e4350b29e7a106fbd7fdba667ff1b06d110f029ba31ecf7bd50b4a5b72",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:d39cad998c3488299dd7ebfeba9849f44badcc8609a65c1764095744de9f8d1d",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_11_02",
+          "source_scene_id": "compare-the-inlet-entries",
+          "command_id": "p7-ch11-scene-02-v1",
+          "request_id": "scene_11_02-p7-ch11-scene-02-v1:b2d9c3434cabc440",
+          "request_sha256": "b2d9c3434cabc44029d377de6c6f8c8869dbb6a2776b425cc2f80601947992ab",
+          "candidate_sha256": "95a6714ab0547356b9cdf1a57b57466f7b4a8524a1dbdf7270824f914c8907dc",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:f7bf50fd4b5c89bcbc5ab2c0dd846ef8046dfed0005c4011c5195b42aec2f9b4",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_11_03",
+          "source_scene_id": "trace-the-chart-copy",
+          "command_id": "p7-ch11-scene-03-v1",
+          "request_id": "scene_11_03-p7-ch11-scene-03-v1:95037ef4ddda9a1a",
+          "request_sha256": "95037ef4ddda9a1a67ba55941f50f78f493a8254b98558f36596156a02c3dbce",
+          "candidate_sha256": "5928bdcd66b89255ed9d0fa2419b445e03b1f15fb225b66a4d0a660bec18f8d2",
+          "candidate_status": "ready",
+          "lifecycle": "accepted",
+          "accepted_content_hash": "sha256:47124e659d15b79a8b9d93c56e66149aa4315977d79262212b0babb8e1cf0333",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "locate-the-source-tide-table",
+          "candidate_id": "locate-the-source-tide-table:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:76406335df41f29a7e770cb20394a5df5ed20aedb10683472766878a27374968",
+          "realization_content_hash": "sha256:d39cad998c3488299dd7ebfeba9849f44badcc8609a65c1764095744de9f8d1d"
+        },
+        {
+          "source_scene_id": "compare-the-inlet-entries",
+          "candidate_id": "compare-the-inlet-entries:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:d34281fa64c80cc430415c73b4acd025b651999220aa1232a3da0345e2b57239",
+          "realization_content_hash": "sha256:f7bf50fd4b5c89bcbc5ab2c0dd846ef8046dfed0005c4011c5195b42aec2f9b4"
+        },
+        {
+          "source_scene_id": "trace-the-chart-copy",
+          "candidate_id": "trace-the-chart-copy:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:d72db9f0d6bd468f7473a48c981d29affff94cf3deb65df92717aff15a85e712",
+          "realization_content_hash": "sha256:47124e659d15b79a8b9d93c56e66149aa4315977d79262212b0babb8e1cf0333"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_11:expression_v001",
+        "revision": 1,
+        "lifecycle": "accepted",
+        "authority": "derived",
+        "freshness": "fresh",
+        "content_hash": "sha256:a19bd1a7151faab845bb9f53a3bb300452ef54c40a9c059f890eca711e82744b",
+        "scene_order": [
+          "locate-the-source-tide-table",
+          "compare-the-inlet-entries",
+          "trace-the-chart-copy"
+        ]
+      },
+      "book_v011": {
+        "id": "book_01:expression_v011",
+        "lifecycle": "proposed",
+        "authority": "derived",
+        "freshness": "fresh",
+        "chapters": [
+          "chapter_01",
+          "chapter_02",
+          "chapter_03",
+          "chapter_04",
+          "chapter_05",
+          "chapter_06",
+          "chapter_07",
+          "chapter_08",
+          "chapter_09",
+          "chapter_10",
+          "chapter_11"
+        ],
+        "export": "export/eleven-chapter-working-book-v011.md",
+        "export_sha256": "a204ba86f77d42edbb16e3d6174956388b09f13c9de901cfca394347ecc629fb",
+        "export_word_count": 34400,
+        "export_bytes": 193753,
+        "accepted": false,
+        "completed": false,
+        "published": false
+      }
+    },
+    "chapter_12": {
+      "chapter": 12,
+      "plan": {
+        "lifecycle": "accepted",
+        "candidate_content_sha256": "3a0d5acc7e03dbb7b0642687939ed38e076610f9a4019d8d35a979c06178566b",
+        "request_id": "p7-chapter-12-plan",
+        "acceptance_owner": "Chapter planning owner"
+      },
+      "prose": {
+        "lifecycle": "accepted",
+        "original_generation_request_id": "chapter-12-p7-chapter-12-draft-v1:0d0c30eed5966148",
+        "punctuation_repair_request_id": "chapter-12-p7-ch12-punctuation-repair-v1:8e64eea3127f5cfc",
+        "punctuation_repair_request_sha256": "8e64eea3127f5cfc823e24003fb65103545faf7e0f51fdd4e8a60365005f182d",
+        "accepted_final_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+        "acceptance_command_id": "p7-ch12-punctuation-accept-v1",
+        "repair_scope": "apostrophe and quotation-mark substitutions only; after removing those punctuation characters, prior and accepted text is identical",
+        "review_status": "candidate_draft",
+        "blocking_findings": []
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_12_01",
+          "request_id": "scene_12_01-p7-ch12-scene-01-v2:59fe001e1b5e093c",
+          "request_sha256": "59fe001e1b5e093c289b9de60244a00883f5e367b9ddbeeb67438aea5cd1115d",
+          "candidate_sha256": "7b026398533958b75a842d56b5990328163441a3f7366ef2de08db79be224731",
+          "accepted_content_hash": "sha256:252a56a7f30ab386b150725078f9facbd54bdbffed95d5fea8d0ad737606684e",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_12_02",
+          "request_id": "scene_12_02-p7-ch12-scene-02-v2:354f160ef293c320",
+          "request_sha256": "354f160ef293c32007f58d717fb1b776b01b2f74044161efc12056b0e92dff37",
+          "candidate_sha256": "09983674e2b1b3e9fcccfaab639d4962c1127c93739aff5204943687c4c3409f",
+          "accepted_content_hash": "sha256:04811e473fffcf9ad75f43749fca8a209bad651c3451fb5a2d703a66f906b674",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_12_03",
+          "request_id": "scene_12_03-p7-ch12-scene-03-v2:e675999424d13823",
+          "request_sha256": "e675999424d1382369a829b7e8fefc1a09f78856992d82a5a575bd3c3dfce53c",
+          "candidate_sha256": "4da4f3aa9a71646fb0e0e3adabfc87b907c8f360417f0bd1a274e5dd15c5f08e",
+          "accepted_content_hash": "sha256:048ba4dc2b209a77de7deaed5af7351d9b9cd6b935e54faaf062f421697daf9d9",
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_12:expression_v002",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "export": "export/chapter-12-accepted-expression-v002.md",
+        "export_sha256": "5fc263a5ec408201af950faafb4db81b61fe6570c7343e794fe8af6a0dcc5f69",
+        "logical_lines_match_accepted_prose_after_newline_normalization": true
+      },
+      "book_expression": {
+        "id": "book_01:expression_v012",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "chapters": 12,
+        "export": "export/the-unraveling-case-working-book-v012.md",
+        "export_sha256": "50a6a98c6a1be933f6fff9ea29485745938317ee4867ae6e2d9a86446255a20a",
+        "contains_exact_accepted_chapter_12_text_after_newline_normalization": true,
+        "completion_accepted": false,
+        "reconciliation_complete": false,
+        "published": false
+      },
+      "authorial_limits": [
+        "Story Identity and Blueprint remain unchanged.",
+        "The chart cause, transfer proof, comparison, safe crossing window, culprit, correction, and skiff outcome remain unresolved.",
+        "Prose Scene count remains unobservable from headings.",
+        "Project schema v0 was not migrated.",
+        "No formal critic artifact was created for Chapter 12."
+      ]
+    },
+    "chapter_13": {
+      "chapter": 13,
+      "plan": {
+        "lifecycle": "accepted",
+        "candidate_content_sha256": "5e606c38131b3899ee234031a7f89820fec11afa56b0dd17c42b8da3274b0775",
+        "acceptance_owner": "Chapter planning owner"
+      },
+      "prose": {
+        "lifecycle": "accepted",
+        "accepted_final_sha256": "2a555a0421dacbf60b78cfa67588c0754f53bf8be5c9ad26db9687c68163da18",
+        "word_count_whitespace_split": 3055,
+        "review_status": "candidate_draft",
+        "blocking_findings": []
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_13_01",
+          "source_scene_id": "locate-preparation-register",
+          "accepted_content_hash": "sha256:3a6e57104f6e356f85e7ecf0429ccadfbf2013f8331411236958934a1beed0d0",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_13_02",
+          "source_scene_id": "distinguish-order-from-result",
+          "accepted_content_hash": "sha256:0a58c538693d0efcf172180a44d0ba61a2dee25190b02c90459b9ecafee2a90b",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_13_03",
+          "source_scene_id": "request-linked-receipt",
+          "accepted_content_hash": "sha256:d52059071982e458c054d55de15f06e6cfa66303e2fcee55c424dd233c9a2949",
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_13:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:3c7a41fa9459ec9c2f0e793b4be61070f2691b345398781b2fb6eabe8558af7a"
+      },
+      "review_limits": [
+        "No formal critic artifact was produced.",
+        "Prose Scene count remains unobservable from headings."
+      ],
+      "book_expression": {
+        "id": "book_01:expression_v013",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "chapters": 13,
+        "export": "export/the-unraveling-case-working-book-v013.md",
+        "export_sha256": "03bafe28b078c64a2f1ec2aa338b7307bf9067977923ef626ab605bd96281314",
+        "completion_accepted": false,
+        "reconciliation_complete": false,
+        "published": false
+      }
+    },
+    "chapter_14": {
+      "chapter": 14,
+      "plan": {
+        "lifecycle": "accepted",
+        "request_id": "chapter-14-plan-p7-chapter-14-plan:3b0455467ae06ad5",
+        "request_sha256": "3b0455467ae06ad56a3923b6c61abe70fc79536c2706b21ad6b54a978d0b9ebe",
+        "candidate_content_sha256": "7f1bee1108688c72ef38fc418a6a0d79694b9749202411c4368c1a99de1ab3d3",
+        "acceptance_owner": "Chapter planning owner"
+      },
+      "prose": {
+        "lifecycle": "accepted",
+        "accepted_final_sha256": "eb7d8a6b12a51b201537dc8cb20fa650d18a08d63fa8d416884ae54e299faec4",
+        "word_count_whitespace_split": 3073,
+        "review_status": "candidate_draft",
+        "blocking_findings": []
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_14_01",
+          "source_scene_id": "trace-receipt-counterfoil",
+          "request_id": "scene_14_01-p7-ch14-scene-01-v1:e38e8e8469a1fa92",
+          "request_sha256": "e38e8e8469a1fa924efc81e733d4dba35bf3940de20eba1f6673e83158a64614",
+          "candidate_sha256": "685d4ec178e02cc3020a11180030699bb01273da030ab383ed246c8d3337e470",
+          "accepted_content_hash": "sha256:4fc187ca880de1e905592123b574e58a98d24d89a72870dc8122c85847a42684",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_14_02",
+          "source_scene_id": "distinguish-mark-from-handler",
+          "request_id": "scene_14_02-p7-ch14-scene-02-v1:63897a29aac9b25c",
+          "request_sha256": "63897a29aac9b25c469f0048582555bb195537a7ee81f2b27524198f2ee297a4",
+          "candidate_sha256": "3472896432f0c04a20b933f1cb97f84c1f605bfcac1829a949ae4ae8752e0615",
+          "accepted_content_hash": "sha256:5af0247d999d09b989535df76f6abc65f99abf6484b864affc1e87148d4365c4",
+          "health": "valid",
+          "freshness": "fresh"
+        },
+        {
+          "scene_id": "scene_14_03",
+          "source_scene_id": "request-return-book-folio",
+          "request_id": "scene_14_03-p7-ch14-scene-03-v1:91de76a8b529fd77",
+          "request_sha256": "91de76a8b529fd77f9ad7747a8b8b4e61064d33e73627b7f5968babf4c1727cb",
+          "candidate_sha256": "f7b6fa503f49f87d7911fbe1c294bf076cbf9dd87e8be46305f6753b9c1dc2a5",
+          "accepted_content_hash": "sha256:e13d2333d05a1ffb815cb2b9cf5f2c95fcb3e11f14bd31fe3fd98c8293a4cd53",
+          "health": "valid",
+          "freshness": "fresh"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "id": "trace-receipt-counterfoil:prose_v001",
+          "lifecycle": "accepted",
+          "sha256": "773dfe31ee1a5642feb545013a1e63ecc32832d1384de16492e2880c88439a23"
+        },
+        {
+          "id": "distinguish-mark-from-handler:prose_v001",
+          "lifecycle": "accepted",
+          "sha256": "4f3a1191cd8c023b88fe1cea95a93a126a2d4cbafcd537828155c421b87c72c0"
+        },
+        {
+          "id": "request-return-book-folio:prose_v001",
+          "lifecycle": "accepted",
+          "sha256": "1b1ff3eb7ffe61469b66b6b4c3dc81385f2ad22f6f5ba6474efaf62ed79713d2"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_14:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:e3bc034c8a4d1de66d106ab9458f5d2bf91f2b380d87a9b516d60cf7810030f6",
+        "export": "export/chapter-14-expression-v001.md",
+        "logical_lines_match_accepted_prose_after_newline_normalization": true
+      },
+      "book_expression": {
+        "id": "book_01:expression_v014",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "chapters": 14,
+        "export": "export/fourteen-chapter-working-book-v014.md",
+        "export_sha256": "51df1274a36ed46c3db76a034bab153629b90fec73d4c7f6b0920d23e5e0b5d7",
+        "contains_exact_accepted_chapter_14_text_after_newline_normalization": true,
+        "completion_accepted": false,
+        "reconciliation_complete": false,
+        "published": false
+      },
+      "review_limits": [
+        "Formal critic artifact unavailable.",
+        "Plan-to-prose Scene heading alignment is unobservable because accepted prose has no explicit Scene headings.",
+        "Chapter review had no findings after a current-source deterministic review repair."
+      ]
+    },
+    "chapter_16": {
+      "plan": {
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "request_id": "chapter-16-plan-p7-chapter-16-plan-v1:3ffdaf0c10fe8284",
+        "request_sha256": "3ffdaf0c10fe8284edefbac104c0557890cdf5a9c92345f1c3997a2df63e3ac6",
+        "outline_sha256": "51dc5a4a190f332a1f7c8596f21bf9960a58c24454b02a0dd1e5e761c47931cd"
+      },
+      "draft": {
+        "request_id": "chapter-16-p7-chapter-16-draft-v1:7ee85ece3d13cd59",
+        "request_sha256": "7ee85ece3d13cd5950824d5dded731966acb82fbc8510d7568de6e983ef5e42d",
+        "words": 3555,
+        "lifecycle": "accepted",
+        "prose_sha256": "0043efcadb700337fcdd926e5dd4e3ebfaeacaab3d8db1b8a3e201aa7ff0b2f8",
+        "review_blockers": 0,
+        "review_warnings": 0
+      },
+      "source_span_integrity": {
+        "chapter_prose_chars": 19522,
+        "scene_spans": [
+          {
+            "source_scene_id": "read-movement-sheet",
+            "start_offset": 14,
+            "end_offset": 3672,
+            "chars": 3658
+          },
+          {
+            "source_scene_id": "leave-authorship-open",
+            "start_offset": 3672,
+            "end_offset": 12085,
+            "chars": 8413
+          },
+          {
+            "source_scene_id": "report-the-unverified-mark",
+            "start_offset": 12085,
+            "end_offset": 19522,
+            "chars": 7437
+          }
+        ],
+        "adjacent_nonoverlapping": true,
+        "exact_cover_except_chapter_title": true
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_16_01",
+          "source_scene_id": "read-movement-sheet",
+          "status": "accepted",
+          "revision": 2,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-01-v3",
+          "request_sha256": "10428217befa4725c32ff840b4437afccd5e5e06ead0f84f844af2f073711c47",
+          "content_hash": "sha256:a10f85f7db74e94d199e010708e8c38dc80c22f12e48063962f62b46c0be2dbf"
+        },
+        {
+          "scene_id": "scene_16_02",
+          "source_scene_id": "leave-authorship-open",
+          "status": "accepted",
+          "revision": 2,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-02-v2",
+          "request_sha256": "925873e1fe09f5e1d535e7dc021448bec2730e4e2c75ab2af9922cbad4fcb712",
+          "content_hash": "sha256:2fc882da97e46b29cef7811ca86f6245fdd03cdc3c7a8c171db3b903ef8d6298"
+        },
+        {
+          "scene_id": "scene_16_03",
+          "source_scene_id": "report-the-unverified-mark",
+          "status": "accepted",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch16-scene-03-v1",
+          "request_sha256": "92d35665a82452ff246626edcedaba2b1e9c85078ec4e4721f15f79146fc2f22",
+          "content_hash": "sha256:632bd40ea7f116956eec86786dfd00f2ef0802414d213af9127f895980ae5340"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "source_scene_id": "read-movement-sheet",
+          "candidate_id": "read-movement-sheet:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:da3834a3e2d9b1335c9f8e9cf759f4247e6a33312921c1ee15134746848962d0"
+        },
+        {
+          "source_scene_id": "leave-authorship-open",
+          "candidate_id": "leave-authorship-open:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:fd1ec8cae550130b55636a9bddeedbdeb1f5705012df97bca57601257c98be3f"
+        },
+        {
+          "source_scene_id": "report-the-unverified-mark",
+          "candidate_id": "report-the-unverified-mark:prose_v002",
+          "lifecycle": "accepted",
+          "accepted_revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:9f123e9b7ad7f00e3418746ea21ddcd9c5a7f0650b41c06a3a3a9af02fc1d731"
+        }
+      ],
+      "chapter_expression": {
+        "id": "chapter_16:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "content_hash": "sha256:13705f0823fa4da363c98e6f7eb482785fd90ffd727ec1ff286a1630561755ec",
+        "validation_findings": []
+      },
+      "book_expression": "book_01:expression_v016 accepted and fresh; accepted by delegated simulated author",
+      "limits": [
+        "No formal critic artifact.",
+        "Book completion, editorial reconciliation, Book completion acceptance, and HTML/EPUB export have not occurred.",
+        "Chapter title The Column is outside the three Scene prose spans and is absent from the current Book Expression export."
+      ]
+    },
+    "chapter_20": {
+      "plan": {
+        "status": "accepted",
+        "command_id": "p7-chapter-20-plan-20261209",
+        "request_id": "chapter-20-plan-p7-chapter-20-plan-20261209:6bb9242666d149c8",
+        "request_sha256": "6bb9242666d149c8f104a0332a57ed9e5b672b84a9485940ddd50d57f85dd4d0",
+        "accepted_content_sha256": "5a01fb501793af3dc86c3cfefcc747abce5b5a9aadf4f2cb5eeaf88be8609665"
+      },
+      "draft": {
+        "status": "accepted",
+        "words": 3534,
+        "command_id": "p7-chapter-20-draft-20261209",
+        "request_id": "chapter-20-p7-chapter-20-draft-20261209:4f53ee48a6b7758f",
+        "request_sha256": "4f53ee48a6b7758faf6f8ff182ca9ab5cb72aae81c18e155fd8c90fa9de3c106",
+        "candidate_sha256": "1efe5704a162bb3f52d8d3bacd0c535d21522c5bf7948ecb8a7b2abf37fa490c",
+        "acceptance_command_id": "p7-chapter-20-accept-draft-20261209",
+        "reconciled": false
+      },
+      "source_span_integrity": {
+        "method": "Two adjacent non-overlapping spans split at the family-representative scene boundary; concatenation equals the accepted Chapter body after removing the Chapter H1 and terminal newline.",
+        "scene_20_01_sha256": "7c27cc9e204cfa3e92e68daa0e6289ddb57856bb44d06b1d4b9e437c809595c1",
+        "scene_20_02_sha256": "173954a161fe6f689312e6d8135e68a0b7be7e8b7e361d08eda1b52a66c39622"
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_20_01",
+          "command_id": "p7-ch20-station-scene-realization-v3-20261209",
+          "request_id": "scene_20_01-p7-ch20-station-scene-realization-v3-20261209:4984476e90905bf7",
+          "request_sha256": "4984476e90905bf78d35669d9560c9f8d1322bb2a0f343f133ff270ced6c2095",
+          "candidate_sha256": "b3caac258d5404f93543c15704cc77c75fae2d7eea9af94f3e98d5f81ce7a292",
+          "accepted_content_hash": "sha256:701ca9af20ece679c906e7b28490604dd84d4e0584891b0f34696a6f18f4adfe",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid, 0 violations, 0 warnings"
+        },
+        {
+          "scene_id": "scene_20_02",
+          "command_id": "p7-ch20-family-scene-realization-v2-20261209",
+          "request_id": "scene_20_02-p7-ch20-family-scene-realization-v2-20261209:06bc10347c9d52c6",
+          "request_sha256": "06bc10347c9d52c67602e61baa94fdba4974d510d361e7b8534dc4210035262b",
+          "candidate_sha256": "987cbcf6cb16b52c4fd9d3037c726b49574ec2e85e2d571c201aacee1163e5e2",
+          "accepted_content_hash": "sha256:c3491fac0bb769302011fa028f014a876ed39d27d9f6f25471721c4ccb3b8a6c",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid, 0 violations, 0 warnings"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "receive-the-station-reading:prose_v001",
+          "accepted": true,
+          "content_hash": "sha256:7c27cc9e204cfa3e92e68daa0e6289ddb57856bb44d06b1d4b9e437c809595c1",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "give-the-families-the-bounded-answer:prose_v001",
+          "accepted": true,
+          "content_hash": "sha256:173954a161fe6f689312e6d8135e68a0b7be7e8b7e361d08eda1b52a66c39622",
+          "validation_findings": []
+        }
+      ],
+      "chapter_expression": {
+        "artifact_id": "chapter_20:expression_v001",
+        "lifecycle": "accepted",
+        "revision": 1,
+        "content_hash": "sha256:2146defa0bac8ba8162b4589dc24129fd2fa4c2a16363d137e72152c22b04258"
+      },
+      "book_expression": {
+        "artifact_id": "book_01:expression_v024",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_chapters": 20,
+        "book_manifest_sha256": "7049cd36227c371dcebea677d73b626d1f62b27edcc78031d5a823cbb351d05d",
+        "manuscript_sha256": "52ce9e1fb397dca7a3bcfb6c35f36ae66afbee4356a841115fa494e3b437b5e3"
+      },
+      "export": {
+        "path": "export/the-unraveling-case-working-book-v024.md",
+        "bytes": 338200,
+        "sha256": "c2ff36f26878aa6119293a83199bfac2d62afafe91a13b6a2fe5bbacf87ff06d",
+        "checks": {
+          "accepted_chapter20_expression_occurs_once": true,
+          "chapter20_title_occurs_once": true,
+          "scene20_01_expression_occurs_once": true,
+          "scene20_02_expression_occurs_once": true,
+          "internal_auteur_markers_absent": true
+        }
+      },
+      "limits": [
+        "No Book reconciliation or formal Book completion acceptance.",
+        "No publication.",
+        "Chapter 20 has no formal critic artifact.",
+        "The station reading does not establish a safe crossing window or resolve the duplicated chart, its cause, handler, or disputed initials."
+      ]
+    },
+    "chapter_21": {
+      "plan": {
+        "status": "accepted",
+        "command_id": "p7-chapter-21-plan-20261209-verified",
+        "request_id": "chapter-21-plan-p7-chapter-21-plan-20261209-verified:ce4a4fc856552a93",
+        "request_sha256": "ce4a4fc856552a9355b79544c0c930f6502f1d85612faa9b631b0686f070c50b",
+        "accepted_content_sha256": "da4d6a49a4eeac48f3eea4adc71ced445d7866ae38418741002994c17e9ed86f",
+        "source_commit": "65bfca389d9ded2e0144dc60eab5e836a0b42df2"
+      },
+      "draft": {
+        "status": "accepted",
+        "title": "The Window Closes",
+        "words": 2924,
+        "command_id": "p7-chapter-21-draft-20261209",
+        "request_id": "chapter-21-p7-chapter-21-draft-20261209:9737fe7449d304eb",
+        "request_sha256": "9737fe7449d304ebdf6299604eecb7262ea359ff21e3c031f1f65d222dfa676e",
+        "accepted_prose_sha256": "bc91ca8ce8766b43296a9fa9b1ae3676632b24d67095c3f38c814a5045b6e362",
+        "acceptance_receipt": ".auteur/beginner/acceptance/21-p7-chapter-21-accept-draft-20261209.json",
+        "source_commit": "65bfca389d9ded2e0144dc60eab5e836a0b42df2"
+      },
+      "source_span_integrity": {
+        "method": "Two adjacent non-overlapping spans split at the family explanation; concatenation equals the accepted Chapter body after removing the Chapter H1 and terminal newline.",
+        "scene_21_01_sha256": "cbd099a707ff2c66f1ecc523bdcd414d6d2364e665cedebc6564dc21cae3fad6",
+        "scene_21_02_sha256": "2fc5098fec8b0fe567104c09a6ac0d3b009e13f619819e2bc17e43237ad5a980"
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_21_01",
+          "command_id": "p7-chapter-21-scene-01-prepare-20261209",
+          "request_id": "scene_21_01-p7-chapter-21-scene-01-prepare-20261209:471bf6bd82c71f3f",
+          "request_sha256": "471bf6bd82c71f3fd6dd774717adf355c684fe2f3fb80031b36e503c359839a1",
+          "candidate_sha256": "278e9fb04edce44767179da5eef32582eeb8dddde0553e4d7c5228baa1eabada",
+          "accepted_content_hash": "sha256:635c5b6fb7f8fea152a7a0aa778f5917327f01300019db93d7483266fa3e91de",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid",
+          "source_tree_committed_as": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb"
+        },
+        {
+          "scene_id": "scene_21_02",
+          "command_id": "p7-chapter-21-scene-02-prepare-20261209",
+          "request_id": "scene_21_02-p7-chapter-21-scene-02-prepare-20261209:e9cfa46a3a35f34c",
+          "request_sha256": "e9cfa46a3a35f34c28939d06c7380879758601959b2e566a0a6a50340bcae345",
+          "candidate_sha256": "ac1617cb0abd4f4b8924a3d4779872ded68ee0e8359c943f29cf68131cc43654",
+          "accepted_content_hash": "sha256:6c7c0541fa959264a74402a8d11db79755cd5cf151aa4c3baf48a2057b69adf5",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "knowledge_validator": "valid across both accepted Scene Realizations",
+          "source_tree_committed_as": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "close-the-launch-window:prose_v001",
+          "accepted": true,
+          "content_hash": "sha256:165d885fcc58be81785882859c897b5f9653c3208fcc3937e31fa55a2b5e6dc0",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "record-the-limit:prose_v001",
+          "accepted": true,
+          "content_hash": "sha256:2fc5098fec8b0fe567104c09a6ac0d3b009e13f619819e2bc17e43237ad5a980",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning",
+              "confidence": "high",
+              "message": "Limited POV prose exposes another character?s private knowledge; the passage attributes the knowledge to prior dialogue, so the simulated author accepted the warning without changing the prose."
+            }
+          ]
+        }
+      ],
+      "chapter_expression": {
+        "artifact_id": "chapter_21:expression_v001",
+        "lifecycle": "accepted",
+        "revision": 1,
+        "content_hash": "sha256:39c5ed33db6fc9cb80b5b86ff5fd623cb8cd4aa6eb5747f0394000627249a887"
+      },
+      "book_expression": {
+        "artifact_id": "book_01:expression_v025",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_chapters": 21,
+        "manifest_sha256": "1d977ed30cb3f98ca4134f2fc23c5da11ba56542d71664094794e4c30a800d48",
+        "manuscript_sha256": "868e00d4daa2f0fb96da4de728654ad455d769eff610c1ce33207cdd47c0b22f"
+      },
+      "export": {
+        "path": ".auteur/exports/book-v025-clean.md",
+        "bytes": 354725,
+        "sha256": "ea091e174dcc4920fbbca8edf736fa55e9efcb490a31c698a7d3005a31e111e5",
+        "checks": {
+          "marker_stripped_accepted_chapter21_expression_occurs_once": true,
+          "scene_21_01_span_occurs_once": true,
+          "scene_21_02_span_occurs_once": true,
+          "internal_auteur_markers_absent": true
+        }
+      },
+      "performance_finding_and_repair": {
+        "finding": "The first served Scene 21.01 preparation exceeded the 120-second client timeout because each prior-Chapter freshness projection rebuilt Book Orientation, Project, and accepted-history state.",
+        "repair_commit": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb",
+        "repair": "Reuse one Book Orientation, Project, and PipelineRunner for a freshness traversal; batch Chapter planning so accepted-history state is read once.",
+        "regression": "The focused route regression asserts one Book Orientation projection, one Project load, and one batch plan call while still checking real accepted prior-Chapter provenance.",
+        "retry_elapsed_seconds": 25.84,
+        "retry_outcome": "The actual served owner route completed and persisted its response and receipt.",
+        "files": [
+          "src/auteur/beginner/chapter_planning.py",
+          "src/auteur/project.py",
+          "src/auteur/beginner/pipeline.py",
+          "tests/test_beginner_chapter_n_planning.py",
+          "tests/test_beginner_contextual_continuation.py",
+          "tests/test_beginner_prd_history_contracts.py",
+          "tests/test_chapter_generation.py"
+        ]
+      },
+      "limits": [
+        "No Book reconciliation or formal Book completion acceptance.",
+        "No publication; the clean local Markdown export is a working export.",
+        "Chapter 21 has no formal critic artifact.",
+        "Scene 21.02 has one accepted non-blocking private-knowledge warning.",
+        "The window decision does not resolve the chart, its authorship, the initials, the earlier station reply, or the future crossing.",
+        "The project schema remains v0 against current schema v1; no migration was applied."
+      ]
+    },
+    "chapter_22": {
+      "plan": {
+        "status": "accepted",
+        "command_id": "p7-chapter-22-plan-20261209",
+        "request_id": "chapter-22-plan-p7-chapter-22-plan-20261209:064bf7a1caf84d05",
+        "request_sha256": "064bf7a1caf84d05dd4673981e459129a813fd2b65b5f5e3c6797d64a4f853a4",
+        "accepted_content_sha256": "7517ed78a2996037155643632e38396a7324e968bb12fe5763b983e03d538efc"
+      },
+      "draft": {
+        "status": "accepted",
+        "title": "Names in the Margin",
+        "words": 3084,
+        "command_id": "p7-chapter-22-draft-20261209",
+        "request_id": "chapter-22-p7-chapter-22-draft-20261209:af4528072e054ab7",
+        "request_sha256": "af4528072e054ab7d1ee5970cb0799771e53f331bd8ffae32e20afa9966f9591",
+        "accepted_prose_sha256": "bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b",
+        "acceptance_owner": "Chapter owner",
+        "reconciled": false
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_22_01",
+          "source_scene_id": "ask-what-the-record-proves",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "dd2dd14fe4e483caeab043dabd43353c72d5c71b622625ae9c3564a0094c5fb8",
+          "candidate_sha256": "6cd718579670f3378d1ab7c3401609de1affe19e22c8b37fb74a78d3454c81e6",
+          "accepted_content_hash": "sha256:3fa6e345c2ed447bcd6fdb8096e5e50fce41b84993e21e7f4813bb6df00fb225",
+          "knowledge_validator": "valid"
+        },
+        {
+          "scene_id": "scene_22_02",
+          "source_scene_id": "sign-the-uncertainty",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "b79048122723fee201583a9f709078166df164263a89732ab0a2461068fecd30",
+          "candidate_sha256": "c3f64bc26fb7696116c0eb37f231d2c2524d8d2e5a0e8449b7b1f34ab84f74c4",
+          "accepted_content_hash": "sha256:c17af3a5f0e1f5ce9f476ac8995f0863ef471f3dc0663c314e1d4ea0bc23eeb7",
+          "knowledge_validator": "valid; carried all seven prior Scene 22.01 facts exactly"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "ask-what-the-record-proves:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:75354497db3cf42e130baa467b6c078f9349bd408535f5c90543169fe63a01c3",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "sign-the-uncertainty:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:d410936bab659bc4cf9393e3ce4500c4b601abf5ebc3cf1f6384914bdcff827d",
+          "validation_findings": []
+        }
+      ],
+      "chapter_expression": {
+        "artifact_id": "chapter_22:expression_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:fe63080dd7fb1c4b0b261873abcf7af4d5d6a693242299e1da4682c5b58c86dc",
+        "clean_export_matches_accepted_final": true
+      },
+      "owner_repair": {
+        "finding": "The first Scene 22.01 candidate did not repeat its knowledge_added fact exactly in exit_state.knowledge and failed Layer 3 validation.",
+        "disposition": "That candidate was not accepted. The Scene Realization owner prepared a corrected revision and the existing owner then accepted it; no acceptance was fabricated or validation bypassed."
+      },
+      "review_limit": "No formal critic artifact; prose had no explicit Scene headings, so planned Scene alignment remained unobservable."
+    },
+    "chapter_23": {
+      "plan": {
+        "status": "accepted",
+        "command_id": "p7-chapter-23-plan-20261209",
+        "request_id": "chapter-23-plan-p7-chapter-23-plan-20261209:6db775d565e9aab1",
+        "request_sha256": "6db775d565e9aab1c155d5e25d4cc396566be6601601f4a9c44e2d361bc79bc8",
+        "accepted_content_sha256": "33ac5ac6fd94a0b97bf79557000f2d814f2f8904e2c6da8241bdd65a318d39e8",
+        "scene_count": 2
+      },
+      "draft": {
+        "status": "accepted",
+        "title": "What the Register Kept",
+        "words": 2902,
+        "command_id": "p7-chapter-23-draft-20261209",
+        "request_id": "chapter-23-p7-chapter-23-draft-20261209:5eddd632f2bb7da2",
+        "request_sha256": "5eddd632f2bb7da29aa05d5d942c07cc96cad9fb15c82f774494a4df89f9643e",
+        "accepted_prose_sha256": "16e870001d358e52053105a323c2aa1f22945c473508e516b253ec5dfad72ed3",
+        "acceptance_owner": "Chapter owner",
+        "reconciled": false
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_23_01",
+          "source_scene_id": "request-the-retained-entry",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "1ebe0f6950e7139466a91af921c7f73d175048d13051cf5c1e6b3d9bbb08d960",
+          "accepted_content_hash": "sha256:f55a940890731d6e205bf87c1f9e66442d7a40fcf1791f8cc0586bb779b02042",
+          "knowledge_validator": "valid; eight prior facts carried exactly"
+        },
+        {
+          "scene_id": "scene_23_02",
+          "source_scene_id": "record-the-search-limit",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "candidate_request_sha256": "a557ed4afec8d860ebf66244e2b4be7601878264022822bc6cb6f985c076d57e",
+          "accepted_content_hash": "sha256:5c5d7732b4b68dc5e1d078ccdaad69b2bf24c0b9d01727e1a2076685137a6efe",
+          "knowledge_validator": "valid; nine prior facts carried exactly"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "request-the-retained-entry:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:c21f9b47d33a83cf44a2531155241ef1d13987934fc72ccd11a68c0700a2540b",
+          "validation_findings": []
+        },
+        {
+          "candidate_id": "record-the-search-limit:prose_v001",
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:cec7bb33699b6f521e7947f937ba1305cc529d531cd53afd4c00505564f9652a",
+          "validation_findings": []
+        }
+      ],
+      "chapter_expression": {
+        "artifact_id": "chapter_23:expression_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:c9b4581cc93e01153103e44a9e24a9b274374aae316632880d177ae8320c2f11",
+        "clean_export_matches_accepted_final": true
+      },
+      "review_limit": "Preaccept heuristic review found no blockers or warnings; no critic artifact was available, Scene alignment was unobservable without headings, and no independent creative-effectiveness review was performed."
+    },
+    "chapter_24": {
+      "plan": {
+        "status": "accepted",
+        "command_id": "p7-chapter-24-plan-20261209",
+        "request_id": "chapter-24-plan-p7-chapter-24-plan-20261209:57579010cc87c1aa",
+        "request_sha256": "57579010cc87c1aa3e1967b0413cd92704e23a31e2a867c12270d6f526465976",
+        "candidate_sha256": "a7c854875bb2a07d04eea1c312116f660b4387fcf70279c431d07b32950e700d",
+        "acceptance_command_id": "p7-chapter-24-plan-accept-20261209",
+        "tension_target": 8
+      },
+      "draft": {
+        "status": "accepted",
+        "title": "The Open Column",
+        "words": 3137,
+        "command_id": "p7-chapter-24-draft-20261209",
+        "request_id": "chapter-24-p7-chapter-24-draft-20261209:bdc548204a50d0ad",
+        "request_sha256": "bdc548204a50d0add5dc5c5da61479b1094a1cdec8ca7abaf453e6b2a067ce99",
+        "accepted_prose_sha256": "c72cf4d250540e3a67268f3ae8626d3fbd410139458fe2aaed81b3c1057dea06",
+        "acceptance_command_id": "p7-chapter-24-accept-draft-20261209",
+        "reconciled": false
+      },
+      "review": {
+        "accepted": true,
+        "stale": false,
+        "blocking_findings": [],
+        "warnings": [],
+        "heuristic_discoveries": [
+          "Possible new character or named element: If Iri (heuristic)",
+          "Possible new place: another room (heuristic)"
+        ],
+        "plan_alignment": "unobservable without explicit Scene headings",
+        "formal_critic_artifact": null,
+        "automated_review_available": false
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_24_01",
+          "source_scene_id": "separate-the-records",
+          "status": "accepted",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch24-scene01-prepare-20261209",
+          "request_id": "scene_24_01-p7-ch24-scene01-prepare-20261209:eb66ad74f258d10a",
+          "request_sha256": "eb66ad74f258d10af3272fd25a1a7925a7b9c4c21b4ae49db6bbdfc83f04c28b",
+          "accepted_content_hash": "sha256:8245a6fdb9eec015ba29326b1183f6034a652642da40b157490db92c653ea43d",
+          "knowledge_validator": "valid; prior accepted Scene 23.02 exit facts preserved"
+        },
+        {
+          "scene_id": "scene_24_02",
+          "source_scene_id": "publish-the-limit",
+          "status": "accepted",
+          "revision": 1,
+          "health": "valid",
+          "freshness": "fresh",
+          "command_id": "p7-ch24-scene02-prepare-20261209",
+          "request_id": "scene_24_02-p7-ch24-scene02-prepare-20261209:83450639cb804492",
+          "request_sha256": "83450639cb8044928a9bc07892e238a79476df477a26499a820e27f44173c15d",
+          "accepted_content_hash": "sha256:d3edfd96505f09f731698dcfe2654636ad4fcb8063d834e0c6981d00f2addb36",
+          "knowledge_validator": "valid; all eleven Scene 24.01 exit facts preserved"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "separate-the-records:prose_v001",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:54ed9094736e602de9cffb06512b799680760420f6cc19a108a2daf09e484d6e",
+          "validation_findings": [
+            {
+              "code": "private_knowledge_exposure",
+              "severity": "warning",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "candidate_id": "publish-the-limit:prose_v001",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:0d9db06460a6d7323e2bc67cffb043a11472772ffe15375ae6d9eecef5a27f23",
+          "validation_findings": []
+        }
+      ],
+      "scene_expression_review": "The one deterministic private_knowledge_exposure warning in Scene 24.01 was retained. Inspection found the matching text in a sentence grounded by the harbor master's prior dialogue and in a conditional question; the source is still accepted, and the warning is not represented as an independent critic finding.",
+      "source_span_integrity": {
+        "method": "Both Scene Expression candidates use the exact contiguous source passages from accepted Chapter 24 prose. Deterministic Chapter Expression clean export reconstructed the accepted Chapter byte-for-byte.",
+        "scene_24_01_sha256": "54ed9094736e602de9cffb06512b799680760420f6cc19a108a2daf09e484d6e",
+        "scene_24_02_sha256": "0d9db06460a6d7323e2bc67cffb043a11472772ffe15375ae6d9eecef5a27f23",
+        "chapter_clean_export_matches_final": true,
+        "chapter_final_sha256": "c72cf4d250540e3a67268f3ae8626d3fbd410139458fe2aaed81b3c1057dea06"
+      },
+      "chapter_expression": {
+        "artifact_id": "chapter_24:expression_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "review_state": "none",
+        "content_hash": "sha256:6caadd2292c4d306b2698cde10d2f7c2bfee1943491288a2db2964957cff087b",
+        "clean_export_matches_accepted_final_byte_for_byte": true
+      },
+      "limits": [
+        "No formal critic artifact is available; the deterministic review cannot infer two-Scene plan alignment without explicit headings.",
+        "The Story Identity and Blueprint remain unchanged; the chart handler, exact mechanics, station return reader or contents, and future crossing outcome remain unresolved.",
+        "This Chapter use creates no Book reconciliation, formal Book completion acceptance, publication, or Book-wide editorial finding."
+      ]
+    },
+    "chapter_25": {
+      "plan": {
+        "command_id": "p7-chapter-25-plan-20261209",
+        "request_id": "chapter-25-plan-p7-chapter-25-plan-20261209:c6db35fa70c78cc1",
+        "request_sha256": "c6db35fa70c78cc1efe19d43c50929cef7e263067ae977b5b46d86a10967bae0",
+        "lifecycle": "accepted",
+        "freshness": "fresh at acceptance",
+        "outline_sha256": "ee5835fda584ce2fde34d99b662315c009c9059956d9e6d9459c83eedb3b6fb5"
+      },
+      "draft": {
+        "command_id": "p7-chapter-25-draft-20261209",
+        "request_id": "chapter-25-p7-chapter-25-draft-20261209:f657a6d11b7cd46e",
+        "request_sha256": "f657a6d11b7cd46ebc2f623fb96a541fa4e39c8f1df362b58a71aaf359809370",
+        "title": "The Unverified Chart",
+        "word_count": 3068,
+        "target_range": [
+          2880,
+          4320
+        ],
+        "lifecycle": "accepted through Chapter owner",
+        "reconciled": false,
+        "sha256": "e44e32970e1adbcbe4cb59b4e9bd5ef196ca6c139c685d30a733e101de6ffeed"
+      },
+      "review": {
+        "blocking_findings": [],
+        "provider_critic": null,
+        "formal_critic_artifact": null,
+        "plan_alignment": "The dated initials in the public register carry Iri attribution; the chart remains unverified. No claim that she authenticated the chart."
+      },
+      "scene_realizations": [
+        {
+          "scene_id": "scene_25_01",
+          "source_scene_id": "mark-the-chart-unverified",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "request_id": "scene_25_01-p7-ch25-scene01-prepare-20261209:2e64a6a8be0321d2",
+          "request_sha256": "2e64a6a8be0321d213f26f37accf29329efcff4a38e0610b31a2a56756ed7290",
+          "accepted_content_hash": "sha256:e6e8075cef869ab5ff189322a275fcb57588317ce940032e2e66e5d9043e12c2"
+        },
+        {
+          "scene_id": "scene_25_02",
+          "source_scene_id": "leave-the-case-open",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "request_id": "scene_25_02-p7-ch25-scene02-prepare-20261209:ab4d19a6e5f00a50",
+          "request_sha256": "ab4d19a6e5f00a50a640fa3187944c8df4f360ec4fc34f6ca7901115fdaffe31",
+          "accepted_content_hash": "sha256:882dbf5a4f6a4b511e5324cb7721bf5d2bc38a667224e28cffbfe2f13161391f"
+        }
+      ],
+      "scene_expressions": [
+        {
+          "candidate_id": "mark-the-chart-unverified:prose_v001",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:881a02693f0d7e2825c5b05c9c1b16dfc4178cc003d4950550ce57541b4a3143",
+          "findings": []
+        },
+        {
+          "candidate_id": "leave-the-case-open:prose_v001",
+          "status": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:657b6212bf0cbd35c1beaa126ca625dd4dc3b835489ed91f2af45b2206231156",
+          "findings": []
+        }
+      ],
+      "chapter_expression": {
+        "artifact_id": "chapter_25:expression_v001",
+        "status": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:c0491026f006c212b157ca02d2f99773080bfc11aae9f03cef0c6c09030af803"
+      },
+      "clean_export_matches_chapter_final_byte_for_byte": true,
+      "encoding_limit": "Shell encoding converted several possessive apostrophes in the accepted outline and projected scene notes into literal question marks (for example Iri?s); no artifact was edited around its owner, no semantic decision changed, and accepted manuscript prose uses normal punctuation. Record this as an input-encoding defect, not product capability evidence."
+    }
+  },
+  "fresh_process_recovery": {
+    "evidence": [
+      "commands/fresh-process-status-book-v030.json",
+      "commands/fresh-process-workflow-next-book-v030.json",
+      "commands/publish-book-v030.txt"
+    ],
+    "source_commit": "d954f206941a9827150bd1820c27ad9291949649",
+    "working_tree_dirty_at_capture": true,
+    "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "status_exit_code": 0,
+    "workflow_exit_code": 0,
+    "accepted_chapters": 25,
+    "planned_chapters": 25,
+    "accepted_scenes": 63,
+    "book_expression": "accepted and fresh (rev 29); 25 accepted Chapter Expressions; current accepted Book rev 30; completed reconciliation; local html/epub publication",
+    "structure_diagnostics": {
+      "errors": 0,
+      "warnings": 4,
+      "total": 5
+    },
+    "workflow_next": {
+      "label": "All stages complete",
+      "command": "",
+      "authority": "read_only",
+      "description": "All workflow stages are complete.",
+      "auto_executable": false
+    },
+    "alerts": [],
+    "stale": [],
+    "blocks": [],
+    "reasoning_stage": {
+      "complete": true,
+      "detail": "25 of 25 planned Chapters accepted"
+    },
+    "reconciliation_stage": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "completion_acceptances": 1,
+    "book_completions": 1,
+    "note": "Two new Python CLI processes exited 0 and imported this worktree. Status recovers 25 accepted Chapters, 63 accepted Scenes, zero stale list items or blocks, accepted Book v30, completed reconciliation and local html/epub publication. Workflow returns All stages complete. The old Book v011 proposal is separately marked stale. Pydantic still emits a schema-field shadowing warning; project schema v0 was not migrated."
+  },
+  "validation": {
+    "source_commit": "a34e2bdd36bcd6b09fa33267ec8e93f4dd7698ae",
+    "l1_command": "python -m pytest -q tests/test_beginner_post_draft.py tests/test_beginner_drafting_review.py tests/test_beginner_post_draft_server.py tests/test_beginner_scene_realization_handoff.py tests/test_beginner_chapter_n_planning.py tests/test_chapter_generation.py",
+    "l1_collected": 95,
+    "l1_passed": 94,
+    "l1_skipped": 1,
+    "l1_xfailed": 0,
+    "l1_xpassed": 0,
+    "l1_failed": 0,
+    "l1_errors": 0,
+    "followup_regression": "tests/test_beginner_post_draft.py::test_prior_chapter_bible_event_stales_current_draft",
+    "followup_passed": 1,
+    "followup_failed": 0,
+    "ruff": "passed",
+    "node_check": "passed",
+    "git_diff_check": "passed with CRLF normalization warning",
+    "environment_note": "Pytest exited 0, then Windows emitted a PermissionError while deleting its shared pytest-current temp pointer.",
+    "latest_studio_projection_fix": {
+      "source_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
+      "scene_realization_module": {
+        "collected": 7,
+        "passed": 7,
+        "skipped": 0,
+        "failed": 0,
+        "errors": 0
+      },
+      "chapter_planning_module": {
+        "collected": 16,
+        "passed": 15,
+        "skipped": 1,
+        "failed": 0,
+        "errors": 0
+      },
+      "ruff": "passed",
+      "node_syntax": "passed",
+      "git_diff_check": "passed with CRLF normalization warning",
+      "environment_note": "Both pytest processes exited 0; Windows emitted the shared pytest-current cleanup PermissionError afterward.",
+      "test_scope": "L1 focused modules, including the served Chromium Chapter-N route; no L3/full regression or release qualification."
+    },
+    "latest_focused": {
+      "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
+      "working_tree_dirty_at_capture": true,
+      "command": "python -m pytest -q -ra tests/test_beginner_chapter_n_planning.py tests/test_chapter_generation.py",
+      "collected": 53,
+      "passed": 52,
+      "skipped": 1,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "environment_note": "Exact-head run at bde35bb30c7fa85cf281e0da77a3e82c55898af6 with PYTHONPATH set to this worktree. The one skipped symlink test requires Windows symlink privilege (WinError 1314). Pytest exited 0; Windows then emitted a shared pytest-current cleanup PermissionError."
+    },
+    "draft_discovery_context_fix": {
+      "finding": "The previous draft review compared additions only with the current Chapter outline, so established prior-story places could be mislabeled as new.",
+      "repair": "Discovery hints now compare against accepted Story Identity, Blueprint, Bible, root outline, current plan, and prior accepted Chapter prose/plans.",
+      "regression": "An established records room from an earlier accepted Chapter no longer appears as a new place.",
+      "commit": "a16bb162351c56885758e572516bb83395affc4f"
+    },
+    "post_draft_review_repair": {
+      "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+      "l1_command": "python -m pytest tests/test_beginner_post_draft.py tests/test_creative_divergence_relevance.py tests/test_beginner_post_draft_server.py -q -rA",
+      "l1_collected": 31,
+      "l1_passed": 31,
+      "l1_skipped": 0,
+      "l1_xfailed": 0,
+      "l1_xpassed": 0,
+      "l1_failed": 0,
+      "l1_errors": 0,
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "environment_note": "Pytest exited 0, then Windows emitted the known shared pytest-current cleanup PermissionError."
+    },
+    "chapter8_focused": {
+      "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
+      "command": "python -m pytest tests/test_beginner_post_draft.py tests/test_creative_divergence_relevance.py tests/test_beginner_post_draft_server.py -q -rA",
+      "collected": 32,
+      "passed": 32,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "environment_note": "Pytest exited 0 and printed the known Windows pytest-current cleanup PermissionError afterward."
+    },
+    "creative_discovery_location_hint_repair": {
+      "finding": "Chapter 8 prose generated low-confidence place hints from referential phrases (for example 'our office', 'turn toward the office', and 'enter its records room').",
+      "repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
+      "regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32.",
+      "commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec"
+    },
+    "chapter16_generation_performance": {
+      "finding": "The served Chapter-N plan/draft path rebuilt contextual Chapter history four times for a minimal current-plan request.",
+      "tdd_regression": "The served route test failed before the implementation with 3 planning context builds and 1 generation context build; it now asserts one planning context build and no generation rebuild on the current-plan path.",
+      "repair": "Reuse current accepted-plan context and its source fingerprint through Chapter generation, while preserving the legacy path when plan provenance is absent.",
+      "focused_result": "tests/test_beginner_chapter_n_planning.py and tests/test_chapter_generation.py: 52 passed, 1 skipped, 0 failed/errors.",
+      "files": [
+        "src/auteur/beginner/chapter_generation.py",
+        "src/auteur/beginner/chapter_planning.py",
+        "src/auteur/beginner/server.py",
+        "tests/test_beginner_chapter_n_planning.py"
+      ],
+      "ruff": "passed",
+      "git_diff_check": "passed",
+      "scope": "L1 focused; actual served Chapter owner was also used for Chapter 16 planning, drafting and three Scene acceptance cycles. No L3 or release qualification.",
+      "source_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6",
+      "exact_head_rerun": "52 passed, 1 skipped, 0 xfailed/xpassed/failed/errors; Ruff and git diff --check passed."
+    },
+    "chapter21_batch_freshness": {
+      "source_commit": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb",
+      "working_tree_dirty_at_capture": true,
+      "command": "python -m pytest tests/test_beginner_chapter_n_planning.py::test_chapter_plan_reuses_prior_freshness_within_single_operation tests/test_beginner_contextual_continuation.py tests/test_beginner_prd_history_contracts.py tests/test_chapter_generation.py::test_cartographer_planning_uses_only_accepted_prior_chapter_context tests/test_chapter_generation.py::test_cartographer_planning_omits_stale_or_pointer_mismatched_chapters tests/test_chapter_generation.py::test_pipeline_batch_planning_matches_individual_chapter_plans tests/test_chapter_generation.py::test_cartographer_planning_without_project_keeps_legacy_blueprint_only_mode -q",
+      "collected": 29,
+      "passed": 29,
+      "skipped": 0,
+      "xfailed": 0,
+      "xpassed": 0,
+      "failed": 0,
+      "errors": 0,
+      "ruff": "passed on all seven changed source/test files",
+      "git_diff_check": "Passed on changed code/test files before adding the byte-preserved snapshot; the wider evidence diff flags two source-produced trailing-space lines in the copied accepted Book Markdown and clean export.",
+      "environment_note": "Pytest exited 0; Windows then printed an atexit PermissionError while deleting the shared pytest-current temporary pointer.",
+      "scope": "Focused Chapter freshness and planning integration L1 evidence; no full regression or release qualification."
+    }
+  },
+  "obligations_advanced": [
+    "C1",
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C8",
+    "C10",
+    "C11"
+  ],
+  "claim_ceiling": [
+    "P1 native execution is complete at the evidence ceiling recorded in closed issue #673; PR #703 remains the open/draft cumulative integration candidate.",
+    "Chapter 25 and actual Book reconciliation, explicit Book completion acceptance, and local HTML/EPUB export are complete on the disposable project through existing lifecycle owners.",
+    "This advances C6, C7, C8, C10, and C11 evidence. It does not establish the whole M4 journey, C9/M5, joint C1-C12/M6, human usability, independent creative effectiveness, full L3 regression, source qualification, artifact qualification, or release readiness.",
+    "No real author project or canonical Layer 1 narrative state was modified. Story Identity and Blueprint remain unchanged; the mystery solution and future crossing remain open.",
+    "No source implementation or tests changed in this checkpoint. Fresh-process CLI operation and local publication were exercised; export outputs are local to the disposable project."
+  ],
+  "next_responsibility": "Continue P6/C9 from the retained Rooms in Common Series: copy the Series project with accepted Books 1-9 and Book 10 Map/Focus into a clean disposable project; verify its exact identity and prior accepted Books 8-9 context; then create and explicitly accept a bounded Book 10 Direction through the existing Studio/Series owners, preserving Nessa?s agency and the one-time dinner boundary. Do not reopen broad architecture research unless this accepted context or the resulting Direction exposes a decision-changing gap.",
+  "implementation": {
+    "change": "Chapter-N Scene Realization uses current accepted Chapter plans and prose; the Studio now explicitly projects unaccepted Scene drafts before loading later-Chapter Scene state. Chapter draft freshness excludes the Chapter's own acceptance event/final while retaining prior-Chapter evidence.",
+    "regression": "First Chapter acceptance no longer stales its own draft; prior-Chapter Bible events still stale a later draft; served Chromium creates a Chapter-N projection without a manual helper call.",
+    "code_commit": "b84b63fe7d4315b415d11f691830cdee63589dd5",
+    "files": [
+      "src/auteur/beginner/post_draft.py",
+      "tests/test_beginner_post_draft.py",
+      "src/auteur/beginner/scene_realization_handoff.py",
+      "src/auteur/beginner/chapter_planning.py",
+      "src/auteur/beginner/server.py",
+      "src/auteur/beginner/browser/app.js",
+      "tests/test_beginner_scene_realization_handoff.py"
+    ],
+    "latest_finding": "Chapter 7 review emitted false additive-discovery hints and downstream Scene acceptance marked accepted prose stale.",
+    "latest_repair": "The deterministic hints ignore Markdown headings and stop at internal through; the Chapter prose freshness fingerprint excludes current-Chapter Scenes but continues tracking earlier accepted context.",
+    "latest_code_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
+    "post_draft_review_repair": "Filter Markdown heading text from additive named-entity hints; stop location candidates at an internal 'through' preposition; exclude current-Chapter Scene Realizations from the accepted prose freshness fingerprint.",
+    "post_draft_review_repair_finding": "Chapter 7 review misclassified its title and an action phrase as story additions, and downstream Scene Realization acceptance incorrectly marked accepted prose stale.",
+    "post_draft_review_repair_regressions": [
+      "Markdown title is not emitted as a new named element.",
+      "'move information through an office' is not emitted as a new place.",
+      "A real accepted current-Chapter Scene Realization does not stale accepted prose.",
+      "A prior Chapter Bible event still stales the next Chapter draft."
+    ],
+    "post_draft_review_repair_code_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+    "chapter8_location_hint_finding": "Chapter 8 prose generated low-confidence place hints from referential phrases (for example 'our office', 'turn toward the office', and 'enter its records room').",
+    "chapter8_location_hint_repair": "Limit inferred location phrases to three words and stop at possessive pronouns; the Chapter 8 review now emits no additive discoveries for the accepted draft.",
+    "chapter8_location_hint_regression": "A TDD-first test failed before the repair for the exact referential/nested-place pattern; after the repair the complete focused post-draft, discovery, and served review slice passed 32/32.",
+    "current_code_commit": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb",
+    "observed_product_use_repairs": [
+      {
+        "finding": "Chapter review interpreted \"this office\" as an additive place discovery.",
+        "repair": "Treat demonstrative this as a stop word in location-hint extraction.",
+        "regression": "tests/test_creative_divergence_relevance.py::test_ignores_demonstrative_references_to_place_types"
+      },
+      {
+        "finding": "Expression review treated \"whether he remembered\" as disclosure of private knowledge.",
+        "repair": "Do not match knowledge assertions when preceded by whether.",
+        "regression": "tests/test_expression_pilot.py::test_private_knowledge_check_ignores_whether_questions"
+      }
+    ],
+    "chapter16_generation_performance": {
+      "finding": "A served current Chapter-N plan/draft request rebuilt accepted context multiple times and took about 100 seconds.",
+      "repair": "Reused the source-provenanced current plan/context and computed source fingerprint through drafting; retained the legacy branch for unprovenanced plans.",
+      "regression": "Focused served route measured four context builds before the repair and now asserts one planning build with no separate generation build.",
+      "files": [
+        "src/auteur/beginner/chapter_generation.py",
+        "src/auteur/beginner/chapter_planning.py",
+        "src/auteur/beginner/server.py",
+        "tests/test_beginner_chapter_n_planning.py"
+      ],
+      "code_commit": "bde35bb30c7fa85cf281e0da77a3e82c55898af6"
+    },
+    "source_import_identity_recovery": "A default Python import resolved the base checkout package. Chapter Expression composition rejected current dict-shaped Scene entries. The import path was inspected, then final Expression/Chapter/Book operations and exact-head fresh CLI recovery at bde35bb30c7fa85cf281e0da77a3e82c55898af6 were run with PYTHONPATH pointing at this isolated worktree; no product source change was made for the environment mismatch.",
+    "chapter21_generation_performance": {
+      "finding": "The first served Scene 21.01 preparation exceeded the 120-second client timeout because each prior-Chapter freshness projection rebuilt Book Orientation, Project, and accepted-history state.",
+      "repair_commit": "eee5aba9f23c59fa942c52ecfa28fbae70eb91cb",
+      "repair": "Reuse one Book Orientation, Project, and PipelineRunner for a freshness traversal; batch Chapter planning so accepted-history state is read once.",
+      "regression": "The focused route regression asserts one Book Orientation projection, one Project load, and one batch plan call while still checking real accepted prior-Chapter provenance.",
+      "retry_elapsed_seconds": 25.84,
+      "retry_outcome": "The actual served owner route completed and persisted its response and receipt.",
+      "files": [
+        "src/auteur/beginner/chapter_planning.py",
+        "src/auteur/project.py",
+        "src/auteur/beginner/pipeline.py",
+        "tests/test_beginner_chapter_n_planning.py",
+        "tests/test_beginner_contextual_continuation.py",
+        "tests/test_beginner_prd_history_contracts.py",
+        "tests/test_chapter_generation.py"
+      ]
+    }
+  },
+  "snapshot": {
+    "path": "project-chapter25/",
+    "files": 60,
+    "total_bytes": 2796358,
+    "lock_files_excluded": true,
+    "manifest": "commands/project-chapter25-snapshot.json",
+    "manifest_sha256": "c8d7e2eafe3872e9f05ea1733c7a520864dead6244afd44e8d5a613d4c6bf445",
+    "supplemental_to": "project-chapter24/; earlier Chapter and Book snapshots remain retained.",
+    "prior_snapshot": "project-chapter24/ and earlier snapshots remain retained."
+  },
+  "book_expression": {
+    "id": "book_01:expression_v029",
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "chapters": 25,
+    "accepted_chapter_expressions": 25,
+    "export": ".auteur/exports/book-v029-clean.md",
+    "export_bytes": 422688,
+    "export_sha256": "552ac6ae63c81e7d602ec1e9dcaf5d7483f8d33c8be6c6d51ad6e0be46e0bf41",
+    "export_whitespace_word_count": 75294,
+    "internal_auteur_markers_absent": true,
+    "book_acceptance": {
+      "artifact_id": "book_01:accepted_v030",
+      "revision": 30,
+      "lifecycle": "accepted",
+      "content_hash": "sha256:171eff0f1b11e2455ca4ba504ecf0f73fbe06cd2b64508c984dc1e5e4df3780c",
+      "pointer_id": "accepted_book_pointer_1dfef5a0fbcf121e",
+      "acceptance_id": "book_acceptance_f6d2ad01c8fb535a3aa982e4a37e624e",
+      "previous_expression": "book_01:expression_v029"
+    },
+    "reconciliation": {
+      "status": "completed",
+      "completion_id": "book_completion_bb549592252ddb567e02f9826b424971",
+      "inspection_id": "inspection_20261209185536398783",
+      "routing_id": "routing_inspection_20261209185536398783",
+      "application_set_id": "book_application_set_2e51606cc5161992",
+      "publication_id": "book_publication_2e51606cc5161992",
+      "recomposition_id": "book_recomposition_book_publication_2e51606cc5161992",
+      "comparison_id": "book_comparison_acfc197c898043b1b4656693a45444b2",
+      "exact_match": true,
+      "residual_counts": {
+        "exact_match": 27,
+        "book_owned": 0,
+        "chapter_owned": 0,
+        "structural": 0,
+        "marker": 0,
+        "unresolved": 0
+      },
+      "formal_completion_accepted": true,
+      "canonical_story_identity_mutation": false
+    },
+    "local_publication": {
+      "status": "published locally",
+      "snapshot_id": "pub_4ab441d9bc16c8c9",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "html": {
+        "path": ".auteur/exports/book-v030/book.html",
+        "bytes": 462746,
+        "sha256": "d49e54901c500d8aed18cf149dd0c33fe5e5d34baf6b8b5420a77a3e5a30a8a4",
+        "internal_auteur_markers_absent": true
+      },
+      "epub": {
+        "path": ".auteur/exports/book-v030/book.epub",
+        "bytes": 472658,
+        "sha256": "df13e72238bcf27636238c37fa6ced8d392ed1e9182aacc98ca42f1570fddd52",
+        "zip_entries": 30,
+        "container_present": true,
+        "package_present": true
+      }
+    },
+    "completion_accepted": true,
+    "reconciliation_complete": true,
+    "published_locally": true
+  }
+}

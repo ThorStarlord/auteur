@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 5,
+  "scene_id": "scene_05_03",
+  "command_id": "p7-ch5-scene-03-v1",
+  "request_id": "scene_05_03-p7-ch5-scene-03-v1:8772af5d73b36b7d",
+  "request_sha256": "8772af5d73b36b7dd969f68aae96307b127f681b106624c1e60fab51dfd3aa54",
+  "outline_sha256": "sha256:922930d412dabb0fe58e6d9317320a39149fa31ac7c09c930e47a17b4e2a8fe5",
+  "chapter_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+  "excerpt_sha256": "ea22f7332bca6615161c15e655f74b049b364139b2a9b927c100af0b25b96bab",
+  "source_excerpt": "I want to know whether this is the same revision before I say it is part of the chart's history.\"\n\n\"That's why I brought it here. The next record is yours to open.\"\n\n\"And if there is a receipt?\"\n\n\"Then we can say what it records. Not what was in a packet unless it tells us.\"\n\nHe watched her for a moment, and she felt the weight of the question he had not asked. If the office book showed a name, would she be willing to write it down? If it showed his? The trust between them had been built in small permissions: a chart left on a table, a ledger turned so she could read, a route decision not mistaken for an evidence question. None of those permissions promised that the truth would leave either of them untouched. She could feel herself wanting the next record to protect the people who had helped her and expose only the errors that belonged somewhere else.\n\nShe did not say that. It was not evidence.\n\n\"I will check the receiving book,\" the harbor master said. \"I need to make sure I can find the date before I open the office record. Some years use a different index.\"\n\n\"Will you let me see the entry?\" she asked.\n\n\"If it is the right one, yes.\"\n\n\"And if it doesn't settle the connection?\"\n\n\"Then we write that down too.",
+  "request_file": "p7-ch5-scene-03-v1.request.json",
+  "response_file": "p7-ch5-scene-03-v1.response.json",
+  "candidate_file": "p7-ch5-scene-03-v1.candidate.yaml",
+  "response_sha256": "ab22adcba2596c916fe56646ad70140132941c8afba61585a5ca91b4a81557b3",
+  "candidate_sha256": "4d62fc58bc31c4bad238a8677102b0bca92dd5e836982173457c524392a9dab7",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:6e2b7f6579a797dd9802125ba5620d60ee9e163a23a4945fafe4dd15dcf7f6f8",
+  "accepted_revision": 1
+}

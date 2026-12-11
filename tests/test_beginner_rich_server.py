@@ -104,6 +104,29 @@ def test_http_rich_routes_reach_discovery_and_identity_candidate(tmp_path) -> No
         assert projection["identity_candidate"]["title"] == "The Hero Who Needs the Truth"
 
 
+def test_http_premise_refinement_preserves_superseded_discovery_lineage(tmp_path) -> None:
+    with running_rich_server(tmp_path) as server:
+        _, projection = post_json(
+            server,
+            "/api/beginner/workspaces",
+            hybrid_create_payload(),
+        )
+        projection = command(server, "hybrid-rich", "continue-architecture", projection, {})
+        old_id = projection["discovery"]["recommendation_id"]
+
+        projection = command(
+            server,
+            "hybrid-rich",
+            "reanalyze-premise",
+            projection,
+            {"premise": "The same mystery, with a more personal cost."},
+        )
+        assert projection["discovery"] is None
+
+        projection = command(server, "hybrid-rich", "continue-architecture", projection, {})
+        assert projection["discovery"]["supersedes_recommendation_id"] == old_id
+
+
 def test_http_architecture_refinement_route_is_noncanonical(tmp_path) -> None:
     with running_rich_server(tmp_path) as server:
         _, projection = post_json(

@@ -1,0 +1,23 @@
+id: label-the-present-display
+chapter_id: chapter_20
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Public notice board, after the cards are revised
+goal: Let readers see each record's time limits without assigning a shared safety status.
+opposition: Residents may still mistake the date of an annotation for the date of an unknown observation.
+turn: The third group's steward approves wording that distinguishes the current annotation from its unretained source date.
+decision: Mara and Davin post the revised cards only after each group approves its own entry.
+outcome: The display distinguishes record dates and observation periods without creating an expiry or review duty.
+knowledge:
+- Each group approves only its own card and date information.
+- The third group's annotation date does not establish when its historical observation occurred.
+- The display reports bounded records, not a current cross-gate status.
+- No automatic expiry, review schedule, or maintenance assignment is established.
+- Later use of the frame remains undecided.
+emotional_changes:
+- Mara: concerned that an undated display can turn an old observation into a current claim -> reassured that readers can see the time limits without a false safety verdict
+arc_realizations:
+- Mara makes timing and limits visible without promising a later result.
+- Davin keeps a public record distinct from current access, review, or availability.

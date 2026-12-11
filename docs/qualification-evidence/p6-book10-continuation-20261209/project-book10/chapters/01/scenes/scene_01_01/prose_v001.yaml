@@ -1,0 +1,48 @@
+candidate_id: scene_01_01:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: rejected
+authority: candidate
+source_scene:
+  artifact_id: scene_01_01
+  revision: 2
+  content_hash: sha256:a8c0c377dff3b8c9965d7cb3bf4ae376f59a7e735fc0d68fd0a16480ef089a35
+  path: chapters\01\scenes\scene_01_01.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:faa09bb299081db1e37d67105c1d8a569985281d203776aadff8260276382085
+generated_at: '2026-12-09T20:39:09.032851+00:00'
+accepted_at: null
+accepted_by: null
+accepted_revision: null
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: rejected
+  by: author
+  reason: The Chapter heading belongs to the Chapter title section and must not be
+    duplicated inside its single Scene Expression.
+  at: '2026-12-09T20:40:33.912561+00:00'
+realization_evidence: {}
+rejection:
+  by: author
+  reason: The Chapter heading belongs to the Chapter title section and must not be
+    duplicated inside its single Scene Expression.
+  at: '2026-12-09T20:40:33.912561+00:00'
+reviewed_source: null

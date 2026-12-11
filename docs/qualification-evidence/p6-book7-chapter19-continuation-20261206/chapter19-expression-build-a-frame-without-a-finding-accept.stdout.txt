@@ -1,0 +1,45 @@
+{
+  "candidate_id": "build-a-frame-without-a-finding:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "build-a-frame-without-a-finding",
+    "revision": 1,
+    "content_hash": "sha256:1febd5672eb495c4d4a8a231070e9ccf2c7921b23b8ee749201e96b644a36541",
+    "path": "chapters\\19\\scenes\\build-a-frame-without-a-finding.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:40c126b7892b2900e9ecb2cb208b31a70f56cac94485914921850e636b93af96"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "A shared display frame names each record's source and limits without merging findings.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:bb3c87867daa747150c0c61f867101af3ff0f396e7312f68648edc6510d4b5c2",
+  "generated_at": "2026-12-06T21:08:28.720859+00:00",
+  "accepted_at": "2026-12-06T21:09:10.758595+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

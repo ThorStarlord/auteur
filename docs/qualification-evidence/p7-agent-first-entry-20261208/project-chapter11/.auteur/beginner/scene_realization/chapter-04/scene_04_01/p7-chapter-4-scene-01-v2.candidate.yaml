@@ -1,0 +1,84 @@
+id: scene_04_01
+chapter_id: chapter_04
+status: ready
+narrative_position: 1
+story_time: present observation at the harbor station
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: record current conditions and their limits without asking them to explain
+    the chart
+  rationale: null
+opposition:
+  source_id: evidence_limit
+  pressure: the harbor master needs information for a crossing decision, while the
+    observation cannot establish the chart basis or a safe window
+  rationale: null
+turn:
+  type: discovery
+  event: the two inlets show different present conditions, but no rule connects the
+    observation to the chart window
+  impact: the observation can be recorded as a bounded third source, not a crossing
+    verdict
+decision:
+  actor_id: iri
+  choice: record the conditions and limits separately and leave the route decision
+    to the harbor master
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added:
+  - The current conditions observed at the two inlets differ.
+  - The station observation does not explain the chart revision or establish a safe
+    crossing window.
+  knowledge_questioned:
+  - What method or source produced the chart windows?
+  - Which crossing window is safe?
+  emotional_shifts: {}
+  consequences:
+  - The present observation is recorded with its time and source.
+  - The chart update note remains the next requested source.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The older tide record is dated before the chart revision and lists separate
+      windows.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current chart shows matching windows for both inlets.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The older tide record is dated before the chart revision and lists separate
+      windows.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current chart shows matching windows for both inlets.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The current conditions observed at the two inlets differ.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The station observation does not explain the chart revision or establish
+      a safe crossing window.
+    how_known: inferred
+    degree: certain
+    source: chapter_position
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: No exact clock value, comparative risk scale, chart method, safe window, or
+  route decision is established by this observation.
+tags: []

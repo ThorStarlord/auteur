@@ -1,0 +1,181 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Inez's controlled refill traces an unexplained water loss to a fracture
+  beneath the overflow. Nessa's fresh, one-day offer ends with the inspection; the
+  record names the measured seep and interval without identifying a resident or assigning
+  future verification.
+scenes:
+- scene_id: scene_01_01
+  pov_character: Inez Vale
+  location: Courtyard rain garden and stone basin
+  summary: At the scheduled refill, Inez finds the chalk waterline below its dated
+    mark. Nessa states what the garden needs without naming the resident, and brings
+    a fresh one-day inspection offer; the earlier invitation is not treated as permission.
+    Ren confirms only the one posted date Inez asks him to check.
+  key_events:
+  - Inez keeps seep, evaporation, rain, and unrecorded use distinct as explanations.
+  - Nessa relays the resident's fresh offer with an explicit end at the close of inspection.
+  - Ren confirms the single requested date and makes no claim about who used water.
+  character_state_changes:
+  - character: Inez Vale
+    field: emotional
+    before: Curious but alert to the risk of an unsupported inference.
+    after: Focused on what a controlled observation can distinguish.
+  - character: Nessa Flores
+    field: emotional
+    before: Protective of the garden and the resident's privacy.
+    after: Willing to permit one bounded inspection without naming the resident.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Keeps seep, evaporation, rain and unrecorded use as distinct
+      explanations.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: States what the garden needs without identifying the resident.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Seeks a fresh one-day offer instead of relying on an earlier
+      open invitation.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Confirms only the one requested posted date.
+    delta_pct: 25
+  estimated_tension: 8
+  emotional_tone: Curiosity under the pressure of a possible public misreading.
+- scene_id: scene_01_02
+  pov_character: Inez Vale
+  location: Courtyard rain garden and stone basin
+  summary: Within the fresh offer, Inez and Nessa record the date, starting level,
+    and measured refill. Ren declines an ongoing watch or repeated verification, so
+    the test has to stand on observations made during the permitted inspection.
+  key_events:
+  - Inez records a measured refill and the starting chalk waterline.
+  - Nessa leaves the resident-name field blank and restates when inspection access
+    ends.
+  - Ren declines any continuing responsibility for future checks.
+  character_state_changes:
+  - character: Inez Vale
+    field: emotional
+    before: Focused on what a controlled observation can distinguish.
+    after: Patient enough to let the water path, rather than a missing date, answer.
+  - character: Ren Ito
+    field: emotional
+    before: Precise and willing to help within a clear boundary.
+    after: Certain that one date is his complete contribution.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Requests fresh, one-day permission before inspecting the overflow.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Keeps the inspection within the resident's stated scope.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Declines an ongoing watch or repeated verification.
+    delta_pct: 25
+  estimated_tension: 8
+  emotional_tone: Careful cooperation with the offer's limit kept visible.
+- scene_id: scene_01_03
+  pov_character: Inez Vale
+  location: Stone overflow and gravel bed
+  summary: The measured waterline drops again without rain. A paper wick dampens first
+    at a hairline fracture beneath the stone overflow, and the gravel below darkens
+    along that route. The observation identifies a local seep but says nothing about
+    who may have visited during the earlier interval.
+  key_events:
+  - Inez checks the measured level after the refill under the agreed inspection.
+  - A paper wick finds moisture at the fracture before the surrounding bed changes.
+  - Nessa sees the same physical path and keeps the resident's identity out of the
+    explanation.
+  character_state_changes:
+  - character: Inez Vale
+    field: emotional
+    before: Patient enough to let the water path, rather than a missing date, answer.
+    after: Confident about the seep and cautious about every claim beyond it.
+  - character: Ren Ito
+    field: emotional
+    before: Certain that one date is his complete contribution.
+    after: Reassured that the physical evidence can stand without another check from
+      him.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Uses a measured refill to trace water beneath the stone lip.
+    delta_pct: 25
+  estimated_tension: 9
+  emotional_tone: Recognition as the hidden physical route becomes visible.
+- scene_id: scene_01_04
+  pov_character: Inez Vale
+  location: Courtyard notice board beside the rain garden
+  summary: Inez and Nessa post the measured seep and the interval covered by the dated
+    marks, leaving the resident-name field blank and making no claim about past use.
+    The inspection offer ends as stated; repair or further checking would require
+    a new request.
+  key_events:
+  - Inez limits the note to the observed fracture, measured seep, and covered interval.
+  - Nessa posts the record without a resident name or an accusation.
+  - Ren leaves the dated card with Inez and Nessa and takes no future check duty.
+  - The one-day offer ends; any repair or later inspection requires fresh permission.
+  character_state_changes:
+  - character: Inez Vale
+    field: emotional
+    before: Confident about the seep and cautious about every claim beyond it.
+    after: Able to state a useful finding and leave the unanswered part open.
+  - character: Nessa Flores
+    field: emotional
+    before: Willing to permit one bounded inspection without naming the resident.
+    after: Assured the garden has a useful record without turning permission into
+      ongoing access.
+  - character: Ren Ito
+    field: emotional
+    before: Certain that one date is his complete contribution.
+    after: Reassured that the physical evidence can stand without another check from
+      him.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: Records the seep and the observed interval without naming a
+      resident or claiming more.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Sees the physical test distinguish seep from the interval's
+      other possibilities.
+    delta_pct: 25
+  - character: Nessa Flores
+    milestone_touched: Posts only the measured seep and interval, then lets the offer
+      end.
+    delta_pct: 25
+  - character: Ren Ito
+    milestone_touched: Leaves the dated card with Inez and Nessa without claiming
+      responsibility for future checks.
+    delta_pct: 25
+  estimated_tension: 8
+  emotional_tone: Earned trust with a clear boundary and a small tenderness in the
+    shared record.
+arc_pushes:
+- Inez shifts from reading an interval as a possible human cause to following a measured
+  physical path.
+- Nessa permits useful observation while preserving the resident's privacy and ending
+  the access offer.
+- Ren's single date check becomes sufficient support for a record that no longer depends
+  on his continued labor.
+contract_compliance:
+- rule: A repeat of a rota-date ambiguity as the central mystery.
+  how_honored: The central question is resolved by a physical fracture and measured
+    water path, not another schedule discrepancy.
+- rule: A sabotage, theft, or culprit accusation unsupported by the water evidence.
+  how_honored: The record names a local seep and does not assign intent or a culprit.
+- rule: Treating Book 6's open invitation as current access or a recurring garden
+    shift.
+  how_honored: Inspection occurs only after a fresh one-day offer and ends when that
+    inspection ends.
+- rule: Requiring the unnamed resident to disclose identity or reason to explain the
+    level change.
+  how_honored: The name field remains blank because physical evidence explains the
+    measured loss.
+- rule: Making Ren responsible for future water checks.
+  how_honored: Ren confirms one date, declines ongoing checks, and leaves no future
+    duty.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 8
+thematic_reinforcement: Curiosity serves trust when visible evidence supports a bounded
+  explanation and stops before claiming a neighbor's privacy or future labor.
+conflict_report: null

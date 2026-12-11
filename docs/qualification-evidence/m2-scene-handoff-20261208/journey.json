@@ -1,0 +1,84 @@
+{
+  "evidence_type": "disposable_same_project_chapter_to_scene_handoff",
+  "recorded_at": "2026-12-08",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "head": "67c77416bafd255852f0cb148c712767f863cc24",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "python": "3.14.3",
+    "import_path": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206/src/auteur/__init__.py",
+    "execution": "Served Beginner owner API; subsequent status and workflow commands ran in fresh processes with PYTHONPATH pinned to this worktree."
+  },
+  "project": {
+    "retained_copy": "docs/qualification-evidence/m2-scene-handoff-20261208/project",
+    "copied_from": "C:/Users/Admin/AppData/Local/Temp/auteur-m1-same-project-b802b310-20261208",
+    "disposable_copy": "C:/Users/Admin/AppData/Local/Temp/auteur-m2-scene-handoff-20261208/project",
+    "original_modified": false,
+    "retained_snapshot_files": 82,
+    "retained_snapshot_bytes": 1158922,
+    "accepted_story": "The unraveling case",
+    "workspace_id": "workspace-m1-same-project",
+    "planned_chapters": 25
+  },
+  "chapter_owner": {
+    "chapter": 1,
+    "accepted_prose_sha256": "0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+    "current_owner_receipt": "docs/qualification-evidence/m2-scene-handoff-20261208/project/.auteur/beginner/acceptance/1-m2-scene-handoff-current-owner-acceptance.json",
+    "owner_reconciled_existing_text": true,
+    "prose_changed": false
+  },
+  "scene_realization_handoff": {
+    "api": "BeginnerWorkspaceServer",
+    "prepare": "POST /api/beginner/workspaces/workspace-m1-same-project/chapters/1/scene-realization/prepare",
+    "complete": "POST /api/beginner/workspaces/workspace-m1-same-project/chapters/1/scene-realization/complete",
+    "accept": "POST /api/beginner/workspaces/workspace-m1-same-project/chapters/1/scene-realization/accept",
+    "request_id": "scene_01_01-m2-scene-handoff-20261208:ee9f51a078fcfa26",
+    "request_sha256": "ee9f51a078fcfa2651facbc62bfa7657bba2cf9bc10b16c83fa4e4aa292e166e",
+    "request_file_sha256": "14f054458808bb26d02052f633cce9918efbadc8c739197fc0bf98740d82fd8c",
+    "response_file_sha256": "f2d6f52913331cbf207015b4b90a8a9bf269566ceb5aaa34e66fc78afbca0735",
+    "accepted_plan_sha256": "sha256:6dbb2be8713bf3c14cea7095125125e63c20a8f3658549e91759c91f3e362cd6",
+    "accepted_chapter_sha256": "0287168ab71ed0c6726b433ab6c8dddea7c780c696c8de16f9e9ed03aff1d50b",
+    "candidate_sha256": "f64e41d12293ca65dd201286f16fb137382681f05fa08273c0679e7522f38404",
+    "candidate_status": "ready",
+    "author_acceptance": "explicit; accepted through the existing Scene Realization owner",
+    "accepted_revision": 2,
+    "accepted_content_hash": "sha256:459a17edeec2b89784097ef554b9b986723456e87416bcb2bf76c9aed0046428",
+    "freshness": "valid and fresh after acceptance"
+  },
+  "downstream": {
+    "scene_expression": "scene_01_01:prose_v002 accepted from the exact accepted Chapter prose",
+    "chapter_expression": "chapter_01:expression_v002 accepted; clean export matches final prose after newline normalization",
+    "book_expression": "book_01:expression_v003 accepted; v002's title-case variation was superseded by v003 restoring the original title",
+    "local_markdown_export": "exports/the-unraveling-case-v003.md",
+    "local_html": {
+      "path": "project/exports/published-v3/book.html",
+      "bytes": 21134,
+      "sha256": "bae0d6608b8b131383b79fdd5fa2f243d3c3458ee975ebe1ba67a6239e5f82c4"
+    },
+    "local_epub": {
+      "path": "project/exports/published-v3/book.epub",
+      "bytes": 22870,
+      "sha256": "cf3289d0f928c18456b2360b65f00c4fe4833c521a07878899b1d7504c6e3bf6"
+    },
+    "external_publication": false
+  },
+  "fresh_process_reentry": {
+    "commands": [
+      "auteur status --project docs/qualification-evidence/m2-scene-handoff-20261208/project --json",
+      "auteur workflow status docs/qualification-evidence/m2-scene-handoff-20261208/project --json",
+      "auteur workflow next docs/qualification-evidence/m2-scene-handoff-20261208/project --json"
+    ],
+    "exit_codes": [0, 0, 0],
+    "status_gathered_at": "2026-12-08T17:14:03.878095+00:00",
+    "current_stage": "reasoning",
+    "workflow_next": "Continue with Chapter 2",
+    "accepted_chapters": 1,
+    "planned_chapters": 25,
+    "book_reconciliation": "not_started",
+    "workflow_outputs": ["status.json", "workflow-status.json", "workflow-next.json"]
+  },
+  "claim_ceiling": "One integrated Chapter-to-Scene and Expression handoff on a disposable same-project copy, with local export and fresh-process re-entry. This project remains at 1 of 25 planned Chapters with no Book reconciliation; it does not establish M1, C7/M4, M6, human Browser usability, independent creative effectiveness, L3 regression, or release qualification.",
+  "tests": "No tests were run for this product-use checkpoint. The earlier focused handoff test evidence is recorded in STATUS.md at the implementation boundary."
+}

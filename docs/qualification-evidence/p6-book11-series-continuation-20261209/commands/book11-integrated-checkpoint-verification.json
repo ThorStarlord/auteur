@@ -1,0 +1,168 @@
+{
+  "verification": "fresh-process integrated Book 11 and Series checkpoint",
+  "book_project": "docs\\qualification-evidence\\p6-book11-series-continuation-20261209\\book11-project-novella",
+  "book_pointer": {
+    "pointer_id": "accepted_book_pointer_83540af093c13207",
+    "artifact_type": "accepted_book_pointer",
+    "authority": "pointer",
+    "lifecycle": "current",
+    "book_id": "book_01",
+    "current_revision": 2,
+    "target": "book_book_01_v002_accepted.yaml",
+    "accepted_book_expression_id": "book_01:accepted_v002",
+    "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+    "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+    "previous_pointer_id": null,
+    "source_comparison_id": "book_comparison_8100d4bdeedb8dc46c8e53e79c22f195",
+    "source_recomposition_id": "book_recomposition_book_publication_ededf2c6f5356740",
+    "updated_at": "2026-12-10T09:03:02.519222+00:00",
+    "transformation": {
+      "id": "expression.accept_recomposed_book",
+      "version": 1
+    },
+    "history": [
+      {
+        "revision": 2,
+        "accepted_book_expression_id": "book_01:accepted_v002",
+        "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+        "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+        "moved_at": "2026-12-10T09:03:02.519222+00:00"
+      }
+    ]
+  },
+  "book_status_snapshot": {
+    "status_summary": "All workflow stages are complete.",
+    "stages_complete": true,
+    "chapters_accepted": true,
+    "chapter_expressions_accepted": true,
+    "chapter_count": 8,
+    "book_expression": "accepted (rev 2)",
+    "book_accepted": true,
+    "book_publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-10T09:03:59.435286+00:00"
+    },
+    "chapter_expressions_fresh": true
+  },
+  "local_exports": {
+    "html": {
+      "path": "exports\\book11-accepted-v002\\book.html",
+      "exists": true,
+      "bytes": 169023,
+      "sha256": "994663114ab24f8ffe61c56c26309fdd25dd294f103db55cc2349637efdc6ef9"
+    },
+    "epub": {
+      "path": "exports\\book11-accepted-v002\\book.epub",
+      "exists": true,
+      "bytes": 173495,
+      "sha256": "776c747e006122b4ae6cd5e15067834b490bc9efbc4aecc8c699ac9c7acade56",
+      "mimetype": "application/epub+zip",
+      "mimetype_first": true
+    }
+  },
+  "series_source_import": {
+    "book_project_unchanged_during_import": true,
+    "source_currentness": "current",
+    "source_receipt": {
+      "book_number": 11,
+      "book_id": "book_01",
+      "revision": 2,
+      "expression_id": "book_01:accepted_v002",
+      "acceptance_id": "book_acceptance_5901e87d32133f033e89ab13f17df6ac",
+      "content_hash": "sha256:6b817834c73b7751cf631d8185a49a4f78ebfb9d48701d7390a4902d0039f1cf",
+      "source_receipt_id": "book-expression-source-ec9c9c757dfbebe17da682e73548731d"
+    }
+  },
+  "accepted_series_outcome": {
+    "bundle_id": "realization-bundle-studio-book-11-outcome-81fd6fa0b78a4907b24da870b225f5c2",
+    "accepted_by": "Studio author",
+    "transitions": [
+      "book11-courtyard-eddy-established",
+      "book11-inez-nessa-one-tea-conversation"
+    ],
+    "resolved_commitment_ids": []
+  },
+  "canonical_continuity": {
+    "state_version": 9,
+    "conflicts": [],
+    "applied_bundle_count": 9
+  },
+  "chapter_expression_statuses": [
+    {
+      "chapter_id": "01",
+      "expression_id": "chapter_01:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "02",
+      "expression_id": "chapter_02:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "03",
+      "expression_id": "chapter_03:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "04",
+      "expression_id": "chapter_04:expression_v002",
+      "revision": 2,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "05",
+      "expression_id": "chapter_05:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "06",
+      "expression_id": "chapter_06:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "07",
+      "expression_id": "chapter_07:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    },
+    {
+      "chapter_id": "08",
+      "expression_id": "chapter_08:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "findings": 0
+    }
+  ]
+}

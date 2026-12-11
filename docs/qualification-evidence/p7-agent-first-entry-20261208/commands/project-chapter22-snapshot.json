@@ -1,0 +1,257 @@
+{
+  "captured_at": "2026-12-09T17:45:50.465609+00:00",
+  "kind": "supplemental focused snapshot",
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "baseline_snapshot": "project-chapter21/",
+  "scope": "Current Story Identity, Blueprint, Bible, accepted Chapter 22 plan and draft, Scene owner requests/receipts including the corrected Chapter 22.01 knowledge fact, accepted Scene/Chapter Expressions, accepted Book Expression v026, and clean local Markdown export; excludes lock/temp files and unrelated project state.",
+  "files": 49,
+  "total_bytes": 1360187,
+  "lock_files_excluded": true,
+  "entries": [
+    {
+      "path": ".auteur/beginner/acceptance/22-p7-chapter-22-accept-draft-20261209.json",
+      "bytes": 1254,
+      "sha256": "9c9e8663c23ea920ca58eacb41600b5d698026f192db6b266399db0be42b8fcd"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-22/p7-chapter-22-draft-20261209.receipt.json",
+      "bytes": 763,
+      "sha256": "16d6bc6bc6dc28b5820eb85df8ae1d139c0e54da5f52a11d61ac25090dfb38d4"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-22/p7-chapter-22-draft-20261209.request.json",
+      "bytes": 105526,
+      "sha256": "3f1c6fd7ba8f4508847bc828b6653e6b1e7d4d1298346351983d7898cf359f27"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-22/p7-chapter-22-draft-20261209.response-envelope.json",
+      "bytes": 17844,
+      "sha256": "4d6fea905fbefce9bd6d146a436af43c3eaf07fba6f758c17463e298194e6148"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-22/p7-chapter-22-draft-20261209.response.json",
+      "bytes": 17856,
+      "sha256": "64b8f20206bac0ef3ae3fcae12ac4e7b950edee9f191c274c27b157dec421799"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-22/p7-chapter-22-plan-20261209.candidate.yaml",
+      "bytes": 7250,
+      "sha256": "7517ed78a2996037155643632e38396a7324e968bb12fe5763b983e03d538efc"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-22/p7-chapter-22-plan-20261209.receipt.json",
+      "bytes": 2561,
+      "sha256": "8f91ad5a0ae479d16b8d36c73385fa444c7a72d5a8d641e94eb43bd77741594e"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-22/p7-chapter-22-plan-20261209.request.json",
+      "bytes": 72379,
+      "sha256": "532f47d4804ef30e55725ba1f50657e6b03e84974e39e3784ff974d7700cdf6c"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-22/p7-chapter-22-plan-20261209.response-envelope.json",
+      "bytes": 6277,
+      "sha256": "fc8256b4ed402a523985207088d509d1f929add901963c608dfdecf11820194b"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-22/p7-chapter-22-plan-20261209.response.json",
+      "bytes": 6289,
+      "sha256": "d28b0b19f6f91e6588c10b9a37c491113119c70e7721d28edb06e45b7266ce51"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/latest.json",
+      "bytes": 56,
+      "sha256": "00c876fcd8a509a864122d195e6a48c92f7db7a830bf07f5c112f49323a51218"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-ch22-scene01-revision-20261209.candidate.yaml",
+      "bytes": 5292,
+      "sha256": "6cd718579670f3378d1ab7c3401609de1affe19e22c8b37fb74a78d3454c81e6"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-ch22-scene01-revision-20261209.receipt.json",
+      "bytes": 10678,
+      "sha256": "62a3bd7da5605fe44331971ac6951e427efdac962d0e818aa0c25754ea0852bd"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-ch22-scene01-revision-20261209.request.json",
+      "bytes": 45310,
+      "sha256": "e8e0072ad10f1638613f23d868b1333fba22ecbeec97c4128be1dd2e8e658a9d"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-ch22-scene01-revision-20261209.response.json",
+      "bytes": 6036,
+      "sha256": "2c33ac571786cf97ef3878554e931ee6cb4afefe45b8034a6b18861183413f23"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-chapter-22-scene-01-prepare-20261209.candidate.yaml",
+      "bytes": 5287,
+      "sha256": "02e15b5336b70da211791fc3f4f84158b461b9dffc0066899a679dec9929e0ca"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-chapter-22-scene-01-prepare-20261209.receipt.json",
+      "bytes": 10581,
+      "sha256": "6e30e6d25408ab35ebc3cc78e2a443dd808571b7948e94fc38603ef47c4804cc"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-chapter-22-scene-01-prepare-20261209.request.json",
+      "bytes": 38277,
+      "sha256": "b263cef3fa51d7f1b34d5f9ee008c9957d4597fe447a5234b0e32313b0844c7b"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_01/p7-chapter-22-scene-01-prepare-20261209.response.json",
+      "bytes": 7265,
+      "sha256": "cfd95dbeced646fc0caedddc79d0ea89dd9ef608e4395512be0edcbe6a22eec4"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/latest.json",
+      "bytes": 58,
+      "sha256": "90dc0c004425601b375f940463446bd9a731971aaaf070af300c5a779a6f078b"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-ch22-scene02-continuity-20261209.candidate.yaml",
+      "bytes": 6013,
+      "sha256": "c3f64bc26fb7696116c0eb37f231d2c2524d8d2e5a0e8449b7b1f34ab84f74c4"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-ch22-scene02-continuity-20261209.receipt.json",
+      "bytes": 9200,
+      "sha256": "6be5adfbc8d13bba32fbc93c85918cd97839e7b77bce2b3c1fb021b42909123d"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-ch22-scene02-continuity-20261209.request.json",
+      "bytes": 37584,
+      "sha256": "95154704ac23390491c67c3f0bf3ff205d1f9e8a66fd3f7776f061875a817c1d"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-ch22-scene02-continuity-20261209.response.json",
+      "bytes": 8177,
+      "sha256": "338351da7ebe87d1941a9aef32c7e8144f32c3516ed25ca4143c035ea619fc37"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-chapter-22-scene-02-prepare-20261209.receipt.json",
+      "bytes": 8893,
+      "sha256": "1e6cf52e08e56242e5a03855edfd2c83ad5c143772213d21ef08ddc11a8eb2d8"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-22/scene_22_02/p7-chapter-22-scene-02-prepare-20261209.request.json",
+      "bytes": 37109,
+      "sha256": "0aa6ad2c30d94a18ee0b55664a82e4c25acda5ed3f06ce220a0109d8f7bea255"
+    },
+    {
+      "path": ".auteur/exports/book-v026-clean.md",
+      "bytes": 371943,
+      "sha256": "02bf623ff3aab45a5f1bf028af3f4ced97ce8416db90972ffe31c82e1c5dcf38"
+    },
+    {
+      "path": "bible.json",
+      "bytes": 16503,
+      "sha256": "e45dc6544815244e07003728b8f3684a5f1f2cee898c0f15ac5bd910bd32ad85"
+    },
+    {
+      "path": "blueprint.yaml",
+      "bytes": 9537,
+      "sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a"
+    },
+    {
+      "path": "book/expression/accepted.yaml",
+      "bytes": 5215,
+      "sha256": "26cbba758807a694e6e3a139f110ff4a6b335c9ae393bf21df3375bf25179640"
+    },
+    {
+      "path": "book/expression/book_v026.md",
+      "bytes": 376564,
+      "sha256": "d46bac01e740f25e6b16383c19bea87af1f2eca98594f27e07adaa53e8641068"
+    },
+    {
+      "path": "book/expression/book_v026.yaml",
+      "bytes": 5007,
+      "sha256": "cd3c0079e84e4b5d818f6dc22e0dc0ace69ba625c7e39469880c9e0ba50248d0"
+    },
+    {
+      "path": "book/structure.yaml",
+      "bytes": 351,
+      "sha256": "244fd687fae60ae16a8b057d68964f9aeb0fa109ec196f1372f9a6d414a514aa"
+    },
+    {
+      "path": "chapters/22/draft_v1.md",
+      "bytes": 16984,
+      "sha256": "bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b"
+    },
+    {
+      "path": "chapters/22/draft_v1.meta.json",
+      "bytes": 760,
+      "sha256": "ae7030a83c3a3ade69190b7264b00ede4a849a73a68d5f1d8db407698e9e3807"
+    },
+    {
+      "path": "chapters/22/expression/accepted.yaml",
+      "bytes": 1934,
+      "sha256": "0d7f840aaa3f62119483b1729a6a181f34d36e79024daa51fe99ff8b301edb4b"
+    },
+    {
+      "path": "chapters/22/expression/chapter_v001.md",
+      "bytes": 17555,
+      "sha256": "81e747d215a1a40179bd155c291f20da2239f9691861a4b565776327baf7d355"
+    },
+    {
+      "path": "chapters/22/expression/chapter_v001.yaml",
+      "bytes": 1934,
+      "sha256": "0d7f840aaa3f62119483b1729a6a181f34d36e79024daa51fe99ff8b301edb4b"
+    },
+    {
+      "path": "chapters/22/final.md",
+      "bytes": 16984,
+      "sha256": "bdb1ae51bdcd04b1dfe97da70a14db75594a05bf907fa5ae296adf7811d5400b"
+    },
+    {
+      "path": "chapters/22/outline.yaml",
+      "bytes": 7250,
+      "sha256": "7517ed78a2996037155643632e38396a7324e968bb12fe5763b983e03d538efc"
+    },
+    {
+      "path": "chapters/22/scenes/ask-what-the-record-proves.yaml",
+      "bytes": 5292,
+      "sha256": "6cd718579670f3378d1ab7c3401609de1affe19e22c8b37fb74a78d3454c81e6"
+    },
+    {
+      "path": "chapters/22/scenes/ask-what-the-record-proves/accepted.yaml",
+      "bytes": 1203,
+      "sha256": "5029db5b4f6113c307c704e3dc9c9cadd24aa58a27119a07fa0c1c453ef95bd2"
+    },
+    {
+      "path": "chapters/22/scenes/ask-what-the-record-proves/prose_v001.md",
+      "bytes": 9304,
+      "sha256": "39931096fd93f87c2c3c0a4c443a2e02178d9ab2ea16882ecd6d99e133307c4d"
+    },
+    {
+      "path": "chapters/22/scenes/ask-what-the-record-proves/prose_v001.yaml",
+      "bytes": 1203,
+      "sha256": "5029db5b4f6113c307c704e3dc9c9cadd24aa58a27119a07fa0c1c453ef95bd2"
+    },
+    {
+      "path": "chapters/22/scenes/sign-the-uncertainty.yaml",
+      "bytes": 6013,
+      "sha256": "c3f64bc26fb7696116c0eb37f231d2c2524d8d2e5a0e8449b7b1f34ab84f74c4"
+    },
+    {
+      "path": "chapters/22/scenes/sign-the-uncertainty/accepted.yaml",
+      "bytes": 1185,
+      "sha256": "ed8a914f4dd9e200503067b2b15eeb667af90eac4be52b44989372f46549cb69"
+    },
+    {
+      "path": "chapters/22/scenes/sign-the-uncertainty/prose_v001.md",
+      "bytes": 7874,
+      "sha256": "4ae05192d4daa781fc758d86ff5c2d84e00090a95bc4a0fc44a33bd6333d9408"
+    },
+    {
+      "path": "chapters/22/scenes/sign-the-uncertainty/prose_v001.yaml",
+      "bytes": 1185,
+      "sha256": "ed8a914f4dd9e200503067b2b15eeb667af90eac4be52b44989372f46549cb69"
+    },
+    {
+      "path": "story_identity.yaml",
+      "bytes": 4592,
+      "sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65"
+    }
+  ]
+}

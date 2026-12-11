@@ -1,0 +1,24 @@
+id: question-before-the-tide
+chapter_id: chapter_21
+participants:
+- mara
+pov_character_id: mara
+location: Community notice board, before the next high tide
+goal: Give residents accurate information before the next tide without overstating what the third
+  group's card proves.
+opposition: The annotation date is current, but the source observation interval is missing and
+  no current observation is recorded.
+turn: A neighbor asks whether the date means the third group's gate was checked for the coming
+  tide.
+decision: Mara states the gap; the neighbor moves the low-stored community papers to a higher
+  shelf as a precaution.
+outcome: A disclosed evidence limit supports a practical choice without becoming a safety status.
+knowledge:
+- The third group's date belongs to its annotation, not a retained observation interval.
+- The card provides no current observation or future performance evidence.
+- The residents can move their own papers without claiming either gate is safe or unsafe.
+emotional_changes:
+- 'Mara: reassured that readers can see the time limits on each card -> concerned that residents
+  still need to make practical choices without a current answer.'
+arc_realizations:
+- Mara states what the dated test establishes and what it cannot establish about people.

@@ -1,0 +1,767 @@
+{
+  "responsibility": "P7 live agent-first Story Vision-to-Architecture journey",
+  "source_identity": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/series-book7-20261206",
+    "head": "a36939c79b347d90f3bdd62c238aabbd725a528b",
+    "worktree": "H:/GithubRepositories/auteur/.worktrees/series-book7-20261206"
+  },
+  "scope": "Disposable Studio canvas; working noncanonical Architecture only.",
+  "environment": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "browser": "served BeginnerWorkspaceServer in fresh Python process; Chromium 153.0.8010.12",
+    "fresh_browser_url": "http://127.0.0.1:62256/studio.html?canvas=canvas-mxgq4h70-1",
+    "http_status": 200,
+    "page_errors": []
+  },
+  "canvas": {
+    "temporary_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-live-story-vision-20261209-ne56y8yv",
+    "id": "canvas-mxgq4h70-1",
+    "revision": 1,
+    "story_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.",
+    "working_items": [
+      "story-vision"
+    ],
+    "accepted_story_identity": null
+  },
+  "initial_architecture": {
+    "request_sha256": "c2b9cf3acee694e88f796cf27895805b8f06f092d9d5964f4e1ba1ab711e1ae8",
+    "source_sha256": "8ea4d97b69d31db94eeda9d18c84a9f26043afb0adcb0266fdaa5216c0d38ca5",
+    "status": "ready",
+    "nodes": 13,
+    "links": 12,
+    "rendered_nodes": 13,
+    "evidence": [
+      "commands/architecture-initial-request.json",
+      "commands/architecture-initial-response.json",
+      "commands/architecture-initial-ui-state.json",
+      "commands/architecture-initial-response-ui.json",
+      "commands/architecture-initial-graph.png"
+    ]
+  },
+  "natural_language_revision": {
+    "instruction_file": "commands/architecture-revision-instruction.json",
+    "request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+    "status": "reviewed then applied to working Architecture through Studio",
+    "changed_node_ids": [
+      "blank_route_trope",
+      "chart_evidence_thread",
+      "negative_space",
+      "recurring_chart_engine"
+    ],
+    "unchanged_node_ids": [
+      "charts_wonder",
+      "earned_hope",
+      "festival_pressure_engine",
+      "mystery_contract",
+      "old_route_request_trope",
+      "pattern_to_choice_structure",
+      "shared_knowledge_theme",
+      "trust_disclosure_thread",
+      "unease_around_trust"
+    ],
+    "changed_phase_ids": [
+      "chart_pattern",
+      "compare_route_records",
+      "face_the_sharing_choice"
+    ],
+    "new_link_ids": [
+      "chart-marks-clarify-evidence"
+    ],
+    "unchanged_open_question_ids": [
+      "q-chart-pattern-cause",
+      "q-sibling-route-need"
+    ],
+    "evidence": [
+      "commands/architecture-revision-request.json",
+      "commands/architecture-revision-response.json",
+      "commands/architecture-revision-review-ui.json",
+      "commands/architecture-revision-review.png",
+      "commands/architecture-revision-applied.json",
+      "commands/architecture-revision-applied.png"
+    ]
+  },
+  "fresh_reopen": {
+    "status": "ready",
+    "nodes": 13,
+    "links": 13,
+    "rendered_nodes": 13,
+    "visible_chart_mark_states": true,
+    "story_vision_unchanged": true,
+    "page_errors": [],
+    "projection_evidence": "commands/architecture-owner-projection-fresh.json",
+    "browser_evidence": "commands/architecture-fresh-reopen.json",
+    "screenshot": "commands/architecture-fresh-reopen.png",
+    "after_selected_alternative": {
+      "http_status": 200,
+      "status": "ready",
+      "request_sha256": "c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278",
+      "rendered_candidate_nodes": 13,
+      "selected_node_visible": true,
+      "stable_key_language_in_page": true,
+      "page_errors": [],
+      "browser_url": "http://127.0.0.1:64077/studio.html?canvas=canvas-mxgq4h70-1"
+    }
+  },
+  "snapshot": {
+    "manifest": "commands/canvas-snapshot-manifest.json",
+    "canvas_directory": "project-canvas/canvas-mxgq4h70-1",
+    "files": 8,
+    "sha256_verified": true,
+    "ephemeral_lock_excluded": true
+  },
+  "authority_and_limits": {
+    "working_architecture_only": true,
+    "automatic_provider_called": false,
+    "accepted_identity_mutated": false,
+    "accepted_story_meaning_mutated": false,
+    "fresh_process_and_served_browser_observed": true,
+    "human_usability_or_independent_creative_effectiveness_established": false,
+    "claim": "One live served Studio path verifies Story Vision entry, whole-Architecture exploration and comparison, source-bound alternative selection, a reviewed and applied noncanonical working revision, and fresh process recovery. It advances C1/C4/C5/C8/C11 evidence but does not satisfy those obligations jointly or establish M2/M6, human usability, or independent creative effectiveness."
+  },
+  "applied_projection_status": "ready",
+  "c5_consequence_aware_exploration": {
+    "status": "reviewed and applied to working Architecture through Studio",
+    "explore_request_sha256": "6cc8c9a167e6b7f1321e0fbb8728e24cd93bf2134640b19d63acc8b6b7dc481e",
+    "compare_request_sha256": "b51771b71bd94ef32e01b2f14f80715083e14c6243d9eee0b8f4eb53515134d5",
+    "compare_result": "h1 and h2 compared on one whole-Architecture baseline; no purpose-implied winner; cause and sibling need remained open.",
+    "simulated_author_choice": {
+      "hypothesis_id": "h1",
+      "title": "A Stable Key, an Open Cause",
+      "reason": "For this disposable project, chose the stable key for fair reader comparison and revisable hypotheses while retaining the stated analytical-rhythm cost."
+    },
+    "revision_request_sha256": "c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278",
+    "changes": {
+      "node_ids": [
+        "blank_route_trope",
+        "chart_evidence_thread",
+        "negative_space"
+      ],
+      "link_ids": [],
+      "phase_ids": [
+        "chart_pattern",
+        "compare_route_records",
+        "face_the_sharing_choice"
+      ],
+      "emotion_target_ids": [
+        "charts_wonder"
+      ],
+      "genre_contract_ids": [
+        "mystery_contract"
+      ],
+      "open_question_ids_before": [
+        "q-chart-pattern-cause",
+        "q-sibling-route-need"
+      ],
+      "open_question_ids_after": [
+        "q-chart-pattern-cause",
+        "q-sibling-route-need"
+      ],
+      "open_questions_before": [
+        "Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?",
+        "What does the returning sibling need from the old route beyond having it charted?"
+      ],
+      "open_questions_after": [
+        "Is the changing chart pattern caused by natural route change, recordkeeping limits, deliberate alteration, or something else?",
+        "What does the returning sibling need from the old route beyond having it charted?"
+      ]
+    },
+    "candidate_node_count": 13,
+    "candidate_link_count": 13,
+    "revision_chain_complete": true,
+    "evidence": [
+      "commands/architecture-explore-result.json",
+      "commands/architecture-compare-result.json",
+      "commands/architecture-selected-h1-request.json",
+      "commands/architecture-selected-h1-response.json",
+      "commands/architecture-selected-h1-review-ui.json",
+      "commands/architecture-selected-h1-review.png",
+      "commands/architecture-selected-h1-applied.json",
+      "commands/architecture-selected-h1-fresh-reopen.json",
+      "commands/architecture-selected-h1-fresh-reopen.png"
+    ]
+  },
+  "snapshot_after_c5": {
+    "manifest": "commands/canvas-snapshot-after-c5-manifest.json",
+    "canvas_directory": "project-canvas-after-c5/canvas-mxgq4h70-1",
+    "files": 18,
+    "sha256_verified": true,
+    "ephemeral_lock_excluded": true
+  },
+  "current_source_replay": {
+    "source_identity": {
+      "repository": "ThorStarlord/auteur",
+      "worktree": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206",
+      "git_common_dir": "H:/GithubRepositories/auteur/.git",
+      "branch": "codex/series-book7-20261206",
+      "head": "3a35264abacadd7faa832ed6488efee6c0c45673",
+      "origin_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a"
+    },
+    "environment": {
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "python_executable": "C:\\Python314\\python.exe",
+      "auteur_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "playwright": "1.63.0",
+      "chromium": "153.0.8010.12",
+      "node": "v24.14.1"
+    },
+    "live_canvas": {
+      "temporary_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-current-8c7d587908b34a2ba5ec3c3861fc3aa0",
+      "canvas_id": "canvas-mxhdivld-1",
+      "created_through_served_studio_ui": true,
+      "initial_items": [
+        "story-vision"
+      ],
+      "story_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.",
+      "accepted_story_identity": null,
+      "initial_architecture_request_sha256": "e2b71497bde4590fa88240463d54c031a2eaa51182377389b7e6fb42dc1ff0f0",
+      "initial_architecture_status": "ready",
+      "initial_nodes": 13,
+      "initial_links": 12,
+      "initial_response": "Active coding agent built a HostAgentResponse bound to the persisted current request and submitted it through Studio; no automatic provider called."
+    },
+    "natural_language_revision": {
+      "request_sha256": "3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb",
+      "response_request_sha256": "3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb",
+      "instruction": "Make chart uncertainty legible through distinct recorded, provisional, and blank route marks, so wonder comes from comparing what the charts support rather than treating every blank as evidence of concealment. Preserve the Mystery, the annual crossing festival, the sibling's request for the old route, the mapmaker's decision before the next tide, and the wonder/unease/earned-hope progression. Keep the cause open, update only the mechanisms and phases this needs, and preserve unrelated IDs and meanings.",
+      "review_status": "review_ready",
+      "changed_node_ids": [
+        "blank_route_trope",
+        "chart_evidence_thread",
+        "negative_space",
+        "recurring_chart_engine"
+      ],
+      "preserved_node_ids": [
+        "charts_wonder",
+        "earned_hope",
+        "festival_pressure_engine",
+        "mystery_contract",
+        "old_route_request_trope",
+        "pattern_to_choice_structure",
+        "shared_knowledge_theme",
+        "trust_disclosure_thread",
+        "unease_around_trust"
+      ],
+      "added_link_ids": [
+        "chart-marks-clarify-evidence"
+      ],
+      "changed_link_ids": [
+        "negative-space-shows-pattern"
+      ],
+      "preserved_link_ids": [
+        "blank-route-feeds-chart-engine",
+        "chart-engine-organizes-mystery",
+        "concealment-creates-unease",
+        "evidence-thread-clarifies-uncertainty",
+        "festival-bounds-decision",
+        "old-request-renews-comparison",
+        "pattern-carries-wonder",
+        "request-tests-trust",
+        "sharing-enables-hope",
+        "structure-connects-evidence-and-choice",
+        "theme-emerges-from-disclosure"
+      ],
+      "changed_phase_ids": [
+        "chart_pattern",
+        "compare_route_records",
+        "face_the_sharing_choice"
+      ],
+      "preserved_phase_ids": [
+        "earned_common_choice"
+      ],
+      "open_question_ids_before": [
+        "q-chart-pattern-cause",
+        "q-sibling-route-need"
+      ],
+      "open_question_ids_after": [
+        "q-chart-pattern-cause",
+        "q-sibling-route-need"
+      ],
+      "preserved_author_declared_emotion_roles": [
+        "earned_hope",
+        "unease_around_trust"
+      ],
+      "charts_wonder_primary_role_preserved": true,
+      "review_preserved_evidence": {
+        "ids": {
+          "nodes": [
+            "charts_wonder",
+            "earned_hope",
+            "festival_pressure_engine",
+            "mystery_contract",
+            "old_route_request_trope",
+            "pattern_to_choice_structure",
+            "shared_knowledge_theme",
+            "trust_disclosure_thread",
+            "unease_around_trust"
+          ],
+          "links": [
+            "blank-route-feeds-chart-engine",
+            "chart-engine-organizes-mystery",
+            "concealment-creates-unease",
+            "evidence-thread-clarifies-uncertainty",
+            "festival-bounds-decision",
+            "old-request-renews-comparison",
+            "pattern-carries-wonder",
+            "request-tests-trust",
+            "sharing-enables-hope",
+            "structure-connects-evidence-and-choice",
+            "theme-emerges-from-disclosure"
+          ],
+          "phases": [
+            "earned_common_choice"
+          ],
+          "emotion_targets": [
+            "earned_hope",
+            "unease_around_trust"
+          ],
+          "complex_emotions": [
+            "uncertain_trust"
+          ],
+          "genre_contracts": [],
+          "genre_interactions": []
+        },
+        "counts": {
+          "nodes": 9,
+          "links": 11,
+          "phases": 1,
+          "emotion_targets": 2,
+          "complex_emotions": 1,
+          "genre_contracts": 0,
+          "genre_interactions": 0
+        },
+        "author_declared_emotion_targets": [
+          {
+            "id": "unease_around_trust",
+            "emotion": "fear",
+            "role": "supporting",
+            "status": "preserved"
+          },
+          {
+            "id": "earned_hope",
+            "emotion": "joy",
+            "role": "supporting",
+            "status": "preserved"
+          }
+        ],
+        "author_declared_emotion_changes": [
+          {
+            "id": "charts_wonder",
+            "before": "primary",
+            "after": "primary",
+            "changed_fields": [
+              "aesthetic_strategy",
+              "eliciting_condition",
+              "intended_effect"
+            ],
+            "status": "changed"
+          }
+        ],
+        "author_declared_label_meaning": "Source-origin claim: the author's own text names this emotion. The intended effect, eliciting condition and aesthetic strategy are the agent's elaboration until the author reviews them; the label is not author acceptance.",
+        "accepted_constraints": [],
+        "accepted_not_this": []
+      }
+    },
+    "applied_architecture": {
+      "status": "ready",
+      "request_sha256": "3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb",
+      "nodes": 13,
+      "links": 13,
+      "working_only": true,
+      "accepted_identity_mutated": false,
+      "accepted_story_meaning_mutated": false
+    },
+    "fresh_reopen": {
+      "server_process_restarted": true,
+      "browser_context_fresh": true,
+      "url": "http://127.0.0.1:63003/studio.html?canvas=canvas-mxhdivld-1",
+      "http_status": 200,
+      "status": "ready",
+      "candidate_request_sha256": "3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb",
+      "graph_nodes": 13,
+      "graph_links": 13,
+      "rendered_graph_nodes": 13,
+      "story_vision_unchanged": true,
+      "accepted_story_identity": null,
+      "page_errors": []
+    },
+    "visible_studio_refresh": {
+      "tropes_facet_reflects_revision": true,
+      "timeline_facet_reflects_revision": true,
+      "changed_node_visible_in_inspector": true,
+      "page_errors": []
+    },
+    "canvas_snapshot": {
+      "manifest": "commands/current-source-canvas-snapshot-manifest.json",
+      "directory": "project-canvas-current/canvas-mxhdivld-1",
+      "files": 8,
+      "ephemeral_locks_excluded": true
+    },
+    "focused_validation": {
+      "python_command": "python -m pytest -o addopts= --basetemp <unique temp> tests/test_beginner_architecture_analysis.py tests/test_beginner_studio_architecture_graph_revision.py tests/test_beginner_discovery.py tests/test_beginner_rich_server.py tests/test_creative_divergence_relevance.py -q",
+      "python_result": "53 passed; exit 0",
+      "node_command": "node --test tests/test_studio_architecture_creative_panel.mjs",
+      "node_result": "19 passed; 0 skipped or failed; exit 0",
+      "level": "L1 focused; not full regression or release qualification"
+    },
+    "claim": "Exact-current-source served Studio evidence advances C1, C4, C8 and C11 observations for one disposable Story Vision-to-Architecture journey. It does not establish joint C1-C12/M2/M6, human usability, independent creative effectiveness, or release qualification.",
+    "genre_context": {
+      "source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+      "authority": "Selected genre packs and their contributions remain advisory; no genre or narrative meaning was accepted.",
+      "selection_panel": {
+        "status": "Current saved selection: mystery@0.2.0, fantasy@0.2.0. Advisory lenses; no genre is accepted.",
+        "text": "Supplied to the applied working Architecture (not canon)\n\nRequest: a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f\n\nMystery · 0.2.0\nFantasy · 0.2.0"
+      },
+      "selected_packs": [
+        {
+          "pack_id": "mystery",
+          "version": "0.2.0",
+          "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc"
+        },
+        {
+          "pack_id": "fantasy",
+          "version": "0.2.0",
+          "content_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14"
+        }
+      ],
+      "applied_working_contributions": [
+        {
+          "pack_id": "mystery",
+          "contribution": "competing_accounts",
+          "target_node_id": "chart_evidence_thread",
+          "source_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc"
+        },
+        {
+          "pack_id": "fantasy",
+          "contribution": "wonder_mystery",
+          "target_node_id": "charts_wonder",
+          "source_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14"
+        }
+      ],
+      "no_fit_route": {
+        "status": "no_applicable_pack",
+        "pack_id": "erotic_fiction",
+        "version": "0.1.0",
+        "pack_status": "not_applicable",
+        "mutated_state": false,
+        "alternative": "Run 'auteur story-discovery' to explore open-ended interpretations"
+      },
+      "fresh_reopen": {
+        "server_process_restarted": true,
+        "browser_context_fresh": true,
+        "http_status": 200,
+        "rendered_graph_node_count": 13,
+        "applied_request_sha256": "a3ff4f81b462b4d4801e4f66ada60aa54f09984934442050e7b99aa51015b72f",
+        "story_vision_explicit_lenses_restored": true,
+        "canvas_header_working_not_canonical": true,
+        "accepted_story_identity": null,
+        "page_errors": []
+      },
+      "evidence_refs": [
+        "commands/current-source/genre-pack-studio-projection.json",
+        "commands/current-source/genre-pack-revision-applied-projection.json",
+        "commands/current-source/genre-pack-no-fit.json",
+        "commands/current-source/fresh-reopen-after-c3.json",
+        "commands/current-source/genre-pack-studio-current.png",
+        "commands/current-source/genre-pack-fresh-after-reopen.png"
+      ],
+      "claim": "Actual served Studio composition used two selected pack lenses, preserved their hashes and advisory status, and showed a no-fit route without mutation. This is bounded P4/C3 product-use evidence, not a genre commitment or a claim that all creative knowledge is integrated."
+    },
+    "quick_draft": {
+      "source_sha": "3a35264abacadd7faa832ed6488efee6c0c45673",
+      "session_id": "quick-20261210T110720910379Z-61939c6e",
+      "request_sha256": "d246cbe816aab133ba7b9ac0440a335d46de42bdd59a418c45c75f465e4d0c2d",
+      "fresh_python_process_projection": true,
+      "draft_status": "draft_ready",
+      "review_status": "not_reviewed",
+      "accepted": false,
+      "word_count": 1154,
+      "file_sha256": "ca6fa40127083b7351ea56f4084355207d19e453fdacbe6ed629e43558917639",
+      "authority": "Working scene candidate only; no review, acceptance, or canonical mutation.",
+      "evidence_refs": [
+        "commands/current-source/c6-quick-draft-host-agent-request.json",
+        "commands/current-source/c6-quick-draft-host-agent-response.json",
+        "commands/current-source/c6-quick-draft-fresh-process-reopen.json",
+        "commands/current-source/c6-quick-draft-shape-handoff.yaml"
+      ],
+      "claim": "The existing Quick Draft owner prepared, completed, and reopened an actual scene candidate from the selected working Realization; it remains unreviewed and unaccepted."
+    },
+    "studio_to_beginner_workspace_return": {
+      "status": "PASS in served browser",
+      "project_root": "one disposable server root containing the Studio canvas and Beginner workspace owners",
+      "canvas_id": "story-one",
+      "beginner_workspace_id": "story-one",
+      "route": "Studio saves one Story Vision -> same-origin Beginner handoff reads and pre-fills its exact text -> author explicitly starts the working workspace with the canvas ID as project and workspace identity -> Beginner opens the same canvas and source-bound workspace evidence in Studio -> Studio returns to that exact workspace",
+      "prefill_without_creation": true,
+      "workspace_created_only_after_author_action": "Explore this story",
+      "accepted_milestones_after_creation": [],
+      "existing_project_preflight": "resume the single workspace for the same project identity; refuse a conflicting workspace ID, multiple matching workspaces, or a canvas without a saved Vision",
+      "evidence_graph": "loaded read-only through the existing Studio workspace graph owner",
+      "page_errors": 0,
+      "test": "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+      "source_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+      "claim": "This browser-test record covers saved Vision prefill, explicit workspace creation, identity preflight, and the Studio/Beginner round-trip. The later same-project served-browser record below adds accepted Book resume and Book review-copy evidence; neither record establishes human usability or full C11.",
+      "test_cases_passed": 8,
+      "focused_browser_slice": {
+        "tests": [
+          "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+          "tests/test_beginner_book_length_browser.py",
+          "tests/test_beginner_workspace_browser.py"
+        ],
+        "passed": 56,
+        "skipped": 0,
+        "exit_code": 0,
+        "duration_seconds": 20.35,
+        "post_exit_environment_note": "Windows printed a pytest-current cleanup PermissionError after pytest reported 56 passed and exited 0."
+      },
+      "changed_file_checks": {
+        "ruff": "PASS",
+        "node_check_app_js": "PASS",
+        "node_check_studio_js": "PASS",
+        "git_diff_check": "PASS"
+      }
+    }
+    ,
+    "studio_vision_to_book_resume": {
+      "status": "PASS in served browser and a fresh server/browser visit",
+      "source_identity": {
+        "repository": "ThorStarlord/auteur",
+        "repository_head": "661e268e2a49f9b046c008f1c7c95d8265562b6a",
+        "working_tree_implementation_present": true,
+        "python": "3.14.3"
+      },
+      "project": {
+        "disposable": true,
+        "project_id": "mapmaker-c2-grounded-replay-v4",
+        "canvas_id": "mapmaker-c2-grounded-replay-v4",
+        "workspace_id": "workspace-mapmaker-c2-grounded-v4"
+      },
+      "vision": {
+        "persisted_exactly": true,
+        "sha256": "e803c48b296e4388e6886fc034c0b2ad2a68b087cf7784464072b745a7a3ef6c",
+        "handoff_acceptance": false
+      },
+      "book_resume": {
+        "expression_id": "book_01:expression_v006",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_pointer_sha256_before_after": "ade5c214afb0a02804752fa05654b58faf01f4b0402c54a29952186cce8e540d",
+        "workspace_count_before_after": 5,
+        "matching_project_workspaces": 1,
+        "page_errors": 0
+      },
+      "review_action": {
+        "visible_next_story_action": "Review your Book",
+        "button": "Download a copy to review",
+        "download_filename": "accepted-book-v006-review.md",
+        "download_matches_existing_clean_accepted_export": true,
+        "download_bytes": 156980,
+        "download_sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+        "status": "No story state changed",
+        "accepted_book_and_workspace_hashes_unchanged": true
+      },
+      "fresh_reentry": {
+        "route": "/index.html?workspace=workspace-mapmaker-c2-grounded-v4&studio_canvas=mapmaker-c2-grounded-replay-v4",
+        "book_status": "accepted (rev 6)",
+        "next_story_action": "Review your Book",
+        "http_status": 200,
+        "page_errors": 0
+      },
+      "validation": {
+        "focused_tests": 68,
+        "skipped": 0,
+        "exit_code": 0,
+        "post_exit_environment_note": "Windows printed a pytest-current cleanup PermissionError after pytest reported 68 passed and exited 0.",
+        "ruff": "pending exact-head run",
+        "node_syntax": "pending exact-head run",
+        "git_diff_check": "pending exact-head run"
+      },
+      "evidence": [
+        "commands/current-source/studio-vision-to-book-resume.json",
+        "commands/current-source/book-review-download.json"
+      ],
+      "claim": "The saved Studio Story Vision routes to the unique matching Beginner workspace, resumes its existing fresh accepted eight-Chapter Book after server restart, and exposes Review your Book as a clean accepted-export download. The download matches the current accepted export and leaves the accepted pointer and workspace session unchanged. The Book pre-existed this Vision handoff; this observation does not claim the handoff created or accepted it, perform Book reconciliation, establish human usability, or discharge full C11/M6."
+    }
+  },
+  "current_source_c2_replay": {
+    "source_identity": {
+      "git_head_before_implementation": "0fbe886d3313851f5f72c7914ee8896bf74a2306",
+      "verified_commit_after_implementation": "2648538c7a3101a129a24c48e0b286d73389b1ef",
+      "working_tree_changes_present": true,
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "package_import_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+      "runtime_file_sha256": {
+        "architecture_analysis.py": "77ffc9d9108121f57cbd2622c00dbb2c2fcd4b1ad39bf8c4938c277f536a2b31",
+        "discovery.py": "3704b31a4eb31a331d0ea463aef002e17a24ce2a393466181cce143c4e015a09",
+        "mapping.py": "bd6d9d380e62626eadb4aa3d18024fbaaf5783819d16bfe3cd2c335a51f28b5c"
+      }
+    },
+    "reproduction": {
+      "initial_fallback": "The deterministic analyzer missed the sibling relationship and returned an unrelated fear/self-protection direction.",
+      "owning_repairs": [
+        "Detect explicit sibling trust/share dynamics in the deterministic architecture fallback.",
+        "Materialize chart and relationship references from the supplied premise.",
+        "Do not map a generic relationship lens to jealous uncertainty.",
+        "Do not map an unknown narrative-engine label to canonical genre other.",
+        "Preserve an explicitly requested target experience such as wonder before applying the Mystery curiosity default."
+      ],
+      "test_first_evidence": {
+        "red": "New sibling/mapping assertions failed against the blanket detector/mapping rules.",
+        "green_command": "$env:PYTHONPATH='H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src'; & C:\\Python314\\python.exe -m pytest tests/test_beginner_workspace_mapping.py tests/test_beginner_workspace_application.py tests/test_beginner_workspace_qualification.py tests/test_beginner_architecture_analysis.py tests/test_beginner_discovery.py --basetemp=.pytest-tmp-c2-product-fidelity-focused",
+        "green_result": "94 passed; exit 0",
+        "lint": "ruff check the six changed Python files: PASS; git diff --check: PASS"
+      }
+    },
+    "owner_product_use": {
+      "project": "disposable local mapmaker project; accepted artifacts retained under project-mapmaker-v4/",
+      "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+      "discovery_status": "needs_author_choice",
+      "direction_selected_and_accepted": "direction:6fbdcde22f1d271c",
+      "identity_candidate": "A choice about what to share",
+      "candidate_genre": "mystery",
+      "candidate_primary_experience": "wonder",
+      "identity_accepted": true,
+      "whole_story_structure_accepted": true,
+      "structure_choices": [
+        {
+          "card_id": "structure.investigation-disruption",
+          "option": "Steady rhythm of discovery"
+        },
+        {
+          "card_id": "structure.clue-distribution",
+          "option": "Even clue distribution"
+        },
+        {
+          "card_id": "structure.final-revelation",
+          "option": "Solution is one of several reasonable readings"
+        }
+      ],
+      "blueprint_seeded_and_validated": true,
+      "accepted_refs": [
+        {
+          "milestone_id": "whole_story_structure",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_identity",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_direction",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+          "revision": 1
+        }
+      ]
+    },
+    "recovery": {
+      "fresh_server_process": true,
+      "http_status": 200,
+      "accepted_identity_sha256": "c83b8a6cc1b8405cbf94c231a8f4e6cb0ce1fba628e55826f42d72523c639b97",
+      "blueprint_sha256": "aa2e6ffeb2d1731240d2bac9612569b797b6a1c78df1739f93b3cc9538fed990",
+      "session_version": 15,
+      "accepted_refs_recovered": [
+        {
+          "milestone_id": "whole_story_structure",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:whole_story_structure",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_identity",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+          "revision": 1
+        },
+        {
+          "milestone_id": "story_direction",
+          "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_direction",
+          "revision": 1
+        }
+      ]
+    },
+    "outline_handoff": {
+      "proposal_id": "outline:workspace-mapmaker-c2-grounded-v4:1",
+      "source_refs": [
+        "story_identity",
+        "whole_story_structure"
+      ],
+      "chapter_count": 1,
+      "outline_accepted": false,
+      "finding": "The current fallback emits one generic Chapter 1 that restates the premise; it does not carry a multi-Chapter narrative progression. Left unaccepted.",
+      "subsequent_evidence": "The initial unaccepted one-Chapter fallback finding was resolved in the v6 disposable project by an explicit novella Identity revision, eight-chapter Cartographer compilation, and separate continuation-owner acceptance. The historical v4 finding remains preserved."
+    },
+    "evidence_refs": [
+      "commands/current-source/c2-grounded-replay-v4-runtime.json",
+      "commands/current-source/c2-grounded-replay-v4-fresh-process-reopen-summary.json",
+      "commands/current-source/c2-grounded-replay-v4-outline-proposal-summary.json",
+      "project-mapmaker-v4/snapshot_manifest.json",
+      "commands/book-scope-cartographer-run.json",
+      "project-mapmaker-v6/source-v4-snapshot-manifest.json",
+      "project-mapmaker-v6/book/expression/accepted.yaml",
+      "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md"
+    ],
+    "claim": "Current-source Discovery/Identity/Structure recovery plus the v6 explicit novella-scope journey now exercise eight accepted Chapters and an accepted fresh Book Expression with clean local Markdown export. This advances C2/C4/C6/C7/C8 evidence; it does not establish joint M1/M4/M6 or human usability.",
+    "next_responsibility": "P3/C11: exercise Story Vision, accepted Beginner/Cartographer work, and fresh re-entry in one author project; repair the lowest owning navigation or context handoff exposed by that path.",
+    "book_scope_handoff": {
+      "status": "bounded_owner_mediated_book_path_exercised",
+      "source_project": "project-mapmaker-v6/",
+      "scope_decision": {
+        "length_class": "novella",
+        "estimated_chapters": 8,
+        "estimated_word_count": 35000,
+        "accepted_through": "existing Story Identity owner"
+      },
+      "cartographer": {
+        "entrypoint": "auteur.cartographer_compiler.compile_outline",
+        "chapter_calls": 8,
+        "validation": "PASS",
+        "response_origin": "active-agent-authored responses replayed through production compiler",
+        "external_provider_calls": 0,
+        "compiler_output": "WORKING / NOT ACCEPTED"
+      },
+      "continuation_owners": {
+        "outline_proposal": "accepted",
+        "Chapter_scene_plans": "accepted",
+        "Chapter_prose_and_Expressions": "accepted for Chapters 1-8"
+      },
+      "book": {
+        "expression_id": "book_01:expression_v006",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "accepted_chapter_expressions": 8,
+        "word_count": 28061,
+        "planning_range": [
+          28000,
+          42000
+        ]
+      },
+      "clean_export": {
+        "path": "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md",
+        "bytes": 156980,
+        "sha256": "690b6bb29fa698a9fe378042d606062ea867978f765af83f7c2e480de4b501f1",
+        "marker_free": true,
+        "byte_identical_to_working_export": true
+      },
+      "open_questions_preserved": [
+        "cause of the incomplete chart",
+        "sibling private need"
+      ],
+      "fresh_process_reopen": {
+        "status": "accepted",
+        "freshness": "fresh",
+        "chapter_count": 8
+      },
+      "evidence_refs": [
+        "commands/book-scope-cartographer-run.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-accept-revised-identity.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-author-accept-outline.json",
+        "project-mapmaker-v6/.auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/v6-author-accept-cartographer-scenes.json",
+        "project-mapmaker-v6/book/expression/accepted.yaml",
+        "project-mapmaker-v6/book/exports/mapmaker-accepted-book-v006.md"
+      ],
+      "claim": "Exercises the selected explicit Book-scope handoff through existing owners. The whole Cartographer compiler output remains working and noncanonical; the continuation outline and Chapter plans were separately accepted through their owner."
+    }
+  }
+}

@@ -1,0 +1,2 @@
+Success: StoryIdentity C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\story_identity.yaml is valid.
+Validation report written to C:\Users\Admin\AppData\Local\Temp\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\book10-project\identity\validation_report.json

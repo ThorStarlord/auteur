@@ -1,0 +1,16 @@
+{
+  "chapter_index": 4,
+  "command_id": "book11-chapter04-accept",
+  "reconciled": false,
+  "authority_result": {
+    "exit_code": 0,
+    "data": {
+      "chapter_index": 4,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Inez moves from comparing the instruments to testing whether the visible neighboring parapet marks a meaningful change in the air. A single ground-level comparison near that edge strengthens the location question but leaves timing unresolved, forcing her to choose between a convenient diagnosis and one final bounded inquiry.",
+      "tension": 7
+    },
+    "error": null,
+    "suggestion": null
+  }
+}

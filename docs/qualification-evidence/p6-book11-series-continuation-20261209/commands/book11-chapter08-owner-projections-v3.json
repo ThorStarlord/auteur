@@ -1,0 +1,193 @@
+{
+  "chapter_index": 8,
+  "chapter_plan": {
+    "path": "chapters/08/outline.yaml",
+    "sha256": "sha256:3b5955a2949291f7d8fb0eeeabecfc01210db659c74c08cbdebb6ee9412c1586",
+    "scene_id_map": null
+  },
+  "accepted_chapter": {
+    "path": "chapters/08/final.md",
+    "sha256": "sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+    "bytes": 21540,
+    "words": 3950,
+    "owner_outcome": {
+      "accepted_expression": "final.md",
+      "chapter_index": 8,
+      "events": [
+        {
+          "chapter_index": 8,
+          "summary": "After the bounded comparison explains how the parapet can turn the local air, Inez records what the observation resolves and what it cannot establish. She offers Nessa one tea to compare their hand-drawn maps; Nessa accepts, and they part as peers without a future appointment or new obligation.",
+          "deltas": {
+            "manually_accepted": true
+          },
+          "accepted_content_sha256": "sha256:07139c033fe3592cb3d6a71641d941081f3e8aef5f6fe9a3ffb1583ca01a1b97"
+        },
+        {
+          "chapter_index": 8,
+          "summary": "After the bounded comparison explains how the parapet can turn the local air, Inez records what the observation resolves and what it cannot establish. She offers Nessa one tea to compare their hand-drawn maps; Nessa accepts, and they part as peers without a future appointment or new obligation.",
+          "deltas": {
+            "manually_accepted": true
+          },
+          "accepted_content_sha256": "sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a"
+        }
+      ],
+      "realization_delta": "review_required",
+      "source_refs": [
+        "chapters/08/final.md"
+      ]
+    }
+  },
+  "review": {
+    "production_status": "accepted",
+    "accepted": true,
+    "review_available": false,
+    "review_error": "review artifact missing for draft_v3",
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "observed",
+      "planned_scene_count": 2,
+      "observed_scene_count": 2,
+      "scene_count_matches": true
+    },
+    "stale": false,
+    "review_stale": false,
+    "creative_discoveries": []
+  },
+  "scenes": {
+    "owner_projection": [
+      {
+        "scene_id": "scene_08_01",
+        "source_scene_id": "leave-the-question-bounded",
+        "projection_scene_id": "leave-the-question-bounded",
+        "status": "accepted",
+        "scene_status": "ready",
+        "health": "valid",
+        "freshness": "fresh",
+        "request_id": null,
+        "request_sha256": null,
+        "outline_sha256": null,
+        "chapter_sha256": null,
+        "excerpt_sha256": null
+      },
+      {
+        "scene_id": "scene_08_02",
+        "source_scene_id": "compare-maps-once",
+        "projection_scene_id": "compare-maps-once",
+        "status": "accepted",
+        "scene_status": "ready",
+        "health": "valid",
+        "freshness": "fresh",
+        "request_id": null,
+        "request_sha256": null,
+        "outline_sha256": null,
+        "chapter_sha256": null,
+        "excerpt_sha256": null
+      }
+    ],
+    "expressions": {
+      "leave-the-question-bounded:prose_v001": {
+        "candidate_id": "leave-the-question-bounded:prose_v001",
+        "health": "valid",
+        "freshness": "fresh",
+        "lifecycle": "accepted",
+        "review_state": "none",
+        "review_required": false,
+        "findings": [],
+        "recommended_actions": [
+          "accept the candidate",
+          "reject the candidate"
+        ]
+      },
+      "compare-maps-once:prose_v001": {
+        "candidate_id": "compare-maps-once:prose_v001",
+        "health": "valid",
+        "freshness": "fresh",
+        "lifecycle": "accepted",
+        "review_state": "none",
+        "review_required": false,
+        "findings": [],
+        "recommended_actions": [
+          "accept the candidate",
+          "reject the candidate"
+        ]
+      }
+    }
+  },
+  "chapter_expression": {
+    "artifact_id": "chapter_08:expression_v001",
+    "status": {
+      "artifact_id": "chapter_08:expression_v001",
+      "freshness": "fresh",
+      "review_state": "none",
+      "lifecycle": "accepted",
+      "stale_reasons": [],
+      "health": "valid"
+    },
+    "content_hash": "sha256:a84764f569c33e618e35cc3b3b2f7738a1eb98210d4e957ecc2fb90bf2bc3375",
+    "source_chapter": {
+      "artifact_id": "chapter_08",
+      "revision": 1,
+      "content_hash": "sha256:3b5955a2949291f7d8fb0eeeabecfc01210db659c74c08cbdebb6ee9412c1586"
+    },
+    "source_chapter_prose": {
+      "path": "chapters/08/final.md",
+      "exists": true,
+      "content_hash": "sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+      "title": "# Chapter 8"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "leave-the-question-bounded",
+        "expression_candidate_id": "leave-the-question-bounded:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:2fa380f6d32b55c8be962695e48745d71bb43e26313b793eccd8103b8ff9ea85",
+        "source_scene_revision": 2,
+        "source_scene_content_hash": "sha256:8b14417a62cd0abaf9cc963cbae6fd8e1cf500b793cbd5d32808bb336bfd54c0",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "compare-maps-once",
+        "expression_candidate_id": "compare-maps-once:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:5a1e6be53c8e551d6ab04ae9252fedfc332b5181329617537091b01bfd4737a5",
+        "source_scene_revision": 2,
+        "source_scene_content_hash": "sha256:0235a6313d43d9192d3ac6afeb6773194b25a2a796fdc6be1a1f9e8daae4a409",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "validation_findings": [],
+    "accepted_by": "delegated-simulated-author-Codex"
+  },
+  "clean_export": {
+    "source_bytes": 21540,
+    "export_bytes": 21540,
+    "source_sha256": "sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+    "export_sha256": "sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+    "byte_equal": true
+  },
+  "book_orientation": {
+    "current_chapter": 8,
+    "current_chapter_state": "Kept",
+    "next_story_action": "Review your Book",
+    "next_action_chapter": null,
+    "accepted_chapter_refs": [
+      "chapters/01/final.md",
+      "chapters/02/final.md",
+      "chapters/03/final.md",
+      "chapters/04/final.md",
+      "chapters/05/final.md",
+      "chapters/06/final.md",
+      "chapters/07/final.md",
+      "chapters/08/final.md"
+    ]
+  },
+  "book_expression": {
+    "exists": false,
+    "manifests": [],
+    "whole_book_composition_ready": false,
+    "reason": "Chapter 1 has no current accepted Chapter Expression; whole-Book assembly must wait for the missing source."
+  }
+}

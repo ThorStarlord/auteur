@@ -1,0 +1,106 @@
+scope: chapter
+chapter_index: 14
+chapter_summary: At the final departure window, an independent inner-post reading
+  fits the opposite border under the key's present setting, but it was made at a different
+  time and cannot resolve the chart's historical meaning or route safety. Lysa reports
+  the distinction; the master chooses to depart under his own authority, and Lysa
+  boards to witness and record what happens without claiming the chart is safe.
+scenes:
+- scene_id: inner-post-reading
+  pov_character: Lysa
+  location: harbor records office
+  summary: A runner brings an independently recorded inner-post reading made without
+    seeing either chart. Lysa and the survey clerk compare it with the recovered key's
+    present setting; this reading fits the opposite border from the earlier outer-post
+    observation. The readings were made at different times and places, so their difference
+    cannot establish a route-wide condition or the pale line's origin.
+  key_events:
+  - The runner records the inner-post reading and its time separately from the chart
+    papers.
+  - Lysa checks that the runner did not see either chart before recording the observation.
+  - The clerk compares the new reading under the key's present setting and finds that
+    the other border reference fits this observation.
+  - Lysa records that the observations differ in time and place and cannot be combined
+    into a safety finding.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: urgent scrutiny
+- scene_id: final-window
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: At the final window, the master asks what the new reading changes. Lysa
+    reports the present comparison and its limits without recommending a safe route.
+    The master decides to depart under his own authority and enters that choice in
+    his ledger; Lysa boards as a witness to record the crossing, accepting that her
+    earlier search did not settle the chart before the ferry launched.
+  key_events:
+  - The master asks for Lysa's bounded report before the final decision window closes.
+  - Lysa distinguishes the inner-post comparison from the earlier outer-post observation
+    and refuses to turn either into a safety verdict.
+  - The master records his own decision to depart without identifying the line's source
+    or claiming the chart is safe.
+  - Lysa boards with the separate records so she can document what the crossing shows,
+    not direct the ferry.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: resolute uncertainty
+arc_pushes:
+- The new reading supplies a competing present comparison but cannot be fused with
+  an observation from another time and place.
+- The ferry launches before Lysa has found the line's origin, converting her search
+  into a witness to the consequences of the master's decision.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The different present comparison does not identify a hand or distinguish
+    deliberate alteration, a dangerous choice, and a mistaken record.
+- rule: Keep observations distinct by place and time, and do not infer crossing safety.
+  how_honored: The inner-post reading is compared under the key's current setting
+    and is not treated as a route-wide measurement or historical calibration.
+- rule: Keep the ferry decision within the master's authority.
+  how_honored: The master records the departure choice; Lysa reports evidence and
+    boards only as a witness.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit or unsupported chart alteration is identified.
+- The ferry's departure is not represented as proof that the chart is safe.
+estimated_chapter_tension: 8
+thematic_reinforcement: A decision may have to be made before the evidence becomes
+  complete; Lysa can carry an honest record of that gap, while the consequences of
+  acting remain the master's to own.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter14-plan-20261208
+  request_id: chapter-14-plan-c4-chapter14-plan-20261208:265e65e5648c741e
+  request_sha256: 265e65e5648c741e5446da6aacd3be943dcdd3c6f290646464fd57a5bc78e2ea
+  source_fingerprint: 37d38697f5b91cafb75b438786b7d337c77955a37bc141be1711547781ac02eb
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md

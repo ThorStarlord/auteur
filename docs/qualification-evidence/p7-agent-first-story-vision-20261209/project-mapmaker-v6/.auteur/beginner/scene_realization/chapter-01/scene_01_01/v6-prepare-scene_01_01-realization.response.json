@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "scene_01_01-v6-prepare-scene_01_01-realization:4e37964cc6c6dcfd",
+  "candidate_id": "scene_01_01-v6-prepare-scene_01_01-realization",
+  "request_sha256": "4e37964cc6c6dcfd3814c2ec62f1007d2519656df5a7c1414f629186addfce68",
+  "text": "{\"id\": \"scene_01_01\", \"chapter_id\": \"chapter_01\", \"status\": \"ready\", \"narrative_position\": 1, \"story_time\": \"before the next tide\", \"pov_character_id\": \"mapmaker\", \"participants\": [\"mapmaker\"], \"goal\": {\"actor_id\": \"mapmaker\", \"objective\": \"Compare the old route with dated marks\", \"rationale\": \"The accepted Scene Plan asks the mapmaker to label only points directly supported by the record.\"}, \"opposition\": {\"source_id\": \"unmatched_old_route\", \"pressure\": \"The older line continues beyond the marks supported by the dated copy.\", \"rationale\": \"The available records do not explain the difference.\"}, \"turn\": {\"type\": \"discovery\", \"event\": \"The mapmaker finds matching dated marks and a stretch where the newer record has no mark.\", \"impact\": \"The blank remains an absence in the record rather than an explanation.\"}, \"decision\": {\"actor_id\": \"mapmaker\", \"choice\": \"Keep the unsupported stretch open and label only directly supported points.\", \"rationale\": \"The mapmaker has no evidence for the cause of the difference.\"}, \"outcome\": {\"result\": \"partial\", \"knowledge_added\": [\"The dated copy and current chart match at two points.\"], \"knowledge_questioned\": [], \"emotional_shifts\": {}, \"consequences\": [\"The cause of the difference remains outside the page.\"]}, \"entry_state\": {\"knowledge\": [], \"emotional\": {\"uncertainty\": {\"state\": \"attentive uncertainty\", \"intensity\": \"moderate\"}}}, \"exit_state\": {\"knowledge\": [{\"what\": \"The dated copy and current chart match at two points.\", \"how_known\": \"perceived\", \"degree\": \"certain\", \"source\": \"document\"}, {\"what\": \"The available records do not explain the difference.\", \"how_known\": \"perceived\", \"degree\": \"certain\", \"source\": \"chapter_position\"}], \"emotional\": {\"uncertainty\": {\"state\": \"attentive uncertainty\", \"intensity\": \"moderate\"}}}, \"notes\": \"No cause, warning, or route history beyond the checked marks is established.\"}",
+  "backend": "host-agent",
+  "runtime": "active-agent-local",
+  "model": "local-session",
+  "completed_at": "2026-12-10T15:11:32.099887+00:00",
+  "elapsed_seconds": null
+}

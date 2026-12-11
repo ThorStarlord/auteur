@@ -1,0 +1,20 @@
+[
+  {
+    "scene_id": "scene_06_01",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "5cb5d1ab6ecca65851fae7dd4d5e5ad517132010c1bdc84d868289eeeff9cec4",
+    "replayed": false,
+    "knowledge_facts": 3,
+    "exit_facts": 5,
+    "candidate_path": ".auteur\\beginner\\scene_realization\\chapter-06\\scene_06_01\\book11-ch06-scene01-20261210.candidate.yaml"
+  },
+  {
+    "scene_id": "scene_06_02",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "4cdba6fce44fc2d44446646527e2ea701a4f960de7e305f81bb5ab84306654de",
+    "replayed": false,
+    "knowledge_facts": 6,
+    "exit_facts": 8,
+    "candidate_path": ".auteur\\beginner\\scene_realization\\chapter-06\\scene_06_02\\book11-ch06-scene02-20261210.candidate.yaml"
+  }
+]

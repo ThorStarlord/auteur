@@ -1,0 +1,48 @@
+{
+  "http_status": 200,
+  "status": "ready",
+  "request_sha256": null,
+  "candidate_keys": [
+    "schema_version",
+    "summary",
+    "elements",
+    "links",
+    "architecture_feedback",
+    "open_questions"
+  ],
+  "candidate_summary": "A small noncanonical scene prototype lets the mapmaker and returning sibling inspect recorded, provisional and blank chart marks together before the next tide. The current Mystery lens supports clear comparison without assigning a cause; the selected Fantasy lens keeps the charts worth attending to beyond clue delivery. The prototype ends before the sharing decision. Its tradeoff is an explanatory pause that may narrow the charts? wonder if the distinctions dominate the scene.",
+  "source_architecture_request_sha256": "b4b444454d89b207b871d80d250849c7c2e5dd94b260a5d8356e0bc36718f36f",
+  "context_ref": "inquiry_alternative:d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd#h1",
+  "pack_sources": [
+    {
+      "pack_id": "mystery",
+      "version": "0.2.0",
+      "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc",
+      "source_ref": "auteur.genre_packs:data/mystery/0.2.0.yaml"
+    },
+    {
+      "pack_id": "fantasy",
+      "version": "0.2.0",
+      "content_hash": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14",
+      "source_ref": "auteur.genre_packs:data/fantasy/0.2.0.yaml"
+    }
+  ],
+  "realization_elements": [
+    {
+      "id": "three_inks_no_culprit",
+      "kind": "scene",
+      "title": "Three inks, no culprit",
+      "architecture_refs": [
+        "chart_evidence_thread",
+        "charts_wonder"
+      ],
+      "context_refs": [
+        "inquiry_alternative:d7490639b30c1767f46ded4e8c4d4b1e4799687d6c2f170a1dacd41bd986c1fd#h1"
+      ]
+    }
+  ],
+  "open_questions": [
+    "What caused the changing chart pattern remains unresolved.",
+    "What the sibling needs from the old route, and what the mapmaker will share before the next tide, remain unresolved."
+  ]
+}

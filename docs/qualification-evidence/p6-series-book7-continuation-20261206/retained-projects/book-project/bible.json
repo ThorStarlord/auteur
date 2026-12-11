@@ -1,0 +1,27 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez's controlled refill traces an unexplained water loss to a fracture beneath the overflow. Nessa's fresh, one-day offer ends with the inspection; the record names the measured seep and interval without identifying a resident or assigning future verification.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:46215cb1ddd7627040c512579d3b99f97b4f0910774b3e2070a59b8ba5482190"
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Inez's controlled refill traces an unexplained water loss to a fracture beneath the overflow. Nessa's fresh, one-day offer ends with the inspection; the record names the measured seep and interval without identifying a resident or assigning future verification.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707"
+    }
+  ],
+  "realized_tension": [
+    8
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter18-length-revision-20261208",
+  "chapter_index": 18,
+  "candidate_id": "chapter-18-c4-chapter18-length-revision-20261208",
+  "source_fingerprint": "e3488d59447ae2763f1b6bd304957fd684000c300ded0c868982cc059565f5fc",
+  "request_id": "chapter-18-c4-chapter18-length-revision-20261208:72a6b98611ebd1b4",
+  "request_sha256": "72a6b98611ebd1b44b07f1f6772d627d31eb851fe0bac72c27e8c4ba09a65465",
+  "artistic_goal": "Expand the 1,707-word draft into the 2,880–4,320-word project band by deepening Lysa’s distinction between her observation and the master’s reported basis, the practical custody and attribution of each record, and the unresolved documentary question. Preserve the accepted two-scene plan and all facts. Add no event, evidence, named character, chart explanation, future safety claim, or decision outside the master’s authority.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "a19c64d3cb24a6b9ede888ae5a5350d6f39ece5c8c08459e2f56912e37a29d69",
+  "response_sha256": "13b8b06a140b7d203d6c8dcee653b94355342462001cd3847ba7105837dac44d",
+  "response_file": "c4-chapter18-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

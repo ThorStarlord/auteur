@@ -1,0 +1,361 @@
+{
+  "complex_emotions": [
+    {
+      "basic_emotions": [
+        "surprise",
+        "joy"
+      ],
+      "context": "The reader understands the fair answer and sees neighbors respond with care without converting the resident's choice into a public claim.",
+      "id": "tender_recognition",
+      "title": "Tender recognition"
+    },
+    {
+      "basic_emotions": [
+        "joy",
+        "fear"
+      ],
+      "context": "Confidence grows because neighbors respect the limits of what an offer says, even while the reader remains aware that future care is not guaranteed.",
+      "id": "earned_trust",
+      "title": "Earned trust"
+    }
+  ],
+  "emotion_targets": [
+    {
+      "aesthetic_strategy": "Present the relevant record or physical clue plainly and let the reader compare the evidence before its explanation.",
+      "eliciting_condition": "A precise discrepancy admits more than one fair reading of a record, time boundary or physical setting.",
+      "emotion": "surprise",
+      "id": "curiosity",
+      "intended_effect": "Invite curiosity about what the evidence establishes across a shared practice or local physical system.",
+      "provenance": "author_declared",
+      "role": "primary"
+    },
+    {
+      "aesthetic_strategy": "Keep pressure concrete and proportionate; distinguish evidence about people from evidence about a mechanical setting.",
+      "eliciting_condition": "A misread offer boundary can pressure a resident, while an unresolved physical fault can expose shared space to damage.",
+      "emotion": "fear",
+      "id": "unease",
+      "intended_effect": "Make concern about practical consequences felt without encouraging unsupported blame or treating consensual care as sinister.",
+      "provenance": "author_declared",
+      "role": "supporting"
+    },
+    {
+      "aesthetic_strategy": "Make the decisive comparison visible before the local resolution, with its scope kept clear.",
+      "eliciting_condition": "A fair clue connects a stated interval or a fixed datum to the apparent mismatch.",
+      "emotion": "surprise",
+      "id": "recognition",
+      "intended_effect": "Give the reader the pleasure of seeing how earlier evidence explains the local discrepancy.",
+      "provenance": "author_declared",
+      "role": "supporting"
+    },
+    {
+      "id": "earned_relief",
+      "emotion": "joy",
+      "role": "local",
+      "intended_effect": "Let the reader feel earned relief when physical evidence explains the gate reset and a bounded test supports a proportionate repair.",
+      "eliciting_condition": "The accepted Book 7 direction moves from curiosity through concern to earned relief as the fixed datum and alignment scratch explain the copied mark.",
+      "aesthetic_strategy": "Show the physical comparison before the test outcome, then keep the equipment record separate from anyone's offer or availability.",
+      "provenance": "author_declared"
+    }
+  ],
+  "genre_contracts": [
+    {
+      "aesthetic_strategies": [
+        "Make dates, counts, settings and physical reference points readable as clues.",
+        "Keep identities and reasons private when they are not needed to solve the local question.",
+        "For Book 7, show the fixed datum and copied mark before the bounded test result.",
+        "Allow social tenderness and practical ingenuity alongside intellectual satisfaction."
+      ],
+      "complex_emotion_ids": [
+        "tender_recognition",
+        "earned_trust"
+      ],
+      "emotion_target_ids": [
+        "curiosity",
+        "unease",
+        "recognition",
+        "earned_relief"
+      ],
+      "genre_node_id": "mystery_genre",
+      "narrative_engine": "A bounded discrepancy in a shared practice or local system prompts fair inquiry. Evidence resolves the specific question, and the answer changes the relevant practice or setting without turning consensual care into a villain or a mechanical mismatch into human fault.",
+      "payoff_expectations": [
+        "Each Book resolves its central local mystery through evidence available to the reader.",
+        "The answer preserves resident choice and never implies that an expired offer renews itself.",
+        "Book 7 distinguishes equipment evidence from claims about a resident's consent or availability.",
+        "A changed practice or setting carries local learning forward without closing the accepted ongoing Series."
+      ],
+      "role": "governing",
+      "structural_pattern": "Establish the precise discrepancy, expose competing plausible readings, let a visible time-bound or physical clue test them, reveal the interval or mechanism that explains the mismatch, then make a proportionate change while preserving resident choice.",
+      "trope_function_refs": [
+        {
+          "function_index": 0,
+          "trope_node_id": "fair_time_clue"
+        },
+        {
+          "function_index": 1,
+          "trope_node_id": "bounded_public_record"
+        },
+        {
+          "function_index": 2,
+          "trope_node_id": "fixed_datum_clue"
+        }
+      ],
+      "trope_functions": [
+        "Fairly seeded time-bound evidence lets the reader reconstruct which interval an offer covered.",
+        "A shared record makes current coverage and open intervals distinguishable without identifying the person who offered care.",
+        "In Book 7, a retained alignment scratch and fixed datum make the copied paint mark distinguishable so the reader can infer the physical reset."
+      ]
+    }
+  ],
+  "genre_interactions": [],
+  "interpretations": [],
+  "links": [
+    {
+      "function": "is structured as",
+      "id": "engine_uses_mystery",
+      "source": "local_mystery_engine",
+      "target": "mystery_genre"
+    },
+    {
+      "function": "repeatedly tests",
+      "id": "engine_tracks_intervals",
+      "source": "local_mystery_engine",
+      "target": "offer_interval_thread"
+    },
+    {
+      "function": "makes concrete",
+      "id": "thread_protects_choice",
+      "source": "offer_interval_thread",
+      "target": "resident_choice_theme"
+    },
+    {
+      "function": "enables fair inference in",
+      "id": "clue_supports_fairness",
+      "source": "fair_time_clue",
+      "target": "mystery_genre"
+    },
+    {
+      "function": "supports",
+      "id": "record_preserves_privacy",
+      "source": "bounded_public_record",
+      "target": "resident_choice_theme"
+    },
+    {
+      "function": "elicits and resolves",
+      "id": "engine_builds_curiosity",
+      "source": "local_mystery_engine",
+      "target": "curious_reader"
+    },
+    {
+      "id": "engine_uses_fixed_datum",
+      "source": "local_mystery_engine",
+      "target": "fixed_datum_clue",
+      "function": "tests the mechanism through physical evidence"
+    },
+    {
+      "id": "datum_clue_supports_fairness",
+      "source": "fixed_datum_clue",
+      "target": "mystery_genre",
+      "function": "lets the reader infer the equipment cause"
+    },
+    {
+      "id": "datum_keeps_choice_separate",
+      "source": "fixed_datum_clue",
+      "target": "resident_choice_theme",
+      "function": "separates mechanism proof from consent"
+    },
+    {
+      "id": "datum_builds_earned_relief",
+      "source": "fixed_datum_clue",
+      "target": "curious_reader",
+      "function": "turns close comparison into earned relief"
+    }
+  ],
+  "nodes": [
+    {
+      "category": "engine",
+      "id": "local_mystery_engine",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "Main Series engine. Neighbors want to explain a discrepancy in a shared practice or system. Partial evidence, privacy, safety and limits on authority resist an easy answer. They test what the evidence establishes, resolve each local question fairly, and make a proportionate change without turning consensual care into wrongdoing or a mechanical mismatch into human fault. Books 1 through 6 work through care records and offer intervals; the accepted Book 7 Direction extends this engine to a physical flood-gate setting question. The Series remains open to later bounded mysteries.",
+      "title": "Fair bounded local mystery"
+    },
+    {
+      "category": "genre",
+      "id": "mystery_genre",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "The Series Direction promises a fair, bounded mystery in every Book; its answer must be inferable from evidence presented in the story.",
+      "title": "Fair-play mystery"
+    },
+    {
+      "category": "thread",
+      "id": "offer_interval_thread",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "Want: distinguish a current offer from an expired or future interval. Resistance: an accurate old count can look current after its date boundary passes, while identities and reasons remain private. Conflict: neighbors must determine what a shared record supports without assuming renewal or asking for disclosure. Stakes: someone may be left waiting or pressured to reveal private information. Change: the Books make consent specific, current and resident-controlled. Books 3 through 6 develop this local thread; Book 6 shows an uncovered interval and a later invitation that does not cover it. Book 7's physical equipment question does not revive that thread as a coverage dispute or establish anyone's current availability.",
+      "title": "Purpose and interval of care"
+    },
+    {
+      "category": "theme",
+      "id": "resident_choice_theme",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "Shared practices can make care dependable only when affected residents retain choice, private details stay private, and an end date does not renew itself. A physical setting or repair record does not establish a person's consent or availability.",
+      "title": "Care with resident-controlled choice"
+    },
+    {
+      "category": "trope",
+      "id": "fair_time_clue",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "A visible date and status mark lets readers reconstruct which interval an offer covered. In Book 6, the evidence must distinguish an uncovered open square from a separate later invitation without revealing a resident's identity or reason.",
+      "title": "Fair time-bound clue"
+    },
+    {
+      "category": "trope",
+      "id": "bounded_public_record",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "A shared record distinguishes covered intervals, open squares and later invitations without exposing who offered help or why; an open invitation is not coverage or a promise.",
+      "title": "Bounded public record"
+    },
+    {
+      "category": "reader_experience",
+      "id": "curious_reader",
+      "parent_id": null,
+      "scope": "series",
+      "summary": "Across the Series, the reader follows evidence from curiosity through unease to recognition, then feels tenderness and earned trust as neighbors preserve clarity and choice. In Book 7, curiosity deepens into concern and recognition, then earned relief through practical ingenuity.",
+      "title": "Curiosity moving toward recognition"
+    },
+    {
+      "id": "fixed_datum_clue",
+      "title": "Fixed datum and copied mark",
+      "category": "trope",
+      "summary": "In the accepted Book 7 Direction, a retained alignment scratch and the fixed gate datum can be compared with a copied paint mark. Their difference makes the proposed stop-collar answer inferable through a bounded one-tide test. This is a Book 7 local clue, not a Series-wide recurring equipment rule or evidence about people's intentions or availability.",
+      "scope": "book",
+      "parent_id": null
+    }
+  ],
+  "open_question_ids": [
+    "q-shared-practice-after-resolution",
+    "q-later-invitation-remains-open"
+  ],
+  "open_questions": [
+    "Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?",
+    "How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?"
+  ],
+  "opportunities": [],
+  "phases": [
+    {
+      "aesthetic": "Keep the relevant object, date or count legible without exposing a resident.",
+      "genre_activations": [],
+      "genres": [
+        {
+          "genre": "mystery",
+          "role": "governing"
+        }
+      ],
+      "id": "discrepancy",
+      "narrative_function": "Each Book begins with a local discrepancy that can be answered fairly from available evidence.",
+      "order": 1,
+      "parallel_with": [],
+      "reader_experience": "Curiosity: a record or shared practice invites a precise question.",
+      "scope": "series",
+      "title": "A bounded discrepancy",
+      "transition": "A precise mismatch in a shared practice or system makes the relevant time, authority or physical setting matter."
+    },
+    {
+      "aesthetic": "Make temporal and procedural clues concrete; let privacy remain a real boundary.",
+      "genre_activations": [],
+      "genres": [
+        {
+          "genre": "mystery",
+          "role": "governing"
+        }
+      ],
+      "id": "fair_inquiry",
+      "narrative_function": "Neighbors distinguish what evidence establishes about the local practice, people or equipment from what it cannot establish about identity, motive, consent or future availability.",
+      "order": 2,
+      "parallel_with": [],
+      "reader_experience": "Unease without easy accusation; the reader tests plausible explanations alongside the neighbors.",
+      "scope": "series",
+      "title": "Inquiry within privacy",
+      "transition": "A fair clue resolves the local question without turning consensual care into wrongdoing or a mechanical mismatch into human fault."
+    },
+    {
+      "aesthetic": "Use intimate social observation and a visible, proportionate correction.",
+      "genre_activations": [],
+      "genres": [
+        {
+          "genre": "mystery",
+          "role": "governing"
+        }
+      ],
+      "id": "practice_changes",
+      "narrative_function": "The answer changes a shared practice or setting proportionately while preserving the affected resident's choice and keeping private details out of public view.",
+      "order": 3,
+      "parallel_with": [],
+      "reader_experience": "Recognition, followed by tenderness and earned trust.",
+      "scope": "series",
+      "title": "A practice changes",
+      "transition": "The local mystery closes and its learning can inform later Books without becoming a standing promise."
+    },
+    {
+      "aesthetic": "Keep the ending clear about dates and choices, restrained about identity, and open to further local mysteries.",
+      "genre_activations": [],
+      "genres": [
+        {
+          "genre": "mystery",
+          "role": "locally_dominant"
+        }
+      ],
+      "id": "current_arc_culmination",
+      "narrative_function": "The accepted Book 6 work distinguishes an uncovered interval from a separate later invitation that supplies no coverage or promise. Any future interval requires a fresh dated offer; the resident's name and reason remain private. This is the boundary of the current offer-and-interval arc, not an ending for the accepted ongoing Series Direction.",
+      "order": 4,
+      "parallel_with": [],
+      "reader_experience": "Recognition that an uncovered interval and a later invitation are distinct, followed by tenderness and earned trust without easy accusation or false certainty.",
+      "scope": "series",
+      "title": "Book 6 brings the offer arc to a boundary",
+      "transition": "The ongoing Series carries its fair-evidence and resident-choice engine into a distinct later local question, without treating an earlier offer as current consent."
+    },
+    {
+      "id": "book7_physical_mystery",
+      "title": "Book 7 tests a physical setting",
+      "order": 5,
+      "scope": "series",
+      "genres": [
+        {
+          "genre": "mystery",
+          "role": "governing"
+        }
+      ],
+      "genre_activations": [
+        {
+          "genre_node_id": "mystery_genre",
+          "basic_emotions": [
+            "surprise",
+            "fear",
+            "joy"
+          ],
+          "trope_functions": [
+            "A retained alignment scratch and the fixed equipment datum distinguish the copied paint mark, making the accepted Book 7 collar answer inferable through a bounded one-tide test."
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "fixed_datum_clue"
+            }
+          ],
+          "structural_function": "The accepted Book 7 Direction carries the same fair-inference engine from offer records to a physical flood-gate reset. Equipment state remains distinct from resident consent and availability; the mechanism stays local to this Book."
+        }
+      ],
+      "reader_experience": "Curiosity deepens into concern and recognition, then earned relief through practical ingenuity; tenderness and trust remain possible.",
+      "aesthetic": "Make the fixed datum, copied paint mark and alignment evidence legible before the test result; keep the test bounded and private reasons outside the explanation.",
+      "narrative_function": "After Book 6 brings the offer-and-interval thread to its local boundary, Book 7 uses a distinct equipment-setting discrepancy to continue the fair local-mystery engine. The accepted Direction supplies the proposed collar mechanism and one-tide test. This extends the kind of evidence the Series can use without establishing a recurring equipment arc, a new cast, or an ending.",
+      "transition": "The Book 7 check can improve this local setting while the Series stays open to later fair mysteries; past offers remain bounded to their own purpose and interval.",
+      "parallel_with": []
+    }
+  ],
+  "schema_version": 2,
+  "summary": "Rooms in Common is a continuing Series of fair, bounded mysteries in one shared building. A single local-mystery engine lets neighbors test discrepancies in shared practices or systems against evidence the reader can follow, while keeping private details and resident choices protected. Books 1 through 6 develop the offer-and-interval thread; Book 6 brings that local arc to an uncovered interval and a separate, unpromised invitation. The accepted Book 7 Direction extends the same engine to a physical flood-gate setting discrepancy: the fixed datum and copied paint mark make the proposed collar answer inferable. This is a Book-local evidence mechanism, not a new Series-wide equipment arc or a claim about anyone's availability. The Series Direction remains ongoing. The Series reader movement remains curiosity, unease and recognition with tenderness and earned trust; Book 7 locally moves from curiosity through concern to earned relief and practical ingenuity."
+}

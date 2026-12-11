@@ -1,0 +1,83 @@
+{
+  "source_head": "be552e69fc70e61ef42de361ac3aeb6031247631",
+  "inspections": [
+    {
+      "scene_id": "begin-the-correction-window",
+      "argv": [
+        "expression",
+        "inspect",
+        "begin-the-correction-window:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-begin-the-correction-window-inspect.stdout.txt",
+        "bytes": 2156,
+        "sha256": "0750d2f4d64553f5aeb891eac040d3e2e70bccb165f4f4861da90015588509b9"
+      },
+      "stderr": {
+        "path": "chapter9-expression-begin-the-correction-window-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "inspection_result": {
+        "freshness": "fresh",
+        "health": "valid",
+        "validation_findings": []
+      }
+    },
+    {
+      "scene_id": "realign-to-the-fixed-datum",
+      "argv": [
+        "expression",
+        "inspect",
+        "realign-to-the-fixed-datum:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-inspect.stdout.txt",
+        "bytes": 2175,
+        "sha256": "bfb99994f82d4f9fe389a40a16bc85fb007221e7df2cda323ccd340df3b2d977"
+      },
+      "stderr": {
+        "path": "chapter9-expression-realign-to-the-fixed-datum-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "inspection_result": {
+        "freshness": "fresh",
+        "health": "valid",
+        "validation_findings": []
+      }
+    },
+    {
+      "scene_id": "close-without-testing",
+      "argv": [
+        "expression",
+        "inspect",
+        "close-without-testing:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter9-expression-close-without-testing-inspect.stdout.txt",
+        "bytes": 2125,
+        "sha256": "746157fbd687c213bd9b0110343df002b5253ef552562f48d25dd0f6259f4e1c"
+      },
+      "stderr": {
+        "path": "chapter9-expression-close-without-testing-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      },
+      "inspection_result": {
+        "freshness": "fresh",
+        "health": "valid",
+        "validation_findings": []
+      }
+    }
+  ]
+}

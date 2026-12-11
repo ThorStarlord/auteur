@@ -1,0 +1,27 @@
+id: hold-to-the-fixed-datum
+chapter_id: chapter_22
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Public harbor path, at the high tide crest
+goal: Record the local gate during the tide with a reference that can be checked.
+opposition: Water is near the shared stores and the copied bracket mark still looks like an exact
+  setting.
+turn: At the crest, Davin sees the collar remains aligned with the gate fixed datum.
+decision: Davin records the visible position and interval from the public path without entering
+  or adjusting the gate.
+outcome: The local gate remains aligned and the stores stay dry for this natural observation;
+  later performance remains unknown.
+knowledge:
+- The current observation is from the public path during one natural tide.
+- The fixed datum, rather than the copied bracket mark, is the reference.
+- The collar remains aligned through the observed interval.
+- Water remains short of the stores during this tide.
+- No service-area entry or adjustment occurred.
+emotional_changes:
+- 'Davin: pressured by a request for a single checked status -> relieved that the fixed reference
+  gives him a bounded result he can record.'
+arc_realizations:
+- Davin offers an auditable equipment note whose reference, interval, and limits are explicit.
+- Mara states what the dated test establishes and what it cannot establish about people.

@@ -1,0 +1,43 @@
+artifact_id: take-the-questions-back
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:b383f0111e047cf6300ac37e5b7227e832f7fa2ba922e4be360260b3776dca59
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_17
+  projected_hash: sha256:e6ffc9897df6966e7b0c3efa5d6cd895f37c0b7837dbcb0d164b7d0f7ae9289d
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_17
+  revision: null
+- artifact_id: chapter_17
+  artifact_type: chapter_outline
+  path: chapters\17\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:f1583f90f072670ac5a23df8ea175a796dd75b422ce52212e8cb94efac5c47ec
+  full_content_hash: sha256:f1583f90f072670ac5a23df8ea175a796dd75b422ce52212e8cb94efac5c47ec
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

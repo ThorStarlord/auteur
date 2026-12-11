@@ -1,0 +1,10 @@
+{
+  "http_status": 200,
+  "status": "ready",
+  "request_sha256": "c392ddbc3dbc1c914df7abb2772d037712923eff46e0394cd695b97a7bff5278",
+  "rendered_candidate_nodes": 13,
+  "selected_node_visible": true,
+  "stable_key_language_in_page": true,
+  "page_errors": [],
+  "browser_url": "http://127.0.0.1:64077/studio.html?canvas=canvas-mxgq4h70-1"
+}

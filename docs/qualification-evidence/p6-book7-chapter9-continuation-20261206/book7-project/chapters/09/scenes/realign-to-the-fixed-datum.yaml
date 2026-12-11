@@ -1,0 +1,21 @@
+id: realign-to-the-fixed-datum
+chapter_id: chapter_09
+participants:
+- davin
+- mara
+pov_character_id: davin
+location: Harbor flood gate, retaining collar
+goal: Set the retaining collar against the gate's fixed datum.
+opposition: The copied bracket mark previously substituted for the fixed reference, and this visit allows only one specified adjustment.
+turn: The qualified inspector aligns the collar with the retained scratch on the fixed datum.
+decision: Davin records the before-and-after positions while Mara confirms no other equipment or gate control is touched.
+outcome: One authorized collar adjustment is complete; no pressure test or gate operation has been performed.
+knowledge:
+- The copied paint mark belongs to the replaceable bracket, not the gate's fixed datum.
+- The collar has been realigned to the retained fixed datum.
+- The visit does not include a pressure test or gate operation.
+emotional_changes:
+- 'Davin: concerned that a precise adjustment could be confused with lasting proof -> confident the record separates the correction from its untested next-tide result'
+arc_realizations:
+- Davin records a physical adjustment against a named reference.
+- Mara confines the intervention to the approved collar setting.

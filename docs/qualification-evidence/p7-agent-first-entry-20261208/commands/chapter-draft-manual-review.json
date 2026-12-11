@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-12-08T20:22:06.070033+00:00",
+  "reviewer": "active coding agent acting as simulated author for disposable project",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "candidate": "chapters/01/draft_v1.md",
+  "manual_observations": {
+    "word_count": 2935,
+    "within_20_percent_target": true,
+    "one_scene_outline": true,
+    "vision_character_present": true,
+    "family_communication_present": true,
+    "cause_explicitly_unestablished": true,
+    "culprit_not_selected": true,
+    "launch_outcome_open": true,
+    "no_markdown_heading": true,
+    "candidate_sha256": "f0c21b26565d0010b34b39e25b51cb1704ddfea1f9742d03546f1ad53dc2395e",
+    "meta_candidate_matches": true,
+    "automated_critic_review": "not run; no provider call made"
+  },
+  "disposition": "Accept this Chapter 1 draft in the disposable project through the existing latest-draft acceptance owner. The chart cause and launch outcome remain unresolved."
+}

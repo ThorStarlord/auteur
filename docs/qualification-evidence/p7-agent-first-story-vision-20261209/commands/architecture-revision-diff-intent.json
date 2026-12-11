@@ -1,0 +1,31 @@
+{
+  "changed_nodes": [
+    "blank_route_trope",
+    "chart_evidence_thread",
+    "negative_space",
+    "recurring_chart_engine"
+  ],
+  "unchanged_nodes": [
+    "charts_wonder",
+    "earned_hope",
+    "festival_pressure_engine",
+    "mystery_contract",
+    "old_route_request_trope",
+    "pattern_to_choice_structure",
+    "shared_knowledge_theme",
+    "trust_disclosure_thread",
+    "unease_around_trust"
+  ],
+  "changed_phases": [
+    "chart_pattern",
+    "compare_route_records",
+    "face_the_sharing_choice"
+  ],
+  "unchanged_open_question_ids": [
+    "q-chart-pattern-cause",
+    "q-sibling-route-need"
+  ],
+  "new_link_ids": [
+    "chart-marks-clarify-evidence"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "candidate_id": "request-a-correction-window:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "request-a-correction-window",
+    "revision": 1,
+    "content_hash": "sha256:d571c1d5680554abbfa1a8f18cfa0ee6e010c2c8732210e58fdbeae94ea77ec2",
+    "path": "chapters\\08\\scenes\\request-a-correction-window.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:a2d97ab2c3e4bf2935f9174fabfe1938cd7f9bc2a2075cd5a117631d0146c6f0"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Obtain one fresh, monitored collar-realignment authorization without implying future access.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:8aa13ce76f0db86870db82c07a924747826cf2fa980863c740968ee6cd8dfa03",
+  "generated_at": "2026-12-06T18:23:12.691852+00:00",
+  "accepted_at": "2026-12-06T18:24:09.453299+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

@@ -16,6 +16,8 @@ def test_book_orientation_is_primary_and_technical_details_are_progressive() -> 
         'id="book-needs-attention"',
         'id="book-next-story-action"',
         'id="book-open-current-chapter"',
+        'id="book-review-copy"',
+        'id="book-review-copy-status"',
     ):
         assert token in html
 
@@ -31,6 +33,7 @@ def test_book_orientation_is_primary_and_technical_details_are_progressive() -> 
         "progress.needs_attention",
         "progress.next_story_action",
         "progress.next_action_chapter",
+        "downloadBookReviewCopy",
     ):
         assert token in app
 

@@ -1,0 +1,117 @@
+{
+  "project": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m2-scene-handoff-20261208\\project",
+  "gathered_at": "2026-12-08T17:14:03.878095+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "other",
+    "medium": "novel",
+    "title": "The unraveling case"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 25
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 5,
+    "total": 6
+  },
+  "scenes": {
+    "total": 1,
+    "accepted": 1
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The unraveling case"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 5 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "1 of 1 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "1 chapters with content"
+    },
+    "reasoning": {
+      "complete": false,
+      "detail": "1 of 25 planned Chapters accepted"
+    },
+    "reconciliation": {
+      "complete": false,
+      "detail": "not_started"
+    },
+    "acceptance": {
+      "complete": false,
+      "detail": "0 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 3)"
+    },
+    "publishing": {
+      "complete": true,
+      "detail": "published (html, epub)"
+    }
+  },
+  "current_stage": "reasoning",
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 1
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 3)",
+    "manuscript": "exists (book_v003.md)",
+    "acceptances": 0,
+    "completions": 0,
+    "latest_acceptance": null,
+    "latest_completion": null,
+    "accepted": true,
+    "proposal": null,
+    "accepted_at": "2026-12-08T17:01:22.331321+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-08T17:01:48.984612+00:00"
+    }
+  },
+  "series": null,
+  "beginner_workspace": {
+    "status": "chapter_accepted",
+    "workspace_id": "workspace-m1-same-project",
+    "title": "Before the river gates open at dawn, apprentice watchmaker Iri finds\u2026",
+    "session_version": 19,
+    "accepted_milestones": [
+      "story_direction",
+      "story_identity",
+      "whole_story_structure"
+    ],
+    "chapter_index": 1
+  },
+  "reconciliation": {
+    "status": "not_started",
+    "inspection": null,
+    "publication": null,
+    "acceptance": null,
+    "completion": null
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": "auteur expression inspect-book-manuscript <manuscript> --against <book_id> --project H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m2-scene-handoff-20261208\\project"
+}

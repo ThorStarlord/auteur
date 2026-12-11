@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Scripts\\python.exe",
+    "-m",
+    "auteur.cli",
+    "workflow",
+    "next",
+    ".",
+    "--json"
+  ],
+  "cwd": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-discovery-chapter-continuation-20261207\\project",
+  "returncode": 0,
+  "stdout": "{\n  \"action\": \"WorkflowAction(label='Seed blueprint from identity', command='auteur blueprint seed story_identity.yaml --output blueprint.yaml', authority=<AuthorityLevel.DERIVED_ARTIFACT: 'derived_artifact'>, description='Compile identity into a blueprint skeleton.', auto_executable=False)\",\n  \"executed\": false,\n  \"alerts\": [],\n  \"action_details\": {\n    \"label\": \"Seed blueprint from identity\",\n    \"command\": \"auteur blueprint seed story_identity.yaml --output blueprint.yaml\",\n    \"authority\": \"derived_artifact\",\n    \"description\": \"Compile identity into a blueprint skeleton.\",\n    \"auto_executable\": false\n  }\n}\n",
+  "stderr": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n"
+}

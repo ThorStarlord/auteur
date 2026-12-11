@@ -1,0 +1,40 @@
+{
+  "scene_03_01": {
+    "chapter_index": 3,
+    "scene_id": "scene_03_01",
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:39d893c81504344700f822b8a0746826ab1fe82b188a2a51cd114b0613e8937c",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  "scene_03_02": {
+    "chapter_index": 3,
+    "scene_id": "scene_03_02",
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:7a4f3bca32f3279de304475098b46059cc5a9bad1b6b6f39855469a90dc3b2fc",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  "projection": {
+    "scenes": [
+      {
+        "scene_id": "scene_03_01",
+        "status": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "candidate_status": "accepted"
+      },
+      {
+        "scene_id": "scene_03_02",
+        "status": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "candidate_status": "accepted"
+      }
+    ]
+  }
+}

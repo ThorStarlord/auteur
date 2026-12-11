@@ -1,0 +1,29 @@
+[
+  {
+    "operation_id": "47b796798b17476b9d3a63390ba5bd09",
+    "target_artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+    "candidate_id": "composed:4240f679dda035a5e33cce56a76595e34a0415974f3ff0b1e3ef1a04f9ff7544",
+    "status": "started",
+    "error": "",
+    "command_id": "accept-revised-identity-mxhltoub-1",
+    "result": null,
+    "recorded_at": "2026-12-10T13:40:09.467488+00:00"
+  },
+  {
+    "operation_id": "47b796798b17476b9d3a63390ba5bd09",
+    "target_artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+    "candidate_id": "composed:4240f679dda035a5e33cce56a76595e34a0415974f3ff0b1e3ef1a04f9ff7544",
+    "status": "completed",
+    "error": "",
+    "command_id": "accept-revised-identity-mxhltoub-1",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-mapmaker-c2-grounded-v4:story_identity",
+      "canonical_artifact_id": "story_identity",
+      "fingerprint": "sha256:d41ce51b62eb2a43b70ce8264d370f7ecc35fb97d012b4c451cb87445e428495",
+      "milestone": "story_identity",
+      "revision": 2
+    },
+    "recorded_at": "2026-12-10T13:40:09.503698+00:00"
+  }
+]

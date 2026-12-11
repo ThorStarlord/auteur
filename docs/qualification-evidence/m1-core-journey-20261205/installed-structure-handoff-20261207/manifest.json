@@ -1,0 +1,390 @@
+{
+  "record": "installed-structure-handoff-20261207-manifest",
+  "files": [
+    {
+      "path": "commands/00-health.json",
+      "bytes": 304,
+      "sha256": "45a21da1242b5b2f1b276c5adc0384c9530373c5ce551bd1ec53b979a53a2ab3"
+    },
+    {
+      "path": "commands/00a-beginner-html.json",
+      "bytes": 421,
+      "sha256": "43f7db336907a8266c664914f5b64a8163d73b3a58df8d3e5d5fb277f4ef7cf1"
+    },
+    {
+      "path": "commands/00b-browser-app.json",
+      "bytes": 421,
+      "sha256": "91e8772d4c6a9b5571299b1e9c7ff74ed756f7199e79c334b61d82ef85b2e83c"
+    },
+    {
+      "path": "commands/01-continue-architecture.json",
+      "bytes": 14573,
+      "sha256": "ee48553a5edfd5850280f496e5268f87ee3cfde8f421ba649c2c5b1987369540"
+    },
+    {
+      "path": "commands/01-create.json",
+      "bytes": 21772,
+      "sha256": "36ce53ea6ee755d0d3b96c951126301dda1778259fe579611569d040dc2301c2"
+    },
+    {
+      "path": "commands/02-select-direction.json",
+      "bytes": 14827,
+      "sha256": "2baee34f7edeaa7e8b808357bce9002a9b065ee3852ca6a654b1dc9637426a60"
+    },
+    {
+      "path": "commands/03-accept-direction.json",
+      "bytes": 35630,
+      "sha256": "7c2c9d16f15e7337e2dc5ce32726246c3158fd933fe6985c3e0bebeffe463205"
+    },
+    {
+      "path": "commands/04-accept-identity.json",
+      "bytes": 49671,
+      "sha256": "e40cb28dfd2102c5f6800ca03a285067a88ee0f1584f033c999dfb52470e9165"
+    },
+    {
+      "path": "commands/05-select.json",
+      "bytes": 51844,
+      "sha256": "a11578ec1f93920a8b5e037b7720ad2eb156e8cf5fe092e3ae798b6fbd8b53d0"
+    },
+    {
+      "path": "commands/06-continue.json",
+      "bytes": 50327,
+      "sha256": "5167ca0146abe426f30761d8ad8a12e661d59fb1a71a0416654392690df0eebe"
+    },
+    {
+      "path": "commands/07-select.json",
+      "bytes": 51933,
+      "sha256": "f00fcee795af725dc160e0c16d6e6f9c099160d1587f88fd802acd1297b7c90c"
+    },
+    {
+      "path": "commands/08-continue.json",
+      "bytes": 50777,
+      "sha256": "b7d93d02860d6ec867c5423748066b47b44b62f5710da80f7b473d347832513f"
+    },
+    {
+      "path": "commands/09-select.json",
+      "bytes": 52543,
+      "sha256": "61bd0943e88da1ada0580e2f50c9ba6d56ae84ec3b76fcd14414895f85e9b7ba"
+    },
+    {
+      "path": "commands/10-continue.json",
+      "bytes": 52480,
+      "sha256": "b323b97e913d559e450f2c39bf12b257effa345b41f45738657c2d129a54d516"
+    },
+    {
+      "path": "commands/11-open-review.json",
+      "bytes": 52441,
+      "sha256": "14f51803c25b2e633958db41a4d735fb5ad5cef907e71d2b9f9ed59c83dce217"
+    },
+    {
+      "path": "commands/12-accept-structure.json",
+      "bytes": 53340,
+      "sha256": "2eaff554065258b34c8f27b42bc85cf027299e9c27dacabdc195d4c56bcac226"
+    },
+    {
+      "path": "commands/13-propose-outline.json",
+      "bytes": 54816,
+      "sha256": "75a63b3a1c4e505b3d59cdea4d03b926af6c1560b0dd7c6987e88cd7137a3ef5"
+    },
+    {
+      "path": "commands/14-accept-outline.json",
+      "bytes": 54813,
+      "sha256": "c48bb6840e10eb2f9e7e24b38f335d398205600835e6a5f58a7aa9547bae4a7f"
+    },
+    {
+      "path": "commands/15-propose-chapter-plan.json",
+      "bytes": 55804,
+      "sha256": "5cc8e6e3c02ca17996433a6d14a5fd963f933cea53ea3f72c2a8eb62e825df80"
+    },
+    {
+      "path": "commands/16-accept-chapter-plan.json",
+      "bytes": 55781,
+      "sha256": "5b520d9d54f0e61887bca5466fa6cdebc13e09940da16371839fffe761a700d1"
+    },
+    {
+      "path": "commands/17-propose-scene-plans.json",
+      "bytes": 57252,
+      "sha256": "fefcba01b0e1ad79d27f93344e81fd29a9719f8bdab1c12eb266fb6b1ab2bebb"
+    },
+    {
+      "path": "commands/18-accept-scene-plans.json",
+      "bytes": 57247,
+      "sha256": "a2e143f656acd838ec7cc6707bb47f2437c384c8b361ff486c0dfb26210b25cd"
+    },
+    {
+      "path": "commands/19-prepare-draft-handoff.json",
+      "bytes": 57640,
+      "sha256": "5b83635a861e808ef26b274955a572ee4e199889019a5e5a0fcb52d0e9f4a1df"
+    },
+    {
+      "path": "commands/99-fresh-process-recovery.json",
+      "bytes": 57419,
+      "sha256": "d3d1ff68dc309938aca7e87ac6c6696f1c6fdfefb7be43c2e971c145889171e5"
+    },
+    {
+      "path": "commands/recovery-summary.json",
+      "bytes": 258,
+      "sha256": "3a7f28330424795e119a17950a037be40b02552398399e6c40b2f1586633e9f3"
+    },
+    {
+      "path": "harness/installed_structure_journey.py",
+      "bytes": 8642,
+      "sha256": "eacf4ae42cc43973c9edfd50a5c79dd9366fc1a4935cd019622cca573f522245"
+    },
+    {
+      "path": "installed-process-state.json",
+      "bytes": 1465,
+      "sha256": "866ec148c5e9b408310fde067e4fbc28dd12d400114ff880ab6f852a8f59cc0f"
+    },
+    {
+      "path": "journey.json",
+      "bytes": 5183,
+      "sha256": "60f19107e8fe970c72fa2fe1f1d32b3bd939d25d4c4b7308b5fb25ef4a9af3b4"
+    },
+    {
+      "path": "owner-records/project/.auteur/acceptance/journal.json",
+      "bytes": 2282,
+      "sha256": "8b35f2e96fe7e68f7913160a77e65bd5c2e6306acc4296b613315a9f47ec7b90"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/candidates/da8d6ff03f96c519600e7b7e277e1eac9bd1f85de1d706eacc97b158e7289264.yaml",
+      "bytes": 4337,
+      "sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/.session.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-chapter-plan-16.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-direction-3.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-identity-4.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-outline-14.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-scene-plans-18.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-accept-structure-12.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-continue-10.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-continue-6.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-continue-8.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-continue-architecture-1.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-create.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-open-review-11.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-prepare-draft-handoff-19.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-propose-chapter-plan-15.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-propose-outline-13.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-propose-scene-plans-17.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-select-5.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-select-7.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-select-9.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/.installed-structure-select-direction-2.json.lock",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-chapter-plan-16.json",
+      "bytes": 363,
+      "sha256": "e92e6be45a6c23a2d27b549392c38caf050ef00022fd247618a910058fd79a7c"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-direction-3.json",
+      "bytes": 1042,
+      "sha256": "7cf2db3266bd7e5a156184b7fcbfe9e26e738ede23ac4d0a9fcddaf5b67262e5"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-identity-4.json",
+      "bytes": 5104,
+      "sha256": "2911f7c7d95b59851eeafb09647dcff41cc9872e94ce299d5463b04fab9f3df3"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-outline-14.json",
+      "bytes": 353,
+      "sha256": "7bc92b4798685c135f90bf5db49126335f86da2fe942b2da86e4d3f47b5b87cd"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-scene-plans-18.json",
+      "bytes": 361,
+      "sha256": "f8928863f04b551071a40bc20bac253df90553cf5e0029ab72fe4eb253280863"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-accept-structure-12.json",
+      "bytes": 1237,
+      "sha256": "74aa748dd0a3d7e948daf2891462123aa42b347aa2ff7324af67dc3d054367b2"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-continue-10.json",
+      "bytes": 445,
+      "sha256": "50dd1d390abc7a51eb746e2a33b04e40c15042b833eca64890de555cffbdb4ff"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-continue-6.json",
+      "bytes": 444,
+      "sha256": "09afe84bed001e1e84ac4d74ee2331335c9f6e0c903e17383d2f8cd960da75d0"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-continue-8.json",
+      "bytes": 443,
+      "sha256": "02dd19d9b5845fb0bb6b01da33178d2f555fd79f708a47f605c5db28492a54c9"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-continue-architecture-1.json",
+      "bytes": 916,
+      "sha256": "1e6b3d7e4d4e155692b3a853b7614dca239376eb67727a8471931e8c504a1f8c"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-create.json",
+      "bytes": 379,
+      "sha256": "e4957708892eee94327c2e7c9099b7b21ee3dceeab26bcb8709c8868f1117e77"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-open-review-11.json",
+      "bytes": 1797,
+      "sha256": "f0d372a16645dd274dbcf018fa3a4a8ca44121da5d197a920c1eb0a01041a993"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-prepare-draft-handoff-19.json",
+      "bytes": 367,
+      "sha256": "5555a6585c99bca54ff1a209dd718f75192d5b98cb26cd7f2d64b98bb320e776"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-propose-chapter-plan-15.json",
+      "bytes": 365,
+      "sha256": "d65af0dccd24d8f1562b4393f7bf3c89ee40e2d3aac9c3e23beef6ec594e8dd0"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-propose-outline-13.json",
+      "bytes": 355,
+      "sha256": "ab7f3a083fbf1455a49a34435bf4f32875179f5b1f7abb11179241e589e866e9"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-propose-scene-plans-17.json",
+      "bytes": 363,
+      "sha256": "3a2b1ab40f3d8eacfcdbd2362789c4f06033fa5295f07a0d4884e041784dcf03"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-select-5.json",
+      "bytes": 507,
+      "sha256": "25e3396d28e1929427bfd64467995231a5cdf7b7fa4894ca3585a66a9bf49e45"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-select-7.json",
+      "bytes": 492,
+      "sha256": "8bfe8addf8fa3a6c918e651bc6689aafcd244fef4009230e980b65a641b73be4"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-select-9.json",
+      "bytes": 516,
+      "sha256": "4e1f4492606dfb88d1c93bf4d5b6ef36887862ad5317848a37ddc357d5ae52c2"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/commands/installed-structure-select-direction-2.json",
+      "bytes": 409,
+      "sha256": "817aefd818d6fc1458f44d0bcff80bc22b0e21341c866382577d933a7fe12bc8"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/journey.json",
+      "bytes": 1768,
+      "sha256": "3c9e3248e1fa9652745377a40b113352f281eed5a0a89a0f11a4b21bdca1d00f"
+    },
+    {
+      "path": "owner-records/project/.auteur/beginner/workspaces/workspace-installed-structure/session.json",
+      "bytes": 21597,
+      "sha256": "0409d2495592b173f819df9c2067abb273a5ec7d92ec7ec06f8ae12eb55de9cd"
+    },
+    {
+      "path": "owner-records/project/.auteur/state/artifacts/revisions/story_identity/000001.yaml",
+      "bytes": 472,
+      "sha256": "5448e5c62555aea06a7c4b9334cc92d8fa8af6e740e4ecbcbd6c77aa908eb9ba"
+    },
+    {
+      "path": "owner-records/project/.auteur/state/artifacts/story_identity.yaml",
+      "bytes": 472,
+      "sha256": "5448e5c62555aea06a7c4b9334cc92d8fa8af6e740e4ecbcbd6c77aa908eb9ba"
+    },
+    {
+      "path": "owner-records/project/story_identity.yaml",
+      "bytes": 4337,
+      "sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2128,
+      "sha256": "827d9902a4bbbf659fec5bddcb1199066b48b6586a53295193822186a52e38a3"
+    }
+  ]
+}

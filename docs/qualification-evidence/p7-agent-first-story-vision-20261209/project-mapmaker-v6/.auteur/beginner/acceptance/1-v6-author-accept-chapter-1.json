@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 1,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "The mapmaker separates dated marks from blank stretches while the sibling asks for the old route before the next tide.",
+      "tension": 3
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "6b8546e6b839eeccc9f44654a9c6f0d762a7b695c7ab260a5ec16623bcf59307",
+  "chapter_index": 1,
+  "command_id": "v6-author-accept-chapter-1",
+  "status": "complete"
+}

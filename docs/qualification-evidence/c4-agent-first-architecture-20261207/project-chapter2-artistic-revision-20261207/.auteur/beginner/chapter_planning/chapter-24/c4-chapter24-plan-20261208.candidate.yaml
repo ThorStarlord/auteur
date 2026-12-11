@@ -1,0 +1,149 @@
+scope: chapter
+chapter_index: 24
+chapter_summary: After the clerk's admission, waiting passengers treat her as responsible
+  for every delay and demand a definitive judgment. Lysa, the master, the clerk, and
+  the keeper separate the clerk's account of drawing the provisional line from the
+  undated transfer and the master's independent sailing decisions, then prepare a
+  note that will remain with both chart sheets. Lysa signs it publicly, accepting
+  that its limits may be read as an excuse while the missing handoff remains open.
+scenes:
+- scene_id: blamed-in-the-office
+  pov_character: Lysa
+  location: ferry office
+  summary: Passengers repeat the clerk's admission as a complete confession and ask
+    Lysa to clear or condemn her. Lysa keeps the direct statement visible while refusing
+    to add a date, motive, or account of the missing transfer that no source supports.
+  key_events:
+  - A passenger points to the posted statement and says the clerk caused the lost
+    crossings.
+  - The clerk confirms that she drew the earlier line as a provisional comparison
+    but cannot place the date or explain how the purpose left the later copy.
+  - Lysa distinguishes the clerk's first-hand account from the missing handoff and
+    the master's earlier sailing decisions.
+  - The master says the clerk's account cannot decide whether the ferry sails at the
+    next window.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: public strain
+- scene_id: two-records
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa, the clerk, the master, and the keeper lay out the earlier sheet,
+    the later copy, the undated use slip, and the departure record. They agree that
+    the existing files preserve the line and the clerk's account but do not join the
+    slip to the copy, so Lysa proposes a separate note that will travel with both
+    sheets.
+  key_events:
+  - The earlier sheet and later copy both carry the pale line; the return slip names
+    the earlier sheet as the copy's source.
+  - The use slip still has no date or receiving mark connecting it to the copy.
+  - The master keeps his present departure record separate from the historical chart
+    and says the next call will rest on a current observation.
+  - Lysa drafts a short attached note that names the clerk's statement, its stated
+    provisional purpose, and the open date and handoff.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 8
+  emotional_tone: careful urgency
+- scene_id: note-that-stays
+  pov_character: Lysa
+  location: ferry office
+  summary: Lysa signs the bounded note and the keeper files a copy with each chart
+    sheet. A passenger calls the record an excuse for the clerk, but Lysa leaves it
+    visible; the master waits for the next present reading and retains the sailing
+    decision.
+  key_events:
+  - The clerk reads the note and confirms that it records her own account without
+    assigning a date or motive.
+  - Lysa signs the note and leaves it attached to the earlier sheet and later copy
+    through the keeper's filing process.
+  - A passenger says the note protects the clerk; Lysa replies that it preserves what
+    the evidence says and leaves what it cannot establish open.
+  - The master receives the next current observation separately and makes his own
+    departure decision.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 9
+  emotional_tone: costly steadiness
+arc_pushes:
+- The story moves from a public admission to a practical record repair that keeps
+  the mark's stated purpose beside both sheets.
+- Lysa accepts public responsibility for publishing the clerk's account and its limits
+  even when others read the distinction as an excuse.
+- The master continues to own departure decisions, while the missing historical handoff
+  remains a separate inquiry.
+contract_compliance:
+- rule: Do not use the uneventful crossing or the pale line as proof of general safety.
+  how_honored: The note records the line's stated provisional purpose and the crossing
+    as distinct evidence; the master waits for a current observation.
+- rule: Keep sailing authority with the master.
+  how_honored: Lysa prepares a historical note, and the master receives the current
+    observation and makes the departure decision.
+- rule: Do not merge the clerk's admission with the missing date, handoff, or later
+    interpretation.
+  how_honored: The attached note names her statement and explicitly leaves the undocumented
+    transfer and later use open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No general safety conclusion follows from a single crossing.
+- No motive or missing transfer is invented.
+estimated_chapter_tension: 8
+thematic_reinforcement: A public correction can change how a record travels, but Lysa
+  accepts that preserving the limits may cost her the trust she hoped precision would
+  earn.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter24-plan-20261208
+  request_id: chapter-24-plan-c4-chapter24-plan-20261208:09da7499f5ecf094
+  request_sha256: 09da7499f5ecf094553062490617b9b3995b199ecb6560c2109c44f5e09a5c85
+  source_fingerprint: 4645d99b425d20fe5dec1ceb2457c6a9ed848ce46835e94afed1c079cfad4c44
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  - chapters/20/final.md
+  - chapters/21/final.md
+  - chapters/22/final.md
+  - chapters/23/final.md

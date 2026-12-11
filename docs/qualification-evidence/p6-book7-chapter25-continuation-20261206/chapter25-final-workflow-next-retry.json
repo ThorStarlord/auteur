@@ -1,0 +1,27 @@
+{
+  "name": "chapter25-final-workflow-next-retry",
+  "captured_at": "2026-12-06T23:08:58.116119+00:00",
+  "source_head": "36f428a63c06f7f8ce4a156c2c6b33ba8196272d",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "workflow",
+    "next",
+    ".",
+    "--json"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter25-final-workflow-next-retry.stdout.txt",
+    "bytes": 611,
+    "sha256": "21c2135c2f443fdf265d8f694ff7be63b372ab8984261f03965a73b26d1b9c85"
+  },
+  "stderr": {
+    "path": "chapter25-final-workflow-next-retry.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 6,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the harbor master inspect the office receiving book and find an entry for the winter revision packet bearing the harbor master's initials. He recognizes the initials but cannot recall the packet's contents or whether he reviewed them, so Iri records the delivery and his limited recollection separately and asks to trace the routing reference.",
+      "tension": 6
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "fbaabd11cc0b6529bbb4f48f1ef30223455ad1e28a359429a5f15fae873a0351",
+  "chapter_index": 6,
+  "command_id": "p7-chapter-6-accept-v1",
+  "status": "complete"
+}

@@ -1,0 +1,39 @@
+candidate_id: question-before-the-tide:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: question-before-the-tide
+  revision: 1
+  content_hash: sha256:98071a13597664f2fa980def267befddc4c3d53779913b23995eff65d6997740
+  path: chapters\21\scenes\question-before-the-tide.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:ef34c6a231575990ab646429134a01e80140ed05d22d408c34c5951d6a8575c0
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: A dated annotation guides precaution without implying a current condition.
+  content_boundaries: []
+content_hash: sha256:6f318a2f600e1613f18d76d5a47bdf6ca938e952855c05b0aac19defca4f2c51
+generated_at: '2026-12-06T21:38:10.600063+00:00'
+accepted_at: '2026-12-06T21:39:35.748729+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

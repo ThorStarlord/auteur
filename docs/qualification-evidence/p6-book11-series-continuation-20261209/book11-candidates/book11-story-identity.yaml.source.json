@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "authority": "candidate_noncanonical",
+  "candidate_path": "book11-story-identity.yaml",
+  "candidate_sha256": "sha256:3293f7184472a3f7484d49e3b911c4fa703558bd2ccb5206fae36bdc54c2f395",
+  "source": {
+    "artifact_id": "book-11-direction",
+    "artifact_type": "book_direction",
+    "revision": 1,
+    "content_hash": "sha256:c40ae3fa2b17c8af765e9c947a968e7361a657b7ce6a9972ba7937832f6ad483",
+    "series_direction": {
+      "artifact_id": "series-direction",
+      "revision": 1,
+      "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483"
+    }
+  },
+  "acceptance_boundary": "This candidate does not accept Story Identity. Use the existing identity accept-candidate command in its Book project."
+}

@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 8,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "After the festival, the mapmaker and sibling keep the partial chart as a shared record, with the route gaps and the sibling's private need still open.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "ee7e267c4b1ceabfd6f2a36e2b40e2334627444a210ea3b03f407a1e4e208207",
+  "chapter_index": 8,
+  "command_id": "v6-author-accept-chapter-8",
+  "status": "complete"
+}

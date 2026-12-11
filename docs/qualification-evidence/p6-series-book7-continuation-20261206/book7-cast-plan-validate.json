@@ -1,0 +1,30 @@
+{
+  "name": "book7-cast-plan-validate",
+  "captured_at": "2026-12-07T00:09:36.172461+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "structure",
+    "revision",
+    "validate",
+    "plan_42595f183430051b9eac2bb9",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "book7-cast-plan-validate.stdout.txt",
+    "bytes": 607,
+    "sha256": "30a78efea323a78b8e2bf9c067a031b3dfda32acb908ab4a2e3750b471a6547d"
+  },
+  "stderr": {
+    "path": "book7-cast-plan-validate.stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

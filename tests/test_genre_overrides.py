@@ -3,6 +3,35 @@ from auteur.structure import DiagnosticLayer, DiagnosticSeverity, analyze_struct
 from tests.test_structure_analyzer import _blueprint_data_with_story_engine
 
 
+def test_runway_flow_uses_genre_neutral_language_for_mystery():
+    data = _blueprint_data_with_story_engine()
+    data["identity"]["genre"] = "mystery"
+    data["identity"]["length_class"] = "short_story"
+
+    blueprint = StoryBlueprint.model_validate(data)
+    diagnostics = analyze_structure(blueprint)
+
+    diagnostic = next(
+        d for d in diagnostics if d.rule == "genre.setup_contract.insufficient_runway"
+    )
+    flow = diagnostic.genre_recommendation_flow
+    assert flow is not None
+    assert flow["selected_genre"] == "mystery"
+    assert flow["load_bearing_expectation"] == "emotional_runway"
+    assert flow["user_override"] == "compress_setup"
+
+    guidance = " ".join([
+        diagnostic.message,
+        flow["consequence"],
+        *[item["recommendation"] for item in flow["options"].values()],
+        *diagnostic.repair_options.preserve_intent,
+        *diagnostic.repair_options.challenge_intent,
+    ]).lower()
+    assert "betrayal" not in guidance
+    assert "netorare" not in guidance
+    assert "brutality" not in guidance
+
+
 def test_runway_no_override_has_flow():
     # Netorare with short_story has runway mismatch and generates the recommendation flow
     data = _blueprint_data_with_story_engine()
@@ -22,10 +51,10 @@ def test_runway_no_override_has_flow():
 
     flow = d.genre_recommendation_flow
     assert flow["selected_genre"] == "netorare"
-    assert flow["load_bearing_expectation"] == "emotional_runway_before_betrayal"
-    assert flow["user_override"] == "remove_long_build_up"
+    assert flow["load_bearing_expectation"] == "emotional_runway"
+    assert flow["user_override"] == "compress_setup"
     assert flow["auteur_diagnosis"] == "genre_contract_risk"
-    assert "betrayal impact" in flow["consequence"]
+    assert "expected setup" in flow["consequence"]
 
     options = flow["options"]
     assert "preserve_genre" in options
@@ -33,9 +62,9 @@ def test_runway_no_override_has_flow():
     assert "reclassify" in options
     assert "override_anyway" in options
 
-    assert "compressed emotional runway" in options["preserve_genre"]["recommendation"]
-    assert "shock, destabilization, brutality" in options["subvert_genre"]["recommendation"]
-    assert "betrayal vignette" in options["reclassify"]["recommendation"]
+    assert "compression strategies" in options["preserve_genre"]["recommendation"]
+    assert "alternative promise and its cost" in options["subvert_genre"]["recommendation"]
+    assert "explicitly chosen" in options["reclassify"]["recommendation"]
 
 
 def test_runway_override_compression():
@@ -70,6 +99,29 @@ def test_runway_override_compression():
     assert "override_type = compression" in d.evidence
 
 
+def test_runway_override_safe_variation_is_not_reported_as_compression():
+    data = _blueprint_data_with_story_engine()
+    data["identity"]["genre"] = "mystery"
+    data["identity"]["length_class"] = "short_story"
+    data["identity"]["genre_overrides"] = {
+        "emotional_runway": {
+            "load_bearing_expectation": "emotional_runway",
+            "user_override": "use a compact, observation-led setup",
+            "override_type": "safe_variation",
+            "rationale": "The accepted story direction uses an intimate short-story scope.",
+        }
+    }
+
+    blueprint = StoryBlueprint.model_validate(data)
+    diagnostics = analyze_structure(blueprint)
+
+    diagnostic = next(
+        d for d in diagnostics if d.rule == "genre.setup_contract.insufficient_runway.safe_variation"
+    )
+    assert "adapted through a safe variation" in diagnostic.message
+    assert "compression" not in diagnostic.message
+
+
 def test_runway_override_subversion():
     data = _blueprint_data_with_story_engine()
     data["identity"]["genre"] = "netorare"
@@ -94,7 +146,7 @@ def test_runway_override_subversion():
     assert d.severity == DiagnosticSeverity.WARNING
     assert d.layer == DiagnosticLayer.SCOPE
     assert "overridden via subversion" in d.message
-    assert "shock, destabilization, or brutality" in d.message
+    assert "alternative audience effect" in d.message
 
 
 def test_runway_override_reclassification():
@@ -121,7 +173,7 @@ def test_runway_override_reclassification():
     assert d.severity == DiagnosticSeverity.WARNING
     assert d.layer == DiagnosticLayer.SCOPE
     assert "overridden via reclassification" in d.message
-    assert "breaks the standard Netorare contract" in d.message
+    assert "does not infer a replacement genre" in d.message
 
 
 def test_ending_tone_override():

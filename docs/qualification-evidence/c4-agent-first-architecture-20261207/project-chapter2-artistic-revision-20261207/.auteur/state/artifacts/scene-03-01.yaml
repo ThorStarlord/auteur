@@ -1,0 +1,45 @@
+artifact_id: scene-03-01
+artifact_type: scene_realization
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:beb8c95cebabba272c2072feac280259a497ff348c2b6a156ec702d1c4b3580a
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_03
+  projected_hash: sha256:416897f7efc2ed487f5f7c4aead83a6ca81ed016760e7e767488df7f99b65059
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_03
+  revision: null
+- artifact_id: chapter_03
+  artifact_type: chapter_outline
+  path: chapters\03\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:2e4c10c6cb7e445dcc0ed4041b02d6aa6e13784d6688cd83e1f61a8ffe01ad38
+  full_content_hash: sha256:2e4c10c6cb7e445dcc0ed4041b02d6aa6e13784d6688cd83e1f61a8ffe01ad38
+  fields: []
+  revision: 4
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Reviewed and re-accepted the unchanged Working Scene projection after the
+  accepted Chapter plan provenance refresh; embedded Scene plan is identical to the
+  current accepted plan.

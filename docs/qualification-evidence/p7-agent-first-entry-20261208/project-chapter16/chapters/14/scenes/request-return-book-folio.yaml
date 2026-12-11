@@ -1,0 +1,272 @@
+id: scene_14_03
+chapter_id: chapter_14
+status: ready
+narrative_position: 3
+story_time: at the harbor office before afternoon dispatch
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_14_02
+pov_character_id: iri
+participants:
+- iri
+- office_clerk
+- harbor_master
+goal:
+  actor_id: iri
+  objective: Record the counterfoil reference and arrange the next check against the
+    corresponding weekly return-book folio.
+  rationale: Continue the custody trail without treating an uninspected record as
+    evidence of chart work.
+opposition:
+  source_id: external
+  pressure: The return-book folio has not yet been inspected, and the crossing still
+    requires a decision from current conditions.
+  rationale: The counterfoil cannot establish its contents, who brought it back, or
+    whether the chart was compared.
+turn:
+  type: discovery
+  event: The counterfoil reverse labels a weekly return and gives a reference aligned
+    with the lower-edge notation; the clerk expects a matching folio if it was entered
+    but has not checked it.
+  impact: Iri now has a specific next record to inspect, while its contents and any
+    recipient remain unknown.
+decision:
+  actor_id: iri
+  choice: Copy the reference, ask the clerk to bring the matching return-book folio
+    before afternoon dispatch, and leave the crossing decision with the harbor master.
+  rationale: The record supports another check, not a conclusion about the chart or
+    current water.
+outcome:
+  result: partial
+  knowledge_added:
+  - The reverse of the counterfoil labels a weekly return and carries a reference
+    aligned with the copied lower-edge notation.
+  - The clerk expects a folio under the matching number if the return was entered,
+    but has not checked the book.
+  - The weekly return-book folio remains unchecked, so its contents are not yet known.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The corresponding weekly return-book folio can be checked before drawing any conclusion
+    about the recipient or chart.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The separate inlet labels on the copy order match the distinct labels in
+      the certified source table.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order does not contain the chart or a signed comparison against the
+      source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master accepts that the order alone does not establish correct
+      copying or his personal review.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The preparation register cross-references a receipt counterfoil held with
+      weekly outgoing records.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The clerk agrees to search the referenced weekly bundle but has not produced
+      the counterfoil.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil and any completed chart comparison remain unverified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master keeps the chart under review and retains the crossing
+      decision; no safe window has been verified.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The counterfoil bears the same serial as the copy-preparation order.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil carries a dated office-received mark but names no individual
+      recipient.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: No finished chart or comparison accompanies the counterfoil in the searched
+      weekly bundle.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil's date is consistent with the preparation register's winter
+      entry.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil does not list the contents of the paper it records as returned.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Neither the register nor the counterfoil establishes when or by whom the
+      chart was made or whether it was checked against the source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master agrees that the office mark should neither clear nor implicate
+      him.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The clerk identifies an unread lower-edge notation as a return-book reference
+      that must be checked against the register.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    resolve:
+      state: measured persistence
+      intensity: moderate
+      rationale: null
+    trust:
+      state: burdened cooperation
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The separate inlet labels on the copy order match the distinct labels in
+      the certified source table.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order does not contain the chart or a signed comparison against the
+      source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master accepts that the order alone does not establish correct
+      copying or his personal review.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The preparation register cross-references a receipt counterfoil held with
+      weekly outgoing records.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The clerk agrees to search the referenced weekly bundle but has not produced
+      the counterfoil.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil and any completed chart comparison remain unverified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master keeps the chart under review and retains the crossing
+      decision; no safe window has been verified.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: The counterfoil bears the same serial as the copy-preparation order.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil carries a dated office-received mark but names no individual
+      recipient.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: No finished chart or comparison accompanies the counterfoil in the searched
+      weekly bundle.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil's date is consistent with the preparation register's winter
+      entry.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The counterfoil does not list the contents of the paper it records as returned.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Neither the register nor the counterfoil establishes when or by whom the
+      chart was made or whether it was checked against the source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master agrees that the office mark should neither clear nor implicate
+      him.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The clerk identifies an unread lower-edge notation as a return-book reference
+      that must be checked against the register.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The reverse of the counterfoil labels a weekly return and carries a reference
+      aligned with the copied lower-edge notation.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The clerk expects a folio under the matching number if the return was entered,
+      but has not checked the book.
+    how_known: external_source
+    degree: probable
+    source: character_id
+  - what: The weekly return-book folio remains unchecked, so its contents are not
+      yet known.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    resolve:
+      state: measured persistence
+      intensity: moderate
+      rationale: null
+    trust:
+      state: burdened cooperation
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- Inspect the corresponding weekly return-book folio before afternoon dispatch.
+payoffs_triggered: []
+notes: The reverse points toward a weekly return-book record, but the folio has not
+  been checked. A matching record may repeat a stamp or identify a desk; no personal
+  recipient, chart contents, comparison, correction, or safe crossing window is established.
+tags:
+- investigation
+- records
+- authority

@@ -1,0 +1,68 @@
+{
+  "source_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+  "inspections": [
+    {
+      "scene_id": "confirm-the-scope",
+      "argv": [
+        "expression",
+        "inspect",
+        "confirm-the-scope:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-confirm-the-scope-inspect.stdout.txt",
+        "bytes": 2096,
+        "sha256": "9193caba06fb230e871a5b98c2c0006f25d809515e6768f886b103721827d63e"
+      },
+      "stderr": {
+        "path": "chapter7-expression-confirm-the-scope-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "read-the-contact-mark",
+      "argv": [
+        "expression",
+        "inspect",
+        "read-the-contact-mark:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-read-the-contact-mark-inspect.stdout.txt",
+        "bytes": 2133,
+        "sha256": "aaac1444136fdc7df3288d5154a9b585085b81391d67407807f8eb257a4767d4"
+      },
+      "stderr": {
+        "path": "chapter7-expression-read-the-contact-mark-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-the-visit",
+      "argv": [
+        "expression",
+        "inspect",
+        "close-the-visit:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter7-expression-close-the-visit-inspect.stdout.txt",
+        "bytes": 2079,
+        "sha256": "63f88f39e5d71deaac54d0551ac2ee7c673cefc259be2df17f2503bfe97237bc"
+      },
+      "stderr": {
+        "path": "chapter7-expression-close-the-visit-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

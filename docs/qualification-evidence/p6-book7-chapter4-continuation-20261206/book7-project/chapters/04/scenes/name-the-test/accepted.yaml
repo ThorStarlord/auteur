@@ -1,0 +1,40 @@
+candidate_id: name-the-test:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: name-the-test
+  revision: 1
+  content_hash: sha256:8559adbc327d91dd30c26c197335bd5089e5db0d8897ed3828f621e6597282d6
+  path: chapters\04\scenes\name-the-test.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:ef3e8967e6ab8240050614f031831ef4b6ff623fc4f378e8dfb64de35569c695
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make the missing reference concrete while showing Mara choose a bounded
+    test over a confident guess.
+  content_boundaries: []
+content_hash: sha256:e16add4441e26ac2340fb1d9959e7eb45e5132d48f04db3cba1e8ca9bb203884
+generated_at: '2026-12-06T17:08:45.038794+00:00'
+accepted_at: '2026-12-06T17:09:30.418127+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

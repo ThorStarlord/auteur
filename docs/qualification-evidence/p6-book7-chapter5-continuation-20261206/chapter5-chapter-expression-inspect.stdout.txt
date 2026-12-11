@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "artifact_id": "chapter_05:expression_v001",
+    "artifact_type": "expression_chapter",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "derived",
+    "review_state": "none",
+    "source_chapter": {
+      "artifact_id": "chapter_05",
+      "revision": 2,
+      "content_hash": "sha256:e724e8b2d451cd9dd801ed90c4a1e467a9af29c7caeb36bf59bd3a3c5e20ea03"
+    },
+    "source_scenes": [
+      {
+        "scene_id": "establish-the-baseline",
+        "expression_candidate_id": "establish-the-baseline:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:7269fe881237305eb5680bcd78f7911c6a553debbec8a4c2b38c35832740e091",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:211bc2ad4dabbdfd4e650d5b88184bc96a4d9d971e778dded46d79c5aceb34b1",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "repeat-the-loaded-reading",
+        "expression_candidate_id": "repeat-the-loaded-reading:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:1a3f9ea53d7bc6acdf37353866161ae8f4aa3e44b4710232d3bd88c34ad15ab5",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:9433129caa0ccb4a969149f443c052cb98727f3d3128efd1f1fb2285e6921b20",
+        "freshness": "fresh",
+        "review_state": "none"
+      },
+      {
+        "scene_id": "close-the-window",
+        "expression_candidate_id": "close-the-window:prose_v001",
+        "expression_revision": 1,
+        "expression_content_hash": "sha256:88d83a0ad0350b13e2a194a97f96b8478eb26bf65e5d02de5d96fee11d44dee9",
+        "source_scene_revision": 1,
+        "source_scene_content_hash": "sha256:2ac11e9e58f94cbcd9887721038db59c62bbbf9090b48c903a3c24a343163448",
+        "freshness": "fresh",
+        "review_state": "none"
+      }
+    ],
+    "transitions": [],
+    "transition_source_hash": null,
+    "source_order": [
+      "establish-the-baseline",
+      "repeat-the-loaded-reading",
+      "close-the-window"
+    ],
+    "section_map": [
+      {
+        "section_id": "establish-the-baseline",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "repeat-the-loaded-reading",
+        "kind": "scene",
+        "expression_revision": 1
+      },
+      {
+        "section_id": "close-the-window",
+        "kind": "scene",
+        "expression_revision": 1
+      }
+    ],
+    "content_hash": "sha256:22499cb5bfe49c9a4f2946bf6e7de731a8741e19e346f8197c071f816cc50d38",
+    "transformation": {
+      "id": "expression.compose_chapter",
+      "version": 1,
+      "executor": "deterministic"
+    },
+    "validation_findings": [],
+    "accepted_at": null,
+    "accepted_by": null
+  },
+  "status": {
+    "artifact_id": "chapter_05:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "draft",
+    "stale_reasons": [],
+    "health": "valid"
+  }
+}

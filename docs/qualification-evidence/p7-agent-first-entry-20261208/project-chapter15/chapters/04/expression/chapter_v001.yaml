@@ -1,0 +1,47 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:c87745766527e4be442d2ddc2dde0c12b1d1cdd38defd10008b589db3b6c995e
+source_scenes:
+- scene_id: chapter-04-current-observation
+  expression_candidate_id: chapter-04-current-observation:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:2a31ad6e1550ff0dc78ec33b4f9afa806b9158e20e0bb0de7faa501d7c8e3658
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-04-recording-limits
+  expression_candidate_id: chapter-04-recording-limits:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:80180dad709ed5a80fb41427d4817f35f204bd4f33ae25b589c4b9ce6f1e6c2d
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:9d1eb395b3060be40fa570bc4f0f4a30e599b96fe2ef22e5b9a9dd36038512ab
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- chapter-04-current-observation
+- chapter-04-recording-limits
+section_map:
+- section_id: chapter-04-current-observation
+  kind: scene
+  expression_revision: 1
+- section_id: chapter-04-recording-limits
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T22:45:15.561350+00:00'
+accepted_by: simulated-author

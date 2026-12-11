@@ -1,0 +1,1061 @@
+{
+  "responsibility": "Continue the disposable Book 7 through Chapter 10 using the accepted Blueprint and actual Chapter, Scene, Expression, and Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_commit": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+    "captured_branch_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703",
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14.5"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "accepted_chapters": 10,
+    "accepted_scenes": {
+      "total": 29,
+      "accepted": 29
+    },
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14.5"
+  },
+  "predecessor": "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/journey.json",
+  "plan_continuity": {
+    "command": "auteur plan render blueprint.yaml 10 --project .",
+    "returncode": 0,
+    "captured_at_source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+    "stdout_encoding": "cp1252",
+    "continuity_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "accepted_prior_chapter_count": 9,
+    "outline_written": false,
+    "project_unchanged": true,
+    "evidence": "chapter10-plan-render.stdout.txt",
+    "capture": {
+      "invocation": "python -m auteur.cli",
+      "argv": [
+        "plan",
+        "render",
+        "blueprint.yaml",
+        "10",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "project_root": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+      "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+      "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+      "python_version": "3.14.5",
+      "stdout_encoding": "cp1252",
+      "stdout_bytes": 17919,
+      "stdout_sha256": "586459809fa545604df3a2fb7eb3f4d04e708b915ee3506b32dbacd26b9233e8",
+      "stderr_bytes": 246,
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+      "writes_outline": false,
+      "project_unchanged": true,
+      "continuity_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "accepted_prior_chapter_count": 9
+    }
+  },
+  "chapter10": {
+    "outline": {
+      "file": {
+        "path": "book7-project/chapters/10/outline.yaml",
+        "bytes": 5620,
+        "sha256": "2b84ec3cb5b7b52148dcbd80a80c7849115d475be9df86e10ad81ae605bc14db"
+      },
+      "owner_state": {
+        "artifact_id": "chapter_10",
+        "artifact_type": "chapter_outline",
+        "lifecycle": "accepted",
+        "authority": "canonical",
+        "revision": 1,
+        "content_hash": "sha256:e7b761ffb69c97fc7dd1081c02a6bd6d27a01c1a228a30278bfb4df4b70d2f09",
+        "stale_reasons": [],
+        "invalid_reasons": [],
+        "provenance_state": "tracked"
+      },
+      "owner_command": "auteur state accept chapters/10/outline.yaml --type chapter_outline",
+      "acceptance_record": "chapter10-outline-acceptance.json",
+      "cartographer_validation": "PASS",
+      "cartographer_validation_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "cartographer",
+          "validate",
+          "chapters/10/outline.yaml",
+          "--blueprint",
+          "blueprint.yaml"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-outline-validation.stdout.txt",
+          "bytes": 53,
+          "sha256": "8b916e89dafe3e3e3263ed6c29e451a2b9219b58ccef9f86a89ba34e63a778c3"
+        },
+        "stderr": {
+          "path": "chapter10-outline-validation.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0"
+      },
+      "acceptance_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "state",
+          "accept",
+          "chapters/10/outline.yaml",
+          "--type",
+          "chapter_outline"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-outline-accept.stdout.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stderr": {
+          "path": "chapter10-outline-accept.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0"
+      },
+      "state_check": {
+        "returncode": 0,
+        "errors": 0,
+        "warnings": 9,
+        "info": 3,
+        "evidence": "chapter10-state-check-final.stdout.txt",
+        "capture": {
+          "argv": [
+            "python",
+            "-m",
+            "auteur.cli",
+            "state",
+            "check",
+            ".",
+            "--outline",
+            "chapters/10/outline.yaml"
+          ],
+          "returncode": 0,
+          "stdout": {
+            "path": "chapter10-state-check-final.stdout.txt",
+            "bytes": 3628,
+            "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+          },
+          "stderr": {
+            "path": "chapter10-state-check-final.stderr.txt",
+            "bytes": 246,
+            "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+          },
+          "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+          "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+          "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+        }
+      },
+      "summary": "On the first naturally occurring high tide after the collar realignment, Mara and Davin observe from the public harbor path without reentering the closed maintenance area. The collar remains visibly aligned with the fixed datum through the tide, and water stays short of the shared stores. They record one bounded natural observation as encouraging evidence, not a guarantee of long-term performance or permission for another visit."
+    },
+    "authoring": {
+      "outline_source": "host-agent response to the actual rendered Cartographer prompt; no external model call",
+      "scene_count": 3,
+      "accepted_by": "existing State and Expression owners; simulated-author acceptance was delegated",
+      "result": "The first natural tide after the authorized collar realignment is observed from public access. The collar remains visibly aligned and the shared stores stay dry for this one interval; long-term performance and future access remain unverified."
+    },
+    "scenes": [
+      {
+        "scene_id": "take-the-public-position",
+        "pov": "Mara",
+        "realization": {
+          "file": {
+            "path": "book7-project/chapters/10/scenes/take-the-public-position.yaml",
+            "bytes": 1213,
+            "sha256": "2be3d66ce547df0557f441432650c830c01e476d656ce417d9d68d4c049b8d47"
+          },
+          "owner_state": {
+            "artifact_id": "take-the-public-position",
+            "artifact_type": "scene_realization",
+            "lifecycle": "accepted",
+            "authority": "canonical",
+            "revision": 1,
+            "content_hash": "sha256:9e7aa9e4d5290da61790b24c28274b3a1509133501b0484f3981e96dc85b8195",
+            "stale_reasons": [],
+            "invalid_reasons": [],
+            "provenance_state": "tracked"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "state",
+              "accept",
+              "chapters/10/scenes/take-the-public-position.yaml",
+              "--type",
+              "scene_realization"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-scene-take-the-public-position-accept.stdout.txt",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "stderr": {
+              "path": "chapter10-scene-take-the-public-position-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0"
+          }
+        },
+        "expression": {
+          "candidate_id": "take-the-public-position:prose_v001",
+          "file": {
+            "path": "book7-project/chapters/10/scenes/take-the-public-position/prose_v001.md",
+            "bytes": 1143,
+            "sha256": "24fb9cad919a19e153b25fd7d04df30294330af58df90b8d8e8fddff79354564"
+          },
+          "metadata_file": {
+            "path": "book7-project/chapters/10/scenes/take-the-public-position/prose_v001.yaml",
+            "bytes": 1279,
+            "sha256": "7fed45e165ffc16f4537e1f56ff05bafd28f434256e942c7e9a7d06b57a98c7f"
+          },
+          "word_count": 198,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "accepted_at": "2026-12-06T18:42:17.966086+00:00",
+          "content_hash": "sha256:23978e537274ce44628934ad8fa619380e23694603006f78ecf7ef1c06823166",
+          "freshness_before_acceptance": "fresh",
+          "health_before_acceptance": "valid",
+          "validation_findings": [],
+          "generation_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "generate",
+              "chapters/10/scenes/take-the-public-position.yaml",
+              "--text-file",
+              "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter10-continuation-20261206\\scene-prose-inputs\\take-the-public-position.md",
+              "--pov",
+              "Mara",
+              "--tense",
+              "past",
+              "--narrative-distance",
+              "close",
+              "--target-effect",
+              "Wary attention gives way to a bounded willingness to observe from public access.",
+              "--executor-kind",
+              "host-agent"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-take-the-public-position-generate.stdout.txt",
+              "bytes": 37,
+              "sha256": "75b9f4784f8636c9c244f04cd28f3d206144010627c3c15f373464ff1c1d65c0"
+            },
+            "stderr": {
+              "path": "chapter10-expression-take-the-public-position-generate.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "inspection_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "inspect",
+              "take-the-public-position:prose_v001",
+              "--project",
+              "."
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-take-the-public-position-inspect.stdout.txt",
+              "bytes": 2119,
+              "sha256": "7f4b3266551c3d13f9c21b3596984b24f182a3e1de35eb2b10207a0cc2b67bb3"
+            },
+            "stderr": {
+              "path": "chapter10-expression-take-the-public-position-inspect.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "accept",
+              "take-the-public-position:prose_v001",
+              "--project",
+              ".",
+              "--by",
+              "delegated-simulated-author"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-take-the-public-position-accept.stdout.txt",
+              "bytes": 1539,
+              "sha256": "f3ad4a8b79ec9e51325cdbc5f73fad3fec1a4ec329438f2b656ae737029c2e55"
+            },
+            "stderr": {
+              "path": "chapter10-expression-take-the-public-position-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          }
+        }
+      },
+      {
+        "scene_id": "watch-the-high-water",
+        "pov": "Davin",
+        "realization": {
+          "file": {
+            "path": "book7-project/chapters/10/scenes/watch-the-high-water.yaml",
+            "bytes": 1425,
+            "sha256": "f0a41e7f978ddeaeb4b4f91b0f2d133f7c076a17b2c572d93476bb32217670e5"
+          },
+          "owner_state": {
+            "artifact_id": "watch-the-high-water",
+            "artifact_type": "scene_realization",
+            "lifecycle": "accepted",
+            "authority": "canonical",
+            "revision": 1,
+            "content_hash": "sha256:ffdfb2b8475abc1310d756ed64bf3f8722089840067d232a9b8a4c29fd858b07",
+            "stale_reasons": [],
+            "invalid_reasons": [],
+            "provenance_state": "tracked"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "state",
+              "accept",
+              "chapters/10/scenes/watch-the-high-water.yaml",
+              "--type",
+              "scene_realization"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-scene-watch-the-high-water-accept.stdout.txt",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "stderr": {
+              "path": "chapter10-scene-watch-the-high-water-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0"
+          }
+        },
+        "expression": {
+          "candidate_id": "watch-the-high-water:prose_v001",
+          "file": {
+            "path": "book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.md",
+            "bytes": 1197,
+            "sha256": "0a4de7d9e99a328da95a719b0ac213bb72df4ca545364a466a11927028c5384a"
+          },
+          "metadata_file": {
+            "path": "book7-project/chapters/10/scenes/watch-the-high-water/prose_v001.yaml",
+            "bytes": 1275,
+            "sha256": "c1a447923a26626e38571cf43f1d0e00fa426b0c62693b719c5f09b22b521a9c"
+          },
+          "word_count": 213,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "accepted_at": "2026-12-06T18:42:22.805631+00:00",
+          "content_hash": "sha256:b9121a4546517bfdda5fa4bc9f4e518926a73d0ab928c24de213e494f1d51d06",
+          "freshness_before_acceptance": "fresh",
+          "health_before_acceptance": "valid",
+          "validation_findings": [],
+          "generation_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "generate",
+              "chapters/10/scenes/watch-the-high-water.yaml",
+              "--text-file",
+              "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter10-continuation-20261206\\scene-prose-inputs\\watch-the-high-water.md",
+              "--pov",
+              "Davin",
+              "--tense",
+              "past",
+              "--narrative-distance",
+              "close",
+              "--target-effect",
+              "Tension at peak water eases into cautious relief without promising lasting performance.",
+              "--executor-kind",
+              "host-agent"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-watch-the-high-water-generate.stdout.txt",
+              "bytes": 33,
+              "sha256": "ba43f807f051f158961139434fcd0f3b0efb612e802696d8e7cb474877a69e0e"
+            },
+            "stderr": {
+              "path": "chapter10-expression-watch-the-high-water-generate.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "inspection_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "inspect",
+              "watch-the-high-water:prose_v001",
+              "--project",
+              "."
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-watch-the-high-water-inspect.stdout.txt",
+              "bytes": 2103,
+              "sha256": "4813bcd2954a0f36d4839eac649b9af487f3e08159eb4f3129eac6061ea4145e"
+            },
+            "stderr": {
+              "path": "chapter10-expression-watch-the-high-water-inspect.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "accept",
+              "watch-the-high-water:prose_v001",
+              "--project",
+              ".",
+              "--by",
+              "delegated-simulated-author"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-watch-the-high-water-accept.stdout.txt",
+              "bytes": 1535,
+              "sha256": "e20e722208453f4dd1d3e92d8d8aa1ed3ca2cc9b9155410d8957ea3abf52ad9d"
+            },
+            "stderr": {
+              "path": "chapter10-expression-watch-the-high-water-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          }
+        }
+      },
+      {
+        "scene_id": "report-one-tide",
+        "pov": "Mara",
+        "realization": {
+          "file": {
+            "path": "book7-project/chapters/10/scenes/report-one-tide.yaml",
+            "bytes": 1368,
+            "sha256": "e3e59f74d7298506537aaf107c93e657b1c9a5a1b7f733b4ee0509d63c1efa41"
+          },
+          "owner_state": {
+            "artifact_id": "report-one-tide",
+            "artifact_type": "scene_realization",
+            "lifecycle": "accepted",
+            "authority": "canonical",
+            "revision": 1,
+            "content_hash": "sha256:1924b8da6b4fda96e7f9577466d9652e0dc6608fd021bd810c6e4da58d14f6a3",
+            "stale_reasons": [],
+            "invalid_reasons": [],
+            "provenance_state": "tracked"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "state",
+              "accept",
+              "chapters/10/scenes/report-one-tide.yaml",
+              "--type",
+              "scene_realization"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-scene-report-one-tide-accept.stdout.txt",
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "stderr": {
+              "path": "chapter10-scene-report-one-tide-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0"
+          }
+        },
+        "expression": {
+          "candidate_id": "report-one-tide:prose_v001",
+          "file": {
+            "path": "book7-project/chapters/10/scenes/report-one-tide/prose_v001.md",
+            "bytes": 1215,
+            "sha256": "126f897e57efe0d92fe0176eede786e8db76d8d988cb79ab7e46072ddc9bbb3d"
+          },
+          "metadata_file": {
+            "path": "book7-project/chapters/10/scenes/report-one-tide/prose_v001.yaml",
+            "bytes": 1236,
+            "sha256": "f6721f183218e36f008ee8eff224152ee0b480f51b83e1a1b3283fd8da1c940a"
+          },
+          "word_count": 209,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "accepted_at": "2026-12-06T18:42:26.712990+00:00",
+          "content_hash": "sha256:290ae6583ffc5e4f6476b8e23ebbe94dc508dcacfff6b681765135a7bf4d6aa2",
+          "freshness_before_acceptance": "fresh",
+          "health_before_acceptance": "valid",
+          "validation_findings": [],
+          "generation_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "generate",
+              "chapters/10/scenes/report-one-tide.yaml",
+              "--text-file",
+              "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter10-continuation-20261206\\scene-prose-inputs\\report-one-tide.md",
+              "--pov",
+              "Mara",
+              "--tense",
+              "past",
+              "--narrative-distance",
+              "close",
+              "--target-effect",
+              "Share earned relief alongside the uncertainty and authority boundary.",
+              "--executor-kind",
+              "host-agent"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-report-one-tide-generate.stdout.txt",
+              "bytes": 28,
+              "sha256": "acd57186705223fefdc1c09780e1f89640c85c6c9af04e5dd5c6784775296a94"
+            },
+            "stderr": {
+              "path": "chapter10-expression-report-one-tide-generate.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "inspection_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "inspect",
+              "report-one-tide:prose_v001",
+              "--project",
+              "."
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-report-one-tide-inspect.stdout.txt",
+              "bytes": 2054,
+              "sha256": "5f18458261736e548f86d87dc8d23813d208bd8bce82ad9796937b5e79a5bba7"
+            },
+            "stderr": {
+              "path": "chapter10-expression-report-one-tide-inspect.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          },
+          "acceptance_command": {
+            "argv": [
+              "python",
+              "-m",
+              "auteur.cli",
+              "expression",
+              "accept",
+              "report-one-tide:prose_v001",
+              "--project",
+              ".",
+              "--by",
+              "delegated-simulated-author"
+            ],
+            "returncode": 0,
+            "stdout": {
+              "path": "chapter10-expression-report-one-tide-accept.stdout.txt",
+              "bytes": 1501,
+              "sha256": "6ee804e203201d1668f81b09a4f1a934d6a1eca82bddebc1917f2d935a97a671"
+            },
+            "stderr": {
+              "path": "chapter10-expression-report-one-tide-accept.stderr.txt",
+              "bytes": 246,
+              "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+            },
+            "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+            "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+            "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+          }
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_10:expression_v001",
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "accepted_by": "delegated-simulated-author",
+      "accepted_at": "2026-12-06T18:43:05.117022+00:00",
+      "content_hash": "sha256:14c5ef8fb47e84b80193324a9782bfd588c6b17ffea2ec3a219a0cc432353459",
+      "content_file": {
+        "path": "book7-project/chapters/10/expression/chapter_v001.md",
+        "bytes": 3917,
+        "sha256": "1bad0273b167d39f0fa1604aac358ab3463dac5f4261594542cd983b7c82955f"
+      },
+      "source_order": [
+        "take-the-public-position",
+        "watch-the-high-water",
+        "report-one-tide"
+      ],
+      "validation_findings": [],
+      "freshness_at_preaccept_inspection": "fresh",
+      "inspection_evidence": "chapter10-chapter-expression-inspect.stdout.txt",
+      "acceptance_evidence": "chapter10-chapter-expression-accept.stdout.txt",
+      "compose_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "compose-chapter",
+          "chapter_10",
+          "--project",
+          "."
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-chapter-expression-compose.stdout.txt",
+          "bytes": 28,
+          "sha256": "1452eef2f6d4d68b5fa3c336826fc9a5b9f73092fc8efc512f782e3b8f00cfe6"
+        },
+        "stderr": {
+          "path": "chapter10-chapter-expression-compose.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      },
+      "inspection_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "inspect-chapter",
+          "chapter_10:expression_v001",
+          "--project",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-chapter-expression-inspect.stdout.txt",
+          "bytes": 3029,
+          "sha256": "2d7be6a88993e93e6aa3dfb079d18e648ea628e9cf721836f36b0d6eb2e9b384"
+        },
+        "stderr": {
+          "path": "chapter10-chapter-expression-inspect.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      },
+      "acceptance_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "accept-chapter",
+          "chapter_10:expression_v001",
+          "--project",
+          ".",
+          "--by",
+          "delegated-simulated-author"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-chapter-expression-accept.stdout.txt",
+          "bytes": 2709,
+          "sha256": "eb060029c38bfbb6ca550cb09dc6afa5aef514971bfcd0ed0f9036174d10b2e9"
+        },
+        "stderr": {
+          "path": "chapter10-chapter-expression-accept.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      }
+    },
+    "book_expression": {
+      "artifact_id": "book_01:expression_v010",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapter_count": 10,
+      "chapter_ids": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08",
+        "chapter_09",
+        "chapter_10"
+      ],
+      "stale_sources": [],
+      "manuscript_candidate": {
+        "path": "book7-project/book/expression/book_v010.md",
+        "bytes": 64806,
+        "sha256": "524358bedb9a4606abefdb7905a87679a9dd664ce59ad924163843e7ac495df2"
+      },
+      "accepted": false,
+      "assembly_complete": false,
+      "compose_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "compose-book",
+          ".",
+          "--chapter",
+          "chapter_01",
+          "--chapter",
+          "chapter_02",
+          "--chapter",
+          "chapter_03",
+          "--chapter",
+          "chapter_04",
+          "--chapter",
+          "chapter_05",
+          "--chapter",
+          "chapter_06",
+          "--chapter",
+          "chapter_07",
+          "--chapter",
+          "chapter_08",
+          "--chapter",
+          "chapter_09",
+          "--chapter",
+          "chapter_10"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-book-expression-compose.stdout.txt",
+          "bytes": 25,
+          "sha256": "f6bc8085ec0a83e304a4d7bd31aebaf343c4c7086697e804c1df94acf290ef98"
+        },
+        "stderr": {
+          "path": "chapter10-book-expression-compose.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      },
+      "inspection_command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "expression",
+          "inspect-book",
+          "book_01:expression_v010",
+          "--project",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-book-expression-inspect-book.stdout.txt",
+          "bytes": 6106,
+          "sha256": "6723e0dfccffa27e3cf9bcd5921d4eadd53d1e2b852cd4ba893190b991e65902"
+        },
+        "stderr": {
+          "path": "chapter10-book-expression-inspect-book.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      },
+      "evidence": "chapter10-book-expression-inspect-book.stdout.txt"
+    },
+    "status_projection": {
+      "book": {
+        "expression": "proposed (rev 10)",
+        "manuscript": "candidate (book_v010.md)",
+        "acceptances": 0,
+        "completions": 0,
+        "latest_acceptance": null,
+        "latest_completion": null,
+        "accepted": false,
+        "proposal": {
+          "expression_id": "book_01:expression_v010",
+          "revision": 10,
+          "freshness": "fresh",
+          "manuscript": "book_v010.md"
+        },
+        "publication": {
+          "status": "not_published",
+          "formats": [],
+          "created_at": null
+        }
+      },
+      "scenes": {
+        "total": 29,
+        "accepted": 29
+      },
+      "structure_diagnostics": {
+        "errors": 0,
+        "warnings": 9,
+        "total": 12
+      },
+      "drafted_chapters": "10 chapters with content",
+      "accepted_chapters": [
+        {
+          "chapter_id": "01",
+          "expression": "accepted (rev 1)",
+          "prose": "accepted",
+          "reconciliation": "not_started",
+          "scenes": 2
+        },
+        {
+          "chapter_id": "02",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "03",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "04",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "05",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "06",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "07",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "08",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "09",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        },
+        {
+          "chapter_id": "10",
+          "expression": "accepted (rev 1)",
+          "prose": "missing",
+          "reconciliation": "not_started",
+          "scenes": 3
+        }
+      ],
+      "evidence": "chapter10-status.stdout.txt",
+      "command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "status",
+          "--project",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-status.stdout.txt",
+          "bytes": 3977,
+          "sha256": "6cc7317ed405ea8cf41c214fdf589fa0c01ca98c6dfd90225852fbb89263891f"
+        },
+        "stderr": {
+          "path": "chapter10-status.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      }
+    },
+    "workflow_next": {
+      "action": {
+        "label": "Continue with Chapter 11",
+        "command": "auteur plan render blueprint.yaml 11",
+        "authority": "read_only",
+        "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+        "auto_executable": false
+      },
+      "executed": false,
+      "alerts": [],
+      "evidence": "chapter10-workflow-next.stdout.txt",
+      "command": {
+        "argv": [
+          "python",
+          "-m",
+          "auteur.cli",
+          "workflow",
+          "next",
+          ".",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": {
+          "path": "chapter10-workflow-next.stdout.txt",
+          "bytes": 781,
+          "sha256": "4ca12f1ea61b73def500ff03c9e664d737e6d38b1081c9bd28e3ae106f095cae"
+        },
+        "stderr": {
+          "path": "chapter10-workflow-next.stderr.txt",
+          "bytes": 246,
+          "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+        },
+        "source_head": "e43904b86ca9fe77ecce4c9986cb98b95ee2b9b0",
+        "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]"
+      }
+    },
+    "project_delta": {
+      "file_count": 311,
+      "changed_or_added_count": 27,
+      "deleted_count": 0,
+      "path": "project-delta.json",
+      "verification": "capture_project_delta.py --verify passed; reconstructed predecessor plus snapshot equals the current disposable project byte-for-byte"
+    }
+  },
+  "operational_notes": [
+    {
+      "finding": "The first Book inspection used the Scene candidate inspector and returned exit code 1 because the composed Book has a distinct owner command.",
+      "classification": "command-shape error, not a product defect",
+      "failed_evidence": "chapter10-book-expression-inspect.stdout.txt and chapter10-book-expression-inspect.stderr.txt",
+      "recovery": "Used expression inspect-book book_01:expression_v010 --project . --json; the Book proposal inspected fresh with no stale sources.",
+      "successful_evidence": "chapter10-book-expression-inspect-book.stdout.txt"
+    }
+  ],
+  "evidence_limits": [
+    "This is one host-agent-authored continuation accepted through existing owners with delegated simulated-author decisions; it is not independent creative assessment or human UX qualification.",
+    "The Book Expression remains proposed and unaccepted; no reconciliation, completion, local export, publication, or Series import occurred.",
+    "The collar was visibly aligned and the stores remained dry through one natural tide observed from public access; this is not controlled verification or a long-term performance guarantee.",
+    "This does not qualify C9/M5, M6, full application operation, or release readiness; no L3 or release qualification was run."
+  ],
+  "next_responsibility": "Continue Book 7 through Chapter 11 using the accepted whole-story Blueprint and current Chapter, Scene, Expression, and Book owners, then select the next warranted product-completeness gap."
+}

@@ -1,0 +1,108 @@
+﻿characters:
+  - name: Inez Vale
+    role: protagonist
+    arc_type: growth
+    arc_start_percentage: 0
+    arc_end_percentage: 100
+    current_arc_percentage: 0
+    key_milestones:
+      - at_percentage: 25
+        description: Compare the washer's program display with the resident wash sign-up while keeping their different units visible.
+      - at_percentage: 50
+        description: Match the visible Tub Clean indicator to the dated maintenance notice.
+      - at_percentage: 75
+        description: Treat that match as an explanation for one machine cycle without claiming it identifies every resident wash.
+      - at_percentage: 100
+        description: Support a short notice that names machine cycles, not residents, and leaves private use private.
+    current_state:
+      location: shared laundry room
+      physical: uninjured
+      emotional: curious, cautious about assigning causes to neighbors
+      inventory: []
+      relationships: []
+      secrets_known: []
+    identity:
+      psychology:
+        fear: A count could become an unsupported accusation and make a shared room less usable.
+        desire: Explain the extra machine cycle without treating a discrepancy as evidence about a resident.
+        contradictions:
+          - Precise comparison can tempt her to treat two records as comparable even when they count different things.
+      texture:
+        voice:
+          cadence: precise and curious
+        habits:
+          - Checks what a display measures before comparing it with a resident record.
+      ideology:
+        worldview: A count answers only for the unit it measures; it does not identify a person by itself.
+      arc:
+        positive_change:
+          from_: After Book 7's waterline investigation, a discrepant record can still tempt her to infer resident use before naming the unit.
+          to: She first asks what a machine total counts, tests the dated evidence, and leaves any unsupported personal attribution unmade.
+  - name: Ren Ito
+    role: ally
+    arc_type: growth
+    arc_start_percentage: 0
+    arc_end_percentage: 100
+    current_arc_percentage: 0
+    key_milestones:
+      - at_percentage: 25
+        description: Remain a willing neighbor in the conversation without taking responsibility for checking residents' use.
+      - at_percentage: 50
+        description: Recognize that the Tub Clean indicator and dated maintenance notice carry the explanation.
+      - at_percentage: 75
+        description: Leave the machine record to answer the bounded question without becoming its recurring verifier.
+      - at_percentage: 100
+        description: Support the clear notice and keep future shared use outside a standing personal check.
+    current_state:
+      location: shared laundry room
+      physical: uninjured
+      emotional: helpful within clear bounds
+      inventory: []
+      relationships: []
+      secrets_known: []
+    identity:
+      psychology:
+        fear: One helpful response could be treated as an ongoing duty to verify neighbors' activity.
+        desire: Support a reliable explanation while keeping shared responsibility from becoming one person's permanent job.
+        contradictions:
+          - He is willing to help neighbors, but does not want helpfulness to imply continuing access or monitoring.
+      ideology:
+        worldview: A dated shared record can answer a bounded question without assigning future checks to one neighbor.
+      arc:
+        positive_change:
+          from_: A helpful neighbor may be expected to keep confirming a shared record.
+          to: A clear dated record can be sufficient, leaving no standing verification duty for him.
+  - name: Nessa Flores
+    role: supporting
+    arc_type: growth
+    arc_start_percentage: 0
+    arc_end_percentage: 100
+    current_arc_percentage: 0
+    key_milestones:
+      - at_percentage: 25
+        description: Notice that a machine total can be mistaken for a count of residents' washes.
+      - at_percentage: 50
+        description: Draft public wording that distinguishes a scheduled maintenance cycle from resident use.
+      - at_percentage: 75
+        description: Keep names, private reasons, and a continuing coordinator role out of the notice.
+      - at_percentage: 100
+        description: Post the clear machine-cycle label and leave the shared practice resident-controlled.
+    current_state:
+      location: shared laundry room
+      physical: uninjured
+      emotional: attentive to clarity and privacy
+      inventory: []
+      relationships: []
+      secrets_known: []
+    identity:
+      psychology:
+        fear: A notice meant to help could turn into a people-count or an ongoing duty to manage the room.
+        desire: Make the count useful to everyone without collecting names or private reasons.
+        contradictions:
+          - A more detailed tally might appear clearer while asking neighbors to disclose more than the question requires.
+      ideology:
+        worldview: A public label can clarify a machine count without making residents account for their private use.
+      arc:
+        positive_change:
+          from_: An ambiguous public tally leaves the machine's count and resident use easy to conflate.
+          to: A short dated label distinguishes the machine-cycle total from resident washes without appointing a permanent coordinator.

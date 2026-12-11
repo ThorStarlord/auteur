@@ -1,0 +1,43 @@
+artifact_id: establish-the-baseline
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:211bc2ad4dabbdfd4e650d5b88184bc96a4d9d971e778dded46d79c5aceb34b1
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_05
+  projected_hash: sha256:ae8a6610e65f152bc622f8923e5104d5355851669791f7497dd4ae0261748146
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_05
+  revision: null
+- artifact_id: chapter_05
+  artifact_type: chapter_outline
+  path: chapters\05\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:e724e8b2d451cd9dd801ed90c4a1e467a9af29c7caeb36bf59bd3a3c5e20ea03
+  full_content_hash: sha256:e724e8b2d451cd9dd801ed90c4a1e467a9af29c7caeb36bf59bd3a3c5e20ea03
+  fields: []
+  revision: 2
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

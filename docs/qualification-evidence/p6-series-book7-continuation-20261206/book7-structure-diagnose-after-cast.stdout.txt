@@ -1,0 +1,71 @@
+[WARNING] identity.propagation.role_rule.ambiguous_subject: Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).
+       source: characters[1].undergoes_central_change
+       value: Ren Ito
+[WARNING] identity.propagation.role_rule.ambiguous_subject: Multiple declared transformation subjects; no single unambiguous correspondence exists (BLOCKED, no mutation).
+       source: characters[2].undergoes_central_change
+       value: Nessa Flores
+[WARNING] character.archetype.core_missing: Character 'Inez Vale' has a primary role (protagonist) but no core archetype.
+       character.name = Inez Vale
+       character.role = protagonist
+[WARNING] characters.no_antagonist: No antagonist character declared.
+       No character with role=antagonist in characters list.
+[WARNING] character.motifs.missing: Character 'Inez Vale' (protagonist) has no motif profile. Motifs anchor character behavior in reader memory.
+       character.name = Inez Vale
+       character.motifs is empty
+[WARNING] character.texture.shallow: Character 'Inez Vale' has a texture layer but no behavioral depth fields (gestures, rituals, social_habits, behavioral_tells).
+       character.name = Inez Vale
+       All behavioral texture fields are empty
+[WARNING] character.psychology.vulnerability_missing: Character 'Inez Vale' (protagonist) has no vulnerability family defined.
+       character.name = Inez Vale
+       psychology.vulnerability_family is absent
+[WARNING] character.psychology.defense_missing: Character 'Inez Vale' has a psychology layer but no defense mechanisms defined.
+       character.name = Inez Vale
+       psychology.defense_mechanisms is empty
+[WARNING] character.texture.social_aura_missing: Character 'Inez Vale' has a texture layer but no social aura defined.
+       character.name = Inez Vale
+       texture.social_aura is empty
+[WARNING] character.psychology.intimacy_missing: Character 'Inez Vale' (protagonist) has no intimacy requirements defined.
+       character.name = Inez Vale
+       psychology.intimacy is absent
+[INFO] character.psychology.contradictions_few: Character 'Inez Vale' has only 1 contradiction(s). Primary characters benefit from 2-3 to feel layered.
+       character.name = Inez Vale
+       psychology.contradictions = ['She wants exact evidence but is tempted to treat a missing date as evidence about a person.']
+[WARNING] character.arc.too_steep: Character 'Inez Vale' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.
+       character.name = Inez Vale
+       arc_start_percentage = 0
+       arc_end_percentage = 100
+       estimated_chapters = 1
+[WARNING] character.arc.too_steep: Character 'Ren Ito' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.
+       character.name = Ren Ito
+       arc_start_percentage = 0
+       arc_end_percentage = 100
+       estimated_chapters = 1
+[WARNING] character.arc.too_steep: Character 'Nessa Flores' arc covers 100% over 1 chapters (~100% per chapter). The arc may feel rushed.
+       character.name = Nessa Flores
+       arc_start_percentage = 0
+       arc_end_percentage = 100
+       estimated_chapters = 1
+[INFO] character.psychology.scene_energy_inferrable: Character 'Inez Vale' (protagonist) has texture and psychology data from which a SceneEnergySignature could be inferred. Run 'auteur character categorize' to generate atmospheric profile (pressure style, spatial behavior, silence quality).
+       character.name = Inez Vale
+       has_texture = cadence='precise, observant, economical' vocabulary=None
+       has_psychology = True
+[WARNING] genre.setup_contract.insufficient_runway: The 'Mystery' genre contract requires a 'medium' emotional runway, but the story container length is 'short_story'.
+       genre = Mystery
+       emotional_runway = medium
+       length_class = short_story
+[WARNING] theme.motifs_unrepresented: None of the declared motifs (clues, secrets, shadows) appear in the story engine or character data. Motifs that never surface in the narrative machinery may feel decorative.
+       theme.motifs = ['clues', 'secrets', 'shadows']
+       No motif terms found in story engine author_text, thematic functions, or character data.
+[INFO] theme.central_question_disconnected: The emotional act tones do not reference the central thematic question. The dramatic arc may feel disconnected from the thematic inquiry.
+       theme.central_question = What visible physical clue makes the water's route fair to infer?
+       per_act_tones = ['Setup: Curiosity: Establishing the initial situation and the core desire: Inez wants to find why the courtyard rain basin falls….', 'Confrontation: Uncertainty: Rising conflict driven by the core resistance: Rainfall, evaporation, an unrecorded visit, and a leak….', 'Resolution: Recognition: The final confrontation, high stakes, and the ultimate transformation: Inez learns to follow water and dates before inferring a….']
+[INFO] theme.target_experience_disconnected: The primary target experience ('curiosity') is not echoed in the theme thesis or the main thread conflict. The emotional promise may feel disconnected from the thematic argument.
+       target_experience.primary = curiosity
+       theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….
+       main_thread.conflict = Nessa wants the garden to remain useful while protecting the unnamed resident's choice. Inez needs observations that distinguish a physical seep from use. Ren can confirm one posted date when asked, but he will not become an ongoing verifier.
+[WARNING] theme.thesis_looks_auto_generated: The theme thesis appears to be auto-generated from template fields (contains 'pursuit of' + 'leads to' + 'resulting in'). Auto-generated theses are structurally correct but read as filler. Replace with a purpose-written thesis that argues the story's actual stance.
+       theme.thesis = The pursuit of Inez wants to find why the… leads to Nessa wants the garden to…, resulting in Inez learns to follow water….
+       thesis matches the auto-compile template pattern
+---
+20 total: 0 error(s), 16 warning(s), 4 info
+Diagnostics written to structure\diagnostics\structure_report.json

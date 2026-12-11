@@ -1,0 +1,54 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: incomplete
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: protagonist
+participants:
+- protagonist
+goal:
+  actor_id: protagonist
+  objective: Respond to the chapter's immediate pressure.
+  rationale: 'Turn the premise into an active problem: Before the winter ferry launches,
+    Lysa must discover how the harbor wind chart was altered and who changed it. I
+    want the truth to matter, but I am not sure whether the story is about a culprit,
+    a dangerous choice, or a mistaken record.'
+opposition:
+  source_id: external
+  pressure: The protagonist must respond to the first meaningful disruption.
+  rationale: Projected from the accepted Scene Plan conflict.
+turn: null
+decision: null
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The protagonist leaves the scene with a changed immediate situation.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Projected from the accepted Beginner Scene Plan:\nsource_scene_id: scene-01-01\n\
+  workspace_id: workspace-installed-structure\ncontinuation_fingerprint: d835bab8607e02b26df4ce570a44000f00587bbcfa16ddfb2041e687bfbe9d73\n\
+  handoff_source_fingerprint: 2dd8cbd353d236ccd7721fc332faaddcdc3dd9570279acd25a361c709966b517\n\
+  purpose: 'Turn the premise into an active problem: Before the winter ferry launches,\n\
+  \  Lysa must discover how the harbor wind chart was altered and who changed it.\
+  \ I want\n  the truth to matter, but I am not sure whether the story is about a\
+  \ culprit, a dangerous\n  choice, or a mistaken record.'\npov: protagonist\nentry_state:\
+  \ The protagonist is still operating under the prior story assumption.\nimportant_change:\n\
+  - 'Turn the premise into an active problem: Before the winter ferry launches, Lysa\n\
+  \  must discover how the harbor wind chart was altered and who changed it. I want\
+  \ the\n  truth to matter, but I am not sure whether the story is about a culprit,\
+  \ a dangerous\n  choice, or a mistaken record.'\nending_state: The protagonist leaves\
+  \ the scene with a changed immediate situation.\ncontinuity_constraints:\n- Preserve\
+  \ accepted StoryIdentity and Structure commitments.\n- 'Clue distribution: Even\
+  \ clue distribution'\n- 'Final revelation: Solution is one of several reasonable\
+  \ readings'\n- 'Investigation disruption: Forward progress with setbacks'\noutcome_result_basis:\
+  \ 'partial is a provisional projection: the accepted plan describes\n  a changed\
+  \ immediate state without claiming the whole-story question is resolved'"
+tags: []

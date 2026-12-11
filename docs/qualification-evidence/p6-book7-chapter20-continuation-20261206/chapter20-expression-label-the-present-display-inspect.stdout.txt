@@ -1,0 +1,63 @@
+Scene draft label-the-present-display:prose_v001 (label-the-present-display)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "label-the-present-display:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "label-the-present-display",
+      "revision": 1,
+      "content_hash": "sha256:bea42a410bb251bd6084f29a336b64d382cfaef8491f6cc66b039d375301e9db",
+      "path": "chapters\\20\\scenes\\label-the-present-display.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:400e0cc256f751c2966b83b527a76518e73dcf97a49e244861a8afa28a11d45a"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Each group approves its own date information without creating an expiry or future review duty.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:8d313d676cd6d8c60c5a03bf04e87e1200dc39219018691c32da7ee5c96e8ca2",
+    "generated_at": "2026-12-06T21:17:47.824011+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "label-the-present-display:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

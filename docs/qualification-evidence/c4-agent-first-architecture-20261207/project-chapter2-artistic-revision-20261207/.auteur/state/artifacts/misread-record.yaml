@@ -1,0 +1,44 @@
+artifact_id: misread-record
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:6afc8748830350820ae80d8dbe7a9f0a369707814a73eec20402a6d504ac1cd4
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_21
+  projected_hash: sha256:805ab2d009f941d9e35ebe66c0a1c9e66ca0ef3c0e0b8d73aa73b3e1771b9dc1
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_21
+  revision: null
+- artifact_id: chapter_21
+  artifact_type: chapter_outline
+  path: chapters\21\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:e5d9fc6e5523d4d6abebb7067c89af83e2f59655a83e205e39e0f45e9b1169ce
+  full_content_hash: sha256:e5d9fc6e5523d4d6abebb7067c89af83e2f59655a83e205e39e0f45e9b1169ce
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accepted Chapter 21 prose realizes the planned scene and preserves the
+  evidence boundary against treating an excerpt as proof.

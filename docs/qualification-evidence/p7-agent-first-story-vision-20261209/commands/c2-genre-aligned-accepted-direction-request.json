@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-genre-aligned-discovery/commands/accept-direction",
+  "payload": {
+    "workspace_id": "workspace-c2-genre-aligned-discovery",
+    "expected_session_version": 5,
+    "command_id": "c2-genre-aligned-accept-direction",
+    "payload": {}
+  }
+}

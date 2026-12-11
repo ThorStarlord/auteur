@@ -1,0 +1,39 @@
+candidate_id: trace-receipt-counterfoil:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: trace-receipt-counterfoil
+  revision: 1
+  content_hash: sha256:4fc187ca880de1e905592123b574e58a98d24d89a72870dc8122c85847a42684
+  path: chapters\14\scenes\trace-receipt-counterfoil.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:c0a33ccb99950c2c1abe74678d67a69388b2c8729b99649e2d4812e5eedd9850
+expression_constraints:
+  pov: Iri
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:773dfe31ee1a5642feb545013a1e63ecc32832d1384de16492e2880c88439a23
+generated_at: '2026-12-09T05:34:08.716818+00:00'
+accepted_at: '2026-12-09T05:34:16.275621+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

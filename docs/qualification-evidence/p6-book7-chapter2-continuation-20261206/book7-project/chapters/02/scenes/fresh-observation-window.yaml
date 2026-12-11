@@ -1,0 +1,21 @@
+id: fresh-observation-window
+chapter_id: chapter_02
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office and flood-gate inspection platform
+goal: Establish a current, safe baseline for a single tide observation of the gate.
+opposition: The inherited note does not identify the copied mark's reference, and the still-water mechanism cannot reveal movement under pressure.
+turn: A newly issued, one-interval authorization allows observation but not adjustment; at the gate, Davin identifies an older scratch on the fixed datum distinct from the collar's paint tick.
+decision: Mara accepts the bounded observation window and keeps the collar untouched until the pressure comparison is recorded.
+outcome: The team has two separately named references and a current test interval, but no finding about which one moves.
+knowledge:
+- The authorization covers one tide interval for equipment observation only.
+- The fixed-datum scratch and the replaceable collar's copied paint tick are distinct references.
+- At low water the collar remains still, so the cause is not established.
+emotional_changes:
+- guarded curiosity -> focused uncertainty
+arc_realizations:
+- Mara proceeds only within a current, purpose-bounded authorization.
+- Davin names the fixed and replaceable references separately.

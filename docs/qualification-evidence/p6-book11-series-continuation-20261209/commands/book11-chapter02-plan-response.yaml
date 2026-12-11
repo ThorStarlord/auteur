@@ -1,0 +1,79 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: >-
+  From the adjoining public walkway, Inez compares a hand-held ribbon with the
+  courtyard ribbon and the visible vane. The readings support a difference
+  between locations but do not establish its cause. Nessa independently shares
+  one observation about the order in which the ribbons move; Inez accepts it
+  without turning it into a duty or a conclusion.
+scenes:
+  - scene_id: scene-02-01
+    pov_character: Inez Vale
+    location: adjoining public walkway
+    summary: >-
+      Inez holds a narrow ribbon at a public ground-level point where she can see
+      both the courtyard ribbon and the roofline vane. In one gust the hand-held
+      ribbon and vane appear to agree while the fixed courtyard ribbon curls
+      toward the inner wall, giving her a first comparison without identifying
+      the parapet or choosing among physical explanations.
+    key_events:
+      - Inez keeps the hand-held ribbon below window height and stays on public ground.
+      - The hand-held ribbon and visible vane align during a gust while the courtyard ribbon moves differently.
+      - Inez records which point each observation came from and leaves the cause open.
+    character_state_changes:
+      - character: Inez Vale
+        field: interpretation of the mismatch
+        before: The vane and courtyard ribbon appear to contradict one another.
+        after: Their different locations may matter, but the first comparison is incomplete.
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: attentive curiosity
+  - scene_id: scene-02-02
+    pov_character: Inez Vale
+    location: adjoining public walkway
+    summary: >-
+      Nessa, passing on the public walkway, freely offers one observation: the
+      hand-held ribbon moved before the fixed courtyard ribbon turned back. Inez
+      remembers that their earlier dinner began as a career conversation, but
+      accepts this contribution as a peer's chosen observation rather than an
+      invitation to ask for more. She lets Nessa continue on her way and marks
+      the note as one viewpoint, not a verdict.
+    key_events:
+      - Nessa independently chooses to share one public observation about the order of movement.
+      - Inez does not ask Nessa to stay, repeat the observation, or take on a task.
+      - Inez records the observation as bounded evidence and does not infer Nessa's private career choice.
+    character_state_changes:
+      - character: Inez Vale
+        field: response to Nessa's contribution
+        before: Shared observation could become a request for continuing help.
+        after: One freely offered observation can be received without creating an obligation.
+      - character: Nessa Flores
+        field: chosen participation
+        before: No observation has been offered in this investigation.
+        after: One public observation has been shared by choice; no further role is established.
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: tentative ease
+arc_pushes:
+  - Inez tests the discrepancy through a ground-level comparison and keeps its limits visible.
+  - Inez accepts Nessa's one chosen observation without converting it into a duty.
+contract_compliance:
+  - rule: Resolve the discrepancy through fair, visible comparison from shared or public ground-level places.
+    how_honored: Inez compares a hand-held walkway ribbon with the fixed courtyard ribbon and visible vane without entering the roof.
+  - rule: Do not use resident identities, schedules, private reasons, or private spaces as evidence.
+    how_honored: Nessa's identity and career are not used to explain the airflow; she chooses whether to share one public observation.
+  - rule: Nessa freely chooses whether to share one observation; the later tea invitation creates no standing arrangement or pressure to disclose.
+    how_honored: Nessa offers one observation and leaves without assignment, follow-up, or requested disclosure.
+  - rule: Keep the physical explanation open until fair comparison distinguishes the possibilities.
+    how_honored: The readings show a location difference but do not identify its cause.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - resident culprit or suspect pool
+  - private career choice inferred from behavior
+  - recurring observation duty or neighbor assignment
+  - roof or maintenance-area entry
+estimated_chapter_tension: 3
+thematic_reinforcement: >-
+  A shared observation can build trust while remaining smaller than a claim
+  about another person's life.
+conflict_report: null

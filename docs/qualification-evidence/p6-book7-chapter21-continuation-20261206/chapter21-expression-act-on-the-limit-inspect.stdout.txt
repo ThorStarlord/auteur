@@ -1,0 +1,63 @@
+Scene draft act-on-the-limit:prose_v001 (act-on-the-limit)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "act-on-the-limit:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "act-on-the-limit",
+      "revision": 1,
+      "content_hash": "sha256:8884935750ea5094494c209df245c8e0ea9fb2a16cd033bf5278ffdc5d513615",
+      "path": "chapters\\21\\scenes\\act-on-the-limit.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:75223c17de01bca10b9719bf609935d1c7ef072e12601a1cb2c2e018f188f500"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Residents act on visible evidence limits without borrowing certainty or consent.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:d1031a7881e9144c4284418d335b2d9c63c2edea935afd7e4d20a7fba6e8dcc5",
+    "generated_at": "2026-12-06T21:38:17.621589+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "act-on-the-limit:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

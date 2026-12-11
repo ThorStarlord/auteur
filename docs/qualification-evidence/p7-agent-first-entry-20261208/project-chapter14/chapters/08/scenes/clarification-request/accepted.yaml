@@ -1,0 +1,39 @@
+candidate_id: clarification-request:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: clarification-request
+  revision: 1
+  content_hash: sha256:de8defd3ee7a64e05fd7cb99c9aea4ea60749445828dfe75c3af704752f1d12b
+  path: chapters\08\scenes\clarification-request.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6.2
+  configuration_hash: sha256:cc063fe37e549415627cd9271e8db0de464c7c05677ef01d3bec6e090875a92f
+expression_constraints:
+  pov: third_person_limited_single
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: rising suspense
+  content_boundaries: []
+content_hash: sha256:02a714652219aefe1b8c80f2d16f139b4c27ec240df4eae814b7598848353c4c
+generated_at: '2026-12-09T01:05:05.282267+00:00'
+accepted_at: '2026-12-09T01:05:06.318267+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,53 @@
+id: scene_25_01
+chapter_id: chapter_25
+status: incomplete
+narrative_position: 1
+story_time: after_the_chapter_24_account
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- keeper
+goal:
+  actor_id: lysa
+  objective: Verify that the clerk?s statement and the limits of the chart records
+    remain accurately represented beside both sheets.
+  rationale: The public account will report the search result without supplying the
+    missing handoff.
+opposition:
+  source_id: external
+  pressure: The physical proximity of the sheets and slip invites an inference that
+    the undated instruction traveled with the copy.
+  rationale: The papers name relationships but do not record the missing transfer.
+turn:
+  type: discovery
+  event: The clerk confirms her statement but cannot place its date or account for
+    the handoff; the use slip still lacks a receiving mark.
+  impact: The search has an established author for the line but no documented path
+    for its stated purpose.
+decision:
+  actor_id: lysa
+  choice: Keep the clerk?s account and the records? omissions distinct in the public
+    result.
+  rationale: Attribution should not turn the gap into an accusation or an invented
+    explanation.
+outcome:
+  result: partial
+  knowledge_added:
+  - The clerk confirms that she drew the pale line for provisional comparison while
+    using the recovered key.
+  - The drawing date and later handoff remain unestablished.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - Lysa drafts a bounded public account of the search result.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: sheets-at-rest in the accepted Chapter 25 plan. Preserve the
+  distinction among the clerk?s statement, the undated handoff, and later interpretation.'
+tags: []

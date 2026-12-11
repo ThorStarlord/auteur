@@ -1,0 +1,29 @@
+{
+  "before_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.",
+  "after_vision": "A quiet coastal mystery about a mapmaker whose tide charts leave more places blank every season. They hide the pattern so neighbors can finish their annual crossing festival. When a sibling returns and asks for their old route to be charted, the mapmaker must decide what to share before the next tide. I want wonder in the charts, unease around trust, and earned hope in a finite story. I have not chosen a culprit or whether anyone deliberately altered the charts.\n\nGenre packs: mystery@0.2.0, horror@0.2.0, superhero@0.1.0",
+  "selection_source": "Studio Story Vision text saved by Studio",
+  "status_text": "",
+  "architecture_status_after_source_edit": "stale",
+  "packs": [
+    {
+      "pack_id": "mystery",
+      "version": "0.2.0",
+      "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc",
+      "source_ref": "auteur.genre_packs:data/mystery/0.2.0.yaml"
+    },
+    {
+      "pack_id": "horror",
+      "version": "0.2.0",
+      "content_hash": "cc43433c6b4eb5a23b86a26f1dbb05924064966a078cc4313b9895584c2a6e9c",
+      "source_ref": "auteur.genre_packs:data/horror/0.2.0.yaml"
+    },
+    {
+      "pack_id": "superhero",
+      "version": "0.1.0",
+      "content_hash": "67f429f64de5de3fae6dba2f26ecd7c33e7bed6c02f53a96cfcda4cc346d8ae6",
+      "source_ref": "auteur.genre_packs:data/superhero/0.1.0.yaml"
+    }
+  ],
+  "accepted_story_identity": null,
+  "page_errors": []
+}

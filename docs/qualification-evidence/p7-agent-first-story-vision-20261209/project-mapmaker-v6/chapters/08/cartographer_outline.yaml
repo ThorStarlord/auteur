@@ -1,0 +1,47 @@
+scope: chapter
+chapter_index: 8
+chapter_summary: After the festival, the mapmaker and sibling keep the partial chart
+  as a shared record, with the route?s unexplained gaps and the sibling?s private
+  need still open.
+scenes:
+- scene_id: return-to-chart
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: The mapmaker records which marks were used and which parts remained unknown,
+    preserving the difference for the next season.
+  key_events:
+  - Record the limited outcome
+  - Keep the cause of the gaps unresolved
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: earned hope with uncertainty
+- scene_id: shared-copy-kept
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: The sibling keeps the bounded copy; the two agree that trust can include
+    visible uncertainty without supplying an unspoken reason.
+  key_events:
+  - Leave the sibling?s motive open
+  - Close the immediate festival choice without closing the chart?s larger question
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: earned hope with uncertainty
+arc_pushes:
+- The main thread moves from private checking toward a bounded shared choice without
+  claiming the unknown cause or motive.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart?s cause and the sibling?s private need remain unresolved.
+- rule: Use only evidence-supported route information
+  how_honored: The mapmaker labels supported marks and leaves unsupported stretches
+    open.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 5
+thematic_reinforcement: The chapter distinguishes what the record can support from
+  what remains open; it supplies no cause for the chart gaps or private motive for
+  the sibling.
+conflict_report: null
+index: 8

@@ -1,0 +1,20 @@
+{
+  "record": "installed-discovery-identity-to-blueprint-continuation-20261207",
+  "files": [
+    {
+      "path": "continuation.json",
+      "bytes": 3752,
+      "sha256": "69efdb0188e0c139862a67a4a2873efe2dd2d257697e16f443d1ed57f5886727"
+    },
+    {
+      "path": "project-delta/blueprint.yaml",
+      "bytes": 9313,
+      "sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d"
+    },
+    {
+      "path": "project-delta/structure/diagnostics/structure_report.json",
+      "bytes": 4490,
+      "sha256": "57d7d593990c747f5aca4e9ebd2c0993e2314c59300119815bff8265d4393ffb"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+scope: chapter
+chapter_index: 8
+chapter_summary: After the festival, the mapmaker and sibling keep the partial chart
+  as a shared record, with the route gaps and the sibling's private need still open.
+scenes:
+- scene_id: return-to-chart
+  pov_character: Mapmaker
+  location: chart room at the shared worktable
+  summary: After the festival, the mapmaker records which dated marks the group used
+    and where the comparison remained unresolved, preserving the difference for later
+    review.
+  key_events:
+  - Return the chart and copy to the worktable after the festival choice.
+  - Record the supported marks and the stopping point the group used.
+  - Keep the cause of the chart gaps and the route continuation unresolved.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: earned hope with uncertainty
+- scene_id: shared-copy-kept
+  pov_character: Mapmaker
+  location: chart room at the shared worktable
+  summary: The sibling keeps the bounded copy as a shared record, and the mapmaker
+    agrees that visible uncertainty can support trust without requiring the sibling
+    to explain a private reason.
+  key_events:
+  - The sibling chooses to keep the bounded copy.
+  - The mapmaker and sibling agree that its sources and limits remain visible.
+  - Leave the sibling's private need unstated and close the immediate festival choice
+    without closing the chart's larger question.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: earned hope with uncertainty
+arc_pushes:
+- The immediate festival choice closes with a shared record, while the route continuation
+  and the sibling's reason stay open.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart's cause, the route continuation, and the sibling's private
+    need remain unresolved.
+- rule: Use only evidence-supported route information
+  how_honored: The record names the dated marks used and the stopping point without
+    extending the line beyond the records.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 5
+thematic_reinforcement: Trust can keep a shared record open to uncertainty without
+  making a private reason public.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: v6-prepare-chapter-8-plan
+  request_id: chapter-08-plan-v6-prepare-chapter-8-plan:ab1ab737170433b5
+  request_sha256: ab1ab737170433b51784691fc8b51f31094d6fe35f70e413bc745ba8b80186a9
+  source_fingerprint: 5b8f54c5f18428eff28c24cea0c3ee392e02c8e49eef5ffc70f6ca44f12d4804
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md

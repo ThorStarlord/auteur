@@ -1,0 +1,21 @@
+{
+  "status": "awaiting_host_agent",
+  "chapter_index": 4,
+  "command_id": "c4-chapter4-plan-20261207",
+  "candidate_id": "c4-chapter4-plan-20261207",
+  "request_id": "chapter-04-plan-c4-chapter4-plan-20261207:e90337501304b006",
+  "request_sha256": "e90337501304b006790c7ac8a899aa7698ff2862eff37d51114f318e9f311ffa",
+  "source_fingerprint": "ea3d9b0ec93d9b6d2d50591aa4fe00ac26b8eeee7781be028783e45358de4aca",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-04/c4-chapter4-plan-20261207.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-04/c4-chapter4-plan-20261207.response.json"
+}

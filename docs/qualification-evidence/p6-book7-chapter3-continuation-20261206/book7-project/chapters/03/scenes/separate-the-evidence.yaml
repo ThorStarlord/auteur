@@ -1,0 +1,23 @@
+id: separate-the-evidence
+chapter_id: chapter_03
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, records table
+goal: Record what the inherited notes establish and identify the next useful observation.
+opposition: A pressure-phase comparison could distinguish movement, but the earlier authorization was limited to its stated observation window.
+turn: Davin identifies a before-and-after reading under pressure as the missing comparison, while confirming that the current record grants no further access.
+decision: Mara writes the pressure comparison as a possible next question, conditioned on separate authorization and safe conditions, without scheduling it or choosing a repair.
+outcome: The record now separates unknown historical references from the named low-water baseline; the reset's cause remains open.
+knowledge:
+- The inherited entries have unknown physical references.
+- The low-water baseline names the fixed scratch and collar mark separately.
+- A later pressure comparison would need its own current authorization and could still leave some causes unresolved.
+- No repair or accusation is supported yet.
+emotional_changes:
+- Mara: pressure for a quick answer -> deliberate patience
+- Davin: technical doubt -> bounded confidence in the next question
+arc_realizations:
+- Mara treats the record gap as a limit to preserve rather than a blank to guess through.
+- Davin explains what observation could distinguish movement without claiming it has occurred.

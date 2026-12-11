@@ -1,0 +1,44 @@
+{
+  "chapter_index": 21,
+  "chapter_expression_id": "chapter_21:expression_v001",
+  "chapter_expression_revision": 1,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_21:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "fac03c0905846670f36c8c4908c88711401a6236a9ce337f3acd0e4d21f53511",
+  "clean_export_sha256": "fac03c0905846670f36c8c4908c88711401a6236a9ce337f3acd0e4d21f53511",
+  "clean_export_matches_accepted_final": true,
+  "scene_realizations": [
+    {
+      "scene_id": "misread-record",
+      "revision": 1,
+      "hash": "sha256:6afc8748830350820ae80d8dbe7a9f0a369707814a73eec20402a6d504ac1cd4"
+    },
+    {
+      "scene_id": "account-at-bell",
+      "revision": 1,
+      "hash": "sha256:39652c38aee7e09ca5399cafd87ce864396a85f517c7502f9351e9fc4ecb0eb1"
+    }
+  ],
+  "scene_expressions": [
+    {
+      "scene_id": "misread-record",
+      "candidate_id": "misread-record:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:e019269a23d00bfd1b7817a8ac2dd0ca063bede8728525e06b00a8be603cf45e",
+      "word_count": 1574
+    },
+    {
+      "scene_id": "account-at-bell",
+      "candidate_id": "account-at-bell:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:be881b6c1e730d749e7afd459a497eb0466641fb89a64db43a1aeb4627982c63",
+      "word_count": 1414
+    }
+  ]
+}

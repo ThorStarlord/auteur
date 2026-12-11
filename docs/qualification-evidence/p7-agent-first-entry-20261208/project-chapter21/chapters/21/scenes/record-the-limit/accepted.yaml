@@ -1,0 +1,45 @@
+candidate_id: record-the-limit:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: record-the-limit
+  revision: 1
+  content_hash: sha256:6c7c0541fa959264a74402a8d11db79755cd5cf151aa4c3baf48a2057b69adf5
+  path: chapters\21\scenes\record-the-limit.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: agent-assisted
+  provider: OpenAI
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:2fc5098fec8b0fe567104c09a6ac0d3b009e13f619819e2bc17e43237ad5a980
+generated_at: '2026-12-09T16:21:53.417205+00:00'
+accepted_at: '2026-12-09T16:21:57.536760+00:00'
+accepted_by: p7-simulated-author
+accepted_revision: 1
+validation_findings:
+- code: private_knowledge_exposure
+  severity: warning
+  confidence: high
+  message: limited POV prose exposes another character's private knowledge
+  recommended_action: attribute the knowledge to dialogue/action or make the perspective
+    explicit
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

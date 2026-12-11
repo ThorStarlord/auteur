@@ -1,0 +1,32 @@
+plan_id: book_application_set_521b960566230778
+artifact_type: book_reconciliation_plan
+authority: derived
+lifecycle: planned
+source_inspection_id: inspection_20261208114935053353
+source_book_expression: book_01:expression_v025
+source_book_revision: 25
+source_book_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+external_manuscript_hash: sha256:43490f1b563570bf181d14c3177b6a81ff02fbbc1f0b7d72278b9a0980fe5578
+selected_proposals:
+- proposal_inspection_20261208114935053353_001
+planned_outputs:
+- output_type: book_title_rendering_candidate
+  target_id: book_01
+  source_proposal_id: proposal_inspection_20261208114935053353_001
+  planned_candidate_id: book_candidate_bd3554410c25556babc9aa23a1acc520
+  original: The outward reckoning
+  proposed: The Line Without a Date
+conflicts: []
+freshness_results:
+- proposal_id: proposal_inspection_20261208114935053353_001
+  classification: fresh
+  reasons: []
+  proposal_type: book_title_change_proposal
+  target_id: book_01
+readiness:
+  status: ready
+  reasons: []
+transformation:
+  id: expression.publish_book_application
+  version: 1
+created_at: '2026-12-08T11:49:42.294925+00:00'

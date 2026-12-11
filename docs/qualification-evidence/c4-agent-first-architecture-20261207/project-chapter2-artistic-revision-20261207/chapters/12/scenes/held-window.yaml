@@ -1,0 +1,42 @@
+id: scene_12_02
+chapter_id: chapter_12
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ held-window\ncanonical_scene_id: scene_12_02\naccepted_plan_path: chapters/12/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_12\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:22d9c97f5a321a2be12d15aecb3cd5d914dbfd14555aa2c85e602fc731ef5e99\nplan_request_id:\
+  \ chapter-12-plan-c4-chapter12-plan-20261208:dba9148c3708ebec\nplan_request_sha256:\
+  \ dba9148c3708ebecfe7342e02ea0ca02ca177cc35e72ee8c2a5553e7c9abbfb9\nscene_plan:\n\
+  \  scene_id: held-window\n  pov_character: Lysa\n  location: winter ferry gangplank\n\
+  \  summary: Lysa reports the bounded comparison to the master and waiting passengers,\n\
+  \    keeping it separate from the clerk's access account. The master records that\
+  \ the\n    fresh reading narrows one present observation but does not resolve the\
+  \ chart's\n    source or certify a crossing, and he holds the ferry through this\
+  \ window while\n    setting the next window as the final decision point.\n  key_events:\n\
+  \  - Lysa states what the time-matched reading supports and what it cannot establish.\n\
+  \  - The survey clerk confirms only the comparison she performed, without drawing\
+  \ a\n    conclusion about the earlier checkout.\n  - The master records his hold\
+  \ as his decision and keeps it separate from Lysa's\n    signed finding.\n  - Waiting\
+  \ passengers see that the new comparison costs another departure window\n    while\
+  \ leaving all three causal readings open.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 7\n  emotional_tone: uneasy resolve\nprojection:\n  id:\
+  \ beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version: 1\n\
+  \  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

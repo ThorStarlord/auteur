@@ -1,0 +1,507 @@
+{
+  "artifact_id": "p6-book7-chapter5-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_05.yaml",
+      "bytes": 1879,
+      "sha256": "2d355f2b0f41454a81729a54a8ba735eeacd13c993b1fcd100555688091660d0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/close-the-window.yaml",
+      "bytes": 1251,
+      "sha256": "dbae064ccf5bc02baa8371516b7ed1c61541ee45bd152f45a953cdea808a7be9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/establish-the-baseline.yaml",
+      "bytes": 1257,
+      "sha256": "623ee5c76655a527a8fe4b24f60fa8cc5a4d0cbfc850c061c6e36dd9c6f60dda"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/repeat-the-loaded-reading.yaml",
+      "bytes": 1260,
+      "sha256": "85444f83e2f8fccddb77d7e3fa7e566ab99b05c105b31626ab02690bdcca4ba2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_05/000001.yaml",
+      "bytes": 1879,
+      "sha256": "bb249633f353209d8ee5866416f3c73859e6b775c0b978e6d9b06e01262f4ff5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_05/000002.yaml",
+      "bytes": 1879,
+      "sha256": "2d355f2b0f41454a81729a54a8ba735eeacd13c993b1fcd100555688091660d0"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/close-the-window/000001.yaml",
+      "bytes": 1251,
+      "sha256": "dbae064ccf5bc02baa8371516b7ed1c61541ee45bd152f45a953cdea808a7be9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/establish-the-baseline/000001.yaml",
+      "bytes": 1257,
+      "sha256": "623ee5c76655a527a8fe4b24f60fa8cc5a4d0cbfc850c061c6e36dd9c6f60dda"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/repeat-the-loaded-reading/000001.yaml",
+      "bytes": 1260,
+      "sha256": "85444f83e2f8fccddb77d7e3fa7e566ab99b05c105b31626ab02690bdcca4ba2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/book/expression/book_v005.md",
+      "bytes": 43346,
+      "sha256": "34a8a02f7ea20f526b4bf38b1a82be25d0bb71b66cc3fe16a311cd7f3ce85961"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/book/expression/book_v005.yaml",
+      "bytes": 1374,
+      "sha256": "5da5162cf14cbc840666fdccd942763c7577d110985f06ef967424d7d38bfd58"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 99,
+      "sha256": "c41a7667c05f943febedc312a75b56b6ee9554e475437918251e5a6d702e820b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/expression/accepted.yaml",
+      "bytes": 2175,
+      "sha256": "44714213dc53a88f469084531946e30824bcf7db4a3ffd2294dfd0ac294510bb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/expression/chapter_v001.md",
+      "bytes": 5326,
+      "sha256": "e6881fd757fcf2204bbedc851ce08cd4c74be00d72d6c076c10438114888925e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/expression/chapter_v001.yaml",
+      "bytes": 2175,
+      "sha256": "44714213dc53a88f469084531946e30824bcf7db4a3ffd2294dfd0ac294510bb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/outline.yaml",
+      "bytes": 5181,
+      "sha256": "a62ad94d261c2839187f4e05a0f8e84c2ef2f6f65d1432f3497f59a284b5f40d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/close-the-window/accepted.yaml",
+      "bytes": 1265,
+      "sha256": "e4793c01c147640e9e7e16782974500b822715f7123be250c3704c87fb78a73b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/close-the-window/prose_v001.md",
+      "bytes": 1725,
+      "sha256": "292832028dd2a9b0ab60853c0179b1f8ff1d0a53b79f647259e4409ce91bd3dd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/close-the-window/prose_v001.yaml",
+      "bytes": 1265,
+      "sha256": "e4793c01c147640e9e7e16782974500b822715f7123be250c3704c87fb78a73b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/close-the-window.yaml",
+      "bytes": 1668,
+      "sha256": "ba403cd0b9c89147a66a8e7dc3f6a59a67505b51721a129aefd075bab2eb7586"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/establish-the-baseline/accepted.yaml",
+      "bytes": 1282,
+      "sha256": "debcdef543ce02fe54acfd50b484c6d9958c2853d4c46765396df4dd3d31ebc7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/establish-the-baseline/prose_v001.md",
+      "bytes": 1563,
+      "sha256": "c9fbc4b4c0ea8515f9ef28c2424b29c5978593b6d2afd8347ccdb5120cb5033d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/establish-the-baseline/prose_v001.yaml",
+      "bytes": 1282,
+      "sha256": "debcdef543ce02fe54acfd50b484c6d9958c2853d4c46765396df4dd3d31ebc7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/establish-the-baseline.yaml",
+      "bytes": 1417,
+      "sha256": "1921a53d3503a02c653b5011911a42ad792f6fd43f8649bee646b7c9de22e518"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/repeat-the-loaded-reading/accepted.yaml",
+      "bytes": 1293,
+      "sha256": "0ca0c9a11717281227bfdfbb1d5749c4e3f6bc7588b8748a506cac9f4bc71066"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/repeat-the-loaded-reading/prose_v001.md",
+      "bytes": 1668,
+      "sha256": "7431a280867e1e11788fc7607d013178717d94baf2a5c8161f50a4ca2734e2a7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/repeat-the-loaded-reading/prose_v001.yaml",
+      "bytes": 1293,
+      "sha256": "0ca0c9a11717281227bfdfbb1d5749c4e3f6bc7588b8748a506cac9f4bc71066"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/chapters/05/scenes/repeat-the-loaded-reading.yaml",
+      "bytes": 1471,
+      "sha256": "947d7e85754952e1f7518523681a7527e14cd7ace8e1a798ddee4f48b1cf65a5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/working/host-agent/chapter-05/close-the-window.txt",
+      "bytes": 1725,
+      "sha256": "292832028dd2a9b0ab60853c0179b1f8ff1d0a53b79f647259e4409ce91bd3dd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/working/host-agent/chapter-05/establish-the-baseline.txt",
+      "bytes": 1563,
+      "sha256": "c9fbc4b4c0ea8515f9ef28c2424b29c5978593b6d2afd8347ccdb5120cb5033d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/book7-project/working/host-agent/chapter-05/repeat-the-loaded-reading.txt",
+      "bytes": 1668,
+      "sha256": "7431a280867e1e11788fc7607d013178717d94baf2a5c8161f50a4ca2734e2a7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-author-acceptances.json",
+      "bytes": 2893,
+      "sha256": "5c55d25ba3faf07e6e0c3122f45201a016db5042cb9de37650768c33a9691faf"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-book-expression-compose.json",
+      "bytes": 563,
+      "sha256": "ae9efbe11671bdcb9afd812a611b93803d975d7db316f954e8651a3de66bc945"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "db4da1315b7d576b6ad326503fa6c8352e007bdd01f7c21588a814f46d707969"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-book-expression-inspect.stdout.txt",
+      "bytes": 3343,
+      "sha256": "5c81de334c90e8f13b9f02659d69841923b065950ff9daebafb2cf718b1942b7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-owner.json",
+      "bytes": 483,
+      "sha256": "ad29a2973833933e271f5e316b0fda2cc1663581bc513a45facfec985df66260"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-owner.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-owner.stdout.txt",
+      "bytes": 2725,
+      "sha256": "2ac1dba39c303435c523d5391e0587ac730cd6f32f9232bdc89c6c045d712867"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-wrong-surface.json",
+      "bytes": 473,
+      "sha256": "971ac587fe8ee01dd268141219dfa83421fbea280e2f8988b30065f8901fbc68"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-wrong-surface.stderr.txt",
+      "bytes": 1728,
+      "sha256": "fe23c49bef6636c8ddc707fd1eec090e9b43d824bf5b2a959377bd40d1d074e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-accept-wrong-surface.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-compose.json",
+      "bytes": 418,
+      "sha256": "df9599ed90c186d64188eb43cab3c7517ba5514929d14c1f754bbc891d7058c3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "707adf310924c91f04a62bd763e3064edaae175e7bc29fc656fdb967fbd7c914"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-inspect.json",
+      "bytes": 451,
+      "sha256": "cfe5b3d2a78db64654d604ce4328b443ac4032127d6de5318ad8da3debd7d448"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-chapter-expression-inspect.stdout.txt",
+      "bytes": 3045,
+      "sha256": "1908f4c140a016506bfb2d0f3e7f4893d6acee6df572f7ad48ed354e2f527bd5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-acceptances.json",
+      "bytes": 2264,
+      "sha256": "aa760193aec324b07ae039b18bb0090f84ef15738ad6eb5b9cf82d47ffb34f30"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-accept.stdout.txt",
+      "bytes": 1525,
+      "sha256": "119b42e46b081edbb876bd3e6eb0831df4fd727f8c8a6e542d1188af6098cdfe"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-generate.stdout.txt",
+      "bytes": 29,
+      "sha256": "ac9842de76aa46003c4e2128ab84cce2ba68d8ef6311b93c382a0a400b779a1f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-close-the-window-inspect.stdout.txt",
+      "bytes": 2081,
+      "sha256": "1f930c2f247a97c8d16fb08855f437a55162cab9aea76384074d306c9a052ae7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-accept.stdout.txt",
+      "bytes": 1542,
+      "sha256": "31d105405b832f0a392c8a43dbee5060147ec2c5424732afb1a206a27fc1cfc7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-generate.stdout.txt",
+      "bytes": 35,
+      "sha256": "74e3613a41ad9b1d7adbbf6ea3dfb02c89696382804f5a91a3a729d0a242693c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-establish-the-baseline-inspect.stdout.txt",
+      "bytes": 2116,
+      "sha256": "090fd616c8da1519556fd90d38a7ae07a2e29beded512cab41a141aca442c63e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-generation.json",
+      "bytes": 3386,
+      "sha256": "b4905e05d3b3fc1461880d3ac9426166e7cad8078dab572d915c9db6b47b2c40"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-inspections.json",
+      "bytes": 2105,
+      "sha256": "8dfcf9b806d0a697b5f3bdc51fbd767a0f702e7844a7ffeb130954d0e762208f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-accept.stdout.txt",
+      "bytes": 1553,
+      "sha256": "a85df1e2715b473a16200e3274b26e82c48e45a4553a7cbec3d87d3e5fd95289"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-generate.stdout.txt",
+      "bytes": 38,
+      "sha256": "7811dfdd3adaf9e4e6ee3cc33c613f50cee09f91553d4c0660ae3987d80c59c7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-expression-repeat-the-loaded-reading-inspect.stdout.txt",
+      "bytes": 2136,
+      "sha256": "d7ba245852bfa108fe1a4a4dde872cbe75f739220b9fe381a517e5a17fbaf1c8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-outline-accept.json",
+      "bytes": 428,
+      "sha256": "30d0dc0218bb5146fe976ea150e5e19dd05bab45e93b71a4fafe16bb982bb38e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "6ae1c8dd8610c22955dbf585eba8017757259156258125f9379bc6176d63510b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-plan-render.json",
+      "bytes": 855,
+      "sha256": "b2f3ce885fe56343d980bcc65c7254c1c7850c9eaa9131bb5da8b64d3f8c1d42"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-plan-render.stdout.txt",
+      "bytes": 11137,
+      "sha256": "17e82aff65d0033bbb9606fa6a1f17d3ec6988e30c678f10b68147de7c9332d8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-postaccept-state-check.json",
+      "bytes": 419,
+      "sha256": "8bb70c5d79df20b9a3ad937d7541da75b6a90d8cb022b87e8bd66291be8c77fc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-preacceptance-checks.json",
+      "bytes": 1425,
+      "sha256": "665dc9b114eaa8007c4b6b4a11ac2b9a5895cb455e8bcd170192ecc631daecda"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-readonly-checks.json",
+      "bytes": 1957,
+      "sha256": "455974f0baa6b1fedc2764f448cedc23c9f3e321390da2b93e0a61a4624e04ad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-close-the-window-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-close-the-window-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-establish-the-baseline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-establish-the-baseline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-repeat-the-loaded-reading-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-scene-repeat-the-loaded-reading-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-status.stdout.txt",
+      "bytes": 3128,
+      "sha256": "01b7eb5a658b15bf9a2ed08231c03996d4b064b9fe334385c3b7cacdf2013be4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/chapter5-workflow-next.stdout.txt",
+      "bytes": 777,
+      "sha256": "9579da6ac7c55e7db9bbec66a096ffc50789d0ff5b85575f01707ebd17ce7b5b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/journey.json",
+      "bytes": 12886,
+      "sha256": "11fc2cf4ff0b722a49d43d3a110cb94424a2ac6eb3787ef49d31162c3413acd2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+      "bytes": 7775,
+      "sha256": "19bb86a43259ec16c275108d4eb520860bde9b595b97ba2d0f2f7f4d92341a73"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/scene-prose-inputs/close-the-window.md",
+      "bytes": 1725,
+      "sha256": "292832028dd2a9b0ab60853c0179b1f8ff1d0a53b79f647259e4409ce91bd3dd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/scene-prose-inputs/establish-the-baseline.md",
+      "bytes": 1563,
+      "sha256": "c9fbc4b4c0ea8515f9ef28c2424b29c5978593b6d2afd8347ccdb5120cb5033d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/scene-prose-inputs/repeat-the-loaded-reading.md",
+      "bytes": 1668,
+      "sha256": "7431a280867e1e11788fc7607d013178717d94baf2a5c8161f50a4ca2734e2a7"
+    }
+  ]
+}

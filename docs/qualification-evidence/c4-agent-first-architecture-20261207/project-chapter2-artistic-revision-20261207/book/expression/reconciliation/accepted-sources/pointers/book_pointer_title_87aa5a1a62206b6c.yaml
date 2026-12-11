@@ -1,0 +1,31 @@
+pointer_id: book_pointer_title_87aa5a1a62206b6c
+artifact_type: current_accepted_source_pointer
+authority: pointer
+lifecycle: current
+owned_kind: title
+element_id: book_01
+book_expression_id: book_01:expression_v025
+current_revision: 1
+current_accepted_source_id: book_accepted_title_v001_701040a8b62c164a
+active_decision_id: book_candidate_decision_c7e92d6c47676ef337b184e29a22b202
+decision_sequence: 1
+publication_id: book_publication_521b960566230778
+source_book_revision: 25
+source_book_hash: sha256:29881bd12777f30bff4af218916f94eabfe011029dece490ad3492214cbafb30
+decided_at: '2026-12-08T11:49:52.058315+00:00'
+reason: The line?s missing date is the story?s unresolved evidence boundary; this
+  title foregrounds that question without asserting who later copied or used the mark.
+transformation:
+  id: expression.point_accepted_book_source
+  version: 1
+updated_at: '2026-12-08T11:49:52.058315+00:00'
+history:
+- revision: 1
+  accepted_source_id: book_accepted_title_v001_701040a8b62c164a
+  decision_id: book_candidate_decision_c7e92d6c47676ef337b184e29a22b202
+  decision_sequence: 1
+  publication_id: book_publication_521b960566230778
+  decided_at: '2026-12-08T11:49:52.058315+00:00'
+  reason: The line?s missing date is the story?s unresolved evidence boundary; this
+    title foregrounds that question without asserting who later copied or used the
+    mark.

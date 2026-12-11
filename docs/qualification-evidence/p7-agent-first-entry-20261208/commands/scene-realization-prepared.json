@@ -1,0 +1,10 @@
+﻿{
+    "chapter_index":  1,
+    "scene_id":  "scene_01_01",
+    "command_id":  "p7-scene-01",
+    "request_id":  "scene_01_01-p7-scene-01:014e844ee65942f1",
+    "request_sha256":  "014e844ee65942f123dde429395a96795ed966476be9dfd6403da508efdb2c38",
+    "request_path":  ".auteur/beginner/scene_realization/chapter-01/scene_01_01/p7-scene-01.request.json",
+    "response_path":  ".auteur/beginner/scene_realization/chapter-01/scene_01_01/p7-scene-01.response.json",
+    "agent_message":  "Develop a reviewable Layer 3 Scene Realization for scene_01_01 from the exact request at .auteur/beginner/scene_realization/chapter-01/scene_01_01/p7-scene-01.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+}

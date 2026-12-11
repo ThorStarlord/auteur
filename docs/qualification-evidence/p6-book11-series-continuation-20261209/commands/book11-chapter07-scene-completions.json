@@ -1,0 +1,29 @@
+[
+  {
+    "scene_id": "scene_07_01",
+    "command_id": "book11-ch07-scene01-20261210",
+    "request_id": "scene_07_01-book11-ch07-scene01-20261210:637a9271efadda8a",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "080d1f035ef48a13ae38d08d22198d8d5523fe0142b44d5b14d8c179f5ff48fb",
+    "knowledge_valid": true,
+    "violations": []
+  },
+  {
+    "scene_id": "scene_07_02",
+    "command_id": "book11-ch07-scene02-20261210",
+    "request_id": "scene_07_02-book11-ch07-scene02-20261210:b9108fb41f9b82a8",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "cfbd6c5c56f8cd4c97d295ecc7d75bba96ce32bb8032b924e351745bfc3ab8c9",
+    "knowledge_valid": true,
+    "violations": []
+  },
+  {
+    "scene_id": "scene_07_03",
+    "command_id": "book11-ch07-scene03-20261210",
+    "request_id": "scene_07_03-book11-ch07-scene03-20261210:6c20acbff75ddc1d",
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "f92936b17c55dfe656611ee0373ef597afdcb5357ca86a1cfb7c00b9244f88d5",
+    "knowledge_valid": true,
+    "violations": []
+  }
+]

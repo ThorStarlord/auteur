@@ -1,0 +1,78 @@
+{
+  "artifact_id": "chapter_07:expression_v001",
+  "artifact_type": "expression_chapter",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "derived",
+  "review_state": "none",
+  "source_chapter": {
+    "artifact_id": "chapter_07",
+    "revision": 1,
+    "content_hash": "sha256:d714368973a16c12db4afbe6d5a49abab083e9f90441afa75c2a96e2fef4aab5"
+  },
+  "source_scenes": [
+    {
+      "scene_id": "confirm-the-scope",
+      "expression_candidate_id": "confirm-the-scope:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:b183a0a1d1ffe73a15094683f76942b5e8ca104895ad361d6207e168d1db393e",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:89cca18b854accd7e5835d7987301a5296aa99c34b604f2ba2572778e5e347cc",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "read-the-contact-mark",
+      "expression_candidate_id": "read-the-contact-mark:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:3598aa0a1f49423a1c0a1b313643768730cf9a5c468443e3e4d8f28abb7828ad",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:505c87d9bf03f95233d3e4eb755358ebc7e1890dfb193e4a0c03b916cc659902",
+      "freshness": "fresh",
+      "review_state": "none"
+    },
+    {
+      "scene_id": "close-the-visit",
+      "expression_candidate_id": "close-the-visit:prose_v001",
+      "expression_revision": 1,
+      "expression_content_hash": "sha256:913f343d154e3e4e47700e5d15b17399a03b3a439a18e617cf4fe9e7a4e5b2b4",
+      "source_scene_revision": 1,
+      "source_scene_content_hash": "sha256:c9c224cba144e993ed082dbfcf12dd52ba1dd3eb0e072e7ea23d1ec451cd7767",
+      "freshness": "fresh",
+      "review_state": "none"
+    }
+  ],
+  "transitions": [],
+  "transition_source_hash": null,
+  "source_order": [
+    "confirm-the-scope",
+    "read-the-contact-mark",
+    "close-the-visit"
+  ],
+  "section_map": [
+    {
+      "section_id": "confirm-the-scope",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "read-the-contact-mark",
+      "kind": "scene",
+      "expression_revision": 1
+    },
+    {
+      "section_id": "close-the-visit",
+      "kind": "scene",
+      "expression_revision": 1
+    }
+  ],
+  "content_hash": "sha256:dd25c0d9e7a9c5e59c657293f6690d0e46bf8816ee1ae1b31e25daa7ea22e099",
+  "transformation": {
+    "id": "expression.compose_chapter",
+    "version": 1,
+    "executor": "deterministic"
+  },
+  "validation_findings": [],
+  "accepted_at": "2026-12-06T18:12:03.578086+00:00",
+  "accepted_by": "delegated-simulated-author"
+}

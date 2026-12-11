@@ -1,0 +1,9 @@
+{
+  "canvas_id": "story-vision-mystery",
+  "revision": 1,
+  "item_count": 1,
+  "connection_count": 0,
+  "content": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.",
+  "content_sha256": "f22e2f412a278ea21a18269c7385452580e7d35098cff6696f7b817214a368e8",
+  "origin": "reused working Vision text from earlier disposable Mystery project; new project had no prebuilt graph or Story Identity"
+}

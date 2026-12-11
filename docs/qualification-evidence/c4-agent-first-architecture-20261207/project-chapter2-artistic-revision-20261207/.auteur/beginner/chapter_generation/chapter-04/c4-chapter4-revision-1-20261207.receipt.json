@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter4-revision-1-20261207",
+  "chapter_index": 4,
+  "candidate_id": "chapter-04-c4-chapter4-revision-1-20261207",
+  "source_fingerprint": "2f51c16f0101f57dc1aec403a3b7adaec989496c38d125b019aeb4f81563d81c",
+  "request_id": "chapter-04-c4-chapter4-revision-1-20261207:2cec7f543c9d3dc0",
+  "request_sha256": "2cec7f543c9d3dc07362bd7508c5fca548d8d28ed9630693003a7d4b70b4afe1",
+  "artistic_goal": "Preserve the accepted three-Scene outline and all three unresolved causal readings. Use he/him for the previously established ledger keeper. Expand concrete scene detail to the requested Chapter length without adding a Scene, a culprit, a chart interpretation, or an unsupported identity.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "8219492e2c91135279e74aedd6829e3bd9c53dec3b543eef6bbc5d6dd4eca4c1",
+  "response_sha256": "90fda4b0bbcfd2ab5460beb323ac57d7d34cf09a93283d03bab07a29836ab742",
+  "response_file": "c4-chapter4-revision-1-20261207.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

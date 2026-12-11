@@ -1,0 +1,63 @@
+Scene draft accept-one-record-review:prose_v001 (accept-one-record-review)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "accept-one-record-review:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "accept-one-record-review",
+      "revision": 1,
+      "content_hash": "sha256:07eab3f67fadc8a3b13a6486db0e65b802f90f23acb636f174a34c0158ffdce9",
+      "path": "chapters\\13\\scenes\\accept-one-record-review.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:25afb8fe3049b4b0944059a51d8b5dc25d4ee9bd0e264dfc0aa578a87cba6f20"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "A single current request allows a record review while leaving future help open.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:70493688b3c9005efbb7f4a6140faa5678cd219349c6b8e4108f169669c1b434",
+    "generated_at": "2026-12-06T19:37:53.019821+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "accept-one-record-review:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-p7-current-8c7d587908b34a2ba5ec3c3861fc3aa0",
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "snapshot_scope": "Disposable mapmaker project state retained during the Story Vision and Beginner owner journey, including intermediate workspaces for replay provenance.",
+  "included_workspace_ids": [
+    "workspace-mapmaker-c2-grounded",
+    "workspace-mapmaker-c2-grounded-v2",
+    "workspace-mapmaker-c2-grounded-v3",
+    "workspace-mapmaker-c2-grounded-v4",
+    "workspace-mapmaker-studio"
+  ],
+  "ephemeral_lock_files_excluded": true,
+  "file_count": 45,
+  "files": [
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded/commands/continue-mapmaker-c2-grounded-20261210.json",
+      "bytes": 911,
+      "sha256": "103ecb6777403b7a65439f26d2d3b8ce7621f58a969cedacbd989bd3808a996d"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded/commands/create-mapmaker-c2-grounded-20261210.json",
+      "bytes": 390,
+      "sha256": "3a45076f6fc55b82dcc4db0ee6ce1d5fcab3284e4884f697af231363d1b016df"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded/journey.json",
+      "bytes": 619,
+      "sha256": "f609c318474cd9cd4bd334ed2c1f3489ba31c1513e10ef5ba9aaec4e1028738c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded/session.json",
+      "bytes": 18701,
+      "sha256": "22d77c5533ddd5d81e54521e3a53144b54f9e64b6f9e9afc4e9a975b99ff3296"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-accept-direction.json",
+      "bytes": 1050,
+      "sha256": "2191f38dfb1f5cd1b5099495b96e0298f4c8b9084b3f36fbb8d6fa018d48c3be"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-continue-architecture.json",
+      "bytes": 916,
+      "sha256": "9c183a273b1707219f1f6f658d8d1eb7c6c3391f7692d3d23c8bc7c2b557b1dd"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-create.json",
+      "bytes": 385,
+      "sha256": "4652698d8b320e8e550d1a020206b667b6659a3d1a14bd2b15aaf9d4bbb005a2"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-open-discovery-review.json",
+      "bytes": 571,
+      "sha256": "c57a266ea6d8c60db56803bd6ff34f766ae43ccf851e98e33f18bf0ae5392859"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-select-trust-sharing-owner.json",
+      "bytes": 419,
+      "sha256": "68228a9d917f7cca7165de89f11ca798138d1a09713afb01460905902ffff300"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/commands/c2-grounded-replay-v2-select-trust-sharing.json",
+      "bytes": 334,
+      "sha256": "91da8303d3c741692d7d907b079f2d2a0635dc3296b025d3d036a0055812c4a8"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/journey.json",
+      "bytes": 723,
+      "sha256": "701696c8a54bc1ac471e4d03007931ab5c7a63713677ed2405d01b2a714f7c57"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v2/session.json",
+      "bytes": 23752,
+      "sha256": "bbe2cc9065ddac97d2cbc3e5c44769b2e14eea7355a36f67fcbe9ee76a0b3ada"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/commands/c2-grounded-replay-v3-accept-direction.json",
+      "bytes": 1050,
+      "sha256": "9eb2539aaf15bf6420a46efa112efd2406c033ea5e5562e1c458591c2ad32e28"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/commands/c2-grounded-replay-v3-continue-architecture.json",
+      "bytes": 916,
+      "sha256": "20cd5038ca8dc8bbefab56f3e0999fe23be7fbed94ee41c1232b2973bb1ab502"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/commands/c2-grounded-replay-v3-create.json",
+      "bytes": 385,
+      "sha256": "f88d3a9b05c4355bc011fa4190d5bd0d269f6100561933431f888f21c1495531"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/commands/c2-grounded-replay-v3-open-discovery-review.json",
+      "bytes": 571,
+      "sha256": "aff68d4886d715b7a8f3d54db3f0361db5cbbbea251072030be16786fb8c9b77"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/commands/c2-grounded-replay-v3-select-trust-sharing.json",
+      "bytes": 413,
+      "sha256": "bb9f7ff576f0df60427c43845106256e7a2d54b7063ddcb3f1446d87f510bcd9"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/journey.json",
+      "bytes": 723,
+      "sha256": "b36e0a353ea70d20f47fc31496cbfd65299f6e37e829f7b0b2c5329c043b31ef"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v3/session.json",
+      "bytes": 23752,
+      "sha256": "8ca02048880d80a58e54d39944bb1e119da031814399171b2dd58c8867adce8a"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-accept-direction.json",
+      "bytes": 1050,
+      "sha256": "977d3734652aa4cd54533bc4f68114d87fea419fe6c8f15a74f2c565332dcd21"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-accept-identity.json",
+      "bytes": 12388,
+      "sha256": "f50b805dfeecd763eed341c07b5a7150e90cc41c228490d0802ff6f82779a64c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-accept-structure.json",
+      "bytes": 1252,
+      "sha256": "572c2f62f01862c62c540836b66be5cc2b151025646fd73e13219356529ed8b4"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-continue-architecture.json",
+      "bytes": 916,
+      "sha256": "7eef7e660193d52c92858e1717858b82fefe62b5208c6370867410c8ddd89375"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-create.json",
+      "bytes": 385,
+      "sha256": "958a44d4781ef63d04919e4b63dd2a64d17ff562d008723d2e4d2739691c5b2e"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-open-discovery-review.json",
+      "bytes": 571,
+      "sha256": "5d684466fe1a436e8698cc6e8464390042e3e9195e2879c203d4942c0e48c043"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-open-identity-review.json",
+      "bytes": 582,
+      "sha256": "78bcf849e4a918cf6a17a62e7e14bd7a940dc55da830c94a2418176c7bdac187"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-open-structure-review.json",
+      "bytes": 1797,
+      "sha256": "a9f8171761a691eee76eb54d7882808acbfda3df02b855d78d73df60a70b8e7c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-propose-outline.json",
+      "bytes": 354,
+      "sha256": "a3ba1bd006fdc3c90c498588fb7b2485be35065b1800ec04e553f8c814aa9760"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-seed-blueprint.json",
+      "bytes": 522,
+      "sha256": "7d4621ab5e14a1614d962faeb8ecb6bba4be60f3e09c1494a838fcdea460ee2b"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-select-trust-sharing.json",
+      "bytes": 413,
+      "sha256": "0e790ad64176c0f76a41d1ea341a04fb6ac29e3f2dd2fb193096d7bdb2d515d3"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-structure-continue-1.json",
+      "bytes": 456,
+      "sha256": "b299f6d38bb118c0d8bae55b8fda33d6f820c3b949ae0f9991b573aae39faae9"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-structure-continue-2.json",
+      "bytes": 456,
+      "sha256": "00fe3f4656fbf7de9028bdcfb0278d960a51631dec0b23e4f713ccdbfb0af1d4"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-structure-select-1.json",
+      "bytes": 515,
+      "sha256": "e095c842690e0298d005d27f8611a01579f653e3ef6ab752ce5b5d5fb2cc278e"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-structure-select-2.json",
+      "bytes": 505,
+      "sha256": "782273d293e22bc8029f0a162a6bd0948da0a7d366209f1124071eba3ce6d1ba"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/commands/c2-grounded-replay-v4-structure-select-3.json",
+      "bytes": 528,
+      "sha256": "9923fb101999594a794f3674184619a7e830bc2d1a2669952604eb989bbec888"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/journey.json",
+      "bytes": 1413,
+      "sha256": "38f29bc90a9cb1f14607dd0525d3134ecc6897786810264bac8127af89a15c55"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-c2-grounded-v4/session.json",
+      "bytes": 26318,
+      "sha256": "8f81e4a099df24b5f57f79141e797de34abefd4bb2c8a3cb3b8743351fe73419"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-studio/commands/create-mapmaker-studio-20261210.json",
+      "bytes": 380,
+      "sha256": "4d322916479e6b6f861d5cd06198e0d5498c16e3112eb3ff222a4d5d420e0020"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-studio/commands/discover-mapmaker-directions-v2-20261210.json",
+      "bytes": 913,
+      "sha256": "3a4300c29c634fc26dd548aa47360a517d666966759e1a1fdaee23d06fa9cca1"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-studio/journey.json",
+      "bytes": 621,
+      "sha256": "05c822158ba7f939e0be137f4222bf4689d9ad157731c3da7d8696d692613a5d"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/workspace-mapmaker-studio/session.json",
+      "bytes": 16859,
+      "sha256": "98dbc46c07979fdc7d8560397dde73130353ac0676dd266ad30e5aab8e4ebde3"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/story_identity/000001.yaml",
+      "bytes": 472,
+      "sha256": "3c134d0ac625dbc7c39654a5397bdee69c405bab2e2c2923be5f6012b1eaf3ce"
+    },
+    {
+      "path": ".auteur/state/artifacts/story_identity.yaml",
+      "bytes": 472,
+      "sha256": "3c134d0ac625dbc7c39654a5397bdee69c405bab2e2c2923be5f6012b1eaf3ce"
+    },
+    {
+      "path": "blueprint.yaml",
+      "bytes": 9896,
+      "sha256": "aa2e6ffeb2d1731240d2bac9612569b797b6a1c78df1739f93b3cc9538fed990"
+    },
+    {
+      "path": "story_identity.yaml",
+      "bytes": 4703,
+      "sha256": "c83b8a6cc1b8405cbf94c231a8f4e6cb0ce1fba628e55826f42d72523c639b97"
+    }
+  ]
+}

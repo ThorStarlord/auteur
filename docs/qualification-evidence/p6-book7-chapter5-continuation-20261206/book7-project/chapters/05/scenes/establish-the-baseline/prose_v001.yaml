@@ -1,0 +1,40 @@
+candidate_id: establish-the-baseline:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: establish-the-baseline
+  revision: 1
+  content_hash: sha256:211bc2ad4dabbdfd4e650d5b88184bc96a4d9d971e778dded46d79c5aceb34b1
+  path: chapters\05\scenes\establish-the-baseline.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:d554b7744a97660264e13eab2a4557faf87ee3dd017f0df80836f9a3fac1e0f9
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Establish the two physical references and the limited conditions
+    before pressure changes.
+  content_boundaries: []
+content_hash: sha256:7269fe881237305eb5680bcd78f7911c6a553debbec8a4c2b38c35832740e091
+generated_at: '2026-12-06T17:39:46.399263+00:00'
+accepted_at: '2026-12-06T17:40:55.036854+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,60 @@
+state_version: 8
+values:
+  resident volunteer offer.repair_interval: confirmed open
+  Ren witness role.scope: record checks when asked
+  shared-building rota.post_repair_renewal: each future interval requires a fresh
+    ask; current offers do not renew themselves
+  post-repair rota.apparent assignments: marks copied from the temporary lift-repair
+    rota; current offers are not established by those marks
+  public rota.coverage visibility: this copy shows the ended offer, the uncovered
+    interval, and the separate later invitation; its total counts only the offered
+    interval
+  anonymous resident offer.interval choice: A fresh one-day inspection offer is made
+    separately and ends when inspection is complete; no next interval, repair, or
+    later access is offered.
+  Ren witness role.verification limit: Ren confirms only the one requested posted
+    date; no continuing verification follows, and any later change still needs its
+    own evidence.
+  public count.necessary evidence: For Book 8's laundry-room notice, the washer total
+    is labeled as machine programs, including tub-clean, while the sign-up is labeled
+    as resident washes; no resident name, reason, or recurring attendance check is
+    added.
+  courtyard rain garden.observed water-loss cause: A measured refill and paper-wick
+    test identify a fracture beneath the overflow as the observed seep into the gravel,
+    without explaining earlier interval use.
+  shared washer.program-count discrepancy: The manual and dated service record establish
+    that the scheduled Tub Clean program falls inside the counter interval and accounts
+    for one additional machine program. The sign-up remains a record of written resident
+    washes and does not establish whether every wash was listed.
+  Inez Vale.response to a count discrepancy: 'In Book 8, Inez asks what the machine
+    display and sign-up each measure before attributing their difference to a resident;
+    she accepts the dated maintenance explanation for one program and leaves the completeness
+    of all resident washes unresolved. In Book 9, she carries that bounded evidence
+    practice into the theatre: she compares R2 and R3 records, corrects the cue sheet
+    without assigning an unsupported motive, and asks Nessa directly about a possible
+    move rather than inferring her intent.'
+  community-theatre cue discrepancy.cause and correction: The prompt sheet was an
+    R2 page carried forward after the performer-requested line cut for R3. The pause
+    remains; the stage manager replaces the old sheet with a current cue that marks
+    the pause, while the former page is archived without identifying the performer
+    or private reason.
+  Inez Vale.response to another person's private intention: Inez accepts Nessa's limited
+    answer without advice or a renewed request for follow-up.
+  Nessa.career decision: Nessa may attend to hear more, but has not decided whether
+    to take a role or move.
+  Inez Vale and Nessa.shared plan: The Book 9 dinner remains a single choice, and
+    in Book 10 Inez and Nessa share one bounded conversation about Nessa's interview.
+    Nessa chooses what to share; no standing arrangement or obligation follows.
+  ground-floor landing sensor.coverage at Nessa's pause point: A small sensor adjustment
+    clears the relevant edge, and Nessa's bounded repeat movement at the same pause
+    point restores the light.
+applied_bundle_ids:
+- realization-bundle-rooms-in-common-book-3-open-shift
+- realization-bundle-rooms-in-common-book-4-open-square-v2
+- realization-bundle-rooms-in-common-book-5-count-for-this-week
+- realization-bundle-rooms-in-common-book-6-open-interval-v3
+- realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+- realization-bundle-rooms-in-common-book-8-extra-turn-v3
+- realization-bundle-rooms-in-common-book-9-missing-cue-v2
+- realization-bundle-studio-book-10-outcome-6e09e9d8172745bd8e304812ae6d2cbe
+conflicts: []

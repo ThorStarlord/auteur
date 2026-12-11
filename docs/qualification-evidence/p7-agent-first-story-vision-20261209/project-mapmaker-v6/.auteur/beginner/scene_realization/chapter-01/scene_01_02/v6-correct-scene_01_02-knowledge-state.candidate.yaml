@@ -1,0 +1,80 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: before the next tide
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_01
+pov_character_id: mapmaker
+participants:
+- mapmaker
+goal:
+  actor_id: mapmaker
+  objective: Answer the sibling request with a bounded route copy
+  rationale: The sibling asks for the old route before the next tide.
+opposition:
+  source_id: unresolved_private_need
+  pressure: The mapmaker can copy supported marks but does not know the sibling's
+    private reason.
+  rationale: The sibling does not state why they need the route.
+turn:
+  type: discovery
+  event: The sibling asks whether the copy will make supported and unknown stretches
+    clear.
+  impact: The mapmaker recognizes that the copy must show the limit, not complete
+    the route.
+decision:
+  actor_id: mapmaker
+  choice: Copy supported marks, leave the rest open, and do not ask for the sibling's
+    reason.
+  rationale: The copy can answer the request without making private need part of the
+    record.
+outcome:
+  result: partial
+  knowledge_added:
+  - The sibling requests the old route before the next tide.
+  - The mapmaker gives the sibling a copy that separates supported marks from an open
+    stretch.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The copy shows what is known without supplying the chart cause or the sibling's
+    purpose.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The cause of the chart difference remains unknown.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: careful uncertainty
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The cause of the chart difference remains unknown.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The sibling requests the old route before the next tide.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The mapmaker gives the sibling a copy that separates supported marks from
+      an open stretch.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    uncertainty:
+      state: careful uncertainty
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The sibling's private need and the chart cause remain unresolved.
+tags: []

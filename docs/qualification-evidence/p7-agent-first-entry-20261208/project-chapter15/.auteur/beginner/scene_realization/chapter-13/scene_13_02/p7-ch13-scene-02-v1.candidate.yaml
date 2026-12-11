@@ -1,0 +1,134 @@
+id: scene_13_02
+chapter_id: chapter_13
+status: ready
+narrative_position: 2
+story_time: morning records exchange at the harbor office
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+goal:
+  actor_id: iri
+  objective: Compare the separate-label instruction with the certified source table
+    and record exactly what the order does and does not establish.
+  rationale: Keep an instruction distinct from evidence of the finished chart or personal
+    review.
+opposition:
+  source_id: harbor_master
+  pressure: He wants to know whether the clear order vindicates his office, while
+    the order contains no finished chart or comparison.
+  rationale: The trust cost of an office record encourages an answer broader than
+    its evidence.
+turn:
+  type: discovery
+  event: The harbor master accepts that the separately labeled order does not prove
+    a correct copy or his personal review.
+  impact: The order narrows what was requested but does not resolve who handled the
+    chart or how the duplicate windows appeared.
+decision:
+  actor_id: iri
+  choice: Record the instruction and its limits without calling it exoneration, failure,
+    or proof of personal knowledge.
+  rationale: Preserve the distinction between what was ordered and what was done.
+outcome:
+  result: partial
+  knowledge_added:
+  - The separate inlet labels on the copy order match the distinct labels in the certified
+    source table.
+  - The order does not contain the chart or a signed comparison against the source.
+  - The harbor master accepts that the order alone does not establish correct copying
+    or his personal review.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: deliberate restraint
+    harbor_master: strained candor
+  consequences:
+  - The linked receipt counterfoil is the next record to request.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order has no attached chart, named preparer, recipient mark, or completed
+      comparison.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    resolve:
+      state: focused caution
+      intensity: moderate
+      rationale: null
+    trust:
+      state: uneasy cooperation
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The harbor chart shows the same crossing window for both neighboring inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station table lists separate inlet entries and says to keep
+      them separate in the winter chart copy.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The winter copy-preparation order names the two inlet entries separately
+      and instructs that they remain separate.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order has no attached chart, named preparer, recipient mark, or completed
+      comparison.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The separate inlet labels on the copy order match the distinct labels in
+      the certified source table.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The order does not contain the chart or a signed comparison against the
+      source.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master accepts that the order alone does not establish correct
+      copying or his personal review.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    resolve:
+      state: deliberate restraint
+      intensity: moderate
+      rationale: null
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- Request the linked receipt counterfoil to test whether the order reached a recipient.
+payoffs_triggered: []
+notes: The source table and order agree on separate labels. No finished chart, comparison,
+  review, cause, intent, or safe window is established.
+tags:
+- investigation
+- records
+- trust

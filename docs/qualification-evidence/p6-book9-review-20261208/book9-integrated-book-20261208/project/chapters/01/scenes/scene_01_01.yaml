@@ -1,0 +1,86 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: during the staged reading before opening night
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- director
+- reader
+- stage_manager
+goal:
+  actor_id: inez_vale
+  objective: Find out why the prompt book sends the reader to a line absent from the
+    current R3 script.
+  rationale: From the accepted Chapter outline and exact corresponding passage of
+    final.md.
+opposition:
+  source_id: external
+  pressure: The room is waiting and the R2/R3 mismatch could invite blame before its
+    history is known.
+  rationale: Keeps the mystery and relationship stakes within the accepted Book 9
+    Identity.
+turn:
+  type: discovery
+  event: Inez sees the prompt sheet marked R2 beside the current script marked R3.
+  impact: The discrepancy needs a version history before anyone assigns intent.
+decision:
+  actor_id: inez_vale
+  choice: Hold the place and trace the page version before restarting.
+  rationale: The decision follows what the source-bound evidence establishes.
+outcome:
+  result: partial
+  knowledge_added:
+  - The reader spoke a line absent from the R3 script.
+  - The prompt sheet carries a penciled R2 mark while the current script says R3.
+  - The director, reader and stage manager had access to the prompt book.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The reading remains paused until the cue history is checked.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: alert
+      intensity: high
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- R2 pencil mark
+- R3 current script footer
+- three volunteers had access
+payoffs_triggered: []
+notes: Working Layer-3 realization from accepted Cartographer scene 1; exact contiguous
+  excerpt from chapters/01/final.md is in .auteur/host-inputs/book9-scenes/scene_01_01.md;
+  chapter sha256:04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72;
+  excerpt sha256:9bdf9a57eb583301df8e5bf3cc65d5dcacee4286a18691633acbd705c979f92c.
+  Performer identity/reason and Nessa?s decision remain author-controlled.
+tags: []

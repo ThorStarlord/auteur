@@ -1,0 +1,17 @@
+{
+  "plan_id": "plan_42595f183430051b9eac2bb9",
+  "state": "ready",
+  "preconditions": [
+    {
+      "target_id": "blueprint",
+      "expected_hash": "sha256:370cec1ff0dd7de45ce641b5767735201a165a00183fe41cc76ecce22bd372a0",
+      "actual_hash": "sha256:370cec1ff0dd7de45ce641b5767735201a165a00183fe41cc76ecce22bd372a0",
+      "met": true,
+      "message": ""
+    }
+  ],
+  "authority_status": "REVISION PLAN / NOT APPLIED",
+  "mutates_story": false,
+  "ready_for_application": true,
+  "apply_command": "auteur structure revision apply plan_42595f183430051b9eac2bb9 --project . --confirm"
+}

@@ -1,0 +1,92 @@
+{
+  "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+  "completion": {
+    "completion_record": {
+      "artifact_type": "book_reconciliation_completion",
+      "completion_id": "book_completion_c142a7d69f04c11f77061940077aa343",
+      "authority": "derived",
+      "lifecycle": "completed",
+      "canonical": false,
+      "source_inspection_id": "inspection_20261210231649533279",
+      "source_plan_id": "book_application_set_af36713e9e3fc10e",
+      "source_publication_id": "book_publication_af36713e9e3fc10e",
+      "source_recomposition_id": "book_recomposition_book_publication_af36713e9e3fc10e",
+      "source_comparison_id": "book_comparison_5f826b283c44991ecd265efa8ddf402f",
+      "source_acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+      "accepted_book": {
+        "expression_id": "book_01:accepted_v003",
+        "revision": 3,
+        "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+        "pointer_id": "accepted_book_pointer_8ed81f64988beb17"
+      },
+      "chapter_reconciliations": [
+        {
+          "chapter_id": "chapter_01",
+          "reconciliation_id": null,
+          "status": "completed (implicit: no delegated reconciliation needed)"
+        }
+      ],
+      "book_owned_resolutions": [],
+      "external_manuscript": {
+        "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\book\\expression\\book_v002.md",
+        "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b"
+      },
+      "verification": {
+        "exact_match": true,
+        "residual_counts": {
+          "exact_match": 3,
+          "book_owned_residual": 0,
+          "chapter_owned_residual": 0,
+          "structural_residual": 0,
+          "marker_residual": 0,
+          "unresolved_residual": 0
+        }
+      },
+      "completed_at": "2026-12-10T23:17:34.194333+00:00",
+      "reason": "The unchanged accepted Book has fresh Chapter sources and no unresolved reconciliation findings.",
+      "transformation": {
+        "id": "expression.complete_book_reconciliation",
+        "version": 1
+      }
+    }
+  },
+  "pointer": {
+    "pointer_id": "accepted_book_pointer_8ed81f64988beb17",
+    "artifact_type": "accepted_book_pointer",
+    "authority": "pointer",
+    "lifecycle": "current",
+    "book_id": "book_01",
+    "current_revision": 3,
+    "target": "book_book_01_v003_accepted.yaml",
+    "accepted_book_expression_id": "book_01:accepted_v003",
+    "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "previous_pointer_id": null,
+    "source_comparison_id": "book_comparison_5f826b283c44991ecd265efa8ddf402f",
+    "source_recomposition_id": "book_recomposition_book_publication_af36713e9e3fc10e",
+    "updated_at": "2026-12-10T23:17:01.741450+00:00",
+    "transformation": {
+      "id": "expression.accept_recomposed_book",
+      "version": 1
+    },
+    "history": [
+      {
+        "revision": 3,
+        "accepted_book_expression_id": "book_01:accepted_v003",
+        "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+        "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+        "moved_at": "2026-12-10T23:17:01.741450+00:00"
+      }
+    ]
+  },
+  "accepted_revision": {
+    "book_expression_id": "book_01:accepted_v003",
+    "book_id": "book_01",
+    "revision": 3,
+    "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "lifecycle": "accepted",
+    "canonical": true
+  },
+  "chapter_count": 0,
+  "book_title": null
+}

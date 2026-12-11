@@ -1,0 +1,39 @@
+candidate_id: display-without-merging:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: display-without-merging
+  revision: 1
+  content_hash: sha256:b555f10bf6d3f794b40a1c95372959f6effbc45f870018c8e18a7eb70e7b1904
+  path: chapters\16\scenes\display-without-merging.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:378e6e08565beec38a52536b07bbf3ea52d46fd9467a42e9814c13e2bdce218b
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: A public display preserves provenance without assigning future participation.
+  content_boundaries: []
+content_hash: sha256:6af9e19ee3da962bb96825cef95326cbe2728d3e3b377e42e998a708653b09a2
+generated_at: '2026-12-06T20:23:53.741475+00:00'
+accepted_at: '2026-12-06T20:24:26.056235+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

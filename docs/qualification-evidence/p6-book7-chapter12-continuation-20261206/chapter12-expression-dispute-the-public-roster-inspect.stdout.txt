@@ -1,0 +1,63 @@
+Scene draft dispute-the-public-roster:prose_v001 (dispute-the-public-roster)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "dispute-the-public-roster:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "dispute-the-public-roster",
+      "revision": 1,
+      "content_hash": "sha256:cb5599e138f04b3942e12b45790aef846b8b1989aa3b7f0c9c284df4e6b174e5",
+      "path": "chapters\\12\\scenes\\dispute-the-public-roster.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:53a5f0a27e079f7a0b010518e273152a785954396f927fa0da8873b7c275359b"
+    },
+    "expression_constraints": {
+      "pov": "Davin",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "The need to protect the stores collides with the risk of turning public names and times into standing obligations.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:92692205e1b71f8be26c4e7bf949c483b94d631755eb7b7750d4dfea7a698632",
+    "generated_at": "2026-12-06T19:26:27.738502+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "dispute-the-public-roster:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

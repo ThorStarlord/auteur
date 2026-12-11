@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 18,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "Lysa asks the master whether he used the disputed chart when he corrected the ferry's course. He says the action followed what he saw on the water rather than a fresh chart reading, narrowing the basis of that decision without settling the chart's history or safety. Lysa records his statement under his authority and carries forward a more precise question for the documentary search.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502",
+  "chapter_index": 18,
+  "command_id": "c4-simulated-author-accept-chapter18-20261208",
+  "status": "complete"
+}

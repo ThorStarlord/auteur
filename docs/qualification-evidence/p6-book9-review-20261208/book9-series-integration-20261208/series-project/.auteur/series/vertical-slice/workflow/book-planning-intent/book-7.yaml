@@ -1,0 +1,17 @@
+book_number: 7
+intent: 'Continue the accepted ongoing Series with a distinct courtyard rain-garden
+  mystery: the barrel loses water after a repair. Inez wants to trace the physical
+  path, Nessa wants keep the garden useful without naming a resident, and Ren may
+  give one requested date check without becoming the continuing verifier. Carry forward
+  the earlier open invitation and one-date evidence rule, but preserve the ended Book
+  5 offer and require a fresh one-day offer for any access.'
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-5-count-for-this-week
+  revision: 1
+  fact_id: book5-anonymous-offer-window
+- artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+  revision: 1
+  fact_id: book6-ren-check-is-not-standing
+- artifact_id: realization-bundle-rooms-in-common-book-6-open-interval-v3
+  revision: 1
+  fact_id: book6-dates-suffice-without-a-name

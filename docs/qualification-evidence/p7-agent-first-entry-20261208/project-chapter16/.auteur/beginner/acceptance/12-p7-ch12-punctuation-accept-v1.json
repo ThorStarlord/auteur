@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 12,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "Iri and the harbor master trace the source-table reference into the harbor office chart-copy and transfer record. The record identifies a route into the office but not who prepared or checked the chart, so the duplicate windows remain unexplained. When an inquiry from the families presses for certainty, Iri records what the records establish and what they do not, leaving the crossing decision with the harbor master and following the transfer trail onward.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+  "chapter_index": 12,
+  "command_id": "p7-ch12-punctuation-accept-v1",
+  "status": "complete"
+}

@@ -1,0 +1,26 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_b5136ea8157a1f2a04738050197d6c44
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_bc27d3356a38a7e02dcf1a31cd438591
+source_recomposition_id: book_recomposition_book_publication_f6ed616645d0011d
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+previous_book_expression_id: book_01:expression_v001
+previous_book_revision: 1
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+accepted_book_owned_sources: []
+reason: Accept Book 9 at the exact accepted Chapter Expression and Book structure
+  after a fresh source reconciliation; no prose or identity changed.
+accepted_at: '2026-12-08T17:37:12.537077+00:00'
+pointer_transition:
+  previous_pointer_id: null
+  current_pointer_id: accepted_book_pointer_cad08ed2878b38a5
+  previous_pointer_target: 1
+  current_pointer_target: 2
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

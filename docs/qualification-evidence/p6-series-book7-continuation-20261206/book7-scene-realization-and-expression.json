@@ -1,0 +1,160 @@
+{
+  "evidence_type": "disposable_book7_scene_realization_and_expression_owner_use",
+  "recorded_at": "2026-12-07T00:53:51.011010+00:00",
+  "source": {
+    "git_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Python314\\python.exe",
+    "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+    "package_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+  },
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "accepted_chapter_outline": {
+    "artifact_id": "chapter_01",
+    "revision": 2,
+    "content_hash": "sha256:c4859be6483325705ea57588c2a748926c40ef5d9ef1c801d0ef1e89e4cd16df",
+    "scene_order": [
+      "scene_01_01",
+      "scene_01_02",
+      "scene_01_03",
+      "scene_01_04"
+    ]
+  },
+  "accepted_scene_realizations": [
+    {
+      "scene_id": "scene_01_01",
+      "artifact_revision": 1,
+      "content_hash": "sha256:b22552622f5daf748fce5d2d4fd9756757e86273b813a7fbd736701e1ed45562",
+      "health": "valid",
+      "freshness": "fresh",
+      "dependency_ids": [
+        "blueprint",
+        "chapter_01"
+      ],
+      "entry_knowledge_count": 1,
+      "exit_knowledge_count": 4
+    },
+    {
+      "scene_id": "scene_01_02",
+      "artifact_revision": 1,
+      "content_hash": "sha256:4d40e1733f7d8182296020db71350dee0ec48c947cf9fefd9bfa31c3dc7f48ea",
+      "health": "valid",
+      "freshness": "fresh",
+      "dependency_ids": [
+        "blueprint",
+        "chapter_01",
+        "scene_01_01"
+      ],
+      "entry_knowledge_count": 4,
+      "exit_knowledge_count": 6
+    },
+    {
+      "scene_id": "scene_01_03",
+      "artifact_revision": 1,
+      "content_hash": "sha256:04117639cf31c20107fa2e5298dc1d93f6e4e84312681477be0a5b998c7a84b6",
+      "health": "valid",
+      "freshness": "fresh",
+      "dependency_ids": [
+        "blueprint",
+        "chapter_01",
+        "scene_01_02"
+      ],
+      "entry_knowledge_count": 6,
+      "exit_knowledge_count": 9
+    },
+    {
+      "scene_id": "scene_01_04",
+      "artifact_revision": 1,
+      "content_hash": "sha256:0b898910fcbc807eda858edd1f905034945ebe1b4dba6e28f1ac00d8d6bed821",
+      "health": "valid",
+      "freshness": "fresh",
+      "dependency_ids": [
+        "blueprint",
+        "chapter_01",
+        "scene_01_03"
+      ],
+      "entry_knowledge_count": 9,
+      "exit_knowledge_count": 11
+    }
+  ],
+  "accepted_scene_expressions": [
+    {
+      "scene_id": "scene_01_01",
+      "candidate_id": "scene_01_01:prose_v001",
+      "revision": 1,
+      "content_hash": "sha256:6577e856b5f398b1c897fece42ef9f8bd2a828f87a7e4efd534ab0707463d7cd",
+      "word_count": 878,
+      "source_realization_revision": 1,
+      "health": "valid",
+      "freshness": "fresh",
+      "finding_count": 0
+    },
+    {
+      "scene_id": "scene_01_02",
+      "candidate_id": "scene_01_02:prose_v001",
+      "revision": 1,
+      "content_hash": "sha256:7b02e20736e1055cb1cd0c68169b19bffb127d9bec59c9149277583c4aa3b81f",
+      "word_count": 684,
+      "source_realization_revision": 1,
+      "health": "valid",
+      "freshness": "fresh",
+      "finding_count": 0
+    },
+    {
+      "scene_id": "scene_01_03",
+      "candidate_id": "scene_01_03:prose_v001",
+      "revision": 1,
+      "content_hash": "sha256:d1c2ae2d0eaa13e17b4683ec97e9ca48ff838a4a134fbeec0189eeedf2a14a92",
+      "word_count": 1072,
+      "source_realization_revision": 1,
+      "health": "valid",
+      "freshness": "fresh",
+      "finding_count": 0
+    },
+    {
+      "scene_id": "scene_01_04",
+      "candidate_id": "scene_01_04:prose_v001",
+      "revision": 1,
+      "content_hash": "sha256:312e81096dbe0796408afbe0fbf3589eff485ac634b317741da8d9a06887bd16",
+      "word_count": 1448,
+      "source_realization_revision": 1,
+      "health": "valid",
+      "freshness": "fresh",
+      "finding_count": 0
+    }
+  ],
+  "scene_boundary_transitions": {
+    "scene_01_01->scene_01_02": {
+      "transition_id": "transition_01_02",
+      "before_scene": "scene_01_01",
+      "after_scene": "scene_01_02",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "text": "* * *"
+    },
+    "scene_01_02->scene_01_03": {
+      "transition_id": "transition_02_03",
+      "before_scene": "scene_01_02",
+      "after_scene": "scene_01_03",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "text": "* * *"
+    },
+    "scene_01_03->scene_01_04": {
+      "transition_id": "transition_03_04",
+      "before_scene": "scene_01_03",
+      "after_scene": "scene_01_04",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "text": "* * *"
+    }
+  },
+  "accepted_chapter_draft_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+  "source_scene_word_counts": [
+    878,
+    684,
+    1072,
+    1448
+  ],
+  "acceptance_authority": "Delegated simulated author, via Scene Realization ArtifactStore and Scene ExpressionStore owner interfaces"
+}

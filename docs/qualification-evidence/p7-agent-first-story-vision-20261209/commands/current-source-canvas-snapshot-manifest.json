@@ -1,0 +1,47 @@
+{
+  "canvas_id": "canvas-mxhdivld-1",
+  "files": [
+    {
+      "path": "architecture/current.json",
+      "sha256": "c713b1e46d8086019ffe272a3eb743772fb5b24384f8076f4f7974cac631f82b",
+      "bytes": 21689
+    },
+    {
+      "path": "architecture/latest_request.json",
+      "sha256": "e65a26c795122f5883fd7639bf30f9c96d8fb5241eed6c05da69c14b7f1249e6",
+      "bytes": 94
+    },
+    {
+      "path": "architecture/requests/3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb/request.json",
+      "sha256": "a314938bf67e621d172bb07b2ac390f44e1a6f4e60e21d680831ec7e9f39fcf9",
+      "bytes": 70015
+    },
+    {
+      "path": "architecture/requests/3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb/response.json",
+      "sha256": "229ea68e0eef7e39c0775017f0c287e214e5df7315176b8ffe9c506e416be805",
+      "bytes": 18661
+    },
+    {
+      "path": "architecture/requests/3d2acb3f751f2dcb69831811213f9d2862f24a4f8849f3f718bb25b45e5651eb/review.json",
+      "sha256": "86c637c01ce7539ed27dcfc61b0ccc82ac8f59b4a53a2c7e981d52cc6ea73e69",
+      "bytes": 44513
+    },
+    {
+      "path": "architecture/requests/e2b71497bde4590fa88240463d54c031a2eaa51182377389b7e6fb42dc1ff0f0/request.json",
+      "sha256": "6166330f2a31f7308e7d5612be586398eccdb2576758648c27ee45f60333f00d",
+      "bytes": 52927
+    },
+    {
+      "path": "architecture/requests/e2b71497bde4590fa88240463d54c031a2eaa51182377389b7e6fb42dc1ff0f0/response.json",
+      "sha256": "66cf568471fa45663d4f7007b34827e1903712cc81942be717771ba0ada83f9a",
+      "bytes": 17019
+    },
+    {
+      "path": "canvas.json",
+      "sha256": "131a5305f7113c9fb578f6b06b69c3b4b5b41daee4e0eff5749339df37049e27",
+      "bytes": 1004
+    }
+  ],
+  "file_count": 8,
+  "ephemeral_locks_excluded": true
+}

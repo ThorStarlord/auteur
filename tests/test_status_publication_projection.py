@@ -6,8 +6,13 @@ from pathlib import Path
 import yaml
 
 from auteur.expression.book import BookExpressionStore
+from auteur.blueprint import StoryBlueprint
+from auteur.cli_handlers import handle_accept
 from auteur.publish import publish
-from auteur.status import _suggest_command, gather_status
+from auteur.project import Project
+from auteur.status import _suggest_command, format_status, gather_status
+from auteur.workflow.engine import WorkflowEngine
+from auteur.workflow.rules import detect_stages
 from conftest import copy_bootstrap_template
 
 
@@ -23,11 +28,103 @@ def _make_accepted_book(tmp_path: Path) -> Path:
     return project
 
 
-def test_missing_blueprint_suggestion_uses_supported_init_syntax(tmp_path: Path) -> None:
+def _make_proposed_book(tmp_path: Path) -> Path:
+    project = tmp_path / "project"
+    project.mkdir(parents=True)
+    copy_bootstrap_template(project)
+    BookExpressionStore(project).compose(
+        ["chapter_01", "chapter_02"], title="The Lantern at Low Water"
+    )
+    return project
+
+
+def test_missing_identity_suggestion_starts_story_discovery(tmp_path: Path) -> None:
     suggestion = _suggest_command(tmp_path)
 
-    assert suggestion is not None
-    assert "auteur init <project_path> --from blueprint.yaml" in suggestion
+    assert suggestion == f"auteur story-discovery start --project {tmp_path}"
+
+
+def test_missing_identity_suggestion_precedes_book_assembly(tmp_path: Path) -> None:
+    project = tmp_path / "project"
+    project.mkdir()
+    (project / "blueprint.yaml").write_text(
+        "chapters: [chapter_01, chapter_02]\n", encoding="utf-8"
+    )
+    for chapter in ("01", "02"):
+        accepted = project / "chapters" / chapter / "expression" / "accepted.yaml"
+        accepted.parent.mkdir(parents=True, exist_ok=True)
+        accepted.write_text("lifecycle: accepted\n", encoding="utf-8")
+
+    suggestion = _suggest_command(project)
+
+    assert suggestion == f"auteur story-discovery start --project {project}"
+
+
+def test_status_reports_proposed_book_expression_without_claiming_acceptance(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+
+    status = gather_status(project)
+
+    assert status["book"]["expression"] == "proposed (rev 1)"
+    assert status["book"]["manuscript"] == "candidate (book_v001.md)"
+    assert status["book"]["proposal"] == {
+        "expression_id": "book_01:expression_v001",
+        "revision": 1,
+        "freshness": "fresh",
+        "manuscript": "book_v001.md",
+    }
+    assert status["book"]["accepted"] is False
+    assert status["stages"]["assembly"]["complete"] is False
+    assert "Proposal: rev 1 (fresh), candidate: book_v001.md" in format_status(
+        status
+    )
+
+
+def test_fresh_book_proposal_routes_status_to_workflow_next(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+
+    status = gather_status(project)
+
+    assert status["suggested_command"] == f"auteur workflow next {project}"
+
+
+def test_status_preserves_accepted_book_while_reporting_new_proposal(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    proposed = BookExpressionStore(project).compose(
+        ["chapter_01", "chapter_02"], title="A Different Lantern"
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["expression"] == "accepted (rev 1)"
+    assert status["book"]["accepted"] is True
+    assert status["book"]["proposal"] == {
+        "expression_id": proposed["book_expression_id"],
+        "revision": 2,
+        "freshness": "fresh",
+        "manuscript": "book_v002.md",
+    }
+    assert status["stages"]["assembly"]["complete"] is True
+
+
+def test_status_reports_proposed_book_freshness_from_current_sources(
+    tmp_path: Path,
+) -> None:
+    project = _make_proposed_book(tmp_path)
+    (project / "book" / "structure.yaml").write_text(
+        "book_id: book_01\nchapters:\n  - chapter_02\n  - chapter_01\n",
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+
+    assert status["book"]["proposal"]["freshness"] == "stale"
 
 
 def test_status_counts_current_structure_diagnostic_reports(tmp_path: Path) -> None:
@@ -70,6 +167,48 @@ def test_status_reports_a_current_local_publication(tmp_path: Path) -> None:
     assert status["stages"]["publishing"]["complete"] is True
     assert "html" in status["stages"]["publishing"]["detail"]
     assert "epub" in status["stages"]["publishing"]["detail"]
+
+
+def test_status_has_no_current_stage_when_completed_journey_is_complete() -> None:
+    project = (
+        Path(__file__).parents[1]
+        / "docs"
+        / "qualification-evidence"
+        / "c4-agent-first-architecture-20261207"
+        / "project-chapter2-artistic-revision-20261207"
+    )
+
+    status = gather_status(project)
+    workflow = WorkflowEngine(project).analyze()
+
+    assert all(stage["complete"] for stage in status["stages"].values())
+    assert workflow.current_stage is None
+    assert status["current_stage"] is None
+
+
+def test_status_reasoning_stage_matches_workflow_after_accepted_chapters(
+    tmp_path: Path,
+) -> None:
+    project = _make_accepted_book(tmp_path)
+    (project / "blueprint.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "project_identity": {"title": "Test", "genre": "mystery"},
+                "chapters": [{"index": 1}, {"index": 2}],
+                "structure": {"estimated_chapters": 2},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    status = gather_status(project)
+    workflow_reasoning = next(
+        stage for stage in detect_stages(project, status=status)
+        if stage.stage.value == "reasoning"
+    )
+
+    assert workflow_reasoning.is_complete is True
+    assert status["stages"]["reasoning"]["complete"] is True
 
 
 def test_status_marks_publication_stale_after_book_changes(tmp_path: Path) -> None:
@@ -144,6 +283,74 @@ def test_current_reconciliation_takes_precedence_over_legacy_completion(
     assert status["reconciliation"]["status"] == "inspected"
     assert status["stages"]["reconciliation"]["complete"] is False
     assert status["suggested_command"] is not None
+
+
+def test_status_reports_legacy_accepted_chapter_prose_without_claiming_expression(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "legacy-chapter-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_outline(
+        1,
+        {"chapter_summary": "A bounded test is proposed.", "estimated_chapter_tension": 3},
+    )
+    project.write_draft(1, 1, "The reference remained unknown.\n")
+
+    acceptance = handle_accept(Project.load(project_path), 1)
+    assert acceptance.is_success
+
+    status = gather_status(project_path)
+    chapter = status["chapters"][0]
+    assert chapter["expression"] == "missing"
+    assert chapter["prose"] == "accepted"
+    assert status["stages"]["realization"]["complete"] is False
+    assert status["stages"]["drafting"]["complete"] is True
+    assert status["suggested_command"] == (
+        f"auteur story-discovery start --project {project_path}"
+    )
+
+    output = format_status(status)
+    assert "prose accepted" in output
+    assert "expression missing" in output
+    assert f"{status['blueprint']['planned_chapters']} chapters planned" in output
+
+
+def test_status_does_not_treat_unowned_final_prose_as_accepted(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "unverified-final-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_final(1, "A file exists without an acceptance event.\n")
+
+    status = gather_status(project_path)
+
+    assert status["chapters"][0]["prose"] == "unverified"
+    assert status["stages"]["drafting"]["complete"] is True
+
+
+def test_status_does_not_reuse_old_acceptance_after_final_prose_changes(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "changed-final-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_draft(1, 1, "The accepted version.\n")
+    assert handle_accept(Project.load(project_path), 1).is_success
+    (project_path / "chapters" / "01" / "final.md").write_text(
+        "A later pipeline or file write replaced it.\n", encoding="utf-8"
+    )
+
+    status = gather_status(project_path)
+
+    assert status["chapters"][0]["prose"] == "unverified"
 
 
 def test_reconciliation_status_selects_latest_completion_by_timestamp(

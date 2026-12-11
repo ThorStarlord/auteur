@@ -1,0 +1,81 @@
+{
+  "application": "applied",
+  "request_sha256": "d48425e1e95b5153d5519e834f61d25d69d6bd052a544effbd9909dd18a9eb36",
+  "revision": {
+    "number": 1,
+    "lineage": [
+      {
+        "revision": 0,
+        "request_sha256": "d66686d47ff3d105dc2853e1d69645935d7984400dad6368292e133c288d1992",
+        "content_sha256": "b356055122e8742ce103adec6c35c70dccae9847c7e8028f14c5d3edfed4099c",
+        "operation": "develop"
+      },
+      {
+        "revision": 1,
+        "request_sha256": "d48425e1e95b5153d5519e834f61d25d69d6bd052a544effbd9909dd18a9eb36",
+        "content_sha256": "13ef0b16cb3193b44c1ca21f72df482494afb8be4f0321ec189493b8261d497a",
+        "operation": "revise",
+        "baseline_request_sha256": "d66686d47ff3d105dc2853e1d69645935d7984400dad6368292e133c288d1992",
+        "currentness": "current",
+        "carried_lineage": []
+      }
+    ],
+    "applied_review": {
+      "mode": "holistic",
+      "decision_versions": [],
+      "added": [],
+      "changed": [
+        "bounded-public-comparison",
+        "clue-order-and-ending",
+        "compare-permitted-points",
+        "current-roof-permission",
+        "discrepancy-to-local-explanation",
+        "function-11",
+        "hold-the-discrepancy-open",
+        "independent-participation",
+        "inez",
+        "inez-bounded-evidence-practice",
+        "inez-nessa-contact-bounded",
+        "local-airflow-discrepancy",
+        "mystery-suspect-pool-fit",
+        "nessa",
+        "nessa-career-choice-open",
+        "nessa-participation-and-contact",
+        "permission-may-limit-evidence",
+        "realized-evidence-still-open",
+        "two-observations-suffice"
+      ],
+      "removed": [],
+      "preserved_count": 7,
+      "representation_only": [],
+      "consequence_candidates": [],
+      "author_decisions": [],
+      "question_associations": {
+        "added": [],
+        "removed": [],
+        "retained": [],
+        "authority": "association_only",
+        "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+      },
+      "requested_question_associations": null,
+      "withdrawal": null,
+      "currentness": "current"
+    }
+  },
+  "freshness": "ready",
+  "source_changed": false,
+  "series_changed": false,
+  "accepted_book_direction": {
+    "proposal_id": "book-direction-a98500d0ff934d4b8fb62ac37c8580cb",
+    "revision": 4,
+    "freshness": "current"
+  },
+  "unresolved": [
+    "current-roof-permission",
+    "clue-order-and-ending",
+    "nessa-participation-and-contact",
+    "mystery-suspect-pool-fit"
+  ],
+  "series_architecture_unchanged": true,
+  "accepted_direction_unchanged": true
+}

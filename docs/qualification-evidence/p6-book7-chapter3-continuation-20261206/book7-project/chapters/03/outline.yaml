@@ -1,0 +1,87 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: >-
+  Mara and Davin compare the inherited maintenance register with the gate drawing.
+  The old entries preserve dates and setting values but never say whether each value
+  was measured from the fixed datum or copied collar mark. Mara records the gap as
+  an evidence limit, keeping the cause and any repair decision open until a separately
+  authorized pressure-phase comparison can distinguish which reference moves.
+scenes:
+  - scene_id: compare-the-register
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      Mara and Davin lay the inherited register beside the current equipment drawing
+      and the reference-specific low-water baseline. Several old entries look complete
+      until they search for the point from which each setting was measured; the record
+      gives no fixed-datum or collar reference.
+    key_events:
+      - Mara locates the register entries that call a value the old mark but do not name its physical reference.
+      - Davin compares those entries with the drawing, which distinguishes the fixed datum from the replaceable collar.
+      - The records preserve dates and values while leaving the source of each value uncertain.
+    character_state_changes: []
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Finds that the old notes omit whether the copied mark is the fixed datum.
+        delta_pct: 25
+      - character: Davin
+        milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.
+        delta_pct: 25
+    estimated_tension: 3
+    emotional_tone: curious and cautious
+  - scene_id: test-the-wording
+    pov_character: Davin
+    location: Harbor maintenance office, records table
+    summary: >-
+      Davin checks whether surrounding notes or a drawing key restore the missing
+      reference. The dates and measurements remain usable as historical observations,
+      but neither the wording nor the attached sketch identifies which mark anchored
+      the copied setting.
+    key_events:
+      - Davin checks the adjacent register entries and drawing key for a definition of old mark.
+      - The notes do not establish whether the value belongs to the fixed datum or the replaceable collar.
+      - Mara keeps the historical measurements in the record while marking their reference as unknown.
+    character_state_changes: []
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Recognizes that a complete-looking log does not identify its measurement reference.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: concerned and methodical
+  - scene_id: separate-the-evidence
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      Mara revises the working note so inherited settings and the new reference-specific
+      baseline remain separate. She identifies a pressure-phase comparison as the next
+      question, while making clear that the earlier one-tide authorization does not
+      grant another observation window or establish a cause.
+    key_events:
+      - Mara records the historical reference as unknown and keeps it distinct from the low-water baseline.
+      - Davin identifies a before-and-after comparison under pressure as the observation that could distinguish movement.
+      - Mara leaves the repair decision and any further access request open; the evidence supports no accusation or causal conclusion.
+    character_state_changes: []
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps the copied mark as evidence but centers the retained scratch and fixed datum.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: practical and unresolved
+arc_pushes:
+  - Mara discovers that inherited notes omit the reference needed to interpret the copied setting.
+  - Davin distinguishes a complete-looking measurement record from a measurement with a named physical reference.
+  - Mara preserves historical observations without using them as proof of cause, fault, renewed access, or repair.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The missing reference is treated as a record limitation, not evidence of intent.
+  - rule: No villain reveal.
+    how_honored: The physical cause remains unknown and no person is blamed.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The one-tide authorization is described as expired for this purpose; any later observation requires separate authorization.
+  - rule: No Series-ending resolution.
+    how_honored: The gate cause and repair remain unresolved and the comparison is only a next question.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 4
+thematic_reinforcement: Shared evidence can guide a community only when records name their references and preserve the limits of what they establish.
+conflict_report: null

@@ -1,0 +1,107 @@
+scope: chapter
+chapter_index: 8
+chapter_summary: >-
+  Mara and Davin compare the accepted pressure-phase readings, the collar's copied
+  paint mark, the fixed datum, and the inspector's contact evidence. Together these
+  observations support a mechanical explanation: the collar was set against a
+  copied mark on its replaceable bracket, so ordinary tide pressure walks it back
+  toward its old stop while the fixed datum remains stable. They share that
+  explanation without assigning anyone intent, then obtain separate current
+  authorization for one monitored collar realignment before the next tide.
+scenes:
+  - scene_id: align-the-references
+    pov_character: Mara
+    location: Shared ground-floor store, notice table
+    summary: >-
+      Mara lays out the retained alignment scratch, the copied collar mark, the
+      one-tide comparison, and the new inspection report. Read together, they show
+      why the old setting looked precise while referring to the wrong datum.
+    key_events:
+      - Mara places the fixed-datum drawing beside the dated pressure-phase readings and inspection report.
+      - Davin separates the copied mark on the replaceable collar from the retained scratch on the gate frame.
+      - Mara sees that the pressure-phase movement returns the collar toward the copied setting while the fixed datum stays stable.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: cautious about naming a cause from an incomplete inspection
+        after: ready to explain the mechanical cause supported by the combined record
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Connects the copied bracket mark and the fixed datum to the observed tide-pressure movement.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: intent and clarifying
+  - scene_id: test-the-explanation-against-the-record
+    pov_character: Davin
+    location: Shared ground-floor store, maintenance table
+    summary: >-
+      Davin checks the deduction against the old register and the inspector's
+      measured contact marks. The evidence supports a misreferenced collar setting
+      that ordinary tide pressure walks back; it says nothing about who made the
+      setting or why.
+    key_events:
+      - Davin maps each recorded value to either the fixed datum or the copied bracket mark.
+      - The pressure-phase comparison and displaced contact line support the collar's return toward its old stop under load.
+      - Mara asks whether the evidence identifies who made the original setting; Davin says it identifies a mechanical reference error, not intent.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: uneasy that a clear explanation could invite a claim about a resident
+        after: confident that the explanation can be useful while leaving personal intent outside the record
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Turns exact measurements into an auditable mechanical explanation without attributing motive or availability.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concerned and exact
+  - scene_id: request-a-correction-window
+    pov_character: Mara
+    location: Harbor maintenance office, request desk
+    summary: >-
+      Mara explains the evidence to the neighbors and requests one monitored visit
+      to realign the collar against the fixed datum. The current equipment
+      authority grants that single adjustment window, while any future access
+      remains a separate question.
+    key_events:
+      - Mara states the mechanical explanation and identifies which measurements support it.
+      - Davin records the proposed adjustment as equipment-only work against the fixed datum.
+      - The authority grants one monitored collar-realignment visit before the next tide, with no standing access or additional equipment changes.
+      - Mara and Davin leave future maintenance intervals and personal availability open to fresh requests.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: concerned that naming the mechanical cause will overstate the record
+        after: willing to recommend a bounded correction while preserving its evidence and scope
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Uses a reproducible diagnosis to request a specific repair without treating permission as recurring.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Records equipment scope and interval without turning participation into a standing duty.
+        delta_pct: 0
+    estimated_tension: 7
+    emotional_tone: urgent but measured
+arc_pushes:
+  - Mara combines the retained scratch and the bounded pressure-phase comparison to explain the mechanical cause before the next tide.
+  - Davin makes the explanation auditable and keeps mechanism separate from anyone's intent or availability.
+  - They obtain one fresh, monitored authorization for the specific collar realignment and leave future access undecided.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The evidence supports a mechanical reference error and does not identify who made the original setting or why.
+  - rule: No villain reveal.
+    how_honored: The explanation is mechanical and leaves intent outside the accepted evidence.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: A new request receives one current adjustment window; any later interval requires a separate ask.
+  - rule: No Series-ending resolution.
+    how_honored: One collar realignment is authorized, but it has not yet occurred and does not resolve continuing maintenance or future access.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access
+  - Series-ending resolution
+estimated_chapter_tension: 6
+thematic_reinforcement: >-
+  Shared evidence can support a decisive repair when its physical reference is
+  named and its claims stop before personal motive.
+conflict_report: null

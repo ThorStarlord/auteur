@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 5,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "After the sensor resets, Nessa conducts one bounded retest using only her own movement. The light now responds at the fixed pause point, supporting the visible beam obstruction as the cause; afterward she chooses what to share about her interview without resolving the job or move.",
+      "tension": 3
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "6f8a5feff0eb492ccdc33592822709b8082b9267efbd24b5ee22dce075735c08",
+  "chapter_index": 5,
+  "command_id": "book10-ch5-acceptance-v1-20261209",
+  "status": "complete"
+}

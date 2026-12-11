@@ -1,0 +1,8 @@
+usage: auteur accept [-h] project chapter
+
+positional arguments:
+  project
+  chapter
+
+options:
+  -h, --help  show this help message and exit

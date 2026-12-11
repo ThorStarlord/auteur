@@ -1,0 +1,25 @@
+{
+  "acceptance": {
+    "chapter_index": 3,
+    "command_id": "book11-chapter03-accept",
+    "reconciled": false,
+    "authority_result": "HandlerResult(exit_code=0, data=AcceptResultData(chapter_index=3, latest_draft_name='draft_v2.md', summary='Inez commits to one bounded follow-up comparison that keeps the hand-held ribbon at the same height while she checks the adjoining public walkway against the shared courtyard threshold. The paired observations strengthen the possibility that location matters, but leave gust timing and instrument behavior unresolved.', tension=4), error=None, suggestion=None)"
+  },
+  "review_state": {
+    "chapter_index": 3,
+    "source_draft": "draft_v2.md",
+    "accepted": true,
+    "review_artifact": null,
+    "review_available": false,
+    "blocking_findings": [],
+    "warnings": [],
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 2,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    },
+    "stale": false,
+    "review_stale": false,
+    "review_action_ready": false
+  }
+}

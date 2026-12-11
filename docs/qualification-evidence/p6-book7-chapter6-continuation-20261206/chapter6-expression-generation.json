@@ -1,0 +1,103 @@
+{
+  "source_head": "473f5f3a559b73c2bee615a71f0598af4d4ccb85",
+  "executor_kind": "host-agent",
+  "provider_called": false,
+  "generations": [
+    {
+      "scene_id": "share-the-reading",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/06/scenes/share-the-reading.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter6-continuation-20261206\\scene-prose-inputs\\share-the-reading.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Share the measurement with neighbors while keeping the result and its limits together.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/share-the-reading.md",
+      "stdout": {
+        "path": "chapter6-expression-share-the-reading-generate.stdout.txt",
+        "bytes": 30,
+        "sha256": "136141bb6c68fdc521778aba82f72119d86ee583b37825fadc6bc7534553f874"
+      },
+      "stderr": {
+        "path": "chapter6-expression-share-the-reading-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "write-what-the-test-says",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/06/scenes/write-what-the-test-says.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter6-continuation-20261206\\scene-prose-inputs\\write-what-the-test-says.md",
+        "--pov",
+        "Davin",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Draft a public note that names the two references and avoids turning movement into a diagnosis.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/write-what-the-test-says.md",
+      "stdout": {
+        "path": "chapter6-expression-write-what-the-test-says-generate.stdout.txt",
+        "bytes": 37,
+        "sha256": "4cf7f0127c65a2cd3626563755533b98024bfd1cfb3cd779abf019586b0bf9ca"
+      },
+      "stderr": {
+        "path": "chapter6-expression-write-what-the-test-says-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-diagnostic-visit",
+      "argv": [
+        "expression",
+        "generate",
+        "chapters/06/scenes/request-a-diagnostic-visit.yaml",
+        "--text-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter6-continuation-20261206\\scene-prose-inputs\\request-a-diagnostic-visit.md",
+        "--pov",
+        "Mara",
+        "--tense",
+        "past",
+        "--narrative-distance",
+        "close",
+        "--target-effect",
+        "Request one separately authorized qualified inspection without extending prior access.",
+        "--executor-kind",
+        "host-agent"
+      ],
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/request-a-diagnostic-visit.md",
+      "stdout": {
+        "path": "chapter6-expression-request-a-diagnostic-visit-generate.stdout.txt",
+        "bytes": 39,
+        "sha256": "98f36f55267181f1c686ad05d8cb0137509f4d81e3429377ba0c28c482e7045f"
+      },
+      "stderr": {
+        "path": "chapter6-expression-request-a-diagnostic-visit-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

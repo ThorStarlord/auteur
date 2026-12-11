@@ -1,0 +1,9 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "installed-draft-after-replacement",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-installed-draft-after-replacement",
+  "source_fingerprint": "12aa7a9bf1e1e0f9411a252975a15e3acd8a1079970e747942a1a8c7a85377d4",
+  "request_id": "chapter-02-installed-draft-after-replacement:f1c146ec28e68455",
+  "request_sha256": "f1c146ec28e68455d65617e6c2e99ffa708a884f2e142e4bb8aa9c362e44690b"
+}

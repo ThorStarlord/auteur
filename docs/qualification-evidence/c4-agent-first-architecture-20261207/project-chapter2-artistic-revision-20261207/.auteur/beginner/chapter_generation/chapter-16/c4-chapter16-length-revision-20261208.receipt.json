@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter16-length-revision-20261208",
+  "chapter_index": 16,
+  "candidate_id": "chapter-16-c4-chapter16-length-revision-20261208",
+  "source_fingerprint": "aa4ae39692b9a8da3cbc8d440f6248c9f9d822b907f99d85c3e31e34d7472b52",
+  "request_id": "chapter-16-c4-chapter16-length-revision-20261208:cce23bb876c615f1",
+  "request_sha256": "cce23bb876c615f12454d0146eb3ee900e47418a15521c1993855ebb1dea116b",
+  "artistic_goal": "Bring the current 2,771-word candidate into the stated 2,880?4,320 word band by deepening Lysa?s attention to how the master records arrival and how her witness account remains separate. Preserve the accepted Chapter plan and the bounded uneventful crossing; add no event, evidence, cause, chart interpretation, route-wide condition, or safety conclusion.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "a44c48c256a9aec39827da3479d6f13a585e68611fecc7ec08092865856b6aee",
+  "response_sha256": "2ab38e2628e978d730067bf83f6f58559dc0f57456c9bb530dab572acbab6599",
+  "response_file": "c4-chapter16-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

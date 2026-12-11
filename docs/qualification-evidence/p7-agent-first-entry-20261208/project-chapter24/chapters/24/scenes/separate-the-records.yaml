@@ -1,0 +1,183 @@
+id: scene_24_01
+chapter_id: chapter_24
+status: ready
+narrative_position: 1
+story_time: After the registrar records the station search limit, at the harbor office.
+temporal_relation:
+  parallel_with: []
+  follows_scene: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+- family_representative
+goal:
+  actor_id: iri
+  objective: answer the family representative with the records each source can support
+  rationale: The representative asks whether trust or the missing station reply can
+    settle what the harbor master knew or who changed the chart.
+opposition:
+  source_id: external
+  pressure: The family representative wants one name that can explain the missed launch
+    and duplicated chart windows.
+  rationale: The available records do not identify a chart handler or a reader of
+    the station return, while Iri cannot rule out her own access.
+turn:
+  type: decision
+  event: Iri refuses to use her trust in the harbor master as evidence and states
+    that she cannot rule out her own access from the watch record.
+  impact: The personal uncertainty remains visible alongside the source limits instead
+    of being converted into exoneration or accusation.
+decision:
+  actor_id: iri
+  choice: Keep the harbor master's account, Iri's signed watch account, and the station
+    search note separate.
+  rationale: Each statement and record supports a different claim, and none identifies
+    who read the return or changed the chart.
+outcome:
+  result: partial
+  knowledge_added:
+  - Iri says she cannot use trust to clear the harbor master or the missing station
+    copy to accuse him, and cannot rule out her own access from the watch record.
+  knowledge_questioned: []
+  emotional_shifts:
+    accountability: steadfast
+  consequences:
+  - The family representative receives an answer that does not resolve who changed
+    the chart or what the harbor master knew.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The retained station entry records the request and a return to the harbor
+      office, but does not preserve the reply contents or name a reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The registrar?s present search checked the retained request, return index,
+      and date and destination references, but located no retained reply copy in those
+      records.
+    how_known: external_source
+    degree: certain
+    source: document
+  emotional:
+    accountability:
+      state: steadfast
+      intensity: high
+      rationale: Iri keeps the search note bounded and carries it forward without
+        turning absence into a verdict.
+exit_state:
+  knowledge:
+  - what: The watch book records Iri on the date beside the disputed chart reference
+      but does not say whether she went to the chart desk.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The movement sheet contains initials consistent with Iri's name, but the
+      writer has not been authenticated.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The office receiving record places the returned envelope at the harbor office
+      but does not identify who read it or what it contained.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The harbor master says he made the clarification request and cannot reliably
+      recall the return's contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The current launch window closed without a verified safe crossing window,
+      and the harbor master decided not to send the skiff in that window.
+    how_known: external_source
+    degree: certain
+    source: chapter_position
+  - what: Iri tells the family representative that she cannot rule out her own hand
+      and cannot claim authorship from the initials alone.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Iri offers to place her own account beside the inquiry records.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Iri signs a dated statement about her watch, uncertainty about access, and
+      lack of recollection; it does not identify the writer or explain the duplicated
+      chart windows.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The retained station entry records the request and a return to the harbor
+      office, but does not preserve the reply contents or name a reader.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The registrar?s present search checked the retained request, return index,
+      and date and destination references, but located no retained reply copy in those
+      records.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: Iri says she cannot use trust to clear the harbor master or the missing
+      station copy to accuse him, and cannot rule out her own access from the watch
+      record.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    accountability:
+      state: steadfast
+      intensity: high
+      rationale: Iri refuses to treat trust or an absent station copy as evidence
+        and keeps her own possible access visible.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The station search note does not say that no reply existed. Iri's signed statement
+  records her watch and uncertainty about access but does not authenticate the initials,
+  the return's reader, or the chart's mechanics.
+tags:
+- evidence-limits
+- accountability
+- trust

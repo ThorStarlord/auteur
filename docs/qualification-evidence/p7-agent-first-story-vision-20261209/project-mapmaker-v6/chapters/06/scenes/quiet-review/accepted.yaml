@@ -1,0 +1,39 @@
+candidate_id: quiet-review:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: quiet-review
+  revision: 1
+  content_hash: sha256:ea71ee535440c140396308ba41cc452aa212b17ccfc483741711202946b697dc
+  path: chapters\06\scenes\quiet-review.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:1fcf374dea8ab5c78eb5ddee69621bf1df2203bf1b5797240843f4bc3ebaa0fa
+generated_at: '2026-12-10T17:15:45.623730+00:00'
+accepted_at: '2026-12-10T17:15:47.207260+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

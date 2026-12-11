@@ -1,0 +1,10 @@
+{
+  "chapter_index": 1,
+  "draft_version": 1,
+  "draft_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v1.md",
+  "metadata_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\chapters\\01\\draft_v1.meta.json",
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1.response.json",
+  "candidate_sha256": "721c34f7b9b1bb6767b6fc9a1ba4cabb7424ab389e4b285cbadc745cfbd35f28",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

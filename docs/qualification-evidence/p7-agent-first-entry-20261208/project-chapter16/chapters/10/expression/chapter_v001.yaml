@@ -1,0 +1,59 @@
+artifact_id: chapter_10:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_10
+  revision: 1
+  content_hash: sha256:8525c3fee47eb0bb880be97c09798c39d331d2f1ea892b79876be713dfd0494e
+source_scenes:
+- scene_id: trace-the-correspondence-file
+  expression_candidate_id: trace-the-correspondence-file:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:20ae22e7125df1865c8363f01ad157307eadb6429098339c787473f192272322
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:14d17dab3777077d37783b6eae59b48239b09251802836f1e670786ea6b0e025
+  freshness: fresh
+  review_state: none
+- scene_id: read-the-station-copy
+  expression_candidate_id: read-the-station-copy:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:9f405212fbad8964a22865d3b6d540b93f2e760a22cf19dd4893ad3caaf079b8
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ba365641a85ac92deecce795ee0e06f352f0a8ca56fe333163d2c49b07ae6413
+  freshness: fresh
+  review_state: none
+- scene_id: mark-the-unanswered-comparison
+  expression_candidate_id: mark-the-unanswered-comparison:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:80fd81d8498c81803482e0f20932c438ae17e90e42d0129e0974fc7bcf74443d
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:4769dd4d9e69e085904cc2f22591faba4e324086e6391a6d572ba9c2b8e58483
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- trace-the-correspondence-file
+- read-the-station-copy
+- mark-the-unanswered-comparison
+section_map:
+- section_id: trace-the-correspondence-file
+  kind: scene
+  expression_revision: 1
+- section_id: read-the-station-copy
+  kind: scene
+  expression_revision: 1
+- section_id: mark-the-unanswered-comparison
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:9380b768b2981b139dad5377293a82d99ebcd3c11ef2193af298b4d44377515e
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-09T02:19:49.917248+00:00'
+accepted_by: simulated-author

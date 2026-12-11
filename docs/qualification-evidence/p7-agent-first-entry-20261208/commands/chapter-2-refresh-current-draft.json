@@ -1,0 +1,42 @@
+{
+  "command_id": "p7-ch2-refresh-plan-current-draft",
+  "request_id": "chapter-02-p7-ch2-refresh-plan-current-draft:0367275ee71592b0",
+  "request_sha256": "0367275ee71592b03783483c2eed74b16578a91affd4813aa4a554c1723ecb9a",
+  "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "provider": "host-agent/current-session-reuse/existing-accepted-prose-reused-byte-for-byte",
+  "draft_version": 2,
+  "acceptance": {
+    "authority_result": {
+      "accepted": true,
+      "reconciled_from_authority": true
+    },
+    "candidate": "draft_v2.md",
+    "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+    "chapter_index": 2,
+    "command_id": "p7-ch2-refresh-plan-accept-draft",
+    "status": "complete"
+  },
+  "chapter_review": {
+    "accepted": true,
+    "stale": false,
+    "review_stale": false,
+    "source_draft": "draft_v2.md",
+    "draft_version": 2,
+    "draft_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+    "review_error": "review artifact missing for draft_v2",
+    "plan_alignment": {
+      "status": "unobservable",
+      "planned_scene_count": 2,
+      "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+    }
+  },
+  "chapter_plan": {
+    "content_hash": "sha256:9efa9214e1597bcfc9fb0a7201fe95d4a99365b300dabe4a04425eeba6a015e3",
+    "revision": 2,
+    "lifecycle": "accepted",
+    "health": "valid",
+    "freshness": "fresh"
+  },
+  "final_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "text_reused_byte_for_byte": true
+}

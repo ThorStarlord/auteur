@@ -1,0 +1,47 @@
+artifact_id: chapter_13:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_13
+  revision: 1
+  content_hash: sha256:8325849b264232d4cef1a51715d399925e79a35922658c4f625170399e337462
+source_scenes:
+- scene_id: key-calibration
+  expression_candidate_id: key-calibration:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:2e604829e51c517d4585fd78cb51cbd8d16e50e26f2e06108dffdaf4e51b8c68
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:2564006c38719eb3a20ccaa2ab0bba3188ed552e84458879efc94708444a61eb
+  freshness: fresh
+  review_state: none
+- scene_id: signed-supplement
+  expression_candidate_id: signed-supplement:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:89f66c3c1cd9eb5fe167d480d415fbf907ff76a9cc6320f67d7e7f7fa136126e
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:2bb318e923e6e35945f5fbdff5b0717bf8ae74c1917963febd6a616d4e94785e
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- key-calibration
+- signed-supplement
+section_map:
+- section_id: key-calibration
+  kind: scene
+  expression_revision: 1
+- section_id: signed-supplement
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:9f89136292d5e5c58aa3eb3d84a380e06a14169bdf65feae631b245a23ba1ad6
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T04:37:32.397684+00:00'
+accepted_by: simulated_author

@@ -1,0 +1,74 @@
+{
+  "chapter_expression_id": "chapter_09:expression_v001",
+  "accepted_final_sha256": "94e845814b54c5d99614288231a22b73d47e36e097ee045dce3c5721b624a149",
+  "reconstructs_accepted_chapter_exactly": true,
+  "partition_basis": "Exact contiguous accepted Chapter source partitioned at the first prose paragraphs of the accepted Scene order; Chapter title remains in the first Scene partition.",
+  "scenes": [
+    {
+      "scene_id": "copy-register",
+      "canonical_scene_id": "copy-register",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:b5220116b15f0491c8999162a0fc3cb377b49654ac32c32bcb5fca7fb6c20d9b",
+      "dependencies": [
+        "blueprint",
+        "chapter_09"
+      ],
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "copy-register:prose_v001",
+      "expression_content_hash": "sha256:4ce1d68486f4fefe3ceb5b732fcaee0accbdc59034e0597e6b492a34aec8ae53",
+      "words": 1012,
+      "validation_findings": [],
+      "expression_lifecycle": "accepted",
+      "expression_freshness": "fresh",
+      "source_start": 0,
+      "source_end": 5529,
+      "source_text_sha256": "4ce1d68486f4fefe3ceb5b732fcaee0accbdc59034e0597e6b492a34aec8ae53"
+    },
+    {
+      "scene_id": "order-sleeve",
+      "canonical_scene_id": "order-sleeve",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:bf451f0755c628c0164f0bdd922b2c3737b8d5d4fc6200e6d7e8a1247daa0529",
+      "dependencies": [
+        "blueprint",
+        "chapter_09"
+      ],
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "order-sleeve:prose_v001",
+      "expression_content_hash": "sha256:eb692545158f1a686d21ef73b570233a4085787a834ec35b868b80f0efc1585e",
+      "words": 981,
+      "validation_findings": [],
+      "expression_lifecycle": "accepted",
+      "expression_freshness": "fresh",
+      "source_start": 5529,
+      "source_end": 10997,
+      "source_text_sha256": "eb692545158f1a686d21ef73b570233a4085787a834ec35b868b80f0efc1585e"
+    },
+    {
+      "scene_id": "last-window",
+      "canonical_scene_id": "last-window",
+      "scene_revision": 1,
+      "scene_content_hash": "sha256:f539d707072516edbd957a3adfe3f6ee60abd2b082042a2ce953bf6417f5075e",
+      "dependencies": [
+        "blueprint",
+        "chapter_09"
+      ],
+      "scene_lifecycle": "accepted",
+      "scene_health": "valid",
+      "scene_freshness": "fresh",
+      "expression_candidate_id": "last-window:prose_v001",
+      "expression_content_hash": "sha256:c4736c575c87ca289b8104a06e60c064c9d3a89541d7402fa69a2d6e32675894",
+      "words": 992,
+      "validation_findings": [],
+      "expression_lifecycle": "accepted",
+      "expression_freshness": "fresh",
+      "source_start": 10997,
+      "source_end": 16439,
+      "source_text_sha256": "c4736c575c87ca289b8104a06e60c064c9d3a89541d7402fa69a2d6e32675894"
+    }
+  ]
+}

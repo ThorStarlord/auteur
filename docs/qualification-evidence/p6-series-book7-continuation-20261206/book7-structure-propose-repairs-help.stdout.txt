@@ -1,0 +1,7 @@
+usage: auteur structure propose-repairs [-h] blueprint
+
+positional arguments:
+  blueprint
+
+options:
+  -h, --help  show this help message and exit

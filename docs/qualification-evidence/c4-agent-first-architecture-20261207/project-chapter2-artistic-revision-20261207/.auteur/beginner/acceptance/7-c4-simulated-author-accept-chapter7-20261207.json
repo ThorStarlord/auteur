@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 7,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Lysa retrieves the separately stored scale key and obtains an independent reading of the pale chart line. The reading narrows what the line can represent but cannot establish how or why it was placed; while the ferry remains held, the departure window passes and the master records the cost without treating it as a safety verdict.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+  "chapter_index": 7,
+  "command_id": "c4-simulated-author-accept-chapter7-20261207",
+  "status": "complete"
+}

@@ -1,0 +1,85 @@
+usage: auteur expression [-h]
+                         {generate,inspect,compare,reject,revalidate,acknowledge,accept,compose-chapter,inspect-chapter,accept-chapter,inspect-manuscript,export-chapter,compare-chapters,compose-book,inspect-book,compare-books,accept-book,export-book,inspect-book-manuscript,route-book-inspection,show-book-inspection,plan-book-reconciliation,show-book-plan,publish-book-reconciliation,inspect-book-publication,approve-book-candidate,reject-book-candidate,defer-book-candidate,recompose-book-from-accepted,show-book-recomposition,compare-book-recomposition,inspect-book-comparison,accept-recomposed-book,inspect-book-acceptance,complete-book-reconciliation,inspect-book-reconciliation-completion,show-book-candidate-decision,book-candidate-history,reconcile} ...
+
+positional arguments:
+  {generate,inspect,compare,reject,revalidate,acknowledge,accept,compose-chapter,inspect-chapter,accept-chapter,inspect-manuscript,export-chapter,compare-chapters,compose-book,inspect-book,compare-books,accept-book,export-book,inspect-book-manuscript,route-book-inspection,show-book-inspection,plan-book-reconciliation,show-book-plan,publish-book-reconciliation,inspect-book-publication,approve-book-candidate,reject-book-candidate,defer-book-candidate,recompose-book-from-accepted,show-book-recomposition,compare-book-recomposition,inspect-book-comparison,accept-recomposed-book,inspect-book-acceptance,complete-book-reconciliation,inspect-book-reconciliation-completion,show-book-candidate-decision,book-candidate-history,reconcile}
+    generate            Generate one versioned scene draft from the current
+                        scene plan.
+    inspect             Inspect a scene draft.
+    compare             Compare two scene drafts.
+    reject              Set aside a scene draft while preserving its history.
+    revalidate          Review an older scene draft against the current scene
+                        plan.
+    acknowledge         Acknowledge intentional divergence from the current
+                        Scene.
+    accept              Keep a scene draft as the accepted scene prose.
+    compose-chapter     Compose accepted Scene Expressions into a derived
+                        Chapter Expression.
+    inspect-chapter     Inspect a Chapter Expression assembly.
+    accept-chapter      Accept a Chapter Expression assembly.
+    inspect-manuscript  Inspect a marked or markerless external Chapter
+                        manuscript.
+    export-chapter      Export a Chapter Expression manuscript.
+    compare-chapters    Compare two Chapter Expression assemblies.
+    compose-book        Compose accepted Chapter Expressions into a derived
+                        Book Manuscript.
+    inspect-book        Inspect a Book Manuscript and its freshness.
+    compare-books       Compare two Book Manuscript assemblies.
+    accept-book         Explicitly accept a Book Manuscript assembly.
+    export-book         Export a clean Book Manuscript.
+    inspect-book-manuscript
+                        Inspect a marked external Book manuscript without
+                        mutation.
+    route-book-inspection
+                        Route a Book review to Chapter change review or Book
+                        suggestions.
+    show-book-inspection
+                        Show a Book external-edit inspection.
+    plan-book-reconciliation
+                        Create a plan for applying reviewed Book changes.
+    show-book-plan      Show a Book change application plan.
+    publish-book-reconciliation
+                        Prepare a ready Book change plan as working versions.
+    inspect-book-publication
+                        Inspect a prepared Book change set.
+    approve-book-candidate
+                        Approve a working Book version for rebuilding (records
+                        the decision only; does not rebuild or accept it).
+    reject-book-candidate
+                        Reject a working Book version (records the decision
+                        and replaces any prior decision).
+    defer-book-candidate
+                        Defer a working Book version so it can be approved or
+                        rejected later.
+    recompose-book-from-accepted
+                        Rebuild a working Book from the currently accepted
+                        Chapters and Book choices.
+    show-book-recomposition
+                        Show the most recent Book recomposition artifact.
+    compare-book-recomposition
+                        Compare a Book recomposition against an external
+                        manuscript (read-only, deterministic).
+    inspect-book-comparison
+                        Inspect a Book recomposition-vs-manuscript comparison
+                        report.
+    accept-recomposed-book
+                        Keep an exact-match rebuilt Book as the accepted
+                        version.
+    inspect-book-acceptance
+                        Inspect a Book acceptance record.
+    complete-book-reconciliation
+                        Finish the Book change-review workflow without
+                        changing the story.
+    inspect-book-reconciliation-completion
+                        Inspect the record showing how a Book change review
+                        finished.
+    show-book-candidate-decision
+                        Show a working Book version decision.
+    book-candidate-history
+                        Show decision history and current status for a working
+                        Book version.
+    reconcile           Review Chapter manuscript changes and suggest story
+                        updates.
+
+options:
+  -h, --help            show this help message and exit

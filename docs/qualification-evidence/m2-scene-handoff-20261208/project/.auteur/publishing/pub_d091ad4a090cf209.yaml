@@ -1,0 +1,18 @@
+snapshot_id: pub_d091ad4a090cf209
+artifact_type: book_publishing_snapshot
+authority: derived
+lifecycle: published
+source_book:
+  book_expression_id: book_01:expression_v001
+  revision: 1
+  content_hash: sha256:116ef7bfde9e2612d9224a0b2ed9b375ccee2e4d23d3665e538ab5c8be4ee5e4
+title: The unraveling case
+author: Unknown Author
+chapters:
+- id: chapter_01
+  position: 1
+  title: Chapter 1
+reproducibility:
+  auteur_version: 1.0.0
+  markdown_it_version: '0'
+  python_implementation: cpython

@@ -1,0 +1,28 @@
+id: keep-the-gates-separate
+chapter_id: chapter_21
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Community table, with the third group's equipment steward
+goal: Keep the local gate's auditable result separate from the third group's historical note.
+opposition: The residents want one checked mark that could apply to either gate, but the records
+  have different sources and limits.
+turn: Davin places the fixed-datum, one-tide card beside the third group's note, which retained
+  neither a measurement reference nor an observation interval.
+decision: Davin explains that his local result cannot establish another gate's condition; the
+  third group's steward chooses a historical label that names its unknown interval.
+outcome: The public display keeps each group's evidence and authority separate.
+knowledge:
+- The local card names the fixed datum, replaceable collar, one-tide interval, and limits.
+- The third group's record has no retained reference or observation interval.
+- A current annotation date does not supply a current equipment finding.
+- Only the third group's steward can approve how its historical note is described.
+emotional_changes:
+- 'Davin: attentive to how one date can make a record look current -> steady in keeping a legible
+  local result separate from another group''s unknown evidence.'
+- 'Mara: concerned that residents still need to make practical choices without a current answer
+  -> assured that the other group can describe its own record.'
+arc_realizations:
+- Davin offers an auditable equipment note whose reference, interval, and limits are explicit.
+- Mara states what the dated test establishes and what it cannot establish about people.

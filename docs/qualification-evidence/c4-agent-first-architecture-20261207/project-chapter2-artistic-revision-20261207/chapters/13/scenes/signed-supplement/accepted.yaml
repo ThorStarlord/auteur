@@ -1,0 +1,39 @@
+candidate_id: signed-supplement:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: signed-supplement
+  revision: 1
+  content_hash: sha256:2bb318e923e6e35945f5fbdff5b0717bf8ae74c1917963febd6a616d4e94785e
+  path: chapters\13\scenes\signed-supplement.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:89f66c3c1cd9eb5fe167d480d415fbf907ff76a9cc6320f67d7e7f7fa136126e
+generated_at: '2026-12-08T04:36:27.128064+00:00'
+accepted_at: '2026-12-08T04:36:28.661317+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

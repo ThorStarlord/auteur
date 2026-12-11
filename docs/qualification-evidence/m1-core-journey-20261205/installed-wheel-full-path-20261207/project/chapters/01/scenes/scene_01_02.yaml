@@ -1,0 +1,92 @@
+id: scene_01_02
+chapter_id: chapter_01
+status: ready
+narrative_position: 2
+story_time: winter_dawn_before_ferry
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_01_01
+pov_character_id: lysa
+participants:
+- lysa
+- tavi
+- noll
+goal:
+  actor_id: lysa
+  objective: recover the original wind reading and identify the transfer source
+  rationale: she needs evidence that other harbor workers can inspect
+opposition:
+  source_id: tavi
+  pressure: explains that several pilots use tracing vellum to copy tide marks
+  rationale: the technique alone does not identify a culprit
+turn:
+  type: reversal
+  event: Lysa aligns the pressure pinholes with the pilot log and finds that Noll
+    recorded a crosswind at the same hour the chart now calls calm
+  impact: the altered chart contradicts the independent record, while Noll had both
+    the means and the last recorded access
+decision:
+  actor_id: lysa
+  choice: ask Noll to demonstrate his chart copy in front of the harbor crew
+  rationale: the evidence narrows the question but she will not accuse him on access
+    alone
+outcome:
+  result: partial
+  knowledge_added:
+  - The pilot log records a crosswind where the chart now shows calm.
+  - Noll had access to the chart and used the same tracing method.
+  knowledge_questioned:
+  - The posted chart is a reliable copy of the pilot log.
+  emotional_shifts:
+    trust: uncertain
+  consequences:
+  - Lysa must test the marks publicly before authorizing the ferry.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The ferry will follow the posted wind chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The calm-wind arrow was transferred onto the chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    trust:
+      state: suspicious
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The ferry will follow the posted wind chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The calm-wind arrow was transferred onto the chart.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The pilot log records a crosswind where the chart now shows calm.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: Noll had access to the chart and used the same tracing method.
+    how_known: inferred
+    degree: probable
+    source: inference
+  emotional:
+    trust:
+      state: uncertain
+      intensity: high
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- public_chart_test
+payoffs_triggered:
+- transfer_mark
+notes: Access is evidence, not proof; keep the culprit unresolved until the shared
+  test.
+tags:
+- clue
+- reversal

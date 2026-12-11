@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 9,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Iri and the harbor master trace the North Signal Station return reference through the station register and harbor office receiving book. Matching entries show an envelope was dispatched and received but identify neither its contents nor a reader; Iri records the office's link without deciding whether the chart was changed or who knew what.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d",
+  "chapter_index": 9,
+  "command_id": "p7-chapter-9-keep-intentional-accept",
+  "status": "complete"
+}

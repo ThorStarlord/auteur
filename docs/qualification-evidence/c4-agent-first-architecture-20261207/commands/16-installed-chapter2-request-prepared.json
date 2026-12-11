@@ -1,0 +1,43 @@
+{
+  "installed_import": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "previous_chapter": {
+    "next_context_http_status": 200,
+    "accepted_chapters": [
+      1
+    ],
+    "accepted_chapter_refs": [
+      {
+        "chapter_index": 1,
+        "path": "chapters/01/final.md"
+      }
+    ]
+  },
+  "chapter_two_context": {
+    "http_status": 200,
+    "draft_handoff_ready": true,
+    "accepted_expression_count": 1,
+    "accepted_expression_refs": [
+      "chapters/01/final.md"
+    ],
+    "full_accepted_expression_matches_source": true,
+    "pending_updates": [
+      {
+        "summary": "Possible new place: outside the harbor",
+        "source_ref": ".auteur/beginner/reconciliation/1-simulated-author-keep-reconcile-chapter1.json#/proposal_items/0",
+        "chapter_index": 1,
+        "authority": "suggested",
+        "blocking": false
+      }
+    ]
+  },
+  "prepared_request": {
+    "http_status": 202,
+    "role": "chapter_planning",
+    "request_id": "chapter-02-plan-c4-chapter2-after-accepted-chapter1:fe6e3d41ec7e9119",
+    "request_sha256": "fe6e3d41ec7e911980bdf6b980ef1b453fc69fd27ed021813bf9f1ddc4e75c19",
+    "source_fingerprint": "865f643d0062411a7dcbbb3127af8a2f0648e9057ffba6d7d8516c6d520e4faf",
+    "request_path": ".auteur/beginner/chapter_planning/chapter-02/c4-chapter2-after-accepted-chapter1.request.json",
+    "response_path": ".auteur/beginner/chapter_planning/chapter-02/c4-chapter2-after-accepted-chapter1.response.json",
+    "contains_full_accepted_chapter_text": true
+  }
+}

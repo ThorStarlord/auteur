@@ -1,0 +1,63 @@
+Scene draft take-the-questions-back:prose_v001 (take-the-questions-back)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "take-the-questions-back:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "take-the-questions-back",
+      "revision": 1,
+      "content_hash": "sha256:b383f0111e047cf6300ac37e5b7227e832f7fa2ba922e4be360260b3776dca59",
+      "path": "chapters\\17\\scenes\\take-the-questions-back.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:0ad14da315bc27f33b59d1ca52bdf903ddd7bfacfdb4fafaf69644726780089c"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "An evidence question can be useful without creating a promise of future help.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:47bd7099f10e83d29eee7043d212b219b90ff6ff5f9649d2c3df7db25ba5916e",
+    "generated_at": "2026-12-06T20:38:18.928303+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "take-the-questions-back:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "book_expression_id": "book_01:expression_v002",
+    "book_id": "book_01",
+    "revision": 2,
+    "authority": "derived",
+    "lifecycle": "proposed",
+    "freshness": "fresh",
+    "chapters": [
+      {
+        "chapter_id": "chapter_01",
+        "chapter_expression_id": "chapter_01:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c",
+        "position": 1
+      },
+      {
+        "chapter_id": "chapter_02",
+        "chapter_expression_id": "chapter_02:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207",
+        "position": 2
+      }
+    ],
+    "book_owned_content": {
+      "title": "The Gate at Low Tide",
+      "separator": "---"
+    },
+    "transformation": {
+      "id": "expression.compose_book",
+      "version": 1
+    },
+    "dependencies": [
+      {
+        "chapter_id": "chapter_01",
+        "chapter_expression_id": "chapter_01:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c",
+        "position": 1
+      },
+      {
+        "chapter_id": "chapter_02",
+        "chapter_expression_id": "chapter_02:expression_v001",
+        "accepted_revision": 1,
+        "content_hash": "sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207",
+        "position": 2
+      }
+    ],
+    "created_at": "2026-12-06T15:39:33.181483+00:00"
+  },
+  "freshness": "fresh",
+  "stale_sources": [],
+  "recommended_action": "none"
+}

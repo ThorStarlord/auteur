@@ -1,0 +1,20 @@
+plan_id: book_application_set_f52d5f7b12ad607e
+artifact_type: book_reconciliation_plan
+authority: derived
+lifecycle: planned
+source_inspection_id: inspection_20261206225226758774
+source_book_expression: book_01:expression_v025
+source_book_revision: 25
+source_book_hash: sha256:14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa
+external_manuscript_hash: sha256:14ce2cc970a765930e5ccebed7efdd4a174e59754ef0866a623f49d713ebdcaa
+selected_proposals: []
+planned_outputs: []
+conflicts: []
+freshness_results: []
+readiness:
+  status: ready
+  reasons: []
+transformation:
+  id: expression.publish_book_application
+  version: 1
+created_at: '2026-12-06T22:54:43.311789+00:00'

@@ -1,0 +1,39 @@
+candidate_id: read-movement-sheet:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: read-movement-sheet
+  revision: 2
+  content_hash: sha256:a10f85f7db74e94d199e010708e8c38dc80c22f12e48063962f62b46c0be2dbf
+  path: chapters\16\scenes\read-movement-sheet.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:da3834a3e2d9b1335c9f8e9cf759f4247e6a33312921c1ee15134746848962d0
+generated_at: '2026-12-09T08:42:02.552006+00:00'
+accepted_at: '2026-12-09T08:42:05.957332+00:00'
+accepted_by: delegated simulated author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

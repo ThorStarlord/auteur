@@ -1,0 +1,88 @@
+{
+  "project_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\c4-agent-first-architecture-20261207\\project-chapter2-artistic-revision-20261207",
+  "current_stage": null,
+  "status_summary": "All workflow stages are complete.",
+  "stages": [
+    {
+      "stage": "identity",
+      "is_complete": true,
+      "current_artifact": "story_identity.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "structure",
+      "is_complete": true,
+      "current_artifact": "blueprint.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "realization",
+      "is_complete": true,
+      "current_artifact": "outline.yaml",
+      "blockers": []
+    },
+    {
+      "stage": "drafting",
+      "is_complete": true,
+      "current_artifact": "draft_v*.md",
+      "blockers": []
+    },
+    {
+      "stage": "reasoning",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "reconciliation",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "acceptance",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "assembly",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    },
+    {
+      "stage": "publishing",
+      "is_complete": true,
+      "current_artifact": null,
+      "blockers": []
+    }
+  ],
+  "blockers": [],
+  "actions": [
+    {
+      "label": "All stages complete",
+      "command": "",
+      "authority": "read_only",
+      "description": "All workflow stages are complete.",
+      "auto_executable": false
+    }
+  ],
+  "lifecycle": {
+    "total_decisions": 0,
+    "by_stage": {},
+    "simulated": 0,
+    "in_portfolio": 0,
+    "under_review": 0,
+    "accepted": 0,
+    "committed": 0,
+    "diverged": 0,
+    "with_gaps": 0
+  },
+  "commitment": {
+    "has_latest": false,
+    "latest_commitment_id": "",
+    "total_commitments": 0
+  },
+  "errors": []
+}

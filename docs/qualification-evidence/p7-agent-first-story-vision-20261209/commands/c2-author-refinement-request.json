@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-live-discovery/commands/reanalyze-premise",
+  "payload": {
+    "workspace_id": "workspace-c2-live-discovery",
+    "expected_session_version": 2,
+    "command_id": "c2-author-refinement",
+    "payload": {
+      "premise": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs."
+    }
+  }
+}

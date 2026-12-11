@@ -1,0 +1,46 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: a quiet morning in the courtyard and adjoining public walkway
+temporal_relation: null
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: record the courtyard ribbon and rooftop vane readings without assigning
+    a cause
+  rationale: null
+opposition:
+  source_id: external
+  pressure: the two instruments report different directions from different positions
+  rationale: null
+turn:
+  type: discovery
+  event: Inez records the eastward ribbon and westward vane as separate observations
+  impact: Inez has a more precise question, but no settled explanation.
+decision:
+  actor_id: inez_vale
+  choice: Inez leaves the arrows unconnected and does not identify a cause
+  rationale: null
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - the discrepancy remains open in a dated record
+  arc_beats_realized: []
+entry_state:
+  knowledge: []
+  emotional: {}
+exit_state:
+  knowledge: []
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The accepted prose records observations and a proposed comparison; it does
+  not establish why the readings differ or implicate a resident.
+tags: []

@@ -1,0 +1,25 @@
+{
+  "status": "accepted",
+  "chapter_index": 2,
+  "command_id": "installed-plan-v1",
+  "candidate_id": "installed-plan-v1",
+  "request_id": "chapter-02-plan-installed-plan-v1:3aafed22eb001244",
+  "request_sha256": "3aafed22eb001244661ed8a638534d3b9b263f009e3bc13d0e12c9854c54f93c",
+  "source_fingerprint": "1dc3a8a76a8b0d7c6e35e88c8a088d365b078ec62e5cb7c85fc0f279722a8c67",
+  "accepted_chapter_refs": [
+    "chapters/01/expression/chapter_v001.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/expression/chapter_v001.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.candidate.yaml",
+  "candidate_sha256": "a79d6f37a9a3b04bea6ffde0d57cb6acd299e88afc00f76a839d3185d10fe10b",
+  "response_sha256": "e8fdde32e136db3a0f52a7efd1e03f0a7634d558f733fae50f3f526541a007ce",
+  "acceptance_command_id": "installed-accept-v1",
+  "accepted_artifact_id": "chapter_02",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:06c66613f2fb03b2f4dfe48e39dd66ef0f5ced1ded8ab73fac802a2ccc067d9f",
+  "accepted_content_sha256": "a79d6f37a9a3b04bea6ffde0d57cb6acd299e88afc00f76a839d3185d10fe10b"
+}

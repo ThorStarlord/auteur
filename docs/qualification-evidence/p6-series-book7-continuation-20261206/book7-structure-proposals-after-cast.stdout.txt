@@ -1,0 +1,27 @@
+{
+  "diagnostic_count": 20,
+  "proposal_count": 20,
+  "report_path": "structure\\diagnostics\\structure_report.json",
+  "proposal_paths": [
+    "structure\\proposals\\repair_1_identity_propagation_role_rule_ambiguous_subject.yaml",
+    "structure\\proposals\\repair_2_identity_propagation_role_rule_ambiguous_subject.yaml",
+    "structure\\proposals\\repair_3_character_archetype_core_missing.yaml",
+    "structure\\proposals\\repair_4_characters_no_antagonist.yaml",
+    "structure\\proposals\\repair_5_character_motifs_missing.yaml",
+    "structure\\proposals\\repair_6_character_texture_shallow.yaml",
+    "structure\\proposals\\repair_7_character_psychology_vulnerability_missing.yaml",
+    "structure\\proposals\\repair_8_character_psychology_defense_missing.yaml",
+    "structure\\proposals\\repair_9_character_texture_social_aura_missing.yaml",
+    "structure\\proposals\\repair_10_character_psychology_intimacy_missing.yaml",
+    "structure\\proposals\\repair_11_character_psychology_contradictions_few.yaml",
+    "structure\\proposals\\repair_12_character_arc_too_steep.yaml",
+    "structure\\proposals\\repair_13_character_arc_too_steep.yaml",
+    "structure\\proposals\\repair_14_character_arc_too_steep.yaml",
+    "structure\\proposals\\repair_15_character_psychology_scene_energy_inferrable.yaml",
+    "structure\\proposals\\repair_16_genre_setup_contract_insufficient_runway.yaml",
+    "structure\\proposals\\repair_17_theme_motifs_unrepresented.yaml",
+    "structure\\proposals\\repair_18_theme_central_question_disconnected.yaml",
+    "structure\\proposals\\repair_19_theme_target_experience_disconnected.yaml",
+    "structure\\proposals\\repair_20_theme_thesis_looks_auto_generated.yaml"
+  ]
+}

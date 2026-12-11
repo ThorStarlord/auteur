@@ -1,0 +1,20 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "completed",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 16,
+  "scene_id": "scene_16_01",
+  "command_id": "p7-ch16-scene-01-v1",
+  "request_id": "scene_16_01-p7-ch16-scene-01-v1:2c965f6b3ceff98f",
+  "request_sha256": "2c965f6b3ceff98f720de789ec5f0f1df346b936d8cfc16b2f75f5b0e46fd515",
+  "outline_sha256": "sha256:1723a22848f1d4b7fba1e066a262fee1c8cd4f5a1ab4f52357b715d4484a2ed1",
+  "chapter_sha256": "0043efcadb700337fcdd926e5dd4e3ebfaeacaab3d8db1b8a3e201aa7ff0b2f8",
+  "excerpt_sha256": "6daee1d06319bf31bcebfc9593362d3721635143ea0ed66ec06827d90256bf8f",
+  "source_excerpt": "The clerk brought the daily movement sheet in a gray folder that had been folded once across its center. He set it on the records-room table and kept one hand on the cover while he found the tab Iri had copied from the weekly return book. The harbor master stood by the doorway with the inquiry folder tucked under his arm. A narrow strip of pale sky showed in the window, but the glass still held the rain from the night before.\n\n\"This is the sheet for the date on the folio?\" Iri asked.\n\n\"The date and the desk reference agree,\" the clerk said. \"The number is on the back of the return-book page. I checked it against the register index before I brought this over.\"\n\nHe opened the folder. The sheet was longer than the folio and divided into narrow ruled columns. Its top edge had been punched twice, as if it had once hung in a binder. A pale line ran down one side where another page had rested against it. Iri had expected a clean route: an item, a receiving hand, perhaps a time, then another desk. The sheet held the same quiet pressure as the other records. It had been made to help someone remember movement. It had not been made to explain it.\n\nThe clerk turned the sheet so Iri could read the header without leaning over the table. The date matched the reference on the return-book folio. In the item column, beside the short notation for the duplicated chart, someone had written the same desk number the folio carried. The next line held a small pair of letters: I. R. The column header above them said only initials.\n\nIri kept her hands on the table's edge.\n\n\"That is your usual form,\" the clerk said. He did not point at her. He pointed at the letters.\n\n\"It looks like it could be.\" She bent closer. The upright of the I was narrow; the R had a short leg and an open bowl. She had written both that way in the watch book. The resemblance came to her before she wanted it to. \"But it isn't a signature.\"\n\n\"No. The register doesn't require a signature for this column.\"\n\n\"Does the sheet say who wrote the initials?\"\n\n\"No. It says initials.\"\n\nThe harbor master set his folder down beside the sheet, leaving a finger's width between the two papers. \"Does it say what moved?\"\n\nThe clerk ran a finger under the row without touching the ink. \"It says chart desk and gives the reference. No attached sheet. No result. No return notation here. The mark puts an entry beside the chart reference, but there is no separate place where the person who wrote it identified themselves.\"\n\n\"And no comparison?\" Iri asked.\n\n\"Not on this page.\"\n\nShe read the row again, then the line above it and the line below. Another item had a full name in the adjacent column, written in a different hand. The paper recorded enough to sort a desk's work, not enough to tell her who had entered each mark. The initials might have been hers. They might have been copied from a watch list. They might have been put there by someone who knew the ordinary shape of her writing. The page could not choose among those possibilities.\n",
+  "request_file": "p7-ch16-scene-01-v1.request.json",
+  "response_file": "p7-ch16-scene-01-v1.response.json",
+  "candidate_file": "p7-ch16-scene-01-v1.candidate.yaml",
+  "response_sha256": "cf367c2d9c7d0584b44c28489b74bb4eff43a80b5e7fd25d57a1c42b254715bb",
+  "candidate_sha256": "f348ce0d359aa84724495c14a689902a43fc62840e9f9a4fca1aed03712a88f6",
+  "candidate_status": "ready"
+}

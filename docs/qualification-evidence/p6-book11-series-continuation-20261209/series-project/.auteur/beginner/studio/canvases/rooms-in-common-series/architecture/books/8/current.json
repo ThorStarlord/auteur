@@ -1,0 +1,1630 @@
+{
+  "book_number": 8,
+  "request_sha256": "3250105776090ce58a449fd6162c1c9157a86194bba073d296bed5d6ae0d3473",
+  "series_request_sha256": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5",
+  "source_sha256": "9976171977644dfef399f87bd34bcbd991d4092628e84f0c5a64be30223661a0",
+  "series_nodes": {
+    "book8_machine_cycle": "83d592b262ca54c7d2d4117daf9236e4c45854eb0ad7cc3135ea93b0eaa1d37e",
+    "bounded_public_record": "9b050015a4c66ae5c83f57055c7e91530f57b52101d210b0c8e959488f249201",
+    "count_scope_preserves_privacy": "cb1bd928f3530b488a8db7fbcd636dd3456d088dc568a5940cf7138d8f777b00",
+    "fair_time_clue": "73d27fba9ff387ec42a5270b2701266848a2bf18e11c978bb80d6a1f06f429b3",
+    "local_mystery_engine": "38c7a1fa684da646c58f1191ce4e09fd2bea2fc321dff40048bdae5e55fb5cf8",
+    "mystery_genre": "ff5087c225ea23a3c4ab67a50d133df0439bb763c12992e2469cd6bea9548349",
+    "offer_interval_thread": "7fd94bdd3d3f0001fc89c26d6cb0ede028adeffa6b0eeb0a5239816171d1ea00",
+    "resident_choice_theme": "c505ac233fba30264f058ab792613efab93bda3442c423306e1e90bb1205ab87",
+    "service_cycle_clue": "c2b87ac0a9b2ed39dbe615f237c8b6380f2264630f24e4ec4156063e9425f77c"
+  },
+  "content_sha256": "0af957321d0dcb994f786bc11ae636d36b745532aaeed14f52a1167e44beea1c",
+  "authority": "working_noncanonical",
+  "artifact": {
+    "schema_version": 1,
+    "book_number": 8,
+    "title": "The Extra Turn",
+    "function": {
+      "id": "book8_function",
+      "text": "Inez needs to explain why the shared washer display shows one more cycle than the wash sign-up, without turning a machine count into a claim about a resident.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-8-89c94f67a00b"
+        },
+        {
+          "kind": "source_item",
+          "id": "book-8-source"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_node",
+          "id": "mystery_genre"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "interpretation": null,
+      "question": "Why does the washer display show one more machine cycle than the wash sign-up?",
+      "pressure": "The visible total could reflect an automatic tub-clean program or an unrecorded wash. The discrepancy makes an easy person-based inference tempting, but the display counts machine programs and the sign-up records resident washes."
+    },
+    "inherited": [
+      {
+        "id": "book7_no_name_evidence",
+        "text": "The Series owner's accepted Book 7 history supplies realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name: the public notice could explain the observed water loss without a resident name or reason, while earlier interval use remained unproven. Carry forward the evidence principle, not Book 7's rain-basin cause.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "bounded_public_record"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "book7_bounded_verification",
+        "text": "The Series owner's accepted Book 7 history supplies realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient: Ren confirmed one requested date and did not acquire continuing verification. This Book's record should answer its question without making him a standing checker.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      }
+    ],
+    "engines": [
+      {
+        "id": "washer_cycle_engine",
+        "text": "A shared washer display is one cycle above the wash sign-up. The difference puts machine activity and resident activity in apparent conflict, while neither the count nor the sign-up identifies who used the room.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "book8_machine_cycle"
+          },
+          {
+            "kind": "series_node",
+            "id": "count_scope_preserves_privacy"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "condition": "The posted wash sign-up lists resident washes; the washer display counts complete machine programs. The scheduled tub-clean program advances the same display.",
+        "choice": "Inez tests the indicator and dated maintenance notice before interpreting the extra count as a resident action.",
+        "consequence": "The maintenance-cycle entry accounts for the extra machine program; the count alone establishes no additional resident wash.",
+        "changed_state": "Inez asks what a shared count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label.",
+        "new_possibility": "Neighbors can use the maintenance count to understand the machine without recording residents or assigning a permanent verifier."
+      }
+    ],
+    "agents": [
+      {
+        "id": "inez_investigates_scope",
+        "text": "Inez wants to explain the one-cycle difference; she learns to test what the counter includes before inferring a person.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": "Inez Vale",
+        "name_source": {
+          "kind": "source_item",
+          "id": "series-book-direction-8-89c94f67a00b"
+        }
+      },
+      {
+        "id": "nessa_protects_use_and_privacy",
+        "text": "Nessa wants the laundry room to remain usable and its notice to be clear without becoming a personal coordinator or keeping a resident log.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": "Nessa Flores",
+        "name_source": {
+          "kind": "source_item",
+          "id": "series-book-direction-8-89c94f67a00b"
+        }
+      },
+      {
+        "id": "ren_keeps_bounded_role",
+        "text": "Ren has no standing verification role in this Book; the dated maintenance record must carry the explanation without recurring personal labor.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "bounded_public_record"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": "Ren Ito",
+        "name_source": {
+          "kind": "source_item",
+          "id": "series-book-direction-8-89c94f67a00b"
+        }
+      }
+    ],
+    "choice": {
+      "id": "book8_choice",
+      "text": "The neighbors decide how to respond to a mismatch between a machine total and a resident sign-up.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-8-89c94f67a00b"
+        },
+        {
+          "kind": "series_node",
+          "id": "book8_machine_cycle"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "interpretation": null,
+      "options": [
+        {
+          "id": "verify_cycle_scope",
+          "text": "Compare the visible tub-clean indicator with the dated maintenance notice, then label the display as a count of machine programs.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "series-book-direction-8-89c94f67a00b"
+            },
+            {
+              "kind": "source_item",
+              "id": "book-8-source"
+            },
+            {
+              "kind": "series_node",
+              "id": "service_cycle_clue"
+            },
+            {
+              "kind": "series_node",
+              "id": "bounded_public_record"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        },
+        {
+          "id": "unlogged_wash_hypothesis",
+          "text": "An unrecorded resident wash remains a possible initial explanation, but the display alone cannot establish it. Keep this as a hypothesis to test, never as an accusation or named suspect.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "series-book-direction-8-89c94f67a00b"
+            },
+            {
+              "kind": "series_node",
+              "id": "mystery_genre"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "hypothetical",
+          "interpretation": null
+        }
+      ],
+      "chosen_option_id": "verify_cycle_scope",
+      "costs_kept_visible": [
+        {
+          "id": "useful_count_without_people",
+          "text": "Clarifying that the display counts machine cycles preserves its maintenance usefulness but does not turn it into a count of available resident loads. Keep any wash sign-up separate and do not imply that either record identifies people.",
+          "refs": [
+            {
+              "kind": "source_item",
+              "id": "series-book-direction-8-89c94f67a00b"
+            },
+            {
+              "kind": "source_item",
+              "id": "story-vision"
+            },
+            {
+              "kind": "series_node",
+              "id": "bounded_public_record"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "asserted",
+          "interpretation": null
+        }
+      ],
+      "transformation": {
+        "id": "counting_habit_changes",
+        "text": "Inez moves from a person-shaped inference to a test of the machine's counting rule; Nessa makes the record useful without collecting private use; Ren is not assigned recurring verification.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      }
+    },
+    "local_resolution": [
+      {
+        "id": "book8_mechanism_resolved",
+        "text": "The visible tub-clean indicator and dated maintenance notice account for the extra machine cycle. The one-cycle difference does not prove an unrecorded resident wash.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "service_cycle_clue"
+          },
+          {
+            "kind": "series_node",
+            "id": "fair_time_clue"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "closure": true
+      },
+      {
+        "id": "book8_notice_clarified",
+        "text": "Nessa proposes wording that says the display counts machine programs, including tub-clean, without listing residents or private reasons.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "bounded_public_record"
+          },
+          {
+            "kind": "series_node",
+            "id": "count_scope_preserves_privacy"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "closure": true
+      }
+    ],
+    "series_consequences": [
+      {
+        "id": "machine_count_label_changes",
+        "text": "The laundry notice distinguishes machine cycles from resident washes. This is one local practice, not a standing surveillance or verification system.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "series_question",
+            "id": "q-series-practice-privacy",
+            "series_question_index": 0,
+            "series_question_sha256": "17e2589bc632610a5be94b187c5b68c4662cfa6408d1c0644d98d079e0c67794",
+            "series_question_version": "e8fc228a92c22915fe054e53fdba6393a0a2107ea2fa65c9b28da5a3f02434f5"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "changes"
+      },
+      {
+        "id": "ongoing_series_and_choice_preserved",
+        "text": "Book 8 keeps the accepted Series ongoing; future access and care remain fresh, bounded choices, and private resident use remains outside the public count.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "preserves"
+      }
+    ],
+    "later_possibilities": [
+      {
+        "id": "scope_labels_for_other_shared_records",
+        "text": "A later Book could examine another shared record by asking what it measures, if a new story warrants it; this does not require the Series to repeat a machine-count puzzle.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "series_node",
+            "id": "local_mystery_engine"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "enabled"
+      },
+      {
+        "id": "standing_ren_verification_closed",
+        "text": "This Book does not turn Ren's one-time Book 7 date check into a continuing duty.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "kind": "closed"
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "notice_can_be_seen_before_deduction",
+        "text": "The dated maintenance notice and clean-cycle indicator can be introduced before the reader must solve the discrepancy; their exact placement is still open.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          },
+          {
+            "kind": "series_node",
+            "id": "service_cycle_clue"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "If the notice or indicator cannot appear before the deduction, revise the clue sequence so the reader can test the machine-cycle explanation fairly."
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "extra_cycle_was_an_unlogged_wash",
+        "text": "A resident could have run a wash without signing the sheet; this is a hypothetical competing explanation, not an established event and not grounds to identify or question a resident.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "interpretation": null,
+        "title": "An unrecorded wash",
+        "status": "hypothetical",
+        "rationale": "The displayed difference admits this possibility until the machine indicator and dated service record are compared. The count alone cannot establish it.",
+        "responsibility": "in_service"
+      }
+    ],
+    "unresolved": [
+      {
+        "id": "indicator_presentation_unresolved",
+        "text": "The exact visible form and timing of the tub-clean indicator are not yet selected; keep it legible before the resolution.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      },
+      {
+        "id": "notice_wording_unresolved",
+        "text": "The precise public wording is not yet selected; it must distinguish machine programs from resident washes without collecting names or reasons.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-8-89c94f67a00b"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-8-source"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      }
+    ],
+    "open_author_decisions": [],
+    "typed_edges": [
+      {
+        "id": "function_sets_up_cycle_engine",
+        "source": "book8_function",
+        "target": {
+          "kind": "book_element",
+          "id": "washer_cycle_engine"
+        },
+        "dependency": "sets_up",
+        "function": "frames the count discrepancy"
+      },
+      {
+        "id": "engine_depends_on_fair_clue",
+        "source": "washer_cycle_engine",
+        "target": {
+          "kind": "series_node",
+          "id": "service_cycle_clue"
+        },
+        "dependency": "depends_on",
+        "function": "needs a reader-visible test of the machine counter"
+      },
+      {
+        "id": "clue_pays_off_mystery",
+        "source": "book8_mechanism_resolved",
+        "target": {
+          "kind": "book_element",
+          "id": "washer_cycle_engine"
+        },
+        "dependency": "pays_off",
+        "function": "explains the extra cycle without identifying a person"
+      },
+      {
+        "id": "choice_sets_up_resolution",
+        "source": "verify_cycle_scope",
+        "target": {
+          "kind": "book_element",
+          "id": "book8_mechanism_resolved"
+        },
+        "dependency": "sets_up",
+        "function": "tests the selected explanation"
+      },
+      {
+        "id": "resolution_transforms_notice",
+        "source": "book8_mechanism_resolved",
+        "target": {
+          "kind": "book_element",
+          "id": "machine_count_label_changes"
+        },
+        "dependency": "transforms",
+        "function": "turns the answer into a useful scope label"
+      },
+      {
+        "id": "notice_depends_on_choice",
+        "source": "machine_count_label_changes",
+        "target": {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        },
+        "dependency": "depends_on",
+        "function": "keeps individual use private"
+      },
+      {
+        "id": "notice_uses_bounded_record",
+        "source": "machine_count_label_changes",
+        "target": {
+          "kind": "series_node",
+          "id": "bounded_public_record"
+        },
+        "dependency": "depends_on",
+        "function": "states only what the counter measures"
+      }
+    ]
+  },
+  "accepted_series_history": {
+    "accepted_facts": [
+      {
+        "disposition": "active",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-rain-garden-seep-identified",
+          "revision": 1
+        },
+        "summary": "courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..",
+        "why_matters_now": "Book 8 planning explicitly references accepted fact book7-rain-garden-seep-identified; its current courtyard rain garden.observed water-loss cause state is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., so this current fact constrains Book 8."
+      },
+      {
+        "disposition": "active",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-ren-date-check-is-sufficient",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..",
+        "why_matters_now": "Book 8 planning explicitly references accepted fact book7-ren-date-check-is-sufficient; its current Ren witness role.verification limit state is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., so this current fact constrains Book 8."
+      },
+      {
+        "disposition": "active",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-physical-record-needs-no-resident-name",
+          "revision": 1
+        },
+        "summary": "public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..",
+        "why_matters_now": "Book 8 planning explicitly references accepted fact book7-physical-record-needs-no-resident-name; its current public count.necessary evidence state is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven., so this current fact constrains Book 8."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-offer-remains",
+          "revision": 1
+        },
+        "summary": "resident volunteer offer.repair_interval is confirmed open.",
+        "why_matters_now": "Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 8 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-witness-bounded",
+          "revision": 1
+        },
+        "summary": "Ren witness role.scope is record checks when asked.",
+        "why_matters_now": "Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 8 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "fact_id": "book3-post-repair-renewal-open",
+          "revision": 1
+        },
+        "summary": "shared-building rota.post_repair_renewal is unresolved.",
+        "why_matters_now": "Accepted fact book3-post-repair-renewal-open is superseded for Book 8 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-rota-copy-source",
+          "revision": 1
+        },
+        "summary": "post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.",
+        "why_matters_now": "Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 8 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-resident-controlled-grid",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is covered intervals are counted while names and reasons remain private.",
+        "why_matters_now": "Accepted fact book4-resident-controlled-grid is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "fact_id": "book4-renewal-by-asking",
+          "revision": 1
+        },
+        "summary": "shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.",
+        "why_matters_now": "Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 8 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-window-labeled-count",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.",
+        "why_matters_now": "Accepted fact book5-window-labeled-count is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-anonymous-offer-window",
+          "revision": 1
+        },
+        "summary": "anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.",
+        "why_matters_now": "Accepted fact book5-anonymous-offer-window is superseded for Book 8 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "fact_id": "book5-ren-date-check-boundary",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.",
+        "why_matters_now": "Accepted fact book5-ren-date-check-boundary is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+      },
+      {
+        "disposition": "dormant",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-uncovered-interval-is-not-an-offer",
+          "revision": 1
+        },
+        "summary": "public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.",
+        "why_matters_now": "Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 8 planning does not reference it, so it remains derived support only."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-ren-check-is-not-standing",
+          "revision": 1
+        },
+        "summary": "Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.",
+        "why_matters_now": "Accepted fact book6-ren-check-is-not-standing is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+      },
+      {
+        "disposition": "superseded",
+        "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name",
+        "is_current_constraint": false,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "fact_id": "book6-dates-suffice-without-a-name",
+          "revision": 1
+        },
+        "summary": "public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.",
+        "why_matters_now": "Accepted fact book6-dates-suffice-without-a-name is superseded for Book 8 by current fact book7-physical-record-needs-no-resident-name, which sets public count.necessary evidence to For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven.."
+      },
+      {
+        "disposition": "irrelevant",
+        "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends",
+        "is_current_constraint": true,
+        "ref": {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-fresh-inspection-permission-ends",
+          "revision": 1
+        },
+        "summary": "anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..",
+        "why_matters_now": "Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 8 planning does not reference it, so it remains derived support only."
+      }
+    ],
+    "accepted_sources": [
+      {
+        "artifact_id": "series-direction",
+        "artifact_type": "series_direction",
+        "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-1-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:df242d80d8976666a6b179a0ef179b9a6270c839c70eba2bc0976afed3aed22e",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-2-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:1d23dd115984d9c672521b1fa30e950429cd8b1f72c1843651e3e42ea6929365",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-3-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:7d836a952e9d4664b182db3f4d54b5d8cb319465e80de50057953aabb9eadf28",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-4-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:a672d73a993445a2a105d2d314899a0d6b15ed61bb145da127140088e397653d",
+        "lifecycle": "accepted",
+        "revision": 2
+      },
+      {
+        "artifact_id": "book-5-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:7deb002cc971e48a9e5763d3bec89558232a561420d0c92c0f14b6fcff4a6ca3",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-6-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:9814e8cdf13499626091fa6ec0422adf4035f627bdf8134cefb0deccca35ead8",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "book-7-direction",
+        "artifact_type": "book_direction",
+        "content_hash": "sha256:dbd97deee9152560383f1cdd30a4cd1f6fb062c852fd843af99b0c5cfec5ddd1",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:c4d71e111a448ca7a0fbee2142e81c766c9051783f444b489567e19d90b7527c",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:0040a442d57a0c8c22a6b752a4f871eb6c020e97c2e3ef839ede24e003de4fef",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:466c0019548caddef234b0da8e19ab53f30f751d435724820ce6bf73b64679c3",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:8e9118c57271e910b90d475afdde607169788a23352498d369dc62109e4a16a0",
+        "lifecycle": "accepted",
+        "revision": 1
+      },
+      {
+        "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+        "artifact_type": "accepted_realization_bundle",
+        "content_hash": "sha256:2e11a72738005ebd4b85925be054df3a6bb5bf5683db492102bc7efcfbae3685",
+        "lifecycle": "accepted",
+        "revision": 1
+      }
+    ],
+    "authority": "accepted_series_context_not_canon",
+    "book_number": 8,
+    "planning_intent": {
+      "book_number": 8,
+      "intent": "Book 8 should be a new fair, bounded building mystery, not a return to the rain-basin seep or an inference about a resident. I want to test what an appliance counter actually counts: the shared washer total is one higher than the wash sign-up, and the fair answer is an automatic tub-clean cycle that advances the same display. The dated maintenance notice and visible clean-cycle indicator should let Inez establish this without identifying anyone. Nessa wants the laundry room usable and the notice clear without making a resident log. Ren is not a standing verifier; the record should answer the question on its own. Keep the Series ongoing, preserve resident choice and private details, and leave future care or access to fresh explicit choices.",
+      "relevance_refs": [
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-physical-record-needs-no-resident-name",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-ren-date-check-is-sufficient",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-rain-garden-seep-identified",
+          "revision": 1
+        }
+      ]
+    },
+    "repeated_context": {
+      "book_number": 8,
+      "derivation_version": "repeated-map-focus-v2-r1",
+      "entries": [
+        {
+          "disposition": "active",
+          "entry_id": "fair_local_mystery",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.",
+          "why_matters_now": "Accepted Series commitment fair_local_mystery is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "permission_current_only",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.",
+          "why_matters_now": "Accepted Series commitment permission_current_only is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "resident_controlled_practice",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "commitment",
+          "source_refs": [
+            {
+              "artifact_id": "series-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-1-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-2-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-3-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-4-direction",
+              "revision": 2
+            },
+            {
+              "artifact_id": "book-5-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-6-direction",
+              "revision": 1
+            },
+            {
+              "artifact_id": "book-7-direction",
+              "revision": 1
+            }
+          ],
+          "summary": "Shared practices preserve the affected resident's choice and keep private details out of public display.",
+          "why_matters_now": "Accepted Series commitment resident_controlled_practice is carried by accepted Book 1, Book 2, Book 3, Book 4, Book 5, Book 6, Book 7 direction history, so it remains a constraint on Book 8 planning."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-rain-garden-seep-identified",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-rain-garden-seep-identified",
+              "revision": 1
+            }
+          ],
+          "summary": "courtyard rain garden.observed water-loss cause is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use..",
+          "why_matters_now": "Book 8 planning explicitly references accepted fact book7-rain-garden-seep-identified; its current courtyard rain garden.observed water-loss cause state is A measured refill and paper-wick test identify a fracture beneath the overflow as the observed seep into the gravel, without explaining earlier interval use., so this current fact constrains Book 8."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-ren-date-check-is-sufficient",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-ren-date-check-is-sufficient",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence..",
+          "why_matters_now": "Book 8 planning explicitly references accepted fact book7-ren-date-check-is-sufficient; its current Ren witness role.verification limit state is Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence., so this current fact constrains Book 8."
+        },
+        {
+          "disposition": "active",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-physical-record-needs-no-resident-name",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-physical-record-needs-no-resident-name",
+              "revision": 1
+            }
+          ],
+          "summary": "public count.necessary evidence is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven..",
+          "why_matters_now": "Book 8 planning explicitly references accepted fact book7-physical-record-needs-no-resident-name; its current public count.necessary evidence state is For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven., so this current fact constrains Book 8."
+        }
+      ],
+      "generated_from": [
+        {
+          "artifact_id": "series-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-1-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-2-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-3-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-4-direction",
+          "revision": 2
+        },
+        {
+          "artifact_id": "book-5-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-6-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "book-7-direction",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "revision": 1
+        }
+      ],
+      "groups": [],
+      "history_entries": [
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-offer-remains",
+              "revision": 1
+            }
+          ],
+          "summary": "resident volunteer offer.repair_interval is confirmed open.",
+          "why_matters_now": "Accepted fact book3-offer-remains sets current resident volunteer offer.repair_interval to confirmed open, but Book 8 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-witness-bounded",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.scope is record checks when asked.",
+          "why_matters_now": "Accepted fact book3-witness-bounded sets current Ren witness role.scope to record checks when asked, but Book 8 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-3-open-shift",
+              "fact_id": "book3-post-repair-renewal-open",
+              "revision": 1
+            }
+          ],
+          "summary": "shared-building rota.post_repair_renewal is unresolved.",
+          "why_matters_now": "Accepted fact book3-post-repair-renewal-open is superseded for Book 8 by current fact book4-renewal-by-asking, which sets shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-rota-copy-source",
+              "revision": 1
+            }
+          ],
+          "summary": "post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.",
+          "why_matters_now": "Accepted fact book4-rota-copy-source sets current post-repair rota.apparent assignments to marks copied from the temporary lift-repair rota; current offers are not established by those marks, but Book 8 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-resident-controlled-grid",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is covered intervals are counted while names and reasons remain private.",
+          "why_matters_now": "Accepted fact book4-resident-controlled-grid is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-4-open-square-v2",
+              "fact_id": "book4-renewal-by-asking",
+              "revision": 1
+            }
+          ],
+          "summary": "shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.",
+          "why_matters_now": "Accepted fact book4-renewal-by-asking sets current shared-building rota.post_repair_renewal to each future interval requires a fresh ask; current offers do not renew themselves, but Book 8 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-window-labeled-count",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.",
+          "why_matters_now": "Accepted fact book5-window-labeled-count is superseded for Book 8 by current fact book6-uncovered-interval-is-not-an-offer, which sets public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-anonymous-offer-window",
+              "revision": 1
+            }
+          ],
+          "summary": "anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.",
+          "why_matters_now": "Accepted fact book5-anonymous-offer-window is superseded for Book 8 by current fact book7-fresh-inspection-permission-ends, which sets anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-5-count-for-this-week",
+              "fact_id": "book5-ren-date-check-boundary",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.",
+          "why_matters_now": "Accepted fact book5-ren-date-check-boundary is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+        },
+        {
+          "disposition": "dormant",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-uncovered-interval-is-not-an-offer",
+              "revision": 1
+            }
+          ],
+          "summary": "public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.",
+          "why_matters_now": "Accepted fact book6-uncovered-interval-is-not-an-offer sets current public rota.coverage visibility to this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval, but Book 8 planning does not reference it, so it remains derived support only."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-ren-check-is-not-standing",
+              "revision": 1
+            }
+          ],
+          "summary": "Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.",
+          "why_matters_now": "Accepted fact book6-ren-check-is-not-standing is superseded for Book 8 by current fact book7-ren-date-check-is-sufficient, which sets Ren witness role.verification limit to Ren confirms only the one requested posted date; no continuing verification follows, and any later change still needs its own evidence.."
+        },
+        {
+          "disposition": "superseded",
+          "entry_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name",
+          "group_id": null,
+          "is_current_constraint": false,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+              "fact_id": "book6-dates-suffice-without-a-name",
+              "revision": 1
+            }
+          ],
+          "summary": "public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.",
+          "why_matters_now": "Accepted fact book6-dates-suffice-without-a-name is superseded for Book 8 by current fact book7-physical-record-needs-no-resident-name, which sets public count.necessary evidence to For this public notice, the fracture and measured seep explain the local water loss; the resident's name and reason are not needed, and earlier interval use remains unproven.."
+        },
+        {
+          "disposition": "irrelevant",
+          "entry_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1@1/book7-fresh-inspection-permission-ends",
+          "group_id": null,
+          "is_current_constraint": true,
+          "kind": "fact",
+          "source_refs": [
+            {
+              "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+              "fact_id": "book7-fresh-inspection-permission-ends",
+              "revision": 1
+            }
+          ],
+          "summary": "anonymous resident offer.interval choice is A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered..",
+          "why_matters_now": "Accepted fact book7-fresh-inspection-permission-ends sets current anonymous resident offer.interval choice to A fresh one-day inspection offer is made separately and ends when inspection is complete; no next interval, repair, or later access is offered., but Book 8 planning does not reference it, so it remains derived support only."
+        }
+      ],
+      "trigger_refs": [
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-physical-record-needs-no-resident-name",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-ren-date-check-is-sufficient",
+          "revision": 1
+        },
+        {
+          "artifact_id": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+          "fact_id": "book7-rain-garden-seep-identified",
+          "revision": 1
+        }
+      ]
+    },
+    "snapshot_sha256": "71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5"
+  },
+  "accepted_series_history_sha256": "71239979a6061345b8b8b7d07851221b2f755e0cee7064fdf5627c2c3d7ae9d5",
+  "source_items": [
+    {
+      "content": "Use the accepted Book 8 Direction as the story identity for this noncanonical working proposal. Open on a shared washer display one cycle above the wash sign-up. The visible tub-clean indicator and dated maintenance notice should let the reader distinguish a machine program from a resident wash. Carry forward Book 7's accepted lesson that a physical record can answer a public discrepancy without a resident's name, while keeping the rain-basin seep a distinct prior mystery. Do not infer an unrecorded person, collect resident identities, add surveillance, or make Ren a standing verifier. Nessa wants the notice useful without a permanent personal duty. The Series remains ongoing.",
+      "group": "book-8",
+      "id": "book-8-source",
+      "title": "The Extra Turn - Book 8 source"
+    },
+    {
+      "accepted_source": {
+        "accepted_series_direction": {
+          "artifact_id": "series-direction",
+          "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+          "revision": 1
+        },
+        "artifact_id": "book-8-direction",
+        "authority": "accepted_book_direction_read_only",
+        "content_hash": "sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020",
+        "current_series_direction": {
+          "artifact_id": "series-direction",
+          "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+          "revision": 1
+        },
+        "freshness": "current",
+        "lifecycle": "accepted",
+        "proposal_id": "book-direction-3920a9428ae74835be3f5d936eea0ba6",
+        "revision": 2,
+        "snapshot_sha256": "a52d786174dae27a0ae1e4cc60cbbb90564336d20b84f725ec9fc1d563aacd46"
+      },
+      "content": "{\"book_number\": 8, \"identity\": {\"alternatives\": [], \"architecture_preferences\": null, \"author_overrides\": [], \"best_basis\": \"genre_aligned\", \"central_engine\": {\"change\": \"Inez learns to ask what a count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label, while the neighbors leave individual use private. Ren is not needed as a standing verifier.\", \"conflict\": \"Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation.\", \"resistance\": \"The display counts machine programs, while the sign-up records resident washes; a scheduled clean cycle and an unrecorded wash can both fit the first number until their dates and indicators are compared.\", \"stakes\": \"Treating a machine total as a resident tally could invite an unsupported accusation and make the laundry room less usable; dismissing the discrepancy could leave the public information misleading.\", \"want\": \"Inez wants to explain why the shared washer display shows one more cycle than the wash sign-up records.\"}, \"characters\": [{\"arc_type\": \"growth\", \"name\": \"Inez Vale\", \"structural_role\": \"protagonist\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Ren Ito\", \"structural_role\": \"ally\", \"undergoes_central_change\": true}, {\"arc_type\": \"growth\", \"name\": \"Nessa Flores\", \"structural_role\": \"supporting\", \"undergoes_central_change\": true}], \"confidence\": null, \"core_answer\": \"The washer display counts complete machine programs, including its scheduled tub-clean cycle; the one-cycle difference does not identify or establish an unrecorded resident wash.\", \"genre_contract_snapshot\": {\"audience_product\": \"Intellectual satisfaction, epistemic certainty, revelation.\", \"common_failure_modes\": [\"The detective spends more time in therapy than investigating clues\", \"The puzzle is resolved by a magic coincidence rather than deduction\"], \"core_truth\": \"The truth exists, can be discovered through logic, and has a cost.\", \"default_engine_biases\": [\"Deductive logic and plot progression are primary; interiority serves clue logic\"], \"display_name\": \"Mystery\", \"forbidden_mismatches\": [\"no logical explanation\", \"unsolvable puzzle\", \"the real mystery is forgiving oneself\", \"random culprit introduced at the last minute without clues\"], \"genre_id\": \"mystery\", \"optional_tropes\": [\"noir detective\", \"locked room puzzle\", \"unreliable witness\"], \"primary_excitement_beats\": [\"the crime or puzzle presented\", \"red herring or false lead\", \"key clue discovered\", \"the detective endangered or high stakes\", \"the final revelation or confrontation\"], \"psychology_budget\": {\"character_texture\": \"encouraged\", \"level\": \"functional\", \"motivation_clarity\": \"required\", \"psychological_depth\": \"optional\", \"reason\": \"Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle.\"}, \"recommended_subversions\": [\"The detective solves the mystery perfectly but the social/legal outcome is compromised\"], \"required_tropes\": [\"clue logic\", \"clever deduction\", \"suspect pool\"], \"scope_profile\": {\"cast_load\": \"medium\", \"compression_strategies\": [\"Use a compact suspect pool.\", \"Limit clue logic to one central chain.\", \"Avoid parallel timelines unless length expands.\"], \"default_length\": \"novel\", \"expansion_strategies\": [\"Add suspects, red herrings, procedural detail, or institutional coverup only with more runway.\"], \"mechanical_load\": \"medium\", \"minimum_viable_length\": \"short_story\", \"narrative_runway\": \"medium\", \"natural_lengths\": [\"short_story\", \"novella\", \"novel\"], \"recommended_complexity\": \"standard\", \"scope_failure_modes\": [\"Too many suspects for the chosen length.\", \"Layered clue logic has no room for fair setup and payoff.\"], \"worldbuilding_load\": \"low\"}, \"setup_contract\": {\"baseline_world_establishment\": \"required\", \"compression_strategies\": [\"Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues\"], \"emotional_runway\": \"medium\", \"forbidden_shortcuts\": [\"Stating the crime's significance without showing why the community/victim mattered\"], \"minimum_setup_beats\": [\"Establish the detective's context or state of the world\", \"Introduce the victim or situation before the crime is discovered (or right at the crime scene)\", \"Establish the legitimacy of the investigation\"], \"relationship_establishment\": \"optional\"}}, \"genre_profile\": null, \"hard_constraints\": [\"Resolve the extra-cycle discrepancy through a visible clean-cycle indicator and dated maintenance evidence available to the reader.\", \"The washer display counts machine programs, not people; no resident is identified, accused, or monitored.\", \"The public notice distinguishes a machine-maintenance cycle from a resident wash without collecting residents' names or private reasons.\", \"Nessa makes the notice useful without becoming the laundry room's permanent coordinator.\", \"Ren acquires no standing verification duty; the dated record must be sufficient.\", \"The accepted Rooms in Common Series remains ongoing and preserves resident-controlled choices.\"], \"not_this\": [\"A repeat of Book 7's physical rain-basin seep mystery.\", \"An unlogged resident wash, theft, sabotage, or culprit reveal unsupported by the machine evidence.\", \"A people-count, camera, sign-in requirement, or disclosure of a resident's identity or reason.\", \"Making Ren the permanent verifier of appliance use or service records.\"], \"open_questions\": [\"Which visible indicator lets the reader distinguish the scheduled clean cycle from a resident wash before the explanation?\", \"What short public wording makes clear that the display counts machine cycles rather than residents?\"], \"recommendation_mode\": \"opinionated\", \"rejected_directions\": [\"Repeat the Book 7 rain-seep investigation; it would not add a new attraction.\", \"Explain the extra cycle by accusing an unnamed resident; the machine total cannot establish a person.\", \"Add cameras or resident sign-ins; that would solve a count by collecting unnecessary personal data.\"], \"story_type\": {\"genre\": \"mystery\", \"length_class\": \"short_story\", \"medium\": \"short_story\", \"mode\": \"intimate\", \"subgenres\": [], \"target_audience\": \"adult\"}, \"target_experience\": {\"avoid\": [\"easy accusation\"], \"avoided_experiences\": [\"easy accusation\"], \"emotional_trajectory\": null, \"genre_emotion_stack\": null, \"pov_experience_contracts\": null, \"primary\": \"curiosity\", \"primary_emotional_promise\": \"curiosity\", \"progression\": \"curiosity -> suspicion -> testing -> recognition\", \"secondary\": [\"tenderness\", \"earned trust\"], \"secondary_palette\": [\"tenderness\", \"earned trust\"]}, \"title\": \"The Extra Turn\", \"why_this_is_best\": \"This is materially distinct from Book 7's water-path mystery while carrying forward its accepted lesson that physical records can resolve a discrepancy without naming a resident. A scheduled cleaning program gives the reader a fair, inspectable mechanism; the answer improves the shared notice without converting care into surveillance or making any neighbor a recurring verifier.\"}, \"series_commitment_ids\": [\"fair_local_mystery\", \"permission_current_only\", \"resident_controlled_practice\"]}",
+      "group": "book-8",
+      "id": "series-book-direction-8-89c94f67a00b",
+      "title": "Accepted Book 8 Direction"
+    }
+  ],
+  "accepted_book_direction": {
+    "accepted_series_direction": {
+      "artifact_id": "series-direction",
+      "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+      "revision": 1
+    },
+    "artifact_id": "book-8-direction",
+    "authority": "accepted_book_direction_read_only",
+    "content_hash": "sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020",
+    "current_series_direction": {
+      "artifact_id": "series-direction",
+      "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483",
+      "revision": 1
+    },
+    "direction": {
+      "book_number": 8,
+      "identity": {
+        "alternatives": [],
+        "architecture_preferences": null,
+        "author_overrides": [],
+        "best_basis": "genre_aligned",
+        "central_engine": {
+          "change": "Inez learns to ask what a count measures before inferring who acted. Nessa replaces a people-shaped tally with a clear machine-cycle label, while the neighbors leave individual use private. Ren is not needed as a standing verifier.",
+          "conflict": "Inez tests the visible clean-cycle indicator against the dated maintenance notice. Nessa needs a useful notice that distinguishes machine cycles from resident use without turning the board into a people-count. Ren does not become a routine checker; the record must carry the explanation.",
+          "resistance": "The display counts machine programs, while the sign-up records resident washes; a scheduled clean cycle and an unrecorded wash can both fit the first number until their dates and indicators are compared.",
+          "stakes": "Treating a machine total as a resident tally could invite an unsupported accusation and make the laundry room less usable; dismissing the discrepancy could leave the public information misleading.",
+          "want": "Inez wants to explain why the shared washer display shows one more cycle than the wash sign-up records."
+        },
+        "characters": [
+          {
+            "arc_type": "growth",
+            "name": "Inez Vale",
+            "structural_role": "protagonist",
+            "undergoes_central_change": true
+          },
+          {
+            "arc_type": "growth",
+            "name": "Ren Ito",
+            "structural_role": "ally",
+            "undergoes_central_change": true
+          },
+          {
+            "arc_type": "growth",
+            "name": "Nessa Flores",
+            "structural_role": "supporting",
+            "undergoes_central_change": true
+          }
+        ],
+        "confidence": null,
+        "core_answer": "The washer display counts complete machine programs, including its scheduled tub-clean cycle; the one-cycle difference does not identify or establish an unrecorded resident wash.",
+        "genre_contract_snapshot": {
+          "audience_product": "Intellectual satisfaction, epistemic certainty, revelation.",
+          "common_failure_modes": [
+            "The detective spends more time in therapy than investigating clues",
+            "The puzzle is resolved by a magic coincidence rather than deduction"
+          ],
+          "core_truth": "The truth exists, can be discovered through logic, and has a cost.",
+          "default_engine_biases": [
+            "Deductive logic and plot progression are primary; interiority serves clue logic"
+          ],
+          "display_name": "Mystery",
+          "forbidden_mismatches": [
+            "no logical explanation",
+            "unsolvable puzzle",
+            "the real mystery is forgiving oneself",
+            "random culprit introduced at the last minute without clues"
+          ],
+          "genre_id": "mystery",
+          "optional_tropes": [
+            "noir detective",
+            "locked room puzzle",
+            "unreliable witness"
+          ],
+          "primary_excitement_beats": [
+            "the crime or puzzle presented",
+            "red herring or false lead",
+            "key clue discovered",
+            "the detective endangered or high stakes",
+            "the final revelation or confrontation"
+          ],
+          "psychology_budget": {
+            "character_texture": "encouraged",
+            "level": "functional",
+            "motivation_clarity": "required",
+            "psychological_depth": "optional",
+            "reason": "Mystery runs on clue logic, deduction, and final revelation. The detective needs motivation clarity and sharp texture, but too much therapeutic wound weakens the puzzle."
+          },
+          "recommended_subversions": [
+            "The detective solves the mystery perfectly but the social/legal outcome is compromised"
+          ],
+          "required_tropes": [
+            "clue logic",
+            "clever deduction",
+            "suspect pool"
+          ],
+          "scope_profile": {
+            "cast_load": "medium",
+            "compression_strategies": [
+              "Use a compact suspect pool.",
+              "Limit clue logic to one central chain.",
+              "Avoid parallel timelines unless length expands."
+            ],
+            "default_length": "novel",
+            "expansion_strategies": [
+              "Add suspects, red herrings, procedural detail, or institutional coverup only with more runway."
+            ],
+            "mechanical_load": "medium",
+            "minimum_viable_length": "short_story",
+            "narrative_runway": "medium",
+            "natural_lengths": [
+              "short_story",
+              "novella",
+              "novel"
+            ],
+            "recommended_complexity": "standard",
+            "scope_failure_modes": [
+              "Too many suspects for the chosen length.",
+              "Layered clue logic has no room for fair setup and payoff."
+            ],
+            "worldbuilding_load": "low"
+          },
+          "setup_contract": {
+            "baseline_world_establishment": "required",
+            "compression_strategies": [
+              "Begin immediately at the crime scene and backfill the victim's ordinary bond via physical clues"
+            ],
+            "emotional_runway": "medium",
+            "forbidden_shortcuts": [
+              "Stating the crime's significance without showing why the community/victim mattered"
+            ],
+            "minimum_setup_beats": [
+              "Establish the detective's context or state of the world",
+              "Introduce the victim or situation before the crime is discovered (or right at the crime scene)",
+              "Establish the legitimacy of the investigation"
+            ],
+            "relationship_establishment": "optional"
+          }
+        },
+        "genre_profile": null,
+        "hard_constraints": [
+          "Resolve the extra-cycle discrepancy through a visible clean-cycle indicator and dated maintenance evidence available to the reader.",
+          "The washer display counts machine programs, not people; no resident is identified, accused, or monitored.",
+          "The public notice distinguishes a machine-maintenance cycle from a resident wash without collecting residents' names or private reasons.",
+          "Nessa makes the notice useful without becoming the laundry room's permanent coordinator.",
+          "Ren acquires no standing verification duty; the dated record must be sufficient.",
+          "The accepted Rooms in Common Series remains ongoing and preserves resident-controlled choices."
+        ],
+        "not_this": [
+          "A repeat of Book 7's physical rain-basin seep mystery.",
+          "An unlogged resident wash, theft, sabotage, or culprit reveal unsupported by the machine evidence.",
+          "A people-count, camera, sign-in requirement, or disclosure of a resident's identity or reason.",
+          "Making Ren the permanent verifier of appliance use or service records."
+        ],
+        "open_questions": [
+          "Which visible indicator lets the reader distinguish the scheduled clean cycle from a resident wash before the explanation?",
+          "What short public wording makes clear that the display counts machine cycles rather than residents?"
+        ],
+        "recommendation_mode": "opinionated",
+        "rejected_directions": [
+          "Repeat the Book 7 rain-seep investigation; it would not add a new attraction.",
+          "Explain the extra cycle by accusing an unnamed resident; the machine total cannot establish a person.",
+          "Add cameras or resident sign-ins; that would solve a count by collecting unnecessary personal data."
+        ],
+        "story_type": {
+          "genre": "mystery",
+          "length_class": "short_story",
+          "medium": "short_story",
+          "mode": "intimate",
+          "subgenres": [],
+          "target_audience": "adult"
+        },
+        "target_experience": {
+          "avoid": [
+            "easy accusation"
+          ],
+          "avoided_experiences": [
+            "easy accusation"
+          ],
+          "emotional_trajectory": null,
+          "genre_emotion_stack": null,
+          "pov_experience_contracts": null,
+          "primary": "curiosity",
+          "primary_emotional_promise": "curiosity",
+          "progression": "curiosity -> suspicion -> testing -> recognition",
+          "secondary": [
+            "tenderness",
+            "earned trust"
+          ],
+          "secondary_palette": [
+            "tenderness",
+            "earned trust"
+          ]
+        },
+        "title": "The Extra Turn",
+        "why_this_is_best": "This is materially distinct from Book 7's water-path mystery while carrying forward its accepted lesson that physical records can resolve a discrepancy without naming a resident. A scheduled cleaning program gives the reader a fair, inspectable mechanism; the answer improves the shared notice without converting care into surveillance or making any neighbor a recurring verifier."
+      },
+      "series_commitment_ids": [
+        "fair_local_mystery",
+        "permission_current_only",
+        "resident_controlled_practice"
+      ]
+    },
+    "freshness": "current",
+    "lifecycle": "accepted",
+    "proposal_id": "book-direction-3920a9428ae74835be3f5d936eea0ba6",
+    "revision": 2,
+    "snapshot_sha256": "a52d786174dae27a0ae1e4cc60cbbb90564336d20b84f725ec9fc1d563aacd46",
+    "source_item_id": "series-book-direction-8-89c94f67a00b"
+  }
+}

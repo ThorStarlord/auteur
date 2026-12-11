@@ -1,0 +1,23 @@
+{
+  "/": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 36223,
+    "sha256": "2e703d01ba3a45463bcae331fa88f049c49521e0cc63e80dad029d6d225a46eb",
+    "title_marker": false
+  },
+  "/beginner.html": {
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 13362,
+    "sha256": "8965e9b3ee6f6408926225ba349f9b6266ad2ceb622dc9be4a1a596b4f930034",
+    "title_marker": true
+  },
+  "/app.js": {
+    "status": 200,
+    "content_type": "text/javascript; charset=utf-8",
+    "bytes": 132743,
+    "sha256": "973b1843d5d4c40680668ecc0813ee327679abe61e208eda100dc629eecd0b46",
+    "title_marker": false
+  }
+}

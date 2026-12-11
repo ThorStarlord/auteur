@@ -1,0 +1,151 @@
+id: scene_07_03
+chapter_id: chapter_07
+status: ready
+narrative_position: 3
+story_time: Chapter 7, immediately after the comparison, adjoining public walkway
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_07_02
+pov_character_id: inez_vale
+participants:
+- inez_vale
+goal:
+  actor_id: inez_vale
+  objective: Record the physical explanation and its limits on her existing map.
+  rationale: The comparison supports a place-based answer without requiring access
+    to the roof or a claim about a resident.
+opposition:
+  source_id: epistemic_uncertainty
+  pressure: The map cannot show the full path or speed of the air, and its arrows
+    could make a sequence look simultaneous.
+  rationale: A compact conclusion must keep the observation limits attached.
+turn:
+  type: decision
+  event: Inez names a local eddy at the neighboring parapet and records that the vane
+    remains undisturbed from her ground-level view.
+  impact: The mismatch is explained by different air at different positions rather
+    than by a resident or a faulty instrument.
+decision:
+  actor_id: inez_vale
+  choice: Keep the explanation location-bound, make no repair request, and close the
+    notebook.
+  rationale: The visible pattern resolves the mystery without assigning blame or creating
+    a continuing task.
+outcome:
+  result: success
+  knowledge_added:
+  - The repeated spatial pattern supports a local airflow eddy at the neighboring
+    parapet as the explanation for the different readings.
+  - From public ground the vane remains west while the held strip and courtyard ribbon
+    turn inward beside and behind the parapet.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: recognition becomes settled restraint
+  consequences:
+  - The accepted record now carries a physical explanation with its observation limits.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: At the open walkway the hand-held strip points west like the visible vane,
+      while beside the parapet's public lee it curls inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A gust lifted the notebook map during the first edge observation, so that
+      movement does not supply an exact simultaneous comparison.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A second brief pulse repeats the hand-held strip's inward curl at the parapet's
+      public lee while it points west at the open position.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon turns inward after the local curl, but the sequence
+      remains approximate.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: recognition
+      intensity: moderate
+      rationale: The repeat supports a local pattern but leaves the sequence approximate.
+exit_state:
+  knowledge:
+  - what: Inez's accepted map keeps the earlier observations tied to distinct places
+      and recorded order, without claiming exact simultaneity.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The weather vane is visible from the adjoining public walkway above the
+      roofline.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon is visible through the shared gate from the public
+      walkway.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: At the open walkway the hand-held strip points west like the visible vane,
+      while beside the parapet's public lee it curls inward.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A gust lifted the notebook map during the first edge observation, so that
+      movement does not supply an exact simultaneous comparison.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A second brief pulse repeats the hand-held strip's inward curl at the parapet's
+      public lee while it points west at the open position.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The fixed courtyard ribbon turns inward after the local curl, but the sequence
+      remains approximate.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The repeated spatial pattern supports a local airflow eddy at the neighboring
+      parapet as the explanation for the different readings.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: From public ground the vane remains west while the held strip and courtyard
+      ribbon turn inward beside and behind the parapet.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: settled restraint
+      intensity: moderate
+      rationale: Inez accepts the location-based explanation and keeps its limits
+        in the record.
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The accepted Story Identity establishes the local eddy as the explanation;
+  this Scene records its visible basis without claiming a direct measurement of the
+  full airflow.
+tags:
+- resolution
+- physical-explanation
+- no-blame

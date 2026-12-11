@@ -1,0 +1,355 @@
+﻿{
+    "record":  "installed-discovery-identity-structure-manifest",
+    "files":  [
+                  {
+                      "path":  "commands/00-health-response.json",
+                      "bytes":  82,
+                      "sha256":  "50838d00b93dab85701393fbe66f88d79ffdaf62644d458ba729e2f0768eeb23"
+                  },
+                  {
+                      "path":  "commands/01-create-request.json",
+                      "bytes":  480,
+                      "sha256":  "b226059f38150abfd78bf7139802ca08d080fd8ad1ea7dcb3a42440b468d0e68"
+                  },
+                  {
+                      "path":  "commands/01-create-response.json",
+                      "bytes":  55278,
+                      "sha256":  "50cb7b87feb95e793a71ade9b466fc9cf4661e7b3ceb86dc8249d15f54782a55"
+                  },
+                  {
+                      "path":  "commands/02-continue-architecture-request.json",
+                      "bytes":  201,
+                      "sha256":  "8dd62074501fbe6bdb0cda10d398640d1d98f240c1c53bdd89d035316895049b"
+                  },
+                  {
+                      "path":  "commands/02-continue-architecture-response.json",
+                      "bytes":  28369,
+                      "sha256":  "34b287f261b2e8f7bdd490ce3ec6f0ecb163fd469497463de5157925ec831d15"
+                  },
+                  {
+                      "path":  "commands/03-select-direction-request.json",
+                      "bytes":  261,
+                      "sha256":  "b1562e0005a8c534ae67e7a7244b04c027f87558d13e9e6c07082d18e2599617"
+                  },
+                  {
+                      "path":  "commands/03-select-direction-response.json",
+                      "bytes":  28652,
+                      "sha256":  "c61b1117494463e4cfdd950bcc4b726a1197d21ea78e5a32cc34f5a42b1c4daa"
+                  },
+                  {
+                      "path":  "commands/04-open-review-request.json",
+                      "bytes":  241,
+                      "sha256":  "ce63f2789b55097cda06c898359b5eaba43cd46c273f63c18dba62cc86bc3bd6"
+                  },
+                  {
+                      "path":  "commands/04-open-review-response.json",
+                      "bytes":  28640,
+                      "sha256":  "1a6efdb8354c246e20908b06e6dec7fced958560699c7fc25fa38655c3688f44"
+                  },
+                  {
+                      "path":  "commands/05-accept-direction-request.json",
+                      "bytes":  196,
+                      "sha256":  "cb400b222db06458388e4bf6156a63bb27df9cc3e24372311c8e7e9cd96de0c7"
+                  },
+                  {
+                      "path":  "commands/05-accept-direction-response.json",
+                      "bytes":  73263,
+                      "sha256":  "f852c720285eb37a1ba3a9d40eea1fe9dd321e5fe6f0d3f83832fd0dd5046caa"
+                  },
+                  {
+                      "path":  "commands/06-accept-identity-request.json",
+                      "bytes":  195,
+                      "sha256":  "b4103e541d59dd5ec2e8a9b56b744fa3c36362061a5d47c182fa04d89adbb510"
+                  },
+                  {
+                      "path":  "commands/06-accept-identity-response.json",
+                      "bytes":  96115,
+                      "sha256":  "ee4dffd7c21cb7d87d4d6348f6d757ba277871b10efc2beb0372348c750efda5"
+                  },
+                  {
+                      "path":  "commands/07-fresh-process-read-response.json",
+                      "bytes":  96115,
+                      "sha256":  "ee4dffd7c21cb7d87d4d6348f6d757ba277871b10efc2beb0372348c750efda5"
+                  },
+                  {
+                      "path":  "commands/08-select-request.json",
+                      "bytes":  320,
+                      "sha256":  "adf9fed23d4401b25474a2eb2dc058eb4336ba37b4117459d02cd23d1586770f"
+                  },
+                  {
+                      "path":  "commands/08-select-response.json",
+                      "bytes":  98173,
+                      "sha256":  "b7ce13d128455c3b134884e069ed1ff17e117d3572721aed921634fde8f03490"
+                  },
+                  {
+                      "path":  "commands/09-continue-request.json",
+                      "bytes":  262,
+                      "sha256":  "771d147c7d942715d5f4c30afa344fe0cf2bdf054c270b94742e6243bfbf9b06"
+                  },
+                  {
+                      "path":  "commands/09-continue-response.json",
+                      "bytes":  95315,
+                      "sha256":  "b10326e941d3f93b2d7bc57d6c5eed8ecf99ed1e448906150eeaf8127b388a3c"
+                  },
+                  {
+                      "path":  "commands/10-select-request.json",
+                      "bytes":  314,
+                      "sha256":  "735effbbb34227732d8fcd686bd225c8dd0c424284a30d284ef02ea72afc0a04"
+                  },
+                  {
+                      "path":  "commands/10-select-response.json",
+                      "bytes":  97346,
+                      "sha256":  "34f9f8ac56351714346f82abc144d593d2d890a947dffe7fccfae3805b9c9c93"
+                  },
+                  {
+                      "path":  "commands/11-continue-request.json",
+                      "bytes":  263,
+                      "sha256":  "b5431aa944193dc9dd73c3fc78ff8d93ce4827801388b510c1d065d77bea35ce"
+                  },
+                  {
+                      "path":  "commands/11-continue-response.json",
+                      "bytes":  95083,
+                      "sha256":  "1d4fef35989145a15616f2ed0cf343f501117e776c2c40dbf1adf39fc1f01d8a"
+                  },
+                  {
+                      "path":  "commands/12-select-request.json",
+                      "bytes":  315,
+                      "sha256":  "721c6663a2b11e0484e36380fa4895a6d87e532ad003489224b08d499f346a15"
+                  },
+                  {
+                      "path":  "commands/12-select-response.json",
+                      "bytes":  97084,
+                      "sha256":  "1c897d1022bf5952c8da41bf7a1d6cb3f66ac1bb42d80e4c115c46b853064530"
+                  },
+                  {
+                      "path":  "commands/13-continue-request.json",
+                      "bytes":  263,
+                      "sha256":  "c965a01b3adde0b59f9edd415161825b6f7bca3d2589e64634be078157cf20ea"
+                  },
+                  {
+                      "path":  "commands/13-continue-response.json",
+                      "bytes":  97084,
+                      "sha256":  "65a43446e0468d39c62ddb079e65691f524f473cbe1f7d28a4ad145b507c2844"
+                  },
+                  {
+                      "path":  "commands/14-structure-review-ready.json",
+                      "bytes":  97084,
+                      "sha256":  "65a43446e0468d39c62ddb079e65691f524f473cbe1f7d28a4ad145b507c2844"
+                  },
+                  {
+                      "path":  "commands/15-open-structure-review-request.json",
+                      "bytes":  250,
+                      "sha256":  "05dfc8c94cd5fa35fbeccc9235f6154eae8f28458cd5618f1e61250274d78bea"
+                  },
+                  {
+                      "path":  "commands/15-open-structure-review-response.json",
+                      "bytes":  97052,
+                      "sha256":  "0b34024c8fef2021c39e2f71f73b1efc3c3f8f11147e18147ded1c978ca30694"
+                  },
+                  {
+                      "path":  "commands/16-accept-structure-request.json",
+                      "bytes":  198,
+                      "sha256":  "6c48f905934fcc3e3d2930cb97e21ed40ac24e71f7197dc4b71628f2f7181687"
+                  },
+                  {
+                      "path":  "commands/16-accept-structure-response.json",
+                      "bytes":  98467,
+                      "sha256":  "a056d9de3f821a0a8108ae2ef88458a4c917fdde0fbe9259644fe799b0e89392"
+                  },
+                  {
+                      "path":  "commands/17-fresh-process-read-response.json",
+                      "bytes":  98467,
+                      "sha256":  "a056d9de3f821a0a8108ae2ef88458a4c917fdde0fbe9259644fe799b0e89392"
+                  },
+                  {
+                      "path":  "commands/18-propose-outline-request.json",
+                      "bytes":  138,
+                      "sha256":  "dfda14043da97c84ff7054081316d506c0f57cb1b819350cfc93f59ef18e2f2c"
+                  },
+                  {
+                      "path":  "commands/18-propose-outline-response.json",
+                      "bytes":  32759,
+                      "sha256":  "4b8ad24834fe88918539b76cebd9bc806266ca823580ce1eb09b731175aa8005"
+                  },
+                  {
+                      "path":  "commands/19-accept-outline-request.json",
+                      "bytes":  137,
+                      "sha256":  "b2a2215d3c64afe834da6cf361cc19bafd59977d985aa3d175818cdff8e539e8"
+                  },
+                  {
+                      "path":  "commands/19-accept-outline-response.json",
+                      "bytes":  32758,
+                      "sha256":  "8f1a02ac1ed3e961f0f4bbc625c75eccb7f12759200bc3efcc6ef6c578e96372"
+                  },
+                  {
+                      "path":  "commands/20-propose-chapter-plan-request.json",
+                      "bytes":  143,
+                      "sha256":  "641202ce3ed031548ef7e390d4c74333c8c61e14ed6ffd4c040f4a9b0e7c49a4"
+                  },
+                  {
+                      "path":  "commands/20-propose-chapter-plan-response.json",
+                      "bytes":  33564,
+                      "sha256":  "25c370e9ed26f7c56b0ea6b26ec1a456f88d3db6b21c158d1afb67e681d01448"
+                  },
+                  {
+                      "path":  "commands/21-accept-chapter-plan-request.json",
+                      "bytes":  142,
+                      "sha256":  "bc4fec0a1ae7c40573b81dcbaa898ee3967569bef5c5f323f2225345413ebeb6"
+                  },
+                  {
+                      "path":  "commands/21-accept-chapter-plan-response.json",
+                      "bytes":  33543,
+                      "sha256":  "8da6f0a457ce7175b7e115fc909423e3b921c5e57cd767f88ddfdf44597d92f1"
+                  },
+                  {
+                      "path":  "commands/22-propose-scene-plans-request.json",
+                      "bytes":  142,
+                      "sha256":  "7238ff18ef62a2ec9d5951245bcba6857fa1418588e7d560fc37b16552d7ba77"
+                  },
+                  {
+                      "path":  "commands/22-propose-scene-plans-response.json",
+                      "bytes":  34614,
+                      "sha256":  "403506770d31f5919c03792af23127a94a47a49a892baec40d87c53a72a7cae6"
+                  },
+                  {
+                      "path":  "journey.json",
+                      "bytes":  3002,
+                      "sha256":  "171ec96e4c5b195bdc8293a169f5830bf2f607bbe154246f6d2925f31a58d78b"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/acceptance/journal.json",
+                      "bytes":  2286,
+                      "sha256":  "8c201edf70bf4014b4c68250eb33925b02a089384007158016117eb6c7e0f7bc"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/candidates/e04c8977475df54c468ddd92c360bdd62dbffb9dca43d419385207f472feb965.yaml",
+                      "bytes":  3267,
+                      "sha256":  "40ebcb374c799e6472bd68af1af85501f52a9940a38ab6ed08591cf8cbd44348"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/create-c2-installed-fixed-20261207.json",
+                      "bytes":  395,
+                      "sha256":  "f4cae59ecb39ec4267834b98b22f7ff2686b348cc7f346927d953972c0a8fb20"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-accept-chapter-plan-18.json",
+                      "bytes":  348,
+                      "sha256":  "8f4c4c56ebb5f0a4f80ced320767362f407191b4a8f97c108a32bbed919fff86"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-accept-direction-4.json",
+                      "bytes":  1043,
+                      "sha256":  "6eec39034bb3a0eff4d4b00f23bd58e870cc24fdbcc18ba7717ba9e67a1f0b17"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-accept-identity-5.json",
+                      "bytes":  4927,
+                      "sha256":  "6a5f506736de2b131308d7547a9c1120c062685b21752591071fd40ac48e6083"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-accept-outline-16.json",
+                      "bytes":  338,
+                      "sha256":  "7749a574f6d93c7caa5c00aa4d0814ade89edc8ec6b5e9a8e0ad0a16635b89b3"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-accept-structure-13.json",
+                      "bytes":  1254,
+                      "sha256":  "772e34276e4033680b338e0ffb04e840af47b5fa496b0c2c9fece8a76f1dfeba"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-continue-architecture-1.json",
+                      "bytes":  901,
+                      "sha256":  "aeb42bceb7e8fbb499b7ae08564cc299c59e7dd26f6ad24b509f846c34e7456d"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-continue-structure-11-9.json",
+                      "bytes":  442,
+                      "sha256":  "d822f10eb754e692e1c312f093502078c862b090cd61fe02b582b1ec6d3d0de1"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-continue-structure-13-11.json",
+                      "bytes":  443,
+                      "sha256":  "9689d5b254125877cc71c673b487d8dd408b30f5b07e7b503731acbcf21595fa"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-continue-structure-9-7.json",
+                      "bytes":  442,
+                      "sha256":  "0438bd4534e26eefdbd9f20670dd8fc3f00bfcf81ed552b78c6a24c499b5a61c"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-open-discovery-review-3.json",
+                      "bytes":  556,
+                      "sha256":  "d4d2a843a537614a681bf79e44d667a1463d338a7c68576a573a434885035a38"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-open-structure-review-12.json",
+                      "bytes":  1511,
+                      "sha256":  "5709e92d6e2a63a50104516a7091eb4d919b4f21517f39240c8a0fc22b509160"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-propose-chapter-plan-17.json",
+                      "bytes":  350,
+                      "sha256":  "0232d91d781a5ffb6a32eabab58d5067aa82903212644e8ef366d55ed99238d3"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-propose-outline-15.json",
+                      "bytes":  340,
+                      "sha256":  "23500759c133781f7ef017350893b67e9576fb94adccabe35ee1fc2fe6e93c80"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-propose-scene-plans-19.json",
+                      "bytes":  348,
+                      "sha256":  "9a61995bf2c036dcea752e0331327c1652651dcc571dca2c6a03cad89bdc3f88"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-select-direction-2.json",
+                      "bytes":  394,
+                      "sha256":  "cb46ea475d716774fb18627aebc162f763b80c7b702319281aa670252b64dc9e"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-select-structure-10-8.json",
+                      "bytes":  486,
+                      "sha256":  "5205fc9d40eb5399d4b184ee9f45a92313c527341ab796aed781c57e266a2977"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-select-structure-12-10.json",
+                      "bytes":  487,
+                      "sha256":  "f065101e80cfb0c61330ad72ffcf96a4c9ba9546df0f89fb00c7e4b00f9f5e81"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/commands/http-select-structure-8-6.json",
+                      "bytes":  492,
+                      "sha256":  "e966661e2e533e383f1e8e73837969cb618dbd73989554c28aa7c5b2776472d3"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/journey.json",
+                      "bytes":  1276,
+                      "sha256":  "e32d823b720328762de194ba8b7ed235936b8bb4e7f1cd2191c1c3a601344d8a"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/beginner/workspaces/workspace-c2-discovery-fixed-20261207/session.json",
+                      "bytes":  17865,
+                      "sha256":  "f723a0f53ef97f07a74c9b416839dae26b0fc9cbe32b996328fb009302b95c8a"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/state/artifacts/revisions/story_identity/000001.yaml",
+                      "bytes":  472,
+                      "sha256":  "67a87081e3662fc1918cb6bebe3c9eeaa949ee0915504e5338fd5c05a128258e"
+                  },
+                  {
+                      "path":  "owner-records/project/.auteur/state/artifacts/story_identity.yaml",
+                      "bytes":  472,
+                      "sha256":  "67a87081e3662fc1918cb6bebe3c9eeaa949ee0915504e5338fd5c05a128258e"
+                  },
+                  {
+                      "path":  "owner-records/project/story_identity.yaml",
+                      "bytes":  3267,
+                      "sha256":  "40ebcb374c799e6472bd68af1af85501f52a9940a38ab6ed08591cf8cbd44348"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  2155,
+                      "sha256":  "ec5fc7b290169bff50390a7de2ce5018c3c48034bfd0a0f1ba2c4f381063c957"
+                  }
+              ]
+}

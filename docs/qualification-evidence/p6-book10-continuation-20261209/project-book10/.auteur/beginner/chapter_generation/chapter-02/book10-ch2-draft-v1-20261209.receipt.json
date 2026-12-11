@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "book10-ch2-draft-v1-20261209",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-book10-ch2-draft-v1-20261209",
+  "source_fingerprint": "4c59398689dc2392d740d33cceb83ac79318ab16e9f67583e8cd930bdabc8e9b",
+  "request_id": "chapter-02-book10-ch2-draft-v1-20261209:d57b79d78ad7b36b",
+  "request_sha256": "d57b79d78ad7b36be85a04ffab4340e176e5fda27033e361610d0b5c5d27b8bb",
+  "artistic_goal": "Realize the accepted two-scene Chapter plan with quiet, concrete physical observation and a single limited repair request. Carry only the accepted Nessa and Inez growth already established in Chapter 1. Keep all tests to Nessa current, explicit permission; do not record resident schedules, identify a culprit, infer Nessa career decision, or imply an ongoing obligation between the women. Leave the adjustment unproven until a bounded retest.",
+  "draft_version": 1,
+  "candidate_sha256": "6859d1682bb1d65d1c26b312e68161c8000f0dcc2892744e785654e38f5b39ea",
+  "response_sha256": "a88e68f8bef47e3bd92bfd8b9fa1912db4ef8396e7c6e32fff7a171704bdd44e",
+  "response_file": "book10-ch2-draft-v1-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

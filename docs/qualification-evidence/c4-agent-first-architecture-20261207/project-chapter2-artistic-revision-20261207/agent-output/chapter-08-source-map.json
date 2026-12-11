@@ -1,0 +1,45 @@
+{
+  "chapter_index": 8,
+  "accepted_source_ref": "chapters/08/final.md",
+  "accepted_source_sha256": "222221d773137e3e3fac122b8aba64953b0e021b46b54e8d6d5ad4f652e39b7f",
+  "partition_basis": "Exact contiguous accepted Chapter text partitioned in accepted Scene order; Scene 1 retains the Chapter title so clean Chapter export reconstructs the accepted source.",
+  "reconstructs_accepted_chapter_exactly": true,
+  "scenes": [
+    {
+      "scene_id": "paired-sheets",
+      "canonical_scene_id": "scene_08_01",
+      "starts_at": "chapter title",
+      "next_scene_starts_at": "The keeper had placed the index and the older register on the table.",
+      "content_sha256": "76f2b746905f3bf96510bd8b713761f08fb9b31d133bb565e4f82a60dbc73ced",
+      "word_count": 1314,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "separate-record",
+      "canonical_scene_id": "scene_08_02",
+      "starts_at": "The keeper had placed the index and the older register on the table.",
+      "next_scene_starts_at": "The harbor had moved through the afternoon while they worked.",
+      "content_sha256": "4558a69a1e2073bbdd94cd5f6c75b0dca3fb892c0e904f10d0e59c0fef81cae6",
+      "word_count": 632,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "another-window",
+      "canonical_scene_id": "scene_08_03",
+      "starts_at": "The harbor had moved through the afternoon while they worked.",
+      "next_scene_starts_at": null,
+      "content_sha256": "9ccd66328c6c44db296e89e642ad06cfaa2ee7fb3319ac0adfd639fe0923aae2",
+      "word_count": 1336,
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh",
+      "validation_findings": []
+    }
+  ]
+}

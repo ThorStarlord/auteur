@@ -1,0 +1,40 @@
+candidate_id: two-dates-and-one-gap:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: two-dates-and-one-gap
+  revision: 1
+  content_hash: sha256:ebb80a0e1e08836fa437c0118b818626d4af8d07268c83bb45dca2a7180dd54c
+  path: chapters\20\scenes\two-dates-and-one-gap.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:e23d8d34d79948659a7ba0a53511117d72ce83e3c66b8c8c67404d2f0142dbc8
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: The common frame separates when a record was written from when its
+    observation happened.
+  content_boundaries: []
+content_hash: sha256:e5020cd9e3d4e953bd3607f36eb1ecae9729405f81dda8feef07261721285bf9
+generated_at: '2026-12-06T21:17:42.845899+00:00'
+accepted_at: '2026-12-06T21:18:20.797336+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

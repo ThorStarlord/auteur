@@ -1,0 +1,128 @@
+scope: chapter
+chapter_index: 24
+chapter_summary: >-
+  A neighbor who missed the meetings reads the board's legend and asks whether
+  the local gate's two tide observations amount to an all-clear. Mara and
+  Davin explain the mechanical answer and its limits. Davin assembles their
+  own gate's evidence chain into a dated local maintenance record: copied mark,
+  fixed datum, retained scratch, bounded comparison, repair, and two natural
+  observations. The record names no person who copied the mark. Mara and Davin bring it to their
+  gate group for approval; the other groups keep control of their
+  own notes, with no future review or standing duty assigned.
+scenes:
+  - scene_id: read-it-without-the-meeting
+    pov_character: Mara
+    location: Public board, after the current display is posted
+    summary: >-
+      A neighbor who missed the meetings reads the small legend and the local
+      gate card. The neighbor understands that the fixed datum held during two
+      observed tides but asks whether the card means the gate is safe now. Mara
+      explains that the record preserves the mechanical answer and interval,
+      not a guarantee for later tides or a status for the other gates.
+    key_events:
+      - A neighbor who did not attend the prior discussions reads the board without help at first.
+      - The legend lets the neighbor distinguish the record date from the observation intervals.
+      - The neighbor asks whether two local observations establish that the gate is safe now.
+      - Mara explains the collar moved against a copied mark under tide pressure and was corrected against the fixed datum.
+      - Mara says the card records two intervals and cannot promise a later tide or speak for another gate.
+      - The neighbor understands the scope without receiving an all-clear.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: quietly satisfied that the shared view preserved separate choices
+        after: encouraged that the record explains the local finding without her reconstructing the meetings
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Keeps a useful correction distinct from a transferable procedure.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: clear and reflective
+  - scene_id: assemble-the-evidence-chain
+    pov_character: Davin
+    location: Local gate group's maintenance table
+    summary: >-
+      Davin assembles a concise local record from the original note, retained
+      scratch, fixed-datum comparison, authorized correction, and two natural
+      tide observations. He labels each date, reference, interval, and limit.
+      When the neighbor asks who copied the original mark, Davin leaves the
+      source unknown rather than inventing a name.
+    key_events:
+      - Davin gathers the local record of the copied bracket mark, retained scratch, fixed datum, bounded comparison, and collar correction.
+      - He appends the two natural tide observations with their dates, visible references, and intervals.
+      - He distinguishes the known mechanical cause from the unknown author and motive of the copied mark.
+      - The neighbor asks whether the original mark can be attributed to a person.
+      - Davin says the equipment record does not preserve that information and leaves it unknown.
+      - He keeps the record local to this gate and identifies what future observations would need to name without assigning anyone to make them.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: at ease with a record whose use did not depend on a hidden reviewer
+        after: satisfied that the evidence chain is readable and the unknown source remains explicit
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 4
+    emotional_tone: methodical and unhurried
+  - scene_id: file-the-local-record
+    pov_character: Mara
+    location: Local gate group's maintenance cabinet
+    summary: >-
+      Mara and Davin bring the assembled record to their gate group for review and approval.
+      The third group retains its own historical note, and the neighboring group
+      keeps its paired readings separately. Mara and Davin leave a useful
+      explanation in the local file without adding a shared status, automatic
+      update schedule, or a person responsible for return.
+    key_events:
+      - Mara and Davin's gate group reads the record and confirms it belongs in its maintenance file.
+      - The group approves filing the local evidence chain without making a cross-gate procedure.
+      - Davin preserves the copied mark and fixed datum as separate parts of the mechanical explanation.
+      - The other groups keep their own cards and may decide separately what to retain.
+      - No status is declared current beyond the recorded intervals.
+      - No future inspection, review, or update duty is assigned.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: encouraged that the record explained the local finding without her reconstructing the meetings
+        after: at peace with a solved mechanical question and an unknown personal source
+      - character: Davin
+        field: emotional
+        before: satisfied that the evidence chain was readable and the unknown source remained explicit
+        after: relieved that the local file can stand on its own without naming a future reviewer
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps a public record distinct from personal identity and availability.
+        delta_pct: 0
+    estimated_tension: 3
+    emotional_tone: quiet and bittersweet
+arc_pushes:
+  - A future reader can follow the local mechanical explanation from its evidence without hearing the meetings.
+  - The local maintenance file preserves dates, references, intervals, and limits for the two observed tides.
+  - The copied mark's mechanical role is known while its author and intent remain unknown.
+  - Each gate group retains its own record and future choice without an assigned review duty.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The mechanical cause is recorded while the copied mark's author and motive remain unknown.
+  - rule: No villain reveal.
+    how_honored: The resolution is an auditable local record, not an antagonist or culprit.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No future inspection, review, or personal duty is assigned.
+  - rule: No Series-ending resolution.
+    how_honored: The local gate's file is complete for its recorded scope while other groups and future use remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 4
+thematic_reinforcement: >-
+  A record can carry a bounded physical explanation into the future while
+  leaving human authorship and future responsibility where the evidence does.
+conflict_report: null

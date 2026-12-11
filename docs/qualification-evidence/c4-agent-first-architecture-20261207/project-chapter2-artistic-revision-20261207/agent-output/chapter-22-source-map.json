@@ -1,0 +1,64 @@
+{
+  "chapter_index": 22,
+  "chapter_expression_id": "chapter_22:expression_v001",
+  "chapter_expression_revision": 1,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_22:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4",
+  "clean_export_sha256": "250cf129d1a351d5ddd944d93022316a1d1640974a35b991cefe9c658ada53d4",
+  "clean_export_matches_accepted_final": true,
+  "scene_realizations": [
+    {
+      "scene_id": "present-reading",
+      "revision": 1,
+      "hash": "sha256:8c83474da2001cddcc81d29c73c39f801b1704092b89b05f0bf83b6b493c57d5"
+    },
+    {
+      "scene_id": "departure-under-observation",
+      "revision": 1,
+      "hash": "sha256:95f74fd91e8858f9769c6c118ac1ab262aab601a684ee6049b292eb9d087902c"
+    }
+  ],
+  "scene_expressions": [
+    {
+      "scene_id": "present-reading",
+      "candidate_id": "present-reading:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:02676a5aacaee3d1841af269173ffdfa90a7481bcaf123bb793bca5639a2a365"
+    },
+    {
+      "scene_id": "departure-under-observation",
+      "candidate_id": "departure-under-observation:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:edda0b2bafe546711fb740b7c4e89824c9b753730710ebe040662c29ae4109e1"
+    }
+  ],
+  "source_ranges": [
+    {
+      "scene_id": "present-reading",
+      "source_start_byte": 0,
+      "source_end_byte": 10912,
+      "source_text_sha256": "02676a5aacaee3d1841af269173ffdfa90a7481bcaf123bb793bca5639a2a365",
+      "normalized_scene_expression_sha256": "02676a5aacaee3d1841af269173ffdfa90a7481bcaf123bb793bca5639a2a365",
+      "raw_scene_expression_file_sha256": "07aba4dfd5ade3e3d5a422403f6bcbf4274e0f8726abe42bbbc0e91e7fffe9ec",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "departure-under-observation",
+      "source_start_byte": 10912,
+      "source_end_byte": 18516,
+      "source_text_sha256": "edda0b2bafe546711fb740b7c4e89824c9b753730710ebe040662c29ae4109e1",
+      "normalized_scene_expression_sha256": "edda0b2bafe546711fb740b7c4e89824c9b753730710ebe040662c29ae4109e1",
+      "raw_scene_expression_file_sha256": "d0a44de3e54244c9a0d7efd807846d7f33ac9a1a9bc4a4ac7901d8c5fb292cc0",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    }
+  ]
+}

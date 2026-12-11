@@ -1,0 +1,39 @@
+candidate_id: present-reading:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: present-reading
+  revision: 1
+  content_hash: sha256:8c83474da2001cddcc81d29c73c39f801b1704092b89b05f0bf83b6b493c57d5
+  path: chapters\22\scenes\present-reading.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:02676a5aacaee3d1841af269173ffdfa90a7481bcaf123bb793bca5639a2a365
+generated_at: '2026-12-08T09:18:48.086998+00:00'
+accepted_at: '2026-12-08T09:19:23.922265+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

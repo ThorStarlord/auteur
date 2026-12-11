@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 8,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "After the bounded comparison explains how the parapet can turn the local air, Inez records what the observation resolves and what it cannot establish. She offers Nessa one tea to compare their hand-drawn maps; Nessa accepts, and they part as peers without a future appointment or new obligation.",
+      "tension": 4
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+  "chapter_index": 8,
+  "command_id": "book11-chapter08-accept-weather-map-20261210",
+  "status": "complete"
+}

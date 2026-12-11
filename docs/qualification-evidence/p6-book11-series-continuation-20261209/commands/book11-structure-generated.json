@@ -1,0 +1,57 @@
+{
+  "structural_forces": {
+    "want": "To solve the puzzle before it is too late",
+    "resistance": "Every answer reveals two more questions",
+    "conflict": "The satisfaction of solving versus the danger of knowing",
+    "stakes": "Justice, reputation, and the final piece that changes everything",
+    "change": "The protagonist learns that some truths are harder to live with than ignorance",
+    "rationale": "Forces synthesized to honor target experience 'curiosity', genre 'mystery', and scope 'medium'. Archetype fitted to mode constraints."
+  },
+  "main_thread": {
+    "name": "main_plot",
+    "thread_type": "main_plot",
+    "want": "To solve the puzzle before it is too late",
+    "function": "Drives causality, escalation, and the primary emotional arc",
+    "carriers": [
+      "Inez Vale"
+    ],
+    "confidence": 0.95,
+    "rationale": "Main thread carriers the protagonist's central want and embodies the story's primary conflict."
+  },
+  "subordinate_threads": [
+    {
+      "name": "Inez Vale_arc",
+      "thread_type": "character_arc",
+      "want": "Inez Vale wants their choices to lead toward this change: The protagonist learns that some truths are harder to live with than ignorance",
+      "function": "pressures_change",
+      "carriers": [
+        "Inez Vale"
+      ],
+      "confidence": 0.85,
+      "rationale": "Character arc thread tracks Inez Vale's internal transformation."
+    },
+    {
+      "name": "thematic_echo",
+      "thread_type": "thematic_echo",
+      "want": "To embody the central thematic question through repeated pattern and reflection",
+      "function": "reveals",
+      "carriers": [
+        "Inez Vale"
+      ],
+      "confidence": 0.6,
+      "rationale": "Thematic echo thread uses motifs and patterns across carriers to deepen exploration of the central question."
+    }
+  ],
+  "generation_method": "target-experience-driven",
+  "constraints_honored": [
+    "Target experience: curiosity",
+    "Genre: mystery",
+    "Mode: intimate",
+    "Scope: medium"
+  ],
+  "potential_issues": [
+    "Generated threads are archetypal and should be refined against specific premise and characters.",
+    "Thread confidence scores reflect generic patterns; custom adjustments recommended.",
+    "Subordinate threads may need customization based on author intent."
+  ]
+}

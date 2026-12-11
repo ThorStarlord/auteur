@@ -22,7 +22,9 @@ import yaml
 
 from auteur.expression.book import BookExpressionStore
 from auteur.expression.composition import (
+    CHAPTER_TITLE_MARKER_RE,
     END_MARKER_RE,
+    END_CHAPTER_TITLE_MARKER_RE,
     END_TRANSITION_MARKER_RE,
     MARKER_RE,
     TRANSITION_MARKER_RE,
@@ -380,6 +382,8 @@ class BookManuscriptParser:
                     END_MARKER_RE,
                     TRANSITION_MARKER_RE,
                     END_TRANSITION_MARKER_RE,
+                    CHAPTER_TITLE_MARKER_RE,
+                    END_CHAPTER_TITLE_MARKER_RE,
                 )
             )
             if chapter_owned_marker:
@@ -443,6 +447,7 @@ class BookReconciliationStore:
             (unresolved if finding["classification"] in {"markerless", "malformed_marker"} else book_findings).append(finding)
         if any(item["classification"] == "markerless" for item in parsed["findings"]):
             unresolved = [{"finding_id": "unresolved:markerless", **parsed["findings"][0]}]
+        first_chapter_id = metadata["chapters"][0]["chapter_id"] if metadata["chapters"] else None
         seen = []
         for item in parsed["chapters"]:
             chapter_id = item["id"]
@@ -450,7 +455,14 @@ class BookReconciliationStore:
             if chapter_id not in expected:
                 unresolved.append({"finding_id": f"unresolved:unknown:{chapter_id}", "classification": "unknown_chapter", "line_range": item["line_range"], "evidence": chapter_id, "recommended_action": "map the Chapter explicitly"})
                 continue
-            original = book._chapter_text(book._accepted_chapter(chapter_id))
+            book_title = (
+                metadata["book_owned_content"].get("title", "")
+                if chapter_id == first_chapter_id
+                else ""
+            )
+            original = book._chapter_text(
+                book._accepted_chapter(chapter_id), book_title=book_title
+            )
             if item["text"] != original:
                 chapter_findings.append({"finding_id": f"chapter:{chapter_id}", "chapter_id": chapter_id, "source_chapter_expression": expected[chapter_id]["chapter_expression_id"], "source_revision": expected[chapter_id]["accepted_revision"], "source_hash": expected[chapter_id]["content_hash"], "classification": "modified", "change_summary": "Chapter wording changed", "original_text_hash": _hash(original), "edited_text_hash": _hash(item["text"]), "route": "chapter_reconciliation", "edited_text": item["text"]})
         if not any(item["classification"] == "markerless" for item in parsed["findings"]):
@@ -1719,7 +1731,12 @@ class BookReconciliationStore:
     # -- Source resolution layer ------------------------------------------------
 
     def _resolve_chapter_for_recomposition(
-        self, chapter_id: str, publication_id: str
+        self,
+        chapter_id: str,
+        publication_id: str,
+        *,
+        manifest: dict[str, Any] | None = None,
+        metadata: dict[str, Any] | None = None,
     ) -> tuple[bool, dict[str, Any] | RecompositionBlockedError]:
         """Resolve a Chapter from its current Chapter Expression pointer and validate freshness.
 
@@ -1729,11 +1746,13 @@ class BookReconciliationStore:
         Expression) and must be fresh (its current content hash must match).
         """
         book = BookExpressionStore(self.project)
-        manifest = self.inspect_book_publication(publication_id)
-        try:
-            metadata = book.inspect(manifest["source_book_expression"])["metadata"]
-        except FileNotFoundError:
-            return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: accepted Book missing", [{"code": "BOOK_MISSING", "expected": manifest.get("source_book_expression"), "current": None, "recommended_action": "restore the accepted Book and recompose again"}])
+        if manifest is None:
+            manifest = self.inspect_book_publication(publication_id)
+        if metadata is None:
+            try:
+                metadata = book.inspect(manifest["source_book_expression"])["metadata"]
+            except FileNotFoundError:
+                return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: accepted Book missing", [{"code": "BOOK_MISSING", "expected": manifest.get("source_book_expression"), "current": None, "recommended_action": "restore the accepted Book and recompose again"}])
         reference = next((item for item in metadata["chapters"] if item["chapter_id"] == chapter_id), None)
         if reference is None:
             return False, self._block("blocked_missing_target", publication_id, "recomposition blocked: Chapter pointer missing", [{"code": "MISSING_CHAPTER_POINTER", "expected": chapter_id, "current": None, "recommended_action": "recompose the accepted Book so the Chapter pointer is restored"}])
@@ -1805,7 +1824,9 @@ class BookReconciliationStore:
         #      (blocked_stale_chapter) so the author fixes the harder failure first.
         order = self._current_order(metadata)
         for chapter_id in order:
-            ok, result = self._resolve_chapter_for_recomposition(chapter_id, publication_id)
+            ok, result = self._resolve_chapter_for_recomposition(
+                chapter_id, publication_id, manifest=manifest, metadata=metadata
+            )
             if not ok:
                 return False, result
 
@@ -1884,7 +1905,9 @@ class BookReconciliationStore:
         chapters = []
         chapter_pointers = []
         for chapter_id in order:
-            ok, resolved = self._resolve_chapter_for_recomposition(chapter_id, publication_id)
+            ok, resolved = self._resolve_chapter_for_recomposition(
+                chapter_id, publication_id, manifest=manifest, metadata=metadata
+            )
             # Freshness already validated; resolution here cannot fail. Guard anyway.
             reference = resolved if ok else by_id.get(chapter_id, {})
             chapters.append({
@@ -2062,10 +2085,13 @@ class BookReconciliationStore:
         title = recomposed.get("title_rendering") or ""
         separator = recomposed.get("separator", "---")
         sections: list[str] = []
-        for item in recomposed.get("chapters", []):
+        for position, item in enumerate(recomposed.get("chapters", []), 1):
             chapter_id = item["chapter_id"]
             revision = item.get("accepted_revision")
-            text = book._chapter_text(book._accepted_chapter(chapter_id))
+            text = book._chapter_text(
+                book._accepted_chapter(chapter_id),
+                book_title=title if position == 1 else "",
+            )
             sections.append(
                 f"<!-- auteur:chapter id={chapter_id} expression_revision={revision} -->\n"
                 f"{text}\n<!-- auteur:end-chapter id={chapter_id} -->"
@@ -2525,7 +2551,14 @@ class BookReconciliationStore:
     def _chapter_prose(self, recomposed: dict[str, Any], chapter_id: str) -> str:
         """The accepted Chapter prose the recomposition renders for a Chapter."""
         book = BookExpressionStore(self.project)
-        return book._chapter_text(book._accepted_chapter(chapter_id))
+        book_title = (
+            recomposed.get("title_rendering", "")
+            if recomposed.get("order") and chapter_id == recomposed["order"][0]
+            else ""
+        )
+        return book._chapter_text(
+            book._accepted_chapter(chapter_id), book_title=book_title
+        )
 
     def _store_comparison_report(self, report: dict[str, Any]) -> Path:
         return self._recomposition_artifact_store.store_comparison_report(report)

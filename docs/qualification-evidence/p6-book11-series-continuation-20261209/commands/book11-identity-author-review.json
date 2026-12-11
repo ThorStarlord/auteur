@@ -1,0 +1,25 @@
+{
+  "authority": "delegated simulated-author decision in a disposable Series project",
+  "source_candidate": "book11-candidates\\book11-story-identity.yaml",
+  "source_candidate_sha256": "3293f7184472a3f7484d49e3b911c4fa703558bd2ccb5206fae36bdc54c2f395",
+  "author_revision_candidate": "book11-candidates\\book11-story-identity-author-revision.yaml",
+  "book_direction_input": "commands\\book11-direction-author-revision.yaml",
+  "choices": [
+    {
+      "decision": "mystery suspect-pool fit",
+      "selection": "a compact pool of physical explanations; no resident suspect",
+      "rationale": "Preserves the accepted non-accusatory physical answer and the Series privacy commitment while retaining fair clue logic."
+    },
+    {
+      "decision": "rooftop access",
+      "selection": "no roof or maintenance-area entry; compare observations from the shared courtyard and adjoining public walkway",
+      "rationale": "Uses the accepted two public observations without inventing a permission grant or relying on resident access records."
+    },
+    {
+      "decision": "Nessa's participation and relationship change",
+      "selection": "Nessa chooses to share one observation; she accepts one tea invitation to compare hand-drawn maps as peers; no future meeting or career disclosure is planned",
+      "rationale": "Changes the significance of the earlier dinner and career interview through mutual curiosity while preserving her independent choices."
+    }
+  ],
+  "acceptance_boundary": "This file remains a noncanonical input until the existing Series Book Direction owner accepts it."
+}

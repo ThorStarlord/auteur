@@ -1,0 +1,34 @@
+{
+  "book_number": 7,
+  "series_commitment_ids": ["fair_local_mystery", "permission_current_only", "resident_controlled_practice"],
+  "identity": {
+    "title": "The Gate at Low Tide",
+    "core_answer": "A retaining stop collar was fitted against a copied paint mark rather than the gate's fixed datum. Ordinary tide pressure then walks the collar back to its old stop; a retained alignment scratch and a controlled one-tide test make the mechanical cause visible without blaming a person.",
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "curiosity to concern to earned relief",
+      "secondary": ["neighborly warmth", "practical ingenuity"],
+      "avoid": ["accusation without evidence", "borrowed consent"]
+    },
+    "story_type": {"medium": "novel", "mode": "procedural", "genre": "mystery", "target_audience": "adult"},
+    "central_engine": {
+      "want": "A local maintenance lead wants to learn why the harbor flood gate keeps returning to its old stop after each tide.",
+      "resistance": "The old paint marks were copied to a replaceable bracket, the failure appears only after tide pressure, and the available work notes record settings without distinguishing fixed reference from temporary alignment.",
+      "conflict": "Before the next tide, the lead must test competing physical explanations and make a safe repair plan without treating anyone's past offer or future availability as current consent.",
+      "stakes": "If the reset continues, the next high tide can wet the shared ground-floor stores and damage community records; unsupported suspicion could also undermine the residents' trust in the maintenance process.",
+      "change": "The lead replaces copied marks with a fixed-datum check and a dated, bounded test record, separating equipment evidence from people's availability."
+    },
+    "hard_constraints": [
+      "Resolve the local mystery through fair physical evidence available in the story.",
+      "Do not make consensual care or a resident into the villain.",
+      "Any access for care or testing is bounded to its named purpose and interval.",
+      "Keep private names and reasons out of public display.",
+      "Do not repeat Book 5 or Book 6 as another coverage-count or offer-interval dispute."
+    ],
+    "not_this": ["No sabotage accusation without evidence.", "No villain reveal.", "No assumption that a previous offer renews or establishes current availability.", "No Series-ending resolution."],
+    "open_questions": ["Which local point of view and specialist role best carry the investigation?", "What one-tide test can be performed safely and visibly?"],
+    "confidence": 0.82,
+    "alternatives": ["A gate latch holds through the day and drops only under spring-tide vibration.", "A drain flap is misread as a flood-gate reset because its witness mark is referenced to the wrong surface."],
+    "why_this_is_best": "It advances the connected community story through a material mystery and a new equipment-boundary problem while preserving the Series commitments around consent, privacy, and fair evidence."
+  }
+}

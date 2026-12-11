@@ -1,0 +1,65 @@
+{
+  "acceptance_result": {
+    "authority_result": {
+      "data": {
+        "chapter_index": 2,
+        "latest_draft_name": "draft_v1.md",
+        "summary": "Lysa receives an independent reading before the ferry's next bell. It gives her a new observation but cannot distinguish deliberate alteration, a dangerous choice, or a mistaken record. She commits to tracing how the chart and ledger were made and compared before naming a cause or a culprit.",
+        "tension": 6
+      },
+      "error": null,
+      "exit_code": 0,
+      "suggestion": null
+    },
+    "chapter_index": 2,
+    "command_id": "simulated-author-keep-reconcile-chapter2-accept",
+    "reconciled": false
+  },
+  "candidate_sha256": "c13cd62eb76ff67c3f527ac7a92720f18e886a14b0b108ecfacdc20aa33316fa",
+  "canonical": false,
+  "chapter_accepted": true,
+  "chapter_index": 2,
+  "command_id": "simulated-author-keep-reconcile-chapter2",
+  "decision": "keep_and_reconcile",
+  "discoveries": [
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "value": "far side of the harbor"
+    },
+    {
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "value": "table in the chart room"
+    }
+  ],
+  "proposal_items": [
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "far side of the harbor"
+    },
+    {
+      "canonical": false,
+      "classification": "additive_discovery",
+      "confidence": "heuristic",
+      "kind": "place",
+      "label": "Possible new place",
+      "status": "proposed",
+      "target_owner": "realized_state",
+      "value": "table in the chart room"
+    }
+  ],
+  "review_was_stale": false,
+  "source_draft": "draft_v1.md",
+  "status": "proposal_ready"
+}

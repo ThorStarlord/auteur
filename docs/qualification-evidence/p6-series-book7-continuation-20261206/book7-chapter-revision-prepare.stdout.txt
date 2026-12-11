@@ -1,0 +1,8 @@
+{
+  "chapter_index": 1,
+  "request_id": "chapter-01-book7-ch1-scene-boundaries:481e894f1e095b48",
+  "request_sha256": "481e894f1e095b489ce19a3929c661895687045f589845cdfbdb35f5ef53dde8",
+  "source_fingerprint": "e8536d6803e2dd08a010c6e6a537329c3ba4e91d3768b8db68c98f9960f57bc8",
+  "request_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-scene-boundaries.request.json",
+  "receipt_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-scene-boundaries.receipt.json"
+}

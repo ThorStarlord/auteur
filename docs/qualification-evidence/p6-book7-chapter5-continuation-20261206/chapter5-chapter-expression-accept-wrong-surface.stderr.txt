@@ -1,0 +1,21 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 222, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli.py", line 179, in main
+    return dispatch(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\cli_dispatch.py", line 1301, in dispatch
+    return dispatch_expression(args)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\cli.py", line 638, in dispatch_expression
+    metadata = store.accept(args.candidate, accepted_by=args.by, allow_divergence=args.allow_divergence)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\pilot.py", line 265, in accept
+    metadata = self.inspect(candidate_id)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\pilot.py", line 227, in inspect
+    path = self._metadata_path(candidate_id)
+  File "H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\expression\pilot.py", line 130, in _metadata_path
+    raise FileNotFoundError(f"expression candidate not found: {candidate_id}")
+FileNotFoundError: expression candidate not found: chapter_05:expression_v001

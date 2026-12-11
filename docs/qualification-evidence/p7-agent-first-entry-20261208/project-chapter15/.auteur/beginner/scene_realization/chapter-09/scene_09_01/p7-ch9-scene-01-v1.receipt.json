@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "workspace-p7-vision",
+  "chapter_index": 9,
+  "scene_id": "scene_09_01",
+  "command_id": "p7-ch9-scene-01-v1",
+  "request_id": "scene_09_01-p7-ch9-scene-01-v1:c73b059d82436cff",
+  "request_sha256": "c73b059d82436cff26c2b5cf912b6fee5908d8e6dc0c211d68e9c158cb8b61a7",
+  "outline_sha256": "sha256:cd8c2445813fe57914840c3921278327ee687b10cbcb2cbb11b8c8ae7b95753d",
+  "chapter_sha256": "4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d",
+  "excerpt_sha256": "e4c4ebd47cf7271921f5ee75cee9828c17d43dd530f43637a8d9f6f9d5745971",
+  "source_excerpt": "# The Office Receipt\n\nThe next day, Iri carried the station's certified copy back to the North Signal Station.\n\nShe had not meant to return. The return entry was legible in her notebook, and the clerk's copy bore the station seal. Still, when she and the harbor master had put their papers beside the receiving book the evening before, the small route mark had looked almost like a word. It was no more than a hooked line and two short strokes. She had copied it as it appeared. Before they used it to search another record, she wanted to know exactly what it connected.\n\nThe clerk found them at the same table. The winter log was closed now, its tag tucked into the place where they had left it. Iri set the certified copy beside the register's date in her notebook and asked whether she could compare the two once more.\n\n“You have the copy,” the harbor master said.\n\n“I want to make sure I haven't carried a mark into the next book that belongs to this one.”\n\nThe clerk turned the register so she could see the entry. Iri placed one finger beneath the date and another below the route mark on the copy. The lines aligned. She had not transposed a digit or mistaken the lower margin for a separate entry.\n\nThe clerk tapped the movement column with the blunt end of the pencil. “That word means the item left this station. The mark points toward the harbor office route. It doesn't mean the office received it.”\n\n“And it doesn't tell us whether the item was the packet or the answer,” Iri said.\n\n“No. This register cannot say that.”\n\nShe looked at the harbor master. He had folded his hands together on the table, then taken them apart when she looked over.\n\n“You said it should have come to your desk,” she said.\n\n“The office was responsible for receiving station returns.”\n\n“That is different from saying you received this one.”\n\n“It is different from saying I saw it.”\n\nIri wrote those distinctions on the blank line under the copy. She did not think the clerk's explanation had changed what the record said. The explanation changed what she would ask the next book to prove.\n\nThe harbor master watched her pencil. “If we keep opening each record until one says a thing in the words we want, we could make a trail out of marks that were never meant to be joined.”\n\n“Then I should write which marks join and which don't.”\n\n“And if the next book has another gap?”\n\n“Then I write the gap.”\n\nHe glanced at the clerk as though the answer might sound less stubborn from someone who had handled the books longer.\n\nThe clerk closed the register. “The office book will show whether anything was entered there. It may not show who opened it.”\n\n“That is the question,” Iri said.\n\nShe returned the copy to her notebook and checked that its seal had not caught on the paper's edge. The harbor master took his coat from the chair. He held the door while she put the notebook away, but did not offer to carry it. She was glad of that small distance. The papers were hers to keep; the crossing remained his to decide.",
+  "request_file": "p7-ch9-scene-01-v1.request.json",
+  "response_file": "p7-ch9-scene-01-v1.response.json",
+  "candidate_file": "p7-ch9-scene-01-v1.candidate.yaml",
+  "response_sha256": "e211f43d2b949089e044b9a0467b1db95065a02f16a498c75cb89b72c0e8de26",
+  "candidate_sha256": "cb5b555141199bedcc23626ca21cd335f0ea792d01adf72b8bfef95f9dc27049",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:a9b59dff5ed72668f859f12e0103304807ad502422629383c0dbb398f06c8d1d",
+  "accepted_revision": 1
+}

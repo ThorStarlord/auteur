@@ -1,0 +1,21 @@
+id: ask-for-one-status
+chapter_id: chapter_19
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Community meeting beside the public notice board
+goal: Help residents understand what the three gate records can tell them.
+opposition: The records have different sources, intervals, and evidence gaps.
+turn: A resident proposes one safe-or-unsafe mark for all three gates.
+decision: Mara asks what each group has authorized its own note to establish before accepting any shared status.
+outcome: The meeting shifts from a single verdict to the differences among the records.
+knowledge:
+- The neighboring group's two readings cover one short interval without an earlier baseline.
+- The third group's historical note has no retained reference or interval and makes no current finding.
+- The local note records one tide observed from the public path.
+- None of the three records authorizes a status for the other gates.
+emotional_changes:
+- Mara: willing to clarify one group's note without deciding what others should adopt -> aware that residents need orientation but wary that a shared status would hide the records' differences
+arc_realizations:
+- Mara keeps public orientation from turning one gate's evidence into a cross-gate guarantee.

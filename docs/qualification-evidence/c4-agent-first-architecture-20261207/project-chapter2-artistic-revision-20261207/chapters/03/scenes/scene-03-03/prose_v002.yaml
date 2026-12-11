@@ -1,0 +1,39 @@
+candidate_id: scene-03-03:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: scene-03-03
+  revision: 2
+  content_hash: sha256:2080f0b133c19d400b1c81f8a460d46cf18154e514c4e094d6e3507c17cbc096
+  path: chapters\03\scenes\scene-03-03.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent-authored-source-partition
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:353afffe9e57bf6d49446fac936dd7f2094a3b9d6241f4000fbd45927522b98b
+expression_constraints:
+  pov: Lysa
+  tense: null
+  narrative_distance: third_person_limited
+  voice_id: null
+  target_effect: Preserve the accepted Chapter text and unresolved causal readings.
+  content_boundaries: []
+content_hash: sha256:2e06b4013e7e264038511a26eeacf544d848d5e3ef7a453d31da4ae6bab79967
+generated_at: '2026-12-07T21:55:42.824420+00:00'
+accepted_at: '2026-12-07T21:55:43.089501+00:00'
+accepted_by: simulated-author
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

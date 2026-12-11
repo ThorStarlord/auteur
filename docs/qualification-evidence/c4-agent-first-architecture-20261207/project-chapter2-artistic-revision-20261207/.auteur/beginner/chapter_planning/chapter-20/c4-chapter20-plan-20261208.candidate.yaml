@@ -1,0 +1,115 @@
+scope: chapter
+chapter_index: 20
+chapter_summary: Lysa and the survey clerk place the Chapter 12 comparison record
+  beside the undated use slip. Their procedure is compatible with the slip's instruction,
+  but neither record links the two; Lysa signs a public supplement that keeps the
+  comparison and the missing handoff separate.
+scenes:
+- scene_id: compare-records
+  pov_character: Lysa
+  location: chart room
+  summary: Lysa brings the Chapter 12 comparison record back to the chart room and
+    checks it against the newly found use slip. The records describe a similar comparison
+    but neither cites the other, and the clerk can confirm her earlier comparison
+    without confirming that the slip informed it.
+  key_events:
+  - Lysa asks whether the Chapter 12 comparison record can be identified as the outer-post
+    observation named on the use slip.
+  - The clerk confirms that she made the Chapter 12 comparison with the recovered
+    scale key.
+  - Neither the comparison record nor the undated use slip links itself to the other.
+  - The clerk says she cannot attest that she saw or followed the slip during the
+    earlier comparison.
+  - Lysa records procedural compatibility as a question, not as proof of a handoff.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: cautious strain
+- scene_id: signed-separation
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa prepares a public supplement that places the two records in the same
+    account while preserving their separate sources and limits. The clerk confirms
+    only her own comparison; Lysa signs the narrower statement under her name, accepting
+    that it leaves the cause and handoff unresolved.
+  key_events:
+  - Lysa drafts an addendum that records the use slip's instruction separately from
+    the Chapter 12 comparison.
+  - The clerk reviews the account and declines to certify any link the records do
+    not show.
+  - Lysa signs the supplement under her own name and preserves the clerk's limited
+    statement as attributed testimony.
+  - The supplement makes the evidence easier to compare while leaving the chart's
+    origin, cause, and safety open.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: exposed resolve
+arc_pushes:
+- Lysa tests whether the newly found use instruction can be connected to an earlier
+  recorded comparison without treating similarity as provenance.
+- She accepts the public cost of reporting a narrower account instead of converting
+  an unresolved handoff into a conclusion.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The plan does not identify who made the pale line or whether it reflects
+    alteration, a safety choice, or a mistaken record.
+- rule: Keep one present comparison distinct from chart provenance and crossing safety.
+  how_honored: Procedural compatibility is not treated as proof that the slip reached
+    the clerk or governed the Chapter 12 comparison.
+- rule: Keep ferry command and operational decisions with the master.
+  how_honored: Lysa reports documentary evidence and makes no sailing or safety decision.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit or historical cause is identified.
+- No handoff or safety conclusion is inferred from compatible wording alone.
+estimated_chapter_tension: 7
+thematic_reinforcement: Records can describe compatible procedures without establishing
+  that one instruction reached the person who performed another.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter20-plan-20261208
+  request_id: chapter-20-plan-c4-chapter20-plan-20261208:b10003e6f48a3016
+  request_sha256: b10003e6f48a3016eb393137b82eb6d9019bc607aa8fec2467a2e16f9ad0f0f7
+  source_fingerprint: c3bb0b0b96b09443e18aa39ea66fa8e38962514f9ff9aab288ac7a9852be3adb
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  - chapters/18/final.md
+  - chapters/19/final.md

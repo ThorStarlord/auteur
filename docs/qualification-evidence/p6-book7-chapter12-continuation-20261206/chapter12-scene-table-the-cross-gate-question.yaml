@@ -1,0 +1,21 @@
+﻿id: table-the-cross-gate-question
+chapter_id: chapter_12
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor stores, community table
+goal: Leave the neighbors with a useful local record without pretending the larger question is settled.
+opposition: The proposed roster has no shared agreement, current participants, or evidence that one gate's record fits the others.
+turn: No one volunteers for the public list, and the neighbor offers to bring the question back without committing anyone to attend.
+decision: Mara labels the note as local to this gate and this tide and leaves the next watch unscheduled.
+outcome: The local result remains available, while the cross-gate practice and future attendance remain open.
+knowledge:
+- The note records only one gate and one observed tide.
+- No cross-gate procedure or watch schedule was adopted.
+- The next high-water observation has no assigned watcher.
+emotional_changes:
+- 'Mara: pressured to settle the question so the stores feel protected -> willing to leave the process open until scope and participants are current'
+arc_realizations:
+- Mara keeps the local result bounded and leaves the wider shared practice open.
+- Davin leaves names and future availability out of the equipment note.

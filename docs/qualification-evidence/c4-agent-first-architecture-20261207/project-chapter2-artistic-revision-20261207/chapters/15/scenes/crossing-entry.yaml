@@ -1,0 +1,42 @@
+id: scene_15_02
+chapter_id: chapter_15
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ crossing-entry\ncanonical_scene_id: scene_15_02\naccepted_plan_path: chapters/15/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_15\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:bdb625772317a0ba6091d7ec72887c62e49b598b8510b98eb4e106aa80e51ff1\nplan_request_id:\
+  \ chapter-15-plan-c4-chapter15-plan-20261208:2f2d5a000f283d54\nplan_request_sha256:\
+  \ 2f2d5a000f283d54da43e3c291c1854275a33057b44c632732393ce12e3fa451\nscene_plan:\n\
+  \  scene_id: crossing-entry\n  pov_character: Lysa\n  location: ferry deck beyond\
+  \ the outer harbor post\n  summary: A passenger asks whether the steady passage\
+  \ confirms that the chart was\n    safe. The master answers for his own decision\
+  \ and records the course correction\n    as an operational choice. Lysa asks to\
+  \ keep the observed condition, time, and\n    adjustment distinct in her witness\
+  \ account; the ferry proceeds, while the mystery\n    and any future safety judgment\
+  \ remain unresolved.\n  key_events:\n  - A passenger treats the uneventful passage\
+  \ so far as possible confirmation of the\n    chart.\n  - The master says his decision\
+  \ remains his and records the correction without calling\n    the chart safe.\n\
+  \  - Lysa keeps the outer-post observation and course correction separate from earlier\n\
+  \    post readings.\n  - The ferry continues beyond the marker without resolving\
+  \ who changed the chart\n    or why.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 7\n  emotional_tone: watchful restraint\nprojection:\n\
+  \  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version:\
+  \ 1\n  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

@@ -1,0 +1,82 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: >-
+  Within the single pressure-phase window, Mara and Davin repeat the comparison
+  using the fixed datum and replaceable collar as separate references. Under
+  load the collar shifts while the gate's fixed datum remains stable; the
+  repeated readings establish a bounded equipment observation, not its cause.
+  They close the authorized window without adjustment and request a separate,
+  qualified inspection before deciding whether repair is warranted.
+scenes:
+  - scene_id: establish-the-baseline
+    pov_character: Mara
+    location: Harbor flood gate, service platform
+    summary: >-
+      At the start of the current monitored window, Mara and Davin check the
+      fixed datum and replaceable collar independently. The duty operator
+      confirms the interval, equipment-only access, no-adjustment rule, and
+      stop condition before they enter readings in the shared test record.
+    key_events:
+      - The duty operator confirms that this is the single pressure-phase window granted for the stated comparison.
+      - Mara labels the gate's fixed datum and the replaceable collar separately and records the starting readings with the same time mark.
+      - Davin checks that the gate is left untouched and that the stop condition is understood before pressure rises.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: attentive and cautious
+  - scene_id: repeat-the-loaded-reading
+    pov_character: Davin
+    location: Harbor flood gate, service platform
+    summary: >-
+      As pressure reaches the agreed phase, the replaceable collar shifts
+      against its reference while the fixed datum on the gate housing remains
+      stable. Davin asks for a second reading from both references; Mara repeats
+      the sequence, and the difference appears again without anyone adjusting
+      the equipment.
+    key_events:
+      - Davin records the pressure-phase time and reads the collar and fixed datum as separate measurements.
+      - The collar's position changes relative to the datum while the gate housing reference remains within the repeated reading.
+      - Mara repeats the paired measurement and confirms that the difference is reproducible during the same pressure phase.
+      - They stop the observation if the equipment or access conditions reach the agreed safety limit; no adjustment is made.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: focused and unsettled
+  - scene_id: close-the-window
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      After the pressure phase passes, Mara and Davin compare the readings and
+      record that the collar moved under load while the fixed datum did not.
+      Their evidence does not identify why the collar shifted or prove that the
+      gate needs a particular repair, so Mara requests a separate qualified
+      inspection and records the end of the one-time access window.
+    key_events:
+      - Davin records the paired readings, their time marks, the named references, and the limits of the comparison.
+      - Mara keeps the historical register as context but does not present its unreferenced setting as a measured baseline.
+      - They report the observed movement without assigning fault, intent, or cause and ask for a separately authorized inspection.
+      - The duty operator closes the current window; the characters make no assumption of renewed access or personal availability.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: clearer but unresolved
+arc_pushes:
+  - Mara uses repeatable equipment evidence to seek a qualified inspection instead of authorizing a confident repair from an incomplete record.
+  - Davin turns precise but potentially misleading measurements into a time-marked comparison with explicit physical references and limits.
+  - They share a useful observation while leaving cause, fault, repair, and any future access decision open.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The test locates pressure-phase movement at the replaceable collar but does not attribute intent or fault.
+  - rule: No villain reveal.
+    how_honored: The comparison records equipment movement and leaves its mechanical cause open for qualified inspection.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The current window is closed explicitly, with no implication of standing access or personal participation.
+  - rule: No Series-ending resolution.
+    how_honored: The evidence narrows the physical question but leaves repair, cause, and the larger story unresolved.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 4
+thematic_reinforcement: >-
+  A shared test can make equipment evidence clearer while keeping its human
+  meaning, physical cause, and permission boundary honest.
+conflict_report: null

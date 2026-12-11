@@ -1,0 +1,39 @@
+candidate_id: separate-records:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: separate-records
+  revision: 1
+  content_hash: sha256:7b33d02452c8661a815f23415472242c69a2f2ca67d160de63bca334647f68e7
+  path: chapters\17\scenes\separate-records.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:d932bfb190ccccdcc5de2cc9b9a073e85658911be8f8a9a6b3a77a8ccd329c7b
+generated_at: '2026-12-08T06:03:25.248619+00:00'
+accepted_at: '2026-12-08T06:03:26.970495+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,158 @@
+Series Continuity Review: Book 7
+
+CURRENT PLANNING DECISION
+Continue the accepted ongoing Series with a distinct courtyard rain-garden mystery: the barrel loses water after a repair. Inez wants to trace the physical path, Nessa wants keep the garden useful without naming a resident, and Ren may give one requested date check without becoming the continuing verifier. Carry forward the earlier open invitation and one-date evidence rule, but preserve the ended Book 5 offer and require a fresh one-day offer for any access.
+
+SERIES DIRECTION
+Promise: Each book follows a fair, bounded mystery in a shared building whose answer changes how neighbors make room for care.
+Pressure: Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+Series open question: How can shared practices preserve affected residents' choices and keep private details out of public display?
+
+ACTIVE COMMITMENTS
+- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Commitment ID: fair_local_mystery (series)
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Commitment ID: permission_current_only (series)
+- Shared practices preserve the affected resident's choice and keep private details out of public display.
+  Commitment ID: resident_controlled_practice (series)
+
+RESOLVED COMMITMENTS (HISTORY)
+- None recorded.
+
+WHAT THE ACCEPTED STORY CURRENTLY SAYS
+- Every Book resolves its central local mystery through evidence available in the story, without making consensual care a villainous act.
+  Entry ID: fair_local_mystery; disposition: active
+- Access given for care remains bounded by the named person, purpose, and interval; an end date does not renew itself.
+  Entry ID: permission_current_only; disposition: active
+- Shared practices preserve the affected resident's choice and keep private details out of public display.
+  Entry ID: resident_controlled_practice; disposition: active
+- anonymous resident offer.interval choice is one-week offer ended Sunday; the resident declined the next interval and left a later invitation open.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-anonymous-offer-window; disposition: active
+- Ren witness role.verification limit is Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-ren-check-is-not-standing; disposition: active
+- public count.necessary evidence is the dates establish which interval was covered; the resident's name and reason are not needed.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-dates-suffice-without-a-name; disposition: active
+
+RELEVANT ACCEPTED HISTORY
+- resident volunteer offer.repair_interval is confirmed open.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-offer-remains; disposition: irrelevant
+- Ren witness role.scope is record checks when asked.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-witness-bounded; disposition: irrelevant
+- shared-building rota.post_repair_renewal is unresolved.
+  Entry ID: realization-bundle-rooms-in-common-book-3-open-shift@1/book3-post-repair-renewal-open; disposition: superseded
+- post-repair rota.apparent assignments is marks copied from the temporary lift-repair rota; current offers are not established by those marks.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-rota-copy-source; disposition: irrelevant
+- public rota.coverage visibility is covered intervals are counted while names and reasons remain private.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-resident-controlled-grid; disposition: superseded
+- shared-building rota.post_repair_renewal is each future interval requires a fresh ask; current offers do not renew themselves.
+  Entry ID: realization-bundle-rooms-in-common-book-4-open-square-v2@1/book4-renewal-by-asking; disposition: irrelevant
+- public rota.coverage visibility is each count names its interval and the next invitation date is separate; names and reasons remain private.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-window-labeled-count; disposition: superseded
+- Ren witness role.verification limit is when asked, Ren can confirm posted dates but cannot establish consent or future availability.
+  Entry ID: realization-bundle-rooms-in-common-book-5-count-for-this-week@1/book5-ren-date-check-boundary; disposition: superseded
+- public rota.coverage visibility is this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval.
+  Entry ID: realization-bundle-rooms-in-common-book-6-open-interval-v3@1/book6-uncovered-interval-is-not-an-offer; disposition: irrelevant
+
+REVISION / CONTINUITY WARNINGS
+- None detected.
+
+LONG-RANGE SUPPORTING CONTEXT
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-3-open-shift-1-book3-post-repair-renewal-open-realization-bundle-rooms-in-common-book-4-open-square-v2-1-book4-renewal-by-asking
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-post-repair-renewal-open)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-post-repair-renewal-open)
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-3-open-shift (revision 1)
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1)
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-4-open-square-v2-1-book4-resident-controlled-grid-realization-bundle-rooms-in-common-book-5-count-for-this-week-1-book5-window-labeled-count
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-resident-controlled-grid)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-resident-controlled-grid)
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1)
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-5-count-for-this-week-1-book5-window-labeled-count-realization-bundle-rooms-in-common-book-6-open-interval-v3-1-book6-uncovered-interval-is-not-an-offer
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-uncovered-interval-is-not-an-offer)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-window-labeled-count)
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-uncovered-interval-is-not-an-offer)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1)
+- Accepted history connects an earlier state to a later state across the Series.
+  Relation: causal-support-realization-bundle-rooms-in-common-book-5-count-for-this-week-1-book5-ren-date-check-boundary-realization-bundle-rooms-in-common-book-6-open-interval-v3-1-book6-ren-check-is-not-standing
+  Source evidence:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-ren-date-check-boundary)
+  Target evidence:
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-ren-check-is-not-standing)
+  Origin: DETERMINISTIC_DERIVATION; disposition: active
+  Rule version: accepted-state-support-v1
+  Relation evidence:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-ren-date-check-boundary)
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-ren-check-is-not-standing)
+  Source revisions:
+    - realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)
+    - realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1)
+
+REVISION IMPACT
+Affected accepted artifacts remain accepted; no downstream artifact was rewritten.
+Affected accepted artifacts are not automatically rewrite instructions.
+AFFECTED ACCEPTED ARTIFACTS
+- None detected.
+SERIES DIRECTION IMPACT
+- Book 1: book-1-direction (fresh, accepted)
+- Book 2: book-2-direction (fresh, accepted)
+- Book 3: book-3-direction (fresh, accepted)
+- Book 4: book-4-direction (fresh, accepted)
+- Book 5: book-5-direction (fresh, accepted)
+- Book 6: book-6-direction (fresh, accepted)
+
+WHAT REMAINS UNCHANGED
+Accepted downstream material remains accepted. This review does not rewrite it.
+No accepted story material has changed.
+
+DETAIL
+Freshness: fresh
+Semantic impact: clear
+Source history:
+- series-direction (revision 1)
+- book-1-direction (revision 1)
+- book-2-direction (revision 1)
+- book-3-direction (revision 1)
+- book-4-direction (revision 2)
+- book-5-direction (revision 1)
+- book-6-direction (revision 1)
+- realization-bundle-rooms-in-common-book-3-open-shift (revision 1)
+- realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1)
+- realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1)
+- realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1)
+Current state evidence:
+- resident volunteer offer.repair_interval: confirmed open (realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-offer-remains))
+- Ren witness role.scope: record checks when asked (realization-bundle-rooms-in-common-book-3-open-shift (revision 1, fact book3-witness-bounded))
+- shared-building rota.post_repair_renewal: each future interval requires a fresh ask; current offers do not renew themselves (realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-renewal-by-asking))
+- post-repair rota.apparent assignments: marks copied from the temporary lift-repair rota; current offers are not established by those marks (realization-bundle-rooms-in-common-book-4-open-square-v2 (revision 1, fact book4-rota-copy-source))
+- public rota.coverage visibility: this copy shows the ended offer, the uncovered interval, and the separate later invitation; its total counts only the offered interval (realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-uncovered-interval-is-not-an-offer))
+- anonymous resident offer.interval choice: one-week offer ended Sunday; the resident declined the next interval and left a later invitation open (realization-bundle-rooms-in-common-book-5-count-for-this-week (revision 1, fact book5-anonymous-offer-window))
+- Ren witness role.verification limit: Ren confirms one posted date when asked; no further check is needed, and any later change needs its own evidence (realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-ren-check-is-not-standing))
+- public count.necessary evidence: the dates establish which interval was covered; the resident's name and reason are not needed (realization-bundle-rooms-in-common-book-6-open-interval-v3 (revision 1, fact book6-dates-suffice-without-a-name))
+Map snapshot: global-map-book-7

@@ -1,0 +1,108 @@
+{
+  "chapter_index": 23,
+  "chapter_expression_id": "chapter_23:expression_v002",
+  "chapter_expression_revision": 2,
+  "chapter_expression_status": {
+    "artifact_id": "chapter_23:expression_v002",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "accepted",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "accepted_final_sha256": "1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654",
+  "clean_export_sha256": "1e7ceed7bb63ec1cecaecf500d3f38a2c46e29527cd8fec99be1f9d672ce3654",
+  "clean_export_matches_accepted_final": true,
+  "normalized_final_bytes": 16025,
+  "source_order": [
+    "separate-the-mark",
+    "admit-the-reference",
+    "signed-at-the-quay"
+  ],
+  "scene_realizations": [
+    {
+      "scene_id": "separate-the-mark",
+      "source_revision": 1,
+      "source_content_hash": "sha256:4a1dd69bdaf6417a012ef6098fab0c5d5d412bcfe0cf1e63f19c71b4eb58fbd6",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "admit-the-reference",
+      "source_revision": 1,
+      "source_content_hash": "sha256:d4c3cb6e5edf94ccf7a81137ddcbb886831de08d71a14031bca005e48109075f",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    },
+    {
+      "scene_id": "signed-at-the-quay",
+      "source_revision": 1,
+      "source_content_hash": "sha256:3079e5f0c6dd6610bad011098b91a0d3568af089a652ab3b878685a223942bb6",
+      "lifecycle": "accepted",
+      "health": "valid",
+      "freshness": "fresh"
+    }
+  ],
+  "scene_expressions": [
+    {
+      "scene_id": "separate-the-mark",
+      "candidate_id": "separate-the-mark:prose_v002",
+      "accepted_revision": 2,
+      "content_hash": "sha256:f68f9aab4287775a715c1a24bb7e30f22fdfc4a09d3ddc704fb6bc685260400a",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "admit-the-reference",
+      "candidate_id": "admit-the-reference:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:13809d0ded9226c0efbb4a821934693b7b550e6c0801ab815f27691344d4be38",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    },
+    {
+      "scene_id": "signed-at-the-quay",
+      "candidate_id": "signed-at-the-quay:prose_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:ed9f47a6f5fe9b7ad9f9ffc4d54b519a710cba7e8124defd75314f253e5ee4b2",
+      "lifecycle": "accepted",
+      "validation_findings": []
+    }
+  ],
+  "source_ranges": [
+    {
+      "scene_id": "separate-the-mark",
+      "source_start_byte": 0,
+      "source_end_byte": 4166,
+      "source_text_sha256": "f68f9aab4287775a715c1a24bb7e30f22fdfc4a09d3ddc704fb6bc685260400a",
+      "normalized_scene_expression_sha256": "f68f9aab4287775a715c1a24bb7e30f22fdfc4a09d3ddc704fb6bc685260400a",
+      "raw_scene_expression_file_sha256": "64f62b5c2e3054b9aced0be94b2e916b308d1b72261f06146318274ef619b3a3",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "admit-the-reference",
+      "source_start_byte": 4166,
+      "source_end_byte": 10788,
+      "source_text_sha256": "13809d0ded9226c0efbb4a821934693b7b550e6c0801ab815f27691344d4be38",
+      "normalized_scene_expression_sha256": "13809d0ded9226c0efbb4a821934693b7b550e6c0801ab815f27691344d4be38",
+      "raw_scene_expression_file_sha256": "667df2603d70ccc2f398bf7e0c9a974ba3e1b719ac54bf2a90e96880c9772318",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    },
+    {
+      "scene_id": "signed-at-the-quay",
+      "source_start_byte": 10788,
+      "source_end_byte": 16025,
+      "source_text_sha256": "ed9f47a6f5fe9b7ad9f9ffc4d54b519a710cba7e8124defd75314f253e5ee4b2",
+      "normalized_scene_expression_sha256": "ed9f47a6f5fe9b7ad9f9ffc4d54b519a710cba7e8124defd75314f253e5ee4b2",
+      "raw_scene_expression_file_sha256": "bb7c2488e016b5819c8b186f9c5113777496af2e7fb46cd2e92a3551c64bed9a",
+      "exact_after_newline_normalization": true,
+      "raw_file_byte_match": false
+    }
+  ],
+  "partition_basis": "Exact contiguous UTF-8 byte ranges in LF-normalized accepted Chapter text; newline normalization only.",
+  "reconstructs_accepted_chapter_exactly": true
+}

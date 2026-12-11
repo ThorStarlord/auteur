@@ -1,0 +1,155 @@
+id: scene_01_04
+chapter_id: chapter_01
+status: ready
+narrative_position: 4
+story_time: back in the reading room, the same evening
+temporal_relation:
+  follows_scene: scene_01_03
+  parallel_with: []
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- director
+- reader
+- stage_manager
+goal:
+  actor_id: inez_vale
+  objective: Correct the prompt book from R3 and resume the reading.
+  rationale: From the accepted Chapter outline and exact corresponding passage of
+    final.md.
+opposition:
+  source_id: external
+  pressure: The correction must keep the pause and remove the obsolete line without
+    a sabotage accusation.
+  rationale: Keeps the mystery and relationship stakes within the accepted Book 9
+    Identity.
+turn:
+  type: decision
+  event: The stage manager confirms the R2 page was carried forward and replaces the
+    cue from R3.
+  impact: The reading can resume with the performer-approved cut intact.
+decision:
+  actor_id: inez_vale
+  choice: Keep the pause, remove the old text and restart from R3.
+  rationale: The decision follows what the source-bound evidence establishes.
+outcome:
+  result: success
+  knowledge_added:
+  - The stage manager believed the prompt pages had been updated with R3.
+  - The corrected cue retains the pause and omits the cut line.
+  - The staged reading resumes.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The production problem is resolved; Inez?s question about Nessa remains.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The marked page layout matches the earlier R2 version, not R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A dated archive reference points to the rehearsal copy.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The line was cut for R3 at the performer?s request while the pause remained.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The performer?s identity and private reason are not recorded or needed.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager carried the R2 sheet forward after R3 arrived.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    recognition:
+      state: cautious
+      intensity: high
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The current script for the reading is R3.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The reader spoke a line absent from the R3 script.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The prompt sheet carries a penciled R2 mark while the current script says
+      R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The director, reader and stage manager had access to the prompt book.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The marked page layout matches the earlier R2 version, not R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: A dated archive reference points to the rehearsal copy.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The line was cut for R3 at the performer?s request while the pause remained.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The performer?s identity and private reason are not recorded or needed.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager carried the R2 sheet forward after R3 arrived.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The stage manager believed the prompt pages had been updated with R3.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The corrected cue retains the pause and omits the cut line.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The staged reading resumes.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional:
+    relief:
+      state: earned
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered:
+- current cue corrected before opening night
+notes: Working Layer-3 realization from accepted Cartographer scene 4; exact contiguous
+  excerpt from chapters/01/final.md is in .auteur/host-inputs/book9-scenes/scene_01_04.md;
+  chapter sha256:04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72;
+  excerpt sha256:73b24f20b9b5405980d243a804483f1a539585933944c73c5544607c08327a25.
+  Performer identity/reason and Nessa?s decision remain author-controlled.
+tags: []

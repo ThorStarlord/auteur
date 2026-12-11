@@ -1,0 +1,42 @@
+id: scene_15_01
+chapter_id: chapter_15
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ outer-marker\ncanonical_scene_id: scene_15_01\naccepted_plan_path: chapters/15/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_15\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:bdb625772317a0ba6091d7ec72887c62e49b598b8510b98eb4e106aa80e51ff1\nplan_request_id:\
+  \ chapter-15-plan-c4-chapter15-plan-20261208:2f2d5a000f283d54\nplan_request_sha256:\
+  \ 2f2d5a000f283d54da43e3c291c1854275a33057b44c632732393ce12e3fa451\nscene_plan:\n\
+  \  scene_id: outer-marker\n  pov_character: Lysa\n  location: ferry deck at the\
+  \ outer harbor post\n  summary: As the ferry clears the harbor mouth, Lysa records\
+  \ the outer post's visible\n    wind indicator and its time, keeping it distinct\
+  \ from the inner-post reading.\n    A visible change prompts the master to make\
+  \ a modest heading correction by his\n    own judgment. Lysa witnesses the maneuver\
+  \ without taking command or treating it\n    as evidence about the chart's origin\
+  \ or safety.\n  key_events:\n  - Lysa records the time and visible condition at\
+  \ the outer post before comparing\n    it with her earlier inner-post note.\n  -\
+  \ The master adjusts the ferry's heading in response to what he can see at the post\n\
+  \    and on the water.\n  - The vessel clears the post without an incident that\
+  \ would explain the pale line\n    or its history.\n  - Lysa notes that the observations\
+  \ came from different locations and moments.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 8\n  emotional_tone: exposed attention\nprojection:\n\
+  \  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version:\
+  \ 1\n  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

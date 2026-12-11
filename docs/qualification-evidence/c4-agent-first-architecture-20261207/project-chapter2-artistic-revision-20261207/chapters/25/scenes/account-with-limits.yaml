@@ -1,0 +1,55 @@
+id: scene_25_02
+chapter_id: chapter_25
+status: incomplete
+narrative_position: 2
+story_time: after_the_chart_room_review
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+- survey_clerk
+- master
+- keeper
+goal:
+  actor_id: lysa
+  objective: Prepare a public account that names the established result and keeps
+    the unresolved handoff and sailing authority separate.
+  rationale: The search needs a usable conclusion without turning the records into
+    a verdict.
+opposition:
+  source_id: external
+  pressure: The audience expects a complete explanation of the lost crossings from
+    a record that only establishes bounded facts.
+  rationale: A final public account may be mistaken for a complete causal explanation.
+turn:
+  type: decision
+  event: Lysa writes that the clerk?s account establishes authorship and stated purpose,
+    while the date and handoff remain undocumented and departures remain the master?s
+    decisions.
+  impact: The search result becomes public without claiming more than its sources
+    show.
+decision:
+  actor_id: lysa
+  choice: Sign the bounded public account under her own name and retain the clerk?s
+    statement under its attribution.
+  rationale: Lysa accepts responsibility for the limit rather than making it appear
+    that the evidence speaks for her.
+outcome:
+  result: partial
+  knowledge_added:
+  - The public account preserves the clerk?s statement and names the specific missing
+    links.
+  - Departure and arrival records remain separate from the historical chart account.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - Readers may treat an honest limit as an inadequate or protective answer.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Source scene: account-with-limits in the accepted Chapter 25 plan. Do not
+  invent a culprit, cause, date, or general safety conclusion.'
+tags: []

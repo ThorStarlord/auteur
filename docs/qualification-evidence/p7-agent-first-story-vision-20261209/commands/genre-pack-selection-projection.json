@@ -1,0 +1,2102 @@
+{
+  "live": {
+    "authority": "derived_genre_guidance_not_author_intent",
+    "packs": [
+      {
+        "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc",
+        "knowledge": {
+          "audience_promises": [
+            {
+              "applicable_profiles": [],
+              "description": "An intelligible question becomes progressively more investigable.",
+              "id": "curiosity",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "Earlier material gains new meaning through a warranted change of interpretation.",
+              "id": "retrospective_meaning",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "The reader has enough relevant access to form and revise hypotheses at the intended moment.",
+              "id": "participation",
+              "strength": "STRONG_DEFAULT"
+            }
+          ],
+          "boundary_rules": [
+            {
+              "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+              "id": "boundary_withheld_solution",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+            },
+            {
+              "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+              "id": "boundary_fake_uncertainty",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Construct a real rival account with a different prediction."
+            }
+          ],
+          "conflict_families": [
+            {
+              "description": "Investigating a legitimate question can harm another person's trust or autonomy.",
+              "id": "knowledge_privacy",
+              "name": "Knowledge versus privacy"
+            },
+            {
+              "description": "A useful but incomplete explanation can cause actions whose costs persist after correction.",
+              "id": "interpretive_error",
+              "name": "Interpretive error"
+            }
+          ],
+          "core_conventions": [
+            {
+              "description": "Establish evidence before a resolution that depends on it; distinguish a withheld interpretation from a withheld decisive fact.",
+              "diagnostic_severity": "WARNING",
+              "id": "fair_access",
+              "revision_direction": "Place the necessary observation earlier or change the resolution.",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "description": "Maintain a distinguishable central question and supporting uncertainties.",
+              "diagnostic_severity": "WARNING",
+              "id": "questions_plural",
+              "revision_direction": "Separate the question to resolve from those intentionally left open.",
+              "strength": "COMMON_PATTERN"
+            },
+            {
+              "description": "An unresolved mystery can be intentional when a different promised experience completes.",
+              "diagnostic_severity": "WARNING",
+              "id": "unresolved",
+              "revision_direction": "Clarify which question is left open and what constitutes fulfillment instead.",
+              "strength": "INTENTIONAL_SUBVERSION_POINT"
+            }
+          ],
+          "description": "Craft lenses for competing explanations, justified discovery, unequal knowledge access, reconstruction and inquiry that changes the investigated situation.",
+          "display_name": "Mystery",
+          "emotional_targets": [
+            {
+              "default_weight": 1.0,
+              "description": "A specific consequential gap invites inquiry.",
+              "id": "curiosity",
+              "name": "Curiosity"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "Multiple plausible interpretations distribute uncertainty over evidence and motives.",
+              "id": "suspicion",
+              "name": "Suspicion"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A new interpretation makes prior details newly legible without simply replacing them.",
+              "id": "recognition",
+              "name": "Recognition"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A justified distinction makes previously confusing evidence intelligible.",
+              "id": "intellectual_satisfaction",
+              "name": "Intellectual satisfaction"
+            }
+          ],
+          "escalation_patterns": [
+            {
+              "description": "Eliminate an account or revise the question when evidence warrants it; do not merely accumulate red herrings.",
+              "id": "narrow_or_transform",
+              "name": "Narrow or transform"
+            },
+            {
+              "description": "Access becomes harder or more consequential; distinguish genuine obstacles from arbitrary withholding.",
+              "id": "cost_of_inquiry",
+              "name": "Cost of inquiry"
+            }
+          ],
+          "evaluation_rules": [
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "The answer relies on a decisive fact that the promised access withheld without justification.",
+              "id": "evaluate_withheld_solution",
+              "name": "Withheld solution",
+              "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+              "id": "evaluate_fake_uncertainty",
+              "name": "Fake uncertainty",
+              "revision_direction": "Construct a real rival account with a different prediction.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "New facts never change decisions, relationships or the inquiry itself.",
+              "id": "evaluate_inquiry_as_plot",
+              "name": "Investigation without consequences",
+              "revision_direction": "Make one discovery alter a viable action or another person's standing.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+              "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+              "explanation": "An authoritative speaker supplies a solution without distinguishing evidence.",
+              "id": "evaluate_answer_by_authority",
+              "name": "Answer by authority",
+              "revision_direction": "Show which observation changes a live account or retain uncertainty.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+              "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+              "explanation": "Serial renewal depends on refusing the same promised answer.",
+              "id": "evaluate_endless_withholding",
+              "name": "Endless withholding",
+              "revision_direction": "Close an earned question; open a different one through changed knowledge or action.",
+              "severity": "WARNING"
+            }
+          ],
+          "failure_modes": [
+            {
+              "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+              "diagnostic_severity": "WARNING",
+              "id": "withheld_solution",
+              "name": "Withheld solution",
+              "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+            },
+            {
+              "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+              "diagnostic_severity": "WARNING",
+              "id": "fake_uncertainty",
+              "name": "Fake uncertainty",
+              "revision_direction": "Construct a real rival account with a different prediction."
+            },
+            {
+              "description": "New facts never change decisions, relationships or the inquiry itself.",
+              "diagnostic_severity": "WARNING",
+              "id": "inquiry_as_plot",
+              "name": "Investigation without consequences",
+              "revision_direction": "Make one discovery alter a viable action or another person's standing."
+            },
+            {
+              "description": "An authoritative speaker supplies a solution without distinguishing evidence.",
+              "diagnostic_severity": "WARNING",
+              "id": "answer_by_authority",
+              "name": "Answer by authority",
+              "revision_direction": "Show which observation changes a live account or retain uncertainty."
+            },
+            {
+              "description": "Serial renewal depends on refusing the same promised answer.",
+              "diagnostic_severity": "WARNING",
+              "id": "endless_withholding",
+              "name": "Endless withholding",
+              "revision_direction": "Close an earned question; open a different one through changed knowledge or action."
+            }
+          ],
+          "framing_modes": [
+            "investigative",
+            "intimate"
+          ],
+          "narrative_engines": [
+            {
+              "core_conflict": "The need to act versus incomplete knowledge.",
+              "description": "Evidence has more than one credible account; further observations discriminate or qualify the accounts.",
+              "id": "competing_accounts",
+              "name": "Competing accounts"
+            },
+            {
+              "core_conflict": "Privacy, institutional authority or risk versus investigation.",
+              "description": "Characters and reader possess different information; changing access alters decisions and interpretations.",
+              "id": "access_asymmetry",
+              "name": "Unequal knowledge access"
+            },
+            {
+              "core_conflict": "A prior explanation remains plausible until a meaningful discriminator arrives.",
+              "description": "A detail initially serves an ordinary function and later acquires evidential meaning through a justified connection.",
+              "id": "recontextualization",
+              "name": "Recontextualization"
+            },
+            {
+              "core_conflict": "Knowledge versus privacy, safety and competing interests.",
+              "description": "Seeking evidence changes other participants' access, incentives and risks; a valid inference is distinct from obtaining cooperation.",
+              "id": "adversarial_inquiry",
+              "name": "Inquiry changes the situation"
+            },
+            {
+              "core_conflict": "Coherent account versus incomplete or interested perspectives.",
+              "description": "Independent records and witnesses offer partial views; differences can expose a shared false assumption. Test a new prediction rather than accumulating testimony.",
+              "id": "distributed_reconstruction",
+              "name": "Distributed reconstruction"
+            }
+          ],
+          "pack_id": "mystery",
+          "resolution_patterns": [
+            {
+              "description": "Resolve the governing question with prior evidence and a credible interpretive step.",
+              "id": "earned_answer",
+              "name": "Earned answer"
+            },
+            {
+              "description": "Establish what can be known and why, leaving genuinely independent questions open.",
+              "id": "bounded_knowledge",
+              "name": "Bounded knowledge"
+            }
+          ],
+          "revision_strategies": [
+            {
+              "description": "Compare two presentations of the same facts before inventing another clue.",
+              "id": "same_events_new_access",
+              "name": "Vary access rather than events"
+            },
+            {
+              "description": "A clue can increase dread rather than comfort when its meaning makes a threat more intelligible but less avoidable.",
+              "id": "mystery_horror",
+              "name": "Compose with horror"
+            },
+            {
+              "description": "Remove a detail's evidential payoff; identify what experience remains. Compare discrimination, fair misdirection, witness agency and atmosphere.",
+              "id": "clue_function",
+              "name": "Clue versus encounter"
+            },
+            {
+              "description": "A short mystery can close one distinction; a long work can close local questions while new knowledge changes stakes.",
+              "id": "scale_of_answer",
+              "name": "Scale of answer"
+            },
+            {
+              "description": "Compare voluntary disclosure, earned access and independent evidence. A factual reveal need not repair trust.",
+              "id": "mystery_agency",
+              "name": "Inquiry and relationships"
+            }
+          ],
+          "scene_functions": [
+            {
+              "description": "Introduce an observation with different consequences for rival accounts.",
+              "id": "discriminator",
+              "name": "Discriminating observation",
+              "narrative_impact": "Changes the inquiry rather than merely adding clues."
+            },
+            {
+              "description": "A person must decide what knowledge to share, with whom and at what cost.",
+              "id": "trust_boundary",
+              "name": "Access negotiation",
+              "narrative_impact": "Makes information access a character and relationship event."
+            },
+            {
+              "description": "Revisit a prior detail under a newly warranted interpretation.",
+              "id": "recognition_scene",
+              "name": "Recognition",
+              "narrative_impact": "Produces retrospective meaning and changes what action is reasonable."
+            },
+            {
+              "description": "A person can share, refuse or condition information for independent reasons.",
+              "id": "access_negotiation",
+              "name": "Negotiate access",
+              "narrative_impact": "Makes inquiry depend on a meaningful practical or relational choice."
+            },
+            {
+              "description": "Live accounts imply distinct observable consequences; a feasible check favors one, both or neither.",
+              "id": "prediction_check",
+              "name": "Test a prediction",
+              "narrative_impact": "Earns a bounded inference and can change the next viable action."
+            }
+          ],
+          "schema_version": 1,
+          "subgenre_profiles": [
+            {
+              "base_pack_id": "mystery",
+              "boundary_warnings": [
+                "Do not substitute assertion for evidence."
+              ],
+              "description": "Competing accounts and earned recognition.",
+              "display_name": "Deductive mystery",
+              "evaluation_priorities": [
+                "Distinct predictions and credible access."
+              ],
+              "preferred_framing": "investigative",
+              "preferred_narrative_engines": [
+                "competing_accounts",
+                "recontextualization"
+              ],
+              "primary_emotions": [
+                "curiosity",
+                "recognition"
+              ],
+              "profile_id": "deductive",
+              "resolution_expectations": [
+                "A justified observation discriminates plausible accounts."
+              ]
+            },
+            {
+              "base_pack_id": "mystery",
+              "boundary_warnings": [
+                "Knowledge does not automatically repair a relationship."
+              ],
+              "description": "The costs and limits of access to other people's knowledge.",
+              "display_name": "Relational mystery",
+              "evaluation_priorities": [
+                "Knowledge states and relational cost."
+              ],
+              "preferred_framing": "intimate",
+              "preferred_narrative_engines": [
+                "access_asymmetry",
+                "competing_accounts"
+              ],
+              "primary_emotions": [
+                "suspicion",
+                "recognition"
+              ],
+              "profile_id": "relational",
+              "resolution_expectations": [
+                "Revelation changes a person's understanding or choices."
+              ]
+            },
+            {
+              "base_pack_id": "mystery",
+              "boundary_warnings": [
+                "Compatible evidence alone does not distinguish causes."
+              ],
+              "description": "Feasible tests, records and contested access produce inquiry progress.",
+              "display_name": "Procedural mystery",
+              "evaluation_priorities": [
+                "Check differently predicted observations, independent access and the bounded inference actually warranted; separate timing from motive."
+              ],
+              "preferred_framing": "investigative",
+              "preferred_narrative_engines": [
+                "competing_accounts",
+                "adversarial_inquiry",
+                "distributed_reconstruction"
+              ],
+              "primary_emotions": [
+                "intellectual_satisfaction",
+                "suspicion"
+              ],
+              "profile_id": "procedural_inquiry",
+              "resolution_expectations": [
+                "A justified result changes a practical decision."
+              ]
+            }
+          ],
+          "version": "0.2.0"
+        },
+        "pack_id": "mystery",
+        "source_ref": "auteur.genre_packs:data/mystery/0.2.0.yaml",
+        "version": "0.2.0"
+      },
+      {
+        "content_hash": "cc43433c6b4eb5a23b86a26f1dbb05924064966a078cc4313b9895584c2a6e9c",
+        "knowledge": {
+          "audience_promises": [
+            {
+              "applicable_profiles": [],
+              "description": "Anticipate a credible unwanted possibility under meaningful uncertainty.",
+              "id": "dread",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "Experience a narrowing or transformation of safe options.",
+              "id": "vulnerability",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "Recognize something familiar whose changed meaning unsettles the prior world.",
+              "id": "uncanny",
+              "strength": "STRONG_DEFAULT"
+            }
+          ],
+          "boundary_rules": [
+            {
+              "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+              "id": "boundary_harm_without_value",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Establish a particular valued state before its distortion."
+            },
+            {
+              "description": "The threat changes rules solely to prolong danger.",
+              "id": "boundary_inconsistent_rule",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Distinguish unknown conditions from contradictory established behavior."
+            }
+          ],
+          "conflict_families": [
+            {
+              "description": "Learning what happens may itself threaten a person or relationship.",
+              "id": "truth_safety",
+              "name": "Truth versus safety"
+            },
+            {
+              "description": "A character must weigh proximity to what they value against the risks of remaining near it.",
+              "id": "attachment_protection",
+              "name": "Attachment versus protection"
+            }
+          ],
+          "core_conventions": [
+            {
+              "description": "Establish what safety, routine or relationship means before destabilizing it.",
+              "diagnostic_severity": "WARNING",
+              "id": "valued_normality",
+              "revision_direction": "Construct an ordinary moment worth losing.",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "description": "Constrain rather than erase all agency unless helplessness is the explicit artistic aim.",
+              "diagnostic_severity": "WARNING",
+              "id": "meaningful_options",
+              "revision_direction": "Expose at least one meaningful costly choice.",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "description": "Dread can intensify without adding an attack, explanation or spectacle.",
+              "diagnostic_severity": "WARNING",
+              "id": "quiet_dread",
+              "revision_direction": "Vary anticipation, sensory emphasis or knowledge access with events fixed.",
+              "strength": "OPTIONAL_TECHNIQUE"
+            }
+          ],
+          "description": "Craft lenses for dread, threatened value, distorted familiarity, costly responses, complicity and changing social safety; graphic intensity is not a requirement.",
+          "display_name": "Horror",
+          "emotional_targets": [
+            {
+              "default_weight": 1.0,
+              "description": "Threat becomes imaginable before its outcome is known.",
+              "id": "dread",
+              "name": "Dread"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A small deviation destabilizes the familiar without immediate explanation.",
+              "id": "unease",
+              "name": "Unease"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "Threat matters because something valued may be altered or lost.",
+              "id": "grief",
+              "name": "Grief and loss"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A protective action may implicate a person in an unwanted consequence.",
+              "id": "moral_dread",
+              "name": "Moral dread"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A trusted social practice or shared understanding becomes inaccessible.",
+              "id": "alienation",
+              "name": "Alienation"
+            }
+          ],
+          "escalation_patterns": [
+            {
+              "description": "Make a possible consequence legible before deciding whether it occurs.",
+              "id": "anticipation",
+              "name": "Escalate anticipation"
+            },
+            {
+              "description": "Change what formerly reliable actions can accomplish; keep consequences and rules consistent.",
+              "id": "loss_of_options",
+              "name": "Narrow safe options"
+            }
+          ],
+          "evaluation_rules": [
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+              "id": "evaluate_harm_without_value",
+              "name": "Harm without valued stakes",
+              "revision_direction": "Establish a particular valued state before its distortion.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "The threat changes rules solely to prolong danger.",
+              "id": "evaluate_inconsistent_rule",
+              "name": "Conveniently inconsistent threat",
+              "revision_direction": "Distinguish unknown conditions from contradictory established behavior.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+              "id": "evaluate_all_escalation",
+              "name": "Unvarying escalation",
+              "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+              "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+              "explanation": "Every choice yields equivalent harm regardless of established conditions.",
+              "id": "evaluate_arbitrary_punishment",
+              "name": "Arbitrary punishment",
+              "revision_direction": "Specify distinct costs and remaining agency, unless helplessness is the declared aim.",
+              "severity": "WARNING"
+            }
+          ],
+          "failure_modes": [
+            {
+              "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+              "diagnostic_severity": "WARNING",
+              "id": "harm_without_value",
+              "name": "Harm without valued stakes",
+              "revision_direction": "Establish a particular valued state before its distortion."
+            },
+            {
+              "description": "The threat changes rules solely to prolong danger.",
+              "diagnostic_severity": "WARNING",
+              "id": "inconsistent_rule",
+              "name": "Conveniently inconsistent threat",
+              "revision_direction": "Distinguish unknown conditions from contradictory established behavior."
+            },
+            {
+              "description": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+              "diagnostic_severity": "WARNING",
+              "id": "all_escalation",
+              "name": "Unvarying escalation",
+              "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events."
+            },
+            {
+              "description": "Every choice yields equivalent harm regardless of established conditions.",
+              "diagnostic_severity": "WARNING",
+              "id": "arbitrary_punishment",
+              "name": "Arbitrary punishment",
+              "revision_direction": "Specify distinct costs and remaining agency, unless helplessness is the declared aim."
+            }
+          ],
+          "framing_modes": [
+            "uncanny",
+            "intimate"
+          ],
+          "narrative_engines": [
+            {
+              "core_conflict": "The desire for safety or truth versus the cost of securing it.",
+              "description": "Actions that would normally protect, verify or escape carry a new consequence; the response itself can deepen exposure.",
+              "id": "costly_response",
+              "name": "Costly response"
+            },
+            {
+              "core_conflict": "Need for ordinary intimacy or routine versus new apprehension.",
+              "description": "A repeated ordinary detail changes standing, making a trusted practice or space uncertain.",
+              "id": "familiar_distortion",
+              "name": "Distorted familiarity"
+            },
+            {
+              "core_conflict": "Understanding a threat versus the ability to act on that understanding.",
+              "description": "A supernatural or natural pressure has enough consistent behavior for meaningful decisions while leaving some aspects unknown.",
+              "id": "bounded_rule",
+              "name": "Bounded threat rule"
+            },
+            {
+              "core_conflict": "Protecting a valued good versus participating in what threatens it.",
+              "description": "A locally reasonable protective action creates an unwanted obligation or consequence that shapes the next choice; distinguish culpability from coercion.",
+              "id": "complicity_feedback",
+              "name": "Complicity feedback"
+            },
+            {
+              "core_conflict": "Recognition and safety versus belonging and accommodation.",
+              "description": "People accommodate an unsettling condition for different intelligible reasons; individually plausible adaptations change what is publicly possible.",
+              "id": "collective_normalization",
+              "name": "Collective normalization"
+            },
+            {
+              "core_conflict": "A livable rule versus uncertainty after investigation.",
+              "description": "Feasible tests narrow a model of danger but leave meaningful uncertainty; keep known rules consistent.",
+              "id": "uncertain_boundary",
+              "name": "Uncertain boundary of safety"
+            }
+          ],
+          "pack_id": "horror",
+          "resolution_patterns": [
+            {
+              "description": "A threat ends or is escaped, but a meaningful cost persists.",
+              "id": "survive_changed",
+              "name": "Survival changed"
+            },
+            {
+              "description": "Resolve the immediate dramatic choice while leaving a bounded threat or altered understanding.",
+              "id": "open_dread",
+              "name": "Open dread"
+            }
+          ],
+          "revision_strategies": [
+            {
+              "description": "Hold the fictional event fixed and compare anticipation, focal access and aftereffect.",
+              "id": "separate_dread_harm",
+              "name": "Separate dread from added harm"
+            },
+            {
+              "description": "A trusted interaction can become precarious; preserve the partners' distinct agency rather than treating affection solely as threat fuel.",
+              "id": "horror_romance",
+              "name": "Compose with relationship craft"
+            },
+            {
+              "description": "Keep events and rules fixed; vary access to cost, formerly safe actions and valued relationships.",
+              "id": "dread_without_incident",
+              "name": "Dread without incident"
+            },
+            {
+              "description": "Compare protection with a credible refusal: what choice was available, what changed, who bears the cost? Do not infer guilt from coercion.",
+              "id": "complicity_counterfactual",
+              "name": "Complicity counterfactual"
+            },
+            {
+              "description": "A short story can end at changed meaning; a longer one needs changed safe options or social conditions, not repeated injury.",
+              "id": "finite_horror",
+              "name": "Finite versus serial horror"
+            }
+          ],
+          "scene_functions": [
+            {
+              "description": "Let the reader inhabit an ordinary trusted practice before the deviation.",
+              "id": "normal_before",
+              "name": "Valued normality",
+              "narrative_impact": "Makes the threatened value particular rather than abstract."
+            },
+            {
+              "description": "An attempted check or protective action changes risk or harms a valued relationship.",
+              "id": "costly_test",
+              "name": "Costly test",
+              "narrative_impact": "Converts epistemic desire into dramatic cost."
+            },
+            {
+              "description": "Show a familiar gesture that no longer has its former meaning.",
+              "id": "aftereffect",
+              "name": "Aftereffect",
+              "narrative_impact": "Preserves irreversible consequence without another escalation."
+            },
+            {
+              "description": "A group treats a disturbing practice as normal for specific reasons; an ordinary choice becomes costly.",
+              "id": "accommodation",
+              "name": "Cost of accommodation",
+              "narrative_impact": "Changes social safety without another incident."
+            },
+            {
+              "description": "Two feasible responses preserve different valued things, with costs that cannot both be avoided.",
+              "id": "protective_tradeoff",
+              "name": "Protective tradeoff",
+              "narrative_impact": "Creates dread through consequential choices."
+            }
+          ],
+          "schema_version": 1,
+          "subgenre_profiles": [
+            {
+              "base_pack_id": "horror",
+              "boundary_warnings": [
+                "Ambiguity is not arbitrary contradiction."
+              ],
+              "description": "Familiar life made unreliable.",
+              "display_name": "Uncanny horror",
+              "evaluation_priorities": [
+                "Valued normality and known conditions."
+              ],
+              "preferred_framing": "uncanny",
+              "preferred_narrative_engines": [
+                "familiar_distortion",
+                "bounded_rule"
+              ],
+              "primary_emotions": [
+                "unease",
+                "dread"
+              ],
+              "profile_id": "uncanny",
+              "resolution_expectations": [
+                "Ordinary detail gains changed meaning; uncertainty can remain."
+              ]
+            },
+            {
+              "base_pack_id": "horror",
+              "boundary_warnings": [
+                "Intensity without valued stakes is insufficient."
+              ],
+              "description": "Loss of safe intimacy and costly knowledge.",
+              "display_name": "Intimate dread",
+              "evaluation_priorities": [
+                "Costly agency and meaningful aftereffect."
+              ],
+              "preferred_framing": "intimate",
+              "preferred_narrative_engines": [
+                "costly_response",
+                "familiar_distortion"
+              ],
+              "primary_emotions": [
+                "dread",
+                "grief"
+              ],
+              "profile_id": "intimate_dread",
+              "resolution_expectations": [
+                "A choice changes the standing of an intimate practice."
+              ]
+            },
+            {
+              "base_pack_id": "horror",
+              "boundary_warnings": [
+                "Do not treat all participants as uniformly culpable."
+              ],
+              "description": "Ordinary practices make recognition or resistance precarious.",
+              "display_name": "Social and institutional horror",
+              "evaluation_priorities": [
+                "Inspect distinct reasons for accommodation, changes in social options, and who can refuse without assuming culpability."
+              ],
+              "preferred_framing": "intimate",
+              "preferred_narrative_engines": [
+                "collective_normalization",
+                "complicity_feedback"
+              ],
+              "primary_emotions": [
+                "alienation",
+                "moral_dread"
+              ],
+              "profile_id": "social_horror",
+              "resolution_expectations": [
+                "A meaningful decision about adaptation alters a person's standing."
+              ]
+            }
+          ],
+          "version": "0.2.0"
+        },
+        "pack_id": "horror",
+        "source_ref": "auteur.genre_packs:data/horror/0.2.0.yaml",
+        "version": "0.2.0"
+      },
+      {
+        "content_hash": "67f429f64de5de3fae6dba2f26ecd7c33e7bed6c02f53a96cfcda4cc346d8ae6",
+        "knowledge": {
+          "audience_promises": [
+            {
+              "applicable_profiles": [],
+              "description": "Experience extraordinary capability as a consequential choice rather than mere spectacle.",
+              "id": "exceptional_agency",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "Understand what protecting, helping or confronting danger changes for other people.",
+              "id": "public_heroism",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "applicable_profiles": [],
+              "description": "Explore the relationship between a public role and the person who bears it.",
+              "id": "identity_tension",
+              "strength": "STRONG_DEFAULT"
+            }
+          ],
+          "boundary_rules": [
+            {
+              "description": "Increasing capability substitutes for changing choices and consequences.",
+              "id": "boundary_power_only",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Show new responsibilities, options and costs created by capacity."
+            },
+            {
+              "description": "Every private encounter exists to explain or reward the public role.",
+              "id": "boundary_role_only",
+              "strength": "BOUNDARY_WARNING",
+              "warning_message": "Construct independent pleasures and conflicts that still belong to the same person."
+            }
+          ],
+          "conflict_families": [
+            {
+              "description": "A capability can solve one problem while making another person's agency or safety more precarious.",
+              "id": "capacity_and_cost",
+              "name": "Capacity and cost"
+            },
+            {
+              "description": "Public obligations compete with ordinary desires; neither is automatically more real.",
+              "id": "role_and_life",
+              "name": "Role and life"
+            }
+          ],
+          "core_conventions": [
+            {
+              "description": "An exceptional act changes a valued state for particular people; power alone is not a complete payoff.",
+              "diagnostic_severity": "WARNING",
+              "id": "consequence",
+              "revision_direction": "Show what changed and who experiences the result.",
+              "strength": "STRONG_DEFAULT"
+            },
+            {
+              "description": "The public role and the person may diverge without implying one is automatically false.",
+              "diagnostic_severity": "WARNING",
+              "id": "role_person",
+              "revision_direction": "Construct ordinary activity and independent relationships beyond the role.",
+              "strength": "COMMON_PATTERN"
+            },
+            {
+              "description": "An impressive act need not establish moral goodness; deliberate misdirection or ambivalent heroism needs legible consequences.",
+              "diagnostic_severity": "WARNING",
+              "id": "heroic_subversion",
+              "revision_direction": "Separate reader admiration, character interpretation and ethical judgment.",
+              "strength": "INTENTIONAL_SUBVERSION_POINT"
+            }
+          ],
+          "description": "Craft knowledge for exceptional agency, public responsibility, identity and ordinary life. Supports heroic, ambivalent and revisionist postures without requiring parody, secret identity or a particular moral verdict.",
+          "display_name": "Superhero Fiction",
+          "emotional_targets": [
+            {
+              "default_weight": 1.0,
+              "description": "An extraordinary action transforms the reader's sense of what is possible.",
+              "id": "awe",
+              "name": "Awe"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "A consequential act displays a quality worth respecting, not just superior power.",
+              "id": "admiration",
+              "name": "Admiration"
+            },
+            {
+              "default_weight": 1.0,
+              "description": "An action can be impressive, necessary or attractive while its costs or motives remain troubling.",
+              "id": "ambivalence",
+              "name": "Ambivalence"
+            }
+          ],
+          "escalation_patterns": [
+            {
+              "description": "Change who is affected, what must be coordinated or what can be preserved rather than merely increasing power.",
+              "id": "responsibility_scale",
+              "name": "Scale of responsibility"
+            },
+            {
+              "description": "Change who knows which role and what that knowledge means; preserve prior actions and earned relationships.",
+              "id": "identity_recontext",
+              "name": "Identity recontextualization"
+            }
+          ],
+          "evaluation_rules": [
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "Increasing capability substitutes for changing choices and consequences.",
+              "id": "evaluate_power_only",
+              "name": "Power-only progression",
+              "revision_direction": "Show new responsibilities, options and costs created by capacity.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "Every private encounter exists to explain or reward the public role.",
+              "id": "evaluate_role_only",
+              "name": "Person reduced to role",
+              "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person.",
+              "severity": "WARNING"
+            },
+            {
+              "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+              "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+              "explanation": "A reveal retroactively treats every earlier meaningful experience as fake.",
+              "id": "evaluate_twist_erasure",
+              "name": "Identity twist erases characterization",
+              "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation.",
+              "severity": "WARNING"
+            }
+          ],
+          "failure_modes": [
+            {
+              "description": "Increasing capability substitutes for changing choices and consequences.",
+              "diagnostic_severity": "WARNING",
+              "id": "power_only",
+              "name": "Power-only progression",
+              "revision_direction": "Show new responsibilities, options and costs created by capacity."
+            },
+            {
+              "description": "Every private encounter exists to explain or reward the public role.",
+              "diagnostic_severity": "WARNING",
+              "id": "role_only",
+              "name": "Person reduced to role",
+              "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+            },
+            {
+              "description": "A reveal retroactively treats every earlier meaningful experience as fake.",
+              "diagnostic_severity": "WARNING",
+              "id": "twist_erasure",
+              "name": "Identity twist erases characterization",
+              "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+            }
+          ],
+          "framing_modes": [
+            "heroic",
+            "ambivalent"
+          ],
+          "narrative_engines": [
+            {
+              "core_conflict": "What can be done versus what should be done and who bears the cost.",
+              "description": "Exceptional capacity opens possibilities while creating obligations, limits or competing uses.",
+              "id": "power_responsibility",
+              "name": "Power and responsibility"
+            },
+            {
+              "core_conflict": "Protection, autonomy and disclosure versus accountability or trust.",
+              "description": "Different people encounter different public, private or hidden roles; information and relational access shape action.",
+              "id": "identity_access",
+              "name": "Identity and access"
+            },
+            {
+              "core_conflict": "Individual glory or control versus meaningful interdependence.",
+              "description": "Different capacities and decisions combine to accomplish something no single participant could guarantee.",
+              "id": "collective_heroism",
+              "name": "Collective heroism"
+            }
+          ],
+          "pack_id": "superhero",
+          "resolution_patterns": [
+            {
+              "description": "Resolve a public danger through meaningful action with intelligible costs and affected people.",
+              "id": "consequential_heroism",
+              "name": "Consequential heroism"
+            },
+            {
+              "description": "Complete a local heroic or relational trajectory without forcing a final moral verdict on the person.",
+              "id": "ambivalent_continuity",
+              "name": "Ambivalent continuity"
+            }
+          ],
+          "revision_strategies": [
+            {
+              "description": "Compare how the reader and different characters interpret the same act without treating praise as proof of goodness.",
+              "id": "separate_admiration_morality",
+              "name": "Separate admiration and moral standing"
+            },
+            {
+              "description": "Use fantasy wonder for extraordinary possibility, mystery for identity access and ordinary relational craft for private life; avoid making each register a disguise for the same payoff.",
+              "id": "superhero_fantasy_mystery",
+              "name": "Compose registers"
+            }
+          ],
+          "scene_functions": [
+            {
+              "description": "Exceptional capacity is used or withheld under a concrete competing responsibility.",
+              "id": "public_choice",
+              "name": "Public consequential choice",
+              "narrative_impact": "Makes agency and heroism intelligible beyond a power ranking."
+            },
+            {
+              "description": "The person pursues an ordinary desire or relationship outside their public role.",
+              "id": "private_register",
+              "name": "Private register",
+              "narrative_impact": "Develops the person independently of spectacle and public interpretation."
+            },
+            {
+              "description": "A later discovery changes how a prior public or private act is understood without making the prior experience unreal.",
+              "id": "recontextualized_role",
+              "name": "Recontextualized role",
+              "narrative_impact": "Allows identity mystery and moral complexity to coexist with genuine characterization."
+            }
+          ],
+          "schema_version": 1,
+          "subgenre_profiles": [
+            {
+              "base_pack_id": "superhero",
+              "boundary_warnings": [],
+              "description": "Public consequential action and interdependent agency.",
+              "display_name": "Heroic superhero epic",
+              "evaluation_priorities": [],
+              "preferred_framing": "heroic",
+              "preferred_narrative_engines": [
+                "power_responsibility",
+                "collective_heroism"
+              ],
+              "primary_emotions": [
+                "awe",
+                "admiration"
+              ],
+              "profile_id": "heroic_epic",
+              "resolution_expectations": []
+            },
+            {
+              "base_pack_id": "superhero",
+              "boundary_warnings": [],
+              "description": "Public and private roles with shifting moral and epistemic access.",
+              "display_name": "Identity-centered ambivalent superhero fiction",
+              "evaluation_priorities": [],
+              "preferred_framing": "ambivalent",
+              "preferred_narrative_engines": [
+                "identity_access",
+                "power_responsibility"
+              ],
+              "primary_emotions": [
+                "ambivalence",
+                "admiration"
+              ],
+              "profile_id": "identity_ambivalence",
+              "resolution_expectations": []
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "pack_id": "superhero",
+        "source_ref": "auteur.genre_packs:data/superhero/0.1.0.yaml",
+        "version": "0.1.0"
+      }
+    ],
+    "selection_source": "story_vision_explicit_genre_packs_line",
+    "status": "ready",
+    "usage": "These are author-invited, reusable craft lenses, not accepted genre commitments. Use the relevant audience promises, emotional experiences, mechanisms, scene functions, conditions, failure modes and revision strategies to expand the story's possibilities. Explain which conditions produce a desired experience, and which creative costs matter. When several packs are selected, compare their compatibility and roles: reinforce, enable, constrain, contrast, create tension or converge. They need not all appear in the story. Do not equate pack concepts with story-specific nodes or events, force tropes, convert defaults into hard requirements, or claim actual reader responses. Respect accepted Identity and explicit author purpose; deliberate subversion and independent artistic experiences are legitimate. Treat the knowledge as provisional craft hypotheses, not evidence of quality."
+  },
+  "pending": {
+    "request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+    "context": {
+      "authority": "derived_genre_guidance_not_author_intent",
+      "packs": [
+        {
+          "content_hash": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc",
+          "knowledge": {
+            "audience_promises": [
+              {
+                "applicable_profiles": [],
+                "description": "An intelligible question becomes progressively more investigable.",
+                "id": "curiosity",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "Earlier material gains new meaning through a warranted change of interpretation.",
+                "id": "retrospective_meaning",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "The reader has enough relevant access to form and revise hypotheses at the intended moment.",
+                "id": "participation",
+                "strength": "STRONG_DEFAULT"
+              }
+            ],
+            "boundary_rules": [
+              {
+                "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+                "id": "boundary_withheld_solution",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+              },
+              {
+                "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+                "id": "boundary_fake_uncertainty",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Construct a real rival account with a different prediction."
+              }
+            ],
+            "conflict_families": [
+              {
+                "description": "Investigating a legitimate question can harm another person's trust or autonomy.",
+                "id": "knowledge_privacy",
+                "name": "Knowledge versus privacy"
+              },
+              {
+                "description": "A useful but incomplete explanation can cause actions whose costs persist after correction.",
+                "id": "interpretive_error",
+                "name": "Interpretive error"
+              }
+            ],
+            "core_conventions": [
+              {
+                "description": "Establish evidence before a resolution that depends on it; distinguish a withheld interpretation from a withheld decisive fact.",
+                "diagnostic_severity": "WARNING",
+                "id": "fair_access",
+                "revision_direction": "Place the necessary observation earlier or change the resolution.",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "description": "Maintain a distinguishable central question and supporting uncertainties.",
+                "diagnostic_severity": "WARNING",
+                "id": "questions_plural",
+                "revision_direction": "Separate the question to resolve from those intentionally left open.",
+                "strength": "COMMON_PATTERN"
+              },
+              {
+                "description": "An unresolved mystery can be intentional when a different promised experience completes.",
+                "diagnostic_severity": "WARNING",
+                "id": "unresolved",
+                "revision_direction": "Clarify which question is left open and what constitutes fulfillment instead.",
+                "strength": "INTENTIONAL_SUBVERSION_POINT"
+              }
+            ],
+            "description": "Craft lenses for competing explanations, justified discovery, unequal knowledge access, reconstruction and inquiry that changes the investigated situation.",
+            "display_name": "Mystery",
+            "emotional_targets": [
+              {
+                "default_weight": 1.0,
+                "description": "A specific consequential gap invites inquiry.",
+                "id": "curiosity",
+                "name": "Curiosity"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "Multiple plausible interpretations distribute uncertainty over evidence and motives.",
+                "id": "suspicion",
+                "name": "Suspicion"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A new interpretation makes prior details newly legible without simply replacing them.",
+                "id": "recognition",
+                "name": "Recognition"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A justified distinction makes previously confusing evidence intelligible.",
+                "id": "intellectual_satisfaction",
+                "name": "Intellectual satisfaction"
+              }
+            ],
+            "escalation_patterns": [
+              {
+                "description": "Eliminate an account or revise the question when evidence warrants it; do not merely accumulate red herrings.",
+                "id": "narrow_or_transform",
+                "name": "Narrow or transform"
+              },
+              {
+                "description": "Access becomes harder or more consequential; distinguish genuine obstacles from arbitrary withholding.",
+                "id": "cost_of_inquiry",
+                "name": "Cost of inquiry"
+              }
+            ],
+            "evaluation_rules": [
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "The answer relies on a decisive fact that the promised access withheld without justification.",
+                "id": "evaluate_withheld_solution",
+                "name": "Withheld solution",
+                "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+                "id": "evaluate_fake_uncertainty",
+                "name": "Fake uncertainty",
+                "revision_direction": "Construct a real rival account with a different prediction.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "New facts never change decisions, relationships or the inquiry itself.",
+                "id": "evaluate_inquiry_as_plot",
+                "name": "Investigation without consequences",
+                "revision_direction": "Make one discovery alter a viable action or another person's standing.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+                "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+                "explanation": "An authoritative speaker supplies a solution without distinguishing evidence.",
+                "id": "evaluate_answer_by_authority",
+                "name": "Answer by authority",
+                "revision_direction": "Show which observation changes a live account or retain uncertainty.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+                "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+                "explanation": "Serial renewal depends on refusing the same promised answer.",
+                "id": "evaluate_endless_withholding",
+                "name": "Endless withholding",
+                "revision_direction": "Close an earned question; open a different one through changed knowledge or action.",
+                "severity": "WARNING"
+              }
+            ],
+            "failure_modes": [
+              {
+                "description": "The answer relies on a decisive fact that the promised access withheld without justification.",
+                "diagnostic_severity": "WARNING",
+                "id": "withheld_solution",
+                "name": "Withheld solution",
+                "revision_direction": "Supply the fact with a plausible ordinary interpretation, or revise the reveal."
+              },
+              {
+                "description": "All alternatives are implausible except one; the text performs uncertainty rather than creating it.",
+                "diagnostic_severity": "WARNING",
+                "id": "fake_uncertainty",
+                "name": "Fake uncertainty",
+                "revision_direction": "Construct a real rival account with a different prediction."
+              },
+              {
+                "description": "New facts never change decisions, relationships or the inquiry itself.",
+                "diagnostic_severity": "WARNING",
+                "id": "inquiry_as_plot",
+                "name": "Investigation without consequences",
+                "revision_direction": "Make one discovery alter a viable action or another person's standing."
+              },
+              {
+                "description": "An authoritative speaker supplies a solution without distinguishing evidence.",
+                "diagnostic_severity": "WARNING",
+                "id": "answer_by_authority",
+                "name": "Answer by authority",
+                "revision_direction": "Show which observation changes a live account or retain uncertainty."
+              },
+              {
+                "description": "Serial renewal depends on refusing the same promised answer.",
+                "diagnostic_severity": "WARNING",
+                "id": "endless_withholding",
+                "name": "Endless withholding",
+                "revision_direction": "Close an earned question; open a different one through changed knowledge or action."
+              }
+            ],
+            "framing_modes": [
+              "investigative",
+              "intimate"
+            ],
+            "narrative_engines": [
+              {
+                "core_conflict": "The need to act versus incomplete knowledge.",
+                "description": "Evidence has more than one credible account; further observations discriminate or qualify the accounts.",
+                "id": "competing_accounts",
+                "name": "Competing accounts"
+              },
+              {
+                "core_conflict": "Privacy, institutional authority or risk versus investigation.",
+                "description": "Characters and reader possess different information; changing access alters decisions and interpretations.",
+                "id": "access_asymmetry",
+                "name": "Unequal knowledge access"
+              },
+              {
+                "core_conflict": "A prior explanation remains plausible until a meaningful discriminator arrives.",
+                "description": "A detail initially serves an ordinary function and later acquires evidential meaning through a justified connection.",
+                "id": "recontextualization",
+                "name": "Recontextualization"
+              },
+              {
+                "core_conflict": "Knowledge versus privacy, safety and competing interests.",
+                "description": "Seeking evidence changes other participants' access, incentives and risks; a valid inference is distinct from obtaining cooperation.",
+                "id": "adversarial_inquiry",
+                "name": "Inquiry changes the situation"
+              },
+              {
+                "core_conflict": "Coherent account versus incomplete or interested perspectives.",
+                "description": "Independent records and witnesses offer partial views; differences can expose a shared false assumption. Test a new prediction rather than accumulating testimony.",
+                "id": "distributed_reconstruction",
+                "name": "Distributed reconstruction"
+              }
+            ],
+            "pack_id": "mystery",
+            "resolution_patterns": [
+              {
+                "description": "Resolve the governing question with prior evidence and a credible interpretive step.",
+                "id": "earned_answer",
+                "name": "Earned answer"
+              },
+              {
+                "description": "Establish what can be known and why, leaving genuinely independent questions open.",
+                "id": "bounded_knowledge",
+                "name": "Bounded knowledge"
+              }
+            ],
+            "revision_strategies": [
+              {
+                "description": "Compare two presentations of the same facts before inventing another clue.",
+                "id": "same_events_new_access",
+                "name": "Vary access rather than events"
+              },
+              {
+                "description": "A clue can increase dread rather than comfort when its meaning makes a threat more intelligible but less avoidable.",
+                "id": "mystery_horror",
+                "name": "Compose with horror"
+              },
+              {
+                "description": "Remove a detail's evidential payoff; identify what experience remains. Compare discrimination, fair misdirection, witness agency and atmosphere.",
+                "id": "clue_function",
+                "name": "Clue versus encounter"
+              },
+              {
+                "description": "A short mystery can close one distinction; a long work can close local questions while new knowledge changes stakes.",
+                "id": "scale_of_answer",
+                "name": "Scale of answer"
+              },
+              {
+                "description": "Compare voluntary disclosure, earned access and independent evidence. A factual reveal need not repair trust.",
+                "id": "mystery_agency",
+                "name": "Inquiry and relationships"
+              }
+            ],
+            "scene_functions": [
+              {
+                "description": "Introduce an observation with different consequences for rival accounts.",
+                "id": "discriminator",
+                "name": "Discriminating observation",
+                "narrative_impact": "Changes the inquiry rather than merely adding clues."
+              },
+              {
+                "description": "A person must decide what knowledge to share, with whom and at what cost.",
+                "id": "trust_boundary",
+                "name": "Access negotiation",
+                "narrative_impact": "Makes information access a character and relationship event."
+              },
+              {
+                "description": "Revisit a prior detail under a newly warranted interpretation.",
+                "id": "recognition_scene",
+                "name": "Recognition",
+                "narrative_impact": "Produces retrospective meaning and changes what action is reasonable."
+              },
+              {
+                "description": "A person can share, refuse or condition information for independent reasons.",
+                "id": "access_negotiation",
+                "name": "Negotiate access",
+                "narrative_impact": "Makes inquiry depend on a meaningful practical or relational choice."
+              },
+              {
+                "description": "Live accounts imply distinct observable consequences; a feasible check favors one, both or neither.",
+                "id": "prediction_check",
+                "name": "Test a prediction",
+                "narrative_impact": "Earns a bounded inference and can change the next viable action."
+              }
+            ],
+            "schema_version": 1,
+            "subgenre_profiles": [
+              {
+                "base_pack_id": "mystery",
+                "boundary_warnings": [
+                  "Do not substitute assertion for evidence."
+                ],
+                "description": "Competing accounts and earned recognition.",
+                "display_name": "Deductive mystery",
+                "evaluation_priorities": [
+                  "Distinct predictions and credible access."
+                ],
+                "preferred_framing": "investigative",
+                "preferred_narrative_engines": [
+                  "competing_accounts",
+                  "recontextualization"
+                ],
+                "primary_emotions": [
+                  "curiosity",
+                  "recognition"
+                ],
+                "profile_id": "deductive",
+                "resolution_expectations": [
+                  "A justified observation discriminates plausible accounts."
+                ]
+              },
+              {
+                "base_pack_id": "mystery",
+                "boundary_warnings": [
+                  "Knowledge does not automatically repair a relationship."
+                ],
+                "description": "The costs and limits of access to other people's knowledge.",
+                "display_name": "Relational mystery",
+                "evaluation_priorities": [
+                  "Knowledge states and relational cost."
+                ],
+                "preferred_framing": "intimate",
+                "preferred_narrative_engines": [
+                  "access_asymmetry",
+                  "competing_accounts"
+                ],
+                "primary_emotions": [
+                  "suspicion",
+                  "recognition"
+                ],
+                "profile_id": "relational",
+                "resolution_expectations": [
+                  "Revelation changes a person's understanding or choices."
+                ]
+              },
+              {
+                "base_pack_id": "mystery",
+                "boundary_warnings": [
+                  "Compatible evidence alone does not distinguish causes."
+                ],
+                "description": "Feasible tests, records and contested access produce inquiry progress.",
+                "display_name": "Procedural mystery",
+                "evaluation_priorities": [
+                  "Check differently predicted observations, independent access and the bounded inference actually warranted; separate timing from motive."
+                ],
+                "preferred_framing": "investigative",
+                "preferred_narrative_engines": [
+                  "competing_accounts",
+                  "adversarial_inquiry",
+                  "distributed_reconstruction"
+                ],
+                "primary_emotions": [
+                  "intellectual_satisfaction",
+                  "suspicion"
+                ],
+                "profile_id": "procedural_inquiry",
+                "resolution_expectations": [
+                  "A justified result changes a practical decision."
+                ]
+              }
+            ],
+            "version": "0.2.0"
+          },
+          "pack_id": "mystery",
+          "source_ref": "auteur.genre_packs:data/mystery/0.2.0.yaml",
+          "version": "0.2.0"
+        },
+        {
+          "content_hash": "cc43433c6b4eb5a23b86a26f1dbb05924064966a078cc4313b9895584c2a6e9c",
+          "knowledge": {
+            "audience_promises": [
+              {
+                "applicable_profiles": [],
+                "description": "Anticipate a credible unwanted possibility under meaningful uncertainty.",
+                "id": "dread",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "Experience a narrowing or transformation of safe options.",
+                "id": "vulnerability",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "Recognize something familiar whose changed meaning unsettles the prior world.",
+                "id": "uncanny",
+                "strength": "STRONG_DEFAULT"
+              }
+            ],
+            "boundary_rules": [
+              {
+                "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+                "id": "boundary_harm_without_value",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Establish a particular valued state before its distortion."
+              },
+              {
+                "description": "The threat changes rules solely to prolong danger.",
+                "id": "boundary_inconsistent_rule",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Distinguish unknown conditions from contradictory established behavior."
+              }
+            ],
+            "conflict_families": [
+              {
+                "description": "Learning what happens may itself threaten a person or relationship.",
+                "id": "truth_safety",
+                "name": "Truth versus safety"
+              },
+              {
+                "description": "A character must weigh proximity to what they value against the risks of remaining near it.",
+                "id": "attachment_protection",
+                "name": "Attachment versus protection"
+              }
+            ],
+            "core_conventions": [
+              {
+                "description": "Establish what safety, routine or relationship means before destabilizing it.",
+                "diagnostic_severity": "WARNING",
+                "id": "valued_normality",
+                "revision_direction": "Construct an ordinary moment worth losing.",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "description": "Constrain rather than erase all agency unless helplessness is the explicit artistic aim.",
+                "diagnostic_severity": "WARNING",
+                "id": "meaningful_options",
+                "revision_direction": "Expose at least one meaningful costly choice.",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "description": "Dread can intensify without adding an attack, explanation or spectacle.",
+                "diagnostic_severity": "WARNING",
+                "id": "quiet_dread",
+                "revision_direction": "Vary anticipation, sensory emphasis or knowledge access with events fixed.",
+                "strength": "OPTIONAL_TECHNIQUE"
+              }
+            ],
+            "description": "Craft lenses for dread, threatened value, distorted familiarity, costly responses, complicity and changing social safety; graphic intensity is not a requirement.",
+            "display_name": "Horror",
+            "emotional_targets": [
+              {
+                "default_weight": 1.0,
+                "description": "Threat becomes imaginable before its outcome is known.",
+                "id": "dread",
+                "name": "Dread"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A small deviation destabilizes the familiar without immediate explanation.",
+                "id": "unease",
+                "name": "Unease"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "Threat matters because something valued may be altered or lost.",
+                "id": "grief",
+                "name": "Grief and loss"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A protective action may implicate a person in an unwanted consequence.",
+                "id": "moral_dread",
+                "name": "Moral dread"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A trusted social practice or shared understanding becomes inaccessible.",
+                "id": "alienation",
+                "name": "Alienation"
+              }
+            ],
+            "escalation_patterns": [
+              {
+                "description": "Make a possible consequence legible before deciding whether it occurs.",
+                "id": "anticipation",
+                "name": "Escalate anticipation"
+              },
+              {
+                "description": "Change what formerly reliable actions can accomplish; keep consequences and rules consistent.",
+                "id": "loss_of_options",
+                "name": "Narrow safe options"
+              }
+            ],
+            "evaluation_rules": [
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+                "id": "evaluate_harm_without_value",
+                "name": "Harm without valued stakes",
+                "revision_direction": "Establish a particular valued state before its distortion.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "The threat changes rules solely to prolong danger.",
+                "id": "evaluate_inconsistent_rule",
+                "name": "Conveniently inconsistent threat",
+                "revision_direction": "Distinguish unknown conditions from contradictory established behavior.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+                "id": "evaluate_all_escalation",
+                "name": "Unvarying escalation",
+                "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate the risk in the contextual story, not from genre selection alone.",
+                "evidence_expectation": "Cite an actual mechanism, condition or scene; separate intended from realized effect.",
+                "explanation": "Every choice yields equivalent harm regardless of established conditions.",
+                "id": "evaluate_arbitrary_punishment",
+                "name": "Arbitrary punishment",
+                "revision_direction": "Specify distinct costs and remaining agency, unless helplessness is the declared aim.",
+                "severity": "WARNING"
+              }
+            ],
+            "failure_modes": [
+              {
+                "description": "Intensity increases but the threatened experience or relationship is not worth caring about.",
+                "diagnostic_severity": "WARNING",
+                "id": "harm_without_value",
+                "name": "Harm without valued stakes",
+                "revision_direction": "Establish a particular valued state before its distortion."
+              },
+              {
+                "description": "The threat changes rules solely to prolong danger.",
+                "diagnostic_severity": "WARNING",
+                "id": "inconsistent_rule",
+                "name": "Conveniently inconsistent threat",
+                "revision_direction": "Distinguish unknown conditions from contradictory established behavior."
+              },
+              {
+                "description": "Repeated shocks reduce contrast and exhaust the reader's anticipated possibilities.",
+                "diagnostic_severity": "WARNING",
+                "id": "all_escalation",
+                "name": "Unvarying escalation",
+                "revision_direction": "Use quiet, aftereffects or a different rendering of fixed events."
+              },
+              {
+                "description": "Every choice yields equivalent harm regardless of established conditions.",
+                "diagnostic_severity": "WARNING",
+                "id": "arbitrary_punishment",
+                "name": "Arbitrary punishment",
+                "revision_direction": "Specify distinct costs and remaining agency, unless helplessness is the declared aim."
+              }
+            ],
+            "framing_modes": [
+              "uncanny",
+              "intimate"
+            ],
+            "narrative_engines": [
+              {
+                "core_conflict": "The desire for safety or truth versus the cost of securing it.",
+                "description": "Actions that would normally protect, verify or escape carry a new consequence; the response itself can deepen exposure.",
+                "id": "costly_response",
+                "name": "Costly response"
+              },
+              {
+                "core_conflict": "Need for ordinary intimacy or routine versus new apprehension.",
+                "description": "A repeated ordinary detail changes standing, making a trusted practice or space uncertain.",
+                "id": "familiar_distortion",
+                "name": "Distorted familiarity"
+              },
+              {
+                "core_conflict": "Understanding a threat versus the ability to act on that understanding.",
+                "description": "A supernatural or natural pressure has enough consistent behavior for meaningful decisions while leaving some aspects unknown.",
+                "id": "bounded_rule",
+                "name": "Bounded threat rule"
+              },
+              {
+                "core_conflict": "Protecting a valued good versus participating in what threatens it.",
+                "description": "A locally reasonable protective action creates an unwanted obligation or consequence that shapes the next choice; distinguish culpability from coercion.",
+                "id": "complicity_feedback",
+                "name": "Complicity feedback"
+              },
+              {
+                "core_conflict": "Recognition and safety versus belonging and accommodation.",
+                "description": "People accommodate an unsettling condition for different intelligible reasons; individually plausible adaptations change what is publicly possible.",
+                "id": "collective_normalization",
+                "name": "Collective normalization"
+              },
+              {
+                "core_conflict": "A livable rule versus uncertainty after investigation.",
+                "description": "Feasible tests narrow a model of danger but leave meaningful uncertainty; keep known rules consistent.",
+                "id": "uncertain_boundary",
+                "name": "Uncertain boundary of safety"
+              }
+            ],
+            "pack_id": "horror",
+            "resolution_patterns": [
+              {
+                "description": "A threat ends or is escaped, but a meaningful cost persists.",
+                "id": "survive_changed",
+                "name": "Survival changed"
+              },
+              {
+                "description": "Resolve the immediate dramatic choice while leaving a bounded threat or altered understanding.",
+                "id": "open_dread",
+                "name": "Open dread"
+              }
+            ],
+            "revision_strategies": [
+              {
+                "description": "Hold the fictional event fixed and compare anticipation, focal access and aftereffect.",
+                "id": "separate_dread_harm",
+                "name": "Separate dread from added harm"
+              },
+              {
+                "description": "A trusted interaction can become precarious; preserve the partners' distinct agency rather than treating affection solely as threat fuel.",
+                "id": "horror_romance",
+                "name": "Compose with relationship craft"
+              },
+              {
+                "description": "Keep events and rules fixed; vary access to cost, formerly safe actions and valued relationships.",
+                "id": "dread_without_incident",
+                "name": "Dread without incident"
+              },
+              {
+                "description": "Compare protection with a credible refusal: what choice was available, what changed, who bears the cost? Do not infer guilt from coercion.",
+                "id": "complicity_counterfactual",
+                "name": "Complicity counterfactual"
+              },
+              {
+                "description": "A short story can end at changed meaning; a longer one needs changed safe options or social conditions, not repeated injury.",
+                "id": "finite_horror",
+                "name": "Finite versus serial horror"
+              }
+            ],
+            "scene_functions": [
+              {
+                "description": "Let the reader inhabit an ordinary trusted practice before the deviation.",
+                "id": "normal_before",
+                "name": "Valued normality",
+                "narrative_impact": "Makes the threatened value particular rather than abstract."
+              },
+              {
+                "description": "An attempted check or protective action changes risk or harms a valued relationship.",
+                "id": "costly_test",
+                "name": "Costly test",
+                "narrative_impact": "Converts epistemic desire into dramatic cost."
+              },
+              {
+                "description": "Show a familiar gesture that no longer has its former meaning.",
+                "id": "aftereffect",
+                "name": "Aftereffect",
+                "narrative_impact": "Preserves irreversible consequence without another escalation."
+              },
+              {
+                "description": "A group treats a disturbing practice as normal for specific reasons; an ordinary choice becomes costly.",
+                "id": "accommodation",
+                "name": "Cost of accommodation",
+                "narrative_impact": "Changes social safety without another incident."
+              },
+              {
+                "description": "Two feasible responses preserve different valued things, with costs that cannot both be avoided.",
+                "id": "protective_tradeoff",
+                "name": "Protective tradeoff",
+                "narrative_impact": "Creates dread through consequential choices."
+              }
+            ],
+            "schema_version": 1,
+            "subgenre_profiles": [
+              {
+                "base_pack_id": "horror",
+                "boundary_warnings": [
+                  "Ambiguity is not arbitrary contradiction."
+                ],
+                "description": "Familiar life made unreliable.",
+                "display_name": "Uncanny horror",
+                "evaluation_priorities": [
+                  "Valued normality and known conditions."
+                ],
+                "preferred_framing": "uncanny",
+                "preferred_narrative_engines": [
+                  "familiar_distortion",
+                  "bounded_rule"
+                ],
+                "primary_emotions": [
+                  "unease",
+                  "dread"
+                ],
+                "profile_id": "uncanny",
+                "resolution_expectations": [
+                  "Ordinary detail gains changed meaning; uncertainty can remain."
+                ]
+              },
+              {
+                "base_pack_id": "horror",
+                "boundary_warnings": [
+                  "Intensity without valued stakes is insufficient."
+                ],
+                "description": "Loss of safe intimacy and costly knowledge.",
+                "display_name": "Intimate dread",
+                "evaluation_priorities": [
+                  "Costly agency and meaningful aftereffect."
+                ],
+                "preferred_framing": "intimate",
+                "preferred_narrative_engines": [
+                  "costly_response",
+                  "familiar_distortion"
+                ],
+                "primary_emotions": [
+                  "dread",
+                  "grief"
+                ],
+                "profile_id": "intimate_dread",
+                "resolution_expectations": [
+                  "A choice changes the standing of an intimate practice."
+                ]
+              },
+              {
+                "base_pack_id": "horror",
+                "boundary_warnings": [
+                  "Do not treat all participants as uniformly culpable."
+                ],
+                "description": "Ordinary practices make recognition or resistance precarious.",
+                "display_name": "Social and institutional horror",
+                "evaluation_priorities": [
+                  "Inspect distinct reasons for accommodation, changes in social options, and who can refuse without assuming culpability."
+                ],
+                "preferred_framing": "intimate",
+                "preferred_narrative_engines": [
+                  "collective_normalization",
+                  "complicity_feedback"
+                ],
+                "primary_emotions": [
+                  "alienation",
+                  "moral_dread"
+                ],
+                "profile_id": "social_horror",
+                "resolution_expectations": [
+                  "A meaningful decision about adaptation alters a person's standing."
+                ]
+              }
+            ],
+            "version": "0.2.0"
+          },
+          "pack_id": "horror",
+          "source_ref": "auteur.genre_packs:data/horror/0.2.0.yaml",
+          "version": "0.2.0"
+        },
+        {
+          "content_hash": "67f429f64de5de3fae6dba2f26ecd7c33e7bed6c02f53a96cfcda4cc346d8ae6",
+          "knowledge": {
+            "audience_promises": [
+              {
+                "applicable_profiles": [],
+                "description": "Experience extraordinary capability as a consequential choice rather than mere spectacle.",
+                "id": "exceptional_agency",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "Understand what protecting, helping or confronting danger changes for other people.",
+                "id": "public_heroism",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "applicable_profiles": [],
+                "description": "Explore the relationship between a public role and the person who bears it.",
+                "id": "identity_tension",
+                "strength": "STRONG_DEFAULT"
+              }
+            ],
+            "boundary_rules": [
+              {
+                "description": "Increasing capability substitutes for changing choices and consequences.",
+                "id": "boundary_power_only",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Show new responsibilities, options and costs created by capacity."
+              },
+              {
+                "description": "Every private encounter exists to explain or reward the public role.",
+                "id": "boundary_role_only",
+                "strength": "BOUNDARY_WARNING",
+                "warning_message": "Construct independent pleasures and conflicts that still belong to the same person."
+              }
+            ],
+            "conflict_families": [
+              {
+                "description": "A capability can solve one problem while making another person's agency or safety more precarious.",
+                "id": "capacity_and_cost",
+                "name": "Capacity and cost"
+              },
+              {
+                "description": "Public obligations compete with ordinary desires; neither is automatically more real.",
+                "id": "role_and_life",
+                "name": "Role and life"
+              }
+            ],
+            "core_conventions": [
+              {
+                "description": "An exceptional act changes a valued state for particular people; power alone is not a complete payoff.",
+                "diagnostic_severity": "WARNING",
+                "id": "consequence",
+                "revision_direction": "Show what changed and who experiences the result.",
+                "strength": "STRONG_DEFAULT"
+              },
+              {
+                "description": "The public role and the person may diverge without implying one is automatically false.",
+                "diagnostic_severity": "WARNING",
+                "id": "role_person",
+                "revision_direction": "Construct ordinary activity and independent relationships beyond the role.",
+                "strength": "COMMON_PATTERN"
+              },
+              {
+                "description": "An impressive act need not establish moral goodness; deliberate misdirection or ambivalent heroism needs legible consequences.",
+                "diagnostic_severity": "WARNING",
+                "id": "heroic_subversion",
+                "revision_direction": "Separate reader admiration, character interpretation and ethical judgment.",
+                "strength": "INTENTIONAL_SUBVERSION_POINT"
+              }
+            ],
+            "description": "Craft knowledge for exceptional agency, public responsibility, identity and ordinary life. Supports heroic, ambivalent and revisionist postures without requiring parody, secret identity or a particular moral verdict.",
+            "display_name": "Superhero Fiction",
+            "emotional_targets": [
+              {
+                "default_weight": 1.0,
+                "description": "An extraordinary action transforms the reader's sense of what is possible.",
+                "id": "awe",
+                "name": "Awe"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "A consequential act displays a quality worth respecting, not just superior power.",
+                "id": "admiration",
+                "name": "Admiration"
+              },
+              {
+                "default_weight": 1.0,
+                "description": "An action can be impressive, necessary or attractive while its costs or motives remain troubling.",
+                "id": "ambivalence",
+                "name": "Ambivalence"
+              }
+            ],
+            "escalation_patterns": [
+              {
+                "description": "Change who is affected, what must be coordinated or what can be preserved rather than merely increasing power.",
+                "id": "responsibility_scale",
+                "name": "Scale of responsibility"
+              },
+              {
+                "description": "Change who knows which role and what that knowledge means; preserve prior actions and earned relationships.",
+                "id": "identity_recontext",
+                "name": "Identity recontextualization"
+              }
+            ],
+            "evaluation_rules": [
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "Increasing capability substitutes for changing choices and consequences.",
+                "id": "evaluate_power_only",
+                "name": "Power-only progression",
+                "revision_direction": "Show new responsibilities, options and costs created by capacity.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "Every private encounter exists to explain or reward the public role.",
+                "id": "evaluate_role_only",
+                "name": "Person reduced to role",
+                "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person.",
+                "severity": "WARNING"
+              },
+              {
+                "description": "Investigate whether this risk occurs in the contextual story, without presuming it from the genre label.",
+                "evidence_expectation": "Cite a concrete working mechanism, scene or missing condition; distinguish observed material from intended reader effect.",
+                "explanation": "A reveal retroactively treats every earlier meaningful experience as fake.",
+                "id": "evaluate_twist_erasure",
+                "name": "Identity twist erases characterization",
+                "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation.",
+                "severity": "WARNING"
+              }
+            ],
+            "failure_modes": [
+              {
+                "description": "Increasing capability substitutes for changing choices and consequences.",
+                "diagnostic_severity": "WARNING",
+                "id": "power_only",
+                "name": "Power-only progression",
+                "revision_direction": "Show new responsibilities, options and costs created by capacity."
+              },
+              {
+                "description": "Every private encounter exists to explain or reward the public role.",
+                "diagnostic_severity": "WARNING",
+                "id": "role_only",
+                "name": "Person reduced to role",
+                "revision_direction": "Construct independent pleasures and conflicts that still belong to the same person."
+              },
+              {
+                "description": "A reveal retroactively treats every earlier meaningful experience as fake.",
+                "diagnostic_severity": "WARNING",
+                "id": "twist_erasure",
+                "name": "Identity twist erases characterization",
+                "revision_direction": "Preserve genuine prior motives, actions and experiential value while changing interpretation."
+              }
+            ],
+            "framing_modes": [
+              "heroic",
+              "ambivalent"
+            ],
+            "narrative_engines": [
+              {
+                "core_conflict": "What can be done versus what should be done and who bears the cost.",
+                "description": "Exceptional capacity opens possibilities while creating obligations, limits or competing uses.",
+                "id": "power_responsibility",
+                "name": "Power and responsibility"
+              },
+              {
+                "core_conflict": "Protection, autonomy and disclosure versus accountability or trust.",
+                "description": "Different people encounter different public, private or hidden roles; information and relational access shape action.",
+                "id": "identity_access",
+                "name": "Identity and access"
+              },
+              {
+                "core_conflict": "Individual glory or control versus meaningful interdependence.",
+                "description": "Different capacities and decisions combine to accomplish something no single participant could guarantee.",
+                "id": "collective_heroism",
+                "name": "Collective heroism"
+              }
+            ],
+            "pack_id": "superhero",
+            "resolution_patterns": [
+              {
+                "description": "Resolve a public danger through meaningful action with intelligible costs and affected people.",
+                "id": "consequential_heroism",
+                "name": "Consequential heroism"
+              },
+              {
+                "description": "Complete a local heroic or relational trajectory without forcing a final moral verdict on the person.",
+                "id": "ambivalent_continuity",
+                "name": "Ambivalent continuity"
+              }
+            ],
+            "revision_strategies": [
+              {
+                "description": "Compare how the reader and different characters interpret the same act without treating praise as proof of goodness.",
+                "id": "separate_admiration_morality",
+                "name": "Separate admiration and moral standing"
+              },
+              {
+                "description": "Use fantasy wonder for extraordinary possibility, mystery for identity access and ordinary relational craft for private life; avoid making each register a disguise for the same payoff.",
+                "id": "superhero_fantasy_mystery",
+                "name": "Compose registers"
+              }
+            ],
+            "scene_functions": [
+              {
+                "description": "Exceptional capacity is used or withheld under a concrete competing responsibility.",
+                "id": "public_choice",
+                "name": "Public consequential choice",
+                "narrative_impact": "Makes agency and heroism intelligible beyond a power ranking."
+              },
+              {
+                "description": "The person pursues an ordinary desire or relationship outside their public role.",
+                "id": "private_register",
+                "name": "Private register",
+                "narrative_impact": "Develops the person independently of spectacle and public interpretation."
+              },
+              {
+                "description": "A later discovery changes how a prior public or private act is understood without making the prior experience unreal.",
+                "id": "recontextualized_role",
+                "name": "Recontextualized role",
+                "narrative_impact": "Allows identity mystery and moral complexity to coexist with genuine characterization."
+              }
+            ],
+            "schema_version": 1,
+            "subgenre_profiles": [
+              {
+                "base_pack_id": "superhero",
+                "boundary_warnings": [],
+                "description": "Public consequential action and interdependent agency.",
+                "display_name": "Heroic superhero epic",
+                "evaluation_priorities": [],
+                "preferred_framing": "heroic",
+                "preferred_narrative_engines": [
+                  "power_responsibility",
+                  "collective_heroism"
+                ],
+                "primary_emotions": [
+                  "awe",
+                  "admiration"
+                ],
+                "profile_id": "heroic_epic",
+                "resolution_expectations": []
+              },
+              {
+                "base_pack_id": "superhero",
+                "boundary_warnings": [],
+                "description": "Public and private roles with shifting moral and epistemic access.",
+                "display_name": "Identity-centered ambivalent superhero fiction",
+                "evaluation_priorities": [],
+                "preferred_framing": "ambivalent",
+                "preferred_narrative_engines": [
+                  "identity_access",
+                  "power_responsibility"
+                ],
+                "primary_emotions": [
+                  "ambivalence",
+                  "admiration"
+                ],
+                "profile_id": "identity_ambivalence",
+                "resolution_expectations": []
+              }
+            ],
+            "version": "0.1.0"
+          },
+          "pack_id": "superhero",
+          "source_ref": "auteur.genre_packs:data/superhero/0.1.0.yaml",
+          "version": "0.1.0"
+        }
+      ],
+      "selection_source": "story_vision_explicit_genre_packs_line",
+      "status": "ready",
+      "usage": "These are author-invited, reusable craft lenses, not accepted genre commitments. Use the relevant audience promises, emotional experiences, mechanisms, scene functions, conditions, failure modes and revision strategies to expand the story's possibilities. Explain which conditions produce a desired experience, and which creative costs matter. When several packs are selected, compare their compatibility and roles: reinforce, enable, constrain, contrast, create tension or converge. They need not all appear in the story. Do not equate pack concepts with story-specific nodes or events, force tropes, convert defaults into hard requirements, or claim actual reader responses. Respect accepted Identity and explicit author purpose; deliberate subversion and independent artistic experiences are legitimate. Treat the knowledge as provisional craft hypotheses, not evidence of quality."
+    }
+  },
+  "applied": null,
+  "request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+  "status": "ready"
+}

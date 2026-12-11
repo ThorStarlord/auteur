@@ -1,0 +1,55 @@
+[
+  {
+    "operation_id": "b48ec0803a7d4860a13431a0068f32dc",
+    "target_artifact_id": "beginner:workspace-c3-guidance-20261207:story_identity",
+    "candidate_id": "composed:da8d6ff03f96c519600e7b7e277e1eac9bd1f85de1d706eacc97b158e7289264",
+    "status": "started",
+    "error": "",
+    "command_id": "accept-c3-guidance-4",
+    "result": null,
+    "recorded_at": "2026-12-07T08:08:13.294826+00:00"
+  },
+  {
+    "operation_id": "b48ec0803a7d4860a13431a0068f32dc",
+    "target_artifact_id": "beginner:workspace-c3-guidance-20261207:story_identity",
+    "candidate_id": "composed:da8d6ff03f96c519600e7b7e277e1eac9bd1f85de1d706eacc97b158e7289264",
+    "status": "completed",
+    "error": "",
+    "command_id": "accept-c3-guidance-4",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-c3-guidance-20261207:story_identity",
+      "canonical_artifact_id": "story_identity",
+      "fingerprint": "sha256:dada872f67ac693fa2bfb29260c874012d5d7727557c7af899c9b625506ce482",
+      "milestone": "story_identity",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-07T08:08:13.310447+00:00"
+  },
+  {
+    "operation_id": "0d5a0d2717c147c9a30910fc49cac6d6",
+    "target_artifact_id": "beginner:workspace-c3-guidance-20261207:whole_story_structure",
+    "candidate_id": "workspace-c3-guidance-20261207:whole_story_structure:rev1:7bc474a99e5bccd6",
+    "status": "started",
+    "error": "",
+    "command_id": "accept-structure-c3-13",
+    "result": null,
+    "recorded_at": "2026-12-07T08:14:38.602314+00:00"
+  },
+  {
+    "operation_id": "0d5a0d2717c147c9a30910fc49cac6d6",
+    "target_artifact_id": "beginner:workspace-c3-guidance-20261207:whole_story_structure",
+    "candidate_id": "workspace-c3-guidance-20261207:whole_story_structure:rev1:7bc474a99e5bccd6",
+    "status": "completed",
+    "error": "",
+    "command_id": "accept-structure-c3-13",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-c3-guidance-20261207:whole_story_structure",
+      "fingerprint": "7bc474a99e5bccd6",
+      "milestone": "whole_story_structure",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-07T08:14:38.602314+00:00"
+  }
+]

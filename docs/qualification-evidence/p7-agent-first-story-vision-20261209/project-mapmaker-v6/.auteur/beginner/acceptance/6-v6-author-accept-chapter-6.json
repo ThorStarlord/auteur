@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 6,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "The sibling and mapmaker prepare to share the bounded route; their conversation leaves the sibling?s private need open while clarifying what the chart can support.",
+      "tension": 5
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "3212cb6f62e373b1f9efc1410fd614967f031ce44f5c8988fbafc8324de5808a",
+  "chapter_index": 6,
+  "command_id": "v6-author-accept-chapter-6",
+  "status": "complete"
+}

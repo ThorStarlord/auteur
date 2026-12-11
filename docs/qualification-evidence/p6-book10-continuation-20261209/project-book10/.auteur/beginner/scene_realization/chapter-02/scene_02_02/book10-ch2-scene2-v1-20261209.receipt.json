@@ -1,0 +1,22 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "accepted",
+  "workspace_id": "book10-p6-continuation",
+  "chapter_index": 2,
+  "scene_id": "scene_02_02",
+  "command_id": "book10-ch2-scene2-v1-20261209",
+  "request_id": "scene_02_02-book10-ch2-scene2-v1-20261209:16dc9adf44fab34d",
+  "request_sha256": "16dc9adf44fab34db224d31081a5266a14c94a66ab4c7f8b5230b67603b4476a",
+  "outline_sha256": "sha256:371e4d91dbb855c9de5f72dbde5820dcdc15691bbd0d812660ce6310a5f7a0ab",
+  "chapter_sha256": "6859d1682bb1d65d1c26b312e68161c8000f0dcc2892744e785654e38f5b39ea",
+  "excerpt_sha256": "137e74d88a01a5f2784c278f46a4d991dde650357afb24609c19e26b83b322a7",
+  "source_excerpt": "He took a small step under the stairs and looked up without reaching. The angle made the beam edge easy to see from below. He described a slight adjustment of the sensor head, a few degrees toward the open landing. It might extend coverage to the rail without changing the timer. He could make that adjustment now, then leave the result for a separate check.\n\n\"One small change,\" Nessa said. \"Then I want to test my own movement once. If it still misses, we stop and decide what to ask next.\"\n\n\"That makes sense,\" he said. He did not turn the small request into permission to survey the rest of the building. He moved the head a little and tightened the retaining screw. His hand blocked the red point for a moment. When he stepped back, the lens faced a fraction farther toward the landing.\n\n\"I have not proved it yet,\" he said. \"It needs the same check you just showed me.\"\n\nNessa looked at the light, then at the place on the floor where it had gone dark. She wanted the repair to work. Wanting it did not make the result true. The worker could have offered another adjustment, but he waited.\n\n\"Leave it there for now,\" she said. \"I'll test it once after you've gone. If the light holds at that point, that's enough for this visit.\"\n\nThe worker gathered his tools. He asked whether she wanted the door left open while he walked out; she said no, and he used the stairs. Nothing about the check required a name or a schedule. Inez remained beside her door, quiet while the footsteps faded below.\n\nAt the landing, the sensor's red point still showed beneath the beam. The light stayed on. That only told Nessa the fixture had power and the timer had not expired. She returned to the lower step, but did not begin the retest while Inez was still there. The permission she had given the worker covered his check; it did not make the next movement a shared task.\n\nInez waited until Nessa turned toward her. \"Do you want me to stay?\"\n\n\"No. Thank you for coming out.\"\n\nInez nodded and went inside. She did not ask about the interview. Their earlier answer had been allowed to remain an answer for that evening, not a promise of another conversation. Nessa did not have to reopen it because the landing had brought them together again.\n\nShe waited until the door clicked shut. Then she walked from the lower step to the clear approach. The light held. She crossed the last few feet and stopped at the grout line. For a breath it stayed bright above her. The sensor's red point seemed to catch the new angle, but the timer had not yet run its full course.\n\nNessa kept her hand on the rail. She would wait, then decide whether the light had changed. The adjustment was small enough to describe. Its result was still ahead of her.",
+  "request_file": "book10-ch2-scene2-v1-20261209.request.json",
+  "response_file": "book10-ch2-scene2-v1-20261209.response.json",
+  "candidate_file": "book10-ch2-scene2-v1-20261209.candidate.yaml",
+  "response_sha256": "5d6dd16783006e7db23a185639df43c211a1fa5ffc296a9268d00f371664fc25",
+  "candidate_sha256": "ddd8eeaed02da0b6a51211fcb6ecda9131885bdf5566b8e9e11b3a5381abb634",
+  "candidate_status": "ready",
+  "accepted_content_hash": "sha256:ca0b7d7ec13b98e02ecb44b9f691700e7d1220407378b0868d483af340187328",
+  "accepted_revision": 1
+}

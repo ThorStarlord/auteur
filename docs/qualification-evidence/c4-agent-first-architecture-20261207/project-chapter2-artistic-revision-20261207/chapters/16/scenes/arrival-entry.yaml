@@ -1,0 +1,42 @@
+id: scene_16_02
+chapter_id: chapter_16
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ arrival-entry\ncanonical_scene_id: scene_16_02\naccepted_plan_path: chapters/16/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_16\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:a268d620706083c67f08a83c43a3ca86410162a2589a706866a0b2aa1a9b6b37\nplan_request_id:\
+  \ chapter-16-plan-c4-chapter16-plan-20261208:64abf7f1a930f078\nplan_request_sha256:\
+  \ 64abf7f1a930f0783611032d0868c5402d1d36bb975f8cf1d1c5717529b4f83b\nscene_plan:\n\
+  \  scene_id: arrival-entry\n  pov_character: Lysa\n  location: ferry landing beyond\
+  \ the harbor\n  summary: The ferry reaches its landing without incident. The master\
+  \ records the\n    arrival and the correction he ordered; Lysa records the crossing's\
+  \ end in her\n    own account. The passengers can be relieved that this trip is\
+  \ over, but neither\n    record turns one completed passage into proof about the\
+  \ chart, its history, or\n    a later crossing.\n  key_events:\n  - The vessel reaches\
+  \ its landing and the passengers disembark without a route-related\n    incident.\n\
+  \  - The master enters the arrival and his earlier course correction in his ledger.\n\
+  \  - Lysa records that this crossing ended without incident, keeping her observation\n\
+  \    separate from the master's decision record.\n  - The completed trip answers\
+  \ what happened this time but leaves the chart's origin\n    and future route safety\
+  \ unresolved.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 5\n  emotional_tone: provisional relief\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

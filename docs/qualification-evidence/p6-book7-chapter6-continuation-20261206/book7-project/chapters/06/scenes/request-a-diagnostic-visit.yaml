@@ -1,0 +1,30 @@
+id: request-a-diagnostic-visit
+chapter_id: chapter_06
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, request desk
+goal: Obtain current permission for a qualified diagnostic inspection of the collar
+  attachment.
+opposition: The pressure-phase window has ended, and the new inspection would require
+  separate authority and a narrower purpose.
+turn: The current equipment authority accepts the fresh request but limits it to one
+  monitored diagnostic visit with no adjustment.
+decision: Mara records the new scope, interval, and stop condition without treating
+  the grant as permission for later work.
+outcome: One separate inspection visit is authorized; it has not yet occurred and
+  creates no standing access.
+knowledge:
+- The earlier pressure-phase window ended after its stated interval.
+- The new authority applies only to one qualified diagnostic visit of the collar and
+  its attachment.
+- No repair or adjustment is authorized by the new grant.
+emotional_changes:
+- 'Mara: uncertainty about whether a next step is available -> cautious readiness
+  to ask a narrower question'
+- 'Davin: worry that access might be inferred from a prior grant -> confidence in
+  a fresh, written scope'
+arc_realizations:
+- Mara seeks a qualified inspection rather than claiming to know the cause.
+- Davin records the exact edge of the new permission.

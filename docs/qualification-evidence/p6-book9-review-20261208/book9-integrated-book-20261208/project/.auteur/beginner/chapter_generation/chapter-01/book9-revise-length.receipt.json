@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book9-revise-length",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book9-revise-length",
+  "source_fingerprint": "7ad565f9718213b9d55aef377daeec591f8b2dde35e0842b2d46680f5d87adfc",
+  "request_id": "chapter-01-book9-revise-length:6892cd4dc3ac0be5",
+  "request_sha256": "6892cd4dc3ac0be55c95fa8d79723853b32b7ac702a8f56f198065c43d61488b",
+  "artistic_goal": "Expand the Working draft to the Blueprint's 4,000–6,000 word range; preserve the five scenes, existing clue chain, performer privacy, and Nessa's control.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "04e22258532dd39a3726e7ff5896f0379c90d898d80f1c0cb719cfec9a4e0f72",
+  "response_sha256": "dc0be03fedbf8a4421a461c3bf8d1c8a8e0b5a653b76ec91856b166f8ef99255",
+  "response_file": "book9-revise-length.response.json",
+  "provider": "host-agent/active-codex-session/GPT-6",
+  "elapsed_seconds": null
+}

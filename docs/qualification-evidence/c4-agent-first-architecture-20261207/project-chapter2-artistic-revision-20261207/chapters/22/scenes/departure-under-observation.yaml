@@ -1,0 +1,59 @@
+id: scene_22_02
+chapter_id: chapter_22
+status: incomplete
+narrative_position: 2
+story_time: at_the_next_departure_bell
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_22_01
+pov_character_id: lysa
+participants:
+- lysa
+- master
+- crew_member
+- survey_clerk
+- passengers
+goal:
+  actor_id: lysa
+  objective: Choose whether to travel under the master's present decision without
+    presenting the voyage as proof about the old chart.
+  rationale: Her signed note is public and passengers may treat boarding as a broader
+    endorsement.
+opposition:
+  source_id: external
+  pressure: The departure window is closing while public suspicion invites Lysa to
+    make a promise beyond her evidence.
+  rationale: A visible action can be misread as a verdict about the historical record.
+turn:
+  type: decision
+  event: The master records the present observation and orders one crossing on his
+    own authority.
+  impact: The immediate delay ends for this crossing while the historical inquiry
+    remains unresolved.
+decision:
+  actor_id: lysa
+  choice: Board after the master calls the crossing, while keeping her signed account
+    limited to its stated evidence.
+  rationale: She accepts the public consequence of traveling under the current decision
+    without claiming the old line was safe.
+outcome:
+  result: partial
+  knowledge_added:
+  - The master made this departure decision from the outer-post observation for the
+    current window.
+  - The ferry departed under the master's recorded decision.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The immediate delay ends for one crossing.
+  - The crossing does not establish the pale line's historical cause, maker, or general
+    safety.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: 'Location: ferry quay and ferry. Source scene: departure-under-observation
+  in the accepted Chapter 22 plan. The master''s decision remains operationally authoritative.'
+tags: []

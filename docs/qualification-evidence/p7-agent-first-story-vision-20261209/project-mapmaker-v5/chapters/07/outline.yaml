@@ -1,0 +1,50 @@
+scope: chapter
+chapter_index: 7
+chapter_summary: At the crossing festival, participants press for a complete route
+  as the next tide arrives; the mapmaker and sibling lead a shared choice based only
+  on supported marks.
+scenes:
+- scene_id: tide-choice
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: With the next tide arriving and participants waiting, disagreement sharpens
+    over whether the old route can be followed as drawn; the mapmaker separates supported
+    marks from the blank continuation.
+  key_events:
+  - Face the time bound of the next tide
+  - Decline to certify the unsupported continuation
+  - Keep the decision within observed evidence
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 9
+  emotional_tone: urgent shared choice
+- scene_id: bounded-crossing
+  pov_character: Mapmaker
+  location: coastal chart room or crossing festival setting
+  summary: The mapmaker and sibling guide the festival by the portion supported by
+    the record and stop where the chart no longer establishes a route.
+  key_events:
+  - Use only the supported segment
+  - Make the stopping point explicit
+  - Do not infer why the chart has gaps
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 9
+  emotional_tone: urgent shared choice
+arc_pushes:
+- The main thread moves from private checking toward a bounded shared choice without
+  claiming the unknown cause or motive.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart?s cause and the sibling?s private need remain unresolved.
+- rule: Use only evidence-supported route information
+  how_honored: The mapmaker labels supported marks and leaves unsupported stretches
+    open.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 9
+thematic_reinforcement: The chapter distinguishes what the record can support from
+  what remains open; it supplies no cause for the chart gaps or private motive for
+  the sibling.
+conflict_report: null
+index: 7

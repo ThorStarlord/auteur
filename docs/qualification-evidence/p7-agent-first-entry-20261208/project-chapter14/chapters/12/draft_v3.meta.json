@@ -1,0 +1,15 @@
+{
+  "chapter_index": 12,
+  "draft_version": 3,
+  "status": "working",
+  "candidate_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+  "generation_request_id": "chapter-12-p7-ch12-punctuation-repair-v1:8e64eea3127f5cfc",
+  "generation_request_sha256": "8e64eea3127f5cfc823e24003fb65103545faf7e0f51fdd4e8a60365005f182d",
+  "generation_response_sha256": "56e7cdb82c3324d91b3e5c5426391e5f1ff8d4a8d1e6aba11452387108333d13",
+  "generation_source_fingerprint": "c8d383542b647e8a81d49e1c5ce7ea73599ee46c27ee83b138fc9ea6eed75783",
+  "upstream_fingerprint": "3b37dac5aa7848bdb7dac22055d337735f3f73e3c9bc78d6669832eb7853010d",
+  "generation_backend": "host-agent",
+  "generation_runtime": "Codex host agent",
+  "generation_model": "GPT-6.2",
+  "generation_revision_draft_version": 2
+}

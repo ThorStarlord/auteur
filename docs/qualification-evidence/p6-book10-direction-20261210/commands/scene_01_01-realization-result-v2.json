@@ -1,0 +1,106 @@
+{
+  "completed": {
+    "chapter_index": 1,
+    "scene_id": "scene_01_01",
+    "command_id": "glass-hour-scene_01_01-realization",
+    "candidate": {
+      "id": "scene_01_01",
+      "chapter_id": "chapter_01",
+      "status": "ready",
+      "narrative_position": 1,
+      "story_time": "fourth evening, late afternoon",
+      "temporal_relation": {
+        "parallel_with": [],
+        "follows_scene": null
+      },
+      "pov_character_id": "nessa_flores",
+      "participants": [
+        "nessa_flores"
+      ],
+      "goal": {
+        "actor_id": "nessa_flores",
+        "objective": "Understand the returning stripe without turning its direction into evidence about a resident.",
+        "rationale": null
+      },
+      "opposition": {
+        "source_id": "external",
+        "pressure": "The changing light and apparent endpoint make several causes plausible before Nessa can distinguish them.",
+        "rationale": null
+      },
+      "turn": {
+        "type": "discovery",
+        "event": "The stripe returns near the same late hour while sunlight passes through the lobby sightline.",
+        "impact": "Nessa has a repeatable observation and a physical route to examine, but no identified cause."
+      },
+      "decision": {
+        "actor_id": "nessa_flores",
+        "choice": "Observe the empty lobby, glass, and rail rather than checking anyone?s door or routine.",
+        "rationale": null
+      },
+      "outcome": {
+        "result": "partial",
+        "knowledge_added": [
+          "The lobby stripe has appeared at nearly the same late hour on several evenings and seems to approach the locked door from the elevator viewpoint.",
+          "Ribbed courtyard glass and the stair rail lie between the sunlight and the painted lobby wall."
+        ],
+        "knowledge_questioned": [],
+        "emotional_shifts": {},
+        "consequences": [
+          "This records only Nessa?s visible observations and leaves the cause open."
+        ],
+        "arc_beats_realized": []
+      },
+      "entry_state": {
+        "knowledge": [],
+        "emotional": {
+          "curiosity": {
+            "state": "unease held in check",
+            "intensity": "moderate",
+            "rationale": null
+          }
+        }
+      },
+      "exit_state": {
+        "knowledge": [
+          {
+            "what": "The lobby stripe has appeared at nearly the same late hour on several evenings and seems to approach the locked door from the elevator viewpoint.",
+            "how_known": "perceived",
+            "degree": "probable",
+            "source": "chapter_position"
+          },
+          {
+            "what": "Ribbed courtyard glass and the stair rail lie between the sunlight and the painted lobby wall.",
+            "how_known": "perceived",
+            "degree": "certain",
+            "source": "chapter_position"
+          }
+        ],
+        "emotional": {
+          "curiosity": {
+            "state": "unease held in check by curiosity",
+            "intensity": "moderate",
+            "rationale": null
+          }
+        }
+      },
+      "realizes_arc_beats": [],
+      "setups_created": [],
+      "payoffs_triggered": [],
+      "notes": "This records only Nessa?s visible observations and leaves the cause open.",
+      "tags": []
+    },
+    "candidate_status": "awaiting_author_acceptance",
+    "candidate_sha256": "a26c858b9c000bd259b24bdae1c04e886602696b5a7e00ede661d6630c1da786",
+    "replayed": false
+  },
+  "accepted": {
+    "chapter_index": 1,
+    "scene_id": "scene_01_01",
+    "accepted": true,
+    "replayed": false,
+    "revision": 1,
+    "content_hash": "sha256:661708d81bbd1938634a09b89bffa56ed54bc5d153ab52681d13c2d213ddc288",
+    "health": "valid",
+    "freshness": "fresh"
+  }
+}

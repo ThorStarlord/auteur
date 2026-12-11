@@ -1,0 +1,53 @@
+{
+  "recomposition_id": "book_recomposition_book_publication_cd40a22ae432da41",
+  "artifact_type": "book_reconciliation_recomposition",
+  "authority": "derived",
+  "lifecycle": "proposed",
+  "role": "reconciliation_recomposition",
+  "canonical": false,
+  "book_expression_id": "book_01:expression_v002:recomposition",
+  "source_book_expression": "book_01:expression_v002",
+  "source_book_revision": 2,
+  "content_hash": "sha256:ad66d2c74ff5f03087e6b3a00ef9fbff1547109e4e884410ae6569c553668aae",
+  "title_rendering": "The Glass Hour",
+  "separator": "---",
+  "order": [
+    "chapter_01"
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chapter_01",
+      "chapter_expression_id": "chapter_01:expression_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:885fbe028f6a5a339e16e2415e2ca58d9a5c783b6a2d8f3478d9c90bb847fb07"
+    }
+  ],
+  "insertions": [],
+  "source_pointers": {
+    "chapters": [
+      {
+        "chapter_id": "chapter_01",
+        "pointer_id": "chapter_01:expression_v001"
+      }
+    ],
+    "book_owned": {
+      "separator_pointer_id": null,
+      "order_pointer_id": null,
+      "title_rendering_pointer_id": null,
+      "inserted_material_pointer_ids": []
+    }
+  },
+  "inspection_id": "inspection_20261210231410992346",
+  "publication_id": "book_publication_cd40a22ae432da41",
+  "recomposed_at": "2026-12-10T23:14:19.548675+00:00",
+  "provenance": {
+    "method": "pointer_based_recomposition",
+    "transformation": {
+      "id": "expression.recompose_book_from_accepted_sources",
+      "version": 1
+    },
+    "book_revision_at_approval": [],
+    "validation_status": "fresh",
+    "accepted_book_pointer_changed": false
+  }
+}

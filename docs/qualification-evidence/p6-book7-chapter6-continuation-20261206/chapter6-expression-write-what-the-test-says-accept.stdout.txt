@@ -1,0 +1,45 @@
+{
+  "candidate_id": "write-what-the-test-says:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "write-what-the-test-says",
+    "revision": 1,
+    "content_hash": "sha256:563d162060a8c1b01815f0dc906ff48879ee15fca20a6e84227e1127a78052c2",
+    "path": "chapters\\06\\scenes\\write-what-the-test-says.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:daad23ea743156a53b3ec0489c65263c110b8808b66c85b28802224799395937"
+  },
+  "expression_constraints": {
+    "pov": "Davin",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Draft a public note that names the two references and avoids turning movement into a diagnosis.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:b226c241e27c932371d50fd573c1c7e2e89b0ce111febd93c2182962337b4344",
+  "generated_at": "2026-12-06T17:54:31.306913+00:00",
+  "accepted_at": "2026-12-06T17:55:31.719002+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

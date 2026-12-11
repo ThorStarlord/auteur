@@ -1,0 +1,39 @@
+candidate_id: shared-copy-kept:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: shared-copy-kept
+  revision: 1
+  content_hash: sha256:a7dd38aa525eeba4a25db814671abbb50c89ef6ed58d19adbfd8cbd180ee23fb
+  path: chapters\08\scenes\shared-copy-kept.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: active-agent-local
+  model: local-session
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:ddfd2ef5c3981057143e15f3d8fd1e5057e871ca4ce40405f64902f93a546c1a
+generated_at: '2026-12-10T17:40:02.133469+00:00'
+accepted_at: '2026-12-10T17:40:04.117862+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

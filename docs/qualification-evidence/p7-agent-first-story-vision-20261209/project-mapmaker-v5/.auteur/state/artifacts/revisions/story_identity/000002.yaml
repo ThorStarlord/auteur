@@ -1,0 +1,15 @@
+artifact_id: story_identity
+artifact_type: story_identity
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:d41ce51b62eb2a43b70ce8264d370f7ecc35fb97d012b4c451cb87445e428495
+dependencies: []
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-10T13:40:09.500279+00:00'
+accepted_by: beginner-workspace
+rationale: Accepted composed Beginner Workspace StoryIdentity

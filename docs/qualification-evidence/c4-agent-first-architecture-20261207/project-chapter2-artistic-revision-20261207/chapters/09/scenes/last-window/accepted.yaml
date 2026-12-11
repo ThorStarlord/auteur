@@ -1,0 +1,39 @@
+candidate_id: last-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: last-window
+  revision: 1
+  content_hash: sha256:f539d707072516edbd957a3adfe3f6ee60abd2b082042a2ce953bf6417f5075e
+  path: chapters\09\scenes\last-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:c4736c575c87ca289b8104a06e60c064c9d3a89541d7402fa69a2d6e32675894
+generated_at: '2026-12-08T01:57:24.464987+00:00'
+accepted_at: '2026-12-08T01:57:25.528548+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

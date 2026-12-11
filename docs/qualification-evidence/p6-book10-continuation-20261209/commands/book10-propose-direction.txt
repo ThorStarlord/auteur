@@ -1,0 +1,11 @@
+auteur.exe : H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: 
+UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+No linha:69 caractere:277
++ ... '; $output=(& $exe series journey propose-book --input $input $proj 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (H:\GithubReposi...ent "BaseModel":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  class StructuredConstraint(BaseModel):
+Book 10 Direction proposal saved.
+Proposal ID: book-direction-ae287e6d638e4c7e89337fd0e7e3c53c

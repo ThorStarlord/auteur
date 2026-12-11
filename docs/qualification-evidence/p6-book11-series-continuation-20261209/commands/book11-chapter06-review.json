@@ -1,0 +1,32 @@
+{
+  "chapter_index": 6,
+  "source_draft": "draft_v1.md",
+  "draft_version": 1,
+  "draft_sha256": "a2c3c72b41da2f84f63ffd1180fd2a8eb2b995e1c9548e66ebe13e978ae8b513",
+  "production_status": "candidate_draft",
+  "accepted": false,
+  "review_artifact": null,
+  "review_available": false,
+  "review_error": "review artifact missing for draft_v1",
+  "blocking_findings": [],
+  "warnings": [],
+  "plan_alignment": {
+    "status": "unobservable",
+    "planned_scene_count": 2,
+    "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+  },
+  "accepted_input_refs": [],
+  "revision_options": [
+    "keep_and_reconcile",
+    "accept_deliberate_divergence",
+    "revise"
+  ],
+  "recommended_next_action": "Review the draft before keeping or revising it.",
+  "stale": false,
+  "review_stale": false,
+  "review_action_ready": true,
+  "creative_discoveries": [],
+  "reconciliation_available": false,
+  "repository_head_before_source_commit": "b0d64f799d9bd60fb409c05f85eb84dd0593a2b6",
+  "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+}

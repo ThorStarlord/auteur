@@ -1,0 +1,70 @@
+{
+  "record": "p6-book7-editorial-revision",
+  "date": "2026-12-07",
+  "responsibility": "Close the retained Book 7 C7 evidence gap with one source-bound final-Scene revision, accepted Chapter composition, exact Book reconciliation, Book acceptance, and local HTML/EPUB exports.",
+  "source": {
+    "head": "c2a3a262f2d67835cbd828a240d400ad92e99992",
+    "branch": "codex/series-book7-20261206",
+    "pull_request": 703,
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "installed_wheel_sha256": "a117b012e6c245ebfb8e05afde5d8f6c283e058496c12db6f5239e6bf647cb67",
+    "python": "3.12.8"
+  },
+  "authoring": {
+    "disposable_project": "C:/Users/Admin/AppData/Local/Temp/auteur-book7-editorial-revision-20261207-c2a3a262/project",
+    "scene_candidate": "close-the-local-account:prose_v003",
+    "executor": "host-agent",
+    "scene_lifecycle": "accepted",
+    "scene_accepted_by": "delegated-simulated-author",
+    "chapter_expression": "chapter_25:expression_v004",
+    "chapter_expression_lifecycle": "accepted",
+    "book_expression": "book_01:accepted_v028",
+    "accepted_book_revision": 28,
+    "accepted_pointer_id": "accepted_book_pointer_6e38c3703271ccf3",
+    "superseded_provenance": "Scene prose_v002 was initially recorded as human-authored although authored by the host agent. It remains immutable historical evidence; prose_v003 carries the correct host-agent executor metadata and its accepted Chapter/Book path supersedes the earlier Book revision."
+  },
+  "reconciliation": {
+    "inspection_id": "inspection_20261207134928255995",
+    "plan_id": "book_application_set_94884384f1d98723",
+    "publication_id": "book_publication_94884384f1d98723",
+    "recomposition_id": "book_recomposition_book_publication_94884384f1d98723",
+    "comparison_id": "book_comparison_fb0798d3d49b9b47273714b826a96c93",
+    "acceptance_id": "book_acceptance_f48db71be38c33d5a6d6cc35e05a9de8",
+    "completion_id": "book_completion_75d691bb710d9649df7dd38b176a1b8f",
+    "external_manuscript_sha256": "sha256:0ad9a10f7099b8f15a30e98b2122351c2aa7f2294f71b2e454828de2e3fce18b",
+    "exact_match": true,
+    "residual_counts": {
+      "exact_match": 27,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 0,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    }
+  },
+  "local_exports": {
+    "formats": [
+      "markdown",
+      "html",
+      "epub"
+    ],
+    "epub_testzip": null,
+    "epub_first_entry": "mimetype",
+    "chapter_xhtml_count": 25,
+    "revised_sentence_present_in_markdown_html_epub": true
+  },
+  "artifact_sha256": {
+    "scene-v003.md": "f085ea730978f066155d47472525e254ee998a6a34ad370f83bba3e8aeb9f222",
+    "scene-v003.yaml": "1423e76614e6ea79a9ea5f0d46ae8679706b1d3f3029fe3df6451771eb414b3e",
+    "chapter-expression-v004.md": "2b74cade87bb5e8b347a4284d2a3870d10d984e6982d11986ce021032a2ef22f",
+    "chapter-expression-v004.yaml": "f2b10680a6344d7fcce0b76b9dd95045a9259548f292281f48d5b11faf46e87e",
+    "source-book-v027-marked.md": "9c81eb5759af9b79e7d90113411824a7c703e7db6fbaf1d1c06e1f9c19a1440f",
+    "accepted-book-v028.md": "7249b335d9442ce5d0ba6d66e87a672b64a5889c79f19c6d79d2d38e337e1add",
+    "book.html": "b616ae84223ad19a7857f7edbd7831273582a3023e0591fb4c048ede7b397976",
+    "book.epub": "fe03e0ae9d1452b0fd74bb6258192c9d07e22c114e08a85cd448a63f542059b7",
+    "comparison.yaml": "f4b864610eb7064b8622d7a799bf1179dcf047cab32be3314c25d911c29def49",
+    "acceptance.yaml": "a96b1f87a4461ba1ae07a72f0d29114f310fe5e9cdd89879e4ed4ba4353871c8",
+    "completion.yaml": "59e06ddd225b380cd722a3f041a7f1f6dd00366d493f928e26f48bfdae9f41dd"
+  },
+  "claim_ceiling": "A disposable Book 7 achieved the specific C7 acceptance observation: a materially revised final Scene was explicitly accepted through Scene and Chapter owners, the resulting Book 28 matched all 25 accepted Chapter Expressions with 27 exact comparison matches and zero residuals, the Book was accepted/completed, and local Markdown/HTML/EPUB outputs were verified. This does not establish overall C7/M4/M6 completeness, whole-product qualification, human UX evidence, independent creative-effectiveness evidence, L3 regression, or release qualification."
+}

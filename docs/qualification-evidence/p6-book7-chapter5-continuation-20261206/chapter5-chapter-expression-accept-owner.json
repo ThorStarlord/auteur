@@ -1,0 +1,17 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "argv": [
+    "expression",
+    "accept-chapter",
+    "chapter_05:expression_v001",
+    "--project",
+    ".",
+    "--by",
+    "delegated-simulated-author"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 2725,
+  "stdout_sha256": "2ac1dba39c303435c523d5391e0587ac730cd6f32f9232bdc89c6c045d712867",
+  "stderr_bytes": 246,
+  "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+}

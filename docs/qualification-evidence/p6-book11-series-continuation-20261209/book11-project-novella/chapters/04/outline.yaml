@@ -1,0 +1,121 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: Inez moves from comparing the instruments to testing whether the
+  visible neighboring parapet marks a meaningful change in the air. A single ground-level
+  comparison near that edge strengthens the location question but leaves timing unresolved,
+  forcing her to choose between a convenient diagnosis and one final bounded inquiry.
+scenes:
+- scene_id: scene-04-01
+  pov_character: Inez Vale
+  location: shared courtyard
+  summary: Inez lays her dated observations onto a hand-drawn plan of the courtyard,
+    gate, public walkway, and visible parapet edge. The arrangement makes a local
+    turn plausible, but the readings were not simultaneous; when she tries to label
+    the vane faulty, she recognizes that the phrase could turn an incomplete comparison
+    into needless work.
+  key_events:
+  - Inez places each recorded direction beside the location and time where she observed
+    it.
+  - She sketches the visible parapet edge from the shared courtyard without entering
+    the roof or maintenance area.
+  - A line linking the open walkway reading with the courtyard curl seems persuasive,
+    but she marks it as a hypothesis because timing remains uncontrolled.
+  - She writes and then crosses out a tentative vane-fault label, preserving the difference
+    between an observation and an actionable claim.
+  character_state_changes:
+  - character: Inez Vale
+    field: interpretation of the mismatch
+    before: The vane and courtyard ribbon disagree, and several physical explanations
+      remain possible.
+    after: The neighboring parapet is a testable location hypothesis, while the evidence
+      still does not support calling the vane faulty.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: concentrated uncertainty
+- scene_id: scene-04-02
+  pov_character: Inez Vale
+  location: adjoining public walkway and shared courtyard threshold
+  summary: Inez makes one bounded comparison with the same hand-held ribbon at a low,
+    steady height, following the public ground-level line nearest the visible parapet
+    edge and then the courtyard threshold. The ribbon turns inward near the threshold,
+    sharpening the spatial question without controlling for a changing gust.
+  key_events:
+  - Inez chooses one public-ground position from which the parapet edge and courtyard
+    threshold remain visible.
+  - She uses only the same hand-held ribbon and notebook, keeps the ribbon below window
+    height, and records each observation by place and time.
+  - The ribbon streams on the open side and curls toward the courtyard wall at the
+    threshold; Inez records the sequence without calling it proof of a local eddy.
+  - She recognizes that another uncontrolled repeat would not settle the timing question,
+    and commits to one final, finite comparison before making any claim about a repair
+    or cause.
+  - She leaves Nessa out of the inquiry and assigns no continuing observation task
+    to herself or anyone else.
+  character_state_changes:
+  - character: Inez Vale
+    field: investigative commitment
+    before: She has a plausible spatial hypothesis but no fair way to separate it
+      from timing.
+    after: She chooses one final bounded comparison of the suspected boundary and
+      accepts that the result may remain inconclusive.
+  arc_advancements:
+  - character: Inez Vale
+    milestone_touched: The point of no return.
+    delta_pct: 25
+  estimated_tension: 7
+  emotional_tone: determined restraint
+arc_pushes:
+- Inez shifts from treating the mismatch as a possible instrument fault to testing
+  a specific ground-level spatial hypothesis.
+- Inez commits to one final fair comparison while refusing to turn uncertain evidence
+  into a repair claim or an ongoing duty.
+contract_compliance:
+- rule: Resolve the discrepancy through fair, visible comparison from shared or public
+    ground-level places.
+  how_honored: Inez observes only from the shared courtyard, public walkway, and threshold.
+- rule: The local airflow explanation is the neighboring parapet, not a resident or
+    a moved vane.
+  how_honored: Inez treats the parapet as a physical hypothesis and does not assign
+    responsibility to a person.
+- rule: No one enters the roof or maintenance area; observe the vane only from shared
+    or public ground-level places.
+  how_honored: The parapet edge and vane are observed from public or shared ground.
+- rule: Do not use resident identities, schedules, private reasons, or private spaces
+    as evidence; do not add recording equipment or a continuing observation duty.
+  how_honored: Inez uses her existing ribbon and notebook for one finite check and
+    does not involve residents.
+- rule: Nessa freely chooses whether to share one observation; her career and private
+    intentions remain outside the mystery.
+  how_honored: Nessa is not asked to contribute again, and no inference is made about
+    her career.
+- rule: Calling the vane faulty or moved before comparing air flows risks needless
+    work and an unsupported accusation.
+  how_honored: Inez crosses out a tentative fault label and records the location and
+    timing limits before making a claim.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- resident culprit or resident-suspect pool
+- roof or maintenance-area access
+- resident identity, schedule, or private reason used as physical evidence
+- recording equipment or a recurring observation assignment
+- Nessa's career or private intention used as a clue
+- the neighboring parapet named as a proven cause before a fair pattern is established
+estimated_chapter_tension: 7
+thematic_reinforcement: A possible pattern in a shared place becomes more useful when
+  Inez records where and when it appeared instead of assigning it to a neighbor or
+  an instrument.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book11-chapter04-plan
+  request_id: chapter-04-plan-book11-chapter04-plan:a9dcf0b068d40c89
+  request_sha256: a9dcf0b068d40c896fdeca540daf4261fe9b094b26a3bbb9b5bfeb198cedf2c7
+  source_fingerprint: d53044a116874f33c8469356c06af8cfc0962c05bf669e5eb15b82fab2f02e71
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md

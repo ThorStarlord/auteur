@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 6,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Lysa uses the final bounded interval to compare what the two register dates can actually prove, then finds they cannot establish when the scale-key reference reached the chart or whether the pale line is reliable. At the next bell she recommends holding the ferry for an independent reading, and the master delays departure while the cause and the danger remain unresolved.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "a05f4a24bc106cfa3f985cdb52ac93e51dca331977398c826f2fd864ee7a4fdc",
+  "chapter_index": 6,
+  "command_id": "c4-chapter6-author-keep-20261207-accept",
+  "status": "complete"
+}

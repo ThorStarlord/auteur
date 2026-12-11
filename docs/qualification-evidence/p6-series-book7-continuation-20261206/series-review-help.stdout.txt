@@ -1,0 +1,9 @@
+usage: auteur series review [-h] --book BOOK [--detail] project
+
+positional arguments:
+  project
+
+options:
+  -h, --help   show this help message and exit
+  --book BOOK
+  --detail     Show source and Map identifiers.

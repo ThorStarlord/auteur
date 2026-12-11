@@ -1,0 +1,10 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+Error: Outline validation failed: while scanning a simple key
+  in "<unicode string>", line 81, column 1:
+    their maintenance file.
+    ^
+could not find expected ':'
+  in "<unicode string>", line 87, column 28:
+        character_state_changes:
+                               ^

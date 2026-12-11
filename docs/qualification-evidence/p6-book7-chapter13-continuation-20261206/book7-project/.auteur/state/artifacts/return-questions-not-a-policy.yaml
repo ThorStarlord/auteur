@@ -1,0 +1,43 @@
+artifact_id: return-questions-not-a-policy
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:8ea3c11dcc2cf6c2c102a7730be47d265a5cc0e30cede5e7001853350aefe8ed
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_13
+  projected_hash: sha256:7d5c379a9dcfaeb4f3add33fee4d77ed306d36896545306cce28e776e0811ff2
+  full_content_hash: sha256:fb2b068e63e688226690a13f444b8ffa10dc2ea4ea51ec1b09ba003a704130fd
+  fields:
+  - chapters.chapter_13
+  revision: null
+- artifact_id: chapter_13
+  artifact_type: chapter_outline
+  path: chapters\13\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:e482babd4336d99ed0c7f94229815cb706b75a10cc78fe9a0aeffc6babfaf979
+  full_content_hash: sha256:e482babd4336d99ed0c7f94229815cb706b75a10cc78fe9a0aeffc6babfaf979
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: author
+rationale: null

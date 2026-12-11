@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "revision": {
+    "active_revision_id": null,
+    "is_exploration": false,
+    "at_risk_stages": [],
+    "base_session_version": null,
+    "target_stage": null
+  },
+  "session_version": 23,
+  "identity_sha256_before": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+  "identity_sha256_after": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+  "identity_unchanged": true,
+  "canonical_refs": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ]
+}

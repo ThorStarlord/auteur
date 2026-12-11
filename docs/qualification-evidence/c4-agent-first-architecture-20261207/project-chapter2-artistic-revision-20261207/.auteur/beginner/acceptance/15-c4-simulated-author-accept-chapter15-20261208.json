@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 15,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Lysa witnesses the ferry pass the outer post and records a visible wind change and the master's small course correction as separate, timed observations. The ferry continues without incident, but one crossing cannot establish that the disputed chart was historically correct or that later crossings are safe. The master records his operational choice; Lysa keeps her account bounded to what she saw.",
+      "tension": 8
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "b50b7a8d68dca55190df2832b84f5f434fce750573cc65644a2926220bf9a5e6",
+  "chapter_index": 15,
+  "command_id": "c4-simulated-author-accept-chapter15-20261208",
+  "status": "complete"
+}

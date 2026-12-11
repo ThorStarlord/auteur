@@ -1,0 +1,5 @@
+﻿Revise the current working whole-story Architecture to reflect the accepted Book 10 Direction, The Glass Hour. The accepted core answer has already selected the cause and test: sunlight reflected through ribbed courtyard glass and the stair rail creates the late-day stripe, and a plain card at the same solar angle reproduces its path without anyone crossing.
+
+Update the top-level Architecture summary, the existing Book 10 optical-mystery node, and the governing local-mystery engine summary to state that selected cause. Keep the exact panel edge, stair angle, and clue order open, along with Nessa's interview outcome and the relationship ending. Preserve all node and link IDs and all unrelated accepted Books 8-9 history, Series scope, promises and commitments.
+
+Maintain privacy, current permission, Nessa's independent work choice, Inez's invitation boundary, and no standing obligation. Do not invent a watcher or culprit, collect resident information, change the accepted Direction, add a Series promise, create prose or Chapters, or present any working proposal as canon. Make only these source-grounded summary corrections.

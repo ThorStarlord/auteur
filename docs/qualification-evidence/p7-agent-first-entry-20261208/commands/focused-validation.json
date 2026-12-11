@@ -1,0 +1,27 @@
+{
+  "source_commit": "9b9034d62c5cbc41d3e7ddc2afe642a3649e89ac",
+  "focused_pytest": {
+    "command": "PYTHONPATH=src python -m pytest -q tests/test_beginner_scene_realization_handoff.py tests/test_beginner_chapter_n_planning.py",
+    "exit_code": 0,
+    "passed": 22,
+    "skipped": 1,
+    "failed": 0,
+    "errors": 0,
+    "skip_reason": "Windows symlink creation is unavailable for the symlink safety case.",
+    "coverage_note": "Includes Chapter-N served lifecycle and Chromium-served browser assertions.",
+    "post_exit_note": "Pytest exited 0; Windows emitted PermissionError while cleaning the shared pytest-current pointer."
+  },
+  "ruff": {
+    "command": "ruff check src/auteur/beginner/scene_realization_handoff.py src/auteur/beginner/server.py src/auteur/beginner/chapter_planning.py tests/test_beginner_scene_realization_handoff.py",
+    "exit_code": 0
+  },
+  "node_syntax": {
+    "command": "node --check src/auteur/beginner/browser/app.js",
+    "exit_code": 0
+  },
+  "git_diff_check": {
+    "command": "git diff --check",
+    "exit_code": 0,
+    "note": "Git warned that the touched test file is CRLF in the working copy and will normalize to LF."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "evidence_type": "bounded_book7_series_continuation_and_book_reconciliation_not_m6_qualification",
+  "recorded_at": "2026-12-07T01:15:21.539002+00:00",
+  "book_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "series_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-continuation-c1475eeba913496aad7c3d1b586c7464",
+  "book": {
+    "title": "The Quiet Basin",
+    "expression_id": "book_01:accepted_v002",
+    "source_expression_id": "book_01:expression_v001",
+    "revision": 2,
+    "acceptance_id": "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+    "content_hash": "sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da",
+    "chapter_expression_id": "chapter_01:expression_v001",
+    "chapter_lifecycle": "accepted",
+    "chapter_health": "valid",
+    "chapter_freshness": "fresh",
+    "scene_count": 4,
+    "scene_word_counts": [
+      878,
+      684,
+      1072,
+      1448
+    ],
+    "word_count": 4085,
+    "source_final_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+    "chapter_export_sha256": "611f2668dfe20d000b9611804fce0dc13eb4a32245c6e04079752e2095274e0e",
+    "clean_export_sha256": "8f386d547a7a05f6a45e26e9510395eb687a27304469ee8ce72a40786a7f00a3",
+    "chapter_export_preserves_all_accepted_scene_prose": true,
+    "book_export_preserves_all_accepted_scene_prose": true,
+    "chapter_and_book_exports_preserve_all_three_scene_breaks": true,
+    "clean_export_contains_no_internal_markers": true,
+    "ren_reads_the_physical_test_record": true,
+    "local_html_or_epub_publication": false
+  },
+  "book_reconciliation": {
+    "inspection_status": "no_changes",
+    "routing_proposals": 0,
+    "recomposition_id": "book_recomposition_book_publication_f96c52a6169c3a95",
+    "comparison_id": "book_comparison_2e0321422fb332fa9ca06ab4c947c8e5",
+    "exact_match": true,
+    "residual_counts": {
+      "exact_match": 3,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 0,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    },
+    "completion_id": "book_completion_ebd4443eb903db9c3a45b6a0248d0466"
+  },
+  "series_handoff": {
+    "receipt_id": "book-expression-source-07a77450cc2eae0b855789d785fb5a1b",
+    "source_expression_id": "book_01:accepted_v002",
+    "source_revision": 2,
+    "source_acceptance_id": "book_acceptance_73eaded22d2e60b38930daf27a5f5c42",
+    "source_content_hash": "sha256:4f0b4ff3c46ee2ec24c6acb070d6a4809e4165a07b6c609672ecb927384677da",
+    "accepted_outcome_bundle": "realization-bundle-rooms-in-common-book-7-quiet-basin-v1",
+    "accepted_outcome_revision": 1,
+    "accepted_outcome_transition_ids": [
+      "book7-rain-garden-seep-identified",
+      "book7-fresh-inspection-permission-ends",
+      "book7-ren-date-check-is-sufficient",
+      "book7-physical-record-needs-no-resident-name"
+    ],
+    "fresh_process_review": "fresh, clear, zero continuity warnings",
+    "book8_accepted_facts_view_includes_book7_source_and_outcome": true
+  },
+  "limits": [
+    "This is one compact Book and one Series Book continuation, not an M5 or M6 completeness claim.",
+    "The Book exported locally as clean Markdown; no HTML or EPUB publication was performed in this journey.",
+    "No full L3 suite, human usability qualification, independent creative-effectiveness assessment, or release qualification is claimed."
+  ]
+}

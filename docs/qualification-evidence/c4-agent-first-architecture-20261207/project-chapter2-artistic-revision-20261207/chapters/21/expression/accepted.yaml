@@ -1,0 +1,47 @@
+artifact_id: chapter_21:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_21
+  revision: 1
+  content_hash: sha256:e5d9fc6e5523d4d6abebb7067c89af83e2f59655a83e205e39e0f45e9b1169ce
+source_scenes:
+- scene_id: misread-record
+  expression_candidate_id: misread-record:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e019269a23d00bfd1b7817a8ac2dd0ca063bede8728525e06b00a8be603cf45e
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:6afc8748830350820ae80d8dbe7a9f0a369707814a73eec20402a6d504ac1cd4
+  freshness: fresh
+  review_state: none
+- scene_id: account-at-bell
+  expression_candidate_id: account-at-bell:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:be881b6c1e730d749e7afd459a497eb0466641fb89a64db43a1aeb4627982c63
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:39652c38aee7e09ca5399cafd87ce864396a85f517c7502f9351e9fc4ecb0eb1
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- misread-record
+- account-at-bell
+section_map:
+- section_id: misread-record
+  kind: scene
+  expression_revision: 1
+- section_id: account-at-bell
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:b3350585b2d73e4e4ace149cab09e0ed2287e04dfdf53c49bc3d1d02f8a0202f
+transformation:
+  id: host_agent.accepted_chapter_source_partition
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T08:23:10.251180+00:00'
+accepted_by: simulated-author

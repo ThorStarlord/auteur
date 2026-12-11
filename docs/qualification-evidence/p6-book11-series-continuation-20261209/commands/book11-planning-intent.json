@@ -1,0 +1,10 @@
+{
+  "book_number": 11,
+  "intent": "Develop Book 11 as a fair, bounded mystery in the shared building, with an external engine distinct from the past water, washer, theatre-cue, count/rota, and entry-sensor cases. I want Inez and Nessa to pursue independent choices, while Book 9's one dinner and Book 10's one bounded interview conversation make an optional later meeting feel different, without turning it into a standing plan, assignment, or pressure on Nessa's still-open career choice. Keep resident private reasons out of public evidence. Do not decide the new mystery's cause, suspect, or ending in this planning intent.",
+  "relevance_selection_tokens": [
+    "B10-04~EE97EE",
+    "B10-02~C93EDE"
+  ],
+  "authority": "delegated simulated-author planning intent in a disposable Series project",
+  "scope": "planning only; no Book Direction, Identity, Structure, or prose accepted by this action"
+}

@@ -1,0 +1,2 @@
+# Preserve the exact bytes referenced by captured output hashes and project tree manifests.
+* -text !eol whitespace=cr-at-eol

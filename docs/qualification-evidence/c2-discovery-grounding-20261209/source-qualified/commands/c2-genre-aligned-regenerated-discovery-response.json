@@ -1,0 +1,578 @@
+{
+  "http_status": 200,
+  "body": {
+    "workspace": {
+      "workspace_id": "workspace-c2-discovery-grounding-source-qualified",
+      "session_version": 4
+    },
+    "session_version": 4,
+    "navigator": [
+      {
+        "stage": "discover",
+        "lifecycle": "working",
+        "availability": "available",
+        "total_cards": 0,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      },
+      {
+        "stage": "story_identity",
+        "lifecycle": "not_started",
+        "availability": "locked",
+        "total_cards": 0,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      },
+      {
+        "stage": "story_structure",
+        "lifecycle": "not_started",
+        "availability": "locked",
+        "total_cards": 3,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      }
+    ],
+    "decision_card": null,
+    "decision_workspace": null,
+    "guidance_inspector": null,
+    "stage_status": {
+      "discover": {
+        "stage": "discover",
+        "lifecycle": "working",
+        "availability": "available"
+      },
+      "story_identity": {
+        "stage": "story_identity",
+        "lifecycle": "not_started",
+        "availability": "locked"
+      },
+      "story_structure": {
+        "stage": "story_structure",
+        "lifecycle": "not_started",
+        "availability": "locked"
+      }
+    },
+    "warnings": [],
+    "tensions": [],
+    "reviews": {
+      "discover": {
+        "stage": "discover",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "Select a Story Discovery direction before accepting."
+        ],
+        "synthesis": "Discovery review is represented by the current Story Discovery direction selection.",
+        "card_summaries": []
+      },
+      "story_identity": {
+        "stage": "story_identity",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "Accept a Story Direction before reviewing Story Identity."
+        ],
+        "synthesis": "Story Identity review is represented by the selected direction and its promotion preview.",
+        "card_summaries": []
+      },
+      "story_structure": {
+        "stage": "story_structure",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "3 unanswered decision(s) in whole-story structure"
+        ],
+        "synthesis": "Whole-Story Structure review: 0 of 3 decisions recorded. 0 of 0 follow guidance. 0 blocking tension(s). Assumptions current. Expand a card below for its evidence.",
+        "card_summaries": [
+          {
+            "card_id": "structure.escalation-pattern",
+            "label": "Escalation pattern",
+            "question": "How should the story's pressure escalate?",
+            "selected_option": null,
+            "recommendation": "Steadily rising pressure",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "generic.structure.escalation"
+            ]
+          },
+          {
+            "card_id": "structure.reversal-placement",
+            "label": "Reversal placement",
+            "question": "Where should the story's major reversal land?",
+            "selected_option": null,
+            "recommendation": "Midpoint reversal",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "generic.structure.reversal"
+            ]
+          },
+          {
+            "card_id": "structure.resolution-shape",
+            "label": "Resolution shape",
+            "question": "What shape should the resolution take?",
+            "selected_option": null,
+            "recommendation": "Resolved with cost",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "generic.structure.resolution"
+            ]
+          }
+        ]
+      }
+    },
+    "canonical_refs": [],
+    "revision": {
+      "active_revision_id": null,
+      "is_exploration": false,
+      "at_risk_stages": [],
+      "base_session_version": null,
+      "target_stage": null
+    },
+    "available_actions": [],
+    "primary_action": null,
+    "working_composition": {
+      "workspace_id": "workspace-c2-discovery-grounding-source-qualified",
+      "composition_id": "composition:workspace-c2-discovery-grounding-source-qualified:1",
+      "schema_version": 1,
+      "revision_id": null,
+      "base_canonical_refs": [],
+      "source_provenance": [
+        {
+          "pack_id": "mystery",
+          "version": "domain",
+          "content_hash": "6cb38fb2649ebe77ca1485883c8dfde980410d5ee80944f3bb78419b897f9206"
+        }
+      ],
+      "dimensions": [
+        {
+          "dimension_id": "architecture:narrative_engine:f22c07f560cf",
+          "category": "PRIMARY_ENGINE",
+          "origin": "DETECTED_FROM_PACK",
+          "status": "PROPOSED",
+          "activation": "ACTIVE",
+          "label": "Interpreting an incomplete chart",
+          "author_rationale": null,
+          "detection_evidence": [
+            "chart",
+            "incomplete"
+          ],
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "6cb38fb2649ebe77ca1485883c8dfde980410d5ee80944f3bb78419b897f9206"
+            }
+          ],
+          "confirmed_by_author": false
+        },
+        {
+          "dimension_id": "architecture:relationship_dynamic:e29703c2c23f",
+          "category": "RELATIONSHIP_THEMATIC",
+          "origin": "DETECTED_FROM_PACK",
+          "status": "PROPOSED",
+          "activation": "ACTIVE",
+          "label": "Relationship trust and sharing",
+          "author_rationale": null,
+          "detection_evidence": [
+            "partner",
+            "trust"
+          ],
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "6cb38fb2649ebe77ca1485883c8dfde980410d5ee80944f3bb78419b897f9206"
+            }
+          ],
+          "confirmed_by_author": false
+        }
+      ],
+      "tensions": [
+        {
+          "tension_id": "tension:75516d198b57b5da",
+          "dimension_ids": [
+            "architecture:narrative_engine:f22c07f560cf",
+            "architecture:relationship_dynamic:e29703c2c23f"
+          ],
+          "explanation": "The mystery engine's fair inference contract may pull against relationship-driven uncertainty.",
+          "affected_decision_or_contract": "story_identity.information-contract",
+          "acknowledged": false,
+          "blocks_acceptance": true
+        }
+      ],
+      "mapping_records": [
+        {
+          "mapping_id": "mapping:architecture:narrative_engine:f22c07f560cf:story_type.genre",
+          "source_dimension_id": "architecture:narrative_engine:f22c07f560cf",
+          "source_category": "PRIMARY_ENGINE",
+          "source_origin": "DETECTED_FROM_PACK",
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "6cb38fb2649ebe77ca1485883c8dfde980410d5ee80944f3bb78419b897f9206"
+            }
+          ],
+          "destination_field": "story_type.genre",
+          "proposed_value": "other",
+          "contribution": null,
+          "mapping_strength": "DIRECT_DOMAIN_MAPPING",
+          "evidence_class": "CURATED_COMPOSITION_RULE",
+          "disposition": "MAPS_TO_CANON",
+          "review_status": "PROPOSED",
+          "rationale": "The active working dimension contributes 'other' to story_type.genre.",
+          "unmapped_remainder": [],
+          "author_override": null
+        },
+        {
+          "mapping_id": "mapping:architecture:relationship_dynamic:e29703c2c23f:target_experience.primary",
+          "source_dimension_id": "architecture:relationship_dynamic:e29703c2c23f",
+          "source_category": "RELATIONSHIP_THEMATIC",
+          "source_origin": "DETECTED_FROM_PACK",
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "6cb38fb2649ebe77ca1485883c8dfde980410d5ee80944f3bb78419b897f9206"
+            }
+          ],
+          "destination_field": "target_experience.primary",
+          "proposed_value": "jealous uncertainty",
+          "contribution": null,
+          "mapping_strength": "SUPPORTED_CONTRIBUTION",
+          "evidence_class": "CURATED_COMPOSITION_RULE",
+          "disposition": "CONTRIBUTES_TO_CANON",
+          "review_status": "PROPOSED",
+          "rationale": "The active working dimension contributes 'jealous uncertainty' to target_experience.primary.",
+          "unmapped_remainder": [],
+          "author_override": null
+        }
+      ],
+      "unmapped_remainders": []
+    },
+    "mapping_preview": null,
+    "story_orientation": {
+      "heading": "Here is what Auteur sees",
+      "summary": "Detected premise signals: Interpreting an incomplete chart, Relationship trust and sharing.",
+      "analysis_id": "analysis:fallback:6cb38fb2649ebe77",
+      "analysis_stale": false,
+      "authority_status": "DERIVED / NOT CANON",
+      "navigator_facets": [
+        {
+          "facet": "narrative_engine",
+          "label": "Main story machinery",
+          "components": [
+            {
+              "component_id": "narrative_engine:f22c07f560cf",
+              "label": "Interpreting an incomplete chart",
+              "role": "primary",
+              "certainty": "likely",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": null,
+              "evidence": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "facet": "relationship_dynamic",
+          "label": "Emotional & relationship dynamics",
+          "components": [
+            {
+              "component_id": "relationship_dynamic:e29703c2c23f",
+              "label": "Relationship trust and sharing",
+              "role": "supporting",
+              "certainty": "clear",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": null,
+              "evidence": [],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "story_map_facets": [
+        {
+          "facet": "narrative_engine",
+          "label": "Main story machinery",
+          "components": [
+            {
+              "component_id": "narrative_engine:f22c07f560cf",
+              "label": "Interpreting an incomplete chart",
+              "role": "primary",
+              "certainty": "likely",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "The premise explicitly names an incomplete or changed chart; what its visible gaps can support remains a working question.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "chart signal",
+                  "excerpt": "chart",
+                  "source_ref": null
+                },
+                {
+                  "source_kind": "premise",
+                  "label": "incomplete or changed signal",
+                  "excerpt": "incomplete",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "facet": "relationship_dynamic",
+          "label": "Emotional & relationship dynamics",
+          "components": [
+            {
+              "component_id": "relationship_dynamic:e29703c2c23f",
+              "label": "Relationship trust and sharing",
+              "role": "supporting",
+              "certainty": "clear",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "The premise names a partnership and an explicit trust or sharing choice.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "relationship signal",
+                  "excerpt": "partner",
+                  "source_ref": null
+                },
+                {
+                  "source_kind": "premise",
+                  "label": "trust or sharing signal",
+                  "excerpt": "trust",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "composition": {
+        "synthesis": "Interpreting an incomplete chart provides the main story machinery. No major trope family is currently established. Relationship trust and sharing determines where those pressures become emotionally or thematically consequential. Aesthetic framing is not yet established; Auteur should not invent how the story is meant to feel. Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve.",
+        "main_story_machinery": [
+          "Interpreting an incomplete chart"
+        ],
+        "genre_traditions": [],
+        "aesthetic_framing": [],
+        "trope_families": [],
+        "relationship_dynamics": [
+          "Relationship trust and sharing"
+        ],
+        "structure_status": "Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve."
+      },
+      "story_lenses": [
+        {
+          "lens_id": "story_engine",
+          "lens_type": "story_engine",
+          "title": "Main story engine",
+          "eyebrow": "What keeps generating story pressure",
+          "summary": "Interpreting an incomplete chart",
+          "detail": "The premise explicitly names an incomplete or changed chart; what its visible gaps can support remains a working question.",
+          "state": "inferred",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [
+            "narrative_engine:f22c07f560cf"
+          ],
+          "items": [
+            {
+              "component_id": "narrative_engine:f22c07f560cf",
+              "label": "Interpreting an incomplete chart",
+              "role": "primary",
+              "certainty": "likely",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "The premise explicitly names an incomplete or changed chart; what its visible gaps can support remains a working question.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "chart signal",
+                  "excerpt": "chart",
+                  "source_ref": null
+                },
+                {
+                  "source_kind": "premise",
+                  "label": "incomplete or changed signal",
+                  "excerpt": "incomplete",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ],
+          "related_lens_ids": [
+            "structural_shape",
+            "reader_experience",
+            "common_tropes"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "aesthetic_framing",
+          "lens_type": "aesthetic_framing",
+          "title": "Emotional & aesthetic framing",
+          "eyebrow": "How the story is meant to feel",
+          "summary": "Not established yet",
+          "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "reader_experience",
+            "common_tropes"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "common_tropes",
+          "lens_type": "common_tropes",
+          "title": "Common tropes",
+          "eyebrow": "Recurring situations and expectations",
+          "summary": "Not established yet",
+          "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "structural_shape",
+            "aesthetic_framing"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "structural_shape",
+          "lens_type": "structural_shape",
+          "title": "Structural shape",
+          "eyebrow": "A likely story pattern, not an outline",
+          "summary": "Not established yet",
+          "detail": "The current premise interpretation does not support one bounded structural shape. Story Discovery should preserve materially different possibilities.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "common_tropes"
+          ],
+          "refinement_mode": "through_sources"
+        },
+        {
+          "lens_id": "reader_experience",
+          "lens_type": "reader_experience",
+          "title": "Reader experience",
+          "eyebrow": "The emotional progression Auteur currently expects",
+          "summary": "Not established yet",
+          "detail": "The premise does not yet support one bounded reader-experience progression. Auteur should keep this open until the engine or framing becomes clearer.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "aesthetic_framing"
+          ],
+          "refinement_mode": "through_sources"
+        }
+      ],
+      "lens_diagnostics": {
+        "schema_version": 1,
+        "analysis_id": "analysis:fallback:6cb38fb2649ebe77",
+        "analyzer_id": "beginner-architecture-fallback",
+        "source_mode": "deterministic_fallback",
+        "stale": false,
+        "active_component_count": 2,
+        "suppressed_component_count": 0,
+        "author_adjustment_count": 0,
+        "unestablished_lens_ids": [
+          "aesthetic_framing",
+          "common_tropes",
+          "structural_shape",
+          "reader_experience"
+        ],
+        "needs_attention_lens_ids": [
+          "aesthetic_framing",
+          "common_tropes",
+          "structural_shape",
+          "reader_experience"
+        ]
+      },
+      "availability_note": "Rich narrative interpretation was unavailable; showing the bounded explicit-signal fallback.",
+      "next_action_label": "Continue with this interpretation"
+    },
+    "primary_surface": "discovery",
+    "discovery": {
+      "recommendation_id": "discovery:82a2850b982b2368",
+      "status": "needs_author_choice",
+      "recommended_direction_id": null,
+      "selected_direction_id": null,
+      "rationale": "Deterministic curated directions derived from the current working architecture and retaining the supplied premise; choose the direction this story should take.",
+      "directions": [
+        {
+          "direction_id": "direction:abf4d3e863047a16",
+          "title": "What the chart leaves blank",
+          "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The wind chart's gaps can carry a fair question about what former ferry partners may trust and share, without deciding why it changed or what either person privately needs.",
+          "recommended": false,
+          "selected": false,
+          "tradeoffs": [
+            "Chart-first: keeps visible evidence and curiosity central; the former partnership must matter through decisions about what that evidence means."
+          ],
+          "risks": [
+            "If the missing entries offer no observable pattern, this focus may leave the chart's mystery without a fair clue."
+          ],
+          "authority_status": "DERIVED / NOT CANON"
+        },
+        {
+          "direction_id": "direction:4f2411891d8f2853",
+          "title": "A choice about what to share",
+          "summary": "After seeing the options, I want the wind chart and old ferry partnership to matter together. Keep the story focused on how they decide what to trust and share, not on identifying a culprit. Let the ending be hopeful without settling why the chart is incomplete or what each partner privately needs.\n\nPossible focus: The former ferry partners decide what to trust and share about the incomplete wind chart, leaving its cause and each person's private needs unresolved.",
+          "recommended": false,
+          "selected": false,
+          "tradeoffs": [
+            "Partnership-first: gives trust and sharing immediate weight, with less emphasis on explaining the chart's cause, which remains open."
+          ],
+          "risks": [
+            "Keep the wind chart materially involved in their choice so trust and sharing do not become abstract."
+          ],
+          "authority_status": "DERIVED / NOT CANON"
+        }
+      ],
+      "blockers": [],
+      "supersedes_recommendation_id": "discovery:38eff39095c42fde",
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    "identity_candidate": null,
+    "continuation": null
+  }
+}

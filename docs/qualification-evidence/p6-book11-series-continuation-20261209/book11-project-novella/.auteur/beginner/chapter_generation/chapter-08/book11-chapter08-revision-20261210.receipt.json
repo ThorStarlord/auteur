@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "book11-chapter08-revision-20261210",
+  "chapter_index": 8,
+  "candidate_id": "chapter-08-book11-chapter08-revision-20261210",
+  "source_fingerprint": "1e603b9e2d35697ac7aca158ed7a755ab53aaa919ca6183c3af0d576f297b8b4",
+  "request_id": "chapter-08-book11-chapter08-revision-20261210:6714fe03ac6d4dce",
+  "request_sha256": "6714fe03ac6d4dce087358ba386ea621deb9aea9d006244f5663f1307c375346",
+  "artistic_goal": "Repair continuity so the accepted one-time invitation is scheduled for a later tea where Inez can bring the map stored at home. Keep Nessa?s choice and privacy explicit; do not add a second meeting, shared duty, or new mystery evidence. Remove any unnecessary reference to her career or future private choices.",
+  "draft_version": 2,
+  "candidate_sha256": "07139c033fe3592cb3d6a71641d941081f3e8aef5f6fe9a3ffb1583ca01a1b97",
+  "response_sha256": "648bc5f5c1b37975e631d4ca76adcf4e931989f5e9ce079370e79fbd13126db0",
+  "response_file": "book11-chapter08-revision-20261210.response.json",
+  "provider": "host-agent/native-development/GPT-6",
+  "elapsed_seconds": null
+}

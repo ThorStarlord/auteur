@@ -1,0 +1,28 @@
+{
+  "name": "chapter17-state-check-after-scenes",
+  "captured_at": "2026-12-06T20:39:30.769149+00:00",
+  "source_head": "3ebd7cd72c196ce74980ea7915ea0f751119b939",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "argv": [
+    "state",
+    "check",
+    ".",
+    "--outline",
+    "chapters/17/outline.yaml"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "chapter17-state-check-after-scenes.stdout.txt",
+    "bytes": 3628,
+    "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+  },
+  "stderr": {
+    "path": "chapter17-state-check-after-scenes.stderr.txt",
+    "bytes": 246,
+    "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+  }
+}

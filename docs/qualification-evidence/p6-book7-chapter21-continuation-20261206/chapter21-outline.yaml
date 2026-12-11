@@ -1,0 +1,128 @@
+scope: chapter
+chapter_index: 21
+chapter_summary: >-
+  Before the next high tide, a neighbor asks whether the newly dated public card
+  says the third gate is currently safe. Mara distinguishes an annotation date
+  from an observation interval, and Davin keeps their gate's bounded result
+  separate from the third group's historical note. The third group's steward
+  chooses to label what its record cannot establish; nearby residents move
+  their own stored papers as a precaution. The display informs separate local
+  choices without assigning a shared status or a future watch.
+scenes:
+  - scene_id: question-before-the-tide
+    pov_character: Mara
+    location: Community notice board, before the next high tide
+    summary: >-
+      A neighbor asks whether the third group's newly dated card confirms that
+      its gate is holding through the coming tide. Mara explains that the date
+      belongs to the annotation and that the source observation interval was
+      never retained. The neighbor moves low-stored community papers to a higher
+      shelf rather than treating the old note as a current safety answer.
+    key_events:
+      - A resident points to the third group's annotation date on the public board.
+      - The resident asks whether that date means the gate was checked for the coming tide.
+      - Mara distinguishes the date an annotation was written from the unknown observation interval.
+      - Mara states that the card supplies no current observation or future performance evidence.
+      - The resident chooses to move community papers to a higher shelf before the tide.
+      - Mara sees that a clear limit can guide a precaution but cannot answer a different gate's present condition.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: reassured that readers could see the time limits on each card
+        after: concerned that residents still need to make practical choices without a current answer
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: concerned and neighborly
+  - scene_id: keep-the-gates-separate
+    pov_character: Davin
+    location: Community table, with the third group's equipment steward
+    summary: >-
+      Davin lays the local gate's dated one-tide result beside the third group's
+      historical note. His card identifies a fixed datum, the replaceable collar,
+      the observation interval, and the limits; the other record has no retained
+      reference or interval. When a neighbor asks for one shared checked mark,
+      the steward declines to let the annotation date stand in for an observation
+      or a present finding.
+    key_events:
+      - Davin brings the local gate's existing one-tide card with its source, reference, interval, and limits visible.
+      - The third group's note remains explicitly separate and names its missing reference and observation interval.
+      - A neighbor asks whether both cards can carry one checked mark before the tide.
+      - The steward says the third group's annotation is current but its underlying observation is not dated.
+      - Davin explains that the local fixed-datum result does not establish another gate's condition.
+      - The steward chooses to label the third group's note as historical with its interval unknown, without a safety status.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: attentive to how one date can make a record look current
+        after: steady in keeping a legible local result separate from another group's unknown evidence
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+    estimated_tension: 7
+    emotional_tone: exact and pressured
+  - scene_id: act-on-the-limit
+    pov_character: Mara
+    location: Shared stores, as the tide begins to rise
+    summary: >-
+      The third group's steward approves the historical label while leaving its
+      next inspection and any further use of the shared display to that group.
+      The nearby residents finish moving their own papers before the tide; no
+      one turns that precaution into a verdict about either gate or a promise
+      that anyone will watch later. Mara leaves the board showing what the
+      dated local test established and what remains unknown elsewhere.
+    key_events:
+      - The third group's steward approves only the label for that group's historical record.
+      - The steward does not authorize an inspection, a shared status, or an ongoing review.
+      - Residents complete their own precaution of moving the papers before the tide reaches the stores.
+      - Davin keeps their gate's one-tide result distinct from the next tide now beginning.
+      - Mara leaves future attendance and each group's next decision unassigned.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: concerned that residents still need to make choices without a current answer
+        after: relieved that people can act on visible limits without borrowing certainty or consent
+      - character: Davin
+        field: emotional
+        before: steady in keeping a legible local result separate from another group's unknown evidence
+        after: satisfied that the record is useful without claiming more than its interval shows
+    arc_advancements:
+      - character: Mara
+        milestone_touched: States what the dated test establishes and what it cannot establish about people.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Offers an auditable equipment note whose reference, interval, and limits are explicit.
+        delta_pct: 0
+    estimated_tension: 7
+    emotional_tone: wary relief
+arc_pushes:
+  - The dated annotation clarifies the record but does not create a current observation or future performance claim.
+  - Mara's fixed-datum result stays local to its named gate, reference, and one-tide interval.
+  - The third group's steward controls how its own historical record is described and what happens next.
+  - Residents take a proportionate precaution without converting it into a safety verdict or a standing watch.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The gap in the third group's historical note is treated as missing information, not misconduct.
+  - rule: No villain reveal.
+    how_honored: The conflict concerns the scope of evidence and the practical choices it can support.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: No inspection, future attendance, or review role is assumed or assigned.
+  - rule: No Series-ending resolution.
+    how_honored: The third group's next inspection and each group's future use of the display remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access or availability
+  - Series-ending resolution
+estimated_chapter_tension: 7
+thematic_reinforcement: >-
+  Shared evidence can support careful action when its local reference and limits
+  remain visible and each person or group retains the choice of what to do next.
+conflict_report: null

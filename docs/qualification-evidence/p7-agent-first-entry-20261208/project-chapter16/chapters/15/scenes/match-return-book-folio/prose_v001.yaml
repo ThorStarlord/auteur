@@ -1,0 +1,39 @@
+candidate_id: match-return-book-folio:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: match-return-book-folio
+  revision: 1
+  content_hash: sha256:598ed761582c81bcb6f225366b51cad4243969a7e8a9e12b81d5ea6d25b87851
+  path: chapters\15\scenes\match-return-book-folio.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:47d5bd4ce0a6a886fffd021b80ac9291193627c53dd9bffd9aa4dad2b0418f6f
+generated_at: '2026-12-09T07:04:06.856877+00:00'
+accepted_at: '2026-12-09T07:04:23.959640+00:00'
+accepted_by: delegated simulated author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

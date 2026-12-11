@@ -1,0 +1,39 @@
+candidate_id: separate-the-mark:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: separate-the-mark
+  revision: 1
+  content_hash: sha256:4a1dd69bdaf6417a012ef6098fab0c5d5d412bcfe0cf1e63f19c71b4eb58fbd6
+  path: chapters\23\scenes\separate-the-mark.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:4406ad649d6f1d546b36e888ee22c466610f9eaa289491136de074cae5f824bb
+expression_constraints:
+  pov: third_person_limited:Lysa
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f7c7aa4bc239b57c6ffa397e2000296a3043c4aea08db13c972f8e090c297163
+generated_at: '2026-12-08T10:00:36.454783+00:00'
+accepted_at: '2026-12-08T10:00:54.912979+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

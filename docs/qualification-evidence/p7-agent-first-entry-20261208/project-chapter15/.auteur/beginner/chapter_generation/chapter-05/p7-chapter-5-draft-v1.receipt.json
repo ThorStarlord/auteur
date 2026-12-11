@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "command_id": "p7-chapter-5-draft-v1",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-p7-chapter-5-draft-v1",
+  "source_fingerprint": "5873b86494f5e9ebb93a7a85ff770350ce5e98b442e001a8ce714ac44d485fd0",
+  "request_id": "chapter-05-p7-chapter-5-draft-v1:6be4a35e52b19d37",
+  "request_sha256": "6be4a35e52b19d37866353ebc6ef99f237b9222effed0d5c279865a513a71ecf",
+  "planning_source": {
+    "continuation_fingerprint": "7868d0afccaf53465ae07c9c6458010dbce0153d95d5ca78def3a796e52febe3"
+  },
+  "planning_outline": {
+    "scope": "chapter",
+    "chapter_index": 5,
+    "chapter_summary": "Iri follows the missing chart-update note into the records room. A register locates a revision packet sent to the harbor office but has no attached table or receipt, so she records the gap without turning it into proof of a cause and asks to trace the next handoff.",
+    "scenes": [
+      {
+        "scene_id": "chapter-05-update-register",
+        "pov_character": "Iri",
+        "location": "records room",
+        "summary": "Iri asks the record keeper for the update note named in the older inquiry. A register entry locates a revision packet sent to the harbor office, but the entry has no table or receipt attached.",
+        "key_events": [
+          "Iri requests the update note without suggesting what it should contain.",
+          "The keeper searches the winter index and finds an entry for a revision packet routed to the harbor office.",
+          "The packet entry has no attached table and does not say what changed in the chart.",
+          "Iri asks to inspect the surrounding register entries so she can preserve the source and date."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "evidence practice",
+            "before": "Keeps the older record, chart, and current observation separate.",
+            "after": "Adds a dated register reference while marking that the update table and receipt are absent."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "measured apprehension"
+      },
+      {
+        "scene_id": "chapter-05-absence-recorded",
+        "pov_character": "Iri",
+        "location": "records room table",
+        "summary": "The keeper warns that the missing attachment does not show whether the table was lost, filed elsewhere, or never included. Iri records the limit in language that names the gap without accusing the person responsible for the register.",
+        "key_events": [
+          "The keeper says the blank entry cannot establish whether a table was removed, misplaced, or never attached.",
+          "The keeper worries that a copy of the entry will be read as evidence of deliberate concealment.",
+          "Iri drafts a neutral note identifying the register, its date, and the missing attachment.",
+          "The keeper reviews the wording and allows Iri to preserve the entry as a bounded observation."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "response to uncertainty",
+            "before": "Records what each source supports and leaves causes open.",
+            "after": "Records an archival absence without making the keeper's uncertainty stand in for proof."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "guarded unease"
+      },
+      {
+        "scene_id": "chapter-05-next-handoff",
+        "pov_character": "Iri",
+        "location": "harbor office",
+        "summary": "Iri brings the register reference to the harbor master and asks to trace the packet's receipt. He keeps the skiff decision in his hands and agrees to check the office record, leaving the chart's cause and safe window unresolved.",
+        "key_events": [
+          "Iri gives the harbor master the register date and the keeper's exact limit on what the entry establishes.",
+          "The harbor master says he must verify the receiving record before treating the packet as part of the chart's history.",
+          "Iri asks him to check the office receipt rather than infer what the absent table contained.",
+          "They agree to resume the inquiry from the receiving record while the harbor master retains crossing authority."
+        ],
+        "character_state_changes": [
+          {
+            "character": "Iri",
+            "field": "investigative commitment",
+            "before": "Seeks the chart's update note after recording a present observation.",
+            "after": "Traces the document's custody while preserving the keeper's and harbor master's limits."
+          }
+        ],
+        "arc_advancements": [],
+        "estimated_tension": 6,
+        "emotional_tone": "resolve under pressure"
+      }
+    ],
+    "arc_pushes": [
+      "Iri continues the committed search by tracing the update packet's custody without selecting a cause or taking the harbor master's crossing authority."
+    ],
+    "contract_compliance": [],
+    "expected_elements_touched": [],
+    "forbidden_tropes_avoided": [],
+    "estimated_chapter_tension": 6,
+    "thematic_reinforcement": "Pursuing the truth costs trust when a missing record can injure a careful keeper as easily as it can expose an error.",
+    "conflict_report": null,
+    "source_provenance": {
+      "kind": "accepted_prior_chapter_context",
+      "plan_command_id": "p7-chapter-5-plan",
+      "request_id": "chapter-05-plan-p7-chapter-5-plan:cdccfc48c5993d32",
+      "request_sha256": "cdccfc48c5993d32bc0af892817db1f050d4a86c3d4b882fd6f38a170688d2d4",
+      "source_fingerprint": "7868d0afccaf53465ae07c9c6458010dbce0153d95d5ca78def3a796e52febe3",
+      "accepted_chapter_refs": [
+        "chapters/01/final.md",
+        "chapters/02/final.md",
+        "chapters/03/final.md",
+        "chapters/04/final.md"
+      ],
+      "accepted_expression_refs": [
+        "chapters/01/final.md",
+        "chapters/02/final.md",
+        "chapters/03/final.md",
+        "chapters/04/final.md"
+      ]
+    }
+  },
+  "draft_version": 1,
+  "candidate_sha256": "126e2d6479862f712ae9b4fbe51340786138bae8a4fcd33b6c466b0a9135dc94",
+  "response_sha256": "c5d744fec7fc6d0293834d03bf277ae9c72970237764a2d7e998928b572ff7ac",
+  "response_file": "p7-chapter-5-draft-v1.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

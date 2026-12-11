@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-discovery-grounding/commands/continue-architecture",
+  "payload": {
+    "workspace_id": "workspace-c2-discovery-grounding",
+    "expected_session_version": 3,
+    "command_id": "c2-genre-aligned-regenerated-directions",
+    "payload": {}
+  }
+}

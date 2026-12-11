@@ -1,0 +1,72 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: Evening; exact date and time unspecified
+temporal_relation: null
+pov_character_id: nessa_flores
+participants:
+- nessa_flores
+- inez_vale
+goal:
+  actor_id: nessa_flores
+  objective: Cross the ground-floor landing and understand why the light goes out
+    while she is still there.
+  rationale: She needs a dependable shared route and has observed a repeatable failure
+    at one fixed place.
+opposition:
+  source_id: external
+  pressure: The light expires at the same pause point, while timer, sensor placement,
+    and other explanations remain open.
+  rationale: The observation identifies a location but does not yet identify a cause.
+turn:
+  type: discovery
+  event: With Inez's permission, Nessa repeats the same short movement test; the light
+    goes out again at the same pause point.
+  impact: A fixed-location failure is now directly observed by both women, but the
+    fixture's cause remains unproven.
+decision:
+  actor_id: nessa_flores
+  choice: Ask for one bounded fixture check and keep the test limited to her own movement,
+    without recording residents or schedules.
+  rationale: The physical failure can be investigated without turning private routines
+    into evidence.
+outcome:
+  result: partial
+  knowledge_added:
+  - In a resident-approved repeat test, the landing light expires when Nessa pauses
+    at the same fixed point.
+  knowledge_questioned: []
+  emotional_shifts:
+    curiosity: The failure is repeatable, but its cause is still unknown.
+  consequences:
+  - Nessa and Inez agree to request one limited sensor check; no resident identity
+    or arrival pattern is collected.
+  arc_beats_realized: []
+entry_state:
+  knowledge: []
+  emotional:
+    uncertainty:
+      state: alert to a recurring failure
+      intensity: moderate
+exit_state:
+  knowledge:
+  - what: In a resident-approved repeat test, the landing light expires when Nessa
+      pauses at the same fixed point.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: focused on a repeatable location, not a suspected person
+      intensity: moderate
+realizes_arc_beats: []
+setups_created:
+- The stair beam and sensor share an unobstructed-looking but potentially incomplete
+  view of the pause point.
+payoffs_triggered: []
+notes: The working scene keeps the cause open. The repeat test concerns Nessa only;
+  no camera, tracking, schedule, resident accusation, or career decision is introduced.
+tags:
+- opening
+- bounded-test

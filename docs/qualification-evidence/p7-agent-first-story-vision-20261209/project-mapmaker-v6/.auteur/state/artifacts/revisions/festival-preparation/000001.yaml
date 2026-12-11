@@ -1,0 +1,69 @@
+artifact_id: festival-preparation
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:0c05c06b9dd955eed588df7fdccd2f4e3a3aa7ea2cc85481e15fe624bad8a351
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_06
+  projected_hash: sha256:1d0fc2ac57c9409bf4cf4a516822a2a4d9d785ce1c7d95a64958cbda11f4c928
+  full_content_hash: sha256:a406a75a629ea19bd67ed9333aceae368ab09e35d8905be26d853e0f57fb3ba4
+  fields:
+  - chapters.chapter_06
+  revision: null
+- artifact_id: scene_06_01
+  artifact_type: scene_realization
+  path: chapters\06\scenes\quiet-review.yaml
+  kind: state_order
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:ea71ee535440c140396308ba41cc452aa212b17ccfc483741711202946b697dc
+  full_content_hash: sha256:ea71ee535440c140396308ba41cc452aa212b17ccfc483741711202946b697dc
+  fields: []
+  revision: null
+- artifact_id: chapter_06
+  artifact_type: chapter_outline
+  path: chapters\06\outline.yaml
+  kind: structural
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:08de9f0b449655ed71bb0d7bce75bc0e82ead14560aa40cdb35ea4b4d1db78d0
+  full_content_hash: sha256:08de9f0b449655ed71bb0d7bce75bc0e82ead14560aa40cdb35ea4b4d1db78d0
+  fields: []
+  revision: 1
+- artifact_id: chapter_06_accepted_prose
+  artifact_type: accepted_chapter_prose
+  path: chapters\06\final.md
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:37e86ffc82fc1b9ff48be31881220b9b197c7c4152e07b1d6f1dcbdf1cf63430
+  full_content_hash: sha256:37e86ffc82fc1b9ff48be31881220b9b197c7c4152e07b1d6f1dcbdf1cf63430
+  fields: []
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-10T17:14:36.737455+00:00'
+accepted_by: author
+rationale: Accepted after review in the Beginner Scene Realization handoff.

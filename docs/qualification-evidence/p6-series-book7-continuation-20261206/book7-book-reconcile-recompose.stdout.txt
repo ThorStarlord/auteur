@@ -1,0 +1,53 @@
+{
+  "recomposition_id": "book_recomposition_book_publication_f96c52a6169c3a95",
+  "artifact_type": "book_reconciliation_recomposition",
+  "authority": "derived",
+  "lifecycle": "proposed",
+  "role": "reconciliation_recomposition",
+  "canonical": false,
+  "book_expression_id": "book_01:expression_v001:recomposition",
+  "source_book_expression": "book_01:expression_v001",
+  "source_book_revision": 1,
+  "content_hash": "sha256:ed727fd1fbde512ced83c45d4945e1f42c707d9b80ad2a475b2385b7159c5b01",
+  "title_rendering": "The Quiet Basin",
+  "separator": "---",
+  "order": [
+    "chapter_01"
+  ],
+  "chapters": [
+    {
+      "chapter_id": "chapter_01",
+      "chapter_expression_id": "chapter_01:expression_v001",
+      "accepted_revision": 1,
+      "content_hash": "sha256:4ee52f0d051baba56b6016863f616d538729bf7cfc9bd360a1c68a2d87ce8e80"
+    }
+  ],
+  "insertions": [],
+  "source_pointers": {
+    "chapters": [
+      {
+        "chapter_id": "chapter_01",
+        "pointer_id": "chapter_01:expression_v001"
+      }
+    ],
+    "book_owned": {
+      "separator_pointer_id": null,
+      "order_pointer_id": null,
+      "title_rendering_pointer_id": null,
+      "inserted_material_pointer_ids": []
+    }
+  },
+  "inspection_id": "inspection_20261207010005968217",
+  "publication_id": "book_publication_f96c52a6169c3a95",
+  "recomposed_at": "2026-12-07T01:01:33.537281+00:00",
+  "provenance": {
+    "method": "pointer_based_recomposition",
+    "transformation": {
+      "id": "expression.recompose_book_from_accepted_sources",
+      "version": 1
+    },
+    "book_revision_at_approval": [],
+    "validation_status": "fresh",
+    "accepted_book_pointer_changed": false
+  }
+}

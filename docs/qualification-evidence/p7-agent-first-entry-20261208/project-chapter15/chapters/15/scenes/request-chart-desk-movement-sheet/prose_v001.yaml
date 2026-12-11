@@ -1,0 +1,39 @@
+candidate_id: request-chart-desk-movement-sheet:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: request-chart-desk-movement-sheet
+  revision: 1
+  content_hash: sha256:02f44085dc07595183627a1c43eb241a485c39beaa114d03d841180e9a46fde1
+  path: chapters\15\scenes\request-chart-desk-movement-sheet.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:0905b0b34b54908c4203318406fe9381ea251dea0e4e4e1090963184136f0263
+expression_constraints:
+  pov: iri
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:05c93ce37cb6aafb527ebd45601196262062a3e511015a32ba385487044c87b6
+generated_at: '2026-12-09T07:05:05.442860+00:00'
+accepted_at: '2026-12-09T07:05:12.759639+00:00'
+accepted_by: delegated simulated author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

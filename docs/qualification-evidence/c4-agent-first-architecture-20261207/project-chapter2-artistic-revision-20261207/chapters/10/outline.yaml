@@ -1,0 +1,98 @@
+scope: chapter
+chapter_index: 10
+chapter_summary: Lysa and the survey clerk open the retained order sleeve and find
+  a return slip that names the earlier chart sheet as the listed source for the later
+  copy, while leaving the copyist and border instruction blank. Lysa records the narrower
+  provenance finding under her own name for the ferry master, who keeps the final
+  departure decision in his hands because the slip does not establish the line's origin
+  or safety.
+scenes:
+- scene_id: source-slip
+  pov_character: Lysa
+  location: harbor records office
+  summary: The keeper opens the retained sleeve beside the copy-order entry. A return
+    slip inside names the earlier chart sheet by its catalog mark as the listed source
+    for the later copy, but supplies no copyist or border instruction.
+  key_events:
+  - The keeper opens the order sleeve with Lysa and the survey clerk present.
+  - A return slip cites the earlier chart sheet's catalog mark as the source listed
+    for the later copy.
+  - The clerk verifies that the cited mark belongs to the earlier sheet, while the
+    maker and border fields remain blank.
+  - Lysa distinguishes a recorded source from proof of who drew the pale line or what
+    border the copy was meant to follow.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: scrutiny
+- scene_id: signed-limits
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: Before the next departure window, Lysa gives the master a signed account
+    of what the sleeve establishes and what it leaves open. The source link narrows
+    the paper trail but does not establish the line's origin or safety, so the master
+    keeps the sailing decision with himself and the announced window.
+  key_events:
+  - Lysa presents the source slip and its verified catalog reference to the master
+    before the next window.
+  - She reports that the later copy lists the earlier sheet as its source, without
+    identifying a person, motive, border choice, or safety condition.
+  - Lysa asks that her bounded account be entered under her own name beside the master's
+    record of the pending decision.
+  - The master accepts the report as a provenance finding and retains authority over
+    the departure decision at the announced window.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve
+arc_pushes:
+- Lysa advances the documentary chain by verifying the earlier sheet as the listed
+  source of the later copy, without resolving how or why the pale line entered the
+  record.
+- Lysa places her bounded finding under her own name before the last announced departure
+  decision, while the master retains sailing authority.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The source slip establishes a listed source only; it identifies no
+    actor, intent, border instruction, line origin, or safety condition.
+- rule: Keep the ferry decision consequential and within the master's authority.
+  how_honored: Lysa reports the record and its limits, while the master retains the
+    departure decision for the announced window.
+- rule: Respect the content and ending-tone contract.
+  how_honored: The outline includes no explicit violence, sexual content, torture,
+    or child harm and does not resolve the novel's ending tone in this chapter.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit is identified from an incomplete record.
+- No unsupported safety verdict or deduction is introduced.
+estimated_chapter_tension: 7
+thematic_reinforcement: A firmer record of where the copy came from narrows the search,
+  while the cost of what remains unknown moves into Lysa's public account and the
+  master's approaching choice.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter10-plan-ascii-20261207
+  request_id: chapter-10-plan-c4-chapter10-plan-ascii-20261207:a33a84d38b399933
+  request_sha256: a33a84d38b399933a523808d33a263a9c8c6b65cee79599524532cf9ddffe30c
+  source_fingerprint: 274590e7050a6b2943e9739d8024c0897496a6f39a787f9e270ec83814f8e6fe
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md

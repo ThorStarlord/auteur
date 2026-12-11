@@ -1,0 +1,141 @@
+{
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p6-book10-continuation-20261209-96fdde995d234804b0bb51e4c344386a\\book10-project",
+  "gathered_at": "2026-12-09T22:24:22.826058+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "short_story",
+    "title": "The Dark Landing"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 5
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 6,
+    "total": 6
+  },
+  "scenes": {
+    "total": 9,
+    "accepted": 9
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "The Dark Landing"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 6 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "9 of 9 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "5 chapters with content"
+    },
+    "reasoning": {
+      "complete": true,
+      "detail": "5 of 5 planned Chapters accepted"
+    },
+    "reconciliation": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "acceptance": {
+      "complete": true,
+      "detail": "1 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 7)"
+    },
+    "publishing": {
+      "complete": true,
+      "detail": "published (html, epub)"
+    }
+  },
+  "current_stage": null,
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 3)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 1
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 2)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "04",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "05",
+      "expression": "accepted (rev 1)",
+      "prose": "accepted",
+      "reconciliation": "not_started",
+      "scenes": 2
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 7)",
+    "manuscript": "exists (book_book_01_v007_accepted.yaml)",
+    "acceptances": 1,
+    "completions": 1,
+    "latest_acceptance": "2026-12-09T22:16:59.628990+00:00",
+    "latest_completion": "2026-12-09T22:16:59.845219+00:00",
+    "accepted": true,
+    "proposal": {
+      "expression_id": "book_01:expression_v005",
+      "revision": 5,
+      "freshness": "stale",
+      "manuscript": "book_v005.md"
+    },
+    "accepted_at": "2026-12-09T22:16:59.628876+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-09T22:24:20.895194+00:00"
+    }
+  },
+  "series": null,
+  "beginner_workspace": null,
+  "reconciliation": {
+    "status": "completed",
+    "inspection": "inspection_202612092",
+    "publication": null,
+    "acceptance": "book_acceptance_3758bf51c4de859e",
+    "completion": "book_completion_2007710335b7e746",
+    "routing": "routing_inspection_2",
+    "plan": "book_application_set"
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": null
+}

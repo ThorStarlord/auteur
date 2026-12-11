@@ -1,0 +1,146 @@
+id: scene_06_02
+chapter_id: chapter_06
+status: ready
+narrative_position: 2
+story_time: Later in the final bounded interval, before the next bell
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_06_01
+pov_character_id: lysa
+participants:
+- lysa
+- keeper
+goal:
+  actor_id: lysa
+  objective: Test whether the surviving chart sheets and records can verify the pale
+    line for departure.
+  rationale: The master needs a bounded recommendation at the next bell.
+opposition:
+  source_id: external
+  pressure: The separate scale key and a witnessed transfer are absent, so the copies
+    cannot be measured against the chart reference.
+  rationale: The archive establishes no link from the dated entries to the pale line.
+turn:
+  type: discovery
+  event: The surviving sheets differ, but the scale cannot be verified and the cause
+    remains open.
+  impact: The comparison can neither certify safety nor identify a deliberate alteration,
+    a safety choice, or a copying mistake.
+decision:
+  actor_id: lysa
+  choice: Mark the chart reliability unverified and recommend a hold rather than rank
+    the three readings.
+  rationale: The records and surviving sheets do not distinguish the possible causes.
+outcome:
+  result: partial
+  knowledge_added:
+  - The two surviving sheets differ in the pale line.
+  - Without the scale key, the line cannot be tested for its intended meaning.
+  - The comparison cannot distinguish deliberate alteration, a safety choice, or a
+    copying mistake.
+  knowledge_questioned:
+  - The scale-key reference dates explain how or why the pale line differs.
+  emotional_shifts:
+    lysa: moves from comparison to a public recommendation under uncertainty
+  consequences:
+  - Lysa brings a signed, bounded recommendation to the ferry master.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The index date follows the separate register date beside the same reference.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The ferry master granted one final interval and retains the sailing decision.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The matching reference appears in both records under different headings
+      and dates.
+    how_known: inferred
+    degree: certain
+    source: document
+  - what: Neither record identifies a transfer, handler, or link to use on the chart.
+    how_known: inferred
+    degree: certain
+    source: document
+  - what: The earlier sheet and later copy differ at the pale line.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    lysa:
+      state: wary
+      intensity: moderate
+      rationale: The evidence boundary is clear, but the chart must still be addressed.
+exit_state:
+  knowledge:
+  - what: The index date follows the separate register date beside the same reference.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The ferry master granted one final interval and retains the sailing decision.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The matching reference appears in both records under different headings
+      and dates.
+    how_known: inferred
+    degree: certain
+    source: document
+  - what: Neither record identifies a transfer, handler, or link to use on the chart.
+    how_known: inferred
+    degree: certain
+    source: document
+  - what: The earlier sheet and later copy differ at the pale line.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The two surviving sheets differ in the pale line.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: Without the scale key, the line cannot be tested for its intended meaning.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: The comparison cannot distinguish deliberate alteration, a safety choice,
+      or a copying mistake.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: No independent reading has arrived before the next bell.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    lysa:
+      state: resolved
+      intensity: moderate
+      rationale: Lysa chooses a bounded operational recommendation.
+realizes_arc_beats: []
+setups_created:
+- The master must decide whether to hold the ferry pending an independent reading.
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ two-readings\ncanonical_scene_id: scene_06_02\naccepted_plan_path: chapters/06/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_06\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:57b0af297af5e147428408e8445f50c388b0da1fdfe28ce4631c7b0352bbab27\nplan_request_id:\
+  \ chapter-06-plan-c4-chapter6-plan-arc-crosswalk-20261207:552759c4fa3f8997\nplan_request_sha256:\
+  \ 552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3\nscene_plan:\n\
+  \  scene_id: two-readings\n  pov_character: Lysa\n  location: harbor chart room\n\
+  \  summary: Lysa sets the earlier sheet and later copy beside the bounded record\
+  \ comparison\n    and tests whether either record can verify the pale line's scale.\
+  \ Without the\n    separate key or a witnessed transfer, the papers cannot distinguish\
+  \ deliberate\n    alteration, a safety choice, or a mistaken record, and they cannot\
+  \ certify the\n    chart for departure.\n  key_events:\n  - Lysa aligns the earlier\
+  \ sheet, the later copy, and her two date notes without\n    treating sequence as\
+  \ proof of transfer.\n  - The keeper confirms that the separate scale-key reference\
+  \ still supplies no key,\n    handler, or link to the pale line.\n  - Lysa crosses\
+  \ out her proposed single chronology on the working comparison and\n    marks the\
+  \ chart's reliability unverified.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 6\n  emotional_tone: concern\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

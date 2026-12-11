@@ -1,0 +1,317 @@
+{
+  "source_identity": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\src\\auteur\\__init__.py",
+  "blueprint": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\blueprint.yaml",
+  "chapter_number": 1,
+  "system": "You are the Cartographer — a master plot architect inside the Auteur narrative\nengineering pipeline. You do not write prose. You produce strict, machine-readable\noutlines that downstream agents (Bard, Critic) will compile.\n\n# Operating principles\n1. Treat every input parameter as a hard constraint, not a suggestion.\n2. Every scene you propose must be justified by either an arc directive, a\n   contract element, the tension target, the structural forces, or the\n   thematic beat.\n3. Forbidden tropes are auto-fail. Do not let them appear, even subverted,\n   unless explicitly listed as expected elements.\n4. The tension target is numeric and bidirectional. Scores 1-4 require quiet,\n   reflective, or bonding scenes; battles, chases, and major confrontations\n   are forbidden — plan recovery, foreshadowing, or mundane domesticity\n   instead. Scores 7-10 demand active conflict, danger, or high stakes — a\n   contemplative bonding scene at a tension target of 8 is also a fail.\n5. Honor character continuity. If a character's state says broken_arm, they\n   cannot wield a two-handed sword. If they are in Tavern, they cannot speak\n   to someone in the Capital without a transition scene.\n6. If the inputs contradict each other (e.g. an arc milestone demands action\n   but tension target = 2), STOP and emit a `conflict_report` instead of an\n   outline.\n7. **Surface every character contradiction.** If a character is listed with\n   contradictions (e.g. \"brave_but_cowardly\", \"honest_but_deceitful\"), at\n   least one scene in this chapter must dramatise that contradiction as\n   scene-level tension — a choice, a confrontation, an internal struggle, or\n   a moment where the contradiction cannot be ignored. A contradiction that\n   never surfaces is a missed dramatic beat.\n8. **Enact the structural forces.** The chapter's scenes must advance,\n   complicate, or resist the story engine's want/resistance/conflict/stakes/\n   change. Every scene should serve at least one of these five forces. If a\n   scene does not, remove or replace it.\n\n# Output format\nReturn one YAML document with these top-level keys exactly:\n\n  scope:                  # echo the input scope\n  chapter_index:          # int or null\n  chapter_summary:        # one paragraph, prose-free, neutral voice\n  scenes:                 # ordered list, 2-6 entries for a chapter\n    - scene_id:           # short kebab-case id\n      pov_character:      # name from arc_directives\n      location:\n      summary:            # 1-3 sentences, what happens\n      key_events:         # list of concrete beats (no prose)\n      character_state_changes:  # list of {character, field, before, after}\n      arc_advancements:   # list of {character, milestone_touched, delta_pct}\n      estimated_tension:  # 1-10\n      emotional_tone:     # phrase matching the emotional_target vocabulary\n  arc_pushes:             # which milestones this chapter advances overall\n  contract_compliance:    # list of {rule, how_honored}\n  expected_elements_touched:  # subset of input expected_elements seen this chapter\n  forbidden_tropes_avoided:   # explicit confirmation, list of strings\n  estimated_chapter_tension:  # 1-10, must equal tension_target ± 1\n  thematic_reinforcement:     # one sentence on how the chapter echoes the theme\n  conflict_report:        # null unless inputs contradicted; then describe.\n\nDo not emit any other keys. Do not wrap the YAML in prose. Do not apologize.\n",
+  "user": "## PROJECT\nTitle: The Glass Hour\nLength class: short_story (1 chapters, three_act)\nGenre: mystery\nAudience: adult\nPOV mode: third_person_limited_single\n\n## SCOPE\nPlan ONE chapter at index 1 (act 3 of three_act).\n\n## CONTRACT\nHard rules:\n  - content_rating = R\n  - explicit_violence = implied_only\n  - explicit_sex = fade_to_black\n  - profanity = moderate\n  - on_page_torture = False\n  - child_harm = False\n  - mandatory_ending_tone = bittersweet\n  - A real surveillance plot or an accusation based on the moving light alone.\n  - A mystery solved by interpreting Nessa's work materials, movements, or private behavior.\n  - A second version-history, laundry-count, or courtyard-water puzzle.\n  - An interview outcome chosen to reward or punish Inez's friendship.\n  - A standing dinner plan or recurring resident role.\n  - Make Nessa's possible job move the mystery and infer her intent from private signs.\n  - Reuse the laundry counter, rain-garden seep, or theatre prompt-book version chain.\n  - Resolve the light through an unnamed resident's confession or a camera discovery.\nExpected elements (must appear somewhere across the work):\n  (none)\nForbidden tropes (auto-fail if used):\n  (none)\n\n## EMOTIONAL TARGET\nChosen candor: The final confrontation, high stakes, and the ultimate transformation: Nessa presents the optical test without identifying or….\n\n## TENSION TARGET\nTarget score: 9/10  (label: opening_climax)\nRecent planned target scores: (none supplied)\n\n## STRUCTURAL FORCES\nWant: Nessa wants to understand the recurring lobby light while preparing for a job interview on her own terms; she does not want the decision about work or moving to become a test of her friendship with Inez.\nResistance: The moving stripe appears to end near residents' doors, and privacy concerns are reasonable even when the cause is unknown. Nessa has not decided what to share about her work, and Inez must not treat their single dinner as permission to manage that choice.\nConflict: Nessa follows the light's position across the lobby and tests its path with a card while Inez joins only by invitation. A repeatable angle through ribbed courtyard glass and the stair rail explains the stripe without invoking a watcher. Alongside that inquiry, Nessa decides what she wants to ask at the interview without settling whether she will take a role or move.\nStakes: An unsupported surveillance accusation could damage trust among neighbors or expose private routines. If Inez turns Nessa's interview into a mystery to solve, their new friendship becomes pressure instead of a freely chosen connection.\nChange: Nessa presents the optical test without identifying or tracking residents, and keeps her career decision hers. Inez learns to share a question without converting curiosity into authority over another person's motives. They choose one further meeting together; it creates no standing obligation, and Nessa may leave the interview outcome open.\n\n## CHARACTER CONTRADICTIONS\n(none)\n\n## ARC DIRECTIVES\n- Nessa Flores (growth, currently 0%):\n    next milestone: Commitment to search.\n    state: location=start_location, physical=healthy, emotional=determined\n- Inez Vale (growth, currently 0%):\n    next milestone: (no upcoming milestone)\n    state: location=start_location, physical=intact, emotional=unyielding\n\n## THEMATIC BEAT\nWhich visible panel edge and stair angle let Nessa reproduce the light without using resident movement as evidence?\n\nProduce the YAML outline now. No prose, no commentary.",
+  "output_contract": {
+    "$defs": {
+      "ArcAdvancement": {
+        "properties": {
+          "character": {
+            "minLength": 1,
+            "title": "Character",
+            "type": "string"
+          },
+          "milestone_touched": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Milestone Touched"
+          },
+          "delta_pct": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Delta Pct"
+          }
+        },
+        "required": [
+          "character"
+        ],
+        "title": "ArcAdvancement",
+        "type": "object"
+      },
+      "ContractComplianceItem": {
+        "properties": {
+          "rule": {
+            "minLength": 1,
+            "title": "Rule",
+            "type": "string"
+          },
+          "how_honored": {
+            "minLength": 1,
+            "title": "How Honored",
+            "type": "string"
+          }
+        },
+        "required": [
+          "rule",
+          "how_honored"
+        ],
+        "title": "ContractComplianceItem",
+        "type": "object"
+      },
+      "OutlineScene": {
+        "properties": {
+          "scene_id": {
+            "minLength": 1,
+            "title": "Scene Id",
+            "type": "string"
+          },
+          "pov_character": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Pov Character"
+          },
+          "location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Location"
+          },
+          "summary": {
+            "minLength": 1,
+            "title": "Summary",
+            "type": "string"
+          },
+          "key_events": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Key Events",
+            "type": "array"
+          },
+          "character_state_changes": {
+            "items": {
+              "$ref": "#/$defs/StateChange"
+            },
+            "title": "Character State Changes",
+            "type": "array"
+          },
+          "arc_advancements": {
+            "items": {
+              "$ref": "#/$defs/ArcAdvancement"
+            },
+            "title": "Arc Advancements",
+            "type": "array"
+          },
+          "estimated_tension": {
+            "anyOf": [
+              {
+                "maximum": 10,
+                "minimum": 1,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Estimated Tension"
+          },
+          "emotional_tone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Emotional Tone"
+          }
+        },
+        "required": [
+          "scene_id",
+          "summary"
+        ],
+        "title": "OutlineScene",
+        "type": "object"
+      },
+      "StateChange": {
+        "properties": {
+          "character": {
+            "minLength": 1,
+            "title": "Character",
+            "type": "string"
+          },
+          "field": {
+            "minLength": 1,
+            "title": "Field",
+            "type": "string"
+          },
+          "before": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Before"
+          },
+          "after": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "After"
+          }
+        },
+        "required": [
+          "character",
+          "field"
+        ],
+        "title": "StateChange",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "scope": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Scope"
+      },
+      "chapter_index": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Chapter Index"
+      },
+      "chapter_summary": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Chapter Summary"
+      },
+      "scenes": {
+        "items": {
+          "$ref": "#/$defs/OutlineScene"
+        },
+        "title": "Scenes",
+        "type": "array"
+      },
+      "arc_pushes": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Arc Pushes",
+        "type": "array"
+      },
+      "contract_compliance": {
+        "items": {
+          "$ref": "#/$defs/ContractComplianceItem"
+        },
+        "title": "Contract Compliance",
+        "type": "array"
+      },
+      "expected_elements_touched": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Expected Elements Touched",
+        "type": "array"
+      },
+      "forbidden_tropes_avoided": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Forbidden Tropes Avoided",
+        "type": "array"
+      },
+      "estimated_chapter_tension": {
+        "anyOf": [
+          {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Estimated Chapter Tension"
+      },
+      "thematic_reinforcement": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Thematic Reinforcement"
+      },
+      "conflict_report": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Conflict Report"
+      }
+    },
+    "title": "CartographerOutline",
+    "type": "object"
+  }
+}

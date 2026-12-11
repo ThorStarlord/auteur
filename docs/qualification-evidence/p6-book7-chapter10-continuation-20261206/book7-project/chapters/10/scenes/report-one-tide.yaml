@@ -1,0 +1,22 @@
+id: report-one-tide
+chapter_id: chapter_10
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Shared ground-floor store, notice table
+goal: Share the result of the first tide after collar realignment.
+opposition: Neighbors want to know whether the gate is permanently reliable, but only one natural-tide observation has been made from public access.
+turn: The collar remained visibly aligned and the stores stayed dry through this tide.
+decision: Mara calls the result encouraging without promising long-term performance.
+outcome: Davin records one bounded observation and leaves future equipment access open to a fresh request.
+knowledge:
+- The collar remained visibly aligned from the public path through one high tide.
+- Water did not reach the shared stores during this observation.
+- The observation was not a controlled measurement and does not guarantee future performance.
+- The adjustment authorization is closed; future equipment visits require a new current request.
+emotional_changes:
+- 'Mara: concerned that uncertainty will erase the value of a successful tide -> able to share cautious relief without claiming more than the observation shows'
+arc_realizations:
+- Mara reports one encouraging result without converting it into a guarantee.
+- Davin keeps equipment performance separate from future access or availability.

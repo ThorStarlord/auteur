@@ -1,0 +1,102 @@
+scope: chapter
+chapter_index: 12
+chapter_summary: At the next departure window, Lysa and the survey clerk compare a
+  fresh, independently recorded outer-post reading with the pale line using the recovered
+  scale key. The reading fits one border reference for that moment, narrowing the
+  present observation without establishing the line's origin, its earlier use, or
+  the safety of the crossing; the master records the limited result and keeps the
+  ferry held through the current window.
+scenes:
+- scene_id: outer-post-reading
+  pov_character: Lysa
+  location: harbor records office
+  summary: A runner brings a fresh outer-post wind reading made at the departure bell
+    without seeing either chart sheet. Lysa and the survey clerk compare it with the
+    pale line using the recovered scale key; it fits one border reference for that
+    moment, but a single reading cannot establish the line's origin or how it should
+    guide the crossing.
+  key_events:
+  - The runner records the departure-bell reading separately from the chart papers.
+  - Lysa and the survey clerk align the reading with the pale line using the recovered
+    scale key.
+  - The comparison fits one border reference for this observation and not the other.
+  - Lysa records that the result does not date the line, identify who placed it, or
+    establish conditions beyond the outer post.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: scrutiny
+- scene_id: held-window
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: Lysa reports the bounded comparison to the master and waiting passengers,
+    keeping it separate from the clerk's access account. The master records that the
+    fresh reading narrows one present observation but does not resolve the chart's
+    source or certify a crossing, and he holds the ferry through this window while
+    setting the next window as the final decision point.
+  key_events:
+  - Lysa states what the time-matched reading supports and what it cannot establish.
+  - The survey clerk confirms only the comparison she performed, without drawing a
+    conclusion about the earlier checkout.
+  - The master records his hold as his decision and keeps it separate from Lysa's
+    signed finding.
+  - Waiting passengers see that the new comparison costs another departure window
+    while leaving all three causal readings open.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: uneasy resolve
+arc_pushes:
+- A fresh independent reading narrows the current chart comparison to one border reference
+  without resolving the pale line's origin or purpose.
+- Lysa turns an incomplete clue into a publicly bounded report, and the master bears
+  the recorded cost of one more hold under his own authority.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The time-matched reading does not identify who placed the line or whether
+    it reflects deliberate alteration, a safety choice, or a mistaken record.
+- rule: Keep a present observation distinct from chart provenance and crossing safety.
+  how_honored: Lysa records a one-moment comparison and makes no claim about the earlier
+    line, its author, or conditions across the route.
+- rule: Keep the ferry decision within the master's authority.
+  how_honored: The master records his own hold and sets the next decision window;
+    Lysa supplies evidence without making the sailing choice.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- No culprit or unsupported chart alteration is identified.
+- No crossing-safety verdict is inferred from one reading.
+estimated_chapter_tension: 7
+thematic_reinforcement: The new reading narrows what can be known at the departure
+  bell, but the cost of withholding a decision falls on the waiting community while
+  the cost of acting still belongs to the master.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter12-plan-20261208
+  request_id: chapter-12-plan-c4-chapter12-plan-20261208:dba9148c3708ebec
+  request_sha256: dba9148c3708ebecfe7342e02ea0ca02ca177cc35e72ee8c2a5553e7c9abbfb9
+  source_fingerprint: 4b9af96a4a8e7f6a2dbe67ca05f6fc7ef95ee9aeebd2ff82a29441cfeea83b16
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md

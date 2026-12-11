@@ -1,0 +1,54 @@
+{
+  "source_commit": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "scenes": [
+    {
+      "scene_id": "compare-the-register",
+      "path": "chapters/03/scenes/compare-the-register.yaml",
+      "candidate_sha256": "e0d44983eb3f36484ac1587eea430ecc69c4e68f3bfd4f3f923770b9682039f6",
+      "candidate_bytes": 1297,
+      "accept_command": "auteur state accept chapters/03/scenes/compare-the-register.yaml --type scene_realization",
+      "accept_returncode": 0,
+      "status_returncode": 0,
+      "artifact_id": "compare-the-register",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "content_hash": "sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b",
+      "status_stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "scene_id": "test-the-wording",
+      "path": "chapters/03/scenes/test-the-wording.yaml",
+      "candidate_sha256": "483be8d9cae32f20f752c05e7c430bfaa165f98357b6a81896089442668882d9",
+      "candidate_bytes": 1272,
+      "accept_command": "auteur state accept chapters/03/scenes/test-the-wording.yaml --type scene_realization",
+      "accept_returncode": 0,
+      "status_returncode": 0,
+      "artifact_id": "test-the-wording",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "content_hash": "sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d",
+      "status_stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "scene_id": "separate-the-evidence",
+      "path": "chapters/03/scenes/separate-the-evidence.yaml",
+      "candidate_sha256": "59c35f06c1be57b290ecefa5ea70c67d77266a4f312751c54c82b0e96d798826",
+      "candidate_bytes": 1510,
+      "accept_command": "auteur state accept chapters/03/scenes/separate-the-evidence.yaml --type scene_realization",
+      "accept_returncode": 0,
+      "status_returncode": 0,
+      "artifact_id": "separate-the-evidence",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "content_hash": "sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa",
+      "status_stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+id: a-third-gate-question
+chapter_id: chapter_17
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Community notice board, after the paired records are posted
+goal: Help the new visitor find a useful way to interpret their gate's note.
+opposition: The phrase returned to rest names no reference, interval, or earlier reading.
+turn: A member of the neighboring group asks what the visitor actually measured before Mara answers.
+decision: Mara waits for the visitor to describe the source and limits of their own note.
+outcome: The visitor begins to see that the posted records do not yet provide a transferable method.
+knowledge:
+- The third gate group's note says returned to rest but names no physical reference.
+- The note gives no observation interval or earlier reading.
+- The neighboring group's question is about what the note records, not what caused the condition.
+emotional_changes:
+- Mara: relieved that two groups could share separate evidence -> eager to help a new visitor but willing to let the question stand before her answer
+arc_realizations:
+- Mara lets an evidence question travel without offering a conclusion in advance.

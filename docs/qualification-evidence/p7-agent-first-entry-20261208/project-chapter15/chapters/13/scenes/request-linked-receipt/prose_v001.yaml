@@ -1,0 +1,39 @@
+candidate_id: request-linked-receipt:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: request-linked-receipt
+  revision: 1
+  content_hash: sha256:d52059071982e458c054d55de15f06e6cfa66303e2fcee55c424dd233c9a2949
+  path: chapters\13\scenes\request-linked-receipt.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:c0a33ccb99950c2c1abe74678d67a69388b2c8729b99649e2d4812e5eedd9850
+expression_constraints:
+  pov: Iri
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:26eba49cc6d466720b49d7598407dfe853fdf582bd14cdd324bbd86bbcc98fe7
+generated_at: '2026-12-09T04:46:30.406998+00:00'
+accepted_at: '2026-12-09T04:46:31.449420+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,39 @@
+candidate_id: scene-04-01:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: scene-04-01
+  revision: 1
+  content_hash: sha256:350aae4ad6d29eba18f0533761347f91985aff68f9152fe2968c51ca232e3ee5
+  path: chapters\04\scenes\scene-04-01.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:b175c7759ee53057752f21d84a12fe1657c971a3469896aec72e11fd10ccaae7
+generated_at: '2026-12-10T04:52:46.056370+00:00'
+accepted_at: '2026-12-10T04:53:19.596932+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

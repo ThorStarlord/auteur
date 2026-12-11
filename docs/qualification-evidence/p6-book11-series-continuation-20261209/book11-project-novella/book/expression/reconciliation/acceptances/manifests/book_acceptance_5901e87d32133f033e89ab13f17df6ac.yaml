@@ -1,0 +1,16 @@
+artifact_type: book_acceptance_transaction_manifest
+acceptance_id: book_acceptance_5901e87d32133f033e89ab13f17df6ac
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+staged_artifacts:
+- book_revision.yaml
+- acceptance_record.yaml
+- pointer.yaml
+targets:
+  book_revision: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\book_book_01_v002_accepted.yaml
+  acceptance_record: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\reconciliation\acceptances\book_acceptance_5901e87d32133f033e89ab13f17df6ac.yaml
+  manifest: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\reconciliation\acceptances\manifests\book_acceptance_5901e87d32133f033e89ab13f17df6ac.yaml
+  pointer: H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\docs\qualification-evidence\p6-book11-series-continuation-20261209\book11-project-novella\book\expression\accepted-book-pointer.yaml
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

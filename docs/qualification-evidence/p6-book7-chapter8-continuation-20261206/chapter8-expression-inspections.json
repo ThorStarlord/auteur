@@ -1,0 +1,68 @@
+{
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "inspections": [
+    {
+      "scene_id": "align-the-references",
+      "argv": [
+        "expression",
+        "inspect",
+        "align-the-references:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-expression-align-the-references-inspect.stdout.txt",
+        "bytes": 2138,
+        "sha256": "2c508ca56242d48b5ebf0fa583cd6b43ecef35d828572adaa521402c5bed02bf"
+      },
+      "stderr": {
+        "path": "chapter8-expression-align-the-references-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "test-the-explanation-against-the-record",
+      "argv": [
+        "expression",
+        "inspect",
+        "test-the-explanation-against-the-record:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-expression-test-the-explanation-against-the-record-inspect.stdout.txt",
+        "bytes": 2225,
+        "sha256": "e11918e1217a2591588f8edf621d871eabecbdc720656972f56c1d2ea21d0105"
+      },
+      "stderr": {
+        "path": "chapter8-expression-test-the-explanation-against-the-record-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "request-a-correction-window",
+      "argv": [
+        "expression",
+        "inspect",
+        "request-a-correction-window:prose_v001",
+        "--project",
+        "."
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "chapter8-expression-request-a-correction-window-inspect.stdout.txt",
+        "bytes": 2149,
+        "sha256": "b32e5a2a5987b0b1237cd0c5a2d5947a9a506208aeb03f7b21ef04b99bfd2c1f"
+      },
+      "stderr": {
+        "path": "chapter8-expression-request-a-correction-window-inspect.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

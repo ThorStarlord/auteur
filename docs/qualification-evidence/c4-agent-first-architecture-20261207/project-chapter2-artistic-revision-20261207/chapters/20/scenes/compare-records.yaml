@@ -1,0 +1,42 @@
+id: scene_20_01
+chapter_id: chapter_20
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ compare-records\ncanonical_scene_id: scene_20_01\naccepted_plan_path: chapters/20/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_20\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:eb5ceff60e9996e12d3febbf1150935f1057c1212c008ad3a0c23c971d928d6b\nplan_request_id:\
+  \ chapter-20-plan-c4-chapter20-plan-20261208:b10003e6f48a3016\nplan_request_sha256:\
+  \ b10003e6f48a3016eb393137b82eb6d9019bc607aa8fec2467a2e16f9ad0f0f7\nscene_plan:\n\
+  \  scene_id: compare-records\n  pov_character: Lysa\n  location: chart room\n  summary:\
+  \ Lysa brings the Chapter 12 comparison record back to the chart room and\n    checks\
+  \ it against the newly found use slip. The records describe a similar comparison\n\
+  \    but neither cites the other, and the clerk can confirm her earlier comparison\n\
+  \    without confirming that the slip informed it.\n  key_events:\n  - Lysa asks\
+  \ whether the Chapter 12 comparison record can be identified as the outer-post\n\
+  \    observation named on the use slip.\n  - The clerk confirms that she made the\
+  \ Chapter 12 comparison with the recovered\n    scale key.\n  - Neither the comparison\
+  \ record nor the undated use slip links itself to the other.\n  - The clerk says\
+  \ she cannot attest that she saw or followed the slip during the\n    earlier comparison.\n\
+  \  - Lysa records procedural compatibility as a question, not as proof of a handoff.\n\
+  \  character_state_changes: []\n  arc_advancements: []\n  estimated_tension: 7\n\
+  \  emotional_tone: cautious strain\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

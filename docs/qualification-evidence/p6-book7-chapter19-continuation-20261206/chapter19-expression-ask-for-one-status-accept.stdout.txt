@@ -1,0 +1,45 @@
+{
+  "candidate_id": "ask-for-one-status:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "ask-for-one-status",
+    "revision": 1,
+    "content_hash": "sha256:7d6d5a7e97a0fd24d24c7e5dcc7f2d95c2b40ceb293c5425b5c7705124b12def",
+    "path": "chapters\\19\\scenes\\ask-for-one-status.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:2b314f3ce80e2b513845b3d54f8ee9f73bb405961ed5d13ea3e9b615e266a248"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "Residents see why a shared safe-or-unsafe mark would overstate three separate records.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:c1ad96bcdb34fc7c7244ab94d72ef89f4dd639ee456215376423266f64c969be",
+  "generated_at": "2026-12-06T21:08:24.526890+00:00",
+  "accepted_at": "2026-12-06T21:09:05.304975+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

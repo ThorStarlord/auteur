@@ -1,0 +1,47 @@
+artifact_id: chapter_22:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_22
+  revision: 1
+  content_hash: sha256:4b172e2a63a9deea2028ec08529c524de186c6066c3bbe0a6836dedf64ef2b68
+source_scenes:
+- scene_id: present-reading
+  expression_candidate_id: present-reading:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:02676a5aacaee3d1841af269173ffdfa90a7481bcaf123bb793bca5639a2a365
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:8c83474da2001cddcc81d29c73c39f801b1704092b89b05f0bf83b6b493c57d5
+  freshness: fresh
+  review_state: none
+- scene_id: departure-under-observation
+  expression_candidate_id: departure-under-observation:prose_v002
+  expression_revision: 2
+  expression_content_hash: sha256:edda0b2bafe546711fb740b7c4e89824c9b753730710ebe040662c29ae4109e1
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:95f74fd91e8858f9769c6c118ac1ab262aab601a684ee6049b292eb9d087902c
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- present-reading
+- departure-under-observation
+section_map:
+- section_id: present-reading
+  kind: scene
+  expression_revision: 2
+- section_id: departure-under-observation
+  kind: scene
+  expression_revision: 2
+content_hash: sha256:72518c50f33bd02e5748a50c5890527875b9813d094328c90f9228ebc87304a5
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T09:20:15.099052+00:00'
+accepted_by: simulated-author

@@ -1,0 +1,54 @@
+candidate_id: rooms-in-common-book-8-extra-turn-v2
+book_number: 8
+summary: Book 8 resolves a shared-machine count mismatch by establishing that a dated
+  Tub Clean program adds a machine cycle to the total while the sign-up records resident
+  washes. The note keeps private use and the completeness of resident sign-ups open,
+  extends Inez's evidence-first habit into a different shared resource, and creates
+  no continuing duty for Nessa or Ren.
+transitions:
+- transition_id: book8-washer-program-count-explained
+  subject: shared washer
+  attribute: program-count discrepancy
+  before: null
+  after: The manual and dated service record establish that the scheduled Tub Clean
+    program falls inside the counter interval and accounts for one additional machine
+    program. The sign-up remains a record of written resident washes and does not
+    establish whether every wash was listed.
+  explanation: Inez compares the machine's count and manual with the dated maintenance
+    evidence. The local discrepancy is resolved without identifying a resident or
+    claiming that the sign-up is complete.
+- transition_id: book8-public-note-defines-count-units
+  subject: shared-building public evidence
+  attribute: necessary evidence
+  before: For this public notice, the fracture and measured seep explain the local
+    water loss; the resident's name and reason are not needed, and earlier interval
+    use remains unproven.
+  after: For Book 8's laundry-room notice, the washer total is labeled as machine
+    programs, including tub-clean, while the sign-up is labeled as resident washes;
+    no resident name, reason, or recurring attendance check is added.
+  explanation: The new shared-resource mystery uses a machine counter and dated service
+    record rather than repeating Book 7's water-path test, while preserving the Series
+    commitment to evidence without public identification.
+- transition_id: book8-inez-tests-the-unit-before-attribution
+  subject: Inez Vale
+  attribute: response to a count discrepancy
+  before: null
+  after: In Book 8, Inez asks what the machine display and sign-up each measure before
+    attributing their difference to a resident; she accepts the dated maintenance
+    explanation for one program and leaves the completeness of all resident washes
+    unresolved.
+  explanation: The accepted Book records Inez making this evidence-first choice in
+    the washer mystery, extending her prior bounded-evidence practice to a different
+    shared resource without turning it into a universal claim about every future case.
+source_refs:
+- artifact_id: book-8-direction
+  revision: 2
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 8
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_3b317367766a852f8672f1ba28dbe25c
+  content_hash: sha256:73b0842331a77a904b4649d5e4ef532545ab94c0789f485738ed838dee6b3955
+  source_receipt_id: book-expression-source-6ed4196464252c7600957c141cada52e

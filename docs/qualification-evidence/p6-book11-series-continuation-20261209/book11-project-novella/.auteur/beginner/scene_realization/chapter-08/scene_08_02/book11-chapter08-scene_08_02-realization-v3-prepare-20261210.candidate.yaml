@@ -1,0 +1,109 @@
+id: scene_08_02
+chapter_id: chapter_08
+status: ready
+narrative_position: 2
+story_time: The agreed Thursday afternoon, several days after the courtyard invitation.
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_08_01
+pov_character_id: inez_vale
+participants:
+- inez_vale
+- nessa_flores
+goal:
+  actor_id: inez_vale
+  objective: Share one tea with Nessa and compare the hand-drawn maps they each choose
+    to bring.
+  rationale: The accepted invitation offers a peer exchange around their shared curiosity.
+opposition:
+  source_id: epistemic_and_social_boundaries
+  pressure: The maps are distinct remembered perspectives, not full measurements;
+    a warm meeting must not imply further collaboration.
+  rationale: The exchange should remain limited to what each person freely shares.
+turn:
+  type: decision
+  event: The two women compare separate maps and finish the tea without scheduling
+    another meeting.
+  impact: They part as peers while retaining their individual choices and interpretations.
+decision:
+  actor_id: inez_vale
+  choice: Return Nessa?s drawing without copying it and close the single meeting when
+    the tea is finished.
+  rationale: Inez respects Nessa?s choice about what to share and does not turn the
+    encounter into an assignment.
+outcome:
+  result: success
+  knowledge_added:
+  - Inez and Nessa compare the hand-drawn maps they each chose to bring during one
+    tea.
+  - They finish this meeting without agreeing to another meeting or shared task.
+  knowledge_questioned: []
+  emotional_shifts:
+    inez_vale: quiet openness becomes settled recognition
+  consequences:
+  - Each map remains its maker?s perspective rather than a shared evidence record.
+  - The one meeting ends without a future date or shared task.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The Chapter 7 comparison supports a local airflow turn at the neighboring
+      parapet, within the limits of that comparison.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: Nessa once chose to share one public observation about the order in which
+      the ribbons moved.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Nessa accepts one invitation from Inez to compare their hand-drawn weather
+      maps over tea.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: quiet openness
+      intensity: low
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The Chapter 7 comparison supports a local airflow turn at the neighboring
+      parapet, within the limits of that comparison.
+    how_known: inferred
+    degree: probable
+    source: inference
+  - what: Nessa once chose to share one public observation about the order in which
+      the ribbons moved.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: Nessa accepts one invitation from Inez to compare their hand-drawn weather
+      maps over tea.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: Inez and Nessa compare the hand-drawn maps they each chose to bring during
+      one tea.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: They finish this meeting without agreeing to another meeting or shared task.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional:
+    curiosity:
+      state: settled recognition
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: Nessa?s arrow recalls the one public observation she previously chose to share;
+  it adds no new measurement or clue. The prose stays within Inez?s point of view
+  and makes no career inference.
+tags:
+- coda
+- peer-connection
+- bounded-perspective

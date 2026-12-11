@@ -1,0 +1,44 @@
+id: scene_04_03
+chapter_id: chapter_04
+status: draft
+narrative_position: 3
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-04-03\ncanonical_scene_id: scene_04_03\naccepted_plan_path: chapters/04/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_04\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:5a83da089066028d2935a757e14247b2858dab438740f995b06432e33d777415\nplan_request_id:\
+  \ chapter-04-plan-c4-chapter4-plan-final-20261207:6e6cb026cdb24cfe\nplan_request_sha256:\
+  \ 6e6cb026cdb24cfed7dcf9bed77bcedcf029d0366b9a58eadce366c20d84a66a\nscene_plan:\n\
+  \  scene_id: scene-04-03\n  pov_character: Lysa\n  location: ferry gangplank\n \
+  \ summary: Before the next bell, Lysa tells the master that the index locates a\
+  \ separate\n    key record but does not connect it to the chart line. The master\
+  \ agrees to hold\n    the ferry only until the coming bell, after which he will\
+  \ decide with the evidence\n    then available.\n  key_events:\n  - Lysa separates\
+  \ what the index records from what it cannot establish about safety\n    or authorship.\n\
+  \  - The master states the next bell as the limit of the current delay and makes\
+  \ the\n    limit clear to the waiting passengers.\n  - Lysa accepts responsibility\
+  \ for reporting the result of the bounded search without\n    making the sailing\
+  \ decision for the master.\n  character_state_changes:\n  - character: Lysa\n  \
+  \  field: public_responsibility\n    before: the master has granted another interval\
+  \ without a fixed next decision\n    after: she has agreed to report by a named\
+  \ bell while leaving the sailing decision\n      with the master\n  arc_advancements:\
+  \ []\n  estimated_tension: 6\n  emotional_tone: The evidence remains incomplete\
+  \ as public patience runs short.\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

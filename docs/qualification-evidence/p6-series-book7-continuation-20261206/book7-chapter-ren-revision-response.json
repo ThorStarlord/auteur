@@ -1,0 +1,18 @@
+{
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "request_id": "chapter-01-book7-ch1-ren-reading-test:cbe098a1723af7cf",
+  "request_sha256": "cbe098a1723af7cf4440ae3db0b786316bc1a3083195c2bf4a4ced5d22317a6f",
+  "candidate_id": "chapter-01-book7-ch1-ren-reading-test",
+  "prior_draft_sha256": "46215cb1ddd7627040c512579d3b99f97b4f0910774b3e2070a59b8ba5482190",
+  "prior_draft_equals_boundary_revision": true,
+  "response_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\\.auteur\\beginner\\chapter_generation\\chapter-01\\book7-ch1-ren-reading-test.response.json",
+  "response_sha256": "2459e4dddbd031bb11ea72ae456e3458e7b30e6d96834637592e7c565f6ce7ed",
+  "prose_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-series-book7-continuation-20261206\\book7-chapter-response-v3.md",
+  "prose_sha256": "58f732c716ad1f32383298feb96562147087c531a0300327736e8459228ff707",
+  "word_count": 4085,
+  "change": "Ren reads the recorded wick and fracture result; no date is checked again and no future duty is added",
+  "backend": "host-agent",
+  "runtime": "UNAVAILABLE",
+  "model": "UNAVAILABLE",
+  "claim": "host-authored revision submitted through the existing Chapter owner; no model-provider call"
+}

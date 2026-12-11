@@ -1,0 +1,63 @@
+Scene draft read-the-contact-mark:prose_v001 (read-the-contact-mark)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "read-the-contact-mark:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "read-the-contact-mark",
+      "revision": 1,
+      "content_hash": "sha256:505c87d9bf03f95233d3e4eb755358ebc7e1890dfb193e4a0c03b916cc659902",
+      "path": "chapters\\07\\scenes\\read-the-contact-mark.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:bfaa18abd4e8880621126c3020503fc916f139f9e9d2383150e1e0aea1436f06"
+    },
+    "expression_constraints": {
+      "pov": "Davin",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Show a measurable contact clue while preserving the difference between observed marks and an established cause.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:3598aa0a1f49423a1c0a1b313643768730cf9a5c468443e3e4d8f28abb7828ad",
+    "generated_at": "2026-12-06T18:10:50.206027+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "read-the-contact-mark:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

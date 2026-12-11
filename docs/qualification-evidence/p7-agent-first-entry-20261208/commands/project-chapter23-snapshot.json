@@ -1,0 +1,207 @@
+{
+  "captured_at": "2026-12-09T17:45:50.700717+00:00",
+  "kind": "supplemental focused snapshot",
+  "source_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "baseline_snapshot": "project-chapter22/",
+  "scope": "Current Bible, accepted Chapter 23 plan and draft, two accepted Scene Realizations and exact-source Scene Expressions, accepted Chapter Expression, accepted Book Expression v027, and clean local Markdown export; excludes lock/temp files and unrelated project state.",
+  "files": 39,
+  "total_bytes": 1229833,
+  "lock_files_excluded": true,
+  "entries": [
+    {
+      "path": ".auteur/beginner/acceptance/23-p7-chapter-23-accept-draft-20261209.json",
+      "bytes": 727,
+      "sha256": "9dc389c353a5174258f193c3ef4c860974cb2a0ef1329f0d26ec111e6a50852e"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-23/p7-chapter-23-draft-20261209.receipt.json",
+      "bytes": 763,
+      "sha256": "07543ecd7f20651231fd0b162fe765b2b331a662cc561c0e68d8cba2a59f4671"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-23/p7-chapter-23-draft-20261209.request.json",
+      "bytes": 104046,
+      "sha256": "1a56bd6cfed7764f89626af0ffe50d35f3ebee1bb49d107ca22bd1e4fd122734"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-23/p7-chapter-23-draft-20261209.response.json",
+      "bytes": 16759,
+      "sha256": "ef31d93a3b61ee45da7d678aa393d2bb57de6c5bb056457b552efb88a416c074"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-23/p7-chapter-23-plan-20261209.candidate.yaml",
+      "bytes": 5270,
+      "sha256": "33ac5ac6fd94a0b97bf79557000f2d814f2f8904e2c6da8241bdd65a318d39e8"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-23/p7-chapter-23-plan-20261209.receipt.json",
+      "bytes": 2619,
+      "sha256": "f37eb20de21d23fd6b907734c939be2bbbf93745d400a11f5505da55bbf40fa3"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-23/p7-chapter-23-plan-20261209.request.json",
+      "bytes": 71534,
+      "sha256": "5ba5fc953e38497429da2c0cc8abe38366c7bb786d88aed6182a329b90b7985a"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-23/p7-chapter-23-plan-20261209.response.json",
+      "bytes": 4261,
+      "sha256": "304ec39e39c1ea4c2db31f386e4ff37e7b39c2ffa284f2bb1e0a388da7ece3ca"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_01/latest.json",
+      "bytes": 56,
+      "sha256": "6c1e21b1c39db6304b0a64e131d168e2e5bcc93b6ea58a21d7f4040cd584f94c"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_01/p7-ch23-scene-01-prepare-20261209.candidate.yaml",
+      "bytes": 6274,
+      "sha256": "196b39f6783964db12739dc9681016d1b8164c0468adf6d870f5c95af241c44c"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_01/p7-ch23-scene-01-prepare-20261209.receipt.json",
+      "bytes": 9387,
+      "sha256": "98ad3dc99b6e1a38772c57dbb9cdd466e14700d856e41c4f83a0b1a98bf64a59"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_01/p7-ch23-scene-01-prepare-20261209.request.json",
+      "bytes": 36880,
+      "sha256": "3a831e86d2f2d9ad29dc9e71638409b6871bd7f3c3432af5b3eb7c0d5cb54249"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_01/p7-ch23-scene-01-prepare-20261209.response.json",
+      "bytes": 8572,
+      "sha256": "9d2388a9cefc08298882c89376a72c65412a8ac3367ce3e509866e7e15976343"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_02/latest.json",
+      "bytes": 56,
+      "sha256": "d29bc745286eec6a49a902ecfb8b79e54b303150a13c1fba440df4dab6054742"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_02/p7-ch23-scene-02-prepare-20261209.candidate.yaml",
+      "bytes": 6690,
+      "sha256": "718ac71d5dc2dca83fdd6d7d7c85f8b6402b75c6b00050c944cdb0226a87e96b"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_02/p7-ch23-scene-02-prepare-20261209.receipt.json",
+      "bytes": 9381,
+      "sha256": "92852a08cc14d8c03f2117bcecb334aeab417662b2619e3be11e48a6c27e94b7"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_02/p7-ch23-scene-02-prepare-20261209.request.json",
+      "bytes": 36890,
+      "sha256": "8af0c04b56a4b256ca7982c2753704e5ab5c18726a4823a44af00cc56cddc0a8"
+    },
+    {
+      "path": ".auteur/beginner/scene_realization/chapter-23/scene_23_02/p7-ch23-scene-02-prepare-20261209.response.json",
+      "bytes": 9126,
+      "sha256": "be5a4d212bbb377e830618548dcb6dca15ad3cdbc6a1b647b97b6642b29f47b7"
+    },
+    {
+      "path": ".auteur/exports/book-v027-clean.md",
+      "bytes": 388098,
+      "sha256": "c6989ba28095cfcfd479b97dd9dee2cf836f1ad213be8b0bcd53be87c12fddfa"
+    },
+    {
+      "path": "bible.json",
+      "bytes": 16503,
+      "sha256": "e45dc6544815244e07003728b8f3684a5f1f2cee898c0f15ac5bd910bd32ad85"
+    },
+    {
+      "path": "book/expression/accepted.yaml",
+      "bytes": 5215,
+      "sha256": "26cbba758807a694e6e3a139f110ff4a6b335c9ae393bf21df3375bf25179640"
+    },
+    {
+      "path": "book/expression/book_v027.md",
+      "bytes": 392934,
+      "sha256": "9678e6d2d00147b1d8f20831c55c4d743be6ecdd1b56eef65f57ec1741619aad"
+    },
+    {
+      "path": "book/expression/book_v027.yaml",
+      "bytes": 5215,
+      "sha256": "26cbba758807a694e6e3a139f110ff4a6b335c9ae393bf21df3375bf25179640"
+    },
+    {
+      "path": "book/structure.yaml",
+      "bytes": 351,
+      "sha256": "244fd687fae60ae16a8b057d68964f9aeb0fa109ec196f1372f9a6d414a514aa"
+    },
+    {
+      "path": "chapters/23/draft_v1.md",
+      "bytes": 15965,
+      "sha256": "16e870001d358e52053105a323c2aa1f22945c473508e516b253ec5dfad72ed3"
+    },
+    {
+      "path": "chapters/23/draft_v1.meta.json",
+      "bytes": 760,
+      "sha256": "6a4f2d20b1a2fdc05c0230eb068f71b60fa8ffd62c35e8133d17b6277d1f7103"
+    },
+    {
+      "path": "chapters/23/expression/accepted.yaml",
+      "bytes": 1949,
+      "sha256": "c3c9c97e39dd7a47ea2ac3013912d3a472888651b5f49bc4c673eeabbe8e04da"
+    },
+    {
+      "path": "chapters/23/expression/chapter_v001.md",
+      "bytes": 16498,
+      "sha256": "e46c244fdc44c315030975bb12aa79abfb52479345843ae81930fd584343224c"
+    },
+    {
+      "path": "chapters/23/expression/chapter_v001.yaml",
+      "bytes": 1949,
+      "sha256": "c3c9c97e39dd7a47ea2ac3013912d3a472888651b5f49bc4c673eeabbe8e04da"
+    },
+    {
+      "path": "chapters/23/final.md",
+      "bytes": 15965,
+      "sha256": "16e870001d358e52053105a323c2aa1f22945c473508e516b253ec5dfad72ed3"
+    },
+    {
+      "path": "chapters/23/outline.yaml",
+      "bytes": 5270,
+      "sha256": "33ac5ac6fd94a0b97bf79557000f2d814f2f8904e2c6da8241bdd65a318d39e8"
+    },
+    {
+      "path": "chapters/23/scenes/record-the-search-limit.yaml",
+      "bytes": 6690,
+      "sha256": "718ac71d5dc2dca83fdd6d7d7c85f8b6402b75c6b00050c944cdb0226a87e96b"
+    },
+    {
+      "path": "chapters/23/scenes/record-the-search-limit/accepted.yaml",
+      "bytes": 1194,
+      "sha256": "153f4132d2e1d2fb41f550a7746c1443df3b2f1da8c0ee08b0b350b31db4f234"
+    },
+    {
+      "path": "chapters/23/scenes/record-the-search-limit/prose_v001.md",
+      "bytes": 8057,
+      "sha256": "c889f55972c31415e83ebd6074283624ee9049bf4c03de9efa626a8e92740333"
+    },
+    {
+      "path": "chapters/23/scenes/record-the-search-limit/prose_v001.yaml",
+      "bytes": 1194,
+      "sha256": "153f4132d2e1d2fb41f550a7746c1443df3b2f1da8c0ee08b0b350b31db4f234"
+    },
+    {
+      "path": "chapters/23/scenes/request-the-retained-entry.yaml",
+      "bytes": 6274,
+      "sha256": "196b39f6783964db12739dc9681016d1b8164c0468adf6d870f5c95af241c44c"
+    },
+    {
+      "path": "chapters/23/scenes/request-the-retained-entry/accepted.yaml",
+      "bytes": 1203,
+      "sha256": "3f24c7b6463c21cbffcd4779be852a6f629e020f00ce823c0287180d3fc3d4a6"
+    },
+    {
+      "path": "chapters/23/scenes/request-the-retained-entry/prose_v001.md",
+      "bytes": 8055,
+      "sha256": "dfbeb3b0e4eedd1e4c2535204f8f1ad545bd9bf12095545770daa39fd6996e2c"
+    },
+    {
+      "path": "chapters/23/scenes/request-the-retained-entry/prose_v001.yaml",
+      "bytes": 1203,
+      "sha256": "3f24c7b6463c21cbffcd4779be852a6f629e020f00ce823c0287180d3fc3d4a6"
+    }
+  ]
+}

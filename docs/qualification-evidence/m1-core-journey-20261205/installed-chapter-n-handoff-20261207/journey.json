@@ -1,0 +1,518 @@
+{
+  "source_sha": "8930965e25e61860a3ae279509fbee428cb636fd",
+  "wheel": {
+    "filename": "auteur-1.0.0-py3-none-any.whl",
+    "sha256": "207816853c3c338a8ce16c5fbd406bfd72814b7697336dda228b3d0de101d2f1",
+    "build_command": "py -3.12 -m pip wheel --no-deps --wheel-dir <temp>/wheel ."
+  },
+  "runtime": {
+    "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+    "package_version": "1.0.0",
+    "import_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+    "pip_check_returncode": 0,
+    "pip_check_stdout": "No broken requirements found.\n",
+    "pip_check_stderr": ""
+  },
+  "project": {
+    "path": "project",
+    "setup": "resumed retained disposable Chapter 1 setup after owner actions completed",
+    "files": [
+      {
+        "path": "project/.auteur/beginner/acceptance/2-simulated-author-keep-chapter-02.json",
+        "bytes": 227,
+        "sha256": "a42910a7aa5834ca5e9696368be413e52ab6515a6eb250d2daf34fc0137ecfae"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-after-replacement.receipt.json",
+        "bytes": 449,
+        "sha256": "918a5369124df92c582ccfcbb943da4a6af18b476b6cc964b7ac216899043004"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-after-replacement.request.json",
+        "bytes": 5276,
+        "sha256": "22092233fae4f8bb85944905634dde62140fd21142969485c04f89ff9f9c7b3f"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v1.receipt.json",
+        "bytes": 734,
+        "sha256": "3ef3ee35372d6d88b4140e5471fd088e6d287309b8f9e593eb9c1f1d6bdc79c0"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v1.request.json",
+        "bytes": 5205,
+        "sha256": "bae4854fda03d26f5b9d021dc7f4ce8a44b3f0b4cda524050e587498974cfafc"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v1.response.json",
+        "bytes": 528,
+        "sha256": "0847924809cdc047f520b2290f326f91641971557d1fe6a813e22918f9dd54cb"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.receipt.json",
+        "bytes": 1077,
+        "sha256": "ba2c490fc04d16b17e722490042fe33e1feef42f9f17595fb571c684d66318f2"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.request.json",
+        "bytes": 5920,
+        "sha256": "65e365ad4042aaec514f1fff004737d8f3dd2bafab0e52ac352ff9aaebe5314a"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.response.json",
+        "bytes": 4955,
+        "sha256": "bc0eaf33a4a7748ec0217e46e4842465af7b65a170a012ce6dd8a188b2b22d88"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.candidate.yaml",
+        "bytes": 1434,
+        "sha256": "a79d6f37a9a3b04bea6ffde0d57cb6acd299e88afc00f76a839d3185d10fe10b"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.receipt.json",
+        "bytes": 1361,
+        "sha256": "68b041568e5c922aae775db96c7e52823945fc040508b06ddddf2fe234776175"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.request.json",
+        "bytes": 7868,
+        "sha256": "fd739fcd964649f7bbede33bd80bfabd60ea321c39149f149ff80dd1294f010f"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.response.json",
+        "bytes": 1246,
+        "sha256": "435137b4352aefbb593c319e8aec4033a50b93f6475440d7d9eb26e38c34866b"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v2.candidate.yaml",
+        "bytes": 1434,
+        "sha256": "c8a94a66850a768da21fad9fd3b7f0b3e8750e83761f3aaa6dfc3b4c16cbb6e1"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v2.receipt.json",
+        "bytes": 1361,
+        "sha256": "f6af23f54190c1bb574bb30f782bb159ded4d2dcddd9f0b463904188fe52bfc4"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v2.request.json",
+        "bytes": 8024,
+        "sha256": "9f90842e6f0fac50dd69460d1dd2dcf8c3bdde7470d6878cb92f0a6eae21757f"
+      },
+      {
+        "path": "project/.auteur/beginner/chapter_planning/chapter-02/installed-plan-v2.response.json",
+        "bytes": 1246,
+        "sha256": "dd96e440590f618243020515753df0936b16172e9b3a8ee781ea20a30b9e3237"
+      },
+      {
+        "path": "project/.auteur/project.yaml",
+        "bytes": 37,
+        "sha256": "8c216a7786a316c0b06db39f60ba75daa82196fda0a6e1906a9fc5436539b23b"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/chapter_01.yaml",
+        "bytes": 843,
+        "sha256": "4a189e7908ac5105cc2af537b9fe7531b794d55513dc65235e59de05b2011a38"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/chapter_02.yaml",
+        "bytes": 956,
+        "sha256": "d46bc3918c2da14d421c61121c46589444f9edb6f8bca34862c550b53f0e3fda"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/revisions/chapter_01/000001.yaml",
+        "bytes": 843,
+        "sha256": "4a189e7908ac5105cc2af537b9fe7531b794d55513dc65235e59de05b2011a38"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/revisions/chapter_02/000001.yaml",
+        "bytes": 956,
+        "sha256": "468702db43255daf52d05a67de51cb91e763f7d9c20de79df678afce8feb89aa"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/revisions/chapter_02/000002.yaml",
+        "bytes": 956,
+        "sha256": "d46bc3918c2da14d421c61121c46589444f9edb6f8bca34862c550b53f0e3fda"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/revisions/scene_01_01/000001.yaml",
+        "bytes": 1256,
+        "sha256": "895b8db6a4c28aa670d641c9a81838ddeeab70c359341e616e33f497d782362f"
+      },
+      {
+        "path": "project/.auteur/state/artifacts/scene_01_01.yaml",
+        "bytes": 1256,
+        "sha256": "895b8db6a4c28aa670d641c9a81838ddeeab70c359341e616e33f497d782362f"
+      },
+      {
+        "path": "project/bible.json",
+        "bytes": 123,
+        "sha256": "9c21c14fc9a113ac520e6a364ebfaf3d8e5982f8e5d85c31112c13cc1b9da6ba"
+      },
+      {
+        "path": "project/blueprint.yaml",
+        "bytes": 16454,
+        "sha256": "7327f280cf0bf607ad537c521138b95384e8ac19f80090e8bd3d2e3087fc80b9"
+      },
+      {
+        "path": "project/chapters/01/expression/accepted.yaml",
+        "bytes": 1131,
+        "sha256": "1344241e97bc5b2e2c19515b14545f8e34ca948f4a0d94ad405a1898210c0850"
+      },
+      {
+        "path": "project/chapters/01/expression/chapter_v001.md",
+        "bytes": 155,
+        "sha256": "e8c355dbf7da0740c5259f19fa07fadc00bb86c85b20d8a204a40fe0fea6469d"
+      },
+      {
+        "path": "project/chapters/01/expression/chapter_v001.yaml",
+        "bytes": 1131,
+        "sha256": "86658e0344de5e0e5e57524131c32761ee3585a54f2aeaab88032e08ab564cd4"
+      },
+      {
+        "path": "project/chapters/01/expression/chapter_v002.md",
+        "bytes": 184,
+        "sha256": "8331b5848c09f3655514e5a8c0dea12e326284fbb4a61c922b852cf7b8728232"
+      },
+      {
+        "path": "project/chapters/01/expression/chapter_v002.yaml",
+        "bytes": 1131,
+        "sha256": "1344241e97bc5b2e2c19515b14545f8e34ca948f4a0d94ad405a1898210c0850"
+      },
+      {
+        "path": "project/chapters/01/outline.yaml",
+        "bytes": 152,
+        "sha256": "a1a7eec3dcd8a2910b04b6e5bbddf320db4963fee9a80c41a5c223e5e8c0a3b6"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01/accepted.yaml",
+        "bytes": 1152,
+        "sha256": "9b1daa5a43a372e2af0afbe91b10287cf87f5c028078fbb513b1cf479e745e89"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01/prose_v001.md",
+        "bytes": 51,
+        "sha256": "b32f5fcca1016d0e15cf6407914b07bf948e3a5063ea3fa6e303898accd6016f"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01/prose_v001.yaml",
+        "bytes": 1152,
+        "sha256": "d6f8499404840ed656a0e387b6666f08f74d737897eb4aa2c26a9073f5fc82c9"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01/prose_v002.md",
+        "bytes": 80,
+        "sha256": "fedc0a27b0cd1c40a058a1ffb7505a246a7dccb5fe6ac1bec674c16b3d5ea179"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01/prose_v002.yaml",
+        "bytes": 1152,
+        "sha256": "9b1daa5a43a372e2af0afbe91b10287cf87f5c028078fbb513b1cf479e745e89"
+      },
+      {
+        "path": "project/chapters/01/scenes/scene_01_01.yaml",
+        "bytes": 164,
+        "sha256": "a829ebeb6b8722d28c89eba3e8e8548b8ccc4151c3278556bb69942afcfa18df"
+      },
+      {
+        "path": "project/chapters/02/draft_v1.md",
+        "bytes": 88,
+        "sha256": "0ddfdc1bf025ac950113a74dba618120b025d5fd3ecc8dcd7a65a50e90f4e585"
+      },
+      {
+        "path": "project/chapters/02/draft_v1.meta.json",
+        "bytes": 666,
+        "sha256": "3851145f5694eda06eaa3b682ef9bfc9fcdfe4bed8e03a1e76c430fb607cb1a9"
+      },
+      {
+        "path": "project/chapters/02/draft_v2.md",
+        "bytes": 4499,
+        "sha256": "971c53dcb9e0f3f70056e663d47e894aa26dccb88ed720bf3938a96011ea75be"
+      },
+      {
+        "path": "project/chapters/02/draft_v2.meta.json",
+        "bytes": 666,
+        "sha256": "cb3f7f84b95ca671cf618f04ef58e8676f1f13e83718eba4cb6efcd4fa9dbc59"
+      },
+      {
+        "path": "project/chapters/02/outline.yaml",
+        "bytes": 1434,
+        "sha256": "c8a94a66850a768da21fad9fd3b7f0b3e8750e83761f3aaa6dfc3b4c16cbb6e1"
+      }
+    ],
+    "file_count": 44
+  },
+  "seeded_author_decisions": {
+    "accepted_by": "simulated-author through existing Story/Scene/Expression/Chapter owners",
+    "accepted_chapter_1": {
+      "outline": "chapters/01/outline.yaml",
+      "scene": "chapters/01/scenes/scene_01_01.yaml",
+      "scene_expression_candidate_id": "retained-owner-accepted-candidate",
+      "chapter_expression_artifact_id": "chapter_01:expression_v001"
+    }
+  },
+  "browser_assets": {
+    "beginner_html_status": 200,
+    "app_js_status": 200,
+    "html_bytes": 13362,
+    "app_js_bytes": 132743,
+    "planning_action_marker_present": true
+  },
+  "actions": [
+    {
+      "action": "GET later-Chapter plan",
+      "status": 200,
+      "accepted_source_refs": [
+        "chapters/01/expression/chapter_v001.md"
+      ]
+    },
+    {
+      "action": "served plan prepare and installed owner CLI complete",
+      "prepare_status": 202,
+      "complete_status": "proposed",
+      "candidate_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_planning\\chapter-02\\installed-plan-v1.candidate.yaml"
+    },
+    {
+      "action": "explicit plan acceptance",
+      "status": "accepted",
+      "chapter_index": 2,
+      "command_id": "installed-accept-v1",
+      "accepted_snapshot_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.candidate.yaml",
+      "canonical_outline_path": "chapters/02/outline.yaml",
+      "content_hash": "a79d6f37a9a3b04bea6ffde0d57cb6acd299e88afc00f76a839d3185d10fe10b"
+    },
+    {
+      "action": "served Chapter Generation prepare and installed owner CLI complete",
+      "prepare_status": 202,
+      "complete_status": 0,
+      "draft_version": 1,
+      "draft_path": "chapters/02/draft_v1.md"
+    },
+    {
+      "action": "accepted prior context changed; stale plan rejected",
+      "served_status": 422,
+      "served_body": {
+        "error": "Chapter 2 needs a current accepted Chapter plan first"
+      },
+      "cli_returncode": 2,
+      "cli_stderr": "Error: Chapter 2 accepted plan is stale or invalid; prepare a current plan first\n",
+      "projection_outline_ready": false
+    },
+    {
+      "action": "stale plan replacement and explicit acceptance",
+      "prepare_status": 202,
+      "chapter_index": 2,
+      "command_id": "installed-accept-v2",
+      "status": "accepted",
+      "accepted_snapshot_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v2.candidate.yaml",
+      "canonical_outline_path": "chapters/02/outline.yaml",
+      "content_hash": "c8a94a66850a768da21fad9fd3b7f0b3e8750e83761f3aaa6dfc3b4c16cbb6e1"
+    },
+    {
+      "action": "fresh-process replay of Chapter 2 plan A after plan B replacement",
+      "replay_command": "accept_chapter_plan(project, 2, candidate_id='installed-plan-v1', command_id='installed-retry-v1-after-replacement')",
+      "status": "accepted",
+      "original_acceptance_command_id": "installed-accept-v1",
+      "accepted_snapshot_path": ".auteur/beginner/chapter_planning/chapter-02/installed-plan-v1.candidate.yaml",
+      "accepted_snapshot_sha256": "a79d6f37a9a3b04bea6ffde0d57cb6acd299e88afc00f76a839d3185d10fe10b",
+      "current_canonical_outline_path": "chapters/02/outline.yaml",
+      "current_canonical_outline_sha256": "c8a94a66850a768da21fad9fd3b7f0b3e8750e83761f3aaa6dfc3b4c16cbb6e1",
+      "historical_snapshot_matches_receipt": true,
+      "current_outline_is_replacement": true
+    },
+    {
+      "action": "fresh-process Chapter CLI resumes after replacement",
+      "returncode": 0,
+      "result": {
+        "chapter_index": 2,
+        "request_id": "chapter-02-installed-draft-after-replacement:f1c146ec28e68455",
+        "request_sha256": "f1c146ec28e68455d65617e6c2e99ffa708a884f2e142e4bb8aa9c362e44690b",
+        "source_fingerprint": "12aa7a9bf1e1e0f9411a252975a15e3acd8a1079970e747942a1a8c7a85377d4",
+        "request_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_generation\\chapter-02\\installed-draft-after-replacement.request.json",
+        "receipt_path": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_generation\\chapter-02\\installed-draft-after-replacement.receipt.json"
+      }
+    }
+  ],
+  "cli_commands": [
+    {
+      "argv": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+        "-m",
+        "auteur.beginner.chapter_planning",
+        "--project",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project",
+        "--chapter",
+        "2",
+        "complete",
+        "--command-id",
+        "installed-plan-v1",
+        "--response-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_planning\\chapter-02\\installed-plan-v1.response.json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"chapter_index\": 2,\n  \"command_id\": \"installed-plan-v1\",\n  \"status\": \"proposed\",\n  \"candidate_id\": \"installed-plan-v1\",\n  \"candidate_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_planning\\\\chapter-02\\\\installed-plan-v1.candidate.yaml\",\n  \"chapter_summary\": \"Mara tests what the ledger can establish in Chapter 2.\",\n  \"conflict_report\": null\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+        "-m",
+        "auteur.beginner.chapter_generation",
+        "--project",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project",
+        "--chapter",
+        "2",
+        "complete",
+        "--command-id",
+        "installed-draft-v1",
+        "--response-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_generation\\chapter-02\\installed-draft-v1.response.json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"chapter_index\": 2,\n  \"draft_version\": 1,\n  \"draft_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\chapters\\\\02\\\\draft_v1.md\",\n  \"metadata_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\chapters\\\\02\\\\draft_v1.meta.json\",\n  \"response_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_generation\\\\chapter-02\\\\installed-draft-v1.response.json\",\n  \"candidate_sha256\": \"0ddfdc1bf025ac950113a74dba618120b025d5fd3ecc8dcd7a65a50e90f4e585\",\n  \"provider\": \"host-agent/UNAVAILABLE/UNAVAILABLE\",\n  \"elapsed_seconds\": null\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+        "-m",
+        "auteur.beginner.chapter_generation",
+        "--project",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project",
+        "--chapter",
+        "2",
+        "prepare",
+        "--command-id",
+        "installed-stale-cli"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Error: Chapter 2 accepted plan is stale or invalid; prepare a current plan first\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+        "-m",
+        "auteur.beginner.chapter_planning",
+        "--project",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project",
+        "--chapter",
+        "2",
+        "complete",
+        "--command-id",
+        "installed-plan-v2",
+        "--response-file",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project\\.auteur\\beginner\\chapter_planning\\chapter-02\\installed-plan-v2.response.json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"chapter_index\": 2,\n  \"command_id\": \"installed-plan-v2\",\n  \"status\": \"proposed\",\n  \"candidate_id\": \"installed-plan-v2\",\n  \"candidate_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_planning\\\\chapter-02\\\\installed-plan-v2.candidate.yaml\",\n  \"chapter_summary\": \"Mara tests what the ledger can establish in Chapter 2.\",\n  \"conflict_report\": null\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-chapter-n-8930965e\\venv\\Scripts\\python.exe",
+        "-m",
+        "auteur.beginner.chapter_generation",
+        "--project",
+        "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\m1-core-journey-20261205\\installed-chapter-n-handoff-20261207\\project",
+        "--chapter",
+        "2",
+        "prepare",
+        "--command-id",
+        "installed-draft-after-replacement"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"chapter_index\": 2,\n  \"request_id\": \"chapter-02-installed-draft-after-replacement:f1c146ec28e68455\",\n  \"request_sha256\": \"f1c146ec28e68455d65617e6c2e99ffa708a884f2e142e4bb8aa9c362e44690b\",\n  \"source_fingerprint\": \"12aa7a9bf1e1e0f9411a252975a15e3acd8a1079970e747942a1a8c7a85377d4\",\n  \"request_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_generation\\\\chapter-02\\\\installed-draft-after-replacement.request.json\",\n  \"receipt_path\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\docs\\\\qualification-evidence\\\\m1-core-journey-20261205\\\\installed-chapter-n-handoff-20261207\\\\project\\\\.auteur\\\\beginner\\\\chapter_generation\\\\chapter-02\\\\installed-draft-after-replacement.receipt.json\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "limits": [
+    "Disposable simulated-author and host-agent responses; not human usability or independent creative assessment.",
+    "The file-symlink regression test was skipped in the source test environment because Windows disallowed symlink creation.",
+    "This is a bounded installed-wheel journey, not full M1/M4/C7/C9/M6 completion, full regression, or release qualification."
+  ],
+  "post_draft_alignment_follow_up": {
+    "trigger": {
+      "source_sha": "8930965e25e61860a3ae279509fbee428cb636fd",
+      "wheel_sha256": "207816853c3c338a8ce16c5fbd406bfd72814b7697336dda228b3d0de101d2f1",
+      "review_http_status": 200,
+      "source_draft": "draft_v1.md",
+      "review_available": false,
+      "review_error": "review artifact missing for draft_v1",
+      "old_plan_alignment": {
+        "status": "observed",
+        "planned_scene_count": 2,
+        "observed_scene_count": 0,
+        "scene_count_matches": false
+      }
+    },
+    "alignment_repair": {
+      "commit": "8a8e3b9282af17266fb4507c2d0798a5bd5ec32d",
+      "source": "src/auteur/beginner/post_draft.py::_plan_alignment",
+      "behavior": "Unheaded prose and absent prose are unobservable; explicit Scene headings retain count comparison.",
+      "focused_tests": "40 passed, 39 deselected in 17.18s; exit 0",
+      "ruff": "PASS",
+      "wheel_sha256": "289b509e564ae16fc269b4ba6c9adb37b883d53ec600403422409c51ca2c5538",
+      "wheel_source_sha": "8a8e3b9282af17266fb4507c2d0798a5bd5ec32d",
+      "runtime": "Python 3.12.8; fresh venv; site-packages import; pip check clean",
+      "served_review": {
+        "http_status": 200,
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 2,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        },
+        "beginner_html_status": 200,
+        "app_js_status": 200
+      }
+    },
+    "status_guidance_repair": {
+      "commit": "ff9291e5349fc2bf66fb71e86f456a03bffd3286",
+      "source": "src/auteur/status.py::_suggest_command",
+      "behavior": "Missing or unparseable accepted Identity now routes to Story Discovery before Blueprint or Book actions; a persisted accepted Identity path is honored when seeding a missing Blueprint.",
+      "focused_tests": "24 passed in 11.00s; exit 0",
+      "ruff": "PASS",
+      "wheel_sha256": "ca6dbf6ae1f4eb8613f0310ec8fa3dedb30f4871ab3a44373cd11b3e9b7c8e34",
+      "wheel_source_sha": "ff9291e5349fc2bf66fb71e86f456a03bffd3286",
+      "runtime": "Python 3.12.8; fresh venv; site-packages import; pip check clean",
+      "installed_status_workflow": {
+        "identity_status": "missing",
+        "suggested_command": "auteur story-discovery start --project .",
+        "workflow_next_command": "auteur story-discovery start --project .",
+        "commands_match": true,
+        "project_unchanged": true
+      }
+    },
+    "chapter_owner_attempt": {
+      "generation_request": "installed-draft-v4; actual host-agent response; request source-bound to accepted Chapter plan",
+      "simulated_author_goal": "Compact Chapter around the accepted two beats, leave the cause unresolved, ask for a controlled test without accusation.",
+      "working_candidate": "chapters/02/draft_v2.md; 793 words; sha256 971c53dcb9e0f3f70056e663d47e894aa26dccb88ed720bf3938a96011ea75be",
+      "served_review": "HTTP 200; full candidate visible; no automated validation artifact; unheaded prose alignment unobservable.",
+      "acceptance_attempt": {
+        "http_status": 422,
+        "owner_refusal": "accepted Story Identity is required before Chapter acceptance",
+        "durable_receipt_status": "started",
+        "final_md_written": false
+      },
+      "classification": "Fixture precondition: this disposable project has neither story_identity.yaml nor .auteur/state/artifacts/story_identity.yaml. The existing Chapter authority correctly refused acceptance; no acceptance is claimed.",
+      "next_from_installed_product": "Create a coherent accepted Story Identity through Story Discovery and its existing owner, then retry the Chapter flow only if the accepted direction still supports it."
+    },
+    "project_integrity": {
+      "current_file_count": 44,
+      "previously_retained_files_unchanged": 38,
+      "new_files": [
+        "project/.auteur/beginner/acceptance/2-simulated-author-keep-chapter-02.json",
+        "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.receipt.json",
+        "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.request.json",
+        "project/.auteur/beginner/chapter_generation/chapter-02/installed-draft-v4.response.json",
+        "project/chapters/02/draft_v2.md",
+        "project/chapters/02/draft_v2.meta.json"
+      ],
+      "final_chapter_exists": false
+    },
+    "limits": [
+      "The current disposable project has no accepted Story Identity; no real author project was modified and no Chapter acceptance was recorded.",
+      "No visual browser interaction or human usability evidence; the served review endpoint and static browser assets were verified.",
+      "This remains a bounded installed development check, not M1/M4/C7/C9/M6 completion, L3 regression, or release qualification."
+    ]
+  }
+}

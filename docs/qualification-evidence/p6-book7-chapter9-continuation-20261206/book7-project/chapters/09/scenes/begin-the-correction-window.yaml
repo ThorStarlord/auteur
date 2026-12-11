@@ -1,0 +1,21 @@
+id: begin-the-correction-window
+chapter_id: chapter_09
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor flood gate, north service platform
+goal: Carry out one collar realignment under the current equipment authorization.
+opposition: The authorization allows one monitored adjustment but no other equipment change or recurring access.
+turn: The qualified inspector confirms the new adjustment window and its stop condition before touching the collar.
+decision: Mara presents the signed grant and asks Davin to record the fixed datum and start time.
+outcome: The visit begins within its stated scope; the gate will not be cycled during the adjustment.
+knowledge:
+- The new grant authorizes one monitored collar realignment before the next tide.
+- No other equipment change is included.
+- The earlier diagnostic visit is closed and grants no further access.
+emotional_changes:
+- 'Mara: alert to repair permission being treated as recurring access -> focused on carrying out only the currently authorized correction'
+arc_realizations:
+- Mara confirms current scope before acting.
+- Davin records the fixed datum and interval before work begins.

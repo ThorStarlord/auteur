@@ -1,0 +1,39 @@
+candidate_id: chapter-04-current-observation:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-04-current-observation
+  revision: 1
+  content_hash: sha256:2a31ad6e1550ff0dc78ec33b4f9afa806b9158e20e0bb0de7faa501d7c8e3658
+  path: chapters\04\scenes\chapter-04-current-observation.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: codex
+  model: gpt-6.2
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:f70028e9dd60f592af309cc91651feb9a84847f4dc54e00632a44f0b3606f1e3
+generated_at: '2026-12-08T22:45:11.962868+00:00'
+accepted_at: '2026-12-08T22:45:12.438217+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

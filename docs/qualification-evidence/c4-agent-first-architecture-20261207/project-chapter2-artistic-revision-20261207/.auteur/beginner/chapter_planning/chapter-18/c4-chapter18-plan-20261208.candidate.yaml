@@ -1,0 +1,104 @@
+scope: chapter
+chapter_index: 18
+chapter_summary: Lysa asks the master whether he used the disputed chart when he corrected
+  the ferry's course. He says the action followed what he saw on the water rather
+  than a fresh chart reading, narrowing the basis of that decision without settling
+  the chart's history or safety. Lysa records his statement under his authority and
+  carries forward a more precise question for the documentary search.
+scenes:
+- scene_id: correction-basis
+  pov_character: Lysa
+  location: ferry landing beside the moored vessel
+  summary: After comparing their separate records, Lysa asks the master whether the
+    correction was guided by the chart. He says he responded to the visible condition
+    on the water and did not make a fresh chart reading at that moment. He retains
+    his ledger and the authority for any future departure.
+  key_events:
+  - Lysa asks what informed the master's course correction.
+  - The master states that he acted on the visible condition rather than a fresh chart
+    reading.
+  - Lysa records his answer as the master's account, not as her observation.
+  - Neither treats the correction as proof about the chart's origin or future safety.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: guarded clarity
+- scene_id: statement-boundary
+  pov_character: Lysa
+  location: landing beside the ferry
+  summary: Lysa asks whether she may preserve the master's answer beside her own timed
+    observations. He agrees to the wording that identifies it as his statement while
+    keeping his original ledger in his custody. She leaves with a clearer account
+    of this decision but no explanation of the pale line.
+  key_events:
+  - Lysa proposes a separate note that attributes the correction basis to the master.
+  - The master confirms the attribution but keeps his ledger in his custody.
+  - Lysa distinguishes his reported reason from her direct observations.
+  - She identifies the chart's documented use and source history as still-open questions.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: unresolved resolve
+arc_pushes:
+- Lysa narrows what the ferry's uneventful passage can establish by recording the
+  master's stated basis for the correction.
+- The search moves from comparing outcomes to asking what each record can say about
+  the decision that produced them.
+contract_compliance:
+- rule: Preserve the open causal readings.
+  how_honored: The master's statement does not identify who changed the chart, why
+    the pale line appears, or whether a record was mistaken.
+- rule: Do not infer future or route-wide safety from one crossing.
+  how_honored: The chapter limits the statement to this correction and this passage.
+- rule: Keep ferry command and operational decisions with the master.
+  how_honored: The master retains his ledger and all authority over a future departure.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+- The master's visual observation is not used as proof that the chart is safe or wrong.
+- No culprit or historical cause is identified.
+estimated_chapter_tension: 7
+thematic_reinforcement: A decision can be recorded under the authority of the person
+  who made it without making that record answer questions it was never able to settle.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter18-plan-20261208
+  request_id: chapter-18-plan-c4-chapter18-plan-20261208:99236d3b491e9611
+  request_sha256: 99236d3b491e961170718cedde3a9656bd19b98cd3493a843fd6464ad258e29f
+  source_fingerprint: 47062330ea80db18faa6e62f4ccbfb73cc6829d7d6bec1d4700603ec9bdc2041
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  - chapters/11/final.md
+  - chapters/12/final.md
+  - chapters/13/final.md
+  - chapters/14/final.md
+  - chapters/15/final.md
+  - chapters/16/final.md
+  - chapters/17/final.md

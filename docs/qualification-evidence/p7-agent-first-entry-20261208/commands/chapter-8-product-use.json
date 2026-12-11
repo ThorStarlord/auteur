@@ -1,0 +1,248 @@
+{
+  "source_commit": "1658b25b51f8f3b0864ca9ab81c481aaebba5dec",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "chapter_08": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-08-plan-p7-chapter-8-plan:21c46525b595a447",
+      "request_sha256": "21c46525b595a447f7f861d77464d9f296c929c2687562a21673a3e36fa6659f",
+      "source_fingerprint": "361b27f702112308763fa563f3c28e39b87f463e903c682197fda67c47a00f2c",
+      "candidate_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+      "accepted_artifact_id": "chapter_08",
+      "accepted_revision": 1,
+      "accepted_artifact_content_hash": "sha256:03e975a81bc41b8914fcb483e229ce97007389262a1f4451e828b7d6b798c711",
+      "accepted_content_sha256": "89ef603924a0112b4d7869519984d18a50e843050e441fc37bfc1528032277c7",
+      "accepted_prior_chapters": 7
+    },
+    "draft": {
+      "status": "complete",
+      "request_id": "chapter-08-p7-chapter-8-draft-v1:9f015d4bcff10c4a",
+      "request_sha256": "9f015d4bcff10c4ac96e2d1fa3d3801e939fb533bc50cd8b062c85bed36ec1c1",
+      "candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+      "provider": "host-agent/Codex host agent/GPT-6.2",
+      "word_count": 3111,
+      "accepted": true,
+      "accepted_by_owner": true,
+      "acceptance_command_id": "p7-chapter-8-keep-v1",
+      "acceptance_candidate_sha256": "a48fa23ffb85e97f8307e3f68798b6888e9f4bc27f3f5a996c12fc050efe8bde",
+      "blocking_findings": [],
+      "warnings": [],
+      "stale_after_scene_acceptance": false,
+      "formal_critic_artifact_available": false,
+      "plan_alignment": {
+        "status": "unobservable",
+        "planned_scene_count": 3,
+        "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+      },
+      "creative_discoveries": []
+    },
+    "scene_realization_first_candidates_rejected_by_owner": [
+      {
+        "scene_id": "scene_08_01",
+        "command_id": "p7-ch8-scene-01-v1",
+        "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+        "violations": [
+          {
+            "type": "knowledge_gap",
+            "fact": "The receiver mark is too faint to identify, and the log does not show who reviewed the packet.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          },
+          {
+            "type": "knowledge_gap",
+            "fact": "The station winter log has a dated arrival entry matching the route code.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          }
+        ]
+      },
+      {
+        "scene_id": "scene_08_02",
+        "command_id": "p7-ch8-scene-02-v1",
+        "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+        "violations": [
+          {
+            "type": "inconsistent_entry_exit",
+            "fact": "The station log records an arrival but no identifiable receiver.",
+            "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+            "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+          },
+          {
+            "type": "knowledge_gap",
+            "fact": "The harbor master identifies the initials as his but does not remember the response or whether a revised table accompanied it.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          },
+          {
+            "type": "knowledge_gap",
+            "fact": "The station log links a later request for clarification of the duplicated crossing window to the packet reference.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          }
+        ]
+      },
+      {
+        "scene_id": "scene_08_03",
+        "command_id": "p7-ch8-scene-03-v1",
+        "acceptance_response": "HTTP 422: Scene Realization failed Layer 3 knowledge validation",
+        "violations": [
+          {
+            "type": "inconsistent_entry_exit",
+            "fact": "The harbor master recognizes the station clarification request as his, but does not recall the response.",
+            "message": "Entry knowledge disappeared from the scene exit without an explicit questioned outcome.",
+            "suggestion": "Carry the exact fact into exit_state or list it in outcome.knowledge_questioned."
+          },
+          {
+            "type": "knowledge_gap",
+            "fact": "The return entry does not name the contents or recipient.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          },
+          {
+            "type": "knowledge_gap",
+            "fact": "The station return register links the packet reference to an item sent to the harbor office on a later date.",
+            "message": "Outcome records knowledge_added but exit_state does not contain the exact fact.",
+            "suggestion": "Add the fact to exit_state.knowledge or remove it from outcome.knowledge_added."
+          }
+        ]
+      }
+    ],
+    "scene_realizations_and_expressions": [
+      {
+        "scene_id": "scene_08_01",
+        "slug": "station-log-entry",
+        "realization": {
+          "first_candidate": {
+            "command_id": "p7-ch8-scene-01-v1",
+            "candidate_sha256": "8448a037390bb4622b40440706fc90f917512b13e33be2be851b57d274676904",
+            "validation_rejected": true
+          },
+          "accepted_candidate": {
+            "command_id": "p7-ch8-scene-01-v2",
+            "request_id": "scene_08_01-p7-ch8-scene-01-v2:35f224c8653d185d",
+            "request_sha256": "35f224c8653d185dc33efbdb66fbb3cb93f5716a140c4d83a22894fec2134ffe",
+            "candidate_sha256": "07a236983be03675ee33f682b50f848f471abd1fd59e462c4d79466ac77e5a28",
+            "accepted_content_hash": "sha256:e47a14b3c9aa561f33c8dd760be7aaceb594420178a88514fe8fec318a446f77",
+            "accepted_revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          }
+        },
+        "expression": {
+          "candidate_id": "station-log-entry:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:927f18b4ff0e360de4044e27d40249c1031076834793b5f41f64e56b9eed2164",
+          "validation_findings": [],
+          "word_count": 960
+        }
+      },
+      {
+        "scene_id": "scene_08_02",
+        "slug": "clarification-request",
+        "realization": {
+          "first_candidate": {
+            "command_id": "p7-ch8-scene-02-v1",
+            "candidate_sha256": "2c4c1149c201801d509c76b60d480a229884c0304a87aeb4ff81c4de4694eec3",
+            "validation_rejected": true
+          },
+          "accepted_candidate": {
+            "command_id": "p7-ch8-scene-02-v2",
+            "request_id": "scene_08_02-p7-ch8-scene-02-v2:051866ee13c230da",
+            "request_sha256": "051866ee13c230da6c4ba0dde84b960be5ca109011014ade567b7e411ae2d0c9",
+            "candidate_sha256": "ecc1b1d9a6f63ec52f28d7dd5bb692d4c73877db6f1419c626ff392fab55b65b",
+            "accepted_content_hash": "sha256:de8defd3ee7a64e05fd7cb99c9aea4ea60749445828dfe75c3af704752f1d12b",
+            "accepted_revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          }
+        },
+        "expression": {
+          "candidate_id": "clarification-request:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:02a714652219aefe1b8c80f2d16f139b4c27ec240df4eae814b7598848353c4c",
+          "validation_findings": [],
+          "word_count": 842
+        }
+      },
+      {
+        "scene_id": "scene_08_03",
+        "slug": "record-the-trust-cost",
+        "realization": {
+          "first_candidate": {
+            "command_id": "p7-ch8-scene-03-v1",
+            "candidate_sha256": "2c7a151ed9005af0c5081df403e491459de9e5c7ad2283edc87b6449062a2b12",
+            "validation_rejected": true
+          },
+          "accepted_candidate": {
+            "command_id": "p7-ch8-scene-03-v2",
+            "request_id": "scene_08_03-p7-ch8-scene-03-v2:b682d7cd40455f32",
+            "request_sha256": "b682d7cd40455f322e91bd74c81ab881039c8f9da9506a61800837e7e2a452bc",
+            "candidate_sha256": "d459083eae7ce1ff0343c7b5209b75441febb5f07d6587843bff1fde95fe6bb7",
+            "accepted_content_hash": "sha256:91bf02a9740f156ac1e3d764a406c248fd40739f33a8090e5fdfc84d98fb2322",
+            "accepted_revision": 1,
+            "lifecycle": "accepted",
+            "health": "valid",
+            "freshness": "fresh"
+          }
+        },
+        "expression": {
+          "candidate_id": "record-the-trust-cost:prose_v001",
+          "revision": 1,
+          "lifecycle": "accepted",
+          "health": "valid",
+          "freshness": "fresh",
+          "content_hash": "sha256:8e48ba84b5c18208671384d4264a9c4eb355864f5500b321e25777db7d54e033",
+          "validation_findings": [],
+          "word_count": 1305
+        }
+      }
+    ],
+    "chapter_expression": {
+      "id": "chapter_08:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "freshness": "fresh",
+      "health": "valid",
+      "review_state": "none",
+      "content_hash": "sha256:451ccdad2155bbbe3b2db144109f02a28a4c82af99945fa6046bda171d5d398f",
+      "scene_order": [
+        "station-log-entry",
+        "clarification-request",
+        "record-the-trust-cost"
+      ]
+    },
+    "book_v008": {
+      "id": "book_01:expression_v008",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08"
+      ],
+      "export": "export/eight-chapter-working-book-v008.md",
+      "export_sha256": "e09bd0ea3ee00813dfb6b7502e90523d905bdfd9223b11c563b88ac77bef1696",
+      "export_word_count": 24766,
+      "accepted": false,
+      "completed": false,
+      "published": false
+    }
+  }
+}

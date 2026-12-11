@@ -1,0 +1,40 @@
+candidate_id: preserve-the-setting:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: preserve-the-setting
+  revision: 1
+  content_hash: sha256:739286bf3425442dbe45cd2618d1a2cf68572c2d3a032c1450694939bf16d141
+  path: chapters\02\scenes\preserve-the-setting.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:70857643d712e682efb1b9948b33bd3e05150bb301a2e75dcc27bfba91a6392d
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Make Mara choose between a quick reset and preserving the physical
+    evidence.
+  content_boundaries: []
+content_hash: sha256:10e89543f71c6edcba502b59cd0c10e3a0f181ba413b97faf1f5f2207e05d611
+generated_at: '2026-12-06T15:38:37.424197+00:00'
+accepted_at: '2026-12-06T15:39:04.139372+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

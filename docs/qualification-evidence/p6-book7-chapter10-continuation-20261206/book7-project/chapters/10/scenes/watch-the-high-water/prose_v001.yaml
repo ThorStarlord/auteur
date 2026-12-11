@@ -1,0 +1,40 @@
+candidate_id: watch-the-high-water:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: watch-the-high-water
+  revision: 1
+  content_hash: sha256:ffdfb2b8475abc1310d756ed64bf3f8722089840067d232a9b8a4c29fd858b07
+  path: chapters\10\scenes\watch-the-high-water.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:3cc438dbf108fdc430a895fc911cfef3d7f549d43f5c2049a6678741419ec4c7
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Tension at peak water eases into cautious relief without promising
+    lasting performance.
+  content_boundaries: []
+content_hash: sha256:b9121a4546517bfdda5fa4bc9f4e518926a73d0ab928c24de213e494f1d51d06
+generated_at: '2026-12-06T18:41:39.148557+00:00'
+accepted_at: '2026-12-06T18:42:22.805631+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

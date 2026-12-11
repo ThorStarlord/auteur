@@ -1,0 +1,41 @@
+id: scene_17_02
+chapter_id: chapter_17
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ return-question\ncanonical_scene_id: scene_17_02\naccepted_plan_path: chapters/17/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_17\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:77b84ced1d62cc33d3a80ed739faaf1172b2eb70cf7d20ca9b5f65a8854f892f\nplan_request_id:\
+  \ chapter-17-plan-c4-chapter17-plan-20261208:87129b4c2505106a\nplan_request_sha256:\
+  \ 87129b4c2505106a650a4588dc4fa6d6043c011f960a3630100b77531f7b5cf7\nscene_plan:\n\
+  \  scene_id: return-question\n  pov_character: Lysa\n  location: landing beside\
+  \ the ferry\n  summary: The passenger with the case asks whether the completed crossing\
+  \ is enough\n    to trust a return trip. Lysa says only that this passage ended\
+  \ without incident;\n    the master keeps the next departure decision in his hands.\
+  \ The passenger leaves\n    without the assurance requested, and Lysa records the\
+  \ question separately from\n    what she observed.\n  key_events:\n  - The passenger\
+  \ asks whether this crossing can answer a question about a later trip.\n  - Lysa\
+  \ distinguishes the observed outcome from any route-wide or future safety claim.\n\
+  \  - The master retains authority over any next departure decision.\n  - Lysa records\
+  \ the passenger's question as a pressure on the inquiry, not as evidence\n    about\
+  \ the chart.\n  character_state_changes: []\n  arc_advancements: []\n  estimated_tension:\
+  \ 7\n  emotional_tone: unresolved pressure\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

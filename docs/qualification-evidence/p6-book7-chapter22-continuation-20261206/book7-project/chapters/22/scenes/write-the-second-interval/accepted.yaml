@@ -1,0 +1,39 @@
+candidate_id: write-the-second-interval:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: write-the-second-interval
+  revision: 1
+  content_hash: sha256:ff0be6b0fe98346fe6c259b2af7151cf345227147fbf2005dd2a69960bdf5ec0
+  path: chapters\22\scenes\write-the-second-interval.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:d38e58c268e852f8f89cfaa845bb8c032c1a86d66162c632626f461f69686811
+expression_constraints:
+  pov: Mara
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Record a second bounded observation without turning it into an all-clear.
+  content_boundaries: []
+content_hash: sha256:330901716dfc64014c8b6562e8e73711dca2ba03e796b6dcf036b20c6fe2f2e6
+generated_at: '2026-12-06T21:53:32.975771+00:00'
+accepted_at: '2026-12-06T21:54:52.357748+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

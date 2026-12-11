@@ -1,0 +1,44 @@
+id: scene_21_01
+chapter_id: chapter_21
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ misread-record\ncanonical_scene_id: scene_21_01\naccepted_plan_path: chapters/21/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_21\naccepted_plan_revision: 1\naccepted_plan_content_hash:\
+  \ sha256:e5d9fc6e5523d4d6abebb7067c89af83e2f59655a83e205e39e0f45e9b1169ce\nplan_request_id:\
+  \ chapter-21-plan-c4-chapter21-plan-20261208:598ea2ea15ac5d3e\nplan_request_sha256:\
+  \ 598ea2ea15ac5d3e956174618520993713d707f790839a76da663cdafa8e79fa\nscene_plan:\n\
+  \  scene_id: misread-record\n  pov_character: Lysa\n  location: harbor records office\n\
+  \  summary: A copied excerpt from the addendum has reached the departure desk without\n\
+  \    its limiting paragraph, and passengers read the clerk's confirmed comparison\
+  \ as\n    an admission that she used the slip. The master asks Lysa to say whether\
+  \ her signature\n    accuses the clerk or certifies the chart; Lysa and the clerk\
+  \ put the excerpt beside\n    the full record and keep access, comparison, and instruction\
+  \ distinct.\n  key_events:\n  - A passenger quotes the short excerpt as proof that\
+  \ the clerk followed the use\n    slip.\n  - The clerk confirms only that she made\
+  \ the Chapter 12 comparison with the key and\n    cannot attest that she saw or\
+  \ followed the undated slip.\n  - Lysa checks the excerpt against her signed addendum\
+  \ and identifies the omitted\n    limitation, not an alteration of the office record.\n\
+  \  - The master asks what the evidence can support for the approaching departure\
+  \ without\n    asking Lysa to make the operational decision.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: 7\n  emotional_tone: exposed\
+  \ strain\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

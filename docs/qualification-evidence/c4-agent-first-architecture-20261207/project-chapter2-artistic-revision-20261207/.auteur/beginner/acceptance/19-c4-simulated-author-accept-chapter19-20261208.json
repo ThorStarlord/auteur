@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 19,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "Using the earlier sheet's catalog mark, Lysa and the survey clerk find a use slip that describes the pale line as a provisional reference to compare with a current outer-post observation. The slip has no date, receiving mark, or link showing whether its instruction traveled with the later copy. Lysa records the stated use and the missing handoff separately, leaving the chart's origin, cause, and safety open.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "e6212b980b9dbfa4407016ff487fb3509222277043c9f1adad66d0a3e7049568",
+  "chapter_index": 19,
+  "command_id": "c4-simulated-author-accept-chapter19-20261208",
+  "status": "complete"
+}

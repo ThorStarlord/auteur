@@ -1,0 +1,14 @@
+{
+  "artifact_id": "chapter_01:expression_v001",
+  "revision": 1,
+  "accepted_by": "simulated-author",
+  "accepted_at": "2026-12-10T08:55:55.505795+00:00",
+  "lifecycle": "accepted",
+  "health": "valid",
+  "freshness": "fresh",
+  "review_state": "none",
+  "validation_findings": [],
+  "clean_export_equals_accepted_chapter_bytes": true,
+  "accepted_chapter_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+  "clean_export_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088"
+}

@@ -437,6 +437,12 @@
 .atl-tone-bad{border-left-color:#b0505a;color:#7a2f38}
 .atl-chip-accepted{background:#e7f1ea;border-color:#b9d4c1;color:#2f5a3d}
 .atl-series-owner{margin:4px 0 10px}
+.atl-series-planning,.atl-repeat-plan{margin:7px 0;padding:8px 10px;border:1px solid var(--atl-hair);border-radius:9px;background:#fbf8f2}
+.atl-repeat-plan .atl-series-subtitle{margin-top:0}
+.atl-series-planning-status{min-height:1.2em}
+.atl-repeat-sources,.atl-repeat-focus{margin:4px 0;padding-left:20px}
+.atl-repeat-sources li{overflow-wrap:anywhere}
+.atl-series-planning .atl-actions{display:flex;flex-wrap:wrap;gap:6px}
 .atl-series-record{margin:6px 0;padding:6px 9px;border:1px solid var(--atl-hair);border-radius:9px;background:var(--atl-card)}
 .atl-series-record>summary,.atl-series-sub>summary,.atl-series-how>summary{cursor:pointer;font:600 .8rem/1.35 var(--atl-sans);color:var(--atl-ink)}
 .atl-series-sub{margin:4px 0 4px 4px;padding:3px 0 3px 8px;border-left:1px solid var(--atl-hair)}
@@ -627,3 +633,19 @@
 .atl-discover-text,.atl-discover-why{margin:4px 0;font:14px/1.5 var(--atl-serif);overflow-wrap:anywhere}
 .atl-discover-next{margin:6px 0;font:600 13px/1.45 var(--atl-sans);color:#4d3d66;overflow-wrap:anywhere}
 .atl-discover-questions{margin:2px 0 6px;padding-left:18px;font:13px/1.45 var(--atl-serif);overflow-wrap:anywhere}
+
+/* Book-to-Series continuation keeps source, proposal and acceptance visible as separate steps. */
+.atl-series-lifecycle{margin:12px 0;padding:10px 12px;border:1px solid var(--atl-hair);border-radius:12px;background:#f7f3ea}
+.atl-series-lifecycle>.atl-section-title{margin-top:0;padding-top:0;border-top:0}
+.atl-series-lifecycle-book{margin:8px 0;padding:8px 10px;border:1px solid var(--atl-hair);border-radius:10px;background:#fffdf8}
+.atl-series-lifecycle-book>summary,.atl-series-proposal>summary{cursor:pointer;font:600 13px/1.45 var(--atl-sans);color:var(--atl-ink)}
+.atl-series-source-form,.atl-series-outcome-form{margin:8px 0;padding:9px 10px;border:1px solid var(--atl-hair);border-radius:9px;background:#fbf8f1}
+.atl-series-label{display:block;margin:7px 0 3px;font:600 11px/1.4 var(--atl-sans);color:var(--atl-ink-soft)}
+.atl-series-field{display:block;box-sizing:border-box;width:100%;margin-top:3px;padding:7px 8px;border:1px solid #c9bfae;border-radius:6px;background:#fffdf8;color:var(--atl-ink);font:13px/1.45 var(--atl-sans)}
+.atl-series-transition{min-width:0;margin:8px 0;padding:7px 9px;border:1px solid var(--atl-hair);border-radius:8px}
+.atl-series-transition legend{padding:0 4px;font:600 11px/1.4 var(--atl-sans);color:var(--atl-ink-soft)}
+.atl-series-commitment{display:flex;gap:7px;align-items:flex-start}
+.atl-series-commitment input{margin-top:2px}
+.atl-series-proposal{margin:8px 0;padding:8px 10px;border:1px solid var(--atl-hair);border-radius:9px;background:#fffdf8}
+.atl-series-transition-rows{min-width:0}
+@media(max-width:520px){.atl-series-transition{padding:6px}.atl-series-lifecycle{padding:8px}}

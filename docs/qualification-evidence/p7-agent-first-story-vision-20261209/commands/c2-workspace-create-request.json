@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces",
+  "payload": {
+    "command_id": "c2-create",
+    "workspace_id": "workspace-c2-live-discovery",
+    "project_id": "project-c2-live-discovery",
+    "premise": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.",
+    "guidance_genre": "mystery"
+  }
+}

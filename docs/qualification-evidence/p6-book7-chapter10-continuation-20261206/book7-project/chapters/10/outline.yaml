@@ -1,0 +1,104 @@
+scope: chapter
+chapter_index: 10
+chapter_summary: >-
+  On the first naturally occurring high tide after the collar realignment, Mara
+  and Davin observe from the public harbor path without reentering the closed
+  maintenance area. The collar remains visibly aligned with the fixed datum
+  through the tide, and water stays short of the shared stores. They record one
+  bounded natural observation as encouraging evidence, not a guarantee of
+  long-term performance or permission for another visit.
+scenes:
+  - scene_id: take-the-public-position
+    pov_character: Mara
+    location: Harbor public path, outside the gate access
+    summary: >-
+      Mara and Davin prepare to observe the next high tide from the public path.
+      They leave the closed service area untouched and agree what they can
+      actually see from outside it.
+    key_events:
+      - Mara confirms that the one-visit adjustment authorization has ended.
+      - Davin records the observation interval and the visible fixed datum from the public path.
+      - They decide not to cross into the gate service area or handle equipment.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: anxious to verify the repair by returning to the gate
+        after: willing to observe within public access and record the limit
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Preserves the repair authorization boundary while waiting for the natural tide consequence.
+        delta_pct: 0
+    estimated_tension: 5
+    emotional_tone: wary and focused
+  - scene_id: watch-the-high-water
+    pov_character: Davin
+    location: Harbor public path, flood-gate sightline
+    summary: >-
+      As the tide rises and falls, Davin watches the visible collar and fixed
+      datum from outside the service area. The collar remains aligned at the end
+      of the tide, and water does not reach the shared ground-floor stores.
+    key_events:
+      - Davin marks the high-water interval without operating or measuring the gate from inside the service area.
+      - Mara watches the collar against the visible fixed datum through peak water.
+      - The water recedes without reaching the shared stores, and no visible collar shift appears from their public vantage point.
+    character_state_changes:
+      - character: Davin
+        field: emotional
+        before: concerned that the repair's result could be overstated or missed
+        after: cautiously relieved by one visible natural-tide result while keeping its limits clear
+    arc_advancements:
+      - character: Davin
+        milestone_touched: Records one natural-tide observation with its visible reference, interval, and limits.
+        delta_pct: 0
+    estimated_tension: 7
+    emotional_tone: tense and cautiously relieved
+  - scene_id: report-one-tide
+    pov_character: Mara
+    location: Shared ground-floor store, notice table
+    summary: >-
+      Mara shares that the collar remained visibly aligned and the stores stayed
+      dry through one tide. She calls the result encouraging but not proof of
+      lasting performance, and Davin records that any further equipment visit
+      requires a separate current request.
+    key_events:
+      - Mara describes what they observed and what they could not measure from the public path.
+      - A neighbor asks whether the gate is now permanently reliable; Mara declines to promise that.
+      - Davin records one tide as a bounded result and leaves future maintenance access open to a fresh ask.
+    character_state_changes:
+      - character: Mara
+        field: emotional
+        before: concerned that uncertainty will erase the value of a successful tide
+        after: able to share cautious relief without claiming more than the observation shows
+    arc_advancements:
+      - character: Mara
+        milestone_touched: Shares encouraging evidence without converting one tide into a guarantee.
+        delta_pct: 0
+      - character: Davin
+        milestone_touched: Keeps the record's equipment result separate from future access or availability.
+        delta_pct: 0
+    estimated_tension: 6
+    emotional_tone: relieved but watchful
+arc_pushes:
+  - Mara and Davin let the naturally occurring tide test the corrected setting without entering the closed maintenance area.
+  - Davin records one visible result with its interval and limits.
+  - The shared stores stay dry for this tide, while long-term performance and future access remain open.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The tide observation concerns the collar's visible position and water level only.
+  - rule: No villain reveal.
+    how_honored: The result is mechanical and makes no claim about intent.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: The completed repair window is treated as closed; any future visit requires a separate current request.
+  - rule: No Series-ending resolution.
+    how_honored: One natural tide offers encouraging evidence but does not establish long-term reliability or resolve future maintenance.
+expected_elements_touched: []
+forbidden_tropes_avoided:
+  - Unsupported sabotage accusation
+  - Villain reveal
+  - Assumed standing access
+  - Series-ending resolution
+estimated_chapter_tension: 6
+thematic_reinforcement: >-
+  One careful observation can justify cautious relief when its interval and
+  limits remain part of the shared record.
+conflict_report: null

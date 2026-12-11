@@ -1,0 +1,35 @@
+artifact_id: realization-bundle-rooms-in-common-book-3-open-shift
+bundle_id: realization-bundle-rooms-in-common-book-3-open-shift
+candidate_id: rooms-in-common-book-3-open-shift
+book_number: 3
+transitions:
+- transition_id: book3-offer-remains
+  subject: resident volunteer offer
+  attribute: repair_interval
+  before: null
+  after: confirmed open
+  explanation: The resident confirmed the repair-interval offer while choosing to
+    keep her name off the public board.
+- transition_id: book3-witness-bounded
+  subject: Ren witness role
+  attribute: scope
+  before: null
+  after: record checks when asked
+  explanation: Ren chose a limited record-checking role and declined to be treated
+    as a neighbor's proxy.
+- transition_id: book3-post-repair-renewal-open
+  subject: shared-building rota
+  attribute: post_repair_renewal
+  before: null
+  after: unresolved
+  explanation: The Book ends without deciding whether the opt-in rota continues after
+    the lift repair.
+resolved_commitment_ids: []
+source_book_expression:
+  book_number: 3
+  book_id: book_01
+  revision: 2
+  expression_id: book_01:accepted_v002
+  acceptance_id: book_acceptance_548b67285bb15121c7d2e42ee805ce8f
+  content_hash: sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667
+  source_receipt_id: book-expression-source-818b81268c970894a312b8135448c4db

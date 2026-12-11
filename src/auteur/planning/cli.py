@@ -88,6 +88,7 @@ def register_plan_subcommands(sub) -> None:
     p_render = ps.add_parser("render", help="Render Cartographer prompt for a chapter (no LLM call).")
     p_render.add_argument("blueprint", type=Path)
     p_render.add_argument("chapter", type=int)
+    p_render.add_argument("--project", type=Path, default=None, help="Project root for accepted Chapter continuity.")
 
 
 def resolve_horizon(args) -> tuple[PlanningHorizon, int | None]:
@@ -526,7 +527,18 @@ def handle_plan_render(args) -> int:
         from auteur.cli_formatters import format_plan
 
         bp = StoryBlueprint.from_yaml(args.blueprint)
-        result = handle_plan(bp, args.chapter)
+        project_path = None
+        if args.project is not None:
+            from auteur.project import Project
+
+            project_path = args.project.resolve()
+            expected_blueprint = (project_path / "blueprint.yaml").resolve()
+            if args.blueprint.resolve() != expected_blueprint:
+                raise ValueError("--project must identify the project that owns the supplied blueprint")
+            project = Project.load(project_path)
+            if project.blueprint.model_dump(mode="json") != bp.model_dump(mode="json"):
+                raise ValueError("project Blueprint does not match the supplied blueprint")
+        result = handle_plan(bp, args.chapter, project_path=project_path)
         if not result.is_success:
             print(result.error or "Cartographer plan failed", file=sys.stderr)
             return result.exit_code

@@ -1,0 +1,35 @@
+{
+  "status": "needs_author_choice",
+  "recommended_direction_id": null,
+  "canonical_refs_before_choice": [],
+  "directions": [
+    {
+      "direction_id": "direction:4ead37944a0f4d4e",
+      "title": "The unraveling case",
+      "summary": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.\n\nPossible focus: The truth will surface, and knowing it will cost the protagonist something.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The truth is buried under misdirection and self-protection."
+      ],
+      "risks": [
+        "The need for certainty against the cost of exposure."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    {
+      "direction_id": "direction:c9ba82700ecff285",
+      "title": "The inward cost",
+      "summary": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri finds that the harbor wind chart gives two neighboring inlets the same safe crossing window. The harbor master relies on it to send a rescue skiff toward a stranded school; Iri wants to learn whether she copied an old tide marker, misread the chart, or someone used her name to alter it. I want a fair-clue mystery where uncertainty changes whether people can act together, and where the town must decide what to tell families before the truth is settled. Keep the culprit, exact chart mechanics, and outcome open.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+      "recommended": false,
+      "selected": false,
+      "tradeoffs": [
+        "The protagonist's own fear and self-protection."
+      ],
+      "risks": [
+        "The need to act against the fear of what acting will cost."
+      ],
+      "authority_status": "DERIVED / NOT CANON"
+    }
+  ]
+}

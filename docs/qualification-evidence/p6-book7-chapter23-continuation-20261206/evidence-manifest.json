@@ -1,0 +1,612 @@
+{
+  "artifact_id": "p6-book7-chapter23-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "3545f375274cfee3834d16a41c2ab9dedf7cb7d8",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_23.yaml",
+      "bytes": 1879,
+      "sha256": "37c44208a2207462c76d995897b6a7c772f61b2504b95a92dbe163addc60e994"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/each-card-stays-its-own.yaml",
+      "bytes": 1258,
+      "sha256": "8b1a98ef30f6d66a4fd4b2d1e868598b49b2fa1b9611f2fc4375494f0c4b6f56"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/make-the-legend-small.yaml",
+      "bytes": 1256,
+      "sha256": "0eaf1ced05ff9906c32197b51828ff4d9cb78ca99d9c30d840e100140c3db72f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_23/000001.yaml",
+      "bytes": 1879,
+      "sha256": "37c44208a2207462c76d995897b6a7c772f61b2504b95a92dbe163addc60e994"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/each-card-stays-its-own/000001.yaml",
+      "bytes": 1258,
+      "sha256": "8b1a98ef30f6d66a4fd4b2d1e868598b49b2fa1b9611f2fc4375494f0c4b6f56"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/make-the-legend-small/000001.yaml",
+      "bytes": 1256,
+      "sha256": "0eaf1ced05ff9906c32197b51828ff4d9cb78ca99d9c30d840e100140c3db72f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/two-tides-are-not-a-promise/000001.yaml",
+      "bytes": 1262,
+      "sha256": "aee6528b6e7c856361883cefe30ad20bb07e3824085a68d7ddf7369ea0f933fa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/.auteur/state/artifacts/two-tides-are-not-a-promise.yaml",
+      "bytes": 1262,
+      "sha256": "aee6528b6e7c856361883cefe30ad20bb07e3824085a68d7ddf7369ea0f933fa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/book/expression/book_v023.md",
+      "bytes": 112029,
+      "sha256": "5f95617696c5eadab0e7657aac01022ec949245d5fd68e2eab2745522291c86d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/book/expression/book_v023.yaml",
+      "bytes": 5115,
+      "sha256": "8eff6ded886cb7fba2f9c508f483bc895314b2cda646850891583b7d0ee56e93"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 351,
+      "sha256": "244fd687fae60ae16a8b057d68964f9aeb0fa109ec196f1372f9a6d414a514aa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/expression/accepted.yaml",
+      "bytes": 2207,
+      "sha256": "5cde47c15b25c871d03fddabffe86f58f69e71192c51993e7c4cbee578e1b36f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/expression/chapter_v001.md",
+      "bytes": 3244,
+      "sha256": "d50f95423d8cb5494fd6abc4eccd6d9c94ac27cc48dd61baf5ee0de7f21efd77"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/expression/chapter_v001.yaml",
+      "bytes": 2207,
+      "sha256": "5cde47c15b25c871d03fddabffe86f58f69e71192c51993e7c4cbee578e1b36f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/outline.yaml",
+      "bytes": 7311,
+      "sha256": "831f7bb89e81f4df57a834b92600ceccc1e048bfbeffc008b0c8b179b3c6191f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/each-card-stays-its-own.yaml",
+      "bytes": 1479,
+      "sha256": "2770aa5efcdd79459f88fec4123f8721b405eca879ad58316ed652e4a1e39fb2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/each-card-stays-its-own/accepted.yaml",
+      "bytes": 1260,
+      "sha256": "b60526da5f10e2a05619aab436c8281bd783c093d0cd341c4d0d59002a417b53"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/each-card-stays-its-own/prose_v001.md",
+      "bytes": 941,
+      "sha256": "0e96a9af39fc20cfc5166eba1dc24b31a23dc9c1fe3f56a64a52439d0173f991"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/each-card-stays-its-own/prose_v001.yaml",
+      "bytes": 1260,
+      "sha256": "b60526da5f10e2a05619aab436c8281bd783c093d0cd341c4d0d59002a417b53"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/make-the-legend-small.yaml",
+      "bytes": 1448,
+      "sha256": "2ce81cfea8033d57bf959e75b5b31db0e7e75de0a491d9b1663d3ee81c97c2e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/make-the-legend-small/accepted.yaml",
+      "bytes": 1254,
+      "sha256": "7fe3aa922a9f7345c30a1595411aa9ec95d63d16aa1c26162d99f57a036eed0c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/make-the-legend-small/prose_v001.md",
+      "bytes": 951,
+      "sha256": "1eef7da87e2710e02c26702100d2211997d802d3ea4c178edabb3633cad1233c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/make-the-legend-small/prose_v001.yaml",
+      "bytes": 1254,
+      "sha256": "7fe3aa922a9f7345c30a1595411aa9ec95d63d16aa1c26162d99f57a036eed0c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/two-tides-are-not-a-promise.yaml",
+      "bytes": 1265,
+      "sha256": "d77f85d86921d29866598496ced9e304b696c8c54a362736a8994e1952291b0c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/two-tides-are-not-a-promise/accepted.yaml",
+      "bytes": 1268,
+      "sha256": "a4e350975d94bb268faecc5d673f01508122644b49099f3936570088298ef866"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/two-tides-are-not-a-promise/prose_v001.md",
+      "bytes": 966,
+      "sha256": "bbd6a7de9ff9d3527aeb07686a08e144a4f1a2b3439b088ded23e9a61c34e1f6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/book7-project/chapters/23/scenes/two-tides-are-not-a-promise/prose_v001.yaml",
+      "bytes": 1268,
+      "sha256": "a4e350975d94bb268faecc5d673f01508122644b49099f3936570088298ef866"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/build_manifest.py",
+      "bytes": 1577,
+      "sha256": "c7e68a1c7a6455bce2659d8f15e950ca9ce83c7454d050ed21ec0f346610fdc9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/capture_cli.py",
+      "bytes": 2565,
+      "sha256": "3d284b89acd9c41c2d2f8bc89a5c0e7ec30bd3e3188d251a52fcff61a1aed3f9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/capture_project_delta.py",
+      "bytes": 5791,
+      "sha256": "573c671f499518d5479d09ad16d39ec90acc1e79c316d169c95495286d51dc53"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/capture_project_tree.py",
+      "bytes": 893,
+      "sha256": "7b9f361d2babf6638f13d8c6cb538580e147aa87e14e6cc199886ad4b0d2a8f8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-compose.json",
+      "bytes": 1955,
+      "sha256": "615a35ea3f992a6a5efb8855cb3be0fb772f003e2f51ded778a7ae4099533b4d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "d6d128359945e8bee44825f00ab17a3134e9088ecc228b1ccc01883de801eab1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-inspect.json",
+      "bytes": 1172,
+      "sha256": "c58a45bf580e6bc34af4734f69f614c9722f24701bd0efeb17a6782b4eff1929"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-book-expression-inspect.stdout.txt",
+      "bytes": 13308,
+      "sha256": "145c14478aae9eeca6b98dd7edd920ce4611800cac9d2491f9954a4c9816dbf8"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-accept.json",
+      "bytes": 1215,
+      "sha256": "80ccca6ab61cdab67a0a3feda8a5fcd9aaab2998ec00bc8f5afd2f9d2b2eacf2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-accept.stdout.txt",
+      "bytes": 2757,
+      "sha256": "daabf07f3221df71cc6252b94f654889e85d33bf979b3b5f3cc02e719b913645"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-compose.json",
+      "bytes": 1153,
+      "sha256": "48debb510a41f47adef5ddf022a161084e164ab95f4c6d4c842e399a66725da3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "8ee8241a6643255f4bbd757b4d827a0a7bad6932f8c11658cd6b75df0d8af1e1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect-after-accept.json",
+      "bytes": 1225,
+      "sha256": "87e91c5912b53056ed033d6163daa993979a644d464a6ee614f6c2429bf6db41"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect-after-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect-after-accept.stdout.txt",
+      "bytes": 3137,
+      "sha256": "e0081ba2fac2da5b0ec3204977d701eb90a38f4a058d7a9f7f932c483291d425"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect.json",
+      "bytes": 1186,
+      "sha256": "50c59662555efa493b721ae6e7de37a4e1cdae426b5127f2b1be7c839c0d188b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-chapter-expression-inspect.stdout.txt",
+      "bytes": 3077,
+      "sha256": "230c97229eff54aaf827fd1626a234a0d5d5f0ddef6068afdeebd6108c8687f1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-accept.json",
+      "bytes": 1263,
+      "sha256": "ed1c275e84b299a5030141acd6ce22dfb902663e13ab5dba1263f775314648bd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-accept.stdout.txt",
+      "bytes": 1525,
+      "sha256": "4fb7ddf95d50f4c7abc01581a34c528feee943508f38085b5701d1be309b13b1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-generate.json",
+      "bytes": 1664,
+      "sha256": "806654269e965d6573f5c18d965413622c2f026001371590826b879f3f44b098"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-generate.stdout.txt",
+      "bytes": 36,
+      "sha256": "0ad70228934b47f582e8f7aeee186549e554f99176894af8f37db4370a08e26d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-inspect.json",
+      "bytes": 1219,
+      "sha256": "02b54c5a25050a40e27dd6248b4c89bae092c13dc3bab50584bfc1d130130353"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-each-card-stays-its-own-inspect.stdout.txt",
+      "bytes": 2102,
+      "sha256": "5ef390bd979954f64914d4a7a212c9282d6a9d0e1d864fc21834f9b5d6c07296"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-accept.json",
+      "bytes": 1255,
+      "sha256": "f18922c552a6ec926d3bd33cd1912d9a26b700a0ba3b3961410dfb00c49e395a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-accept.stdout.txt",
+      "bytes": 1519,
+      "sha256": "09c551372f2a2a7d9b3399607f58658474123c34f6ba62beca1150f7c82dc473"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-generate.json",
+      "bytes": 1654,
+      "sha256": "8bc124b992e995a2671e198541d69bfd761b8425929540d203cfc00b0ce54f5c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "a78d2eafec54a2a9b09cd3b53fb1ea176c8dc7e407c40282dbd14dc00e45632f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-inspect.json",
+      "bytes": 1211,
+      "sha256": "007beaebd53163ea6c99ee07a59fff5d375a2f289b4a9f7f326a71ec9161c12c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-make-the-legend-small-inspect.stdout.txt",
+      "bytes": 2090,
+      "sha256": "e9374c01b4f8a71b5dc69fb98b178fd13064cd6434588a5218caf0de417809ec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-accept.json",
+      "bytes": 1279,
+      "sha256": "29c602504ed38d59c650b073a894f7f70cbab9f64b81cbc65d64eaafa913263b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-accept.stdout.txt",
+      "bytes": 1533,
+      "sha256": "306c20b205702a4a57606901c36cf95d5efe838f88ce36444834eff21703f980"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-generate.json",
+      "bytes": 1680,
+      "sha256": "f26934edcae4c3b14bc3f7e8e53502dfb29f5b6f8f8a7ab9f07243f013f97dd4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-generate.stdout.txt",
+      "bytes": 40,
+      "sha256": "f37539838cf8b9adbcdfee4dbbfcd428e25894255b9edb0a75008594e014aacb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-inspect.json",
+      "bytes": 1235,
+      "sha256": "b24204040bcf251367d70dfbfb1afac5752039059240d72be1605be5a485974f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-expression-two-tides-are-not-a-promise-inspect.stdout.txt",
+      "bytes": 2122,
+      "sha256": "1104d8005298deb6f7bc02f9a9eed8a6c690cf11e33d3bef1255977289950f11"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-accept.json",
+      "bytes": 1127,
+      "sha256": "fd5903d92b17780a3f62103b8728c531d7ef72471646c8f5ab666bb87f9e0c66"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-validation.json",
+      "bytes": 1153,
+      "sha256": "46742393d324e2c9c3265805bdf542fb64147b415fe0062d710e2bb22ec84f8b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "2cf76e5b6fa145c0ac31f760ef3ed9563820a15f6af99fc5f5f43467cb30dbec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-outline.yaml",
+      "bytes": 7311,
+      "sha256": "831f7bb89e81f4df57a834b92600ceccc1e048bfbeffc008b0c8b179b3c6191f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-plan-render.json",
+      "bytes": 1111,
+      "sha256": "bc87c1ec0138ac274907a047546e58ec802eff11d5e6baa8e90babae9b0a11c7"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-plan-render.stdout.txt",
+      "bytes": 40187,
+      "sha256": "deb9b01793391f36347129f0d7cc2d01fd367615b257e5128ab77ec256c350cb"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-each-card-stays-its-own-accept.json",
+      "bytes": 1218,
+      "sha256": "1c43a8dfc6231f924dfddc7e418d782c5ba63c5c9ce0660abfd959ae2cc72ce9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-each-card-stays-its-own-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-each-card-stays-its-own-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-make-the-legend-small-accept.json",
+      "bytes": 1210,
+      "sha256": "2fe52457a16cf8a6544c435dee4dedc23a864aa127facbca05855749caaa6841"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-make-the-legend-small-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-make-the-legend-small-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-two-tides-are-not-a-promise-accept.json",
+      "bytes": 1234,
+      "sha256": "b886531328236e0bfb72dc3450822b6d0578f2d136a5dff935370a0071523f9c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-two-tides-are-not-a-promise-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-scene-two-tides-are-not-a-promise-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-after-scenes.json",
+      "bytes": 1148,
+      "sha256": "1739178bec74ac49fd7e7f521c0132ed43da3a018b989c1f93a32edd80ead907"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-after-scenes.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-after-scenes.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-before-acceptance.json",
+      "bytes": 1163,
+      "sha256": "2ca567b389a9b92f6a455b9a5462c8ad17a02856b36679848ec7b05909818ee1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-before-acceptance.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-before-acceptance.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-final.json",
+      "bytes": 1127,
+      "sha256": "50747fd4fbea6f096e4ce2696558a847e663870968a1814c89a33da3c01bafb4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-final.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-state-check-final.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-status.json",
+      "bytes": 1063,
+      "sha256": "edaf9fadea6f2c8e80050dab74b321ee2432106e957a74a576549f770e333661"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-status.stdout.txt",
+      "bytes": 6174,
+      "sha256": "61862460732dba4e10b3b1c6eb4dd21c0686d8b000aa604059822fdc41453605"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-workflow-next.json",
+      "bytes": 1080,
+      "sha256": "730c5fd11117762fc66b2faa55c67493b86772bc1b651b8a4ad261b830315c54"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/chapter23-workflow-next.stdout.txt",
+      "bytes": 781,
+      "sha256": "1c52ad8fdae53a3e85221d5306edbb697a8b034dae06ce52e42f105a11fd2e37"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/journey.json",
+      "bytes": 48503,
+      "sha256": "0c838da04d70d47e3d87a1940a8f838c8a411b53ae2afa197086c1a8404172f4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-delta.json",
+      "bytes": 8638,
+      "sha256": "29669b8e51e2e5970ce74999a35a253091db12039373740fa8bdeab4a7313303"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-tree-after-construction.json",
+      "bytes": 117826,
+      "sha256": "9acc149390c52debdfbf11ff00e2992496528979d5abe7027cefa89aeb20f777"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-tree-after-render.json",
+      "bytes": 113130,
+      "sha256": "c1873571c512af6e84f1e3ec99c02bd6ac5267bbd9d51b2160d9275d1acae7a1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-tree-before-render.json",
+      "bytes": 113130,
+      "sha256": "c1873571c512af6e84f1e3ec99c02bd6ac5267bbd9d51b2160d9275d1acae7a1"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/each-card-stays-its-own.md",
+      "bytes": 941,
+      "sha256": "0e96a9af39fc20cfc5166eba1dc24b31a23dc9c1fe3f56a64a52439d0173f991"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/each-card-stays-its-own.realization.yaml",
+      "bytes": 1479,
+      "sha256": "2770aa5efcdd79459f88fec4123f8721b405eca879ad58316ed652e4a1e39fb2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/make-the-legend-small.md",
+      "bytes": 951,
+      "sha256": "1eef7da87e2710e02c26702100d2211997d802d3ea4c178edabb3633cad1233c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/make-the-legend-small.realization.yaml",
+      "bytes": 1448,
+      "sha256": "2ce81cfea8033d57bf959e75b5b31db0e7e75de0a491d9b1663d3ee81c97c2e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/two-tides-are-not-a-promise.md",
+      "bytes": 966,
+      "sha256": "bbd6a7de9ff9d3527aeb07686a08e144a4f1a2b3439b088ded23e9a61c34e1f6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/scene-prose-inputs/two-tides-are-not-a-promise.realization.yaml",
+      "bytes": 1265,
+      "sha256": "d77f85d86921d29866598496ced9e304b696c8c54a362736a8994e1952291b0c"
+    }
+  ]
+}

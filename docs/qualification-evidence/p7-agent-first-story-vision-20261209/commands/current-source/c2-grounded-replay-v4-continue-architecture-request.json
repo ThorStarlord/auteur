@@ -1,0 +1,6 @@
+{
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "expected_session_version": 1,
+  "command_id": "c2-grounded-replay-v4-continue-architecture",
+  "payload": {}
+}

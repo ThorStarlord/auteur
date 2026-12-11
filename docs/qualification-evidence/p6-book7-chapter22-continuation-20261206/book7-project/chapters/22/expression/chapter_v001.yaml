@@ -1,0 +1,59 @@
+artifact_id: chapter_22:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_22
+  revision: 1
+  content_hash: sha256:14442dc2f85da8ae5489a9338b1cbde4fe84d9b09fde04b09b7caa2058160c8b
+source_scenes:
+- scene_id: a-status-at-the-waterline
+  expression_candidate_id: a-status-at-the-waterline:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e3dff0e724a1c848a83ec4abd487e24fdd9aac17feaae3e52628a9e9aa2e711d
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:f9b9f4b546898f5733b39c9f77cf0c840a21928289be03d46b851293cac2b4dc
+  freshness: fresh
+  review_state: none
+- scene_id: hold-to-the-fixed-datum
+  expression_candidate_id: hold-to-the-fixed-datum:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:1c6680f2a2d39f803d857efaf55e634dca18c93ad4f53971365c57ad948216ea
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:acfe24a61487bbfcec4952e4eb8e52c137ca2395399a917071bec29dc4bba42a
+  freshness: fresh
+  review_state: none
+- scene_id: write-the-second-interval
+  expression_candidate_id: write-the-second-interval:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:330901716dfc64014c8b6562e8e73711dca2ba03e796b6dcf036b20c6fe2f2e6
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:ff0be6b0fe98346fe6c259b2af7151cf345227147fbf2005dd2a69960bdf5ec0
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- a-status-at-the-waterline
+- hold-to-the-fixed-datum
+- write-the-second-interval
+section_map:
+- section_id: a-status-at-the-waterline
+  kind: scene
+  expression_revision: 1
+- section_id: hold-to-the-fixed-datum
+  kind: scene
+  expression_revision: 1
+- section_id: write-the-second-interval
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:c3ff63ea9783643fb52954c92a7ad6cbc1fdb5d47fa0ef37c4b82b845ce5f483
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-06T21:55:30.060091+00:00'
+accepted_by: delegated-simulated-author

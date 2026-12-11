@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "command_id": "p7-ch2-refresh-plan-current-draft",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-p7-ch2-refresh-plan-current-draft",
+  "source_fingerprint": "2e1b2c8c7d60b96f418ceb03882c360025ec3ca0232cb3f36887966464445574",
+  "request_id": "chapter-02-p7-ch2-refresh-plan-current-draft:0367275ee71592b0",
+  "request_sha256": "0367275ee71592b03783483c2eed74b16578a91affd4813aa4a554c1723ecb9a",
+  "selected_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "artistic_goal": "Preserve distinctions between evidence and inference; keep the chart cause and crossing outcome open.",
+  "draft_version": 2,
+  "candidate_sha256": "77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f",
+  "response_sha256": "20bde6cd1ea38d3bf16030755e41e66a3a8a2f67865386138d6d1f80f7d9f485",
+  "response_file": "p7-ch2-refresh-plan-current-draft.response.json",
+  "provider": "host-agent/current-session-reuse/existing-accepted-prose-reused-byte-for-byte",
+  "elapsed_seconds": null
+}

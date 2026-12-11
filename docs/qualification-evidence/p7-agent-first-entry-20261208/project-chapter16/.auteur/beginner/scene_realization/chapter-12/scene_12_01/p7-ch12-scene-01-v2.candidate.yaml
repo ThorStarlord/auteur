@@ -1,0 +1,134 @@
+id: scene_12_01
+chapter_id: chapter_12
+status: ready
+narrative_position: 1
+story_time: after returning from the North Signal Station
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- office_clerk
+goal:
+  actor_id: iri
+  objective: Find the office chart-copy or transfer entry linked to the winter source-table
+    reference.
+  rationale: Trace the office-side route without assigning the record to a person
+    or inferring what was copied.
+opposition:
+  source_id: external
+  pressure: The register distinguishes source, destination, copy, and review, but
+    its fields are incomplete and its older forms were used inconsistently.
+  rationale: A route or mark may be mistaken for proof that a chart was copied, checked,
+    or corrected.
+turn:
+  type: discovery
+  event: Iri and the harbor master find a dated office chart-copy entry carrying the
+    winter source-table reference; preparer, reviewer, and return fields are blank.
+  impact: The source reference is connected to an office chart-copy destination, while
+    receipt, contents, comparison, and correction remain unestablished.
+decision:
+  actor_id: iri
+  choice: Transcribe the entry exactly, including its blank fields, and keep the reference
+    separate from claims about who handled it.
+  rationale: Preserve what the record establishes without treating its destination
+    as a personal or causal explanation.
+outcome:
+  result: partial
+  knowledge_added:
+  - The office chart-copy register has a dated entry carrying the winter source-table
+    reference and naming the harbor office chart-copy register as destination.
+  - A copy mark appears on the entry, but its preparer, reviewer, and return fields
+    are blank.
+  - The entry does not establish whether the source-table page was transferred, what
+    any chart copy contained, whether the rows were compared, or whether the chart
+    was corrected.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: narrowed purpose
+    harbor_master: uneasy cooperation
+  consequences:
+  - The office-side entry can be compared with any preparation or receipt record that
+    may identify how the chart copy was handled.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The current harbor chart shows the same crossing window for both neighboring
+      inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station source table lists separate intervals for the two
+      neighboring inlets and instructs chart preparers to preserve the rows separately.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: A retained station copy requests comparison of the duplicated crossing windows
+      against the source tide table, but the office file has no completed comparison
+      or correction.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    resolve:
+      state: guarded determination
+      intensity: moderate
+      rationale: null
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The current harbor chart shows the same crossing window for both neighboring
+      inlets.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The certified station source table lists separate intervals for the two
+      neighboring inlets and instructs chart preparers to preserve the rows separately.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: A retained station copy requests comparison of the duplicated crossing windows
+      against the source tide table, but the office file has no completed comparison
+      or correction.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The office chart-copy register has a dated entry carrying the winter source-table
+      reference and naming the harbor office chart-copy register as destination.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: A copy mark appears on the entry, but its preparer, reviewer, and return
+      fields are blank.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The entry does not establish whether the source-table page was transferred,
+      what any chart copy contained, whether the rows were compared, or whether the
+      chart was corrected.
+    how_known: inferred
+    degree: certain
+    source: document
+  emotional:
+    resolve:
+      state: narrowed purpose
+      intensity: moderate
+      rationale: null
+    trust:
+      state: strained candor
+      intensity: moderate
+      rationale: null
+realizes_arc_beats: []
+setups_created:
+- Search for the preparation or receipt record associated with the chart-copy entry.
+payoffs_triggered: []
+notes: The register entry links the source reference to an office chart-copy destination.
+  It does not establish that the source page was transferred, who prepared or reviewed
+  a copy, what the chart contained, or whether a comparison or correction occurred.
+tags:
+- investigation
+- records
+- office

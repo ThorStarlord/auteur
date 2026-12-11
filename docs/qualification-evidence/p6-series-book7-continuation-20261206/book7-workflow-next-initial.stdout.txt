@@ -1,0 +1,4 @@
+Next: Compile chapter outlines
+  Command: auteur cartographer compile blueprint.yaml --output cartographer_outline.yaml
+  Authority: derived_artifact
+  Generate chapter outlines from the blueprint (requires LLM).

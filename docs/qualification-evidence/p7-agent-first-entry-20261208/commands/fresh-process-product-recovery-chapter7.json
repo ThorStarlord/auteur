@@ -1,0 +1,463 @@
+{
+  "source_commit": "65c71fbb3af93a1537bf45b90616bbd7b402a03e",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "fresh_process_count": 5,
+  "results": [
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-c",
+        "import json,sys,auteur; print(json.dumps({'python':sys.executable,'imported_source':auteur.__file__}))"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"python\": \"C:\\\\Python314\\\\python.exe\", \"imported_source\": \"H:\\\\GithubRepositories\\\\auteur\\\\.worktrees\\\\series-book7-20261206\\\\src\\\\auteur\\\\__init__.py\"}\n",
+      "stderr": "",
+      "json": {
+        "python": "C:\\Python314\\python.exe",
+        "imported_source": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+      }
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "auteur.cli",
+        "status",
+        "--project",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"project\": \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\Temp\\\\auteur-p7-exact-clean-20261208-ut_ht0tc\",\n  \"gathered_at\": \"2026-12-09T00:30:55.713148+00:00\",\n  \"identity\": {\n    \"status\": \"present\",\n    \"genre\": \"mystery\",\n    \"mode\": \"other\",\n    \"medium\": \"novel\",\n    \"title\": \"The unraveling case\"\n  },\n  \"blueprint\": {\n    \"status\": \"present\",\n    \"chapters\": 0,\n    \"planned_chapters\": 25\n  },\n  \"structure_diagnostics\": {\n    \"errors\": 0,\n    \"warnings\": 4,\n    \"total\": 5\n  },\n  \"scenes\": {\n    \"total\": 16,\n    \"accepted\": 16\n  },\n  \"stages\": {\n    \"identity\": {\n      \"complete\": true,\n      \"detail\": \"The unraveling case\"\n    },\n    \"structure\": {\n      \"complete\": true,\n      \"detail\": \"0 errors, 4 warnings\"\n    },\n    \"realization\": {\n      \"complete\": true,\n      \"detail\": \"16 of 16 scenes accepted\"\n    },\n    \"drafting\": {\n      \"complete\": true,\n      \"detail\": \"7 chapters with content\"\n    },\n    \"reasoning\": {\n      \"complete\": false,\n      \"detail\": \"7 of 25 planned Chapters accepted\"\n    },\n    \"reconciliation\": {\n      \"complete\": false,\n      \"detail\": \"not_started\"\n    },\n    \"acceptance\": {\n      \"complete\": false,\n      \"detail\": \"0 acceptances\"\n    },\n    \"assembly\": {\n      \"complete\": false,\n      \"detail\": \"proposed (rev 7)\"\n    },\n    \"publishing\": {\n      \"complete\": false,\n      \"detail\": \"not published\"\n    }\n  },\n  \"current_stage\": \"reasoning\",\n  \"chapters\": [\n    {\n      \"chapter_id\": \"01\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 1\n    },\n    {\n      \"chapter_id\": \"02\",\n      \"expression\": \"accepted (rev 2)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 2\n    },\n    {\n      \"chapter_id\": \"03\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 2\n    },\n    {\n      \"chapter_id\": \"04\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 2\n    },\n    {\n      \"chapter_id\": \"05\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 3\n    },\n    {\n      \"chapter_id\": \"06\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 3\n    },\n    {\n      \"chapter_id\": \"07\",\n      \"expression\": \"accepted (rev 1)\",\n      \"prose\": \"accepted\",\n      \"reconciliation\": \"not_started\",\n      \"scenes\": 3\n    }\n  ],\n  \"book\": {\n    \"expression\": \"proposed (rev 7)\",\n    \"manuscript\": \"candidate (book_v007.md)\",\n    \"acceptances\": 0,\n    \"completions\": 0,\n    \"latest_acceptance\": null,\n    \"latest_completion\": null,\n    \"accepted\": false,\n    \"proposal\": {\n      \"expression_id\": \"book_01:expression_v007\",\n      \"revision\": 7,\n      \"freshness\": \"fresh\",\n      \"manuscript\": \"book_v007.md\"\n    },\n    \"publication\": {\n      \"status\": \"not_published\",\n      \"formats\": [],\n      \"created_at\": null\n    }\n  },\n  \"series\": null,\n  \"beginner_workspace\": {\n    \"status\": \"chapter_accepted\",\n    \"workspace_id\": \"workspace-p7-vision\",\n    \"title\": \"Before the winter ferry launches at dusk, apprentice watchkeeper Iri\\u2026\",\n    \"session_version\": 22,\n    \"accepted_milestones\": [\n      \"story_direction\",\n      \"story_identity\",\n      \"whole_story_structure\"\n    ],\n    \"chapter_index\": 1\n  },\n  \"reconciliation\": {\n    \"status\": \"not_started\",\n    \"inspection\": null,\n    \"publication\": null,\n    \"acceptance\": null,\n    \"completion\": null\n  },\n  \"lifecycle\": {},\n  \"commitment\": {},\n  \"stale\": [],\n  \"blocks\": [],\n  \"suggested_command\": \"auteur workflow next C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\Temp\\\\auteur-p7-exact-clean-20261208-ut_ht0tc\"\n}\n",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "json": {
+        "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "gathered_at": "2026-12-09T00:30:55.713148+00:00",
+        "identity": {
+          "status": "present",
+          "genre": "mystery",
+          "mode": "other",
+          "medium": "novel",
+          "title": "The unraveling case"
+        },
+        "blueprint": {
+          "status": "present",
+          "chapters": 0,
+          "planned_chapters": 25
+        },
+        "structure_diagnostics": {
+          "errors": 0,
+          "warnings": 4,
+          "total": 5
+        },
+        "scenes": {
+          "total": 16,
+          "accepted": 16
+        },
+        "stages": {
+          "identity": {
+            "complete": true,
+            "detail": "The unraveling case"
+          },
+          "structure": {
+            "complete": true,
+            "detail": "0 errors, 4 warnings"
+          },
+          "realization": {
+            "complete": true,
+            "detail": "16 of 16 scenes accepted"
+          },
+          "drafting": {
+            "complete": true,
+            "detail": "7 chapters with content"
+          },
+          "reasoning": {
+            "complete": false,
+            "detail": "7 of 25 planned Chapters accepted"
+          },
+          "reconciliation": {
+            "complete": false,
+            "detail": "not_started"
+          },
+          "acceptance": {
+            "complete": false,
+            "detail": "0 acceptances"
+          },
+          "assembly": {
+            "complete": false,
+            "detail": "proposed (rev 7)"
+          },
+          "publishing": {
+            "complete": false,
+            "detail": "not published"
+          }
+        },
+        "current_stage": "reasoning",
+        "chapters": [
+          {
+            "chapter_id": "01",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 1
+          },
+          {
+            "chapter_id": "02",
+            "expression": "accepted (rev 2)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "03",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "04",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 2
+          },
+          {
+            "chapter_id": "05",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          },
+          {
+            "chapter_id": "06",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          },
+          {
+            "chapter_id": "07",
+            "expression": "accepted (rev 1)",
+            "prose": "accepted",
+            "reconciliation": "not_started",
+            "scenes": 3
+          }
+        ],
+        "book": {
+          "expression": "proposed (rev 7)",
+          "manuscript": "candidate (book_v007.md)",
+          "acceptances": 0,
+          "completions": 0,
+          "latest_acceptance": null,
+          "latest_completion": null,
+          "accepted": false,
+          "proposal": {
+            "expression_id": "book_01:expression_v007",
+            "revision": 7,
+            "freshness": "fresh",
+            "manuscript": "book_v007.md"
+          },
+          "publication": {
+            "status": "not_published",
+            "formats": [],
+            "created_at": null
+          }
+        },
+        "series": null,
+        "beginner_workspace": {
+          "status": "chapter_accepted",
+          "workspace_id": "workspace-p7-vision",
+          "title": "Before the winter ferry launches at dusk, apprentice watchkeeper Iri…",
+          "session_version": 22,
+          "accepted_milestones": [
+            "story_direction",
+            "story_identity",
+            "whole_story_structure"
+          ],
+          "chapter_index": 1
+        },
+        "reconciliation": {
+          "status": "not_started",
+          "inspection": null,
+          "publication": null,
+          "acceptance": null,
+          "completion": null
+        },
+        "lifecycle": {},
+        "commitment": {},
+        "stale": [],
+        "blocks": [],
+        "suggested_command": "auteur workflow next C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      }
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "auteur.cli",
+        "workflow",
+        "status",
+        "--json",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"project_path\": \"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\Temp\\\\auteur-p7-exact-clean-20261208-ut_ht0tc\",\n  \"current_stage\": \"reasoning\",\n  \"status_summary\": \"Current stage: reasoning\",\n  \"stages\": [\n    {\n      \"stage\": \"identity\",\n      \"is_complete\": true,\n      \"current_artifact\": \"story_identity.yaml\",\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"structure\",\n      \"is_complete\": true,\n      \"current_artifact\": \"blueprint.yaml\",\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"realization\",\n      \"is_complete\": true,\n      \"current_artifact\": \"outline.yaml\",\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"drafting\",\n      \"is_complete\": true,\n      \"current_artifact\": \"draft_v*.md\",\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"reasoning\",\n      \"is_complete\": false,\n      \"current_artifact\": null,\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"reconciliation\",\n      \"is_complete\": false,\n      \"current_artifact\": null,\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"acceptance\",\n      \"is_complete\": false,\n      \"current_artifact\": null,\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"assembly\",\n      \"is_complete\": false,\n      \"current_artifact\": null,\n      \"blockers\": []\n    },\n    {\n      \"stage\": \"publishing\",\n      \"is_complete\": false,\n      \"current_artifact\": null,\n      \"blockers\": []\n    }\n  ],\n  \"blockers\": [],\n  \"actions\": [\n    {\n      \"label\": \"Continue with Chapter 8\",\n      \"command\": \"auteur plan render blueprint.yaml 8\",\n      \"authority\": \"read_only\",\n      \"description\": \"Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.\",\n      \"auto_executable\": false\n    }\n  ],\n  \"lifecycle\": {\n    \"total_decisions\": 0,\n    \"by_stage\": {},\n    \"simulated\": 0,\n    \"in_portfolio\": 0,\n    \"under_review\": 0,\n    \"accepted\": 0,\n    \"committed\": 0,\n    \"diverged\": 0,\n    \"with_gaps\": 0\n  },\n  \"commitment\": {\n    \"has_latest\": false,\n    \"latest_commitment_id\": \"\",\n    \"total_commitments\": 0\n  },\n  \"errors\": []\n}\n",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "json": {
+        "project_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "current_stage": "reasoning",
+        "status_summary": "Current stage: reasoning",
+        "stages": [
+          {
+            "stage": "identity",
+            "is_complete": true,
+            "current_artifact": "story_identity.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "structure",
+            "is_complete": true,
+            "current_artifact": "blueprint.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "realization",
+            "is_complete": true,
+            "current_artifact": "outline.yaml",
+            "blockers": []
+          },
+          {
+            "stage": "drafting",
+            "is_complete": true,
+            "current_artifact": "draft_v*.md",
+            "blockers": []
+          },
+          {
+            "stage": "reasoning",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "reconciliation",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "acceptance",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "assembly",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          },
+          {
+            "stage": "publishing",
+            "is_complete": false,
+            "current_artifact": null,
+            "blockers": []
+          }
+        ],
+        "blockers": [],
+        "actions": [
+          {
+            "label": "Continue with Chapter 8",
+            "command": "auteur plan render blueprint.yaml 8",
+            "authority": "read_only",
+            "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+            "auto_executable": false
+          }
+        ],
+        "lifecycle": {
+          "total_decisions": 0,
+          "by_stage": {},
+          "simulated": 0,
+          "in_portfolio": 0,
+          "under_review": 0,
+          "accepted": 0,
+          "committed": 0,
+          "diverged": 0,
+          "with_gaps": 0
+        },
+        "commitment": {
+          "has_latest": false,
+          "latest_commitment_id": "",
+          "total_commitments": 0
+        },
+        "errors": []
+      }
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "auteur.cli",
+        "workflow",
+        "next",
+        "--json",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"action\": \"WorkflowAction(label='Continue with Chapter 8', command='auteur plan render blueprint.yaml 8', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)\",\n  \"executed\": false,\n  \"alerts\": [],\n  \"action_details\": {\n    \"label\": \"Continue with Chapter 8\",\n    \"command\": \"auteur plan render blueprint.yaml 8\",\n    \"authority\": \"read_only\",\n    \"description\": \"Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.\",\n    \"auto_executable\": false\n  }\n}\n",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "json": {
+        "action": "WorkflowAction(label='Continue with Chapter 8', command='auteur plan render blueprint.yaml 8', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)",
+        "executed": false,
+        "alerts": [],
+        "action_details": {
+          "label": "Continue with Chapter 8",
+          "command": "auteur plan render blueprint.yaml 8",
+          "authority": "read_only",
+          "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+          "auto_executable": false
+        }
+      }
+    },
+    {
+      "command": [
+        "C:\\Python314\\python.exe",
+        "-m",
+        "auteur.cli",
+        "expression",
+        "inspect-book",
+        "book_01:expression_v007",
+        "--project",
+        "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+        "--json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"metadata\": {\n    \"book_expression_id\": \"book_01:expression_v007\",\n    \"book_id\": \"book_01\",\n    \"revision\": 7,\n    \"authority\": \"derived\",\n    \"lifecycle\": \"proposed\",\n    \"freshness\": \"fresh\",\n    \"chapters\": [\n      {\n        \"chapter_id\": \"chapter_01\",\n        \"chapter_expression_id\": \"chapter_01:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3\",\n        \"position\": 1\n      },\n      {\n        \"chapter_id\": \"chapter_02\",\n        \"chapter_expression_id\": \"chapter_02:expression_v002\",\n        \"accepted_revision\": 2,\n        \"content_hash\": \"sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b\",\n        \"position\": 2\n      },\n      {\n        \"chapter_id\": \"chapter_03\",\n        \"chapter_expression_id\": \"chapter_03:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449\",\n        \"position\": 3\n      },\n      {\n        \"chapter_id\": \"chapter_04\",\n        \"chapter_expression_id\": \"chapter_04:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328\",\n        \"position\": 4\n      },\n      {\n        \"chapter_id\": \"chapter_05\",\n        \"chapter_expression_id\": \"chapter_05:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a\",\n        \"position\": 5\n      },\n      {\n        \"chapter_id\": \"chapter_06\",\n        \"chapter_expression_id\": \"chapter_06:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39\",\n        \"position\": 6\n      },\n      {\n        \"chapter_id\": \"chapter_07\",\n        \"chapter_expression_id\": \"chapter_07:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79\",\n        \"position\": 7\n      }\n    ],\n    \"book_owned_content\": {\n      \"title\": \"The Two Inlets - Working Book\",\n      \"separator\": \"---\"\n    },\n    \"transformation\": {\n      \"id\": \"expression.compose_book\",\n      \"version\": 1\n    },\n    \"dependencies\": [\n      {\n        \"chapter_id\": \"chapter_01\",\n        \"chapter_expression_id\": \"chapter_01:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3\",\n        \"position\": 1\n      },\n      {\n        \"chapter_id\": \"chapter_02\",\n        \"chapter_expression_id\": \"chapter_02:expression_v002\",\n        \"accepted_revision\": 2,\n        \"content_hash\": \"sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b\",\n        \"position\": 2\n      },\n      {\n        \"chapter_id\": \"chapter_03\",\n        \"chapter_expression_id\": \"chapter_03:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449\",\n        \"position\": 3\n      },\n      {\n        \"chapter_id\": \"chapter_04\",\n        \"chapter_expression_id\": \"chapter_04:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328\",\n        \"position\": 4\n      },\n      {\n        \"chapter_id\": \"chapter_05\",\n        \"chapter_expression_id\": \"chapter_05:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a\",\n        \"position\": 5\n      },\n      {\n        \"chapter_id\": \"chapter_06\",\n        \"chapter_expression_id\": \"chapter_06:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39\",\n        \"position\": 6\n      },\n      {\n        \"chapter_id\": \"chapter_07\",\n        \"chapter_expression_id\": \"chapter_07:expression_v001\",\n        \"accepted_revision\": 1,\n        \"content_hash\": \"sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79\",\n        \"position\": 7\n      }\n    ],\n    \"created_at\": \"2026-12-09T00:19:57.815667+00:00\"\n  },\n  \"freshness\": \"fresh\",\n  \"stale_sources\": [],\n  \"recommended_action\": \"none\"\n}\n",
+      "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+      "json": {
+        "metadata": {
+          "book_expression_id": "book_01:expression_v007",
+          "book_id": "book_01",
+          "revision": 7,
+          "authority": "derived",
+          "lifecycle": "proposed",
+          "freshness": "fresh",
+          "chapters": [
+            {
+              "chapter_id": "chapter_01",
+              "chapter_expression_id": "chapter_01:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3",
+              "position": 1
+            },
+            {
+              "chapter_id": "chapter_02",
+              "chapter_expression_id": "chapter_02:expression_v002",
+              "accepted_revision": 2,
+              "content_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b",
+              "position": 2
+            },
+            {
+              "chapter_id": "chapter_03",
+              "chapter_expression_id": "chapter_03:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449",
+              "position": 3
+            },
+            {
+              "chapter_id": "chapter_04",
+              "chapter_expression_id": "chapter_04:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328",
+              "position": 4
+            },
+            {
+              "chapter_id": "chapter_05",
+              "chapter_expression_id": "chapter_05:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a",
+              "position": 5
+            },
+            {
+              "chapter_id": "chapter_06",
+              "chapter_expression_id": "chapter_06:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39",
+              "position": 6
+            },
+            {
+              "chapter_id": "chapter_07",
+              "chapter_expression_id": "chapter_07:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79",
+              "position": 7
+            }
+          ],
+          "book_owned_content": {
+            "title": "The Two Inlets - Working Book",
+            "separator": "---"
+          },
+          "transformation": {
+            "id": "expression.compose_book",
+            "version": 1
+          },
+          "dependencies": [
+            {
+              "chapter_id": "chapter_01",
+              "chapter_expression_id": "chapter_01:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:c3799cf7a0ebc9bc1332888d34b7c189090905eb7dbd5c4b331fbedd0fb871c3",
+              "position": 1
+            },
+            {
+              "chapter_id": "chapter_02",
+              "chapter_expression_id": "chapter_02:expression_v002",
+              "accepted_revision": 2,
+              "content_hash": "sha256:8314d1c5a7e0960335f3a76eff86c12bb3b95e1d82441dca124bace5f80abd7b",
+              "position": 2
+            },
+            {
+              "chapter_id": "chapter_03",
+              "chapter_expression_id": "chapter_03:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449",
+              "position": 3
+            },
+            {
+              "chapter_id": "chapter_04",
+              "chapter_expression_id": "chapter_04:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:0bf6f673b70c07661dacd107b809e6b0d78163bd7c24329676133651e77a1328",
+              "position": 4
+            },
+            {
+              "chapter_id": "chapter_05",
+              "chapter_expression_id": "chapter_05:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:71b4001f07c3a28c8d38c4c18ea360424fd271508071fa3322a0173c7375b44a",
+              "position": 5
+            },
+            {
+              "chapter_id": "chapter_06",
+              "chapter_expression_id": "chapter_06:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:1efb9954b1575f29cbc257a3934a2e9daca5d2909188c1707e4f0b7faa2c0b39",
+              "position": 6
+            },
+            {
+              "chapter_id": "chapter_07",
+              "chapter_expression_id": "chapter_07:expression_v001",
+              "accepted_revision": 1,
+              "content_hash": "sha256:f53cbd9b0cb58f7e87fa0245414dc32607a8f6c2927dd65b9697ca645bbf5a79",
+              "position": 7
+            }
+          ],
+          "created_at": "2026-12-09T00:19:57.815667+00:00"
+        },
+        "freshness": "fresh",
+        "stale_sources": [],
+        "recommended_action": "none"
+      }
+    }
+  ]
+}

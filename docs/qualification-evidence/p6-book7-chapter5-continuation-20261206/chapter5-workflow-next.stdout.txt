@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='Continue with Chapter 6', command='auteur plan render blueprint.yaml 6', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "Continue with Chapter 6",
+    "command": "auteur plan render blueprint.yaml 6",
+    "authority": "read_only",
+    "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+    "auto_executable": false
+  }
+}

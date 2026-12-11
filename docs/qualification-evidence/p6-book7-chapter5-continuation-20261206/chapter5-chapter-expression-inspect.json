@@ -1,0 +1,16 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "argv": [
+    "expression",
+    "inspect-chapter",
+    "chapter_05:expression_v001",
+    "--project",
+    ".",
+    "--json"
+  ],
+  "returncode": 0,
+  "stdout_bytes": 3045,
+  "stdout_sha256": "1908f4c140a016506bfb2d0f3e7f4893d6acee6df572f7ad48ed354e2f527bd5",
+  "stderr_bytes": 246,
+  "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+}

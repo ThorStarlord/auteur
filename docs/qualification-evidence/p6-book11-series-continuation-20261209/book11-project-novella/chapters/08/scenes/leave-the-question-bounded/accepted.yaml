@@ -1,0 +1,39 @@
+candidate_id: leave-the-question-bounded:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: leave-the-question-bounded
+  revision: 2
+  content_hash: sha256:8b14417a62cd0abaf9cc963cbae6fd8e1cf500b793cbd5d32808bb336bfd54c0
+  path: chapters\08\scenes\leave-the-question-bounded.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:401c3d96cafd999ea163e9efd97bd6b03610415f04a75049d24597565219702b
+expression_constraints:
+  pov: Inez Vale
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: bittersweet recognition
+  content_boundaries: []
+content_hash: sha256:2fa380f6d32b55c8be962695e48745d71bb43e26313b793eccd8103b8ff9ea85
+generated_at: '2026-12-10T07:14:27.006956+00:00'
+accepted_at: '2026-12-10T07:15:28.773504+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter25-length-revision-20261208",
+  "chapter_index": 25,
+  "candidate_id": "chapter-25-c4-chapter25-length-revision-20261208",
+  "source_fingerprint": "4676c09bc02777d317da1ef4f51a65043274af64059df3c1c8bbc454b7a05979",
+  "request_id": "chapter-25-c4-chapter25-length-revision-20261208:b63ed73a6c41ed96",
+  "request_sha256": "b63ed73a6c41ed964cb93e016697d458a443808322897122dedf969ea4ac9c1f",
+  "artistic_goal": "Expand the current coda into the 2,880 to 3,300 word target range by adding grounded sensory beats and character interaction to the three existing scenes. Preserve the accepted outline and all evidence and authority boundaries. Add no new clue, date, motive, copyist, or general safety conclusion.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "3a3a5469947205e0e8d4621b37d162bb7f7d9237d40c5cfc49ea9f771265e89c",
+  "response_sha256": "8d0d19b6d5bfcdc07b43013995e3a5e9b509be854dfe5e4822660becb098724f",
+  "response_file": "c4-chapter25-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

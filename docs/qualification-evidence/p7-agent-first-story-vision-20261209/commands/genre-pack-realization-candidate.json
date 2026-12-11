@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "summary": "A provisional scene prototype exercises the selected keyed-marks hypothesis with the applied, version-pinned genre context. It tests whether the reader can distinguish record status from cause while an ordinary chart-sharing routine carries restrained unease around trust. The scene does not decide what the mapmaker shares, explain the blank marks, or define the sibling's further need.",
+  "elements": [
+    {
+      "id": "festival_chart_reading",
+      "kind": "scene",
+      "title": "The chart between them",
+      "description": "Before the next tide, the mapmaker sets an older chart and a fresh copy on the table used for the annual crossing. The compact key sits above the route: recorded, provisional, blank. The returning sibling reads the key before asking for their old route to be charted. Together they trace a recorded turn and reach a stretch with no entry. The mapmaker says only what the record supports: blank means no mark was made on that chart; it does not say whether the route ended, changed, or went unrecorded. The sibling asks whether the mapmaker will put the old route on the next chart. The mapmaker's hand rests on a folded overlay that carries the broader pattern, then moves the chart so the key stays visible while the overlay remains closed. The familiar work of matching tide marks has become a question about who may read the whole chart. Nothing interrupts the ordinary festival preparation; the unease comes from the sibling being able to read the marks but still waiting for the mapmaker to decide what else to share. The scene stops before an answer. The marks' cause, the sibling's further need, and the next-tide sharing choice remain open.",
+      "scope": "scene",
+      "architecture_refs": ["negative_space", "trust_disclosure_thread", "festival_pressure_engine"],
+      "anchor_refs": [],
+      "context_refs": ["inquiry_alternative:ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd#h1"]
+    }
+  ],
+  "links": [],
+  "architecture_feedback": [],
+  "open_questions": [
+    "Can a reader use the three-state key without mistaking a blank record for evidence of cause or experiencing the chart as a code puzzle?",
+    "Does the ordinary act of sharing the charts carry quiet unease while leaving earned hope possible?",
+    "What does the sibling need from the old route, and what will the mapmaker share before the next tide?"
+  ]
+}

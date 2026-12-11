@@ -1,0 +1,47 @@
+artifact_id: chapter_03:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_03
+  revision: 1
+  content_hash: sha256:a29db7fc193b6d62d109da74b1666f5e2fb0824f2b29bae381e7d97852b4106d
+source_scenes:
+- scene_id: chapter-03-record-room
+  expression_candidate_id: chapter-03-record-room:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:c98205adb44e35651c90a415d898516b7d6af54f4d3e8adc08b2882f15741028
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:5363c00130f6a2cba0f51d955a137f9c42043c7fb44b93e1144f0db4e4246862
+  freshness: fresh
+  review_state: none
+- scene_id: chapter-03-comparison-request
+  expression_candidate_id: chapter-03-comparison-request:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:d2924a07ec5e1b09eed534490a2d7861a927c7211a643db3aa9f92e8f2efaa0a
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:7f3739c28f02de745ff2cefeb3fc7884be054880a8bb7f0a626012420c0522b2
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- chapter-03-record-room
+- chapter-03-comparison-request
+section_map:
+- section_id: chapter-03-record-room
+  kind: scene
+  expression_revision: 1
+- section_id: chapter-03-comparison-request
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:7fbfcfef92481d32d819fb30df4ebbf671053adda4da86c9408d08aa5379d449
+transformation:
+  id: expression.compose_chapter
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T22:11:04.290453+00:00'
+accepted_by: simulated-author

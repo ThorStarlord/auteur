@@ -1,0 +1,23 @@
+{
+  "artifact_id": "chapter_01:expression_v001",
+  "revision": 1,
+  "lifecycle": "draft",
+  "review_state": "none",
+  "status": {
+    "artifact_id": "chapter_01:expression_v001",
+    "freshness": "fresh",
+    "review_state": "none",
+    "lifecycle": "draft",
+    "stale_reasons": [],
+    "health": "valid"
+  },
+  "source_order": [
+    "scene-01-01",
+    "scene-01-02"
+  ],
+  "source_scene_count": 2,
+  "validation_findings": [],
+  "clean_export_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+  "accepted_chapter_sha256": "84173a08d0bb3c4b98154c5703a5839c2e3f563746e47a3f61048ec307e1b088",
+  "clean_export_equals_accepted_chapter": true
+}

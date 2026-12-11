@@ -1,0 +1,116 @@
+{
+  "status": "ready",
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_realization --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-live-story-vision-20261209-ne56y8yv\" --canvas canvas-mxgq4h70-1 show",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "changed_sources": [],
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A provisional scene prototype exercises the selected keyed-marks hypothesis with the applied, version-pinned genre context. It tests whether the reader can distinguish record status from cause while an ordinary chart-sharing routine carries restrained unease around trust. The scene does not decide what the mapmaker shares, explain the blank marks, or define the sibling's further need.",
+    "elements": [
+      {
+        "id": "festival_chart_reading",
+        "kind": "scene",
+        "title": "The chart between them",
+        "description": "Before the next tide, the mapmaker sets an older chart and a fresh copy on the table used for the annual crossing. The compact key sits above the route: recorded, provisional, blank. The returning sibling reads the key before asking for their old route to be charted. Together they trace a recorded turn and reach a stretch with no entry. The mapmaker says only what the record supports: blank means no mark was made on that chart; it does not say whether the route ended, changed, or went unrecorded. The sibling asks whether the mapmaker will put the old route on the next chart. The mapmaker's hand rests on a folded overlay that carries the broader pattern, then moves the chart so the key stays visible while the overlay remains closed. The familiar work of matching tide marks has become a question about who may read the whole chart. Nothing interrupts the ordinary festival preparation; the unease comes from the sibling being able to read the marks but still waiting for the mapmaker to decide what else to share. The scene stops before an answer. The marks' cause, the sibling's further need, and the next-tide sharing choice remain open.",
+        "scope": "scene",
+        "architecture_refs": [
+          "negative_space",
+          "trust_disclosure_thread",
+          "festival_pressure_engine"
+        ],
+        "anchor_refs": [],
+        "context_refs": [
+          "inquiry_alternative:ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd#h1"
+        ]
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Can a reader use the three-state key without mistaking a blank record for evidence of cause or experiencing the chart as a code puzzle?",
+      "Does the ordinary act of sharing the charts carry quiet unease while leaving earned hope possible?",
+      "What does the sibling need from the old route, and what will the mapmaker share before the next tide?"
+    ]
+  },
+  "candidate_request_sha256": "73983a39f26865a012b675bc1c3e903607bc0e1fdbe5a642de82c9d98a25b817",
+  "candidate_architecture_request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+  "candidate_creative_context": {
+    "book_element_refs": [],
+    "creative_refs": [],
+    "format": 1,
+    "inquiry_refs": [
+      "ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd#h1"
+    ],
+    "sources": [
+      {
+        "alternative": {
+          "description": "Keep the same events and put the compact three-state key on each public chart. Readers compare recorded, provisional and blank marks before the mapmaker shares the broader pattern; the mapmaker?s withheld interpretation preserves an ordinary trust conflict. Mystery fair_access and participation support the reader?s evidence access; Horror quiet_dread can tint familiar charting without adding an incident. The gain is revisable hypotheses and fairer access. The cost is a more analytical rhythm and the risk that the key feels like a promise of a neat solution.",
+          "divergence_axis": "reader_emotion",
+          "id": "h1",
+          "title": "Keyed Marks, Unanswered Cause"
+        },
+        "analysis": "The current working candidate already uses a stable key. Mystery 0.2.0 / audience_promises/participation and core_conventions/fair_access support giving readers enough evidence to form and revise hypotheses before the mapmaker decides what to share; neither guarantees that the puzzle will feel fair. Horror 0.2.0 / core_conventions/quiet_dread can contribute low-intensity unease through a familiar charting practice whose trust changes, but it does not require an incident or supernatural cause. Keep that lens subordinate to the Story Vision. Superhero 0.1.0 / narrative_engines/power_responsibility remains a no-fit engine because the mapmaker has no exceptional capacity; the existing ordinary trust-boundary choice is sufficient.",
+        "authority": "noncanonical_creative_alternative",
+        "baseline_candidate_request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+        "intent_as_read": {
+          "anchors": [],
+          "author_text": "Use the selected Mystery and Horror packs as advisory craft lenses and examine the stable-key direction already in the working Architecture. Explore two meaningfully different reader-access designs for the same chart and festival events: (1) a stable public key for recorded, provisional and blank marks while the mapmaker withholds interpretation; (2) no stable key, with readers encountering distinctions only through the mapmaker?s overlays and redraws. Explain how Mystery participation/fair_access and Horror quiet_dread each apply, where they conflict, and what each preserves or costs for chart wonder, unease around trust, and earned hope. Keep the Superhero power_responsibility engine declined as no-fit for this ordinary mapmaker. Do not add threats, attacks, harm, supernatural cause, new events, or a solved mystery. State which uncertainties remain; this is read-only Explore, not a revision.",
+          "between": {
+            "relations": [],
+            "status": "not_applicable"
+          },
+          "canvas_id": "canvas-mxgq4h70-1",
+          "expected_candidate_request_sha256": "4feb4b9cf5624b73517c98c5ccf46e9fddc717fe2fe2f7097b597b563fbc43a1",
+          "operation": "explore",
+          "recorded_relations": [],
+          "scope": "whole_architecture",
+          "target": "current",
+          "version": 1
+        },
+        "kind": "inquiry_alternative",
+        "recorded_observations_as_claims": [
+          {
+            "claim": "The working Architecture repeats one compact key for recorded, provisional and blank marks; it does not assign a cause.",
+            "id": "negative_space",
+            "kind": "node"
+          },
+          {
+            "claim": "The mapmaker withholds a pattern to protect the annual crossing; the sibling and neighbors have an ordinary information-sharing stake.",
+            "id": "trust_disclosure_thread",
+            "kind": "node"
+          },
+          {
+            "claim": "The annual crossing and next tide bound the sharing decision; no exceptional ability is recorded.",
+            "id": "festival_pressure_engine",
+            "kind": "node"
+          },
+          {
+            "claim": "The cause remains open in the working Architecture.",
+            "id": "q-chart-pattern-cause",
+            "kind": "question"
+          },
+          {
+            "claim": "The sibling?s further need remains open in the working Architecture.",
+            "id": "q-sibling-route-need",
+            "kind": "question"
+          }
+        ],
+        "ref": "inquiry_alternative:ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd#h1",
+        "request_sha256": "ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd",
+        "response_view_sha256": "cfdc32234c5f57f1b74b03449c783da684801159a27c40a4ad459fe9edb05733",
+        "result_view_sha256": "324502f7b279f7589656b01d84330aca33650b0358785c87df8b37dd8ad8edc1",
+        "source_ref": "ca18a617b56dcddc45ed0951f64a3571c9c5b75568587baaab252c004ac761fd#h1",
+        "uncertainties": [
+          "Whether the repeatable key supports wonder or makes chart reading feel too analytical.",
+          "Whether quiet dread remains subordinate to the requested unease around trust.",
+          "The cause of the changing chart pattern and the sibling?s unstated need remain unresolved."
+        ]
+      }
+    ]
+  },
+  "candidate_creative_goal": "Prototype one ordinary festival chart-reading scene that lets the reader use the compact three-state key while the mapmaker withholds their interpretation; test fair access and quiet unease around trust without resolving cause, sibling's need, or the sharing choice.",
+  "review": null
+}

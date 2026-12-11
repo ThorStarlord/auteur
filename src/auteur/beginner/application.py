@@ -87,13 +87,15 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import subprocess
+import sys
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping, cast
 
 from ..acceptance import AcceptanceRegistry
-from ..blueprint import Genre
+from ..blueprint import Genre, LengthClass, StoryBlueprint
 from ..identity import StoryIdentity
 from ..llm import LLMClient
 from ..story_design_packs.registry import get_design_pack_registry
@@ -152,7 +154,7 @@ from .discovery import (
     discovery_basis_fingerprint,
 )
 from .discovery_models import DiscoveryRecommendationStatus
-from .drafting import draft_candidate_chapter
+from .drafting import draft_candidate_chapter, outline_from_accepted_continuation
 from .decision_inventory import structure_inventory_for
 from .dimensions import (
     active_dimensions,
@@ -802,7 +804,11 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "architecture analysis is stale; reanalyze the premise before continuing"
             )
-        basis = discovery_basis_fingerprint(analysis, session.working_composition)
+        basis = discovery_basis_fingerprint(
+            analysis,
+            session.working_composition,
+            session.guidance_genre,
+        )
         operation_payload = {
             "operation": "continue_from_architecture",
             "premise_fingerprint": premise_fingerprint(session.premise),
@@ -838,6 +844,7 @@ class BeginnerWorkspaceApplication:
             recommendation = self.discovery_recommender.recommend(
                 premise=session.premise,
                 analysis=analysis,
+                guidance_genre=session.guidance_genre,
             )
             recommendation = recommendation.model_copy(
                 update={"source_basis_fingerprint": basis}
@@ -971,6 +978,312 @@ class BeginnerWorkspaceApplication:
             kind="prepare_draft_handoff",
             transition=lambda session: prepare_draft_handoff_transition(session.continuation),
         )
+
+    def _chapter_generation_inputs(
+        self, session: SessionEnvelope
+    ) -> tuple[int, dict[str, Any], dict[str, Any]]:
+        if not (self.session_store.workspace_root / "blueprint.yaml").is_file():
+            raise BeginnerWorkspaceError(
+                "create the Blueprint from accepted Story Identity before Chapter work; "
+                "run `auteur blueprint seed story_identity.yaml --output blueprint.yaml`"
+            )
+        continuation = session.continuation
+        if (
+            continuation is None
+            or continuation.stale
+            or not continuation.outline_accepted
+            or not continuation.chapter_plan_accepted
+            or not continuation.scene_plans_accepted
+            or continuation.draft_handoff is None
+            or continuation.draft_handoff.status != "ready"
+        ):
+            raise BeginnerWorkspaceError(
+                "accept the Chapter and Scene plans and prepare a current draft handoff first"
+            )
+        handoff = continuation.draft_handoff
+        if handoff.chapter_index != 1:
+            raise BeginnerWorkspaceError("the Beginner continuation currently hands off Chapter 1")
+        if (
+            continuation.chapter_plan is None
+            or continuation.chapter_plan.chapter_index != handoff.chapter_index
+            or continuation.outline_proposal is None
+            or not continuation.outline_proposal.chapters
+            or continuation.outline_proposal.chapters[0].chapter_index != handoff.chapter_index
+        ):
+            raise BeginnerWorkspaceError("accepted Chapter planning does not match the draft handoff")
+        if handoff.source_fingerprint != accepted_milestone_fingerprint(session.accepted_milestones):
+            raise BeginnerWorkspaceError(
+                "Accepted upstream inputs changed after the drafting handoff; review continuation before drafting."
+            )
+        required_inputs = {
+            "story_identity",
+            "whole_story_structure",
+            "outline",
+            "chapter_plan",
+            "scene_plan",
+        }
+        if not required_inputs.issubset(handoff.accepted_inputs):
+            raise BeginnerWorkspaceError("the draft handoff is missing accepted Chapter planning inputs")
+        milestone_ids = {reference.milestone_id for reference in session.accepted_milestones}
+        if not {"story_identity", "whole_story_structure"}.issubset(milestone_ids):
+            raise BeginnerWorkspaceError(
+                "accepted Story Identity and whole-story Structure are required before Chapter drafting"
+            )
+        try:
+            outline = outline_from_accepted_continuation(continuation)
+        except ValueError as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        source = {
+            "kind": "beginner_accepted_continuation",
+            "workspace_id": self.workspace_id,
+            "handoff_source_fingerprint": handoff.source_fingerprint,
+            "continuation_fingerprint": accepted_milestone_fingerprint(
+                [
+                    self.workspace_id,
+                    handoff.source_fingerprint,
+                    continuation.model_dump(mode="json"),
+                ]
+            ),
+            "accepted_inputs": list(handoff.accepted_inputs),
+            "accepted_milestones": [
+                reference.model_dump(mode="json")
+                for reference in session.accepted_milestones
+            ],
+            "source_cartographer_outline": (
+                continuation.outline_proposal.chapters[0].source_cartographer_outline
+                if continuation.outline_proposal.chapters
+                else None
+            ),
+        }
+        return handoff.chapter_index, outline, source
+
+    def seed_blueprint(
+        self, *, expected_session_version: int, command_id: str
+    ) -> WorkspaceProjection:
+        """Create the missing derived Blueprint through Auteur's existing CLI owner."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        accepted = {item.milestone_id for item in session.accepted_milestones}
+        if not {"story_identity", "whole_story_structure"}.issubset(accepted):
+            raise BeginnerWorkspaceError(
+                "accept Story Identity and Whole-Story Structure before creating the Blueprint"
+            )
+
+        root = self.session_store.workspace_root
+        identity_path = root / "story_identity.yaml"
+        blueprint_path = root / "blueprint.yaml"
+        if blueprint_path.exists():
+            raise BeginnerWorkspaceError(
+                "blueprint.yaml already exists; the existing Blueprint was preserved"
+            )
+        if not identity_path.is_file():
+            raise BeginnerWorkspaceError("accepted Story Identity file is missing")
+
+        from ..provenance import ArtifactStore
+
+        artifacts = ArtifactStore(root)
+        identity_status = artifacts.status(identity_path, "story_identity")
+        if (
+            identity_status.lifecycle.value != "accepted"
+            or identity_status.content_hash != artifacts.content_hash(identity_path)
+        ):
+            raise BeginnerWorkspaceError(
+                "Story Identity is not current accepted content; review it before creating the Blueprint"
+            )
+
+        acquisition = self._begin_continuation(command_id)
+        if acquisition is None:
+            return self.projection()
+        temporary_path: Path | None = None
+        linked_by_us = False
+        try:
+            with tempfile.NamedTemporaryFile(
+                prefix=".blueprint-seed-",
+                suffix=".yaml",
+                dir=root,
+                delete=False,
+            ) as temporary:
+                temporary_path = Path(temporary.name)
+
+            source_hash = hashlib.sha256(identity_path.read_bytes()).hexdigest()
+            result = subprocess.run(
+                [
+                    sys.executable,
+                    "-m",
+                    "auteur.cli",
+                    "blueprint",
+                    "seed",
+                    str(identity_path),
+                    "--output",
+                    str(temporary_path),
+                ],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                timeout=30,
+                check=False,
+            )
+            if result.returncode != 0 or not temporary_path.is_file():
+                detail = (result.stderr or result.stdout or "Blueprint seeding failed").strip()
+                raise BeginnerWorkspaceError(detail)
+            if hashlib.sha256(identity_path.read_bytes()).hexdigest() != source_hash:
+                raise BeginnerWorkspaceError(
+                    "accepted Story Identity changed during Blueprint creation; retry from current content"
+                )
+
+            try:
+                os.link(temporary_path, blueprint_path)
+                linked_by_us = True
+            except FileExistsError:
+                if blueprint_path.read_bytes() != temporary_path.read_bytes():
+                    raise BeginnerWorkspaceError(
+                        "blueprint.yaml was created concurrently with different content; existing Blueprint preserved"
+                    )
+            StoryBlueprint.from_yaml(blueprint_path)
+        except Exception as exc:
+            if linked_by_us:
+                blueprint_path.unlink(missing_ok=True)
+            self.receipt_store.complete(
+                acquisition,
+                cast(
+                    JsonValue,
+                    {"kind": "seed_blueprint", "data": {"error": str(exc)}},
+                ),
+            )
+            if isinstance(exc, BeginnerWorkspaceError):
+                raise
+            raise BeginnerWorkspaceError(f"could not create Blueprint: {exc}") from exc
+        finally:
+            if temporary_path is not None:
+                temporary_path.unlink(missing_ok=True)
+
+        self.receipt_store.complete(
+            acquisition,
+            cast(
+                JsonValue,
+                {
+                    "kind": "seed_blueprint",
+                    "data": {
+                        "identity_sha256": source_hash,
+                        "blueprint_sha256": hashlib.sha256(blueprint_path.read_bytes()).hexdigest(),
+                    },
+                },
+            ),
+        )
+        return self.projection()
+
+    def prepare_host_agent_chapter_generation(
+        self, *, expected_session_version: int, command_id: str
+    ) -> Any:
+        """Prepare the existing Chapter owner's request from accepted continuation state."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import prepare_chapter_generation
+
+        try:
+            return prepare_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                planning_outline=outline,
+                planning_source=source,
+                allow_empty_initial_bible=True,
+            )
+        except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
+    def prepare_host_agent_chapter_structure(
+        self, *, expected_session_version: int
+    ) -> Any:
+        """Project current accepted Beginner plans as unaccepted owner artifacts."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import prepare_chapter_structure_projection
+
+        try:
+            return prepare_chapter_structure_projection(
+                self.session_store.workspace_root,
+                chapter_index,
+                planning_outline=outline,
+                planning_source=source,
+            )
+        except (FileExistsError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
+    def prepare_host_agent_chapter_drafting(
+        self, *, expected_session_version: int, command_id: str
+    ) -> Any:
+        """Prepare Chapter-owner inputs and its exact host-agent request together."""
+        from .chapter_generation import _safe_command_id
+
+        try:
+            command_id = _safe_command_id(command_id)
+        except ValueError as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        chapter_index, outline, source = self._chapter_generation_inputs(session)
+        from .chapter_generation import (
+            prepare_chapter_generation,
+            prepare_chapter_structure_projection,
+        )
+
+        try:
+            prepare_chapter_structure_projection(
+                self.session_store.workspace_root,
+                chapter_index,
+                planning_outline=outline,
+                planning_source=source,
+            )
+            return prepare_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                planning_outline=outline,
+                planning_source=source,
+                allow_empty_initial_bible=True,
+            )
+        except (FileExistsError, FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
+    def complete_host_agent_chapter_generation(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> Any:
+        """Submit the actual Chapter owner's response against current accepted planning."""
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        from .chapter_generation import (
+            complete_chapter_generation,
+            replay_completed_chapter_generation,
+        )
+
+        try:
+            replay = replay_completed_chapter_generation(
+                self.session_store.workspace_root,
+                1,
+                command_id=command_id,
+                response_payload=response_payload,
+            )
+            if replay is not None:
+                return replay
+            chapter_index, outline, source = self._chapter_generation_inputs(session)
+            return complete_chapter_generation(
+                self.session_store.workspace_root,
+                chapter_index,
+                command_id=command_id,
+                response_payload=response_payload,
+                planning_outline=outline,
+                planning_source=source,
+            )
+        except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
 
     def draft_chapter_one(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
         """Generate one reviewable Chapter 1 candidate without accepting it."""
@@ -2367,6 +2680,7 @@ class BeginnerWorkspaceApplication:
         current_discovery_basis = discovery_basis_fingerprint(
             analysis,
             session.working_composition,
+            session.guidance_genre,
         )
         if recommendation.source_basis_fingerprint != current_discovery_basis:
             raise BeginnerWorkspaceError(
@@ -2786,7 +3100,11 @@ class BeginnerWorkspaceApplication:
             self._require_ready_for_accept(stage, composition_ready=composition_ready)
         else:
             self._require_ready_for_revised_accept(
-                session=session, stage=stage, merged=merged, tensions=tensions
+                session=session,
+                stage=stage,
+                merged=merged,
+                tensions=tensions,
+                composition_ready=composition_ready,
             )
 
         if receipt_target is None:
@@ -2981,6 +3299,7 @@ class BeginnerWorkspaceApplication:
         stage: DecisionStage,
         merged: Mapping[str, str],
         tensions: Mapping[str, Any],
+        composition_ready: bool = False,
     ) -> None:
         """Gate revised acceptance on the merged overlay view being blocker-free."""
         from .projections import _blockers_for_stage
@@ -2989,6 +3308,12 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 f"open a milestone review for {stage.value} before accepting its revision"
             )
+        if composition_ready and stage is DecisionStage.STORY_IDENTITY:
+            if any(
+                reference.milestone_id == "story_direction"
+                for reference in session.accepted_milestones
+            ) and session.discovery_recommendation is not None:
+                return
         inventory = self._inventory_for(session)
         stage_cards = cards_for_stage(inventory, stage)
         views = tuple(self._tension_view(raw) for raw in tensions.values() if isinstance(raw, dict))
@@ -3543,6 +3868,7 @@ class BeginnerWorkspaceApplication:
             mapping_preview=mapping_preview,
             story_orientation=story_orientation,
             continuation=continuation,
+            blueprint_available=(self.session_store.workspace_root / "blueprint.yaml").is_file(),
         )
 
     # -- internals ---------------------------------------------------------------
@@ -3711,6 +4037,9 @@ class BeginnerWorkspaceApplication:
             vocabulary={
                 "story_type.genre": tuple(item.value for item in Genre),
                 "story_type.subgenres": ("superhero",),
+                "story_type.length_class": tuple(
+                    item.value for item in LengthClass if item is not LengthClass.SERIES
+                ),
                 "target_experience.primary": ("dread", "jealous uncertainty", "wonder", "curiosity"),
             },
             source_provenance=self._available_dimension_sources(session),
@@ -3782,7 +4111,11 @@ class BeginnerWorkspaceApplication:
             session,
             candidate_identity=candidate_identity,
         )
-        if not refreshed.mapping_records:
+        if not refreshed.mapping_records and (
+            composition.dimensions
+            or composition.unmapped_remainders
+            or composition.tensions
+        ):
             return refreshed, None
         resolution = reconcile_review_state(
             refreshed,
@@ -3951,6 +4284,7 @@ class BeginnerWorkspaceApplication:
             "basis_digest": None,
             "cursor_override": None,
             "acceptance_log": [],
+            "pending_discovery_supersedes": None,
         }
 
     def _load_journey(self) -> dict[str, Any]:

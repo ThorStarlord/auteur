@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 21,
+      "latest_draft_name": "draft_v1.md",
+      "summary": "After the signed addendum is excerpted in the ferry office, waiting passengers treat the survey clerk's limited confirmation of the Chapter 12 comparison as proof that she followed the undated use slip. Lysa corrects that inference in public, then gives the master a usable present-tense recommendation without turning the missing handoff into a culprit or safety verdict. The master records the source of his next departure decision, while Lysa accepts being named as the person who would not certify the old line.",
+      "tension": 7
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "fac03c0905846670f36c8c4908c88711401a6236a9ce337f3acd0e4d21f53511",
+  "chapter_index": 21,
+  "command_id": "c4-simulated-author-accept-chapter21-20261208",
+  "status": "complete"
+}

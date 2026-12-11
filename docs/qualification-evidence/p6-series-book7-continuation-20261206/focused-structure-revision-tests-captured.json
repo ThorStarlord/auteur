@@ -1,0 +1,28 @@
+{
+  "name": "focused-structure-revision-tests-captured",
+  "recorded_at": "2026-12-07T01:19:08.853566+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "source_dirty_during_run": true,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "argv": [
+    "-m",
+    "pytest",
+    "-o",
+    "addopts=",
+    "tests/test_structure_revision_plan_fail_closed.py",
+    "-q"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "focused-structure-revision-tests-captured.stdout.txt",
+    "bytes": 101,
+    "sha256": "0dca227d7ca150ac76d9c678d5770f9508ed6361326a7e2b762d56f26ba43dc7"
+  },
+  "stderr": {
+    "path": "focused-structure-revision-tests-captured.stderr.txt",
+    "bytes": 648,
+    "sha256": "fc6b0ab4b2fd0c83151c46674bcc483e817366e81fda05c375a72ec691614c05"
+  }
+}

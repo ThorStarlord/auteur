@@ -1,0 +1,360 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/beginner/workspaces/workspace-installed-structure/commands/continue-architecture",
+    "payload": {
+      "workspace_id": "workspace-installed-structure",
+      "expected_session_version": 1,
+      "command_id": "installed-structure-continue-architecture-1",
+      "payload": {}
+    }
+  },
+  "response": {
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "body": {
+      "workspace": {
+        "workspace_id": "workspace-installed-structure",
+        "session_version": 2
+      },
+      "session_version": 2,
+      "navigator": [
+        {
+          "stage": "discover",
+          "lifecycle": "working",
+          "availability": "available",
+          "total_cards": 0,
+          "answered_cards": 0,
+          "current_card_id": null,
+          "review_available": false,
+          "ready_to_accept": false,
+          "at_risk_if_accepted": false,
+          "stale": false,
+          "canonical_ref": null
+        },
+        {
+          "stage": "story_identity",
+          "lifecycle": "not_started",
+          "availability": "locked",
+          "total_cards": 0,
+          "answered_cards": 0,
+          "current_card_id": null,
+          "review_available": false,
+          "ready_to_accept": false,
+          "at_risk_if_accepted": false,
+          "stale": false,
+          "canonical_ref": null
+        },
+        {
+          "stage": "story_structure",
+          "lifecycle": "not_started",
+          "availability": "locked",
+          "total_cards": 3,
+          "answered_cards": 0,
+          "current_card_id": null,
+          "review_available": false,
+          "ready_to_accept": false,
+          "at_risk_if_accepted": false,
+          "stale": false,
+          "canonical_ref": null
+        }
+      ],
+      "decision_card": null,
+      "decision_workspace": null,
+      "guidance_inspector": null,
+      "stage_status": {
+        "discover": {
+          "stage": "discover",
+          "lifecycle": "working",
+          "availability": "available"
+        },
+        "story_identity": {
+          "stage": "story_identity",
+          "lifecycle": "not_started",
+          "availability": "locked"
+        },
+        "story_structure": {
+          "stage": "story_structure",
+          "lifecycle": "not_started",
+          "availability": "locked"
+        }
+      },
+      "warnings": [],
+      "tensions": [],
+      "reviews": {
+        "discover": {
+          "stage": "discover",
+          "opened": false,
+          "review_available": false,
+          "ready_to_accept": false,
+          "blockers": [
+            "Select a Story Discovery direction before accepting."
+          ],
+          "synthesis": "Discovery review is represented by the current Story Discovery direction selection.",
+          "card_summaries": []
+        },
+        "story_identity": {
+          "stage": "story_identity",
+          "opened": false,
+          "review_available": false,
+          "ready_to_accept": false,
+          "blockers": [
+            "Accept a Story Direction before reviewing Story Identity."
+          ],
+          "synthesis": "Story Identity review is represented by the selected direction and its promotion preview.",
+          "card_summaries": []
+        },
+        "story_structure": {
+          "stage": "story_structure",
+          "opened": false,
+          "review_available": false,
+          "ready_to_accept": false,
+          "blockers": [
+            "3 unanswered decision(s) in whole-story structure"
+          ],
+          "synthesis": "Whole-Story Structure review: 0 of 3 decisions recorded. 0 of 0 follow guidance. 0 blocking tension(s). Assumptions current. Expand a card below for its evidence.",
+          "card_summaries": [
+            {
+              "card_id": "structure.escalation-pattern",
+              "label": "Escalation pattern",
+              "question": "How should the story's pressure escalate?",
+              "selected_option": null,
+              "recommendation": "Steadily rising pressure",
+              "guidance_alignment": "unanswered",
+              "evidence": [
+                "generic.structure.escalation"
+              ]
+            },
+            {
+              "card_id": "structure.reversal-placement",
+              "label": "Reversal placement",
+              "question": "Where should the story's major reversal land?",
+              "selected_option": null,
+              "recommendation": "Midpoint reversal",
+              "guidance_alignment": "unanswered",
+              "evidence": [
+                "generic.structure.reversal"
+              ]
+            },
+            {
+              "card_id": "structure.resolution-shape",
+              "label": "Resolution shape",
+              "question": "What shape should the resolution take?",
+              "selected_option": null,
+              "recommendation": "Resolved with cost",
+              "guidance_alignment": "unanswered",
+              "evidence": [
+                "generic.structure.resolution"
+              ]
+            }
+          ]
+        }
+      },
+      "canonical_refs": [],
+      "revision": {
+        "active_revision_id": null,
+        "is_exploration": false,
+        "at_risk_stages": [],
+        "base_session_version": null,
+        "target_stage": null
+      },
+      "available_actions": [],
+      "primary_action": null,
+      "working_composition": {
+        "workspace_id": "workspace-installed-structure",
+        "composition_id": "composition:workspace-installed-structure:1",
+        "schema_version": 1,
+        "revision_id": null,
+        "base_canonical_refs": [],
+        "source_provenance": [
+          {
+            "pack_id": "mystery",
+            "version": "domain",
+            "content_hash": "ff7c005f657be2965814f2fb66bec3946c0b2e482e8adb15719675e2b4222f17"
+          }
+        ],
+        "dimensions": [],
+        "tensions": [],
+        "mapping_records": [],
+        "unmapped_remainders": []
+      },
+      "mapping_preview": null,
+      "story_orientation": {
+        "heading": "Here is what Auteur sees",
+        "summary": "No supported architecture signals detected.",
+        "analysis_id": "analysis:fallback:ff7c005f657be296",
+        "analysis_stale": false,
+        "authority_status": "DERIVED / NOT CANON",
+        "navigator_facets": [],
+        "story_map_facets": [],
+        "composition": {
+          "synthesis": "The main story machinery is not yet established. No major trope family is currently established. Aesthetic framing is not yet established; Auteur should not invent how the story is meant to feel. Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve.",
+          "main_story_machinery": [],
+          "genre_traditions": [],
+          "aesthetic_framing": [],
+          "trope_families": [],
+          "relationship_dynamics": [],
+          "structure_status": "Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve."
+        },
+        "story_lenses": [
+          {
+            "lens_id": "story_engine",
+            "lens_type": "story_engine",
+            "title": "Main story engine",
+            "eyebrow": "What keeps generating story pressure",
+            "summary": "Not established yet",
+            "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+            "state": "unestablished",
+            "authority_status": "DERIVED / NOT CANON",
+            "source_component_ids": [],
+            "items": [],
+            "related_lens_ids": [
+              "structural_shape",
+              "reader_experience",
+              "common_tropes"
+            ],
+            "refinement_mode": "direct"
+          },
+          {
+            "lens_id": "aesthetic_framing",
+            "lens_type": "aesthetic_framing",
+            "title": "Emotional & aesthetic framing",
+            "eyebrow": "How the story is meant to feel",
+            "summary": "Not established yet",
+            "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+            "state": "unestablished",
+            "authority_status": "DERIVED / NOT CANON",
+            "source_component_ids": [],
+            "items": [],
+            "related_lens_ids": [
+              "reader_experience",
+              "common_tropes"
+            ],
+            "refinement_mode": "direct"
+          },
+          {
+            "lens_id": "common_tropes",
+            "lens_type": "common_tropes",
+            "title": "Common tropes",
+            "eyebrow": "Recurring situations and expectations",
+            "summary": "Not established yet",
+            "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+            "state": "unestablished",
+            "authority_status": "DERIVED / NOT CANON",
+            "source_component_ids": [],
+            "items": [],
+            "related_lens_ids": [
+              "story_engine",
+              "structural_shape",
+              "aesthetic_framing"
+            ],
+            "refinement_mode": "direct"
+          },
+          {
+            "lens_id": "structural_shape",
+            "lens_type": "structural_shape",
+            "title": "Structural shape",
+            "eyebrow": "A likely story pattern, not an outline",
+            "summary": "Not established yet",
+            "detail": "The current premise interpretation does not support one bounded structural shape. Story Discovery should preserve materially different possibilities.",
+            "state": "unestablished",
+            "authority_status": "DERIVED / NOT CANON",
+            "source_component_ids": [],
+            "items": [],
+            "related_lens_ids": [
+              "story_engine",
+              "common_tropes"
+            ],
+            "refinement_mode": "through_sources"
+          },
+          {
+            "lens_id": "reader_experience",
+            "lens_type": "reader_experience",
+            "title": "Reader experience",
+            "eyebrow": "The emotional progression Auteur currently expects",
+            "summary": "Not established yet",
+            "detail": "The premise does not yet support one bounded reader-experience progression. Auteur should keep this open until the engine or framing becomes clearer.",
+            "state": "unestablished",
+            "authority_status": "DERIVED / NOT CANON",
+            "source_component_ids": [],
+            "items": [],
+            "related_lens_ids": [
+              "story_engine",
+              "aesthetic_framing"
+            ],
+            "refinement_mode": "through_sources"
+          }
+        ],
+        "lens_diagnostics": {
+          "schema_version": 1,
+          "analysis_id": "analysis:fallback:ff7c005f657be296",
+          "analyzer_id": "beginner-architecture-fallback",
+          "source_mode": "deterministic_fallback",
+          "stale": false,
+          "active_component_count": 0,
+          "suppressed_component_count": 0,
+          "author_adjustment_count": 0,
+          "unestablished_lens_ids": [
+            "story_engine",
+            "aesthetic_framing",
+            "common_tropes",
+            "structural_shape",
+            "reader_experience"
+          ],
+          "needs_attention_lens_ids": [
+            "story_engine",
+            "aesthetic_framing",
+            "common_tropes",
+            "structural_shape",
+            "reader_experience"
+          ]
+        },
+        "availability_note": "Rich narrative interpretation was unavailable; showing the bounded explicit-signal fallback.",
+        "next_action_label": "Continue with this interpretation"
+      },
+      "primary_surface": "discovery",
+      "discovery": {
+        "recommendation_id": "discovery:b34a6733435c863f",
+        "status": "needs_author_choice",
+        "recommended_direction_id": null,
+        "selected_direction_id": null,
+        "rationale": "Deterministic curated directions derived from the current working architecture and retaining the supplied premise; choose the direction this story should take.",
+        "directions": [
+          {
+            "direction_id": "direction:3c4f225d48fa0e2d",
+            "title": "The inward cost",
+            "summary": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe real battle is what the protagonist must become to see it through.",
+            "recommended": false,
+            "selected": false,
+            "tradeoffs": [
+              "The protagonist's own fear and self-protection."
+            ],
+            "risks": [
+              "The need to act against the fear of what acting will cost."
+            ],
+            "authority_status": "DERIVED / NOT CANON"
+          },
+          {
+            "direction_id": "direction:0a88db4d7a848628",
+            "title": "The outward reckoning",
+            "summary": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+            "recommended": false,
+            "selected": false,
+            "tradeoffs": [
+              "The world pushes back harder with every move."
+            ],
+            "risks": [
+              "The cost of acting against the cost of doing nothing."
+            ],
+            "authority_status": "DERIVED / NOT CANON"
+          }
+        ],
+        "blockers": [],
+        "supersedes_recommendation_id": null,
+        "authority_status": "DERIVED / NOT CANON"
+      },
+      "identity_candidate": null,
+      "continuation": null
+    }
+  }
+}

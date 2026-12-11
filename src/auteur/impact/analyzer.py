@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 from pathlib import Path
 from typing import Any
 
@@ -117,6 +119,7 @@ def _classify_impact(
                 if finding_key not in findings:
                     preservation = _infer_preservation(target_ref, change, graph, all_artifacts)
                     findings[finding_key] = ImpactFinding(
+                        finding_id=_stable_finding_id(change, target_ref, rule_id, True, [source_id, target_id]),
                         source_change=change,
                         affected_artifact=target_ref,
                         is_direct=True,
@@ -167,6 +170,7 @@ def _classify_impact(
                 if finding_key not in findings:
                     preservation = PreservationStatus.UNKNOWN if target_ref.accepted else PreservationStatus.REGENERATE
                     findings[finding_key] = ImpactFinding(
+                        finding_id=_stable_finding_id(change, target_ref, rule_id, False, dep_path),
                         source_change=change,
                         affected_artifact=target_ref,
                         is_direct=False,
@@ -189,6 +193,7 @@ def _classify_impact(
             if not is_affected:
                 finding_key = f"nochange:{aid}"
                 findings[finding_key] = ImpactFinding(
+                    finding_id=_stable_finding_id(None, ref, "R016", True, []),
                     affected_artifact=ref,
                     is_direct=True,
                     severity=ImpactSeverity.NONE,
@@ -200,6 +205,39 @@ def _classify_impact(
                 )
 
     return _deduplicate_findings(list(findings.values()))
+
+
+def _stable_finding_id(
+    change: ChangeRecord | None,
+    target: ArtifactRef,
+    rule_id: str,
+    is_direct: bool,
+    dependency_path: list[str],
+) -> str:
+    source = change.artifact_ref if change else None
+    identity = {
+        "source": {
+            "artifact_id": source.artifact_id,
+            "artifact_type": source.artifact_type,
+            "file_path": source.file_path,
+            "change_type": change.change_type.value if isinstance(change.change_type, ChangeType) else str(change.change_type),
+            "previous_hash": change.previous_hash,
+            "current_hash": change.current_hash,
+        } if source and change else None,
+        "target": {
+            "artifact_id": target.artifact_id,
+            "artifact_type": target.artifact_type,
+            "file_path": target.file_path,
+            "content_hash": target.content_hash,
+            "authority": target.authority,
+            "accepted": target.accepted,
+        },
+        "rule_id": rule_id,
+        "is_direct": is_direct,
+        "dependency_path": dependency_path,
+    }
+    stable_key = json.dumps(identity, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(stable_key.encode("utf-8")).hexdigest()[:12]
 
 
 def _deduplicate_findings(findings: list[ImpactFinding]) -> list[ImpactFinding]:
@@ -332,6 +370,18 @@ class ImpactAnalyzer:
                 try:
                     meta = store.current(sidecar_file.stem)
                     if not meta:
+                        continue
+                    artifact_ref = artifact_refs.get(meta.artifact_id)
+                    if (
+                        artifact_ref is None
+                        or (
+                            artifact_ref.file_path
+                            and not (self.project_root / artifact_ref.file_path).is_file()
+                        )
+                    ):
+                        # Keep removed artifacts as graph nodes so their deletion
+                        # remains detectable, but don't retain their outgoing
+                        # dependency edges as current impact targets.
                         continue
                     for dep in meta.dependencies:
                         if dep.artifact_id in artifact_refs:

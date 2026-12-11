@@ -1,0 +1,467 @@
+{
+  "artifact_id": "p6-book7-chapter7-continuation-manifest",
+  "algorithm": "sha256",
+  "source_head": "1a997b8716599b2cd740e06dacbbce212b9d9485",
+  "files": [
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/chapter_07.yaml",
+      "bytes": 1879,
+      "sha256": "45c5ce72a7fe32cd8fc78a8fc8a3298f3db748cdaaa6dc6e528bfd02b35da0fa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/close-the-visit.yaml",
+      "bytes": 1250,
+      "sha256": "90c230eb34e4eaf0b7ae8e156c4996a766973c2b15bc5034f48f041520dcdd03"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/confirm-the-scope.yaml",
+      "bytes": 1252,
+      "sha256": "9cee9da4bf60680cc28f398767ec2770ef3c1c098bc682aed6e47ab233164ec6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/read-the-contact-mark.yaml",
+      "bytes": 1256,
+      "sha256": "75bffbab21b8436b111666fc6985753c103397ad6f4254f3ced5afe4acd92811"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/chapter_07/000001.yaml",
+      "bytes": 1879,
+      "sha256": "45c5ce72a7fe32cd8fc78a8fc8a3298f3db748cdaaa6dc6e528bfd02b35da0fa"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/close-the-visit/000001.yaml",
+      "bytes": 1250,
+      "sha256": "90c230eb34e4eaf0b7ae8e156c4996a766973c2b15bc5034f48f041520dcdd03"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/confirm-the-scope/000001.yaml",
+      "bytes": 1252,
+      "sha256": "9cee9da4bf60680cc28f398767ec2770ef3c1c098bc682aed6e47ab233164ec6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/.auteur/state/artifacts/revisions/read-the-contact-mark/000001.yaml",
+      "bytes": 1256,
+      "sha256": "75bffbab21b8436b111666fc6985753c103397ad6f4254f3ced5afe4acd92811"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/book/expression/book_v007.md",
+      "bytes": 52678,
+      "sha256": "8f912c55433054fa350216eeafb7af73924b19e65076fdf5060f8812c6467977"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/book/expression/book_v007.yaml",
+      "bytes": 1788,
+      "sha256": "3366d25dcffa8c03b1da4ac06c9e7f6536a4038652e7fea142e26ae8d7be9633"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/book/structure.yaml",
+      "bytes": 127,
+      "sha256": "237dcc62f48484bd45c5aceddc27f12a8d310fbe188eeff7407b964df58f496b"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/expression/accepted.yaml",
+      "bytes": 2135,
+      "sha256": "5e3e22ca2ef75279e43e1ade8b1611af8eda6d1505158b5204891b633836968c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/expression/chapter_v001.md",
+      "bytes": 4398,
+      "sha256": "c6a360059e644107cb234d0e26d48ab9e1a9d550f8bcf0311ffeccee7c4ed9ce"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/expression/chapter_v001.yaml",
+      "bytes": 2135,
+      "sha256": "5e3e22ca2ef75279e43e1ade8b1611af8eda6d1505158b5204891b633836968c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/outline.yaml",
+      "bytes": 5552,
+      "sha256": "b45afc2027124022e17bb9723c15f04fc1b383200787b3f8f92c1b82690d8d32"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/close-the-visit/accepted.yaml",
+      "bytes": 1266,
+      "sha256": "9bbaa956e02734b1c78094f9cd905100789e7956608d275c265551b93cd6c4b2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/close-the-visit/prose_v001.md",
+      "bytes": 1325,
+      "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/close-the-visit/prose_v001.yaml",
+      "bytes": 1266,
+      "sha256": "9bbaa956e02734b1c78094f9cd905100789e7956608d275c265551b93cd6c4b2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/close-the-visit.yaml",
+      "bytes": 1469,
+      "sha256": "17f7cbc43d95d9691bdbfd97d6be8f6343c6f181b9c3b16af0f6d4cf92c4d8bd"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/confirm-the-scope/accepted.yaml",
+      "bytes": 1277,
+      "sha256": "580557804a40bbf4db337c67e21f5d477fcb878fcceb7c7bb9522facbe5f267f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/confirm-the-scope/prose_v001.md",
+      "bytes": 1360,
+      "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/confirm-the-scope/prose_v001.yaml",
+      "bytes": 1277,
+      "sha256": "580557804a40bbf4db337c67e21f5d477fcb878fcceb7c7bb9522facbe5f267f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/confirm-the-scope.yaml",
+      "bytes": 1480,
+      "sha256": "39c707e21449c6203c9109fe17f1cf76f87ec2353b730ac015f7193cb703159a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/read-the-contact-mark/accepted.yaml",
+      "bytes": 1302,
+      "sha256": "d87129cba23c779db8e1c632f19b5f371beec90e521d5b1b0221ed58f299cf08"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/read-the-contact-mark/prose_v001.md",
+      "bytes": 1357,
+      "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/read-the-contact-mark/prose_v001.yaml",
+      "bytes": 1302,
+      "sha256": "d87129cba23c779db8e1c632f19b5f371beec90e521d5b1b0221ed58f299cf08"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/chapters/07/scenes/read-the-contact-mark.yaml",
+      "bytes": 1699,
+      "sha256": "56d4434ef9d7849538d69c2a68be65dc112a043fb624696c63ef6ec49fb860ca"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/working/host-agent/chapter-07/close-the-visit.txt",
+      "bytes": 1325,
+      "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/working/host-agent/chapter-07/confirm-the-scope.txt",
+      "bytes": 1360,
+      "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/book7-project/working/host-agent/chapter-07/read-the-contact-mark.txt",
+      "bytes": 1357,
+      "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-book-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-book-expression-compose.stdout.txt",
+      "bytes": 25,
+      "sha256": "37d8a6e78456a5abdeaf7b68aac3ca63b4c19724f5e72575ff21787747d73ff4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-book-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-book-expression-inspect.stdout.txt",
+      "bytes": 4447,
+      "sha256": "4ae45823b4e2d5a44607d2f286c5fa407b0876a6f5d37d03bfe8b3ebcbc23db9"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-book-status-workflow.json",
+      "bytes": 4543,
+      "sha256": "a280ea05d428c7177d58349b256185db452a100e6fe343fb0b00bea21076edb5"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-accept.stdout.txt",
+      "bytes": 2685,
+      "sha256": "2492e9c03fdaa4c685086cc706a34c85385a7f61e6709de86cdcb6a3a4df549d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-compose.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-compose.stdout.txt",
+      "bytes": 28,
+      "sha256": "4cbcd66415b5f969ee5ab5e824b08b9156f4fa37a94c61a0c6ebbb3cd8b6213d"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-inspect.stdout.txt",
+      "bytes": 3005,
+      "sha256": "5cd57e6f24b929b68e31a602aa2a63c6a0ec11f56b0b62cf83b7a2fe6eb7f374"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-chapter-expression-lifecycle.json",
+      "bytes": 2001,
+      "sha256": "4886272db38d83b37ae9a6110743ddc5f22d943deed3c4b1a72ac330bedc5e2e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-acceptances.json",
+      "bytes": 2224,
+      "sha256": "6ec38d35e8d7ff34e45b5e2f2d445fbf2f0637f20e4c1ee5965ea9813a75364c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-accept.stdout.txt",
+      "bytes": 1526,
+      "sha256": "42d882cf3f6facefd15ad65832380464e8611a26751c56600f7462ece9f10482"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-generate.stdout.txt",
+      "bytes": 28,
+      "sha256": "c4952ca3069fedbfe3f834855a5eb445b00a27406ad8f81d66ebbc7ad54d2a9f"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-close-the-visit-inspect.stdout.txt",
+      "bytes": 2079,
+      "sha256": "63f88f39e5d71deaac54d0551ac2ee7c673cefc259be2df17f2503bfe97237bc"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-accept.stdout.txt",
+      "bytes": 1537,
+      "sha256": "38b146ce4ef1f725392e1ab105b2986c2588ed6afd72b914e92d60f53ecb565c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-generate.stdout.txt",
+      "bytes": 30,
+      "sha256": "3c890531c11aa97810b21e1815f9c82c7504334dc18f1792662fe6b08a1d4f2a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-confirm-the-scope-inspect.stdout.txt",
+      "bytes": 2096,
+      "sha256": "9193caba06fb230e871a5b98c2c0006f25d809515e6768f886b103721827d63e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-generation.json",
+      "bytes": 3931,
+      "sha256": "c18fe4d35d9bc7d73629a05e5845587a78c33e2331807eb2fcf3492cbfc5a911"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-inspections.json",
+      "bytes": 2065,
+      "sha256": "f7e1859b3d7eace835ac96e6c1dcdd555ba691ead8bb63b91227469a1cf0d3d6"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-accept.stdout.txt",
+      "bytes": 1562,
+      "sha256": "b0471f43f0bdcefffb0a23e84af2f5bee65e4bd31dc9d215c61d50bd89caca90"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-generate.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-generate.stdout.txt",
+      "bytes": 34,
+      "sha256": "4933ebe1b0044e87e6f474cfdacca1f45cf2be2319de8dd4c32d2969c3aa5e77"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-inspect.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-expression-read-the-contact-mark-inspect.stdout.txt",
+      "bytes": 2133,
+      "sha256": "aaac1444136fdc7df3288d5154a9b585085b81391d67407807f8eb257a4767d4"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-outline-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-outline-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-outline-acceptance.json",
+      "bytes": 1264,
+      "sha256": "5d9aaf17303ad3be45f412aab26355e85e0a64386cf6520c61359c904543f67a"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-outline-validation.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-outline-validation.stdout.txt",
+      "bytes": 53,
+      "sha256": "7e28bb55400f42a28e4933e43693f243769985e4fc19d3f20e269df923f926f2"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-plan-render.json",
+      "bytes": 939,
+      "sha256": "4005eab59ead4ead08d180b613a47e3374e27fa56d8ed9198e2678c168ef9f96"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-plan-render.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-plan-render.stdout.txt",
+      "bytes": 13066,
+      "sha256": "dd2624ae910ce46b42a9b683e31412f7e9d3ac64582fdc1b192bfbfe6451d54e"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-postaccept-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-postaccept-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-preacceptance-checks.json",
+      "bytes": 1432,
+      "sha256": "4581eb288778a923b49eaa013bd20aee48a0d1f1c8a2099064ee820f070fe205"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-acceptances.json",
+      "bytes": 2080,
+      "sha256": "3ca3e7f26949e2f4c9302730e315d9fd4e9ad3aafefabf6fa87b0db3accfabec"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-close-the-visit-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-close-the-visit-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-confirm-the-scope-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-confirm-the-scope-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-read-the-contact-mark-accept.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-scene-read-the-contact-mark-accept.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-state-check.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-state-check.stdout.txt",
+      "bytes": 3628,
+      "sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-status.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-status.stdout.txt",
+      "bytes": 3466,
+      "sha256": "a2ab0c45df68e575c59672528811da77ebe1e613ee0ef9f3bd8f5174b2234e66"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-workflow-next.stderr.txt",
+      "bytes": 246,
+      "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/chapter7-workflow-next.stdout.txt",
+      "bytes": 777,
+      "sha256": "92ee64991f772164c4e5ffa73d15c8ea726c782bd71653b6b8ced0b1a5a65f71"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/journey.json",
+      "bytes": 12003,
+      "sha256": "4cb202eac8929b32b0230e9734b47468895c5736520df078588ae3225661a371"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+      "bytes": 7719,
+      "sha256": "08dc05dfde57739fd0e2d3a745e080a0dd7104f53d8f0228cd9f807a4e698f7c"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/scene-prose-inputs/close-the-visit.md",
+      "bytes": 1325,
+      "sha256": "f6cce14de3f885fb2a3161700b09277f0722430f77af6ea97f15287d93fa6654"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/scene-prose-inputs/confirm-the-scope.md",
+      "bytes": 1360,
+      "sha256": "18c30c1072a48f77116280605824304ccd9a6de2298ddd1913e1876be7439fad"
+    },
+    {
+      "path": "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/scene-prose-inputs/read-the-contact-mark.md",
+      "bytes": 1357,
+      "sha256": "0f13659a1b31f44ce70eb481e5bdcc5142499000b692691b972bf52453815617"
+    }
+  ]
+}

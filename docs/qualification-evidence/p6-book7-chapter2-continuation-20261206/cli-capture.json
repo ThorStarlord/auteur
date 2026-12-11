@@ -1,0 +1,90 @@
+[
+  {
+    "file": "product-status.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) status --project . --json",
+    "returncode": 0,
+    "stdout_sha256": "ef48e22df4c4dbafb59466e2a12fc4ce7bcd1f96c26ee773fbf4071c95d12a88",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "workflow-status.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) workflow status . --json",
+    "returncode": 0,
+    "stdout_sha256": "58b44e6f4909d0d21f85ea6518a617c88d6d13eb407874a50ec2ee47f454a01c",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "workflow-next.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) workflow next . --json",
+    "returncode": 0,
+    "stdout_sha256": "294b6bb23b6e88eb5af33044181184dcb49f74a47d40472c1bbe5686f1307d37",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "lifecycle-status.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) lifecycle status --project . --json",
+    "returncode": 0,
+    "stdout_sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "decision-list.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) decision list --project . --json",
+    "returncode": 0,
+    "stdout_sha256": "16e5b09b450aa147739b0ecc10c06240e118ecdeb312213b521e5fa588471460",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "book-expression-inspection.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) expression inspect-book book_01:expression_v002 --project . --json",
+    "returncode": 0,
+    "stdout_sha256": "e9a3b909af31277439611f97b0a173047ad1b15e4299fe0d8f8b826f4122305a",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "chapter2-expression-inspection.json",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) expression inspect-chapter chapter_02:expression_v001 --project . --json",
+    "returncode": 0,
+    "stdout_sha256": "262e8e168f59773d728196e7315271881638672a30a7b446cfe24644ce1c24dc",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "chapter2-outline-validation.txt",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) cartographer validate chapters/02/outline.yaml --blueprint blueprint.yaml",
+    "returncode": 0,
+    "stdout_sha256": "f747d1f0dafb5fa18657db4271ecd5ef23c2873617989b6892d5969e5bbd35ce",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "chapter2-state-check.txt",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) state check . --outline chapters/02/outline.yaml",
+    "returncode": 0,
+    "stdout_sha256": "bfd2ac6e58721b2c3dc2e2619315b8bf9180ed18007629016e254562cf503836",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "chapter2-cartographer-request.txt",
+    "command": "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:])) plan render blueprint.yaml 2",
+    "returncode": 0,
+    "stdout_sha256": "17ee96020a255bfb1d635e98311ff8444df6204ed818ae96a130dad7b65ae76a",
+    "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+    "encoding": "utf-8"
+  },
+  {
+    "file": "chapter2-generation-context.json",
+    "command": "-m auteur.beginner.chapter_generation --project . --chapter 2 inspect",
+    "returncode": 0,
+    "stdout_sha256": "1a7abe436f837a865bba123fb753b27314cde3a4aaf9b8d44ec5eacd2987cd9d",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "encoding": "cp1252"
+  }
+]

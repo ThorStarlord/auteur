@@ -1,0 +1,39 @@
+candidate_id: mark-the-chart-unverified:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: mark-the-chart-unverified
+  revision: 1
+  content_hash: sha256:e6e8075cef869ab5ff189322a275fcb57588317ce940032e2e66e5d9043e12c2
+  path: chapters\25\scenes\mark-the-chart-unverified.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:9290d16ebbc0a2a80a92eb7f79cd34e7f24ef638191a8fa521b0ea184fad4f34
+expression_constraints:
+  pov: third_person_limited_single
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: bittersweet accountability
+  content_boundaries: []
+content_hash: sha256:881a02693f0d7e2825c5b05c9c1b16dfc4178cc003d4950550ce57541b4a3143
+generated_at: '2026-12-09T18:50:01.889219+00:00'
+accepted_at: '2026-12-09T18:50:20.487498+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

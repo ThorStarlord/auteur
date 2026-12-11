@@ -1,0 +1,75 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: >-
+  Mara and Davin turn the unresolved pressure question into a narrow, current request.
+  A one-time pressure-phase window is authorized with equipment-only access, a stated
+  interval, no adjustments, and a stop condition. They record that this permission does
+  not renew personal availability or prove cause, then prepare to observe before deciding
+  whether any repair is warranted.
+scenes:
+  - scene_id: name-the-test
+    pov_character: Mara
+    location: Harbor maintenance office, records table
+    summary: >-
+      Mara and Davin define the smallest comparison that could distinguish movement
+      at the replaceable collar from movement at the fixed datum. They set one pressure
+      phase as the interval, prohibit adjustments during observation, and write a stop
+      condition that leaves the gate untouched if the setup becomes unsafe.
+    key_events:
+      - Mara names the fixed datum and replaceable collar as separate references in the test note.
+      - Davin adds a time-marked before-and-after column for each reference rather than copying an unlabeled setting.
+      - They record that the comparison can show equipment movement but cannot establish a person's intent or availability.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 3
+    emotional_tone: careful and curious
+  - scene_id: request-the-window
+    pov_character: Mara
+    location: Harbor maintenance office, request desk
+    summary: >-
+      Mara sends the current equipment authority a fresh request for one monitored
+      pressure-phase observation. She states the purpose, interval, no-adjustment rule,
+      and stop condition without citing the previous access window as continuing consent.
+      The authority grants the single bounded window.
+    key_events:
+      - Mara asks for current permission for one pressure-phase comparison and states why still-water inspection cannot answer the question.
+      - The request excludes equipment changes, open-ended access, and any assumption about a resident's personal participation.
+      - The current authority grants one monitored window for the stated comparison only.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: deliberate and exposed
+  - scene_id: record-the-boundary
+    pov_character: Davin
+    location: Harbor maintenance office, records table
+    summary: >-
+      Davin enters the granted window and its limits beside the historical register,
+      keeping permission distinct from evidence. Mara prepares a short neighbor-facing
+      notice that explains what the observation can establish and what remains unknown;
+      they leave the repair decision open until the pressure-phase readings exist.
+    key_events:
+      - Davin records the authority, scope, interval, and stop condition for the single window.
+      - Mara states that the old register remains historical evidence with an unknown reference, not proof of cause.
+      - They prepare to observe during the authorized interval and make no repair or Series-wide access rule.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 4
+    emotional_tone: practical and unresolved
+arc_pushes:
+  - Mara carries the accepted measurement limit into a fresh, purpose-bounded request instead of treating the previous window as standing access.
+  - Davin turns the missing reference into a reproducible, time-marked comparison that keeps equipment evidence separate from personal availability.
+  - They coordinate one current test window without claiming a result or establishing a Series-wide access practice.
+contract_compliance:
+  - rule: No sabotage accusation without evidence.
+    how_honored: The missing reference remains a record limitation; no person's intent is inferred.
+  - rule: No villain reveal.
+    how_honored: The physical cause remains unresolved until the authorized pressure-phase comparison.
+  - rule: No assumption that a previous offer renews or establishes current availability.
+    how_honored: Mara makes a fresh, scoped request and records the new authorization and its limits.
+  - rule: No Series-ending resolution.
+    how_honored: The pressure-phase result, cause, and repair decision remain open.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 4
+thematic_reinforcement: A useful test begins with current permission as precise as the question, and a shared record that leaves personal availability outside what the equipment proves.
+conflict_report: null

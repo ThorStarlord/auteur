@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter17-length-revision-20261208",
+  "chapter_index": 17,
+  "candidate_id": "chapter-17-c4-chapter17-length-revision-20261208",
+  "source_fingerprint": "14ed0d86082a0a3b8f5d7bc55ba3043854f0f54929b80025c8675ae50940c871",
+  "request_id": "chapter-17-c4-chapter17-length-revision-20261208:7daf37fe4c0298fa",
+  "request_sha256": "7daf37fe4c0298fa97abbce287c4cd00079adeeb4495ad8a69a68ccb5b13f10a",
+  "artistic_goal": "Expand the 2,106-word draft into the 2,880–4,320-word target band by deepening Lysa’s observation of the separate records, the passenger’s practical need, and the cost of a bounded answer. Preserve the accepted two-scene plan, the exact event sequence, the master’s decision authority, and the unresolved chart history. Add no evidence, event, causal answer, named character, route-wide safety claim, or extra scene.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "931884e9022dbaf9fbaedfa7fd137a57a7691c84669bb6916f49346eeb15e109",
+  "response_sha256": "39064878e3ebfd94b21147c1c06af42f60356a409e741f5c513a41b42fdf77d5",
+  "response_file": "c4-chapter17-length-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

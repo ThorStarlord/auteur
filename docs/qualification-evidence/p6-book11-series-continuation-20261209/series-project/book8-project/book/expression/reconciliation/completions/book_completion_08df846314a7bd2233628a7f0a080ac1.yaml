@@ -1,0 +1,38 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_08df846314a7bd2233628a7f0a080ac1
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261207055346722027
+source_plan_id: book_application_set_5d89beb352643ce0
+source_publication_id: book_publication_5d89beb352643ce0
+source_recomposition_id: book_recomposition_book_publication_5d89beb352643ce0
+source_comparison_id: book_comparison_ea103d7249574d6450e3fa4942cb3dec
+source_acceptance_id: book_acceptance_a7cbdfc86644ce56adfd3c29ab2d1ba5
+accepted_book:
+  expression_id: book_01:accepted_v003
+  revision: 3
+  content_hash: sha256:716be420eb889980966a7c2bde3c3174cf61af30f38f956377f38fd383f24c00
+  pointer_id: accepted_book_pointer_cccdc054641b905f
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions: []
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book8-studio-5da84499e805478aaf96f0f0a7bb5acb\book8-project\book\expression\book_v002.md
+  content_hash: sha256:716be420eb889980966a7c2bde3c3174cf61af30f38f956377f38fd383f24c00
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-07T05:55:06.221704+00:00'
+reason: Complete the no-change reconciliation for the corrected Chapter Expression.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

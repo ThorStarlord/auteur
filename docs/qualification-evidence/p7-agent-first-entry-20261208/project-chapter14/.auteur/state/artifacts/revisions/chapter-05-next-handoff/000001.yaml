@@ -1,0 +1,56 @@
+artifact_id: chapter-05-next-handoff
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:6e2b7f6579a797dd9802125ba5620d60ee9e163a23a4945fafe4dd15dcf7f6f8
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_05
+  projected_hash: sha256:ae8a6610e65f152bc622f8923e5104d5355851669791f7497dd4ae0261748146
+  full_content_hash: sha256:6bd55365f53b36f4bd145c4e07f050e64d54a4b1744e6e777a9adcac3f984ade
+  fields:
+  - chapters.chapter_05
+  revision: null
+- artifact_id: chapter_05
+  artifact_type: chapter_outline
+  path: chapters\05\outline.yaml
+  kind: structural
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:922930d412dabb0fe58e6d9317320a39149fa31ac7c09c930e47a17b4e2a8fe5
+  full_content_hash: sha256:922930d412dabb0fe58e6d9317320a39149fa31ac7c09c930e47a17b4e2a8fe5
+  fields: []
+  revision: 1
+- artifact_id: chapter_05_accepted_prose
+  artifact_type: accepted_chapter_prose
+  path: chapters\05\final.md
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:0e7ec151e85e257049d27f985aacb648ab39ebce1e950323896ca14c79d3862a
+  full_content_hash: sha256:0e7ec151e85e257049d27f985aacb648ab39ebce1e950323896ca14c79d3862a
+  fields: []
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-08T23:26:31.375113+00:00'
+accepted_by: author
+rationale: Accepted after review in the Beginner Scene Realization handoff.

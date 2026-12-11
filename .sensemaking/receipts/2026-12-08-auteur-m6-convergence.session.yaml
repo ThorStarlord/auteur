@@ -1,0 +1,127 @@
+artifact_id: sensemaking_session_receipt
+schema_version: 1
+session_ref: 2026-12-08-auteur-m6-convergence
+state: in_progress
+created_at: "2026-12-08T17:08:55Z"
+updated_at: "2026-12-08T19:12:47Z"
+target_repository: ThorStarlord/auteur
+source_identity:
+  start_ref: 67c77416bafd255852f0cb148c712767f863cc24
+  end_ref: null
+  worktree_clean_at_end: null
+skill_identity:
+  load_mode: manual_explicit_load
+  sensemaking_source_ref: null
+goal:
+  statement: Progressively develop Auteur toward M6, beginning with native integration in issue 673 and continuing through the next warranted product gap.
+  source: owner_message
+  source_ref: Autonomous Auteur Product Construction and Convergence Mission
+delegation:
+  granted: [read, local_write, run_local_commands, commit, push, open_pr, tracker_write]
+  withheld: [merge, release, deploy, external_publication, knowledge_edit]
+continuity:
+  resumes: 2026-12-06-auteur-m6-convergence
+  campaign_ref: null
+  resolves_questions: []
+responsibilities:
+  - id: R-1
+    responsibility: Reconstruct current repository and native execution state
+    capability: strategic-sensemaking-loop
+    status: completed
+    reason: Verified repository identity and used current STATUS plus the convergence roadmap to recover the bounded P1 and current development position.
+    artifact_refs: [STATUS.md, docs/product/auteur-product-convergence-roadmap.md, docs/engineering/release-qualification.md]
+    validation:
+      - command: git rev-parse --show-toplevel; git rev-parse --git-common-dir; git rev-parse HEAD
+        result: PASS; expected linked worktree at exact starting head
+  - id: R-2
+    responsibility: Exercise the actual Chapter-to-Scene handoff in the same-project journey
+    capability: native product use
+    status: completed
+    reason: Served owner APIs accepted a source-bound Scene proposal from the accepted Beginner plan and Chapter; downstream Expressions, Book export, and fresh-process status were exercised in a disposable copy.
+    artifact_refs: [docs/qualification-evidence/m1-core-journey-20261205/installed-vision-to-export-20261208/journey.json, docs/qualification-evidence/m2-scene-handoff-20261208/journey.json]
+    validation:
+      - command: served Beginner scene-realization prepare/complete/accept and Expression/Book owner lifecycle
+        result: PASS; accepted and fresh source-bound artifact chain in disposable copy
+  - id: R-3
+    responsibility: Preserve bounded Book 9 construction evidence
+    capability: native product use
+    status: completed
+    reason: Book 9's internal manuscript was reconciled with zero residuals, explicitly accepted as Book v002, completed, then source-verified into the Series through the current Identity candidate and accepted Book pointer.
+    artifact_refs: [docs/qualification-evidence/p6-book9-review-20261208/book9-integrated-book-20261208/journey.json, docs/qualification-evidence/p6-book9-review-20261208/book9-series-integration-20261208/journey.json]
+    validation:
+      - command: Book reconciliation, Book acceptance/completion, Series import/outcome acceptance, fresh Series review
+        result: PASS; exact accepted Book source and Series receipt, zero Book residuals, zero Series review warnings
+  - id: R-4
+    responsibility: Reconcile current product gap and select continued construction
+    capability: using-sensemaking
+    status: completed
+    reason: Reconciled current P6/C9 and C7 evidence against the roadmap; selected the read-only Studio Series projection and CLI-only import/outcome/Focus boundary as the next concrete C11/M2 gap.
+    artifact_refs: [STATUS.md, docs/product/auteur-product-convergence-roadmap.md]
+    validation:
+      - command: Inspect Studio Series projection, HTTP route, and Series CLI owner paths
+        result: PASS; Studio projection is read-only and the Series import/outcome/Focus actions remain CLI-owned
+  - id: R-5
+    responsibility: Re-enter the completed multi-Chapter Book with exact current source
+    capability: native product use
+    status: completed
+    reason: The 25-Chapter retained Book was read-only re-entered through fresh current-source status and workflow processes after Chapter/Expression code changed from the construction source.
+    artifact_refs: [docs/qualification-evidence/m4-book-reentry-20261208/journey.json]
+    validation:
+      - command: auteur status; auteur workflow status; auteur workflow next
+        result: PASS; all 25 accepted Chapters and 59 Scenes recovered, Book v026 accepted/completed, all nine stages complete, no blockers
+  - id: R-6
+    responsibility: Link accepted Book 9 Expression to the Series and exercise later context
+    capability: native product use
+    status: completed
+    reason: Existing owners imported the exact accepted Book v002 source, accepted a Book 9 Series outcome, and loaded it into a Book 10 Map/Focus decision without manual history reconstruction.
+    artifact_refs: [docs/qualification-evidence/p6-book9-review-20261208/book9-series-integration-20261208/journey.json]
+    validation:
+      - command: auteur series review; auteur series journey map; auteur series journey focus; auteur series journey decide
+        result: PASS; current Book 9 identity/source/acceptance matched, Series review had zero continuity warnings, Book 10 recorded a noncanonical Focus choice
+  - id: R-7
+    responsibility: Bridge Series continuation into the guided Studio path through existing owners
+    capability: ordinary_coding
+    status: completed
+    reason: The served Studio now connects accepted Book sources and proposes, reviews, and explicitly accepts Series outcomes through existing owners. Owner validation rejects stale Book Directions; the browser surfaces unreadable pending proposals with their IDs and reasons. Repeated Map/Focus remains a separate CLI capability.
+    artifact_refs: [src/auteur/beginner/browser/studio_atelier_series_lifecycle.js, src/auteur/beginner/browser/studio_atelier_series.js, src/auteur/beginner/studio_series_context.py, src/auteur/beginner/studio_series_lifecycle.py, src/auteur/beginner/server.py, src/auteur/series/vertical_slice_store.py, tests/test_beginner_studio_atelier_series_browser.py, tests/test_beginner_studio_series_context.py, tests/test_series_vertical_slice_service.py, docs/agents/studio-architecture-bridge.md]
+    validation:
+      - command: python -m pytest -q tests/test_series_vertical_slice_service.py tests/test_beginner_studio_series_context.py tests/test_beginner_studio_atelier_series_browser.py tests/test_series_book_expression_import.py
+        result: PASS; selected Series/service/context/served-browser/import integration slice exited 0
+      - command: node tests/test_studio_atelier_series.mjs
+        result: PASS; 7 passed
+      - command: ruff check changed Python implementation and test files
+        result: PASS
+      - command: python -m pytest -q tests/test_beginner_studio_atelier_series_browser.py::test_studio_surfaces_unreadable_pending_series_outcome
+        result: PASS; malformed proposal diagnostic remains visible even when accepted Series and Book Directions are unverifiable
+findings:
+  - id: F-1
+    statement: Issue 673 is closed at its bounded P1 native-execution evidence ceiling; it is no longer an active queue of experiments.
+    epistemic_status: OBSERVED
+    evidence_refs: [STATUS.md, https://github.com/ThorStarlord/auteur/issues/673]
+    disposition: resolved
+  - id: F-2
+    statement: The current-source Scene handoff and Book recovery are bounded observations; a one-Chapter Book and read-only Book re-entry do not establish joint M1/M4 or M6.
+    epistemic_status: OBSERVED
+    evidence_refs: [docs/qualification-evidence/m2-scene-handoff-20261208/journey.json, docs/qualification-evidence/m4-book-reentry-20261208/journey.json]
+    disposition: open
+  - id: F-3
+    statement: Book 9's accepted Expression is now linked to its Series outcome with exact identity, acceptance, and import provenance; Book 10 Map/Focus consumes accepted Book 8-9 history.
+    epistemic_status: OBSERVED
+    evidence_refs: [docs/qualification-evidence/p6-book9-review-20261208/book9-series-integration-20261208/journey.json]
+    disposition: open
+  - id: F-4
+    statement: Studio Series context remains read-only, while the served Series view now offers owner-routed accepted Book source connection and an explicit propose/review/accept lifecycle; repeated Map/Focus remains CLI-only.
+    epistemic_status: OBSERVED
+    evidence_refs: [src/auteur/beginner/browser/studio_atelier_series_lifecycle.js, src/auteur/beginner/studio_series_context.py, src/auteur/beginner/server.py, src/auteur/series/vertical_slice_store.py, tests/test_beginner_studio_atelier_series_browser.py, tests/test_series_vertical_slice_service.py]
+    disposition: resolved
+open_questions: []
+stop:
+  disposition: IN_PROGRESS
+  reason: M6 still requires a coherent exact integrated baseline and jointly reconciled C1-C12 evidence.
+next:
+  warranted_responsibility: Reconnect the settled agent-first whole-work Architecture path to an accepted Chapter/Scene/Book realization and fresh-process recovery in one bounded C4/M2 journey, using existing owners and keeping manual graph construction optional.
+  blocked_on: []
+persistence: pending
+claim_ceiling: Current evidence does not establish joint C1-C12/M6, full human usability, independent creative effectiveness, L3 regression, or release qualification.
+action_authorized_by_receipt: false
+immutable: false

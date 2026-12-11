@@ -1,0 +1,60 @@
+proposal_id: book11-relationship-thread-pressures-main-20261210
+type: repair
+source_rule: accepted_book_direction:book-direction-a98500d0ff934d4b8fb62ac37c8580cb
+source_domain: whole_story_structure
+summary: Clarify how the accepted relationship thread pressures Inez's change in judgment
+  while preserving the current physical mystery, Nessa's privacy, and the one-meeting
+  boundary.
+options:
+- id: observation-pressures-judgment
+  summary: Nessa's chosen observation tests whether Inez can use evidence about airflow
+    without turning it into evidence about Nessa's private future.
+  tradeoffs: This makes the relationship thread consequential to Inez's main change
+    without making Nessa a suspect, a source of career clues, or a second mystery.
+  data:
+    story_engine:
+      threads:
+      - name: One chosen peer exchange
+        type: relationship_arc
+        want:
+          author_text: Inez wants a peer connection with Nessa that grows from shared
+            curiosity rather than a request for career disclosure or an ongoing plan.
+          checkable_claims: []
+        resistance:
+          author_text: Their earlier dinner and career interview remain bounded history.
+            Nessa's career choice is hers, and observation cannot establish what she
+            wants for her future.
+          checkable_claims: []
+        conflict:
+          author_text: Nessa chooses one public observation during the inquiry. Inez
+            must use it only within its physical scope, not as a signal about Nessa's
+            career. After the mystery, Inez invites her once to compare hand-drawn
+            weather maps over tea, and Nessa accepts; that single invitation is relational
+            change, not evidence of a future meeting.
+          checkable_claims: []
+        stakes:
+          author_text: Treating Nessa's observation or acceptance as evidence of career
+            intent or future availability could turn curiosity into pressure and damage
+            trust.
+          checkable_claims: []
+        change:
+          author_text: Their earlier neighborly and interview interactions become
+            a chosen peer conversation organized around shared curiosity, while Nessa's
+            career and any future meeting remain undecided.
+          checkable_claims: []
+        supports_main_by:
+        - pressures_change
+        - mirrors
+        thematic_function: 'Pressures Inez''s change in judgment: she must distinguish
+          an observation''s physical value from any claim about Nessa''s private plans.
+          It also mirrors the mystery''s limit on what can be inferred.'
+selection:
+  selected_option_id: observation-pressures-judgment
+  custom_data: {}
+decision:
+  selected_option_id: observation-pressures-judgment
+  custom_data: {}
+  status: accepted
+  author: Delegated simulated author for disposable Book 11 project
+  references: []
+  accepted_at: '2026-12-10T03:25:52.985637Z'

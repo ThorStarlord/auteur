@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "book10-chapter1-initial-v2-20261209",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book10-chapter1-initial-v2-20261209",
+  "source_fingerprint": "9ca9bb190537c1d3e1f72fde1778b57fa0395941ed6227a3b46613c6e3ad43b6",
+  "request_id": "chapter-01-book10-chapter1-initial-v2-20261209:f4e32e086d3e45b5",
+  "request_sha256": "f4e32e086d3e45b5f69760c5c4e61e96c88bbc0fe407d21ead99bedbf19fd852",
+  "draft_version": 1,
+  "candidate_sha256": "9048c77f1e831959ce95a4dfdf7b3b1310b9d1b3285733819c53ba7895e47c32",
+  "response_sha256": "75e37cb1ed470d0b02be0fdd9d53c10342f83b646d3a62591cb6df2295e6a6fe",
+  "response_file": "book10-chapter1-initial-v2-20261209.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

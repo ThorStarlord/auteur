@@ -1,0 +1,8 @@
+usage: auteur scene [-h] {publish} ...
+
+positional arguments:
+  {publish}
+    publish   Publish scene realization artifacts as a standalone document.
+
+options:
+  -h, --help  show this help message and exit

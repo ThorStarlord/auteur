@@ -1,0 +1,31 @@
+{
+  "name": "book7-export-chapter",
+  "captured_at": "2026-12-07T00:55:11.996271+00:00",
+  "source_head": "5d86a9d85cf07bf58f1a1fe12c8a6bcee8c1a9dd",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Python314\\python.exe",
+  "source_root": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464",
+  "argv": [
+    "expression",
+    "export-chapter",
+    "chapter_01:expression_v001",
+    "--project",
+    ".",
+    "--output",
+    "exports\\the-quiet-basin-chapter.md",
+    "--clean"
+  ],
+  "returncode": 0,
+  "stdout": {
+    "path": "book7-export-chapter.stdout.txt",
+    "bytes": 36,
+    "sha256": "54b0a85a2cbdc85904fac0784e604b04a89ad21b48e2aa6de798e2f11427fcd2"
+  },
+  "stderr": {
+    "path": "book7-export-chapter.stderr.txt",
+    "bytes": 326,
+    "sha256": "6654edb0f84b227e7c6d1c2c6059b57933a9ce6f4fb9642a000c2c03f0d4515d"
+  }
+}

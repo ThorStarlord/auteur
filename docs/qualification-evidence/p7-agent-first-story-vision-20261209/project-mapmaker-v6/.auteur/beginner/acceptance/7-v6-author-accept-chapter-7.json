@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 7,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "At the crossing festival, participants press for a complete route as the next tide arrives; the mapmaker and sibling lead a shared choice based only on supported marks.",
+      "tension": 9
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "14dec1710e3fe564e9a0666c7a5b2271e794436222386b050e17875710d4b1a3",
+  "chapter_index": 7,
+  "command_id": "v6-author-accept-chapter-7",
+  "status": "complete"
+}

@@ -1,0 +1,134 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: ready
+narrative_position: 1
+story_time: 4:17 before dawn, four minutes before the scheduled evacuation signal
+temporal_relation: null
+pov_character_id: protagonist
+participants:
+- protagonist
+- deputy_registrar
+goal:
+  actor_id: protagonist
+  objective: Determine whether the stopped clock or the signed maintenance entry is
+    wrong, and give the town an evidence-bounded account before the evacuation signal.
+  rationale: A false time could misdirect the evacuation, while the ledger entry implicates
+    Iri.
+opposition:
+  source_id: external
+  pressure: The minute hand is stuck while the clock mechanism runs; the maintenance
+    entry and evacuation receipt conflict; the signal is minutes away and the waiting
+    town needs an instruction.
+  rationale: The available records cannot establish which time is reliable or why
+    the hand stopped.
+turn:
+  type: discovery
+  event: Iri finds that the evacuation receipt records 4:18 while the harbor clock
+    remains at 4:17, and confirms that the pendulum continues while the minute hand
+    is held.
+  impact: The current records cannot settle whether the clock or the entry is wrong,
+    so she must decide what uncertainty to publish before the signal.
+decision:
+  actor_id: protagonist
+  choice: Leave the clock unadjusted, post the observed reading and unresolved cause,
+    and ask the gate captain to hold the signal until checking the bridge marker.
+  rationale: Changing the clock would erase evidence, and declaring a cause or flood
+    condition would exceed what the records establish.
+outcome:
+  result: partial
+  knowledge_added:
+  - The harbor clock reads 4:17 while its pendulum continues and its minute hand does
+    not advance.
+  - The evacuation receipt records 4:18, one minute later than the harbor clock reading.
+  - The cause and duration of the stopped minute hand remain undetermined.
+  - Iri does not remember setting the clock one minute behind the bridge marker, though
+    the maintenance entry bears her signature.
+  - A public notice records the clock reading, the conflicting evidence, and the unresolved
+    cause.
+  - The gate captain is asked to hold the signal until checking the bridge marker.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The evacuation signal is held pending an independent bridge-marker check.
+  - The town can see the clock discrepancy and what remains unknown.
+  - The stopped minute and signed entry remain open for investigation.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The harbor clock reads 4:17, but Iri has not yet established why its minute
+      hand stopped.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The maintenance book says Iri set the harbor clock one minute behind the
+      bridge marker yesterday; she remembers setting it to the marker but not setting
+      it behind.
+    how_known: perceived
+    degree: questioned
+    source: document
+  - what: The river gauge is below its earlier high mark, but Iri does not know whether
+      the flood crest has passed or the water will rise again.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The harbor clock reads 4:17, but Iri has not yet established why its minute
+      hand stopped.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The maintenance book says Iri set the harbor clock one minute behind the
+      bridge marker yesterday; she remembers setting it to the marker but not setting
+      it behind.
+    how_known: perceived
+    degree: questioned
+    source: document
+  - what: The river gauge is below its earlier high mark, but Iri does not know whether
+      the flood crest has passed or the water will rise again.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The harbor clock reads 4:17 while its pendulum continues and its minute
+      hand does not advance.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: The evacuation receipt records 4:18, one minute later than the harbor clock
+      reading.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The cause and duration of the stopped minute hand remain undetermined.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: Iri does not remember setting the clock one minute behind the bridge marker,
+      though the maintenance entry bears her signature.
+    how_known: perceived
+    degree: certain
+    source: character_id
+  - what: A public notice records the clock reading, the conflicting evidence, and
+      the unresolved cause.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  - what: The gate captain is asked to hold the signal until checking the bridge marker.
+    how_known: learned
+    degree: certain
+    source: chapter_position
+  emotional: {}
+realizes_arc_beats: []
+setups_created:
+- The public record of the stopped minute and the signed maintenance entry
+payoffs_triggered: []
+notes: Explicitly realized from the accepted Beginner Scene Plan and the simulated
+  author's accepted Chapter 1 prose. The prose leaves culprit, cause, and flood outcome
+  unresolved; this artifact preserves those uncertainties. The character identifier
+  follows the accepted planning surface (protagonist); deputy_registrar refers to
+  Eda, named in the accepted prose.
+tags:
+- mystery
+- investigation
+- time_pressure

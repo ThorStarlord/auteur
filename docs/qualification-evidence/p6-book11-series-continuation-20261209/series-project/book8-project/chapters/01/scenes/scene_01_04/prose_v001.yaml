@@ -1,0 +1,45 @@
+candidate_id: scene_01_04:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: replaced
+authority: canonical
+source_scene:
+  artifact_id: scene_01_04
+  revision: 1
+  content_hash: sha256:7ba44495b97aef456d682694f53db512b2dbd1b193164245296c7fd536780ef0
+  path: chapters\01\scenes\scene_01_04.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:ed3c4963e761a63bd31d2186eeaf160ee727026f535583b5c2b3e302b7084e8f
+expression_constraints:
+  pov: Inez Vale
+  tense: past
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries:
+  - Do not identify or monitor a resident.
+  - Do not imply that every resident wash is represented by the sign-up.
+  - Keep the scheduled Tub Clean cycle as the supported explanation for one extra
+    machine program.
+  - Do not give Nessa or Ren a continuing personal duty.
+  - Keep the Book 7 rain-basin seep mystery distinct.
+content_hash: sha256:e47b34cceafd9e03b2d2f8f9fe16233fa457630222ca33d7d1dfdf623d592b23
+generated_at: '2026-12-07T05:22:46.417870+00:00'
+accepted_at: '2026-12-07T05:22:46.932073+00:00'
+accepted_by: simulated-author/auteur-session
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

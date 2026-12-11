@@ -1,0 +1,45 @@
+{
+  "candidate_id": "three-cards-one-display:prose_v001",
+  "artifact_type": "expression_scene_prose",
+  "revision": 1,
+  "lifecycle": "accepted",
+  "authority": "canonical",
+  "source_scene": {
+    "artifact_id": "three-cards-one-display",
+    "revision": 1,
+    "content_hash": "sha256:d2d33050cffed3452e221579c8e35de15f2fa55778cc6830cb04d12ca9f5d82a",
+    "path": "chapters\\19\\scenes\\three-cards-one-display.yaml"
+  },
+  "transformation": {
+    "id": "realization.generate_expression",
+    "category": "generation",
+    "family": "knowledge_creation",
+    "version": 1
+  },
+  "executor": {
+    "kind": "host-agent",
+    "provider": null,
+    "model": null,
+    "configuration_hash": "sha256:14f49444469a54ea601771e3544559df4a5bee3891154d7086b2fb442ba311a2"
+  },
+  "expression_constraints": {
+    "pov": "Mara",
+    "tense": "past",
+    "narrative_distance": "close",
+    "voice_id": null,
+    "target_effect": "The three groups authorize their own cards for the current display; future use and review remain undecided.",
+    "content_boundaries": []
+  },
+  "content_hash": "sha256:fabcb88bd341eb58b695796d6ee6927393308b44b9c5f58c61b2476ae0fe30af",
+  "generated_at": "2026-12-06T21:08:31.806362+00:00",
+  "accepted_at": "2026-12-06T21:09:15.670716+00:00",
+  "accepted_by": "delegated-simulated-author",
+  "accepted_revision": 1,
+  "validation_findings": [],
+  "review_state": "none",
+  "metadata_revision": 1,
+  "review_history": [],
+  "realization_evidence": {},
+  "rejection": null,
+  "reviewed_source": null
+}

@@ -1,0 +1,65 @@
+{
+  "source_commit": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a\\book7-project",
+  "commands": [
+    {
+      "label": "chapter3-expression-accept",
+      "command": "auteur expression accept-chapter chapter_03:expression_v001 --project . --by delegated-simulated-author",
+      "returncode": 0,
+      "stdout": "{\r\n  \"artifact_id\": \"chapter_03:expression_v001\",\r\n  \"artifact_type\": \"expression_chapter\",\r\n  \"revision\": 1,\r\n  \"lifecycle\": \"accepted\",\r\n  \"authority\": \"derived\",\r\n  \"review_state\": \"none\",\r\n  \"source_chapter\": {\r\n    \"artifact_id\": \"chapter_03\",\r\n    \"revision\": 1,\r\n    \"content_hash\": \"sha256:98db6e94565e9d300101a548a943dab85b424953c1bf1878515bfae1df5b0fdb\"\r\n  },\r\n  \"source_scenes\": [\r\n    {\r\n      \"scene_id\": \"compare-the-register\",\r\n      \"expression_candidate_id\": \"compare-the-register:prose_v001\",\r\n      \"expression_revision\": 1,\r\n      \"expression_content_hash\": \"sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2\",\r\n      \"source_scene_revision\": 1,\r\n      \"source_scene_content_hash\": \"sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b\",\r\n      \"freshness\": \"fresh\",\r\n      \"review_state\": \"none\"\r\n    },\r\n    {\r\n      \"scene_id\": \"test-the-wording\",\r\n      \"expression_candidate_id\": \"test-the-wording:prose_v001\",\r\n      \"expression_revision\": 1,\r\n      \"expression_content_hash\": \"sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747\",\r\n      \"source_scene_revision\": 1,\r\n      \"source_scene_content_hash\": \"sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d\",\r\n      \"freshness\": \"fresh\",\r\n      \"review_state\": \"none\"\r\n    },\r\n    {\r\n      \"scene_id\": \"separate-the-evidence\",\r\n      \"expression_candidate_id\": \"separate-the-evidence:prose_v001\",\r\n      \"expression_revision\": 1,\r\n      \"expression_content_hash\": \"sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a\",\r\n      \"source_scene_revision\": 1,\r\n      \"source_scene_content_hash\": \"sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa\",\r\n      \"freshness\": \"fresh\",\r\n      \"review_state\": \"none\"\r\n    }\r\n  ],\r\n  \"transitions\": [],\r\n  \"transition_source_hash\": null,\r\n  \"source_order\": [\r\n    \"compare-the-register\",\r\n    \"test-the-wording\",\r\n    \"separate-the-evidence\"\r\n  ],\r\n  \"section_map\": [\r\n    {\r\n      \"section_id\": \"compare-the-register\",\r\n      \"kind\": \"scene\",\r\n      \"expression_revision\": 1\r\n    },\r\n    {\r\n      \"section_id\": \"test-the-wording\",\r\n      \"kind\": \"scene\",\r\n      \"expression_revision\": 1\r\n    },\r\n    {\r\n      \"section_id\": \"separate-the-evidence\",\r\n      \"kind\": \"scene\",\r\n      \"expression_revision\": 1\r\n    }\r\n  ],\r\n  \"content_hash\": \"sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2\",\r\n  \"transformation\": {\r\n    \"id\": \"expression.compose_chapter\",\r\n    \"version\": 1,\r\n    \"executor\": \"deterministic\"\r\n  },\r\n  \"validation_findings\": [],\r\n  \"accepted_at\": \"2026-12-06T16:17:06.472931+00:00\",\r\n  \"accepted_by\": \"delegated-simulated-author\"\r\n}\r\n",
+      "stdout_sha256": "7a3b50e17f8add05c2d88f2e37924763253bb5e12c0a84a2fbc98958b7adce7d",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-book-expression-compose",
+      "command": "auteur expression compose-book . --chapter chapter_01 --chapter chapter_02 --chapter chapter_03 --title The Gate at Low Tide",
+      "returncode": 0,
+      "stdout": "book_01:expression_v003\r\n",
+      "stdout_sha256": "d8ccb8712f0a8fdc7e32bc016eac89dc8be39a1e1464e40546ca437ae412b379",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-book-expression-inspect",
+      "command": "auteur expression inspect-book book_01:expression_v003 --project . --json",
+      "returncode": 0,
+      "stdout": "{\r\n  \"metadata\": {\r\n    \"book_expression_id\": \"book_01:expression_v003\",\r\n    \"book_id\": \"book_01\",\r\n    \"revision\": 3,\r\n    \"authority\": \"derived\",\r\n    \"lifecycle\": \"proposed\",\r\n    \"freshness\": \"fresh\",\r\n    \"chapters\": [\r\n      {\r\n        \"chapter_id\": \"chapter_01\",\r\n        \"chapter_expression_id\": \"chapter_01:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c\",\r\n        \"position\": 1\r\n      },\r\n      {\r\n        \"chapter_id\": \"chapter_02\",\r\n        \"chapter_expression_id\": \"chapter_02:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207\",\r\n        \"position\": 2\r\n      },\r\n      {\r\n        \"chapter_id\": \"chapter_03\",\r\n        \"chapter_expression_id\": \"chapter_03:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2\",\r\n        \"position\": 3\r\n      }\r\n    ],\r\n    \"book_owned_content\": {\r\n      \"title\": \"The Gate at Low Tide\",\r\n      \"separator\": \"---\"\r\n    },\r\n    \"transformation\": {\r\n      \"id\": \"expression.compose_book\",\r\n      \"version\": 1\r\n    },\r\n    \"dependencies\": [\r\n      {\r\n        \"chapter_id\": \"chapter_01\",\r\n        \"chapter_expression_id\": \"chapter_01:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:73c7e6d5c56ba1a94c416d32a9aec3d3f7fcbc591b3c015762dc6d07e1bc0c9c\",\r\n        \"position\": 1\r\n      },\r\n      {\r\n        \"chapter_id\": \"chapter_02\",\r\n        \"chapter_expression_id\": \"chapter_02:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:ab7bb47105bea1c137e6c227507a95cef5e55e7651a0e7f24684d28703347207\",\r\n        \"position\": 2\r\n      },\r\n      {\r\n        \"chapter_id\": \"chapter_03\",\r\n        \"chapter_expression_id\": \"chapter_03:expression_v001\",\r\n        \"accepted_revision\": 1,\r\n        \"content_hash\": \"sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2\",\r\n        \"position\": 3\r\n      }\r\n    ],\r\n    \"created_at\": \"2026-12-06T16:17:08.599907+00:00\"\r\n  },\r\n  \"freshness\": \"fresh\",\r\n  \"stale_sources\": [],\r\n  \"recommended_action\": \"none\"\r\n}\r\n",
+      "stdout_sha256": "af855e180229ed04dd3d6eeefd51e22afe88f12daa54927d19b1f72f2dec4325",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-workflow-next",
+      "command": "auteur workflow next . --json",
+      "returncode": 0,
+      "stdout": "{\r\n  \"action\": \"WorkflowAction(label='Continue with Chapter 4', command='auteur plan render blueprint.yaml 4', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)\",\r\n  \"executed\": false,\r\n  \"alerts\": [],\r\n  \"action_details\": {\r\n    \"label\": \"Continue with Chapter 4\",\r\n    \"command\": \"auteur plan render blueprint.yaml 4\",\r\n    \"authority\": \"read_only\",\r\n    \"description\": \"Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.\",\r\n    \"auto_executable\": false\r\n  }\r\n}\r\n",
+      "stdout_sha256": "f7e0d550180916b4b029b8d5f739b3fe076f5ba89cd101590c903a1c95c8d0bf",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    },
+    {
+      "label": "chapter3-product-status",
+      "command": "auteur status --project . --json",
+      "returncode": 0,
+      "stdout": "{\r\n  \"project\": \".\",\r\n  \"gathered_at\": \"2026-12-06T16:17:16.857401+00:00\",\r\n  \"identity\": {\r\n    \"status\": \"present\",\r\n    \"genre\": \"mystery\",\r\n    \"mode\": \"procedural\",\r\n    \"medium\": \"novel\",\r\n    \"title\": \"The Gate at Low Tide\"\r\n  },\r\n  \"blueprint\": {\r\n    \"status\": \"present\",\r\n    \"chapters\": 0,\r\n    \"planned_chapters\": 25\r\n  },\r\n  \"structure_diagnostics\": {\r\n    \"errors\": 0,\r\n    \"warnings\": 9,\r\n    \"total\": 12\r\n  },\r\n  \"scenes\": {\r\n    \"total\": 8,\r\n    \"accepted\": 8\r\n  },\r\n  \"stages\": {\r\n    \"identity\": {\r\n      \"complete\": true,\r\n      \"detail\": \"The Gate at Low Tide\"\r\n    },\r\n    \"structure\": {\r\n      \"complete\": true,\r\n      \"detail\": \"0 errors, 9 warnings\"\r\n    },\r\n    \"realization\": {\r\n      \"complete\": true,\r\n      \"detail\": \"8 of 8 scenes accepted\"\r\n    },\r\n    \"drafting\": {\r\n      \"complete\": true,\r\n      \"detail\": \"3 chapters with content\"\r\n    },\r\n    \"reasoning\": {\r\n      \"complete\": false,\r\n      \"detail\": \"not started\"\r\n    },\r\n    \"reconciliation\": {\r\n      \"complete\": false,\r\n      \"detail\": \"not_started\"\r\n    },\r\n    \"acceptance\": {\r\n      \"complete\": false,\r\n      \"detail\": \"0 acceptances\"\r\n    },\r\n    \"assembly\": {\r\n      \"complete\": false,\r\n      \"detail\": \"missing\"\r\n    },\r\n    \"publishing\": {\r\n      \"complete\": false,\r\n      \"detail\": \"not published\"\r\n    }\r\n  },\r\n  \"current_stage\": \"reasoning\",\r\n  \"chapters\": [\r\n    {\r\n      \"chapter_id\": \"01\",\r\n      \"expression\": \"accepted (rev 1)\",\r\n      \"prose\": \"accepted\",\r\n      \"reconciliation\": \"not_started\",\r\n      \"scenes\": 2\r\n    },\r\n    {\r\n      \"chapter_id\": \"02\",\r\n      \"expression\": \"accepted (rev 1)\",\r\n      \"prose\": \"missing\",\r\n      \"reconciliation\": \"not_started\",\r\n      \"scenes\": 3\r\n    },\r\n    {\r\n      \"chapter_id\": \"03\",\r\n      \"expression\": \"accepted (rev 1)\",\r\n      \"prose\": \"missing\",\r\n      \"reconciliation\": \"not_started\",\r\n      \"scenes\": 3\r\n    }\r\n  ],\r\n  \"book\": {\r\n    \"expression\": \"missing\",\r\n    \"manuscript\": \"missing\",\r\n    \"acceptances\": 0,\r\n    \"completions\": 0,\r\n    \"latest_acceptance\": null,\r\n    \"latest_completion\": null,\r\n    \"accepted\": false,\r\n    \"publication\": {\r\n      \"status\": \"not_published\",\r\n      \"formats\": [],\r\n      \"created_at\": null\r\n    }\r\n  },\r\n  \"series\": null,\r\n  \"reconciliation\": {\r\n    \"status\": \"not_started\",\r\n    \"inspection\": null,\r\n    \"publication\": null,\r\n    \"acceptance\": null,\r\n    \"completion\": null\r\n  },\r\n  \"lifecycle\": {},\r\n  \"commitment\": {},\r\n  \"stale\": [],\r\n  \"blocks\": [],\r\n  \"suggested_command\": \"auteur expression compose-book --project . --chapter chapter_01 --chapter chapter_02 --title \\\"My Novel\\\"\"\r\n}\r\n",
+      "stdout_sha256": "20fd8f286957e12b1c233a39f8890e2351d80884c9d62fbe6e5af7297ba2bd4d",
+      "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+    }
+  ],
+  "book_expression_status": {
+    "freshness": "fresh",
+    "recommended_action": "none",
+    "lifecycle": "proposed",
+    "authority": "derived"
+  },
+  "book_expression_sources": [
+    "chapter_01",
+    "chapter_02",
+    "chapter_03"
+  ],
+  "book_lifecycle": "proposed",
+  "book_content_hash": null,
+  "book_chapter_count": 3,
+  "book_content_file": {
+    "path": "book7-project/book/expression/book_v003.md",
+    "bytes": 33231,
+    "sha256": "85349f94547438b7054bd730690abcb3a50f3f8e4e93347423e5a364763126ee"
+  }
+}

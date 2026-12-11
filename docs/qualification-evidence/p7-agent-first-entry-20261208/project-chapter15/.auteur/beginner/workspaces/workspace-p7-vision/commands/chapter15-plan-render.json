@@ -1,0 +1,8 @@
+{
+  "command": "auteur plan render blueprint.yaml 15 --project .",
+  "cwd": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "source_import": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\<stdin>",
+  "exit_code": 0,
+  "output_file": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc\\.auteur\\beginner\\workspaces\\workspace-p7-vision\\commands\\chapter15-plan-render.md",
+  "output_chars": 16547
+}

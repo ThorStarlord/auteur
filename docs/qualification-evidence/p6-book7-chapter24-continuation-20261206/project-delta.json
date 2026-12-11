@@ -1,0 +1,209 @@
+{
+  "artifact_id": "p6-book7-chapter24-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 23 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 682,
+  "reconstructed_predecessor_file_count": 654,
+  "changed_or_added_count": 29,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/assemble-the-evidence-chain.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "8177d0bbbe51b381204201746f0392a0f7aac99148844e3168e599349cda0afd"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_24.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "3cd51195d3b216382c3953a030fccc0d0d30517479fbdffc91faff5a011de8b3"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/file-the-local-record.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "92090f23ac8b69cc3f2bdf2df882b5f392bdefdf8f6cf9d16085c7f66e500076"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/read-it-without-the-meeting.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "8efd7bbe4d6bc27b839c22ed6582e130f8edd7d68a78d7bd33e429b4951e59a7"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/assemble-the-evidence-chain/000001.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "8177d0bbbe51b381204201746f0392a0f7aac99148844e3168e599349cda0afd"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_24/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "88089f95f4b0102658794ccd0377e04ef1d58d001b81ac313efa77008b9852a2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_24/000002.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "1e1ff5b0d93c619b32b369b8bc8c8b1bded2f2487584bd46beac06fc5f9f4db9"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_24/000003.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "3cd51195d3b216382c3953a030fccc0d0d30517479fbdffc91faff5a011de8b3"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/file-the-local-record/000001.yaml",
+      "change": "added",
+      "bytes": 1256,
+      "sha256": "92090f23ac8b69cc3f2bdf2df882b5f392bdefdf8f6cf9d16085c7f66e500076"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/read-it-without-the-meeting/000001.yaml",
+      "change": "added",
+      "bytes": 1262,
+      "sha256": "8efd7bbe4d6bc27b839c22ed6582e130f8edd7d68a78d7bd33e429b4951e59a7"
+    },
+    {
+      "path": "book7-project/book/expression/book_v024.md",
+      "change": "added",
+      "bytes": 118768,
+      "sha256": "11bb67f86736f0d574d731df2f7193d2769cb5737210713314fb0522f098ca55"
+    },
+    {
+      "path": "book7-project/book/expression/book_v024.yaml",
+      "change": "added",
+      "bytes": 5323,
+      "sha256": "2d2e0f72e1b126cdef0290e67282bc556d29e89d8ff16e2df322a4548510172f"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 365,
+      "sha256": "0eaebf465e55de2c37a04549700c8d04a57b95cf87984f315552ee71ead3f5df"
+    },
+    {
+      "path": "book7-project/chapters/24/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2223,
+      "sha256": "414258bea8ed609997128fa6aff675d2461bca8ac6980bba4c551dccb06983e3"
+    },
+    {
+      "path": "book7-project/chapters/24/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 6905,
+      "sha256": "57bd703aaa0bb657e116bdbcafaacbb80191d3e33105e4e5a77351b521f6c54c"
+    },
+    {
+      "path": "book7-project/chapters/24/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2223,
+      "sha256": "414258bea8ed609997128fa6aff675d2461bca8ac6980bba4c551dccb06983e3"
+    },
+    {
+      "path": "book7-project/chapters/24/outline.yaml",
+      "change": "added",
+      "bytes": 7737,
+      "sha256": "d24555031a6d89ad882907d388a36afef3a74ae175aca53e7debee4d4f26f9c9"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/assemble-the-evidence-chain.yaml",
+      "change": "added",
+      "bytes": 1462,
+      "sha256": "bca79b5582086ecd2b693c30db015b1d42860d8ec2ed4191b1f3d3a27a41c67a"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/assemble-the-evidence-chain/accepted.yaml",
+      "change": "added",
+      "bytes": 1295,
+      "sha256": "87ba573b06dbf03e1099219275f55492a14166232d4306f7cc1a0e1a23069678"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/assemble-the-evidence-chain/prose_v001.md",
+      "change": "added",
+      "bytes": 2348,
+      "sha256": "0f1624571d1f9f0a68fd1a5dd5d8efed262ace179ba201bd892e352ef3f88543"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/assemble-the-evidence-chain/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1295,
+      "sha256": "87ba573b06dbf03e1099219275f55492a14166232d4306f7cc1a0e1a23069678"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/file-the-local-record.yaml",
+      "change": "added",
+      "bytes": 1615,
+      "sha256": "308fa870cfc65122f44ada601933d0d93270637d99487625aaa0e20d30d68031"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/file-the-local-record/accepted.yaml",
+      "change": "added",
+      "bytes": 1263,
+      "sha256": "eed0a92e03ce0b09d1007ca0e7891b0bf53693d289b1e8065358c59e88551e1f"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/file-the-local-record/prose_v001.md",
+      "change": "added",
+      "bytes": 2115,
+      "sha256": "5d72b27a7c81eadf0ac7dcf5ea7632e92f0ad82cc18591b0b295b114b282d5b4"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/file-the-local-record/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1263,
+      "sha256": "eed0a92e03ce0b09d1007ca0e7891b0bf53693d289b1e8065358c59e88551e1f"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/read-it-without-the-meeting.yaml",
+      "change": "added",
+      "bytes": 1176,
+      "sha256": "718a31890b0e1b4eb5b6ad2778c5b18f348d2e1317bed82a244adefb2ee47336"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/read-it-without-the-meeting/accepted.yaml",
+      "change": "added",
+      "bytes": 1296,
+      "sha256": "f29af862b1725db30fcab365d0946f6dbeaaf5138fe03cb22315cb7ab6ab2d57"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/read-it-without-the-meeting/prose_v001.md",
+      "change": "added",
+      "bytes": 2048,
+      "sha256": "0aa41fbe278508f1a795a52d8b43668b2b6a9f64c2242ceec6c7e38df0de2885"
+    },
+    {
+      "path": "book7-project/chapters/24/scenes/read-it-without-the-meeting/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1296,
+      "sha256": "f29af862b1725db30fcab365d0946f6dbeaaf5138fe03cb22315cb7ab6ab2d57"
+    }
+  ]
+}

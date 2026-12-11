@@ -1,0 +1,195 @@
+{
+  "artifact_id": "p6-book7-chapter22-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 16 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 628,
+  "reconstructed_predecessor_file_count": 602,
+  "changed_or_added_count": 27,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/state/artifacts/a-status-at-the-waterline.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "84eb232db5a526fc8029add0be13b30fe3f43e5cacd931fdb06a62a7c49a4ee0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_22.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "b4d69a62631b99ed49378713052cf280c14c1726bc7a5d67a8d97ab12891c5d2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/hold-to-the-fixed-datum.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "3c09df1f3f7f1c1503f85d5f237eb5f5e4e46191201e0203948011901d748bad"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/a-status-at-the-waterline/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "84eb232db5a526fc8029add0be13b30fe3f43e5cacd931fdb06a62a7c49a4ee0"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_22/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "b4d69a62631b99ed49378713052cf280c14c1726bc7a5d67a8d97ab12891c5d2"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/hold-to-the-fixed-datum/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "3c09df1f3f7f1c1503f85d5f237eb5f5e4e46191201e0203948011901d748bad"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/write-the-second-interval/000001.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "5933f703adbdf66c782e901242dabc7c71efb5b6c1a37d53bcd940b83889a345"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/write-the-second-interval.yaml",
+      "change": "added",
+      "bytes": 1260,
+      "sha256": "5933f703adbdf66c782e901242dabc7c71efb5b6c1a37d53bcd940b83889a345"
+    },
+    {
+      "path": "book7-project/book/expression/book_v022.md",
+      "change": "added",
+      "bytes": 108943,
+      "sha256": "a2effa64364cdd3a643a9f74fdd923db717953a339b910428c577f855e88a909"
+    },
+    {
+      "path": "book7-project/book/expression/book_v022.yaml",
+      "change": "added",
+      "bytes": 4907,
+      "sha256": "7b1f9ef33a57ecad53325eca91fe22ae2eb3ff265fbc2f86f40b4bb6862193fe"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 337,
+      "sha256": "35bce0fcedac3c815e433fc206e751c04313fef977b687b7c2771959adcb2294"
+    },
+    {
+      "path": "book7-project/chapters/22/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2215,
+      "sha256": "503822bad7a9c3bcf8fe9fe6cd1d4a1dfa16a3b42c3da54997e8f956f32e0e6d"
+    },
+    {
+      "path": "book7-project/chapters/22/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 3587,
+      "sha256": "ed899e043083cdf19e9affff11e4b974cf0094b290d8806fa5499c39e910c435"
+    },
+    {
+      "path": "book7-project/chapters/22/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2215,
+      "sha256": "503822bad7a9c3bcf8fe9fe6cd1d4a1dfa16a3b42c3da54997e8f956f32e0e6d"
+    },
+    {
+      "path": "book7-project/chapters/22/outline.yaml",
+      "change": "added",
+      "bytes": 7731,
+      "sha256": "ac0ce08976c66e5fb2df49177ca000c510e8aa57b889044e69ad08243e8f49c6"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/a-status-at-the-waterline.yaml",
+      "change": "added",
+      "bytes": 1267,
+      "sha256": "016f80b9ebcb98e37d032951aae3d809a9d6bcc4ebae5d229c904eab3ae12e09"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/a-status-at-the-waterline/accepted.yaml",
+      "change": "added",
+      "bytes": 1276,
+      "sha256": "c05a8cc6be00906d664bc525ae1569540aa8d5510a11ae5bf7195655ccd595c6"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/a-status-at-the-waterline/prose_v001.md",
+      "change": "added",
+      "bytes": 1147,
+      "sha256": "0411b2ef5ccc8dceaf90a374b8927c60dbd99f1921f45fd69a6babfd096ec545"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/a-status-at-the-waterline/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1276,
+      "sha256": "c05a8cc6be00906d664bc525ae1569540aa8d5510a11ae5bf7195655ccd595c6"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/hold-to-the-fixed-datum.yaml",
+      "change": "added",
+      "bytes": 1398,
+      "sha256": "96d06977c6644efae384b18a8dde13a21b6998f12b5aa929a3f94c4ae77dc1e3"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/hold-to-the-fixed-datum/accepted.yaml",
+      "change": "added",
+      "bytes": 1275,
+      "sha256": "462dbb1fe7d542a74e31f09e198f15e849d3997f3ca2979d507a02d54936f6f8"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/hold-to-the-fixed-datum/prose_v001.md",
+      "change": "added",
+      "bytes": 1027,
+      "sha256": "55efd7a8bc215dc06c898532059e16b52ebfa0eb9956fe4e42d605f25b737ce9"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/hold-to-the-fixed-datum/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1275,
+      "sha256": "462dbb1fe7d542a74e31f09e198f15e849d3997f3ca2979d507a02d54936f6f8"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/write-the-second-interval.yaml",
+      "change": "added",
+      "bytes": 1614,
+      "sha256": "2f9fef979ccd30a3bdfffdf670a50b75970251500d2738053074b177f0f7080d"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/write-the-second-interval/accepted.yaml",
+      "change": "added",
+      "bytes": 1270,
+      "sha256": "53ce1692cc1a0c1765c994460df3ce45b2d71f3112307fcc6a9db605579dab72"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/write-the-second-interval/prose_v001.md",
+      "change": "added",
+      "bytes": 1023,
+      "sha256": "17762584a58701d54f460b5b9402d792d9aa4bc5b7bd12092f365625861a516e"
+    },
+    {
+      "path": "book7-project/chapters/22/scenes/write-the-second-interval/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1270,
+      "sha256": "53ce1692cc1a0c1765c994460df3ce45b2d71f3112307fcc6a9db605579dab72"
+    }
+  ]
+}

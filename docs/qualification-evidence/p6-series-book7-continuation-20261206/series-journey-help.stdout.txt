@@ -1,0 +1,25 @@
+usage: auteur series journey [-h]
+                             {propose-series,accept-series,propose-book,accept-book,declare-episodic,propose-episode,accept-episode,inspect-episode,propose-outcome,accept-outcome,plan-next-book,map,accepted-facts,focus,decide} ...
+
+positional arguments:
+  {propose-series,accept-series,propose-book,accept-book,declare-episodic,propose-episode,accept-episode,inspect-episode,propose-outcome,accept-outcome,plan-next-book,map,accepted-facts,focus,decide}
+    propose-series      Create a sparse Series Direction proposal.
+    accept-series       Accept a Series Direction proposal.
+    propose-book        Create a local Book Direction proposal.
+    accept-book         Accept a local Book Direction proposal.
+    declare-episodic    Declare the Series entry form as episodic.
+    propose-episode     Create an Episode 1 Direction proposal.
+    accept-episode      Accept an Episode 1 Direction proposal.
+    inspect-episode     Inspect the Series and Episode 1 Directions
+                        distinctly.
+    propose-outcome     Create a bounded outcome candidate.
+    accept-outcome      Accept a bounded outcome candidate.
+    plan-next-book      Explicitly enter later-Book planning.
+    map                 Show established context and the next decision.
+    accepted-facts      List accepted historical facts in understandable
+                        language.
+    focus               Show one recommendation and the author choices.
+    decide              Record a bounded, non-authoritative workflow choice.
+
+options:
+  -h, --help            show this help message and exit

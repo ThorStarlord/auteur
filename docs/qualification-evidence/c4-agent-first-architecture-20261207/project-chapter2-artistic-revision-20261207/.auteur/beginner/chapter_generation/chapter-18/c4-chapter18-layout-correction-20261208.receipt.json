@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter18-layout-correction-20261208",
+  "chapter_index": 18,
+  "candidate_id": "chapter-18-c4-chapter18-layout-correction-20261208",
+  "source_fingerprint": "db60de00b4ada4b2b2bb2d09508a089f87899edf1e3a2342d73a63f263450d30",
+  "request_id": "chapter-18-c4-chapter18-layout-correction-20261208:6b05f67c3a0195c8",
+  "request_sha256": "6b05f67c3a0195c84776259f46a6a4b14682cdd21d89dfa4263b2685636fb89f",
+  "artistic_goal": "Repair the two malformed paragraph joins in draft version 2, remove the repeated documentary question caused by those joins, and preserve the accepted two-scene plan, all established facts, record attribution, and unresolved chart history. Do not add evidence, characters, events, resolution, or authority.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "70a8e7fbc2f5b0bae370b25796635613850f3ce8784fe2f5e26ce14f2fd6a502",
+  "response_sha256": "d1a199d874dafe3482bad1d466a459a0cd7fff9995f177ffbd7eac992b7d27e1",
+  "response_file": "c4-chapter18-layout-correction-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

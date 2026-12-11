@@ -1,0 +1,12 @@
+{
+  "action": "WorkflowAction(label='Inspect reconciliation', command='auteur expression inspect-book-manuscript PATH_TO_MANUSCRIPT --project .', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Inspect book manuscript reconciliation status.', auto_executable=False)",
+  "executed": false,
+  "alerts": [],
+  "action_details": {
+    "label": "Inspect reconciliation",
+    "command": "auteur expression inspect-book-manuscript PATH_TO_MANUSCRIPT --project .",
+    "authority": "read_only",
+    "description": "Inspect book manuscript reconciliation status.",
+    "auto_executable": false
+  }
+}

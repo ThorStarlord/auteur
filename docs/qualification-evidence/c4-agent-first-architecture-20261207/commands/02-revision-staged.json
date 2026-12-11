@@ -1,0 +1,1188 @@
+{
+  "status": 200,
+  "request_sha256": "0698fd1fb341666c0dce6e366ad56e0630c5a33a879aa9dc2e6a99e929bb4aa6",
+  "response_envelope_sha256": "6b19b3c5361efda46b0d176b2166c181fb202d6fb7bc53e6a65e4f4f1f8e65b3",
+  "current_candidate_request_sha256": "b2bfd7e19bdabf447ad5643095cc34f5cd4cb2217d9ee127e36392762b14ea93",
+  "review": {
+    "request_sha256": "0698fd1fb341666c0dce6e366ad56e0630c5a33a879aa9dc2e6a99e929bb4aa6",
+    "source_sha256": "5149ce214fe7ba18bad90bf2e8449eb6088591b202c1eb634c19334e32869cc7",
+    "candidate": {
+      "schema_version": 2,
+      "summary": "A provisional Mystery architecture: fair clues revise competing accounts of an altered harbor wind chart, while the winter-ferry launch narrows the time to act on incomplete evidence. The investigative engine remains primary and the launch deadline is subordinate pressure. What intervention becomes unavailable, the chart's mechanics, and the cause remain open.",
+      "nodes": [
+        {
+          "id": "genre_mystery",
+          "title": "Governing Mystery",
+          "category": "genre",
+          "summary": "The governing promise is an answer that can be reasoned from evidence. The mystery concerns how the harbor wind chart became unreliable and who or what is responsible; the premise leaves the answer and its moral meaning open.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "reader_tension",
+          "title": "Rising epistemic tension",
+          "category": "reader_experience",
+          "summary": "Tension rises as evidence sharpens some explanations while the launch deadline reduces the time to determine which account can safely guide action. The answer should provide intellectual resolution without pretending that its consequences are settled in advance.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "engine_investigation",
+          "title": "Evidence-led investigation",
+          "category": "engine",
+          "summary": "The protagonist tests how the chart became unreliable and who or what is responsible. Each meaningful piece of evidence changes the live explanation rather than merely adding information. As the launch approaches, the protagonist must decide what response the incomplete evidence justifies; the form and cost of that response remain open.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "engine_departure_deadline",
+          "title": "Winter-ferry deadline",
+          "category": "engine",
+          "summary": "The stated launch time narrows the interval for investigation and may close an opportunity to intervene. Whether it closes an irreversible option or only marks the investigation's deadline remains open; the hazard and cost are not supplied.",
+          "scope": "whole_story",
+          "parent_id": "engine_investigation"
+        },
+        {
+          "id": "engine_hypothesis_revision",
+          "title": "Revisable explanations",
+          "category": "engine",
+          "summary": "Evidence keeps at least three causal readings distinguishable: deliberate alteration, a dangerous choice, or a mistaken record. A clue should narrow or transform those readings without declaring one true before the evidence supports it.",
+          "scope": "whole_story",
+          "parent_id": "engine_investigation"
+        },
+        {
+          "id": "evidence_chart_record",
+          "title": "Chart as evidence",
+          "category": "other",
+          "summary": "The harbor wind chart is both the object of inquiry and a record whose reliability matters to the impending ferry launch. What its marks mean and how they can be checked are not specified.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "trope_fair_clues",
+          "title": "Fair clue logic",
+          "category": "trope",
+          "summary": "Evidence is legible enough that the reader can follow how each clue supports, limits, or contradicts a live explanation. The explanation should be reasoned from that evidence rather than supplied by coincidence.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "trope_competing_readings",
+          "title": "Competing readings",
+          "category": "trope",
+          "summary": "More than one account of the chart's unreliability can remain plausible for a time. A misleading reading should be fair and should help distinguish evidence from inference when revised.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "structure_clue_to_choice",
+          "title": "Clue-to-choice progression",
+          "category": "structure",
+          "summary": "Move from a trusted working record, through a discrepancy and tests of competing accounts, to a last pre-launch choice made with incomplete evidence, then an explanation and consequence. Each turn should change what can responsibly be inferred or done.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "structure_explanation_consequence",
+          "title": "Explanation with consequence",
+          "category": "structure",
+          "summary": "The resolution should answer the investigation's evidence question and show why that answer matters outside the protagonist's private understanding. The particular public or operational consequence remains an authorial choice.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "theme_truth_in_world",
+          "title": "Truth made consequential",
+          "category": "theme",
+          "summary": "A provisional thematic direction is that truth matters through what people or institutions do with it. This follows the vision's wish for the pressure to be answered in the world, but does not decide whether the story centers culpability, protection, or error.",
+          "scope": "whole_story",
+          "parent_id": null
+        },
+        {
+          "id": "aesthetic_visible_evidence",
+          "title": "Visible reasoning under pressure",
+          "category": "aesthetic",
+          "summary": "Keep evidence and inference distinct enough to support fair deduction. Let pressure rise through the shrinking decision window and changing meaning of clues, not through hidden information or unexplained urgency.",
+          "scope": "whole_story",
+          "parent_id": null
+        }
+      ],
+      "links": [
+        {
+          "id": "mystery_uses_investigation",
+          "source": "genre_mystery",
+          "target": "engine_investigation",
+          "function": "The governing genre organizes the story around an answer reached through evidence."
+        },
+        {
+          "id": "chart_starts_inquiry",
+          "source": "evidence_chart_record",
+          "target": "engine_investigation",
+          "function": "The chart's unreliability gives the protagonist an answerable question."
+        },
+        {
+          "id": "clues_test_explanations",
+          "source": "trope_fair_clues",
+          "target": "engine_hypothesis_revision",
+          "function": "Fair evidence changes which causal readings remain plausible."
+        },
+        {
+          "id": "readings_keep_uncertainty_fair",
+          "source": "trope_competing_readings",
+          "target": "reader_tension",
+          "function": "Competing but testable explanations sustain uncertainty without making the answer arbitrary."
+        },
+        {
+          "id": "inquiry_updates_readings",
+          "source": "engine_investigation",
+          "target": "engine_hypothesis_revision",
+          "function": "Investigation advances by revising explanations in response to evidence."
+        },
+        {
+          "id": "deadline_compresses_inquiry",
+          "source": "engine_departure_deadline",
+          "target": "engine_investigation",
+          "function": "The departure narrows evidence-gathering time and makes the inquiry a decision under uncertainty."
+        },
+        {
+          "id": "deadline_raises_tension",
+          "source": "engine_departure_deadline",
+          "target": "reader_tension",
+          "function": "The stated launch deadline turns unresolved evidence into rising pressure."
+        },
+        {
+          "id": "inquiry_changes_decision",
+          "source": "engine_hypothesis_revision",
+          "target": "structure_clue_to_choice",
+          "function": "As evidence changes the leading explanation, it changes which response is justified before the launch."
+        },
+        {
+          "id": "deadline_limits_intervention",
+          "source": "engine_departure_deadline",
+          "target": "structure_explanation_consequence",
+          "function": "The launch makes the timing of the eventual explanation consequential without specifying the hazard or response."
+        },
+        {
+          "id": "structure_resolves_question",
+          "source": "structure_clue_to_choice",
+          "target": "structure_explanation_consequence",
+          "function": "The progression carries tested evidence into an explanation with a world-level consequence."
+        },
+        {
+          "id": "truth_requires_response",
+          "source": "structure_explanation_consequence",
+          "target": "theme_truth_in_world",
+          "function": "The answer matters through a response beyond private knowledge."
+        },
+        {
+          "id": "visible_reasoning_supports_fairness",
+          "source": "aesthetic_visible_evidence",
+          "target": "trope_fair_clues",
+          "function": "Readable evidence presentation lets the reader evaluate deductions alongside the protagonist."
+        },
+        {
+          "id": "reader_tracks_inference",
+          "source": "trope_fair_clues",
+          "target": "reader_tension",
+          "function": "The reader can test the current explanation as uncertainty rises."
+        }
+      ],
+      "phases": [
+        {
+          "id": "phase_shared_record",
+          "title": "The record can be trusted",
+          "order": 0,
+          "scope": "whole_story",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [
+            {
+              "genre_node_id": "genre_mystery",
+              "basic_emotions": [],
+              "trope_functions": [
+                "Establish what the chart is expected to explain before its reliability is challenged."
+              ],
+              "trope_function_refs": [
+                {
+                  "function_index": 0,
+                  "trope_node_id": "trope_fair_clues"
+                }
+              ],
+              "structural_function": "Give the reader a baseline for judging the chart's later discrepancy."
+            }
+          ],
+          "reader_experience": "Orient to the chart's stated importance without resolving the mystery.",
+          "aesthetic": "Make the baseline and its limits legible.",
+          "narrative_function": "Establish why a harbor wind chart could matter before the winter ferry launches; do not invent the chart's specific operating rules.",
+          "transition": null,
+          "parallel_with": []
+        },
+        {
+          "id": "phase_discrepancy",
+          "title": "A discrepancy opens the inquiry",
+          "order": 1,
+          "scope": "whole_story",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [
+            {
+              "genre_node_id": "genre_mystery",
+              "basic_emotions": [],
+              "trope_functions": [
+                "Make an apparent alteration or error testable through evidence."
+              ],
+              "trope_function_refs": [
+                {
+                  "function_index": 0,
+                  "trope_node_id": "trope_fair_clues"
+                }
+              ],
+              "structural_function": "Turn the chart from background information into an answerable problem."
+            }
+          ],
+          "reader_experience": "Curiosity and tension begin as reliability becomes uncertain.",
+          "aesthetic": "Show the discrepancy without prematurely naming its cause.",
+          "narrative_function": "Give the investigation a concrete evidentiary focus while keeping deliberate action, dangerous choice, and mistaken record available as readings.",
+          "transition": null,
+          "parallel_with": []
+        },
+        {
+          "id": "phase_competing_accounts",
+          "title": "Accounts are tested",
+          "order": 2,
+          "scope": "whole_story",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [
+            {
+              "genre_node_id": "genre_mystery",
+              "basic_emotions": [],
+              "trope_functions": [
+                "Let clues narrow or reorder more than one fair explanation."
+              ],
+              "trope_function_refs": [
+                {
+                  "function_index": 0,
+                  "trope_node_id": "trope_competing_readings"
+                }
+              ],
+              "structural_function": "Use deduction and correction to advance rather than accumulating untested clues."
+            }
+          ],
+          "reader_experience": "The reader can compare interpretations while the answer remains uncertain.",
+          "aesthetic": "Separate evidence from inference and make reversals retrospectively fair.",
+          "narrative_function": "Change the live explanation as clues support or contradict it; retain the premise's unresolved causal alternatives.",
+          "transition": null,
+          "parallel_with": []
+        },
+        {
+          "id": "phase_departure_window",
+          "title": "The launch becomes a decision boundary",
+          "order": 3,
+          "scope": "whole_story",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [
+            {
+              "genre_node_id": "genre_mystery",
+              "basic_emotions": [],
+              "trope_functions": [
+                "Make the current best explanation matter to a bounded response."
+              ],
+              "trope_function_refs": [
+                {
+                  "function_index": 0,
+                  "trope_node_id": "trope_fair_clues"
+                }
+              ],
+              "structural_function": "Convert incomplete knowledge into pressure to decide before the stated launch."
+            }
+          ],
+          "reader_experience": "Tension rises as clues narrow the explanations while the opportunity to intervene may close.",
+          "aesthetic": "Compress the decision window while keeping the hazard, action, and cost open.",
+          "narrative_function": "Connect clue interpretation to a consequential choice about what incomplete evidence justifies before the winter-ferry launch; do not invent the hazard or what happens if no action is taken.",
+          "transition": null,
+          "parallel_with": []
+        },
+        {
+          "id": "phase_explanation_consequence",
+          "title": "An answer changes what can be done",
+          "order": 4,
+          "scope": "whole_story",
+          "genres": [
+            {
+              "genre": "mystery",
+              "role": "governing"
+            }
+          ],
+          "genre_activations": [
+            {
+              "genre_node_id": "genre_mystery",
+              "basic_emotions": [],
+              "trope_functions": [
+                "Pay off the evidence with an explanation that changes the available response."
+              ],
+              "trope_function_refs": [
+                {
+                  "function_index": 0,
+                  "trope_node_id": "trope_fair_clues"
+                }
+              ],
+              "structural_function": "Resolve the investigative question and carry its truth into an explicit consequence."
+            }
+          ],
+          "reader_experience": "Earn intellectual resolution while leaving the moral meaning answerable through action.",
+          "aesthetic": "Make the explanation traceable to prior clues and the consequence visible.",
+          "narrative_function": "Let the eventual account explain how the record became unreliable and who or what is responsible, then trace the chosen response to why that truth matters in the world.",
+          "transition": "The explanation constrains what can still be corrected, disclosed, or acted on after the decision window.",
+          "parallel_with": []
+        }
+      ],
+      "open_questions": [
+        "Is the chart's unreliability caused by a culprit, a dangerous choice, or a mistaken record?",
+        "What specific world-level outcome makes the chart's truth matter before the ferry launches?",
+        "What option or obligation, if any, becomes unavailable at the launch?"
+      ],
+      "open_question_ids": [
+        "q-cause-of-unreliability",
+        "q-world-level-consequence",
+        "q-deadline-function"
+      ],
+      "opportunities": [],
+      "interpretations": [
+        {
+          "id": "deadline_as_causal_pressure",
+          "interpretation": "This proposal treats the stated winter-ferry launch as a subordinate causal pressure, not only a pacing marker, because the vision requires the pressure to be answered in the world.",
+          "affects": [
+            "engine_investigation",
+            "engine_departure_deadline",
+            "structure_clue_to_choice"
+          ],
+          "consequences": "The investigation culminates in a decision about acting on incomplete evidence before departure; the particular hazard, response, and cost remain open.",
+          "alternative": "The deadline may only bound the inquiry's pace, while the chart's larger world-level consequence remains elsewhere in the story.",
+          "author_decision_required": false
+        }
+      ],
+      "emotion_targets": [],
+      "complex_emotions": [],
+      "genre_contracts": [
+        {
+          "genre_node_id": "genre_mystery",
+          "role": "governing",
+          "emotion_target_ids": [],
+          "complex_emotion_ids": [],
+          "trope_functions": [
+            "Clue logic: evidence should narrow or qualify the live explanations.",
+            "Clever deduction: the eventual account should follow from evidence already made legible.",
+            "Competing explanations: deliberate alteration, dangerous choice, and mistaken record should remain distinguishable until supported evidence resolves them."
+          ],
+          "trope_function_refs": [
+            {
+              "function_index": 0,
+              "trope_node_id": "trope_fair_clues"
+            },
+            {
+              "function_index": 1,
+              "trope_node_id": "trope_fair_clues"
+            },
+            {
+              "function_index": 2,
+              "trope_node_id": "trope_competing_readings"
+            }
+          ],
+          "narrative_engine": "Investigate a chart's unreliability through fair clues, revise causal explanations, and reach an answer whose consequence must be faced before the ferry launches. The exact chart mechanics and hazard are undecided.",
+          "structural_pattern": "Baseline for trust -> discrepancy -> fair tests of competing accounts -> deadline-compressed response -> evidence-grounded explanation with a world-level consequence.",
+          "aesthetic_strategies": [
+            "Keep evidence distinct from inference so the reader can reason along.",
+            "Let urgency grow from the stated launch deadline and changing evidence, not concealed facts.",
+            "Make the eventual explanation retrospectively fair without preselecting which causal alternative is true."
+          ],
+          "payoff_expectations": [
+            "Explain how the chart became unreliable and identify who or what is responsible, to the extent supported by the eventual author-selected answer.",
+            "Show why the truth matters outside private understanding while preserving the author's unresolved choice about its meaning."
+          ]
+        }
+      ],
+      "genre_interactions": []
+    },
+    "governing_objective": {
+      "authority": "author_expressed",
+      "story_vision": "Before the winter ferry launches, Lysa must discover how the harbor wind chart was altered and who changed it. I want the truth to matter, but I am not sure whether the story is about a culprit, a dangerous choice, or a mistaken record.\n\nThe pressure must be answered in the world, not only inside the protagonist.",
+      "instruction": "Clarify how the winter-ferry departure deadline changes investigative pressure over time: connect clue interpretation to narrowing chances to intervene, then to a consequential choice about acting on incomplete knowledge. Keep Mystery as the governing genre and preserve the source's uncertainty about a culprit, a dangerous choice, or a mistaken record. Do not invent concrete cast, places, events, culprit, or chart mechanics. Revise only the affected engine, structural progression, and links; preserve unrelated reader-experience and aesthetic components and keep unresolved interpretations explicit.",
+      "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+    },
+    "premise_status": {
+      "authority": "working_architecture_not_canon",
+      "author_expressed": {
+        "source": "story_vision_and_author_named_emotion_targets",
+        "emotion_targets": [],
+        "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+      },
+      "accepted": {
+        "source": "accepted_story_identity",
+        "commitments": {
+          "central_engine": {
+            "change": "The protagonist acts and accepts the consequences in the open.",
+            "conflict": "The cost of acting against the cost of doing nothing.",
+            "resistance": "The world pushes back harder with every move.",
+            "stakes": "The protagonist's place in the world they are trying to change.",
+            "want": "Change the situation that is closing in."
+          },
+          "target_experience": {
+            "avoid": [],
+            "avoided_experiences": [],
+            "primary": "tension",
+            "primary_emotional_promise": "tension",
+            "progression": "rising",
+            "secondary": [],
+            "secondary_palette": []
+          },
+          "story_type": {
+            "genre": "mystery",
+            "medium": "novel",
+            "mode": "other",
+            "subgenres": [],
+            "target_audience": "adult"
+          }
+        }
+      },
+      "provisional_agent_interpretation": {
+        "summary": true,
+        "nodes": [
+          "aesthetic_visible_evidence",
+          "engine_departure_deadline",
+          "engine_hypothesis_revision",
+          "engine_investigation",
+          "evidence_chart_record",
+          "genre_mystery",
+          "reader_tension",
+          "structure_clue_to_choice",
+          "structure_explanation_consequence",
+          "theme_truth_in_world",
+          "trope_competing_readings",
+          "trope_fair_clues"
+        ],
+        "links": [
+          "chart_starts_inquiry",
+          "clues_test_explanations",
+          "deadline_compresses_inquiry",
+          "deadline_limits_intervention",
+          "deadline_raises_tension",
+          "inquiry_changes_decision",
+          "inquiry_updates_readings",
+          "mystery_uses_investigation",
+          "reader_tracks_inference",
+          "readings_keep_uncertainty_fair",
+          "structure_resolves_question",
+          "truth_requires_response",
+          "visible_reasoning_supports_fairness"
+        ],
+        "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+      },
+      "unresolved": {
+        "open_questions": [
+          "Is the chart's unreliability caused by a culprit, a dangerous choice, or a mistaken record?",
+          "What specific world-level outcome makes the chart's truth matter before the ferry launches?",
+          "What option or obligation, if any, becomes unavailable at the launch?"
+        ]
+      }
+    },
+    "working_interpretations": {
+      "authority": "agent_interpretation",
+      "count": 1,
+      "items": [
+        {
+          "id": "deadline_as_causal_pressure",
+          "interpretation": "This proposal treats the stated winter-ferry launch as a subordinate causal pressure, not only a pacing marker, because the vision requires the pressure to be answered in the world.",
+          "affects": [
+            "engine_investigation",
+            "engine_departure_deadline",
+            "structure_clue_to_choice"
+          ],
+          "consequences": "The investigation culminates in a decision about acting on incomplete evidence before departure; the particular hazard, response, and cost remain open.",
+          "alternative": "The deadline may only bound the inquiry's pace, while the chart's larger world-level consequence remains elsewhere in the story.",
+          "author_decision_required": false
+        }
+      ],
+      "requires_author_decision": [],
+      "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+    },
+    "author_emotion_grounding": [],
+    "question_changes": {
+      "identity_introduced": false,
+      "questions": [
+        {
+          "id": "q-cause-of-unreliability",
+          "index": 0,
+          "text": "Is the chart's unreliability caused by a culprit, a dangerous choice, or a mistaken record?",
+          "status": "unchanged",
+          "previous_index": 0,
+          "previous_text": "Is the chart's unreliability caused by a culprit, a dangerous choice, or a mistaken record?"
+        },
+        {
+          "id": "q-world-level-consequence",
+          "index": 1,
+          "text": "What specific world-level outcome makes the chart's truth matter before the ferry launches?",
+          "status": "unchanged",
+          "previous_index": 1,
+          "previous_text": "What specific world-level outcome makes the chart's truth matter before the ferry launches?"
+        },
+        {
+          "id": "q-deadline-function",
+          "index": 2,
+          "text": "What option or obligation, if any, becomes unavailable at the launch?",
+          "status": "reworded",
+          "previous_index": 2,
+          "previous_text": "Does the launch end an actual chance to intervene, or mainly the time available to investigate?"
+        }
+      ],
+      "removed": []
+    },
+    "design_guidance_sha256": "51111d34211382831d8e13d52c11193d844a3b1f49bb4b338d807981e1726b44",
+    "authority": "working_architecture_comparison_not_story_impact",
+    "requested_change": "Clarify how the winter-ferry departure deadline changes investigative pressure over time: connect clue interpretation to narrowing chances to intervene, then to a consequential choice about acting on incomplete knowledge. Keep Mystery as the governing genre and preserve the source's uncertainty about a culprit, a dangerous choice, or a mistaken record. Do not invent concrete cast, places, events, culprit, or chart mechanics. Revise only the affected engine, structural progression, and links; preserve unrelated reader-experience and aesthetic components and keep unresolved interpretations explicit.",
+    "changes": {
+      "nodes": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "engine_departure_deadline",
+          "engine_investigation",
+          "structure_clue_to_choice"
+        ]
+      },
+      "links": {
+        "added": [
+          "deadline_limits_intervention"
+        ],
+        "removed": [],
+        "changed": [
+          "deadline_compresses_inquiry",
+          "inquiry_changes_decision"
+        ]
+      },
+      "phases": {
+        "added": [],
+        "removed": [],
+        "changed": [
+          "phase_departure_window",
+          "phase_explanation_consequence"
+        ]
+      },
+      "emotion_targets": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "complex_emotions": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "genre_contracts": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "genre_interactions": {
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "summary_changed": true,
+      "note": "Working architecture proposal only. Accepted Identity, Structure, Book, relations and prose remain unchanged. Any real downstream impact needs the existing source-backed impact/revision workflows."
+    },
+    "changed_components": [
+      {
+        "kind": "summary",
+        "id": "summary",
+        "title": "Governing summary",
+        "change": "changed",
+        "before": "A provisional Mystery architecture: an altered harbor wind chart creates an evidence problem; a fair clue process tests competing explanations while the winter-ferry launch compresses the time to decide what the truth requires in the world. The investigative engine is primary and the launch deadline is a subordinate pressure. The chart's mechanics, cause, and concrete consequence remain open.",
+        "after": "A provisional Mystery architecture: fair clues revise competing accounts of an altered harbor wind chart, while the winter-ferry launch narrows the time to act on incomplete evidence. The investigative engine remains primary and the launch deadline is subordinate pressure. What intervention becomes unavailable, the chart's mechanics, and the cause remain open.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "engine_departure_deadline",
+        "title": "Winter-ferry deadline",
+        "change": "changed",
+        "before": "The stated launch time bounds the inquiry. It can make delay and action consequential, but the particular hazard, intervention, and cost are not supplied and remain undecided.",
+        "after": "The stated launch time narrows the interval for investigation and may close an opportunity to intervene. Whether it closes an irreversible option or only marks the investigation's deadline remains open; the hazard and cost are not supplied.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "engine_investigation",
+        "title": "Evidence-led investigation",
+        "change": "changed",
+        "before": "The protagonist tests how the chart became unreliable and who or what is responsible. Each meaningful piece of evidence changes the live explanation rather than merely adding information. The engine can resolve the inquiry while leaving the author's question about what truth means open until the explanation is known.",
+        "after": "The protagonist tests how the chart became unreliable and who or what is responsible. Each meaningful piece of evidence changes the live explanation rather than merely adding information. As the launch approaches, the protagonist must decide what response the incomplete evidence justifies; the form and cost of that response remain open.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "node",
+        "id": "structure_clue_to_choice",
+        "title": "Clue-to-choice progression",
+        "change": "changed",
+        "before": "Move from a trusted working record, through a discrepancy and tests of competing accounts, toward an explanation that makes the truth consequential before the launch. Each turn should change what can responsibly be inferred or done.",
+        "after": "Move from a trusted working record, through a discrepancy and tests of competing accounts, to a last pre-launch choice made with incomplete evidence, then an explanation and consequence. Each turn should change what can responsibly be inferred or done.",
+        "changed_fields": [
+          "summary"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "deadline_limits_intervention",
+        "title": "engine_departure_deadline -> structure_explanation_consequence",
+        "change": "added",
+        "before": "(not present)",
+        "after": "The launch makes the timing of the eventual explanation consequential without specifying the hazard or response.",
+        "changed_fields": []
+      },
+      {
+        "kind": "link",
+        "id": "deadline_compresses_inquiry",
+        "title": "engine_departure_deadline -> engine_investigation",
+        "change": "changed",
+        "before": "The launch bounds how long the protagonist can investigate before a response is needed.",
+        "after": "The departure narrows evidence-gathering time and makes the inquiry a decision under uncertainty.",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "link",
+        "id": "inquiry_changes_decision",
+        "title": "engine_hypothesis_revision -> structure_clue_to_choice",
+        "change": "changed",
+        "before": "Changing explanations alter which next actions appear justified.",
+        "after": "As evidence changes the leading explanation, it changes which response is justified before the launch.",
+        "changed_fields": [
+          "function"
+        ]
+      },
+      {
+        "kind": "phase",
+        "id": "phase_departure_window",
+        "title": "The launch becomes a decision boundary",
+        "change": "changed",
+        "before": "Use the winter-ferry launch to connect the investigation to a possible world-level response without deciding what will happen if no action is taken. | Reader experience: Tension rises as the opportunity to act may narrow.",
+        "after": "Connect clue interpretation to a consequential choice about what incomplete evidence justifies before the winter-ferry launch; do not invent the hazard or what happens if no action is taken. | Reader experience: Tension rises as clues narrow the explanations while the opportunity to intervene may close.",
+        "changed_fields": [
+          "aesthetic",
+          "narrative_function",
+          "reader_experience"
+        ]
+      },
+      {
+        "kind": "phase",
+        "id": "phase_explanation_consequence",
+        "title": "An answer changes what can be done",
+        "change": "changed",
+        "before": "Let the eventual account explain how the record became unreliable and who or what is responsible, then show why that truth matters in the world. | Reader experience: Earn intellectual resolution while leaving the moral meaning answerable through action.",
+        "after": "Let the eventual account explain how the record became unreliable and who or what is responsible, then trace the chosen response to why that truth matters in the world. | Reader experience: Earn intellectual resolution while leaving the moral meaning answerable through action. | Transition: The explanation constrains what can still be corrected, disclosed, or acted on after the decision window.",
+        "changed_fields": [
+          "narrative_function",
+          "transition"
+        ]
+      }
+    ],
+    "preserved": {
+      "ids": {
+        "nodes": [
+          "aesthetic_visible_evidence",
+          "engine_hypothesis_revision",
+          "evidence_chart_record",
+          "genre_mystery",
+          "reader_tension",
+          "structure_explanation_consequence",
+          "theme_truth_in_world",
+          "trope_competing_readings",
+          "trope_fair_clues"
+        ],
+        "links": [
+          "chart_starts_inquiry",
+          "clues_test_explanations",
+          "deadline_raises_tension",
+          "inquiry_updates_readings",
+          "mystery_uses_investigation",
+          "reader_tracks_inference",
+          "readings_keep_uncertainty_fair",
+          "structure_resolves_question",
+          "truth_requires_response",
+          "visible_reasoning_supports_fairness"
+        ],
+        "phases": [
+          "phase_competing_accounts",
+          "phase_discrepancy",
+          "phase_shared_record"
+        ],
+        "emotion_targets": [],
+        "complex_emotions": [],
+        "genre_contracts": [
+          "genre_mystery"
+        ],
+        "genre_interactions": []
+      },
+      "counts": {
+        "nodes": 9,
+        "links": 10,
+        "phases": 3,
+        "emotion_targets": 0,
+        "complex_emotions": 0,
+        "genre_contracts": 1,
+        "genre_interactions": 0
+      },
+      "author_declared_emotion_targets": [],
+      "author_declared_emotion_changes": [],
+      "author_declared_label_meaning": "Source-origin claim: the author's own text names this emotion. The intended effect, eliciting condition and aesthetic strategy are the agent's elaboration until the author reviews them; the label is not author acceptance.",
+      "accepted_constraints": [],
+      "accepted_not_this": []
+    },
+    "proposed_rationale": {
+      "status": "provided",
+      "source": "candidate.summary",
+      "text": "A provisional Mystery architecture: fair clues revise competing accounts of an altered harbor wind chart, while the winter-ferry launch narrows the time to act on incomplete evidence. The investigative engine remains primary and the launch deadline is subordinate pressure. What intervention becomes unavailable, the chart's mechanics, and the cause remain open."
+    },
+    "note": "This is a review of a noncanonical working proposal. It does not change accepted Identity, Structure, Realization, Expression or shared ontology.",
+    "prior_request_sha256": "b2bfd7e19bdabf447ad5643095cc34f5cd4cb2217d9ee127e36392762b14ea93"
+  },
+  "proposed_candidate": {
+    "schema_version": 2,
+    "summary": "A provisional Mystery architecture: fair clues revise competing accounts of an altered harbor wind chart, while the winter-ferry launch narrows the time to act on incomplete evidence. The investigative engine remains primary and the launch deadline is subordinate pressure. What intervention becomes unavailable, the chart's mechanics, and the cause remain open.",
+    "nodes": [
+      {
+        "id": "genre_mystery",
+        "title": "Governing Mystery",
+        "category": "genre",
+        "summary": "The governing promise is an answer that can be reasoned from evidence. The mystery concerns how the harbor wind chart became unreliable and who or what is responsible; the premise leaves the answer and its moral meaning open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "reader_tension",
+        "title": "Rising epistemic tension",
+        "category": "reader_experience",
+        "summary": "Tension rises as evidence sharpens some explanations while the launch deadline reduces the time to determine which account can safely guide action. The answer should provide intellectual resolution without pretending that its consequences are settled in advance.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_investigation",
+        "title": "Evidence-led investigation",
+        "category": "engine",
+        "summary": "The protagonist tests how the chart became unreliable and who or what is responsible. Each meaningful piece of evidence changes the live explanation rather than merely adding information. As the launch approaches, the protagonist must decide what response the incomplete evidence justifies; the form and cost of that response remain open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "engine_departure_deadline",
+        "title": "Winter-ferry deadline",
+        "category": "engine",
+        "summary": "The stated launch time narrows the interval for investigation and may close an opportunity to intervene. Whether it closes an irreversible option or only marks the investigation's deadline remains open; the hazard and cost are not supplied.",
+        "scope": "whole_story",
+        "parent_id": "engine_investigation"
+      },
+      {
+        "id": "engine_hypothesis_revision",
+        "title": "Revisable explanations",
+        "category": "engine",
+        "summary": "Evidence keeps at least three causal readings distinguishable: deliberate alteration, a dangerous choice, or a mistaken record. A clue should narrow or transform those readings without declaring one true before the evidence supports it.",
+        "scope": "whole_story",
+        "parent_id": "engine_investigation"
+      },
+      {
+        "id": "evidence_chart_record",
+        "title": "Chart as evidence",
+        "category": "other",
+        "summary": "The harbor wind chart is both the object of inquiry and a record whose reliability matters to the impending ferry launch. What its marks mean and how they can be checked are not specified.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trope_fair_clues",
+        "title": "Fair clue logic",
+        "category": "trope",
+        "summary": "Evidence is legible enough that the reader can follow how each clue supports, limits, or contradicts a live explanation. The explanation should be reasoned from that evidence rather than supplied by coincidence.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "trope_competing_readings",
+        "title": "Competing readings",
+        "category": "trope",
+        "summary": "More than one account of the chart's unreliability can remain plausible for a time. A misleading reading should be fair and should help distinguish evidence from inference when revised.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "structure_clue_to_choice",
+        "title": "Clue-to-choice progression",
+        "category": "structure",
+        "summary": "Move from a trusted working record, through a discrepancy and tests of competing accounts, to a last pre-launch choice made with incomplete evidence, then an explanation and consequence. Each turn should change what can responsibly be inferred or done.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "structure_explanation_consequence",
+        "title": "Explanation with consequence",
+        "category": "structure",
+        "summary": "The resolution should answer the investigation's evidence question and show why that answer matters outside the protagonist's private understanding. The particular public or operational consequence remains an authorial choice.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "theme_truth_in_world",
+        "title": "Truth made consequential",
+        "category": "theme",
+        "summary": "A provisional thematic direction is that truth matters through what people or institutions do with it. This follows the vision's wish for the pressure to be answered in the world, but does not decide whether the story centers culpability, protection, or error.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "aesthetic_visible_evidence",
+        "title": "Visible reasoning under pressure",
+        "category": "aesthetic",
+        "summary": "Keep evidence and inference distinct enough to support fair deduction. Let pressure rise through the shrinking decision window and changing meaning of clues, not through hidden information or unexplained urgency.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "mystery_uses_investigation",
+        "source": "genre_mystery",
+        "target": "engine_investigation",
+        "function": "The governing genre organizes the story around an answer reached through evidence."
+      },
+      {
+        "id": "chart_starts_inquiry",
+        "source": "evidence_chart_record",
+        "target": "engine_investigation",
+        "function": "The chart's unreliability gives the protagonist an answerable question."
+      },
+      {
+        "id": "clues_test_explanations",
+        "source": "trope_fair_clues",
+        "target": "engine_hypothesis_revision",
+        "function": "Fair evidence changes which causal readings remain plausible."
+      },
+      {
+        "id": "readings_keep_uncertainty_fair",
+        "source": "trope_competing_readings",
+        "target": "reader_tension",
+        "function": "Competing but testable explanations sustain uncertainty without making the answer arbitrary."
+      },
+      {
+        "id": "inquiry_updates_readings",
+        "source": "engine_investigation",
+        "target": "engine_hypothesis_revision",
+        "function": "Investigation advances by revising explanations in response to evidence."
+      },
+      {
+        "id": "deadline_compresses_inquiry",
+        "source": "engine_departure_deadline",
+        "target": "engine_investigation",
+        "function": "The departure narrows evidence-gathering time and makes the inquiry a decision under uncertainty."
+      },
+      {
+        "id": "deadline_raises_tension",
+        "source": "engine_departure_deadline",
+        "target": "reader_tension",
+        "function": "The stated launch deadline turns unresolved evidence into rising pressure."
+      },
+      {
+        "id": "inquiry_changes_decision",
+        "source": "engine_hypothesis_revision",
+        "target": "structure_clue_to_choice",
+        "function": "As evidence changes the leading explanation, it changes which response is justified before the launch."
+      },
+      {
+        "id": "deadline_limits_intervention",
+        "source": "engine_departure_deadline",
+        "target": "structure_explanation_consequence",
+        "function": "The launch makes the timing of the eventual explanation consequential without specifying the hazard or response."
+      },
+      {
+        "id": "structure_resolves_question",
+        "source": "structure_clue_to_choice",
+        "target": "structure_explanation_consequence",
+        "function": "The progression carries tested evidence into an explanation with a world-level consequence."
+      },
+      {
+        "id": "truth_requires_response",
+        "source": "structure_explanation_consequence",
+        "target": "theme_truth_in_world",
+        "function": "The answer matters through a response beyond private knowledge."
+      },
+      {
+        "id": "visible_reasoning_supports_fairness",
+        "source": "aesthetic_visible_evidence",
+        "target": "trope_fair_clues",
+        "function": "Readable evidence presentation lets the reader evaluate deductions alongside the protagonist."
+      },
+      {
+        "id": "reader_tracks_inference",
+        "source": "trope_fair_clues",
+        "target": "reader_tension",
+        "function": "The reader can test the current explanation as uncertainty rises."
+      }
+    ],
+    "phases": [
+      {
+        "id": "phase_shared_record",
+        "title": "The record can be trusted",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "Establish what the chart is expected to explain before its reliability is challenged."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Give the reader a baseline for judging the chart's later discrepancy."
+          }
+        ],
+        "reader_experience": "Orient to the chart's stated importance without resolving the mystery.",
+        "aesthetic": "Make the baseline and its limits legible.",
+        "narrative_function": "Establish why a harbor wind chart could matter before the winter ferry launches; do not invent the chart's specific operating rules.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_discrepancy",
+        "title": "A discrepancy opens the inquiry",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "Make an apparent alteration or error testable through evidence."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Turn the chart from background information into an answerable problem."
+          }
+        ],
+        "reader_experience": "Curiosity and tension begin as reliability becomes uncertain.",
+        "aesthetic": "Show the discrepancy without prematurely naming its cause.",
+        "narrative_function": "Give the investigation a concrete evidentiary focus while keeping deliberate action, dangerous choice, and mistaken record available as readings.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_competing_accounts",
+        "title": "Accounts are tested",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "Let clues narrow or reorder more than one fair explanation."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_competing_readings"
+              }
+            ],
+            "structural_function": "Use deduction and correction to advance rather than accumulating untested clues."
+          }
+        ],
+        "reader_experience": "The reader can compare interpretations while the answer remains uncertain.",
+        "aesthetic": "Separate evidence from inference and make reversals retrospectively fair.",
+        "narrative_function": "Change the live explanation as clues support or contradict it; retain the premise's unresolved causal alternatives.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_departure_window",
+        "title": "The launch becomes a decision boundary",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "Make the current best explanation matter to a bounded response."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Convert incomplete knowledge into pressure to decide before the stated launch."
+          }
+        ],
+        "reader_experience": "Tension rises as clues narrow the explanations while the opportunity to intervene may close.",
+        "aesthetic": "Compress the decision window while keeping the hazard, action, and cost open.",
+        "narrative_function": "Connect clue interpretation to a consequential choice about what incomplete evidence justifies before the winter-ferry launch; do not invent the hazard or what happens if no action is taken.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "phase_explanation_consequence",
+        "title": "An answer changes what can be done",
+        "order": 4,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "genre_mystery",
+            "basic_emotions": [],
+            "trope_functions": [
+              "Pay off the evidence with an explanation that changes the available response."
+            ],
+            "trope_function_refs": [
+              {
+                "function_index": 0,
+                "trope_node_id": "trope_fair_clues"
+              }
+            ],
+            "structural_function": "Resolve the investigative question and carry its truth into an explicit consequence."
+          }
+        ],
+        "reader_experience": "Earn intellectual resolution while leaving the moral meaning answerable through action.",
+        "aesthetic": "Make the explanation traceable to prior clues and the consequence visible.",
+        "narrative_function": "Let the eventual account explain how the record became unreliable and who or what is responsible, then trace the chosen response to why that truth matters in the world.",
+        "transition": "The explanation constrains what can still be corrected, disclosed, or acted on after the decision window.",
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Is the chart's unreliability caused by a culprit, a dangerous choice, or a mistaken record?",
+      "What specific world-level outcome makes the chart's truth matter before the ferry launches?",
+      "What option or obligation, if any, becomes unavailable at the launch?"
+    ],
+    "open_question_ids": [
+      "q-cause-of-unreliability",
+      "q-world-level-consequence",
+      "q-deadline-function"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "deadline_as_causal_pressure",
+        "interpretation": "This proposal treats the stated winter-ferry launch as a subordinate causal pressure, not only a pacing marker, because the vision requires the pressure to be answered in the world.",
+        "affects": [
+          "engine_investigation",
+          "engine_departure_deadline",
+          "structure_clue_to_choice"
+        ],
+        "consequences": "The investigation culminates in a decision about acting on incomplete evidence before departure; the particular hazard, response, and cost remain open.",
+        "alternative": "The deadline may only bound the inquiry's pace, while the chart's larger world-level consequence remains elsewhere in the story.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [],
+    "complex_emotions": [],
+    "genre_contracts": [
+      {
+        "genre_node_id": "genre_mystery",
+        "role": "governing",
+        "emotion_target_ids": [],
+        "complex_emotion_ids": [],
+        "trope_functions": [
+          "Clue logic: evidence should narrow or qualify the live explanations.",
+          "Clever deduction: the eventual account should follow from evidence already made legible.",
+          "Competing explanations: deliberate alteration, dangerous choice, and mistaken record should remain distinguishable until supported evidence resolves them."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "trope_fair_clues"
+          },
+          {
+            "function_index": 1,
+            "trope_node_id": "trope_fair_clues"
+          },
+          {
+            "function_index": 2,
+            "trope_node_id": "trope_competing_readings"
+          }
+        ],
+        "narrative_engine": "Investigate a chart's unreliability through fair clues, revise causal explanations, and reach an answer whose consequence must be faced before the ferry launches. The exact chart mechanics and hazard are undecided.",
+        "structural_pattern": "Baseline for trust -> discrepancy -> fair tests of competing accounts -> deadline-compressed response -> evidence-grounded explanation with a world-level consequence.",
+        "aesthetic_strategies": [
+          "Keep evidence distinct from inference so the reader can reason along.",
+          "Let urgency grow from the stated launch deadline and changing evidence, not concealed facts.",
+          "Make the eventual explanation retrospectively fair without preselecting which causal alternative is true."
+        ],
+        "payoff_expectations": [
+          "Explain how the chart became unreliable and identify who or what is responsible, to the extent supported by the eventual author-selected answer.",
+          "Show why the truth matters outside private understanding while preserving the author's unresolved choice about its meaning."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  }
+}

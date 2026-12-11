@@ -1,0 +1,54 @@
+artifact_id: chapter_08:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_08
+  revision: 1
+  content_hash: sha256:3b5955a2949291f7d8fb0eeeabecfc01210db659c74c08cbdebb6ee9412c1586
+source_chapter_prose:
+  path: chapters/08/final.md
+  exists: true
+  content_hash: sha256:56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a
+  title: '# Chapter 8'
+source_scenes:
+- scene_id: leave-the-question-bounded
+  expression_candidate_id: leave-the-question-bounded:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:2fa380f6d32b55c8be962695e48745d71bb43e26313b793eccd8103b8ff9ea85
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:8b14417a62cd0abaf9cc963cbae6fd8e1cf500b793cbd5d32808bb336bfd54c0
+  freshness: fresh
+  review_state: none
+- scene_id: compare-maps-once
+  expression_candidate_id: compare-maps-once:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:5a1e6be53c8e551d6ab04ae9252fedfc332b5181329617537091b01bfd4737a5
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:0235a6313d43d9192d3ac6afeb6773194b25a2a796fdc6be1a1f9e8daae4a409
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- leave-the-question-bounded
+- compare-maps-once
+section_map:
+- section_id: chapter_08:title
+  kind: chapter_title
+- section_id: leave-the-question-bounded
+  kind: scene
+  expression_revision: 1
+- section_id: compare-maps-once
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:a84764f569c33e618e35cc3b3b2f7738a1eb98210d4e957ecc2fb90bf2bc3375
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T07:16:38.883865+00:00'
+accepted_by: delegated-simulated-author-Codex

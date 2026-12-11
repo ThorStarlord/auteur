@@ -1,0 +1,44 @@
+candidate_id: chapter-02-investigation-commitment:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: chapter-02-investigation-commitment
+  revision: 2
+  content_hash: sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c
+  path: chapters\02\scenes\chapter-02-investigation-commitment.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: human-authored
+  provider: null
+  model: null
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:77dc15136234bda18d17cb4430f5956804f6684a190d63721c37fe6e97cb2b2f
+generated_at: '2026-12-08T21:14:31.291143+00:00'
+accepted_at: '2026-12-08T21:14:31.435095+00:00'
+accepted_by: author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: revalidated
+  by: simulated_author
+  at: '2026-12-08T21:37:55.661358+00:00'
+  source_revision: 2
+  source_hash: sha256:33068df0286882cf00ab29bc804b8bbb16997533c753ae38c07e8669fde1c91c
+realization_evidence: {}
+rejection: null
+reviewed_source: null

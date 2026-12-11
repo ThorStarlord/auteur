@@ -1,0 +1,40 @@
+candidate_id: keep-the-gates-separate:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: keep-the-gates-separate
+  revision: 1
+  content_hash: sha256:08c55437911d342f1c8e0b28da647cd80013c20393ab8d0c0ed0ac95c5090ad5
+  path: chapters\21\scenes\keep-the-gates-separate.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: null
+  model: null
+  configuration_hash: sha256:401dafeb90047307983ccf377bbb999e3f50d69de9e30800305b121952a5d180
+expression_constraints:
+  pov: Davin
+  tense: past
+  narrative_distance: close
+  voice_id: null
+  target_effect: Keep the local result separate from a historical note owned by another
+    group.
+  content_boundaries: []
+content_hash: sha256:de6ecd5d2021ef130e8aae346a883012d96f6d787171d9da32aa457104f16d32
+generated_at: '2026-12-06T21:38:47.864169+00:00'
+accepted_at: '2026-12-06T21:39:40.649131+00:00'
+accepted_by: delegated-simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

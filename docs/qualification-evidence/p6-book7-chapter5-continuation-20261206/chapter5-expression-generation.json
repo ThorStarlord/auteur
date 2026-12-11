@@ -1,0 +1,55 @@
+{
+  "source_head": "00e1213cfb07070f4dfc84ebfa6f18b66af7fe14",
+  "executor_kind": "host-agent",
+  "provider_called": false,
+  "generations": [
+    {
+      "scene_id": "establish-the-baseline",
+      "command": "python -m auteur.cli expression generate chapters/05/scenes/establish-the-baseline.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter5-continuation-20261206\\scene-prose-inputs\\establish-the-baseline.md --pov Mara --tense past --narrative-distance close --target-effect Establish the two physical references and the limited conditions before pressure changes. --executor-kind host-agent",
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/establish-the-baseline.md",
+      "stdout": {
+        "path": "chapter5-expression-establish-the-baseline-generate.stdout.txt",
+        "bytes": 35,
+        "sha256": "74e3613a41ad9b1d7adbbf6ea3dfb02c89696382804f5a91a3a729d0a242693c"
+      },
+      "stderr": {
+        "path": "chapter5-expression-establish-the-baseline-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "repeat-the-loaded-reading",
+      "command": "python -m auteur.cli expression generate chapters/05/scenes/repeat-the-loaded-reading.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter5-continuation-20261206\\scene-prose-inputs\\repeat-the-loaded-reading.md --pov Davin --tense past --narrative-distance close --target-effect Make the repeated pressure-phase difference legible without claiming its mechanical cause. --executor-kind host-agent",
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/repeat-the-loaded-reading.md",
+      "stdout": {
+        "path": "chapter5-expression-repeat-the-loaded-reading-generate.stdout.txt",
+        "bytes": 38,
+        "sha256": "7811dfdd3adaf9e4e6ee3cc33c613f50cee09f91553d4c0660ae3987d80c59c7"
+      },
+      "stderr": {
+        "path": "chapter5-expression-repeat-the-loaded-reading-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    },
+    {
+      "scene_id": "close-the-window",
+      "command": "python -m auteur.cli expression generate chapters/05/scenes/close-the-window.yaml --text-file H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\docs\\qualification-evidence\\p6-book7-chapter5-continuation-20261206\\scene-prose-inputs\\close-the-window.md --pov Mara --tense past --narrative-distance close --target-effect Close the one-time access window and preserve the observation limits in the shared record. --executor-kind host-agent",
+      "returncode": 0,
+      "text_input": "scene-prose-inputs/close-the-window.md",
+      "stdout": {
+        "path": "chapter5-expression-close-the-window-generate.stdout.txt",
+        "bytes": 29,
+        "sha256": "ac9842de76aa46003c4e2128ab84cce2ba68d8ef6311b93c382a0a400b779a1f"
+      },
+      "stderr": {
+        "path": "chapter5-expression-close-the-window-generate.stderr.txt",
+        "bytes": 246,
+        "sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3"
+      }
+    }
+  ]
+}

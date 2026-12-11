@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-m",
+    "auteur.cli",
+    "workflow",
+    "next",
+    "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+    "--json"
+  ],
+  "gathered_at": "2026-12-09T07:17:56.340791+00:00",
+  "source_commit": "1acfb9b03d5f0d84c5ddbefdc06bacea3ddcbf47",
+  "exit_code": 0,
+  "stderr": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\universe\\constraints.py:27: UserWarning: Field name \"schema\" in \"StructuredConstraint\" shadows an attribute in parent \"BaseModel\"\n  class StructuredConstraint(BaseModel):\n",
+  "result": {
+    "action": "WorkflowAction(label='Continue with Chapter 16', command='auteur plan render blueprint.yaml 16', authority=<AuthorityLevel.READ_ONLY: 'read_only'>, description='Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.', auto_executable=False)",
+    "executed": false,
+    "alerts": [],
+    "action_details": {
+      "label": "Continue with Chapter 16",
+      "command": "auteur plan render blueprint.yaml 16",
+      "authority": "read_only",
+      "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions.",
+      "auto_executable": false
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "chapter_projection": {
+    "chapter_index": 8,
+    "chapter_accepted": true,
+    "outline_sha256": "sha256:3b5955a2949291f7d8fb0eeeabecfc01210db659c74c08cbdebb6ee9412c1586",
+    "chapter_sha256": "56f99dc6e62a3eab508aeb846a0296a5f061b8dd43731d43e595ed0d1ff3379a",
+    "scenes": [
+      {
+        "scene_id": "scene_08_01",
+        "source_scene_id": "leave-the-question-bounded",
+        "projection_scene_id": "leave-the-question-bounded",
+        "plan": {
+          "scene_id": "leave-the-question-bounded",
+          "pov_character": "Inez Vale",
+          "location": "shared courtyard threshold",
+          "summary": "Inez writes that the public comparison supports a local turn in the air while leaving the exact motion and instrument limits attached to the record. When Nessa is present by her own choice, Inez invites her once to compare hand-drawn weather maps over tea; Nessa accepts without discussing her career or agreeing to further work.",
+          "key_events": [
+            "Inez records the visible location-based explanation without expanding it into a claim about every gust or measurement.",
+            "Inez keeps the map, comparison conditions, and remaining limits in her own notebook.",
+            "Inez makes one invitation to compare maps over tea.",
+            "Nessa freely accepts the single invitation; no follow-up task or recurring arrangement is proposed."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "understanding",
+              "before": "the courtyard and vane disagree for an unresolved reason",
+              "after": "the parapet can turn local air; the bounded observation has limits"
+            },
+            {
+              "character": "Inez Vale",
+              "field": "relationship_with_Nessa",
+              "before": "neighborly exchange with one chosen observation",
+              "after": "one accepted invitation to meet as peers around shared curiosity"
+            },
+            {
+              "character": "Nessa Flores",
+              "field": "career_intention",
+              "before": "undecided and private",
+              "after": "undecided and private"
+            }
+          ],
+          "arc_advancements": [
+            {
+              "character": "Inez Vale",
+              "milestone_touched": null,
+              "delta_pct": null
+            },
+            {
+              "character": "Nessa Flores",
+              "milestone_touched": null,
+              "delta_pct": null
+            }
+          ],
+          "estimated_tension": 4,
+          "emotional_tone": "recognition with bittersweet restraint"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      },
+      {
+        "scene_id": "scene_08_02",
+        "source_scene_id": "compare-maps-once",
+        "projection_scene_id": "compare-maps-once",
+        "plan": {
+          "scene_id": "compare-maps-once",
+          "pov_character": "Inez Vale",
+          "location": "public tea room",
+          "summary": "Inez and Nessa compare the hand-drawn maps they each choose to bring, noticing how a shared place can be represented from different positions without making either person responsible for the difference. They finish the tea and part warmly without scheduling another meeting, leaving their separate choices open.",
+          "key_events": [
+            "Nessa brings only what she chooses to share; neither map is treated as a complete measurement.",
+            "The women compare perspectives without making Nessa an investigator, source, or continuing collaborator.",
+            "They part after this single meeting with no future date or shared assignment."
+          ],
+          "character_state_changes": [
+            {
+              "character": "Inez Vale",
+              "field": "relationship_with_Nessa",
+              "before": "one accepted invitation pending",
+              "after": "one completed peer meeting around shared curiosity"
+            },
+            {
+              "character": "Nessa Flores",
+              "field": "agency",
+              "before": "choosing whether and what to share",
+              "after": "has shared only what she chose and remains free of obligation"
+            }
+          ],
+          "arc_advancements": [],
+          "estimated_tension": 3,
+          "emotional_tone": "bittersweet recognition"
+        },
+        "status": "draft",
+        "scene_status": "draft",
+        "health": "valid",
+        "freshness": "unknown",
+        "candidate": null
+      }
+    ],
+    "author_acceptance_required": true
+  },
+  "handoffs": [
+    {
+      "chapter_index": 8,
+      "scene_id": "scene_08_01",
+      "command_id": "book11-chapter08-scene_08_01-realization-v3-prepare-20261210",
+      "request_id": "scene_08_01-book11-chapter08-scene_08_01-realization-v3-prepare-20261210:5052586deb26718b",
+      "request_sha256": "5052586deb26718b00b9fd5cd557ef26476bd53bf8a6c57fd68dd6e5d71918a8",
+      "request_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-v3-prepare-20261210.request.json",
+      "response_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-v3-prepare-20261210.response.json",
+      "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_08_01 from the exact request at .auteur/beginner/scene_realization/chapter-08/scene_08_01/book11-chapter08-scene_08_01-realization-v3-prepare-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+    },
+    {
+      "chapter_index": 8,
+      "scene_id": "scene_08_02",
+      "command_id": "book11-chapter08-scene_08_02-realization-v3-prepare-20261210",
+      "request_id": "scene_08_02-book11-chapter08-scene_08_02-realization-v3-prepare-20261210:8e3d1880efef7616",
+      "request_sha256": "8e3d1880efef7616e302404cc440b364fe0dd5e2fa7aa1f56898c4244c6b37c5",
+      "request_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-v3-prepare-20261210.request.json",
+      "response_path": ".auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-v3-prepare-20261210.response.json",
+      "agent_message": "Develop a reviewable Layer 3 Scene Realization for scene_08_02 from the exact request at .auteur/beginner/scene_realization/chapter-08/scene_08_02/book11-chapter08-scene_08_02-realization-v3-prepare-20261210.request.json. Return one HostAgentResponse bound to the request id and SHA. Do not accept the Scene; Auteur will show the candidate for author review."
+    }
+  ]
+}

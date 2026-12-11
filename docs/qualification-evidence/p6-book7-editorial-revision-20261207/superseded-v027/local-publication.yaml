@@ -1,0 +1,90 @@
+snapshot_id: pub_a4af1f38d223283e
+artifact_type: book_publishing_snapshot
+authority: derived
+lifecycle: published
+source_book:
+  book_expression_id: book_01:accepted_v027
+  revision: 27
+  content_hash: sha256:7085bcf05e8160cd49b1f201b85f589fbad54162a502ccad3b5733b053792032
+title: The Gate at Low Tide
+author: Unknown Author
+chapters:
+- id: chapter_01
+  position: 1
+  title: Chapter 1
+- id: chapter_02
+  position: 2
+  title: Chapter 2
+- id: chapter_03
+  position: 3
+  title: Chapter 3
+- id: chapter_04
+  position: 4
+  title: Chapter 4
+- id: chapter_05
+  position: 5
+  title: Chapter 5
+- id: chapter_06
+  position: 6
+  title: Chapter 6
+- id: chapter_07
+  position: 7
+  title: Chapter 7
+- id: chapter_08
+  position: 8
+  title: Chapter 8
+- id: chapter_09
+  position: 9
+  title: Chapter 9
+- id: chapter_10
+  position: 10
+  title: Chapter 10
+- id: chapter_11
+  position: 11
+  title: Chapter 11
+- id: chapter_12
+  position: 12
+  title: Chapter 12
+- id: chapter_13
+  position: 13
+  title: Chapter 13
+- id: chapter_14
+  position: 14
+  title: Chapter 14
+- id: chapter_15
+  position: 15
+  title: Chapter 15
+- id: chapter_16
+  position: 16
+  title: Chapter 16
+- id: chapter_17
+  position: 17
+  title: Chapter 17
+- id: chapter_18
+  position: 18
+  title: Chapter 18
+- id: chapter_19
+  position: 19
+  title: Chapter 19
+- id: chapter_20
+  position: 20
+  title: Chapter 20
+- id: chapter_21
+  position: 21
+  title: Chapter 21
+- id: chapter_22
+  position: 22
+  title: Chapter 22
+- id: chapter_23
+  position: 23
+  title: Chapter 23
+- id: chapter_24
+  position: 24
+  title: Chapter 24
+- id: chapter_25
+  position: 25
+  title: Chapter 25
+reproducibility:
+  auteur_version: 1.0.0
+  markdown_it_version: '0'
+  python_implementation: cpython

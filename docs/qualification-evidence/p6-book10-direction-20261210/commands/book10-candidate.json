@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "book_number": 10,
+  "title": "The Glass Hour",
+  "function": {
+    "id": "book-function",
+    "text": "Develop the accepted late-day light-stripe mystery through a fair, repeatable optical test while keeping resident privacy, Nessa's independent work choice, and the new connection with Inez within the limits set by the accepted Direction.",
+    "refs": [
+      {
+        "kind": "source_item",
+        "id": "series-book-direction-10-b73debb7b0db"
+      },
+      {
+        "kind": "series_node",
+        "id": "local_mystery_engine"
+      },
+      {
+        "kind": "series_node",
+        "id": "resident_choice_theme"
+      }
+    ],
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "question": "Can a plain card reproduce the stripe's path at the same solar angle, showing that sunlight through ribbed courtyard glass and the stair rail explains it without any person crossing?",
+    "pressure": "The stripe appears to reach a locked door, so unsupported suspicion could damage trust. The test must rely on the light and fixed geometry, never on who uses the landing. Nessa's interview and any move remain her decisions; Inez joins only by invitation."
+  },
+  "inherited": [
+    {
+      "id": "direction-boundaries",
+      "text": "The accepted Book 10 Direction selects sunlight reflected through ribbed courtyard glass and the stair rail as the light's cause, with a plain card reproducing its path at the same solar angle. It keeps Nessa's career decision hers, calls for one further meeting chosen by both without a standing obligation, and rules out resident tracking or a surveillance explanation.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted"
+    }
+  ],
+  "engines": [
+    {
+      "id": "optical-stripe-engine",
+      "text": "A late-day stripe seems to cross the lobby toward a locked door. Nessa tests the visible path with a plain card at the same solar angle; reproducing it through the ribbed courtyard glass and stair rail explains the stripe without identifying a person.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_glass_hour_direction"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "At the same late hour, a stripe appears to cross the lobby toward a locked door.",
+      "choice": "Nessa compares the stripe with a plain card at the same solar angle, without observing or recording residents.",
+      "consequence": "The same path can be reproduced by light reflected through the ribbed courtyard glass and stair rail.",
+      "changed_state": "A worrying but ambiguous image becomes an explainable local optical pattern; no watcher or culprit is implied."
+    },
+    {
+      "id": "independent-interview-engine",
+      "text": "Nessa prepares for her interview by deciding what she wants to ask, while leaving whether she accepts a role or moves unresolved.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "The interview brings a possible work change into Nessa's present.",
+      "choice": "Nessa decides what she wants to ask on her own terms.",
+      "consequence": "Her preparation expresses an independent choice without becoming evidence for the mystery or a test of her friendship.",
+      "changed_state": "Nessa's work trajectory remains hers, and its outcome stays open."
+    },
+    {
+      "id": "bounded-connection-engine",
+      "text": "Inez and Nessa choose one further meeting together. Inez may share a question without taking authority over Nessa's motives, and the meeting creates no continuing duty.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "condition": "The Book 9 dinner left a possible connection, not an agreement or recurring plan.",
+      "choice": "Both choose one further meeting for that occasion.",
+      "consequence": "They have room for a more candid conversation while each retains control of what to share.",
+      "changed_state": "The connection can change through mutual choice without the Book settling its long-term form."
+    }
+  ],
+  "agents": [
+    {
+      "id": "nessa-agent",
+      "text": "Nessa wants to understand the recurring lobby light while preparing for a job interview on her own terms. She does not want work or moving to become a test of her friendship.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "name": "Nessa Flores",
+      "name_source": {
+        "kind": "source_item",
+        "id": "series-book-direction-10-b73debb7b0db"
+      }
+    },
+    {
+      "id": "inez-agent",
+      "text": "Inez joins the light inquiry only by invitation and learns to share a question without treating curiosity as authority over another person's motives.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "name": "Inez Vale",
+      "name_source": {
+        "kind": "source_item",
+        "id": "series-book-direction-10-b73debb7b0db"
+      }
+    }
+  ],
+  "choice": {
+    "id": "fair-test-choice",
+    "text": "Use the accepted card test as the working route for the optical mystery; keep its exact clue order and presentation open.",
+    "refs": [
+      {
+        "kind": "source_item",
+        "id": "series-book-direction-10-b73debb7b0db"
+      },
+      {
+        "kind": "series_node",
+        "id": "fair_time_clue"
+      }
+    ],
+    "attribution": "agent_proposed",
+    "epistemic_status": "asserted",
+    "options": [
+      {
+        "id": "matched-angle-card",
+        "text": "At the same solar angle, use a plain card to reproduce the stripe's path without anyone crossing.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "series-book-direction-10-b73debb7b0db"
+          }
+        ],
+        "attribution": "derived",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "fixed-mark-comparison",
+        "text": "Compare the stripe with fixed lobby and stair edges across a small set of matched late-day observations, without photographing people.",
+        "refs": [],
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical"
+      }
+    ],
+    "chosen_option_id": "matched-angle-card",
+    "costs_kept_visible": [
+      {
+        "id": "angle-limits-test",
+        "text": "A matched-angle test explains this geometry at the observed time; by itself it does not establish how the light behaves at every hour or season.",
+        "refs": [],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      },
+      {
+        "id": "weather-may-delay-test",
+        "text": "Cloud or a changing solar angle may delay a repeat. The story can leave the exact test sequence open rather than inventing a convenient observation.",
+        "refs": [],
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted"
+      }
+    ],
+    "transformation": {
+      "id": "test-transformation",
+      "text": "Move from reading the stripe as a sign of a person's presence to testing a repeatable physical path, without collecting information about residents.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted"
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "light-mystery-closed",
+      "text": "The local mystery resolves when a plain card at the same solar angle reproduces the stripe, showing sunlight reflected through ribbed courtyard glass and the stair rail. The result explains the light without a watcher, a culprit, or resident data.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "fair_time_clue"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_glass_hour_direction"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "closure": true
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "optical-evidence-extends-practice",
+      "text": "The Series' bounded evidence practice extends from records and maintenance evidence to a distinct optical mechanism. The light is tested by fixed geometry rather than by counting or identifying residents.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_node",
+          "id": "fair_time_clue"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "changes"
+    },
+    {
+      "id": "privacy-choice-preserved",
+      "text": "Residents' movements and private reasons stay outside the explanation; Nessa's work and possible move remain her choice.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "preserves"
+    },
+    {
+      "id": "relationship-obligation-avoided",
+      "text": "One mutually chosen further meeting may deepen candor, but it establishes no recurring care, verification, or coordination role.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "kind": "preserves"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "later-choice-remains-open",
+      "text": "A later Book may continue Nessa's work or her connection with Inez if new accepted Series planning warrants it; neither outcome is required by this Book.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "kind": "enabled"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "shared-space-test-access",
+      "text": "The card test can be made from a currently permitted shared-space position without entering a private area or recording residents.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "resident_choice_theme"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "reversal": "If permission or safe access is not current, do not conduct the test there; re-establish permission through the existing owner or keep the practical test unresolved."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "surveillance-interpretation",
+      "text": "Treat the stripe's apparent path toward a locked door as evidence that someone is watching residents.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "rejected",
+      "title": "A watcher explains the stripe",
+      "status": "hypothetical",
+      "rationale": "The image alone cannot establish a person or motive, and the accepted Direction requires a repeatable optical explanation that protects privacy."
+    },
+    {
+      "id": "career-outcome-as-proof",
+      "text": "Make Nessa accept or decline the job to prove what she feels about Inez.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "rejected",
+      "title": "The interview decides the relationship",
+      "status": "hypothetical",
+      "rationale": "This would take Nessa's career choice away from her and turn a chosen meeting into pressure, contrary to the accepted Direction."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "exact-light-clue-sequence",
+      "text": "Which visible panel edge and stair angle best let Nessa reproduce the path, and in what order should the reader see those clues?",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "interview-outcome",
+      "text": "Whether Nessa accepts the role, declines it, or reconsiders the move remains open; the Book need not settle the outcome.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    },
+    {
+      "id": "invitation-and-relationship-ending",
+      "text": "The exact invitation and conversation for the one further meeting, and the longer-term relationship outcome, remain open.",
+      "refs": [
+        {
+          "kind": "source_item",
+          "id": "series-book-direction-10-b73debb7b0db"
+        },
+        {
+          "kind": "series_node",
+          "id": "book10_character_choice_boundary"
+        }
+      ],
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved"
+    }
+  ],
+  "open_author_decisions": [],
+  "typed_edges": [
+    {
+      "id": "edge-stripe-sets-up-test",
+      "source": "optical-stripe-engine",
+      "target": {
+        "kind": "book_element",
+        "id": "fair-test-choice"
+      },
+      "dependency": "sets_up",
+      "function": "The apparent stripe motivates a bounded test of the reflected light path."
+    },
+    {
+      "id": "edge-test-pays-off-mystery",
+      "source": "fair-test-choice",
+      "target": {
+        "kind": "book_element",
+        "id": "light-mystery-closed"
+      },
+      "dependency": "pays_off",
+      "function": "The repeated card result supplies the optical explanation."
+    },
+    {
+      "id": "edge-choice-protects-residents",
+      "source": "fair-test-choice",
+      "target": {
+        "kind": "series_node",
+        "id": "resident_choice_theme"
+      },
+      "dependency": "pressures",
+      "function": "The test must remain legible without observing or recording residents."
+    },
+    {
+      "id": "edge-career-keeps-agency",
+      "source": "independent-interview-engine",
+      "target": {
+        "kind": "series_node",
+        "id": "book10_character_choice_boundary"
+      },
+      "dependency": "depends_on",
+      "function": "The interview thread preserves Nessa's independent choice and leaves its outcome open."
+    },
+    {
+      "id": "edge-meeting-transforms-connection",
+      "source": "bounded-connection-engine",
+      "target": {
+        "kind": "series_node",
+        "id": "book10_character_choice_boundary"
+      },
+      "dependency": "transforms",
+      "function": "A further meeting can change candor without creating a standing obligation."
+    }
+  ]
+}

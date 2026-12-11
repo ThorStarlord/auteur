@@ -1,0 +1,33 @@
+{
+  "invocation": "python -m auteur.cli",
+  "argv": [
+    "plan",
+    "render",
+    "blueprint.yaml",
+    "8",
+    "--project",
+    "."
+  ],
+  "returncode": 0,
+  "project_root": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_head": "7b669eb1f8e5df0025096d5819bebf567c2411ac",
+  "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+  "python_version": "3.14.5",
+  "stdout_encoding": "cp1252",
+  "stdout_bytes": 14600,
+  "stdout_sha256": "6adbcfaaefc17555ecffc4b4a8abfcce25b9cfeab0f2a0842a523f94e9b748cb",
+  "stderr_bytes": 246,
+  "stderr_sha256": "f84046671ee2e732c20080fed308151b7c22873ac3b7e670ff914a7a148562e3",
+  "writes_outline": false,
+  "project_unchanged": true,
+  "continuity_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "accepted_prior_chapter_count": 7
+}

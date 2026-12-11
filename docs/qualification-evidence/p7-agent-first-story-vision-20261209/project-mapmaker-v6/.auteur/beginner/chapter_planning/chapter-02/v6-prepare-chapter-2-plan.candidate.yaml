@@ -1,0 +1,53 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: At the crossing festival, the mapmaker records questions about the
+  chart's blank stretch, then checks dated marks without turning absence into an explanation.
+scenes:
+- scene_id: festival-board
+  pov_character: Mapmaker
+  location: crossing festival boards
+  summary: Neighbors ask whether the blank stretch means the route changed. The mapmaker
+    records the question and leaves its cause and any danger unclaimed.
+  key_events:
+  - Record the question as unanswered.
+  - Keep the missing mark distinct from a claim about a route change.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 4
+  emotional_tone: wonder under uncertainty
+- scene_id: dated-records
+  pov_character: Mapmaker
+  location: coastal chart room
+  summary: The mapmaker compares the dated marks already available, copies only the
+    points the record supports, and keeps the unsupported stretch open.
+  key_events:
+  - Find only partial support in the available dated records.
+  - Retain an open space for the unsupported segment.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 5
+  emotional_tone: careful uncertainty
+arc_pushes:
+- The mapmaker moves from a private copy to handling a public question without claiming
+  an explanation.
+contract_compliance:
+- rule: Preserve the author-stated unknowns
+  how_honored: The chart's cause and the sibling's private need remain open.
+- rule: Use only evidence-supported route information
+  how_honored: The mapmaker copies supported marks and leaves the unsupported stretch
+    open.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 5
+thematic_reinforcement: Questions can be made public while explanations remain provisional.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: v6-prepare-chapter-2-plan
+  request_id: chapter-02-plan-v6-prepare-chapter-2-plan:26c90a32e79ad918
+  request_sha256: 26c90a32e79ad918b836660d97165fe9a41a1b81d5de372329df9fd6edf29bcb
+  source_fingerprint: 437c48a386fa7c595178eab736dd1549e4c1846442a42024e9337f4ac988d504
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md

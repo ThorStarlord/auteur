@@ -1,0 +1,39 @@
+candidate_id: held-window:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: held-window
+  revision: 1
+  content_hash: sha256:5133717390edf8d8a53cadc809f6c1fdf005a48f9bab3dfcfb20059159252881
+  path: chapters\12\scenes\held-window.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:007dd90a0d5638d42e4bd9d17824f4a234b796853e6ea000c46e4b1046e9b6c6
+generated_at: '2026-12-08T04:18:40.965607+00:00'
+accepted_at: '2026-12-08T04:19:12.021851+00:00'
+accepted_by: simulated_author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

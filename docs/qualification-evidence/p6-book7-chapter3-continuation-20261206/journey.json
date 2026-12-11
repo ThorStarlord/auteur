@@ -1,0 +1,197 @@
+{
+  "responsibility": "Continue the disposable Book 7 through Chapter 3 using the accepted Blueprint and existing Chapter/Scene/Expression/Book owners.",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "code_commit": "2697905cfbedb42f067b2864fca9d979977391ab",
+    "captured_source_head": "bd35aebf89d67e32ef5cd362acd5c5b0892c58ab",
+    "base_main": "005e8edc132a70408d1cb81759a9ca1e3c50072a",
+    "pull_request": "https://github.com/ThorStarlord/auteur/pull/703"
+  },
+  "project": {
+    "path": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+    "disposable": true,
+    "snapshot": "book7-project",
+    "title": "The Gate at Low Tide",
+    "planned_chapters": 25,
+    "source_module": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py",
+    "python_version": "3.14",
+    "cli_entrypoint": "C:\\Users\\Admin\\AppData\\Roaming\\Python\\Python314\\Scripts\\auteur.exe",
+    "package_import_identity": "H:\\GithubRepositories\\auteur\\.worktrees\\series-book7-20261206\\src\\auteur\\__init__.py"
+  },
+  "predecessor": "docs/qualification-evidence/p6-book7-chapter2-continuation-20261206/journey.json",
+  "chapter3": {
+    "outline": {
+      "path": "book7-project/chapters/03/outline.yaml",
+      "bytes": 5057,
+      "sha256": "988d665fe52055ad979ce873eee0f3a8b0f46b4e2a3004eb85e46a31ba6df677",
+      "owner_command": "auteur state accept chapters/03/outline.yaml --type chapter_outline",
+      "artifact_id": "chapter_03",
+      "lifecycle": "accepted",
+      "authority": "canonical",
+      "freshness": "fresh",
+      "health": "valid",
+      "content_hash": "sha256:98db6e94565e9d300101a548a943dab85b424953c1bf1878515bfae1df5b0fdb",
+      "cartographer_validation": "PASS",
+      "state_check": {
+        "exit_code": 0,
+        "errors": 0,
+        "warnings": 9,
+        "info": 3
+      }
+    },
+    "authoring": {
+      "outline_source": "host-agent response to actual rendered Cartographer prompt; not an external model call",
+      "scene_count": 3
+    },
+    "scenes": [
+      {
+        "scene_id": "compare-the-register",
+        "realization": {
+          "path": "chapters/03/scenes/compare-the-register.yaml",
+          "bytes": 1297,
+          "sha256": "e0d44983eb3f36484ac1587eea430ecc69c4e68f3bfd4f3f923770b9682039f6",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:43ca60a033bfb80f95291a7f85cc4ebeb88af3b8b7bc3355c201e68c8271902b"
+        },
+        "expression": {
+          "candidate_id": "compare-the-register:prose_v001",
+          "path": "chapters/03/scenes/compare-the-register/prose_v001.md",
+          "bytes": 1949,
+          "sha256": "1e8c5dd8caaa0ae14ccf83cd64826e0ffaef116624781d897a19ccc532d705f8",
+          "word_count": 340,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:dbb0dca724eed2cbd94379b06edf5813b14c8deb08e59682affa4e8e09a86be2",
+          "validation_findings": []
+        }
+      },
+      {
+        "scene_id": "test-the-wording",
+        "realization": {
+          "path": "chapters/03/scenes/test-the-wording.yaml",
+          "bytes": 1272,
+          "sha256": "483be8d9cae32f20f752c05e7c430bfaa165f98357b6a81896089442668882d9",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:f07edba35e9fa91e9353dd6a704e051c30a6044296d8fc46d97b504f07208c1d"
+        },
+        "expression": {
+          "candidate_id": "test-the-wording:prose_v001",
+          "path": "chapters/03/scenes/test-the-wording/prose_v001.md",
+          "bytes": 1894,
+          "sha256": "4f89f12a707df65b0a48f2e5ef7c61acac799b73ed85b8b8a5fdb0d0ad89280d",
+          "word_count": 325,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:29e5b8071b135ba905c0e0aeb11f3819b9acded2302f3283eb8ee673cc982747",
+          "validation_findings": []
+        }
+      },
+      {
+        "scene_id": "separate-the-evidence",
+        "realization": {
+          "path": "chapters/03/scenes/separate-the-evidence.yaml",
+          "bytes": 1510,
+          "sha256": "59c35f06c1be57b290ecefa5ea70c67d77266a4f312751c54c82b0e96d798826",
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "freshness": "fresh",
+          "health": "valid",
+          "content_hash": "sha256:32f61b43ddb53feefe66860a417d1ada119f70ae4f478790aa2cbfaf90261cfa"
+        },
+        "expression": {
+          "candidate_id": "separate-the-evidence:prose_v001",
+          "path": "chapters/03/scenes/separate-the-evidence/prose_v001.md",
+          "bytes": 1976,
+          "sha256": "613228ab35486188cf54d0a3e69f86f62083c9fbb7648417573e9be30c3ec5e1",
+          "word_count": 329,
+          "lifecycle": "accepted",
+          "authority": "canonical",
+          "accepted_by": "delegated-simulated-author",
+          "content_hash": "sha256:82a3f16fac1c4c2271ba0a7fadd49cdf3eff85b516102627d5a5e192c88d8a9a",
+          "validation_findings": []
+        }
+      }
+    ],
+    "chapter_expression": {
+      "artifact_id": "chapter_03:expression_v001",
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "accepted_by": "delegated-simulated-author",
+      "content_hash": "sha256:bc3e0a7dfcb97485730d85e3052f28e423fc560ddbf5c321b88af2a68d4a2cd2",
+      "content_path": "chapters/03/expression/chapter_v001.md",
+      "bytes": 6177,
+      "sha256": "6259f85be3d2166a5fc091a847b78543024e86dd176cedf7d40d62e790838091",
+      "word_count": 1021,
+      "source_order": [
+        "compare-the-register",
+        "test-the-wording",
+        "separate-the-evidence"
+      ],
+      "validation_findings": []
+    }
+  },
+  "book_expression": {
+    "artifact_id": "book_01:expression_v003",
+    "revision": 3,
+    "lifecycle": "proposed",
+    "authority": "derived",
+    "freshness": "fresh",
+    "content_hash": null,
+    "chapter_ids": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03"
+    ],
+    "accepted": false,
+    "content_file": {
+      "path": "book7-project/book/expression/book_v003.md",
+      "bytes": 33231,
+      "sha256": "85349f94547438b7054bd730690abcb3a50f3f8e4e93347423e5a364763126ee"
+    }
+  },
+  "workflow_next": {
+    "command": "auteur workflow next . --json",
+    "exit_code": 0,
+    "label": "Continue with Chapter 4",
+    "next_command": "auteur plan render blueprint.yaml 4",
+    "description": "Use the accepted whole-story Structure to continue the next planned Chapter. Book reconciliation follows after all 25 planned Chapters have accepted expressions."
+  },
+  "product_status": {
+    "command": "auteur status --project . --json",
+    "planned_chapters": 25,
+    "accepted_scenes": 8,
+    "total_scenes": 8,
+    "drafting_complete": true,
+    "drafting_detail": "3 chapters with content",
+    "book_expression": "missing",
+    "book_accepted": false,
+    "book_completion": 0
+  },
+  "validation": {
+    "source_focused_matrix": {
+      "code_commit": "2697905cfbedb42f067b2864fca9d979977391ab",
+      "selected": 334,
+      "passed": 334,
+      "exit_code": 0,
+      "known_base_failure_excluded": "tests/test_story_state_manager.py::test_grouped_report_shows_layer_headers",
+      "baseline": "reproduced at 005e8edc132a70408d1cb81759a9ca1e3c50072a"
+    },
+    "ruff": "PASS on 14 changed Python files",
+    "outline_validation": "PASS; 0 state errors, 9 warnings, 3 information findings",
+    "manifest": "generated over captured bytes; subsequently verified against the committed Git blobs"
+  },
+  "limits": [
+    "Three of 25 planned Chapters have accepted Chapter Expressions.",
+    "The Book Expression from Chapters 1-3 is fresh and proposed, not accepted.",
+    "No Book completion, local export, Series import, full L3, human usability qualification, independent creative assessment, or release qualification was performed.",
+    "This disposable agent-authored journey does not establish C1-C12 jointly, C9/M5, or M6."
+  ]
+}

@@ -1,0 +1,44 @@
+artifact_id: separate-records
+artifact_type: scene_realization
+schema_version: 1
+revision: 1
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:7b33d02452c8661a815f23415472242c69a2f2ca67d160de63bca334647f68e7
+dependencies:
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_17
+  projected_hash: sha256:e6ffc9897df6966e7b0c3efa5d6cd895f37c0b7837dbcb0d164b7d0f7ae9289d
+  full_content_hash: sha256:2abfc6fe79ff96d981d95b9b7e8377d622525fde904231244526a65b21c9cafb
+  fields:
+  - chapters.chapter_17
+  revision: null
+- artifact_id: chapter_17
+  artifact_type: chapter_outline
+  path: chapters\17\outline.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:77b84ced1d62cc33d3a80ed739faaf1172b2eb70cf7d20ca9b5f65a8854f892f
+  full_content_hash: sha256:77b84ced1d62cc33d3a80ed739faaf1172b2eb70cf7d20ca9b5f65a8854f892f
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: null
+accepted_by: simulated-author
+rationale: Accept the source-bound Scene projection of the current accepted Chapter
+  17 plan.

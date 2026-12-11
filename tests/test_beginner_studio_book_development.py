@@ -18,10 +18,12 @@ import yaml
 
 from auteur.beginner.persistence import BeginnerConcurrencyError
 from auteur.beginner.studio_book_development import (
-    apply_book_revision, complete_book_revision, prepare_book_revision, preview_book_scope,
+    apply_book_revision, complete_book_revision, prepare_book_revision, prepare_initial_book_development,
+    preview_book_scope,
     project_book_development,
 )
 from auteur.beginner.studio_series_context import project_series_context
+import auteur.beginner.studio_series_context as studio_series_context
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.series.vertical_slice_models import BookDirection, SeriesDirection
@@ -91,9 +93,9 @@ def prepare(project: Path, **extra) -> dict:
     return prepare_book_revision(project, CANVAS, 24, payload)
 
 
-def fingerprint_outside_book(project: Path) -> dict:
+def fingerprint_outside_book(project: Path, number: int = 24) -> dict:
     """Every project file except this Book's own records and lock files."""
-    book = book_dir(project)
+    book = project / ".auteur/beginner/studio/canvases" / CANVAS / f"architecture/books/{number}"
     out = {}
     for path in sorted(project.rglob("*")):
         if path.is_file() and book not in path.parents and not path.name.endswith(".lock"):
@@ -149,6 +151,81 @@ def test_projection_includes_exact_verified_accepted_book_direction(tmp_path):
     assert projected["revision"] == 1 and projected["freshness"] == "current"
     assert projected["content_hash"].startswith("sha256:")
     assert projected["direction"]["identity"]["title"] == accepted.direction.identity.title
+
+
+def test_studio_can_start_a_later_book_from_current_intent_and_direction(tmp_path):
+    seed.seed_planned_later_book(tmp_path)
+    before = fingerprint_outside_book(tmp_path, 2)
+    context = project_series_context(tmp_path, CANVAS)
+    (planned,) = context["sources"]["planned_books"]["books"]
+    assert planned["state"] == "ready"
+    assert planned["book_number"] == 2
+    assert planned["intent"].startswith("Carry public access")
+    assert planned["history_sha256"]
+    assert planned["expected_context"]["accepted_book_direction_sha256"]
+    assert planned["intent_source"]["authority"] == "explicit_planning_intent_not_canon"
+
+    view = project_book_development(tmp_path, CANVAS, 2)
+    assert view["state"] == "no_book" and view["develop_context"]["state"] == "ready"
+    assert view["accepted_series_history"]["state"] == "current"
+    assert view["accepted_book_direction"]["freshness"] == "current"
+    assert fingerprint_outside_book(tmp_path, 2) == before
+    started = prepare_initial_book_development(
+        tmp_path, CANVAS, 2, {"expected_context": view["develop_context"]["expected_context"]}
+    )
+    assert started["state"] == "no_book" and started["phase"] == "awaiting_coding_agent"
+    assert started["pending"]["operation"] == "develop"
+    packet = json.loads(started["request"]["user"])
+    assert packet["accepted_series_history"]["planning_intent"]["intent"].startswith("Carry public access")
+    assert packet["accepted_book_direction"]["direction"]["book_number"] == 2
+    assert not (tmp_path / ".auteur/beginner/studio/canvases" / CANVAS / "architecture/books/2/current.json").exists()
+    assert fingerprint_outside_book(tmp_path, 2) == before
+
+
+def test_ready_planned_book_reuses_current_history_projection(monkeypatch, tmp_path):
+    seed.seed_planned_later_book(tmp_path)
+    history_projection_calls = []
+    original = studio_series_context.book_accepted_series_history
+
+    def counted_history_projection(store, book_number):
+        history_projection_calls.append(book_number)
+        return original(store, book_number)
+
+    monkeypatch.setattr(
+        studio_series_context,
+        "book_accepted_series_history",
+        counted_history_projection,
+    )
+
+    result = project_series_context(tmp_path, CANVAS)
+    (planned,) = result["sources"]["planned_books"]["books"]
+
+    assert planned["state"] == "ready"
+    assert history_projection_calls == []
+    assert planned["history_sha256"] == planned["expected_context"][
+        "accepted_series_history_sha256"
+    ]
+
+
+def test_initial_book_prepare_refuses_a_direction_changed_since_it_was_read(tmp_path):
+    seed.seed_planned_later_book(tmp_path)
+    view = project_book_development(tmp_path, CANVAS, 2)
+    service = SeriesVerticalSliceService(tmp_path)
+    current_direction = service.load_accepted_book_direction(2)
+    assert current_direction is not None
+    revised_identity = current_direction.direction.identity.model_copy(
+        update={"title": current_direction.direction.identity.title + " (revised)"}
+    )
+    proposal = service.propose_book_direction(
+        current_direction.direction.model_copy(update={"identity": revised_identity})
+    )
+    service.accept_book_direction(proposal.proposal_id, accepted_by="test author")
+
+    with pytest.raises(BeginnerConcurrencyError, match="changed since you read it"):
+        prepare_initial_book_development(
+            tmp_path, CANVAS, 2, {"expected_context": view["develop_context"]["expected_context"]}
+        )
+    assert project_book_development(tmp_path, CANVAS, 2)["state"] == "no_book"
 
 
 def test_the_whole_loop_through_the_owner_and_its_cli_changes_only_the_book(project):

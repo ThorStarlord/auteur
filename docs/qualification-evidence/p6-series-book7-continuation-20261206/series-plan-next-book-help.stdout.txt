@@ -1,0 +1,15 @@
+usage: auteur series journey plan-next-book [-h] --book BOOK [--intent INTENT]
+                                            [--relevance SELECTION-TOKEN]
+                                            project
+
+positional arguments:
+  project
+
+options:
+  -h, --help            show this help message and exit
+  --book BOOK
+  --intent INTENT       Plain-language current Book-N planning intent
+                        (repeated planning).
+  --relevance SELECTION-TOKEN
+                        Accepted-fact selection token to treat as a relevance
+                        trigger. Repeatable; requires --intent.

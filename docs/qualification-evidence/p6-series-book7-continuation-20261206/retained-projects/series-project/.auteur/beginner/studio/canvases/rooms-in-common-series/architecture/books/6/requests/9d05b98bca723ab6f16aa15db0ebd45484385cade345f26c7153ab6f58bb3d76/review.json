@@ -1,0 +1,724 @@
+{
+  "authority": "working_revision_review_not_acceptance",
+  "request_sha256": "9d05b98bca723ab6f16aa15db0ebd45484385cade345f26c7153ab6f58bb3d76",
+  "book_number": 6,
+  "baseline": {
+    "request_sha256": "80871ea5702d725a846eeaa0ddad0f5696a5b74800d2b2be722cb564d4fdddc1",
+    "content_sha256": "6b14f433b175201075f3a03073b6c582916f00701480af69ce09eba462f6f1af",
+    "revision_number": 0
+  },
+  "revision_number": 1,
+  "mode": "holistic",
+  "instruction": "Revise the working Book 6 architecture against the current Book 6 direction, refreshed accepted Series history, and the newly selected Series decision. Connect the three relevant accepted Book 5 facts: the interval-labeled public count with a separately dated invitation; the ended one-week offer and declined next interval; and Ren can confirm posted dates only when asked but cannot establish consent or future availability. Carry the Book 6 mystery and distinct Inez, Nessa, and Ren trajectories as provisional proposal. Keep Series author decisions unresolved and do not adopt a canonical Series ending.",
+  "permitted_ids": null,
+  "changes": {
+    "added": [
+      {
+        "id": "inh-book5-record-and-witness-limits",
+        "collection": "inherited",
+        "references": []
+      }
+    ],
+    "changed": [
+      {
+        "id": "choice-recording-rule",
+        "collection": "choice",
+        "classification": "interpretive",
+        "fields_changed": [
+          "text"
+        ],
+        "before_text": "A noncanonical working choice for how the current arc's record can make future coverage depend on a fresh dated offer. It explores Series decision book-6-next-decision-08b94dcd120842f5913230ae4d4213cf; it is not an accepted Book Direction or a Series ending.",
+        "after_text": "A noncanonical working choice for how the current arc?s record can make future coverage depend on a fresh dated offer. It explores Series decision book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd; it is not an accepted Book Direction or a canonical Series ending."
+      },
+      {
+        "id": "engine-fresh-offer-boundary",
+        "collection": "engines",
+        "classification": "interpretive",
+        "fields_changed": [
+          "changed_state",
+          "condition",
+          "consequence",
+          "new_possibility",
+          "text"
+        ],
+        "before_text": "A fair inquiry into what the shared rota can establish about the interval after the one-week offer expires. The current arc closes when the record distinguishes an ended offer, a declined interval, and an open invitation without naming the resident.",
+        "after_text": "A fair inquiry into why an uncovered open square and a separate later invitation are read as one promise. Resolve the discrepancy from dated public evidence without naming the resident or treating private consent as suspicious."
+      },
+      {
+        "id": "fn-close-interval-arc",
+        "collection": "function",
+        "classification": "interpretive",
+        "fields_changed": [
+          "pressure",
+          "question",
+          "text"
+        ],
+        "before_text": "This working Book asks how the shared building can show what a later interval is actually covered by, without letting an ended offer renew itself or exposing the resident who made it.",
+        "after_text": "This provisional Book asks why an uncovered open square on the dated rota is being read as the same thing as a separate later invitation, and how the shared record can distinguish them without identifying the resident."
+      },
+      {
+        "id": "res-interval-record",
+        "collection": "local_resolution",
+        "classification": "interpretive",
+        "fields_changed": [
+          "text"
+        ],
+        "before_text": "Conditional Book closure: evidence establishes that the earlier offer ended Sunday, the next interval was declined, and no future coverage follows from either. The record then distinguishes those periods and keeps the later invitation unpromised. The exact presentation remains an author decision.",
+        "after_text": "Conditional Book closure: fair evidence distinguishes the dated interval covered by the earlier offer, the next interval that was declined, the uncovered open square, and the separate later invitation. The record keeps the resident unnamed and the invitation unpromised. The precise clue and presentation remain open; this proposal does not settle the Series owner?s shared-practice questions."
+      },
+      {
+        "id": "trans-record-boundary",
+        "collection": "choice.transformation",
+        "classification": "interpretive",
+        "fields_changed": [
+          "text"
+        ],
+        "before_text": "Provisionally replace any rolling total that can look current by itself with interval-specific status; a future interval receives coverage only from its own fresh dated offer, and the later invitation remains outside the coverage count.",
+        "after_text": "Provisionally replace any rolling total that can look current by itself with interval-specific status: each offer covers only its dated interval, an ended or declined interval stays closed, and the later invitation remains separate. Ren?s bounded Book 5 date check becomes evidence for a shared verification practice, not recurring personal duty."
+      }
+    ],
+    "removed": []
+  },
+  "preserved": {
+    "ids": [
+      "agent-rota-keepers",
+      "assume-record-can-protect-identity",
+      "cons-fresh-interval",
+      "cons-series-remains-open",
+      "cost-interval-detail",
+      "dec-later-invitation",
+      "dec-shared-practice",
+      "edge-choice-pays-off",
+      "edge-engine-pressures-choice",
+      "edge-history-pressures-engine",
+      "edge-resolution-transforms-series",
+      "inh-ended-offer-fact",
+      "inh-series-commitments",
+      "opt-current-status-only",
+      "opt-interval-rows",
+      "possibility-new-bounded-mystery",
+      "unresolved-trigger-and-clue"
+    ],
+    "count": 17
+  },
+  "unexpected_changes": [],
+  "dependency_implications": [
+    {
+      "from": "choice-recording-rule",
+      "to": "dec-shared-practice",
+      "relation": "reference",
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference"
+    },
+    {
+      "from": "res-interval-record",
+      "to": "dec-later-invitation",
+      "relation": "reference",
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference"
+    },
+    {
+      "from": "res-interval-record",
+      "to": "dec-shared-practice",
+      "relation": "reference",
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference"
+    },
+    {
+      "from": "trans-record-boundary",
+      "to": "dec-later-invitation",
+      "relation": "reference",
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference"
+    },
+    {
+      "from": "trans-record-boundary",
+      "to": "dec-shared-practice",
+      "relation": "reference",
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference"
+    }
+  ],
+  "consequence_candidates": [
+    {
+      "id": "edge-choice-pays-off",
+      "via": [
+        "choice-recording-rule",
+        "res-interval-record"
+      ],
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference",
+      "reason": "unchanged element references an element this revision changed; inspect whether it still holds"
+    },
+    {
+      "id": "edge-engine-pressures-choice",
+      "via": [
+        "choice-recording-rule",
+        "engine-fresh-offer-boundary"
+      ],
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference",
+      "reason": "unchanged element references an element this revision changed; inspect whether it still holds"
+    },
+    {
+      "id": "edge-resolution-transforms-series",
+      "via": [
+        "res-interval-record"
+      ],
+      "classification": "mechanical_link",
+      "basis": "explicit_book_reference",
+      "reason": "unchanged element references an element this revision changed; inspect whether it still holds"
+    }
+  ],
+  "series_consequences": [
+    {
+      "series_node_id": "bounded_public_record",
+      "cited_by": [
+        "choice-recording-rule",
+        "inh-book5-record-and-witness-limits"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "local_mystery_engine",
+      "cited_by": [
+        "engine-fresh-offer-boundary",
+        "fn-close-interval-arc"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "offer_interval_thread",
+      "cited_by": [
+        "edge-resolution-transforms-series",
+        "engine-fresh-offer-boundary",
+        "fn-close-interval-arc",
+        "inh-book5-record-and-witness-limits",
+        "res-interval-record",
+        "trans-record-boundary"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "resident_choice_theme",
+      "cited_by": [
+        "engine-fresh-offer-boundary"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    }
+  ],
+  "author_decisions": [
+    {
+      "decision_id": "dec-later-invitation",
+      "touched_by": [
+        "res-interval-record",
+        "trans-record-boundary"
+      ],
+      "status": "remains_author_reserved"
+    },
+    {
+      "decision_id": "dec-shared-practice",
+      "touched_by": [
+        "choice-recording-rule",
+        "res-interval-record",
+        "trans-record-boundary"
+      ],
+      "status": "remains_author_reserved"
+    }
+  ],
+  "question_associations": {
+    "added": [],
+    "removed": [],
+    "retained": [],
+    "authority": "association_only",
+    "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+  },
+  "authority_changes": [],
+  "unresolved_effects": [
+    {
+      "id": "fn-close-interval-arc",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    }
+  ],
+  "withdrawal": null,
+  "responsibility": {
+    "delegated": {
+      "book_number": 6,
+      "question": "What fair evidence shows that an open square is uncovered time while a later invitation remains only a possibility?",
+      "pressure": "The current Book 6 direction centers a fair mystery in the difference between an uncovered square and an open later invitation. The Series owner history says Book 5 labeled each public count by interval and dated invitations separately; the anonymous one-week offer ended Sunday and the next interval was declined; Ren can confirm posted dates only when asked, not consent or future availability. The selected Series planning choice closes this current arc while keeping the accepted Series ongoing. The proposal must not turn the invitation into coverage, expose identity or reason, or make Ren a standing verifier."
+    },
+    "deliverable": {
+      "advanced": true,
+      "advanced_ids": [
+        "choice-recording-rule",
+        "fn-close-interval-arc",
+        "res-interval-record"
+      ],
+      "local_resolution_count": 1
+    },
+    "alternative_responsibilities_added": [],
+    "alternative_responsibility_total": 0,
+    "note": "The delegated Book deliverable is its function, choice and local resolution. An alternative responsibility is a direction discovered while doing that work; adding one is reported, and it is never by itself a reason to abandon the Book."
+  },
+  "applicable": true,
+  "applied": false,
+  "note": "Mechanical references are dependencies to inspect, not evidence of a narrative contradiction. This is a working proposal. It changes no Series, accepted, or intention state.",
+  "candidate": {
+    "schema_version": 1,
+    "book_number": 6,
+    "title": "The Open Interval",
+    "function": {
+      "id": "fn-close-interval-arc",
+      "text": "This provisional Book asks why an uncovered open square on the dated rota is being read as the same thing as a separate later invitation, and how the shared record can distinguish them without identifying the resident.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "local_mystery_engine"
+        },
+        {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        {
+          "kind": "source_item",
+          "id": "book-6-direction"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "interpretation": null,
+      "question": "What fair evidence shows that an open square is uncovered time while a later invitation remains only a possibility?",
+      "pressure": "The current Book 6 direction centers a fair mystery in the difference between an uncovered square and an open later invitation. The Series owner history says Book 5 labeled each public count by interval and dated invitations separately; the anonymous one-week offer ended Sunday and the next interval was declined; Ren can confirm posted dates only when asked, not consent or future availability. The selected Series planning choice closes this current arc while keeping the accepted Series ongoing. The proposal must not turn the invitation into coverage, expose identity or reason, or make Ren a standing verifier."
+    },
+    "inherited": [
+      {
+        "id": "inh-series-commitments",
+        "text": "For this provisional Book proposal, carry the accepted Series commitments: resolve each local mystery from evidence available in the story; do not villainize consensual care; bound access by purpose and interval; preserve resident choice and privacy. Accepted sources are series-direction revision 1 and Book 1-5 Directions (Book 4 revision 2). This Book's use is an agent working interpretation, not new accepted canon.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "local_mystery_engine"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "inh-ended-offer-fact",
+        "text": "The Series owner's accepted fact realization-bundle-rooms-in-common-book-5-count-for-this-week revision 1, fact book5-anonymous-offer-window, states: the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open. Keep the resident unnamed and do not infer a reason, renewal, or future availability from this fact.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      },
+      {
+        "id": "inh-book5-record-and-witness-limits",
+        "text": "The Series owner?s current accepted history for Book 6 carries three Book 5 facts: book5-window-labeled-count says each public count names its interval and the next invitation date is separate; book5-anonymous-offer-window says the anonymous one-week offer ended Sunday, the resident declined the next interval, and a later invitation remains open; book5-ren-date-check-boundary says Ren can confirm posted dates when asked but cannot establish consent or future availability. Use these as constraints on this provisional inquiry. Do not infer identity, motive, coverage, renewal, or a standing duty.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "bounded_public_record"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null
+      }
+    ],
+    "engines": [
+      {
+        "id": "engine-fresh-offer-boundary",
+        "text": "A fair inquiry into why an uncovered open square and a separate later invitation are read as one promise. Resolve the discrepancy from dated public evidence without naming the resident or treating private consent as suspicious.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "local_mystery_engine"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "condition": "Book 5 distinguishes interval-labeled counts, an ended one-week offer, a declined next interval, and a separate later invitation. Ren may verify posted dates only when asked. Book 6 must reveal the difference between an uncovered square and an open invitation without relying on a resident identity, motive, or a standing personal verifier.",
+        "choice": "The working Book proposes an interval-specific record, while the exact shared practice remains subject to author review.",
+        "consequence": "If an old count or open-square mark is mistaken for coverage, a neighbor may wait for help never offered; if Ren?s limited date check is treated as proof of consent or recurring availability, the record pressures both him and the unnamed resident.",
+        "changed_state": "The provisional trajectory changes Inez from checking the time window before seeking identity to accepting the record?s limits as sufficient evidence; changes Nessa from leaving an uncertain total provisional to separating covered intervals, open squares, and open invitations; and changes the significance of Ren?s Book 5 date-check boundary from a personal favor into a reason to make verification legible in a shared record, without giving him a standing duty.",
+        "new_possibility": "A future offer may be recorded as a new dated choice. The later invitation remains unpromised, and any later Book can begin another bounded mystery without depending on this resident or treating the current arc as Series canon."
+      }
+    ],
+    "agents": [
+      {
+        "id": "agent-rota-keepers",
+        "text": "Neighbors maintaining the shared rota want its coverage record to be reliable but have no authority to promise another resident's help or explain a private decision. This is a collective role, not a new named character.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "series_node",
+            "id": "resident_choice_theme"
+          },
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "name": null,
+        "name_source": null
+      }
+    ],
+    "choice": {
+      "id": "choice-recording-rule",
+      "text": "A noncanonical working choice for how the current arc?s record can make future coverage depend on a fresh dated offer. It explores Series decision book-6-next-decision-6acdb5115e1a42a888d8d8cd7c11d7bd; it is not an accepted Book Direction or a canonical Series ending.",
+      "refs": [
+        {
+          "kind": "series_node",
+          "id": "bounded_public_record"
+        },
+        {
+          "kind": "source_item",
+          "id": "book-6-direction"
+        },
+        {
+          "kind": "book_element",
+          "id": "dec-shared-practice"
+        }
+      ],
+      "provenance": null,
+      "attribution": "agent_proposed",
+      "epistemic_status": "conditional",
+      "interpretation": null,
+      "options": [
+        {
+          "id": "opt-interval-rows",
+          "text": "Keep one public row per interval: an offer covers only its dated interval; ended or declined intervals remain closed; a later invitation is visibly separate and is not coverage.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "bounded_public_record"
+            },
+            {
+              "kind": "book_element",
+              "id": "dec-shared-practice"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "interpretation": null
+        },
+        {
+          "id": "opt-current-status-only",
+          "text": "Show only the current interval's verified coverage status, with no public history rows; keep ended and declined intervals outside the current display.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "bounded_public_record"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "hypothetical",
+          "interpretation": null
+        }
+      ],
+      "chosen_option_id": "opt-interval-rows",
+      "costs_kept_visible": [
+        {
+          "id": "cost-interval-detail",
+          "text": "More dated rows make the board harder to scan and require clear labels for ended, declined, open, and covered intervals; the gain is a fairer visible trail that does not depend on identity.",
+          "refs": [
+            {
+              "kind": "series_node",
+              "id": "bounded_public_record"
+            },
+            {
+              "kind": "book_element",
+              "id": "dec-shared-practice"
+            }
+          ],
+          "provenance": null,
+          "attribution": "agent_proposed",
+          "epistemic_status": "conditional",
+          "interpretation": null
+        }
+      ],
+      "transformation": {
+        "id": "trans-record-boundary",
+        "text": "Provisionally replace any rolling total that can look current by itself with interval-specific status: each offer covers only its dated interval, an ended or declined interval stays closed, and the later invitation remains separate. Ren?s bounded Book 5 date check becomes evidence for a shared verification practice, not recurring personal duty.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-shared-practice"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-later-invitation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null
+      }
+    },
+    "local_resolution": [
+      {
+        "id": "res-interval-record",
+        "text": "Conditional Book closure: fair evidence distinguishes the dated interval covered by the earlier offer, the next interval that was declined, the uncovered open square, and the separate later invitation. The record keeps the resident unnamed and the invitation unpromised. The precise clue and presentation remain open; this proposal does not settle the Series owner?s shared-practice questions.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          },
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-shared-practice"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-later-invitation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "closure": true
+      }
+    ],
+    "series_consequences": [
+      {
+        "id": "cons-fresh-interval",
+        "text": "If the author adopts a privacy-preserving interval practice, future coverage in this arc requires a fresh dated offer; the prior count does not renew itself.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "offer_interval_thread"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-shared-practice"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "changes"
+      },
+      {
+        "id": "cons-series-remains-open",
+        "text": "This planning choice closes the current offer arc in Book 6; it does not alter the accepted Series Direction's ongoing form. Any later Series work is separate and unpromised.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "local_mystery_engine"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-later-invitation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "preserves"
+      }
+    ],
+    "later_possibilities": [
+      {
+        "id": "possibility-new-bounded-mystery",
+        "text": "If the author later continues the accepted ongoing Series, a new Book may begin a distinct fair local mystery without treating this invitation as a promise or requiring this resident to offer again.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "local_mystery_engine"
+          },
+          {
+            "kind": "book_element",
+            "id": "dec-later-invitation"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "conditional",
+        "interpretation": null,
+        "kind": "enabled"
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "assume-record-can-protect-identity",
+        "text": "A reader-facing record can distinguish current coverage from ended, declined, and open intervals without identifying who offered care or why.",
+        "refs": [
+          {
+            "kind": "series_node",
+            "id": "bounded_public_record"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "interpretation": null,
+        "reversal": "Reverse this if a visible interval record exposes the resident or still makes an ended offer appear current; use another privacy-preserving way to verify coverage."
+      }
+    ],
+    "alternatives": [],
+    "unresolved": [
+      {
+        "id": "unresolved-trigger-and-clue",
+        "text": "The visible source does not establish the exact trigger for the Book 6 inquiry or the fair clue that reveals how the record is being read. Do not invent a named culprit, resident motive, or concrete scene to fill that gap.",
+        "refs": [
+          {
+            "kind": "source_item",
+            "id": "book-6-direction"
+          }
+        ],
+        "provenance": null,
+        "attribution": "agent_proposed",
+        "epistemic_status": "unresolved",
+        "interpretation": null
+      }
+    ],
+    "open_author_decisions": [
+      {
+        "id": "dec-shared-practice",
+        "text": "Leave this Series question unresolved for the author: Which shared practice best carries resident-controlled choice and privacy forward after the current offer arc is resolved?",
+        "refs": [],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null,
+        "series_question_index": 0,
+        "series_question_sha256": "026c933627a8b353b33c8a669039627b1b09dadd98ad328c31ab6166434ffebe",
+        "series_question_id": "q-shared-practice-after-resolution",
+        "series_question_version": "d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637"
+      },
+      {
+        "id": "dec-later-invitation",
+        "text": "Leave this Series question unresolved for the author: How can a later invitation remain genuinely open without the Series treating it as a promise or obligation?",
+        "refs": [],
+        "provenance": null,
+        "attribution": "derived",
+        "epistemic_status": "unresolved",
+        "interpretation": null,
+        "series_question_index": 1,
+        "series_question_sha256": "a3991078c7e361b3c0d02123ee4da2249557c81a32d3f7d43f5ca8c37b462388",
+        "series_question_id": "q-later-invitation-remains-open",
+        "series_question_version": "d949da1f75b618de34c7f6f82ce9cdd75ec535814fdd558f43a5e4d2ce934637"
+      }
+    ],
+    "typed_edges": [
+      {
+        "id": "edge-history-pressures-engine",
+        "source": "inh-ended-offer-fact",
+        "target": {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        "dependency": "pressures",
+        "function": "The ended offer and declined interval constrain the new Book's question."
+      },
+      {
+        "id": "edge-engine-pressures-choice",
+        "source": "engine-fresh-offer-boundary",
+        "target": {
+          "kind": "book_element",
+          "id": "choice-recording-rule"
+        },
+        "dependency": "pressures",
+        "function": "The boundary inquiry makes a current coverage rule necessary."
+      },
+      {
+        "id": "edge-choice-pays-off",
+        "source": "choice-recording-rule",
+        "target": {
+          "kind": "book_element",
+          "id": "res-interval-record"
+        },
+        "dependency": "pays_off",
+        "function": "The working record rule pays off the interval question, subject to author decision."
+      },
+      {
+        "id": "edge-resolution-transforms-series",
+        "source": "res-interval-record",
+        "target": {
+          "kind": "series_node",
+          "id": "offer_interval_thread"
+        },
+        "dependency": "transforms",
+        "function": "The proposal clarifies how the recurring offer thread may carry forward."
+      }
+    ]
+  },
+  "decision_versions": []
+}

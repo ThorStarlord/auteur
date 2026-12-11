@@ -284,18 +284,32 @@ def test_current_composed_candidate_routes_to_composed_review(tmp_path: Path) ->
     assert action.authority == AuthorityLevel.READ_ONLY
 
 
-def test_accepted_identity_continues_to_structure_unchanged(tmp_path: Path) -> None:
+def test_accepted_identity_without_blueprint_recommends_seed_before_diagnostics(tmp_path: Path) -> None:
     root = tmp_path / "accepted"
     _write_yaml(root / "story_identity.yaml", {"title": "Accepted Story"})
 
     stages = detect_stages(root)
-    actions = recommend_actions(stages)
+    actions = recommend_actions(stages, project_root=root)
 
     assert stages[0].is_complete
     assert stages[1].stage == WorkflowStage.STRUCTURE
     assert not stages[1].is_complete
-    assert actions[0].label == "Diagnose structure"
+    assert actions[0].label == "Seed blueprint from identity"
+    assert actions[0].command == "auteur blueprint seed story_identity.yaml --output blueprint.yaml"
+    assert not any(action.label == "Diagnose structure" for action in actions)
     assert all("story-discovery" not in action.command for action in actions)
+
+
+def test_invalid_existing_blueprint_recommends_diagnostics(tmp_path: Path) -> None:
+    root = tmp_path / "invalid-blueprint"
+    _write_yaml(root / "story_identity.yaml", {"title": "Accepted Story"})
+    (root / "blueprint.yaml").write_text("not: [valid", encoding="utf-8")
+
+    actions = recommend_actions(detect_stages(root), project_root=root)
+
+    assert actions[0].label == "Diagnose structure"
+    assert actions[0].command == "auteur structure diagnose blueprint.yaml"
+    assert not any(action.label == "Seed blueprint from identity" for action in actions)
 
 
 def test_dashboard_inherits_guided_workflow_front_door_label(tmp_path: Path) -> None:

@@ -1,0 +1,41 @@
+artifact_type: book_reconciliation_completion
+completion_id: book_completion_2513f1d26b7853d21d7d80cd7696b839
+authority: derived
+lifecycle: completed
+canonical: false
+source_inspection_id: inspection_20261207064901838673
+source_plan_id: book_application_set_015c39b0ff7b541b
+source_publication_id: book_publication_015c39b0ff7b541b
+source_recomposition_id: book_recomposition_book_publication_015c39b0ff7b541b
+source_comparison_id: book_comparison_44d7b1b00def25ced31f48db88d9ac46
+source_acceptance_id: book_acceptance_afba1ae696c6d13e2f7a8059f64c45c9
+accepted_book:
+  expression_id: book_01:accepted_v002
+  revision: 2
+  content_hash: sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1
+  pointer_id: accepted_book_pointer_8e4ac982d5be82df
+chapter_reconciliations:
+- chapter_id: chapter_01
+  reconciliation_id: null
+  status: 'completed (implicit: no delegated reconciliation needed)'
+book_owned_resolutions:
+- resolution: applied
+  candidate_id: book_candidate_7739b55c46dfc2f9f90fa943e934380c
+  accepted_source_id: book_accepted_title_v001_c407257c8088342f
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-journey-20261207-e0477a60\book-title-revised-marked.md
+  content_hash: sha256:7df5a2403813b5a4fb4d0f1e897a4ddd4afab9bf4b078bea56480778ae43fed1
+verification:
+  exact_match: true
+  residual_counts:
+    exact_match: 3
+    book_owned_residual: 0
+    chapter_owned_residual: 0
+    structural_residual: 0
+    marker_residual: 0
+    unresolved_residual: 0
+completed_at: '2026-12-07T06:51:09.873720+00:00'
+reason: Completed after the accepted title and Chapter were reconciled exactly.
+transformation:
+  id: expression.complete_book_reconciliation
+  version: 1

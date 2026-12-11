@@ -1,0 +1,63 @@
+Scene draft confirm-the-scope:prose_v001 (confirm-the-scope)
+Status: draft; freshness: fresh; review: none
+Recommended actions: accept the candidate; reject the candidate
+{
+  "metadata": {
+    "candidate_id": "confirm-the-scope:prose_v001",
+    "artifact_type": "expression_scene_prose",
+    "revision": 1,
+    "lifecycle": "draft",
+    "authority": "candidate",
+    "source_scene": {
+      "artifact_id": "confirm-the-scope",
+      "revision": 1,
+      "content_hash": "sha256:89cca18b854accd7e5835d7987301a5296aa99c34b604f2ba2572778e5e347cc",
+      "path": "chapters\\07\\scenes\\confirm-the-scope.yaml"
+    },
+    "transformation": {
+      "id": "realization.generate_expression",
+      "category": "generation",
+      "family": "knowledge_creation",
+      "version": 1
+    },
+    "executor": {
+      "kind": "host-agent",
+      "provider": null,
+      "model": null,
+      "configuration_hash": "sha256:2447aa8ca321bff621d9cfe908f74fd2d16bda3796fa74d982f336e282e8a340"
+    },
+    "expression_constraints": {
+      "pov": "Mara",
+      "tense": "past",
+      "narrative_distance": "close",
+      "voice_id": null,
+      "target_effect": "Begin a single scoped diagnostic visit without widening its authority or touching the gate setting.",
+      "content_boundaries": []
+    },
+    "content_hash": "sha256:b183a0a1d1ffe73a15094683f76942b5e8ca104895ad361d6207e168d1db393e",
+    "generated_at": "2026-12-06T18:10:47.895713+00:00",
+    "accepted_at": null,
+    "accepted_by": null,
+    "accepted_revision": null,
+    "validation_findings": [],
+    "review_state": "none",
+    "metadata_revision": 1,
+    "review_history": [],
+    "realization_evidence": {},
+    "rejection": null,
+    "reviewed_source": null
+  },
+  "status": {
+    "candidate_id": "confirm-the-scope:prose_v001",
+    "health": "valid",
+    "freshness": "fresh",
+    "lifecycle": "draft",
+    "review_state": "none",
+    "review_required": false,
+    "findings": [],
+    "recommended_actions": [
+      "accept the candidate",
+      "reject the candidate"
+    ]
+  }
+}

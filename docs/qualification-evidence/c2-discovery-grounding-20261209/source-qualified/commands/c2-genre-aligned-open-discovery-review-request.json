@@ -1,0 +1,12 @@
+{
+  "method": "POST",
+  "path": "/api/beginner/workspaces/workspace-c2-discovery-grounding-source-qualified/commands/open-review",
+  "payload": {
+    "workspace_id": "workspace-c2-discovery-grounding-source-qualified",
+    "expected_session_version": 5,
+    "command_id": "c2-genre-aligned-open-discovery-review",
+    "payload": {
+      "stage": "discover"
+    }
+  }
+}

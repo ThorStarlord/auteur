@@ -1,0 +1,22 @@
+id: watch-the-high-water
+chapter_id: chapter_10
+participants:
+- davin
+- mara
+pov_character_id: davin
+location: Harbor public path, flood-gate sightline
+goal: Observe whether the collar remains visibly aligned as the next tide rises and falls.
+opposition: The observation is from outside the service area and cannot verify the repair to the precision of a controlled test.
+turn: At peak water the collar remains visibly aligned with the fixed datum, and water stays short of the shared stores.
+decision: Davin records the interval as one natural-tide observation and does not claim a measured or lasting result.
+outcome: No visible collar shift appears from the public vantage point during this tide.
+knowledge:
+- Davin observed from the public path and did not operate the gate or enter the service area.
+- The collar remained visibly aligned with the fixed datum at the high-water interval.
+- Water receded without reaching the shared ground-floor stores.
+- The public observation does not establish long-term performance or a precise mechanical measurement.
+emotional_changes:
+- 'Davin: concerned that the repair result could be overstated or missed -> cautiously relieved by one visible natural-tide result while keeping its limits clear'
+arc_realizations:
+- Davin records one tide with its visible reference, interval, and limits.
+- Mara sees the stores remain dry through this high-water interval.

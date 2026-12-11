@@ -1,0 +1,49 @@
+{
+  "projection_status": "ready",
+  "canvas_id": "canvas-mxgq4h70-1",
+  "request_sha256": "99eaa6f3d2f6475dcc13a9b7c74c6dec26137768d8f1e4d6580f05fbe46d8bfb",
+  "candidate_node_ids": [
+    "mystery_contract",
+    "charts_wonder",
+    "unease_around_trust",
+    "earned_hope",
+    "negative_space",
+    "blank_route_trope",
+    "old_route_request_trope",
+    "recurring_chart_engine",
+    "festival_pressure_engine",
+    "chart_evidence_thread",
+    "trust_disclosure_thread",
+    "shared_knowledge_theme",
+    "pattern_to_choice_structure"
+  ],
+  "candidate_link_ids": [
+    "blank-route-feeds-chart-engine",
+    "old-request-renews-comparison",
+    "chart-engine-organizes-mystery",
+    "negative-space-shows-pattern",
+    "pattern-carries-wonder",
+    "concealment-creates-unease",
+    "festival-bounds-decision",
+    "evidence-thread-clarifies-uncertainty",
+    "request-tests-trust",
+    "sharing-enables-hope",
+    "theme-emerges-from-disclosure",
+    "structure-connects-evidence-and-choice",
+    "chart-marks-clarify-evidence"
+  ],
+  "summary": "The same governing Mystery now distinguishes recorded, provisional and blank route marks, so readers compare what the tide charts support without treating every blank as evidence of concealment. The chart-comparison engine and festival return horizon remain the same; the mapmaker still decides what to share before the next tide. Cause, intention and the wonder/unease/earned-hope progression remain open and intact.",
+  "open_question_ids": [
+    "q-chart-pattern-cause",
+    "q-sibling-route-need"
+  ],
+  "revision_chain_complete": true,
+  "revision_chain_request_count": 2,
+  "story_vision_unchanged": true,
+  "working_items": [
+    "Story Vision"
+  ],
+  "accepted_identity_exists": false,
+  "page_errors": [],
+  "applied_message": "Reviewed revision applied to working architecture only. Accepted story remains unchanged."
+}

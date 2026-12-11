@@ -1,0 +1,464 @@
+{
+  "authority": "working_revision_review_not_acceptance",
+  "request_sha256": "d48425e1e95b5153d5519e834f61d25d69d6bd052a544effbd9909dd18a9eb36",
+  "book_number": 11,
+  "baseline": {
+    "request_sha256": "d66686d47ff3d105dc2853e1d69645935d7984400dad6368292e133c288d1992",
+    "content_sha256": "b356055122e8742ce103adec6c35c70dccae9847c7e8028f14c5d3edfed4099c",
+    "revision_number": 0
+  },
+  "revision_number": 1,
+  "mode": "holistic",
+  "instruction": "Revise the complete Book 11 working architecture against the current accepted novella Direction and current Series architecture. Preserve the accepted title, core physical explanation, current Series commitments, and inherited Books 8–10. Keep this a compact fair-play Mystery with one physical clue chain and enough novella runway to establish the shared-building context, make the observation comparison intelligible, and realize one bounded change in Inez's judgment and neighbor relationship without adding parallel machinery. Keep all observation at ground level in the shared courtyard and adjoining public walkway; do not enter the roof, infer resident behavior, use private evidence, or add recording/monitoring. Preserve the accepted independent-choice boundaries for Inez and Nessa; do not settle whether Nessa participates or accepts an invitation. Keep the exact clue order, ending, chapter arrangement, and any unresolved observation decision open for subsequent Structure and author review. Do not revise Series Direction or resolve any Series open question.",
+  "permitted_ids": null,
+  "changes": {
+    "added": [],
+    "changed": [
+      {
+        "id": "bounded-public-comparison",
+        "collection": "choice",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "The working architecture favors a fair physical comparison within current permission, while leaving access and the observation sequence to later construction.",
+        "after_text": "The working architecture follows a ground-level comparison of the fixed courtyard ribbon and the hand-held public-walkway ribbon, while leaving the exact clue sequence and reader-facing pattern open."
+      },
+      {
+        "id": "clue-order-and-ending",
+        "collection": "unresolved",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "refs",
+          "text"
+        ],
+        "before_text": "This architecture does not select the exact clue order, reveal scene, chapter arrangement, or ending beat. Those remain for subsequent Book Structure and realization work.",
+        "after_text": "The first visible clue, the fair order for distinguishing vane fault, courtyard sheltering, and the parapet's local eddy, the observable pattern that earns recognition, the novella's chapter arrangement, and the ending beat remain open for later Structure and author review."
+      },
+      {
+        "id": "compare-permitted-points",
+        "collection": "choice.options",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "Inez compares the vane and ribbon at the specified public points, using a second rooftop observation only if current permission allows it.",
+        "after_text": "Compare the fixed courtyard ribbon with a hand-held ribbon on the adjoining public walkway, using the visible vane as a reference and never entering the roof."
+      },
+      {
+        "id": "current-roof-permission",
+        "collection": "unresolved",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "refs",
+          "text"
+        ],
+        "before_text": "The two public observation points are part of the accepted direction, but no one-time roof access grant is present in the current Series record. Confirm current permission before any rooftop observation; otherwise keep the case unresolved or develop a permitted alternative.",
+        "after_text": "The accepted Direction excludes roof entry. The exact sightlines and reader-legible measurements from the courtyard and adjoining public walkway remain for Structure; no rooftop permission is part of this Book."
+      },
+      {
+        "id": "discrepancy-to-local-explanation",
+        "collection": "choice.transformation",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "Inez's understanding shifts from treating an unexplained difference as a possible sign of interference to asking how the two observation points shape the air they measure. The explanation remains bounded to the comparison.",
+        "after_text": "Inez's understanding shifts from treating a mismatch as possible interference to asking how location changes what each ribbon measures; the conclusion stays local to the comparison."
+      },
+      {
+        "id": "function-11",
+        "collection": "function",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "pressure",
+          "refs",
+          "text"
+        ],
+        "before_text": "A compact, curiosity-led mystery lets Inez establish why the rooftop vane and courtyard ribbon seem to disagree. Its fair answer comes from comparing local air flows, and the investigation never treats a resident's identity, movements, or private reason as evidence.",
+        "after_text": "A compact novella mystery gives one fair physical clue chain room to establish the shared-building context, make the ground-level airflow comparison intelligible, and realize Inez's bounded change in judgment and neighbor connection. It does not use a resident's identity, movements, or private reason as evidence."
+      },
+      {
+        "id": "hold-the-discrepancy-open",
+        "collection": "choice.options",
+        "classification": "interpretive",
+        "fields_changed": [
+          "text"
+        ],
+        "before_text": "If a needed rooftop observation is not currently permitted, Inez records the mismatch without claiming the full cause and leaves the remaining comparison for a permitted opportunity.",
+        "after_text": "If the observable pattern does not support the parapet explanation, keep the cause unclaimed in the realized work rather than infer tampering or resident behavior."
+      },
+      {
+        "id": "independent-participation",
+        "collection": "engines",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "Nessa's possible participation is a separate choice from Inez's investigation. The case can proceed without turning Nessa's career question or response into a clue.",
+        "after_text": "Nessa freely chooses to share one public observation and later accepts one tea invitation after the mystery. These choices support a peer connection without making her career decision evidence or creating a future obligation."
+      },
+      {
+        "id": "inez",
+        "collection": "agents",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "name_source",
+          "refs",
+          "text"
+        ],
+        "before_text": "Inez wants to explain the vane and ribbon discrepancy without accusing a resident. She needs to compare what each permitted observation measures and keep the conclusion no broader than the evidence.",
+        "after_text": "Inez compares the fixed courtyard ribbon with the hand-held public-walkway ribbon, tests what each can establish, and keeps the conclusion no broader than the physical evidence."
+      },
+      {
+        "id": "inez-bounded-evidence-practice",
+        "collection": "inherited",
+        "classification": "mechanical",
+        "fields_changed": [
+          "refs"
+        ],
+        "before_text": null,
+        "after_text": null
+      },
+      {
+        "id": "inez-nessa-contact-bounded",
+        "collection": "inherited",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "The Book 9 dinner and Book 10 interview conversation remain separate, bounded past events. This proposal creates no standing plan or presumed later meeting.",
+        "after_text": "The Book 9 dinner and Book 10 interview conversation remain bounded history. The accepted Book 11 Direction adds one tea conversation around shared curiosity, with no scheduled future meeting or career disclosure."
+      },
+      {
+        "id": "local-airflow-discrepancy",
+        "collection": "engines",
+        "classification": "interpretive",
+        "fields_changed": [
+          "changed_state",
+          "choice",
+          "condition",
+          "consequence",
+          "interpretation",
+          "new_possibility",
+          "refs",
+          "text"
+        ],
+        "before_text": "A rooftop vane and a fixed ribbon in the sheltered courtyard appear to disagree. A neighboring parapet redirects the breeze into a local eddy, so the two points can measure different air flows without any tampering.",
+        "after_text": "The fixed ribbon in the sheltered courtyard and a temporary hand-held ribbon on the adjoining public walkway provide two ground-level observations; the visible vane is a reference, not a reason to enter the roof. The accepted explanation is a local eddy where the neighboring parapet redirects the breeze."
+      },
+      {
+        "id": "mystery-suspect-pool-fit",
+        "collection": "unresolved",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "refs",
+          "text"
+        ],
+        "before_text": "The accepted direction resolves the puzzle through physical evidence and names no human suspect. Before detailed Structure, reconcile the Mystery pack's suspect-pool expectation with this non-accusatory mechanism without inventing a resident suspect or turning private reasons into clues.",
+        "after_text": "The accepted Direction replaces human suspects with a compact pool of physical explanations. The fair order for distinguishing vane fault, courtyard sheltering, and the parapet's local eddy remains for Structure; do not use resident identity or private reasons as evidence."
+      },
+      {
+        "id": "nessa",
+        "collection": "agents",
+        "classification": "interpretive",
+        "fields_changed": [
+          "interpretation",
+          "name_source",
+          "refs",
+          "text"
+        ],
+        "before_text": "Nessa retains control of her still-open career choice and of any participation in the investigation. This proposal does not specify her answer, attendance, or a later meeting.",
+        "after_text": "Nessa chooses whether and how to share one public observation, then accepts one tea invitation after the mystery. Her career remains hers, and neither choice promises future contact."
+      },
+      {
+        "id": "nessa-career-choice-open",
+        "collection": "inherited",
+        "classification": "mechanical",
+        "fields_changed": [
+          "refs"
+        ],
+        "before_text": null,
+        "after_text": null
+      },
+      {
+        "id": "nessa-participation-and-contact",
+        "collection": "unresolved",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "refs",
+          "text"
+        ],
+        "before_text": "Nessa's degree of participation and any optional later meeting remain open. Do not infer an answer from her career choice or treat the possibility of contact as an obligation.",
+        "after_text": "The accepted Direction includes one public observation Nessa chooses to share and one tea invitation she accepts. How the realized scenes make her separate priority legible without using her private career choice remains open."
+      },
+      {
+        "id": "permission-may-limit-evidence",
+        "collection": "choice.costs_kept_visible",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "text"
+        ],
+        "before_text": "A permission boundary can delay or limit the comparison; that cost remains visible and cannot be solved by presuming access.",
+        "after_text": "Two ground-level observations may not make the physical pattern legible on their own; the work must not claim more than its visible evidence establishes."
+      },
+      {
+        "id": "realized-evidence-still-open",
+        "collection": "local_resolution",
+        "classification": "interpretive",
+        "fields_changed": [
+          "attribution",
+          "interpretation",
+          "refs",
+          "text"
+        ],
+        "before_text": "The architecture proposes a bounded explanation but does not yet provide realized observations. The scene-level order, permission confirmation, and exact evidence that will make the conclusion fair remain to be developed.",
+        "after_text": "The accepted physical explanation still needs a fair, observable pattern in the realized work. Its clue order, chapter arrangement, and ending remain for subsequent Structure and author review; no unsupported observation is supplied here."
+      },
+      {
+        "id": "two-observations-suffice",
+        "collection": "assumptions",
+        "classification": "interpretive",
+        "fields_changed": [
+          "refs",
+          "reversal",
+          "text"
+        ],
+        "before_text": "Two non-invasive observations at permitted points can make the local airflow difference intelligible without collecting information about residents.",
+        "after_text": "The fixed courtyard ribbon and hand-held public-walkway ribbon can make the local airflow difference intelligible without collecting information about residents."
+      }
+    ],
+    "removed": []
+  },
+  "preserved": {
+    "ids": [
+      "airflow-case-resolution",
+      "local-conclusion-only",
+      "nessa-joins-a-bounded-observation",
+      "nessa-keeps-a-separate-focus",
+      "optional-bounded-meeting",
+      "preserve-privacy-and-permission",
+      "protect-open-career-choice"
+    ],
+    "count": 7
+  },
+  "unexpected_changes": [],
+  "dependency_implications": [],
+  "consequence_candidates": [],
+  "series_consequences": [
+    {
+      "series_node_id": "book11_airflow_comparison",
+      "cited_by": [
+        "bounded-public-comparison",
+        "clue-order-and-ending",
+        "compare-permitted-points",
+        "current-roof-permission",
+        "hold-the-discrepancy-open",
+        "inez",
+        "local-airflow-discrepancy",
+        "permission-may-limit-evidence",
+        "realized-evidence-still-open",
+        "two-observations-suffice"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "book11_airflow_discrepancy",
+      "cited_by": [
+        "discrepancy-to-local-explanation",
+        "function-11",
+        "local-airflow-discrepancy",
+        "mystery-suspect-pool-fit"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "inez_evidence_practice",
+      "cited_by": [
+        "discrepancy-to-local-explanation",
+        "function-11",
+        "inez",
+        "inez-bounded-evidence-practice"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "inez_nessa_optional_contact",
+      "cited_by": [
+        "independent-participation",
+        "inez-nessa-contact-bounded",
+        "nessa",
+        "nessa-participation-and-contact"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "mystery_genre",
+      "cited_by": [
+        "clue-order-and-ending",
+        "function-11",
+        "mystery-suspect-pool-fit"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "nessa_open_career_choice",
+      "cited_by": [
+        "independent-participation",
+        "nessa",
+        "nessa-career-choice-open",
+        "nessa-participation-and-contact"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    },
+    {
+      "series_node_id": "resident_choice_theme",
+      "cited_by": [
+        "mystery-suspect-pool-fit",
+        "two-observations-suffice"
+      ],
+      "exists_in_series": true,
+      "basis": "explicit_series_reference",
+      "series_state": "unchanged",
+      "status": "inspection_recommended"
+    }
+  ],
+  "author_decisions": [],
+  "question_associations": {
+    "added": [],
+    "removed": [],
+    "retained": [],
+    "authority": "association_only",
+    "note": "An association records that an element engages a question. It does not establish that the element answers, settles, develops or inherits from the question, and it changes no element's authority."
+  },
+  "authority_changes": [],
+  "unresolved_effects": [
+    {
+      "id": "bounded-public-comparison",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "clue-order-and-ending",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "compare-permitted-points",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "current-roof-permission",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "discrepancy-to-local-explanation",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "function-11",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "hold-the-discrepancy-open",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "independent-participation",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "inez",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "inez-nessa-contact-bounded",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "local-airflow-discrepancy",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "mystery-suspect-pool-fit",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "nessa",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "nessa-participation-and-contact",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "permission-may-limit-evidence",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "realized-evidence-still-open",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    },
+    {
+      "id": "two-observations-suffice",
+      "note": "interpretive change with no recorded typed dependency; the representation does not establish its consequences"
+    }
+  ],
+  "withdrawal": null,
+  "responsibility": {
+    "delegated": {
+      "book_number": 11,
+      "question": "Why does the rooftop vane point differently from the sheltered courtyard ribbon, and what can those observations actually establish?",
+      "pressure": "The vane and courtyard ribbon appear to disagree, inviting a premature claim of fault or tampering. Inez must distinguish what the fixed courtyard ribbon and a hand-held public-walkway ribbon show, while keeping the explanation limited to the observed air flows."
+    },
+    "deliverable": {
+      "advanced": true,
+      "advanced_ids": [
+        "bounded-public-comparison",
+        "function-11",
+        "realized-evidence-still-open"
+      ],
+      "local_resolution_count": 2
+    },
+    "alternative_responsibilities_added": [],
+    "alternative_responsibility_total": 0,
+    "note": "The delegated Book deliverable is its function, choice and local resolution. An alternative responsibility is a direction discovered while doing that work; adding one is reported, and it is never by itself a reason to abandon the Book."
+  },
+  "applicable": true,
+  "applied": false,
+  "note": "Mechanical references are dependencies to inspect, not evidence of a narrative contradiction. This is a working proposal. It changes no Series, accepted, or intention state.",
+  "decision_versions": []
+}

@@ -1,0 +1,110 @@
+id: scene_08_02
+chapter_id: chapter_08
+status: ready
+narrative_position: 2
+story_time: later the same day
+temporal_relation:
+  parallel_with: []
+  follows_scene: scene_08_01
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+- station_clerk
+goal:
+  actor_id: iri
+  objective: establish what the related clarification notation says and what the harbor
+    master remembers
+  rationale: the inquiry has reached a record connected to his office
+opposition:
+  source_id: external
+  pressure: the notation records a request but not the station's answer, and the harbor
+    master's recollection stops at recognizing his initials
+  rationale: the record places a trusted person in the paper trail without proving
+    what he knew or did
+turn:
+  type: complication
+  event: A later notation asks for clarification of the duplicated crossing window
+    and bears initials the harbor master recognizes as his; he cannot recall the response
+    or any returned attachment.
+  impact: The harbor master's own recorded action becomes part of Iri's account, while
+    the chart's cause remains unproved.
+decision:
+  actor_id: iri
+  choice: record his identification of the initials separately from what the document
+    itself says
+  rationale: neither recognition nor missing memory can stand in for the station's
+    answer
+outcome:
+  result: partial
+  knowledge_added:
+  - The station log links a later request for clarification of the duplicated crossing
+    window to the packet reference.
+  - The harbor master identifies the initials as his but does not remember the response
+    or whether a revised table accompanied it.
+  knowledge_questioned: []
+  emotional_shifts:
+    iri: strained candor
+    harbor_master: uneasy
+  consequences:
+  - The related return-register reference becomes the next source to inspect.
+  - Iri must include the harbor master's documented request without treating it as
+    proof of alteration.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The routing index points to the North Signal Station winter log but does
+      not establish delivery.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The station log records an arrival but no identifiable receiver.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional:
+    caution:
+      state: alert
+      intensity: moderate
+      rationale: null
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The routing index points to the North Signal Station winter log but does
+      not establish delivery.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The station log contains a clarification request linked to the packet and
+      duplicated crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes the request initials as his but cannot recall
+      the response.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional:
+    caution:
+      state: guarded
+      intensity: high
+      rationale: Iri's trusted collaborator is now part of the recorded chain, though
+        no misconduct is established.
+realizes_arc_beats: []
+setups_created:
+- Check the station return-register reference at the harbor office.
+payoffs_triggered: []
+notes: Do not equate the request with chart alteration, approval, or receipt of a
+  revised table.
+tags:
+- investigation
+- trust
+- complication

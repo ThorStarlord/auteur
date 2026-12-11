@@ -1,0 +1,16 @@
+{
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "auteur_import_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-status-guidance-357d87c3b79648759441a82e03b9c7f1\\venv\\Lib\\site-packages\\auteur\\__init__.py",
+  "workspace_id": "workspace-installed-structure",
+  "session_version": 20,
+  "accepted_milestones": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ],
+  "identity_sha256": "ff22b2427c9f66346464217ccf7305a873b6542ac6cf542b51953b0b9c7a40b1",
+  "blueprint_sha256": "7d99f64ca6381c6d8794786ff2f32eefdf8ac6affa406a04e6adb187023a143d",
+  "prepared_request_path": ".auteur/beginner/chapter_generation/chapter-01/installed-discovery-chapter-01.request.json",
+  "prepared_request_sha256": "a4dc2f88a773b711ac47e42c5e2aef179a470cff3597905039ad5faccd51e4bb",
+  "next": "review the exact request and complete the existing Chapter owner with a source-bound response"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "p7-ch12-punctuation-repair-v1",
+  "chapter_index": 12,
+  "candidate_id": "chapter-12-p7-ch12-punctuation-repair-v1",
+  "source_fingerprint": "c8d383542b647e8a81d49e1c5ce7ea73599ee46c27ee83b138fc9ea6eed75783",
+  "request_id": "chapter-12-p7-ch12-punctuation-repair-v1:8e64eea3127f5cfc",
+  "request_sha256": "8e64eea3127f5cfc823e24003fb65103545faf7e0f51fdd4e8a60365005f182d",
+  "artistic_goal": "Repair only the source-text punctuation corruption: the prior Working revision already restores apostrophes and dialogue quotation marks where literal question marks were substituted. Preserve every word, paragraph, event, fact, decision, and unresolved meaning. Do not otherwise revise or normalize the chapter.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "73a52453c8e8d1321645f539b263ff971b5baae92fa6dd02f4fa5df687011c54",
+  "response_sha256": "56e7cdb82c3324d91b3e5c5426391e5f1ff8d4a8d1e6aba11452387108333d13",
+  "response_file": "p7-ch12-punctuation-repair-v1.response.json",
+  "provider": "host-agent/Codex host agent/GPT-6.2",
+  "elapsed_seconds": null
+}

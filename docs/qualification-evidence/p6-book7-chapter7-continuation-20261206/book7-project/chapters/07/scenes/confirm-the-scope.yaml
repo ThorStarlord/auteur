@@ -1,0 +1,22 @@
+id: confirm-the-scope
+chapter_id: chapter_07
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor flood gate, north service platform
+goal: Begin the authorized diagnostic visit without widening its scope.
+opposition: The gate's setting and attachment must remain untouched, while the new visit has a defined purpose and stop condition.
+turn: The qualified inspector confirms the signed one-visit scope before examining the collar and its attachment.
+decision: Mara reads the authorization aloud and asks Davin to record the start time and fixed datum.
+outcome: The inspection begins with the gate idle; no fastener, setting, or control is operated.
+knowledge:
+- Chapter 6's one-visit authorization applies to a qualified diagnostic inspection of the replaceable collar and its attachment.
+- The authorization permits no adjustment and creates no standing access.
+- The fixed datum is the named reference for the inspection record.
+emotional_changes:
+- 'Mara: guarded about a narrow inspection becoming an implied repair -> attentive to the written scope and ready to stop if it expands'
+- 'Davin: concern that the procedure may blur observation and permission -> confidence in recording the visit boundary before work begins'
+arc_realizations:
+- Mara begins a fresh diagnostic visit within its current scope rather than treating earlier access as standing permission.
+- Davin records the fixed datum and authorization before the observation.

@@ -1,0 +1,136 @@
+id: scene_06_03
+chapter_id: chapter_06
+status: ready
+narrative_position: 3
+story_time: after Iri records the ledger entry and the harbor master's recollection
+temporal_relation: null
+pov_character_id: iri
+participants:
+- iri
+- harbor_master
+goal:
+  actor_id: iri
+  objective: record the entry and recollection separately and follow the routing reference
+  rationale: keep a checkable account while continuing from a documented source
+opposition:
+  source_id: external
+  pressure: the receiving entry and recollection still do not reveal the packet contents
+    or whether it was reviewed
+  rationale: the route reference offers another source but not an answer
+turn:
+  type: decision
+  event: Iri copies the entry and recollection separately, and the harbor master agrees
+    to check the winter-series routing index.
+  impact: The inquiry has a next source while approval and the crossing decision remain
+    unresolved.
+decision:
+  actor_id: iri
+  choice: record each source's limits and continue to the referenced index
+  rationale: a routing reference can guide the search without proving the packet's
+    contents
+outcome:
+  result: partial
+  knowledge_added:
+  - The receiving book's routing mark points to a winter-series route index kept in
+    the office cabinet.
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The winter-series routing index becomes the next source to inspect; no conclusion
+    is drawn about cause, approval, or the safe crossing window.
+  arc_beats_realized: []
+entry_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as sent to the harbor office; its contents
+      are not specified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The register entry has no table or receipt attached as reviewed, and it
+      does not establish whether one was ever attached.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: The harbor master agreed to check the receiving record before connecting
+      the packet to the chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving book lists the winter revision packet on the matching date
+      with the harbor master's initials, but gives no contents or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes the initials as his but does not remember the
+      packet or whether he inspected its contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  emotional: {}
+exit_state:
+  knowledge:
+  - what: The chart gives both inlets the same crossing window.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The older tide record lists different inlet windows and predates the chart
+      revision.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The present observation records conditions at both inlets but does not establish
+      which window is safe.
+    how_known: perceived
+    degree: certain
+    source: chapter_position
+  - what: A winter revision packet is listed as sent to the harbor office; its contents
+      are not specified.
+    how_known: external_source
+    degree: certain
+    source: document
+  - what: The register entry has no table or receipt attached as reviewed, and it
+      does not establish whether one was ever attached.
+    how_known: inferred
+    degree: certain
+    source: inference
+  - what: The harbor master agreed to check the receiving record before connecting
+      the packet to the chart.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving book lists the winter revision packet on the matching date
+      with the harbor master's initials, but gives no contents or review.
+    how_known: perceived
+    degree: certain
+    source: document
+  - what: The harbor master recognizes the initials as his but does not remember the
+      packet or whether he inspected its contents.
+    how_known: external_source
+    degree: certain
+    source: character_id
+  - what: The receiving book's routing mark points to a winter-series route index
+      kept in the office cabinet.
+    how_known: perceived
+    degree: certain
+    source: document
+  emotional: {}
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: The passage does not establish packet contents, chart cause, approval, the
+  safe crossing window, or the skiff outcome.
+tags: []

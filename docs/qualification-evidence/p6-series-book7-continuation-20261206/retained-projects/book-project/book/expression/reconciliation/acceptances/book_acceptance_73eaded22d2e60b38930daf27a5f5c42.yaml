@@ -1,0 +1,26 @@
+artifact_type: book_reconciliation_acceptance
+acceptance_id: book_acceptance_73eaded22d2e60b38930daf27a5f5c42
+authority: decision
+lifecycle: decided
+source_comparison_id: book_comparison_2e0321422fb332fa9ca06ab4c947c8e5
+source_recomposition_id: book_recomposition_book_publication_f96c52a6169c3a95
+accepted_book_expression_id: book_01:accepted_v002
+accepted_book_revision: 2
+previous_book_expression_id: book_01:expression_v001
+previous_book_revision: 1
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  pointer_id: chapter_01:expression_v001
+  revision: 1
+accepted_book_owned_sources: []
+reason: Delegated simulated author accepts the exact-match recomposition as the current
+  Book source.
+accepted_at: '2026-12-07T01:02:26.055764+00:00'
+pointer_transition:
+  previous_pointer_id: null
+  current_pointer_id: accepted_book_pointer_0c44da2cc91c0fa7
+  previous_pointer_target: 1
+  current_pointer_target: 2
+transformation:
+  id: expression.accept_recomposed_book
+  version: 1

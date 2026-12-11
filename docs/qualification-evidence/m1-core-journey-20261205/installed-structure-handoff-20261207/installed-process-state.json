@@ -1,0 +1,42 @@
+{
+  "workspace_id": "workspace-installed-structure",
+  "session_version": 20,
+  "identity_genre": "mystery",
+  "accepted_milestones": [
+    "whole_story_structure",
+    "story_identity",
+    "story_direction"
+  ],
+  "structure_choices": {
+    "structure.investigation-disruption": "Forward progress with setbacks",
+    "structure.clue-distribution": "Even clue distribution",
+    "structure.final-revelation": "Solution is one of several reasonable readings"
+  },
+  "structure_constraints": [
+    "Clue distribution: Even clue distribution",
+    "Final revelation: Solution is one of several reasonable readings",
+    "Investigation disruption: Forward progress with setbacks"
+  ],
+  "scene_constraints": [
+    "Preserve accepted StoryIdentity and Structure commitments.",
+    "Clue distribution: Even clue distribution",
+    "Final revelation: Solution is one of several reasonable readings",
+    "Investigation disruption: Forward progress with setbacks"
+  ],
+  "draft_handoff": {
+    "chapter_index": 1,
+    "accepted_inputs": [
+      "story_identity",
+      "whole_story_structure",
+      "outline",
+      "chapter_plan",
+      "scene_plan"
+    ],
+    "command": "auteur draft <project> 1",
+    "status": "ready",
+    "source_fingerprint": "2dd8cbd353d236ccd7721fc332faaddcdc3dd9570279acd25a361c709966b517"
+  },
+  "next_action": "draft Chapter 1",
+  "chapter_prose_created": false,
+  "book_acceptance_created": false
+}

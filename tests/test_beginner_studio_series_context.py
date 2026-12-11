@@ -16,8 +16,10 @@ import pytest
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_series_context import project_series_context
+from auteur.beginner.studio_store import CanvasStore
 from auteur.series.vertical_slice_models import ArtifactRef, RealizationCandidate, StateTransition
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
+from auteur.series.working_book_architecture import book_complete, book_prepare
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -28,6 +30,13 @@ from seed_atelier_study import SPECIMENS, seed as seed_atelier  # noqa: E402
 def tree_digest(root: Path) -> dict[str, str]:
     return {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def refresh_book_direction(service: SeriesVerticalSliceService, book_number: int) -> None:
+    accepted = service.load_accepted_book_direction(book_number)
+    assert accepted is not None
+    proposal = service.propose_book_direction(accepted.direction)
+    service.accept_book_direction(proposal.proposal_id, accepted_by="projection test author")
 
 
 @pytest.fixture(scope="module")
@@ -69,6 +78,40 @@ def test_book_references_are_exactly_what_the_book_records(linked):
     assert result["sources"]["series_direction"]["state"] == "absent"
 
 
+def test_projection_reuses_accepted_history_reads_for_an_existing_later_book(tmp_path, monkeypatch):
+    project = tmp_path / "planned"
+    seed.seed_planned_later_book(project)
+    store = CanvasStore(project, seed.SPRING)
+    waiting = book_prepare(store, 2)
+    candidate_path = seed.EVIDENCE / "as-qualified/book-24-candidate.json"
+    candidate = json.loads(candidate_path.read_text(encoding="utf-8").replace("book-24-source", "story-vision"))
+    candidate["book_number"] = 2
+    book_complete(store, 2, seed._reply(waiting["request"], candidate, "series-context-cache-test"))
+    before = tree_digest(project)
+
+    reads = []
+    load_history = SeriesVerticalSliceService.load_repeated_history_for_book
+
+    def count_history_reads(service, book_number):
+        reads.append(book_number)
+        return load_history(service, book_number)
+
+    monkeypatch.setattr(SeriesVerticalSliceService, "load_repeated_history_for_book", count_history_reads)
+    result = project_series_context(project, seed.SPRING)
+
+    book = next(row for row in result["sources"]["working_books"]["books"] if row["book_number"] == 2)
+    planned = next(row for row in result["sources"]["planned_books"]["books"] if row["book_number"] == 2)
+    assert (book["freshness"], book["source_changed"], book["series_changed"]) == ("ready", False, False)
+    assert planned["state"] == "already_started"
+    assert reads.count(2) == 1
+    assert tree_digest(project) == before
+
+    repeated = project_series_context(project, seed.SPRING)
+    assert repeated == result
+    assert reads.count(2) == 2  # the next read rechecks owner state instead of reusing a stale cache
+    assert tree_digest(project) == before
+
+
 def test_a_removed_concept_makes_the_book_stale_and_contradictory(tmp_path):
     seed.remove_node(seed.seed_spring(tmp_path), seed.REMOVED_NODE)
     (book,) = project_series_context(tmp_path, seed.SPRING)["sources"]["working_books"]["books"]
@@ -108,6 +151,7 @@ def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp
     project = tmp_path / "accepted-outcome"
     shutil.copytree(context, project)
     service = SeriesVerticalSliceService(project)
+    refresh_book_direction(service, 1)
     book_metadata = service.load_book_direction_metadata(1)
     assert book_metadata is not None
     candidate = RealizationCandidate(
@@ -139,7 +183,7 @@ def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp
     before = tree_digest(project)
     result = project_series_context(project, "atelier-small")
     assert tree_digest(project) == before
-    assert result["schema"] == "studio-series-context/2"
+    assert result["schema"] == "studio-series-context/5"
     outcomes = result["sources"]["series_outcomes"]
     assert outcomes["state"] == "available"
     (outcome,) = outcomes["outcomes"]
@@ -170,6 +214,7 @@ def test_damaged_accepted_outcome_history_is_withheld_without_hiding_directions(
     project = tmp_path / "damaged-outcome"
     shutil.copytree(context, project)
     service = SeriesVerticalSliceService(project)
+    refresh_book_direction(service, 1)
     book_metadata = service.load_book_direction_metadata(1)
     assert book_metadata is not None
     candidate = RealizationCandidate(
@@ -246,7 +291,8 @@ def test_a_project_without_plans_says_so(tmp_path):
     assert result["available"] is False
     assert {k: v["state"] for k, v in result["sources"].items()} == {
         "working_books": "absent", "series_plan": "absent", "series_direction": "absent",
-        "series_outcomes": "absent"}
+        "series_outcomes": "absent", "book_expression_sources": "absent",
+        "series_outcome_proposals": "absent", "repeated_planning": "absent", "planned_books": "absent"}
 
 
 def test_route_is_read_only_and_canvas_scoped(context):
@@ -256,7 +302,7 @@ def test_route_is_read_only_and_canvas_scoped(context):
         base = f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases"
         before = tree_digest(context)
         body = json.loads(urlopen(f"{base}/atelier-small/series-context").read())
-        assert body["schema"] == "studio-series-context/2" and body["canvas_id"] == "atelier-small"
+        assert body["schema"] == "studio-series-context/5" and body["canvas_id"] == "atelier-small"
         assert tree_digest(context) == before
         for bad, code in (("missing-canvas", 404), ("..%2F..", 400)):
             with pytest.raises(HTTPError) as raised:

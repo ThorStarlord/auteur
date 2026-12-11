@@ -96,7 +96,7 @@ def dispatch_revision_preapply_argv(argv: list[str]) -> int:
     elif args.revision_command == "validate":
         print(f"Validation state: {payload['state']}")
         for precondition in payload["preconditions"]:  # type: ignore[union-attr]
-            mark = "✓" if precondition.get("met") else "✗"
+            mark = "OK" if precondition.get("met") else "NOT MET"
             print(f"  {mark} {precondition.get('target_id')}: {precondition.get('message', '')}")
         print("No story artifact was changed by validation.")
         if payload["apply_command"]:

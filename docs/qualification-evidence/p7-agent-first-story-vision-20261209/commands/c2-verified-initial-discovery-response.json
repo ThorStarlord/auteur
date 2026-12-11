@@ -1,0 +1,562 @@
+{
+  "http_status": 200,
+  "body": {
+    "workspace": {
+      "workspace_id": "workspace-c2-verified-discovery",
+      "session_version": 2
+    },
+    "session_version": 2,
+    "navigator": [
+      {
+        "stage": "discover",
+        "lifecycle": "working",
+        "availability": "available",
+        "total_cards": 0,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      },
+      {
+        "stage": "story_identity",
+        "lifecycle": "not_started",
+        "availability": "locked",
+        "total_cards": 0,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      },
+      {
+        "stage": "story_structure",
+        "lifecycle": "not_started",
+        "availability": "locked",
+        "total_cards": 3,
+        "answered_cards": 0,
+        "current_card_id": null,
+        "review_available": false,
+        "ready_to_accept": false,
+        "at_risk_if_accepted": false,
+        "stale": false,
+        "canonical_ref": null
+      }
+    ],
+    "decision_card": null,
+    "decision_workspace": null,
+    "guidance_inspector": null,
+    "stage_status": {
+      "discover": {
+        "stage": "discover",
+        "lifecycle": "working",
+        "availability": "available"
+      },
+      "story_identity": {
+        "stage": "story_identity",
+        "lifecycle": "not_started",
+        "availability": "locked"
+      },
+      "story_structure": {
+        "stage": "story_structure",
+        "lifecycle": "not_started",
+        "availability": "locked"
+      }
+    },
+    "warnings": [],
+    "tensions": [],
+    "reviews": {
+      "discover": {
+        "stage": "discover",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "Select a Story Discovery direction before accepting."
+        ],
+        "synthesis": "Discovery review is represented by the current Story Discovery direction selection.",
+        "card_summaries": []
+      },
+      "story_identity": {
+        "stage": "story_identity",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "Accept a Story Direction before reviewing Story Identity."
+        ],
+        "synthesis": "Story Identity review is represented by the selected direction and its promotion preview.",
+        "card_summaries": []
+      },
+      "story_structure": {
+        "stage": "story_structure",
+        "opened": false,
+        "review_available": false,
+        "ready_to_accept": false,
+        "blockers": [
+          "3 unanswered decision(s) in whole-story structure"
+        ],
+        "synthesis": "Whole-Story Structure review: 0 of 3 decisions recorded. 0 of 0 follow guidance. 0 blocking tension(s). Assumptions current. Expand a card below for its evidence.",
+        "card_summaries": [
+          {
+            "card_id": "structure.investigation-disruption",
+            "label": "Disruption pacing",
+            "question": "What pacing rhythm should govern the investigation's disruption?",
+            "selected_option": null,
+            "recommendation": "Steady rhythm of discovery",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "Mystery design model · pacing rhythm"
+            ]
+          },
+          {
+            "card_id": "structure.clue-distribution",
+            "label": "Clue and reversal distribution",
+            "question": "How should major clues and reversals be distributed?",
+            "selected_option": null,
+            "recommendation": "Even clue distribution",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "Mystery design model · clue distribution",
+              "howdunit.structure.solution_derivable"
+            ]
+          },
+          {
+            "card_id": "structure.final-revelation",
+            "label": "Solution and revelation density",
+            "question": "How directly should the final revelation follow from the clues?",
+            "selected_option": null,
+            "recommendation": "Solution is one of several reasonable readings",
+            "guidance_alignment": "unanswered",
+            "evidence": [
+              "Mystery design model · solution density",
+              "howdunit.structure.solution_derivable"
+            ]
+          }
+        ]
+      }
+    },
+    "canonical_refs": [],
+    "revision": {
+      "active_revision_id": null,
+      "is_exploration": false,
+      "at_risk_stages": [],
+      "base_session_version": null,
+      "target_stage": null
+    },
+    "available_actions": [],
+    "primary_action": null,
+    "working_composition": {
+      "workspace_id": "workspace-c2-verified-discovery",
+      "composition_id": "composition:workspace-c2-verified-discovery:1",
+      "schema_version": 1,
+      "revision_id": null,
+      "base_canonical_refs": [],
+      "source_provenance": [
+        {
+          "pack_id": "mystery",
+          "version": "domain",
+          "content_hash": "3abe2acc2a8bea39d42c74b1b0c1c70e02a43d34b7c0ab75a83fcbb27dd77a41"
+        }
+      ],
+      "dimensions": [
+        {
+          "dimension_id": "architecture:genre_constellation:d4968dbab50f",
+          "category": "GENRE_SUBGENRE",
+          "origin": "DETECTED_FROM_PACK",
+          "status": "PROPOSED",
+          "activation": "ACTIVE",
+          "label": "Mystery",
+          "author_rationale": null,
+          "detection_evidence": [
+            "mystery"
+          ],
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "3abe2acc2a8bea39d42c74b1b0c1c70e02a43d34b7c0ab75a83fcbb27dd77a41"
+            }
+          ],
+          "confirmed_by_author": false
+        },
+        {
+          "dimension_id": "architecture:narrative_engine:6c39416456c2",
+          "category": "PRIMARY_ENGINE",
+          "origin": "DETECTED_FROM_PACK",
+          "status": "PROPOSED",
+          "activation": "ACTIVE",
+          "label": "Investigation and revelation",
+          "author_rationale": null,
+          "detection_evidence": [
+            "mystery"
+          ],
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "3abe2acc2a8bea39d42c74b1b0c1c70e02a43d34b7c0ab75a83fcbb27dd77a41"
+            }
+          ],
+          "confirmed_by_author": false
+        }
+      ],
+      "tensions": [],
+      "mapping_records": [
+        {
+          "mapping_id": "mapping:architecture:genre_constellation:d4968dbab50f:context",
+          "source_dimension_id": "architecture:genre_constellation:d4968dbab50f",
+          "source_category": "GENRE_SUBGENRE",
+          "source_origin": "DETECTED_FROM_PACK",
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "3abe2acc2a8bea39d42c74b1b0c1c70e02a43d34b7c0ab75a83fcbb27dd77a41"
+            }
+          ],
+          "destination_field": null,
+          "proposed_value": null,
+          "contribution": null,
+          "mapping_strength": "CONTEXTUAL_INFLUENCE",
+          "evidence_class": "AUTHOR_CONFIRMED_DECISION",
+          "disposition": "GUIDANCE_CONTEXT",
+          "review_status": "PROPOSED",
+          "rationale": "The current canonical vocabulary has no legal destination for this dimension.",
+          "unmapped_remainder": [
+            "Mystery"
+          ],
+          "author_override": null
+        },
+        {
+          "mapping_id": "mapping:architecture:narrative_engine:6c39416456c2:story_type.genre",
+          "source_dimension_id": "architecture:narrative_engine:6c39416456c2",
+          "source_category": "PRIMARY_ENGINE",
+          "source_origin": "DETECTED_FROM_PACK",
+          "source_provenance": [
+            {
+              "pack_id": "mystery",
+              "version": "domain",
+              "content_hash": "3abe2acc2a8bea39d42c74b1b0c1c70e02a43d34b7c0ab75a83fcbb27dd77a41"
+            }
+          ],
+          "destination_field": "story_type.genre",
+          "proposed_value": "mystery",
+          "contribution": null,
+          "mapping_strength": "DIRECT_DOMAIN_MAPPING",
+          "evidence_class": "CURATED_COMPOSITION_RULE",
+          "disposition": "MAPS_TO_CANON",
+          "review_status": "PROPOSED",
+          "rationale": "The active working dimension contributes 'mystery' to story_type.genre.",
+          "unmapped_remainder": [],
+          "author_override": null
+        }
+      ],
+      "unmapped_remainders": [
+        {
+          "remainder_id": "remainder:0914c04bf8890f00",
+          "dimension_id": "architecture:genre_constellation:d4968dbab50f",
+          "text": "Mystery",
+          "acknowledged": false,
+          "blocks_acceptance": false
+        }
+      ]
+    },
+    "mapping_preview": null,
+    "story_orientation": {
+      "heading": "Here is what Auteur sees",
+      "summary": "Detected premise signals: Mystery, Investigation and revelation.",
+      "analysis_id": "analysis:fallback:3abe2acc2a8bea39",
+      "analysis_stale": false,
+      "authority_status": "DERIVED / NOT CANON",
+      "navigator_facets": [
+        {
+          "facet": "genre_constellation",
+          "label": "Genre / story traditions",
+          "components": [
+            {
+              "component_id": "genre_constellation:d4968dbab50f",
+              "label": "Mystery",
+              "role": "primary",
+              "certainty": "clear",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": null,
+              "evidence": [],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "facet": "narrative_engine",
+          "label": "Main story machinery",
+          "components": [
+            {
+              "component_id": "narrative_engine:6c39416456c2",
+              "label": "Investigation and revelation",
+              "role": "primary",
+              "certainty": "likely",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": null,
+              "evidence": [],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "story_map_facets": [
+        {
+          "facet": "genre_constellation",
+          "label": "Genre / story traditions",
+          "components": [
+            {
+              "component_id": "genre_constellation:d4968dbab50f",
+              "label": "Mystery",
+              "role": "primary",
+              "certainty": "clear",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "A deterministic premise signal matches mystery.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "mystery signal",
+                  "excerpt": "mystery",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ]
+        },
+        {
+          "facet": "narrative_engine",
+          "label": "Main story machinery",
+          "components": [
+            {
+              "component_id": "narrative_engine:6c39416456c2",
+              "label": "Investigation and revelation",
+              "role": "primary",
+              "certainty": "likely",
+              "derivation": "curated_match",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "Mystery guidance supports a bounded investigation and revelation engine as working guidance, not canon.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "mystery signal",
+                  "excerpt": "mystery",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ]
+        }
+      ],
+      "composition": {
+        "synthesis": "Investigation and revelation provides the main story machinery. No major trope family is currently established. Aesthetic framing is not yet established; Auteur should not invent how the story is meant to feel. Mystery sets reader expectations around how those elements combine. Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve.",
+        "main_story_machinery": [
+          "Investigation and revelation"
+        ],
+        "genre_traditions": [
+          "Mystery"
+        ],
+        "aesthetic_framing": [],
+        "trope_families": [],
+        "relationship_dynamics": [],
+        "structure_status": "Narrative structure is not established yet; later Structure decisions will decide when these pressures escalate, reverse, and resolve."
+      },
+      "story_lenses": [
+        {
+          "lens_id": "story_engine",
+          "lens_type": "story_engine",
+          "title": "Main story engine",
+          "eyebrow": "What keeps generating story pressure",
+          "summary": "Investigation and revelation",
+          "detail": "Mystery guidance supports a bounded investigation and revelation engine as working guidance, not canon.",
+          "state": "inferred",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [
+            "narrative_engine:6c39416456c2"
+          ],
+          "items": [
+            {
+              "component_id": "narrative_engine:6c39416456c2",
+              "label": "Investigation and revelation",
+              "role": "primary",
+              "certainty": "likely",
+              "activation": "active",
+              "review_state": "unreviewed",
+              "rationale": "Mystery guidance supports a bounded investigation and revelation engine as working guidance, not canon.",
+              "evidence": [
+                {
+                  "source_kind": "premise",
+                  "label": "mystery signal",
+                  "excerpt": "mystery",
+                  "source_ref": null
+                }
+              ],
+              "alternatives": []
+            }
+          ],
+          "related_lens_ids": [
+            "structural_shape",
+            "reader_experience",
+            "common_tropes"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "aesthetic_framing",
+          "lens_type": "aesthetic_framing",
+          "title": "Emotional & aesthetic framing",
+          "eyebrow": "How the story is meant to feel",
+          "summary": "Not established yet",
+          "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "reader_experience",
+            "common_tropes"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "common_tropes",
+          "lens_type": "common_tropes",
+          "title": "Common tropes",
+          "eyebrow": "Recurring situations and expectations",
+          "summary": "Not established yet",
+          "detail": "The premise does not yet support a bounded interpretation for this lens. Auteur should leave it open rather than manufacture certainty.",
+          "state": "unestablished",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "structural_shape",
+            "aesthetic_framing"
+          ],
+          "refinement_mode": "direct"
+        },
+        {
+          "lens_id": "structural_shape",
+          "lens_type": "structural_shape",
+          "title": "Structural shape",
+          "eyebrow": "A likely story pattern, not an outline",
+          "summary": "Progressive revelation",
+          "detail": "A central question produces accumulating clues or contradictions, competing explanations, and a later revelation or confrontation.",
+          "state": "inferred",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [
+            "genre_constellation:d4968dbab50f",
+            "narrative_engine:6c39416456c2"
+          ],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "common_tropes",
+            "reader_experience"
+          ],
+          "refinement_mode": "through_sources"
+        },
+        {
+          "lens_id": "reader_experience",
+          "lens_type": "reader_experience",
+          "title": "Reader experience",
+          "eyebrow": "The emotional progression Auteur currently expects",
+          "summary": "Curiosity → suspicion → hypothesis → revelation",
+          "detail": "The reader is invited to notice inconsistencies, form explanations, revise them, and experience payoff when hidden causes become legible.",
+          "state": "inferred",
+          "authority_status": "DERIVED / NOT CANON",
+          "source_component_ids": [
+            "genre_constellation:d4968dbab50f",
+            "narrative_engine:6c39416456c2"
+          ],
+          "items": [],
+          "related_lens_ids": [
+            "story_engine",
+            "aesthetic_framing",
+            "structural_shape"
+          ],
+          "refinement_mode": "through_sources"
+        }
+      ],
+      "lens_diagnostics": {
+        "schema_version": 1,
+        "analysis_id": "analysis:fallback:3abe2acc2a8bea39",
+        "analyzer_id": "beginner-architecture-fallback",
+        "source_mode": "deterministic_fallback",
+        "stale": false,
+        "active_component_count": 2,
+        "suppressed_component_count": 0,
+        "author_adjustment_count": 0,
+        "unestablished_lens_ids": [
+          "aesthetic_framing",
+          "common_tropes"
+        ],
+        "needs_attention_lens_ids": [
+          "aesthetic_framing",
+          "common_tropes"
+        ]
+      },
+      "availability_note": "Rich narrative interpretation was unavailable; showing the bounded explicit-signal fallback.",
+      "next_action_label": "Continue with this interpretation"
+    },
+    "primary_surface": "discovery",
+    "discovery": {
+      "recommendation_id": "discovery:5c568f254c151a0e",
+      "status": "needs_author_choice",
+      "recommended_direction_id": null,
+      "selected_direction_id": null,
+      "rationale": "Deterministic curated directions derived from the current working architecture and retaining the supplied premise; choose the direction this story should take.",
+      "directions": [
+        {
+          "direction_id": "direction:2ea10c981ac9f427",
+          "title": "The unraveling case",
+          "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The truth will surface, and knowing it will cost the protagonist something.",
+          "recommended": false,
+          "selected": false,
+          "tradeoffs": [
+            "The truth is buried under misdirection and self-protection."
+          ],
+          "risks": [
+            "The need for certainty against the cost of exposure."
+          ],
+          "authority_status": "DERIVED / NOT CANON"
+        },
+        {
+          "direction_id": "direction:26bb9af24f5c04ca",
+          "title": "The inward cost",
+          "summary": "I want a mystery about two former ferry partners and a wind chart that is no longer complete. I want curiosity and a hopeful turn, but I have not decided why the chart changed or what either person needs from it.\n\nPossible focus: The real battle is what the protagonist must become to see it through.",
+          "recommended": false,
+          "selected": false,
+          "tradeoffs": [
+            "The protagonist's own fear and self-protection."
+          ],
+          "risks": [
+            "The need to act against the fear of what acting will cost."
+          ],
+          "authority_status": "DERIVED / NOT CANON"
+        }
+      ],
+      "blockers": [],
+      "supersedes_recommendation_id": null,
+      "authority_status": "DERIVED / NOT CANON"
+    },
+    "identity_candidate": null,
+    "continuation": null
+  }
+}

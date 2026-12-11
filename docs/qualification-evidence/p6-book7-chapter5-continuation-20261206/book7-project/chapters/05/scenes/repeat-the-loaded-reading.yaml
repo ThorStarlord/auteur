@@ -1,0 +1,31 @@
+id: repeat-the-loaded-reading
+chapter_id: chapter_05
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Harbor flood gate, service platform
+goal: Determine which reference moves during the authorized pressure phase.
+opposition: The pressure phase is brief, the collar begins to shift, and the test
+  allows observation but no adjustment.
+turn: The collar shifts relative to the fixed datum while the gate housing reference
+  remains stable; a second paired reading reproduces the difference.
+decision: Davin records the separate readings and time marks; Mara repeats the sequence
+  instead of acting on the first result.
+outcome: The comparison establishes repeatable collar movement under load but does
+  not identify its mechanical cause.
+knowledge:
+- The replaceable collar changes position relative to the fixed datum during the pressure
+  phase.
+- The fixed datum remains stable across the repeated reading.
+- No adjustment or repair was made during the observation.
+emotional_changes:
+- 'Davin: a precise measurement can speak for itself -> confidence in a repeated,
+  explicitly referenced result'
+- 'Mara: pressure to resolve the gate quickly -> willingness to let the comparison
+  constrain the next action'
+arc_realizations:
+- Davin shows that reliable precision depends on a named physical reference and a
+  repeat.
+- Mara treats the result as evidence for inspection, not permission to make an unqualified
+  repair.

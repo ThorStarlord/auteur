@@ -1,0 +1,39 @@
+candidate_id: sort-observations-by-place:prose_v002
+artifact_type: expression_scene_prose
+revision: 2
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: sort-observations-by-place
+  revision: 1
+  content_hash: sha256:4d2d897f02c4bf8723c433ea89b0ae061a3551ae846e74ec337ad109ec3d5df7
+  path: chapters\06\scenes\sort-observations-by-place.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: Codex
+  model: GPT-6
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:b3845a39da5d6367d995eb817dfe36d6b1570060d5d0b0343d91fcba6e52449f
+generated_at: '2026-12-10T06:11:28.246724+00:00'
+accepted_at: '2026-12-10T06:11:44.921139+00:00'
+accepted_by: delegated-simulated-author-Codex
+accepted_revision: 2
+validation_findings: []
+review_state: none
+metadata_revision: 1
+review_history: []
+realization_evidence: {}
+rejection: null
+reviewed_source: null

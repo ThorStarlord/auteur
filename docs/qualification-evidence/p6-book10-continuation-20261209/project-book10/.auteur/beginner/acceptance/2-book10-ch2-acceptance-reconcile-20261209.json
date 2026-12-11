@@ -1,0 +1,11 @@
+{
+  "authority_result": {
+    "accepted": true,
+    "reconciled_from_authority": true
+  },
+  "candidate": "draft_v1.md",
+  "candidate_sha256": "6859d1682bb1d65d1c26b312e68161c8000f0dcc2892744e785654e38f5b39ea",
+  "chapter_index": 2,
+  "command_id": "book10-ch2-acceptance-reconcile-20261209",
+  "status": "complete"
+}

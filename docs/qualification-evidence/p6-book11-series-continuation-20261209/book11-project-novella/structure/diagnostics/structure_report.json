@@ -1,0 +1,120 @@
+{
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Inez Vale' has no character identity defined.",
+      "evidence": [
+        "character.name = Inez Vale",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Inez Vale' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "character.identity.missing",
+      "message": "Character 'Nessa Flores' has no character identity defined.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "character.identity is absent"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Define a CharacterIdentity for 'Nessa Flores' with archetype and psychology layers."
+        ],
+        "challenge_intent": [
+          "Skip identity for minor characters with no significant dramatic function."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "structural_forces",
+      "rule": "characters.no_antagonist",
+      "message": "No antagonist character declared.",
+      "evidence": [
+        "No character with role=antagonist in characters list."
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add an antagonist character to personify the central resistance."
+        ],
+        "challenge_intent": [
+          "Keep antagonist-free if conflict is entirely internal or environmental."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "character.arc.milestone_gap",
+      "message": "Character 'Nessa Flores' is missing milestones at key percentages ([25, 50, 75]). Arc progression may lack intermediate checks.",
+      "evidence": [
+        "character.name = Nessa Flores",
+        "existing milestones = []",
+        "missing at = [25, 50, 75]"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Add milestones at significant missing percentages to track arc progression."
+        ],
+        "challenge_intent": [
+          "Keep existing milestones if the arc is designed to jump between stages."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "warning",
+      "layer": "scope",
+      "rule": "medium.genre_runway_mismatch.machinery_overload",
+      "message": "The 'novella' medium warns against novel-scale machinery, but the 'Mystery' genre requires 'MechanicalLoad.MEDIUM' mechanical load. The medium may be too short for the genre's machinery.",
+      "evidence": [
+        "medium = novella",
+        "genre.mechanical_load = medium",
+        "length_class = novella"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Compress the narrative machinery significantly to fit the shorter medium.",
+          "Select a longer medium that can support the genre's mechanical demands."
+        ],
+        "challenge_intent": [
+          "Keep the short medium if the machinery is delivered through compression strategies."
+        ]
+      },
+      "genre_recommendation_flow": null
+    },
+    {
+      "severity": "info",
+      "layer": "theme",
+      "rule": "theme.motifs_partially_unrepresented",
+      "message": "Some motifs (ribbons) do not appear in the story engine or character data.",
+      "evidence": [
+        "theme.motifs = ['ribbons', 'weather maps']",
+        "missing_from_narrative = ['ribbons']"
+      ],
+      "repair_options": {
+        "preserve_intent": [
+          "Incorporate 'ribbons' into a thread thematic_function or character milestone."
+        ],
+        "challenge_intent": [
+          "Keep absent motifs as tonal references if they do not need explicit narrative expression."
+        ]
+      },
+      "genre_recommendation_flow": null
+    }
+  ]
+}

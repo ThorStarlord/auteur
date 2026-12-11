@@ -1,0 +1,23 @@
+id: request-a-correction-window
+chapter_id: chapter_08
+participants:
+- mara
+- davin
+pov_character_id: mara
+location: Harbor maintenance office, request desk
+goal: Request a specific, safe collar realignment before the next tide.
+opposition: The earlier diagnostic visit prohibited adjustment and does not grant standing access for repair.
+turn: Mara presents the combined evidence and asks for one monitored visit to realign the collar against the fixed datum.
+decision: The current equipment authority grants one adjustment window limited to that collar and interval.
+outcome: Mara and Davin record a single current repair authorization; future maintenance access and personal availability remain undecided.
+knowledge:
+- The mechanical explanation is supported by the copied bracket mark, fixed datum, retained scratch, and bounded one-tide comparison.
+- The completed diagnostic authorization allowed no adjustment and has ended.
+- The new grant authorizes one monitored collar realignment before the next tide and no other equipment changes.
+- Any later visit or recurring interval requires a separate current request.
+emotional_changes:
+- 'Mara: concerned that naming the mechanical cause will overstate the record -> willing to recommend a bounded correction while preserving evidence and scope'
+- 'Davin: focused on a correct record -> confident the repair request can be specific without turning participation into a standing duty'
+arc_realizations:
+- Mara requests a repair that follows the observed mechanism rather than the copied setting.
+- Davin records the new equipment scope and interval without inferring future access.

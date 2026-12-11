@@ -1,0 +1,188 @@
+{
+  "source_commit": "ee86f0576527d2766d29f7706c659436d42042fa",
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-p7-exact-clean-20261208-ut_ht0tc",
+  "workspace_id": "workspace-p7-vision",
+  "story_identity_sha256": "b5e2747be072af53de707942d7eb805ec14954e24b95de3d2564e35fd6040f65",
+  "blueprint_sha256": "894d07746fc7e4ba1bb0ae1b7d4b526efc773e133fee7cb02eeb556a5c3ea26a",
+  "chapter_09": {
+    "plan": {
+      "status": "accepted",
+      "request_id": "chapter-09-plan-p7-chapter-9-plan:492294dcd2456060",
+      "request_sha256": "492294dcd2456060d7275b35e4ff378376439430e8565cd03de6cf7cf00a59e4",
+      "source_fingerprint": "a03eef242106bbab0ef7afbae16a0a0d988c55d32a5fde28f5f0a3c30e31dd49",
+      "candidate_sha256": "9c81f79e3e618f87624866c41de379cc4257982d98dddcab3bfed61c29526f2c",
+      "accepted_artifact_id": "chapter_09",
+      "accepted_revision": 1,
+      "accepted_artifact_content_hash": "sha256:cd8c2445813fe57914840c3921278327ee687b10cbcb2cbb11b8c8ae7b95753d",
+      "accepted_content_sha256": "9c81f79e3e618f87624866c41de379cc4257982d98dddcab3bfed61c29526f2c",
+      "accepted_prior_chapters": 8
+    },
+    "draft": {
+      "status": "complete",
+      "request_id": "chapter-09-p7-chapter-9-draft-v1:2d04671909a67be0",
+      "request_sha256": "2d04671909a67be0be1a44bf2b358ebd37976cab924f0a87c361b9ae530ccc79",
+      "candidate_sha256": "4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d",
+      "accepted_chapter_content_sha256": "4255f4fc7cb69ca30e29c59912aad7709d0a3444aa8f09b32b6144758b2f223d",
+      "provider": "host-agent/Codex host agent/GPT-6.2",
+      "word_count": 3013,
+      "accepted": true,
+      "accepted_by_owner": true,
+      "acceptance_command_id": "p7-chapter-9-keep-intentional-accept",
+      "acceptance_result": {
+        "data": {
+          "chapter_index": 9,
+          "latest_draft_name": "draft_v1.md",
+          "summary": "Iri and the harbor master trace the North Signal Station return reference through the station register and harbor office receiving book. Matching entries show an envelope was dispatched and received but identify neither its contents nor a reader; Iri records the office's link without deciding whether the chart was changed or who knew what.",
+          "tension": 7
+        },
+        "error": null,
+        "exit_code": 0,
+        "suggestion": null
+      },
+      "formal_critic_artifact_available": false,
+      "review_state": {
+        "stale": false,
+        "blocking_findings": [],
+        "warnings": [],
+        "creative_discoveries": [
+          {
+            "kind": "place",
+            "classification": "additive_discovery",
+            "label": "Possible new place",
+            "value": "a room",
+            "confidence": "heuristic"
+          },
+          {
+            "kind": "place",
+            "classification": "additive_discovery",
+            "label": "Possible new place",
+            "value": "inland road",
+            "confidence": "heuristic"
+          }
+        ],
+        "plan_alignment": {
+          "status": "unobservable",
+          "planned_scene_count": 3,
+          "reason": "The prose has no explicit Scene headings, so its scene count cannot be inferred."
+        }
+      }
+    },
+    "chapter_authority": {
+      "artifact_id": "chapter_09",
+      "revision": 1,
+      "authority": "canonical",
+      "lifecycle": "accepted",
+      "content_hash": "sha256:cd8c2445813fe57914840c3921278327ee687b10cbcb2cbb11b8c8ae7b95753d"
+    },
+    "scene_realizations": [
+      {
+        "scene_id": "scene_09_01",
+        "source_scene_id": "return-register-entry",
+        "command_id": "p7-ch9-scene-01-v1",
+        "request_id": "scene_09_01-p7-ch9-scene-01-v1:c73b059d82436cff",
+        "request_sha256": "c73b059d82436cff26c2b5cf912b6fee5908d8e6dc0c211d68e9c158cb8b61a7",
+        "candidate_sha256": "cb5b555141199bedcc23626ca21cd335f0ea792d01adf72b8bfef95f9dc27049",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:a9b59dff5ed72668f859f12e0103304807ad502422629383c0dbb398f06c8d1d",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_09_02",
+        "source_scene_id": "match-the-office-receipt",
+        "command_id": "p7-ch9-scene-02-v1",
+        "request_id": "scene_09_02-p7-ch9-scene-02-v1:d62a11be5b21cccc",
+        "request_sha256": "d62a11be5b21cccc5e626838bd72d2a389415705d5b3a3b0743063b754baec08",
+        "candidate_sha256": "5553a5ba7c905a8e4602cd792186eda1ac97320a75a3bf97ac048a5121c6e0e4",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:9071d5d36ad9fe5ab6eb89c279341993a6ecef67e207bd07b21e1e97cec5dc88",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      },
+      {
+        "scene_id": "scene_09_03",
+        "source_scene_id": "write-the-limitation",
+        "command_id": "p7-ch9-scene-03-v1",
+        "request_id": "scene_09_03-p7-ch9-scene-03-v1:d3b0145973367878",
+        "request_sha256": "d3b0145973367878a8f4a7bcf29909c7de48c466cd5cd75d4f01969daaaa88d3",
+        "candidate_sha256": "e759a5a334739a98fc9ffa9b9dbb387997d8a9fb8d8ed50cc3f14f506b675c3b",
+        "candidate_status": "ready",
+        "lifecycle": "accepted",
+        "accepted_content_hash": "sha256:b62118c18e882b12589b171519e583437bd93536b20f781449d177a762097baa",
+        "accepted_revision": 1,
+        "health": "valid",
+        "freshness": "fresh"
+      }
+    ],
+    "scene_expressions": [
+      {
+        "source_scene_id": "return-register-entry",
+        "candidate_id": "return-register-entry:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:e4c4ebd47cf7271921f5ee75cee9828c17d43dd530f43637a8d9f6f9d5745971",
+        "realization_content_hash": "sha256:a9b59dff5ed72668f859f12e0103304807ad502422629383c0dbb398f06c8d1d"
+      },
+      {
+        "source_scene_id": "match-the-office-receipt",
+        "candidate_id": "match-the-office-receipt:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:91e56256ce10a849d996c62ce301e07cc70f72c8d9bda95581cc0261cfc62e31",
+        "realization_content_hash": "sha256:9071d5d36ad9fe5ab6eb89c279341993a6ecef67e207bd07b21e1e97cec5dc88"
+      },
+      {
+        "source_scene_id": "write-the-limitation",
+        "candidate_id": "write-the-limitation:prose_v001",
+        "lifecycle": "accepted",
+        "health": "valid",
+        "freshness": "fresh",
+        "content_hash": "sha256:22a0f7fc73b877342ebcb5abb956cdfe2cb1ec7e37fd343aacb50072520365cf",
+        "realization_content_hash": "sha256:b62118c18e882b12589b171519e583437bd93536b20f781449d177a762097baa"
+      }
+    ],
+    "chapter_expression": {
+      "id": "chapter_09:expression_v001",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "authority": "derived",
+      "freshness": "fresh",
+      "content_hash": "sha256:af7463e1560e08fcb41ecef93c14a215476bfdae3134673a5e8b838bc0862219",
+      "scene_order": [
+        "return-register-entry",
+        "match-the-office-receipt",
+        "write-the-limitation"
+      ]
+    },
+    "book_v009": {
+      "id": "book_01:expression_v009",
+      "lifecycle": "proposed",
+      "authority": "derived",
+      "freshness": "fresh",
+      "chapters": [
+        "chapter_01",
+        "chapter_02",
+        "chapter_03",
+        "chapter_04",
+        "chapter_05",
+        "chapter_06",
+        "chapter_07",
+        "chapter_08",
+        "chapter_09"
+      ],
+      "export": "export/nine-chapter-working-book-v009.md",
+      "export_sha256": "ba39866c99d6a1099fb5bdae45a0e4c95c62d421a9b9ac20b5e3e13b851b13f9",
+      "export_word_count": 27780,
+      "export_bytes": 156068,
+      "accepted": false,
+      "completed": false,
+      "published": false
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "request_sha256": "7e72b3282afbb91018dc120c31a7e932448bc8c29d53bd2a6a186ed73ea6fe60",
+  "http_status": 200,
+  "status": "ready",
+  "authority": "noncanonical_inquiry",
+  "prior_explore_request_sha256": "d1277aacc712f78eae7de3686f3fc1f868fd4a75d85b6d3988c9ee9dd48148ca",
+  "compared_alternatives": [
+    "h1 Side-by-side proof boundaries",
+    "h2 A route read in tide time"
+  ],
+  "conditional_preference": "h1 for the bounded passage about what blank marks warrant before the next tide; h2 remains available when lived wonder should lead",
+  "recorded_sources": [
+    "chart-marks-clarify-evidence",
+    "pattern-carries-wonder"
+  ],
+  "page_errors": [],
+  "provider_called": false
+}

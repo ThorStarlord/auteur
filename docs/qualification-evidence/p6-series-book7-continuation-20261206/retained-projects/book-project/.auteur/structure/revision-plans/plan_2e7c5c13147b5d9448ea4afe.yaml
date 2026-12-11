@@ -1,0 +1,68 @@
+plan_id: plan_2e7c5c13147b5d9448ea4afe
+project: auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464
+source_ids:
+- repair_9_theme_thesis_looks_auto_generated
+target_ids:
+- blueprint
+target_hashes:
+  blueprint: sha256:23344f9086cae6c1a28601d20127fbd6f2ac244a0d84e6c4cd1ac8e48fb72bd1
+diagnostic_ref: null
+proposal_path: C:\Users\Admin\AppData\Local\Temp\auteur-series-book7-bookproject-c1475eeba913496aad7c3d1b586c7464\structure\proposals\repair_9_theme_thesis_looks_auto_generated.yaml
+operations:
+- operation_id: op_0
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.central_question
+    value: What visible physical clue makes the water's route fair to infer?
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 0
+- operation_id: op_1
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.thesis
+    value: Curiosity serves trust when each inference stays answerable to visible
+      evidence and leaves a neighbor's privacy and future labor unclaimed.
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 1
+- operation_id: op_2
+  target_id: blueprint
+  target_type: blueprint
+  operation_type: update_outline_field
+  before_expectation: {}
+  requested_change:
+    field: theme.motifs
+    value:
+    - waterline
+    - dates
+    - invitation
+  preconditions: []
+  authority_level: authority_bearing
+  predicted_consequences: []
+  order: 2
+scope:
+  target_artifact_ids:
+  - blueprint
+  allowed_fields: []
+  allowed_operations: []
+  protected_artifact_ids: []
+state: applied
+preconditions:
+- target_id: blueprint
+  expected_hash: sha256:23344f9086cae6c1a28601d20127fbd6f2ac244a0d84e6c4cd1ac8e48fb72bd1
+  actual_hash: sha256:23344f9086cae6c1a28601d20127fbd6f2ac244a0d84e6c4cd1ac8e48fb72bd1
+  met: true
+  message: ''
+supersedes: null
+superseded_by: null
+created_at: '2026-12-07T00:18:43.051777+00:00'
+updated_at: '2026-12-07T00:19:13.534227+00:00'

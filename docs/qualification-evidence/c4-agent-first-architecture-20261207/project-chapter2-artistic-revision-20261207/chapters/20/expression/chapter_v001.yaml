@@ -1,0 +1,47 @@
+artifact_id: chapter_20:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_20
+  revision: 1
+  content_hash: sha256:eb5ceff60e9996e12d3febbf1150935f1057c1212c008ad3a0c23c971d928d6b
+source_scenes:
+- scene_id: compare-records
+  expression_candidate_id: compare-records:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:6ea1ade004c643f9c6d28e91dbbba4b83b5a308540959d028447c7160badf00f
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:107451b40f419082a7126ac025bf6f313d815433c8130b401d848375f00e0832
+  freshness: fresh
+  review_state: none
+- scene_id: signed-separation
+  expression_candidate_id: signed-separation:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:e3c8fa0d28afc5762ab53d8ef14cf847414ea0285716e48c76f2cb46cbb47b57
+  source_scene_revision: 1
+  source_scene_content_hash: sha256:8aaed46dd9ad643eb5297164e26ee6ef56b1976b8de145d46d92f72aadeacb7c
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- compare-records
+- signed-separation
+section_map:
+- section_id: compare-records
+  kind: scene
+  expression_revision: 1
+- section_id: signed-separation
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:1124cca43187150261fb5c2a9892fceb43e2de044f50798e2eccacc30a046790
+transformation:
+  id: host_agent.accepted_chapter_source_partition
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-08T08:02:40.043943+00:00'
+accepted_by: simulated-author

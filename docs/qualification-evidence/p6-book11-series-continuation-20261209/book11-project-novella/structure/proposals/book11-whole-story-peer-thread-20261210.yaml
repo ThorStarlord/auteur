@@ -1,0 +1,72 @@
+proposal_id: book11-whole-story-peer-thread-20261210
+type: repair
+source_rule: accepted_book_direction:book-direction-a98500d0ff934d4b8fb62ac37c8580cb
+source_domain: whole_story_structure
+summary: Complete Book 11's whole-story engine with the relationship thread already
+  present in the accepted novella Direction, and align the thematic question and motifs
+  with the story's evidence and privacy boundaries. The proposed structure adds no
+  human suspect, future relationship commitment, or extra mystery machinery.
+options:
+- id: add_bounded_peer_thread
+  summary: Carry the accepted one-time tea invitation as a subordinate relationship
+    arc that mirrors the mystery's limit on what observation can establish.
+  tradeoffs: This makes the Book's emotional and physical threads visible together
+    while keeping the relationship arc bounded to one chosen conversation. It requires
+    the novella's realized scenes to show Nessa's independent choice without treating
+    it as a clue to her career.
+  data:
+    theme:
+      central_question: How can neighbors make sense of a shared place without turning
+        incomplete observations into claims about one another?
+      thesis: Trust grows when neighbors compare what they can see without treating
+        incomplete evidence as a claim on someone else's life.
+      motifs:
+      - ribbons
+      - weather maps
+    story_engine:
+      main_thread:
+        thematic_function: Tests whether curiosity can resolve a public physical discrepancy
+          through fair, bounded observation while respecting what remains private.
+      threads:
+      - name: One chosen peer exchange
+        type: relationship_arc
+        want:
+          author_text: Inez wants a peer connection with Nessa that grows from shared
+            curiosity rather than a request for career disclosure or an ongoing plan.
+          checkable_claims: []
+        resistance:
+          author_text: Their earlier dinner and career interview remain bounded history.
+            Nessa's career choice is hers, and observation cannot establish what she
+            wants for her future.
+          checkable_claims: []
+        conflict:
+          author_text: Nessa chooses one public observation during the inquiry. After
+            the mystery, Inez invites her once to compare hand-drawn weather maps
+            over tea, and Nessa accepts; the exchange must matter as one meeting without
+            becoming a promise.
+          checkable_claims: []
+        stakes:
+          author_text: Treating Nessa's observation or acceptance as evidence of career
+            intent or future availability could turn curiosity into pressure and damage
+            trust.
+          checkable_claims: []
+        change:
+          author_text: Their earlier neighborly and interview interactions become
+            a chosen peer conversation organized around shared curiosity, while Nessa's
+            career and any future meeting remain undecided.
+          checkable_claims: []
+        supports_main_by:
+        - mirrors
+        thematic_function: 'Mirrors the mystery''s evidence boundary in a relationship:
+          curiosity can deepen connection when each person remains free to choose
+          what to observe and share.'
+selection:
+  selected_option_id: add_bounded_peer_thread
+  custom_data: {}
+decision:
+  selected_option_id: add_bounded_peer_thread
+  custom_data: {}
+  status: accepted
+  author: Delegated simulated author for disposable Book 11 project
+  references: []
+  accepted_at: '2026-12-10T03:23:16.918132Z'

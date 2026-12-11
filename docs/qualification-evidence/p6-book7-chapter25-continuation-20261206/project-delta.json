@@ -1,0 +1,324 @@
+{
+  "artifact_id": "p6-book7-chapter25-project-delta",
+  "algorithm": "sha256",
+  "predecessor_snapshot": "Chapter 3 full project plus Chapter 4 through Chapter 24 project deltas",
+  "chapter3_snapshot": "docs/qualification-evidence/p6-book7-chapter3-continuation-20261206/book7-project",
+  "previous_deltas": [
+    "docs/qualification-evidence/p6-book7-chapter4-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter5-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter6-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter7-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter8-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter9-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter10-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter11-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter12-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter13-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter14-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter15-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter16-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter17-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter18-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter19-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter20-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter21-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter22-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter23-continuation-20261206/project-delta.json",
+    "docs/qualification-evidence/p6-book7-chapter24-continuation-20261206/project-delta.json"
+  ],
+  "source_project": "C:/Users/Admin/AppData/Local/Temp/auteur-series-book7-406c21ff131e4adeb0fe7add60fc3d1a/book7-project",
+  "source_file_count": 728,
+  "reconstructed_predecessor_file_count": 682,
+  "changed_or_added_count": 48,
+  "deleted_since_predecessor": [],
+  "captured_files": [
+    {
+      "path": "book7-project/.auteur/publishing/latest.yaml",
+      "change": "added",
+      "bytes": 923,
+      "sha256": "518ec5ddd65c0d319ae8ae9b5d09e7bd6c42b58961d4615679a616a6caa7fdae"
+    },
+    {
+      "path": "book7-project/.auteur/publishing/pub_387d1dd30e5a7347.yaml",
+      "change": "added",
+      "bytes": 1808,
+      "sha256": "fa0b669dac55d905ffd54be869e44eee33b8738af35aeb2a79af222e45628c34"
+    },
+    {
+      "path": "book7-project/.auteur/publishing/runs/run_20261206T230653518850_cb55e81d.yaml",
+      "change": "added",
+      "bytes": 923,
+      "sha256": "518ec5ddd65c0d319ae8ae9b5d09e7bd6c42b58961d4615679a616a6caa7fdae"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/chapter_25.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "b5d459983b2279485b3ad083355284c4ed5c487e748ccdf456c071da5508ff58"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/close-the-local-account.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "7c4c5513cb32a1f83529d1e1f3994daa5fd329ce4c198943ec6fe655aa0e9bb3"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/leave-the-source-blank.yaml",
+      "change": "added",
+      "bytes": 1257,
+      "sha256": "5c0e75fbc508ad914196cdfa1086677345ecf68f4a3586c8cd3dc546a1e2b414"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/let-the-legend-work.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "733d1c1ce62dcfaa212f07fb952f54f1d564a6269059e43f20a9f6f0068de501"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/chapter_25/000001.yaml",
+      "change": "added",
+      "bytes": 1879,
+      "sha256": "b5d459983b2279485b3ad083355284c4ed5c487e748ccdf456c071da5508ff58"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/close-the-local-account/000001.yaml",
+      "change": "added",
+      "bytes": 1258,
+      "sha256": "7c4c5513cb32a1f83529d1e1f3994daa5fd329ce4c198943ec6fe655aa0e9bb3"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/leave-the-source-blank/000001.yaml",
+      "change": "added",
+      "bytes": 1257,
+      "sha256": "5c0e75fbc508ad914196cdfa1086677345ecf68f4a3586c8cd3dc546a1e2b414"
+    },
+    {
+      "path": "book7-project/.auteur/state/artifacts/revisions/let-the-legend-work/000001.yaml",
+      "change": "added",
+      "bytes": 1254,
+      "sha256": "733d1c1ce62dcfaa212f07fb952f54f1d564a6269059e43f20a9f6f0068de501"
+    },
+    {
+      "path": "book7-project/book/expression/accepted-book-pointer.yaml",
+      "change": "added",
+      "bytes": 997,
+      "sha256": "475a3b84a01d69d7f4f61fc26225e963b55d606033c6699a7989fdfbc6b52540"
+    },
+    {
+      "path": "book7-project/book/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 5621,
+      "sha256": "1bda6f0298e98f74f754a2d92deaddc70f09940ab9a279597fb796bc2a3943b0"
+    },
+    {
+      "path": "book7-project/book/expression/book_book_01_v026_accepted.yaml",
+      "change": "added",
+      "bytes": 141037,
+      "sha256": "82d8fd1121e713bbc00b1f04f868d7fe1021dfc148495e3b519cd0ff7188d5af"
+    },
+    {
+      "path": "book7-project/book/expression/book_v025.md",
+      "change": "added",
+      "bytes": 123903,
+      "sha256": "051fe2d379f42deef9e35f0ecbb3dcb8806f2b98e95f8b575904785b018d3402"
+    },
+    {
+      "path": "book7-project/book/expression/book_v025.yaml",
+      "change": "added",
+      "bytes": 5621,
+      "sha256": "1bda6f0298e98f74f754a2d92deaddc70f09940ab9a279597fb796bc2a3943b0"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/acceptances/book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c.yaml",
+      "change": "added",
+      "bytes": 3010,
+      "sha256": "60df88649c749bebc9920ed75d3306ff139fd613a4f1ffd47eafbff05236b502"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/acceptances/manifests/book_acceptance_0873b0b03371eeab3ddf8361fdc6d78c.yaml",
+      "change": "added",
+      "bytes": 723,
+      "sha256": "d6e1ebe5156d3b0d425fcf6541e75518b14a5e720213c12208f07647e9ccdc01"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/comparisons/book_comparison_5c5dcab1de035ada7d9ba7a8f69e8ec6.yaml",
+      "change": "added",
+      "bytes": 17278,
+      "sha256": "3ac8de0d7927eda5ec284b818bb75fe252b6c4924ae2be0833f911e83da1eb95"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/completions/book_completion_52c494b4fa7146ca064603989ca0f401.yaml",
+      "change": "added",
+      "bytes": 4500,
+      "sha256": "3308e6d7644f998989446f9102d9aa83d2327510881dc9e5c133f49828a419dd"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/completions/manifests/book_completion_52c494b4fa7146ca064603989ca0f401.yaml",
+      "change": "added",
+      "bytes": 562,
+      "sha256": "94fe4bbbfa9a5edcbab276de4577c0f930bdfab1ae39d90e10cb595ecaf28b7d"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/inspections/inspection_20261206225226758774.yaml",
+      "change": "added",
+      "bytes": 6241,
+      "sha256": "7c5923967b8d5a476606931fff611a99e3c2a65ea2a783d9c6abc4d3badf6451"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/plans/book_application_set_f52d5f7b12ad607e.yaml",
+      "change": "added",
+      "bytes": 698,
+      "sha256": "fdebe669e4cbe842e794be1307954bb86d77bc0fe832edd7e61badf6a3f61680"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/previews/book_publication_f52d5f7b12ad607e.yaml",
+      "change": "added",
+      "bytes": 5335,
+      "sha256": "597267d7e489bc32a02b02f767999619063e79ac2f181bac51ffa1a7721a5ec7"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/publications/book_publication_f52d5f7b12ad607e.yaml",
+      "change": "added",
+      "bytes": 1027,
+      "sha256": "6f789fd1a720d462a351d3514dab19bcf05d36e321ce76a40ba59a5180965e95"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/recompositions/book_publication_f52d5f7b12ad607e_recomposed.yaml",
+      "change": "added",
+      "bytes": 8040,
+      "sha256": "f82a98c4b0c345bf0248f227c6ea5e4a24baf540d868d4b34e69aa0943e5c219"
+    },
+    {
+      "path": "book7-project/book/expression/reconciliation/routing/routing_inspection_20261206225226758774.yaml",
+      "change": "added",
+      "bytes": 376,
+      "sha256": "a708cad950a2520ea1b0e2a1a50a034d73d61f28f3256cfc7c1becfc3591ea16"
+    },
+    {
+      "path": "book7-project/book/structure.yaml",
+      "change": "changed",
+      "bytes": 379,
+      "sha256": "6edd2a9f9c62a16f23813785967cbb517377d48e131a1a525d804fc09f51b3e2"
+    },
+    {
+      "path": "book7-project/chapters/25/expression/accepted.yaml",
+      "change": "added",
+      "bytes": 2179,
+      "sha256": "579ef74628d799c835328b68d41f0252e4b7e1615c1891a8fbf62c86d1df804c"
+    },
+    {
+      "path": "book7-project/chapters/25/expression/chapter_v001.md",
+      "change": "added",
+      "bytes": 5279,
+      "sha256": "190a0508830612a874161262ff301aa1e0bddd2ce40f013d14890e9f19db5a32"
+    },
+    {
+      "path": "book7-project/chapters/25/expression/chapter_v001.yaml",
+      "change": "added",
+      "bytes": 2179,
+      "sha256": "579ef74628d799c835328b68d41f0252e4b7e1615c1891a8fbf62c86d1df804c"
+    },
+    {
+      "path": "book7-project/chapters/25/outline.yaml",
+      "change": "added",
+      "bytes": 6862,
+      "sha256": "258d474e2234d224c0dd3dd05641d57d83f280db0300acf8a3861a4e1538c5a7"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/close-the-local-account.yaml",
+      "change": "added",
+      "bytes": 1626,
+      "sha256": "5d1189e4776f965237113492b2d4a8a7536b053593a3dd09354e5d1d9d277c3d"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/close-the-local-account/accepted.yaml",
+      "change": "added",
+      "bytes": 1276,
+      "sha256": "ac42b7d7c40b2821118cba1e33c1695fc405559edf958c5c246161cdcb88a76e"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/close-the-local-account/prose_v001.md",
+      "change": "added",
+      "bytes": 1733,
+      "sha256": "756f7e1e3fa53ff0f595091628533109c62205a019ddda4d5a3fffad37adf09e"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/close-the-local-account/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1276,
+      "sha256": "ac42b7d7c40b2821118cba1e33c1695fc405559edf958c5c246161cdcb88a76e"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/leave-the-source-blank.yaml",
+      "change": "added",
+      "bytes": 1197,
+      "sha256": "33c9f251045042de751d82c41c43d5f1329b26c525979c73c7f5e09be4dde11e"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/leave-the-source-blank/accepted.yaml",
+      "change": "added",
+      "bytes": 1283,
+      "sha256": "ab0b0d0b6adc7f0157c13feae5492ac703ce7539dc8e01e2f668101fb23f5be9"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/leave-the-source-blank/prose_v001.md",
+      "change": "added",
+      "bytes": 1616,
+      "sha256": "207cf35054a2d9c52180d1a67cb8d154f42392907cd04ba3323d77a521df1722"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/leave-the-source-blank/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1283,
+      "sha256": "ab0b0d0b6adc7f0157c13feae5492ac703ce7539dc8e01e2f668101fb23f5be9"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/let-the-legend-work.yaml",
+      "change": "added",
+      "bytes": 1212,
+      "sha256": "49ac5c4f3045762c324f76866a0bf1de45abcb7b2262056c462c75f13d3f0a1f"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/let-the-legend-work/accepted.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "6ca6404060c62014bedebbf1e00ab68b69fb22cf11c37443edb958575a021a0b"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/let-the-legend-work/prose_v001.md",
+      "change": "added",
+      "bytes": 1552,
+      "sha256": "98f0bd98597d50c56867fdb1584f614fe83ae3ba26b7ea5ed4234e0f20326b82"
+    },
+    {
+      "path": "book7-project/chapters/25/scenes/let-the-legend-work/prose_v001.yaml",
+      "change": "added",
+      "bytes": 1274,
+      "sha256": "6ca6404060c62014bedebbf1e00ab68b69fb22cf11c37443edb958575a021a0b"
+    },
+    {
+      "path": "book7-project/exports/reconciled-v026/book.epub",
+      "change": "added",
+      "bytes": 140423,
+      "sha256": "e0e23c649f4ec7260a5e340a3730778c893c99b8056b18298c9a18e247918262"
+    },
+    {
+      "path": "book7-project/exports/reconciled-v026/book.html",
+      "change": "added",
+      "bytes": 128269,
+      "sha256": "a21968af591886369e5073ff492aa8bbabdb586d7034256aebba5362bfb1b98f"
+    },
+    {
+      "path": "book7-project/exports/the-gate-at-low-tide-final.md",
+      "change": "added",
+      "bytes": 118737,
+      "sha256": "0d353727f1f32582a38dff6f4db2e517f96a5406e9b25b4401909d6009971451"
+    },
+    {
+      "path": "book7-project/structure/diagnostics/state_report.json",
+      "change": "changed",
+      "bytes": 10057,
+      "sha256": "0c8635b32096ba166040224cf15eec6768b3591b4751abbf39a139c6bc0afda6"
+    }
+  ]
+}

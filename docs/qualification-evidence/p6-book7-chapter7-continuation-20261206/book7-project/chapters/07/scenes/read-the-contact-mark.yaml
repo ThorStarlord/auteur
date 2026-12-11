@@ -1,0 +1,23 @@
+id: read-the-contact-mark
+chapter_id: chapter_07
+participants:
+- davin
+- mara
+pov_character_id: davin
+location: Harbor flood gate, collar attachment
+goal: Record what a qualified inspection can establish about the collar's movement.
+opposition: Surface marks show contact but cannot date the movement or establish why the gate returns to its old stop.
+turn: The inspector identifies a polished crescent at one edge of the attachment slot and a witness line displaced from the fixed datum.
+decision: Davin records the marks with their physical reference and asks the inspector to distinguish observation from diagnosis.
+outcome: The pattern is consistent with collar movement, but neither the marks nor this no-adjustment inspection establish when it happened or what caused it.
+knowledge:
+- A polished crescent appears along one edge of the collar attachment slot.
+- The witness line is displaced relative to the fixed datum.
+- No fastener was loosened, no adjustment was made, and no gate operation was performed.
+- The pattern is consistent with movement but does not date it, identify a cause, or prove why the gate returns to its old stop.
+emotional_changes:
+- 'Davin: concerned that neighbors will mistake a new surface mark for a complete explanation -> confident that the report can preserve the measurement and its limits together'
+- 'Mara: hope that a qualified inspection will settle the question -> renewed patience with a clue that does not yet authorize a repair'
+arc_realizations:
+- Davin names the measurement reference and keeps the contact mark separate from a diagnosis.
+- Mara accepts a limited physical clue without treating it as proof of fault or cause.

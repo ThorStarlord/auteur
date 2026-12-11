@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "c4-chapter23-revision-20261208",
+  "chapter_index": 23,
+  "candidate_id": "chapter-23-c4-chapter23-revision-20261208",
+  "source_fingerprint": "adcc10f6b3c0238b3bf7d13a8ebf36042b7fcc8533246e78c0bc8e202839428a",
+  "request_id": "chapter-23-c4-chapter23-revision-20261208:9a56f74c2e1cc03b",
+  "request_sha256": "9a56f74c2e1cc03b0f19a14b7ae5af06afde8b6f17b69edf6df11ff33fce9cc9",
+  "artistic_goal": "Correct the factual continuity error in draft v1: accepted Chapter 22 contains no course correction. Remove every claim that the master corrected course or entered such a correction, and remove any other dependent inference. Preserve the accepted Chapter 23 plan, including the clerk's first-hand admission and the unresolved date and handoff. Preserve the rest of the prose, POV, length, and scene sequence as closely as possible.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "262d14db52802844535aa36167fe39f25c39bfba10d3651f404695f6c09047df",
+  "response_sha256": "8290858d52dc7546d458160eafe85d066150fd66dea49743e5431a40c3e2af60",
+  "response_file": "c4-chapter23-revision-20261208.response.json",
+  "provider": "host-agent/UNAVAILABLE/UNAVAILABLE",
+  "elapsed_seconds": null
+}

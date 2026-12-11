@@ -1,0 +1,22 @@
+id: test-the-wording
+chapter_id: chapter_03
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Harbor maintenance office, records table
+goal: Check whether adjacent entries or the drawing key restore the missing measurement reference.
+opposition: The register repeats old mark but supplies no legend, reference column, or linked observation note.
+turn: Comparing the surrounding entries confirms that their dates and values do not identify whether the fixed datum or collar supplied the measurement.
+decision: Davin preserves each entry and labels its physical reference unknown rather than inferring one from its neat presentation.
+outcome: The team can use the old notes as records of what was written, but not as proof of how the gate moved.
+knowledge:
+- Repeated wording does not define the physical reference.
+- The old entries cannot distinguish fixed-datum movement from a changed collar mark.
+- Their uncertainty does not imply an error or intent by any person.
+emotional_changes:
+- Davin: patient concentration -> measured concern
+- Mara: uncertainty -> cautious clarity
+arc_realizations:
+- Davin recognizes that measurement precision cannot replace a named reference.
+- Mara keeps the inherited values without promoting them to a causal explanation.

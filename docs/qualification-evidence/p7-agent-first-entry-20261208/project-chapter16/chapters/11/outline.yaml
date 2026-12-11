@@ -1,0 +1,157 @@
+scope: chapter
+chapter_index: 11
+chapter_summary: At the North Signal Station, Iri and the harbor master locate the
+  dated source tide table named in the retained station copy. Its two inlet entries
+  are distinct, and a separate copying instruction says to preserve them independently;
+  the table does not show when the office chart acquired duplicate windows or who
+  prepared the later chart.
+scenes:
+- scene_id: locate-the-source-tide-table
+  pov_character: Iri
+  location: North Signal Station records room
+  summary: Iri and the harbor master return to the station to find the source tide
+    table cited by the retained copy. The clerk locates a table from the relevant
+    seasonal series but cannot tell from its filing reference whether the office used
+    that edition.
+  key_events:
+  - Iri presents the reference to the source tide table recorded in the station copy.
+  - The station clerk locates a dated table in the same seasonal series.
+  - The table's filing record does not identify a later office-chart copy or its preparer.
+  - Iri and the harbor master compare the source pages without treating them as current
+    crossing authorization.
+  character_state_changes:
+  - character: Iri
+    field: evidence record
+    before: The station copy requests a comparison, but the cited source table and
+      any comparison result are absent from the office file.
+    after: A dated table from the relevant series is located, though its use in preparing
+      the office chart is unestablished.
+  - character: Harbor master
+    field: cooperation with the inquiry
+    before: He has agreed to seek the source table without knowing whether the office
+      used it.
+    after: He joins Iri in examining the located table while retaining the crossing
+      decision.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: guarded cooperation
+- scene_id: compare-the-inlet-entries
+  pov_character: Iri
+  location: North Signal Station records table
+  summary: The table's two neighboring inlet entries give distinct intervals, and
+    a printed copying instruction says to preserve the rows separately when preparing
+    a harbor chart. It does not show whether that instruction accompanied the office
+    copy, whether it was followed, or which interval is safe under present conditions.
+  key_events:
+  - Iri compares the source entries for the two neighboring inlets.
+  - The entries are distinct rather than carrying the same crossing window.
+  - A printed instruction says to keep the inlet rows separate when preparing a harbor
+    chart.
+  - The table identifies no later copyist, no date of the office chart's duplication,
+    and no present safe window.
+  - The harbor master says the table cannot establish what he received or reviewed.
+  character_state_changes:
+  - character: Iri
+    field: understanding of the duplicated windows
+    before: The retained station copy says a comparison was requested, but its result
+      is unknown.
+    after: The located source table distinguishes the inlet entries and instructs
+      copyists to keep them separate, but the later chart's path remains unknown.
+  - character: Iri
+    field: judgment of the harbor master
+    before: The office's connection to the request is documented, but his personal
+      knowledge remains unknown.
+    after: The table sharpens the question of how the office chart was prepared without
+      establishing what he saw or did.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: measured alarm
+- scene_id: trace-the-chart-copy
+  pov_character: Iri
+  location: North Signal Station records table
+  summary: Iri records the separate source entries and copying instruction, then asks
+    for the chart-copy or transfer record that would show how the table reached the
+    harbor office. The clerk identifies that office-side record as the next place
+    to look, while the harbor master keeps the crossing decision with himself.
+  key_events:
+  - Iri records the distinct source entries and the instruction to preserve them separately.
+  - She distinguishes a source-table rule from evidence that a later copy followed
+    it.
+  - The station clerk directs them to seek the office chart-copy or transfer record.
+  - Iri leaves the cause of the duplicated windows, the safe crossing window, and
+    the harbor master's knowledge open.
+  - The harbor master agrees to continue the search without treating the table as
+    a verdict.
+  character_state_changes:
+  - character: Iri
+    field: investigative practice
+    before: She has a source request and a filed copy but no evidence of the requested
+      comparison.
+    after: She records the table's evidence and limits, then follows the handoff to
+      the office chart-copy record.
+  - character: Harbor master
+    field: role in the crossing decision
+    before: He remains responsible for the skiff decision while the chart's cause
+      is unresolved.
+    after: He retains that responsibility as Iri traces the chart's copy history.
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve under strain
+arc_pushes:
+- The source tide table distinguishes the inlet entries and specifies that they should
+  be preserved separately, narrowing the evidence without explaining how the office
+  chart came to duplicate them.
+- Iri moves the inquiry from the station's requested comparison to the office-side
+  chart-copy trail while preserving uncertainty about personal knowledge and responsibility.
+contract_compliance:
+- rule: content_rating = R
+  how_honored: The chapter uses records, discussion, and interpersonal tension without
+    material beyond the requested rating.
+- rule: explicit_violence = implied_only
+  how_honored: No violence is depicted on page.
+- rule: explicit_sex = fade_to_black
+  how_honored: No sexual material appears.
+- rule: profanity = moderate
+  how_honored: No profanity is needed in this chapter.
+- rule: on_page_torture = False
+  how_honored: No torture is depicted.
+- rule: child_harm = False
+  how_honored: No harm to a child is depicted.
+- rule: mandatory_ending_tone = bittersweet
+  how_honored: The chapter does not resolve or preempt the required whole-work ending
+    tone.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Seeking the source makes Iri preserve an instruction that
+  could implicate the office while refusing to say who had the later chart or who
+  ignored the instruction.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-11-plan
+  request_id: chapter-11-plan-p7-chapter-11-plan:0342a08be3c3d756
+  request_sha256: 0342a08be3c3d756ae57665b95b11baadd7d2f04bda8ed01faec691bf03362c0
+  source_fingerprint: 75ed3961e611d470bfc0bc364f78d971c5a8d9135d51247440f2fdc6b34ebd0e
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  - chapters/06/final.md
+  - chapters/07/final.md
+  - chapters/08/final.md
+  - chapters/09/final.md
+  - chapters/10/final.md

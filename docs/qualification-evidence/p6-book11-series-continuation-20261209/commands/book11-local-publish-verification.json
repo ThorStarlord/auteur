@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "exports/book11-accepted-v002/book.epub",
+      "bytes": 173495,
+      "sha256": "776c747e006122b4ae6cd5e15067834b490bc9efbc4aecc8c699ac9c7acade56"
+    },
+    {
+      "path": "exports/book11-accepted-v002/book.html",
+      "bytes": 169023,
+      "sha256": "994663114ab24f8ffe61c56c26309fdd25dd294f103db55cc2349637efdc6ef9"
+    }
+  ],
+  "epub": {
+    "mimetype_first": true,
+    "mimetype_stored": true,
+    "mimetype": "application/epub+zip",
+    "entries": 13
+  }
+}

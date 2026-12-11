@@ -1,0 +1,22 @@
+﻿id: separate-result-from-duty
+chapter_id: chapter_11
+participants:
+- mara
+- davin
+pov_character_id: davin
+location: Shared ground-floor stores, table with observation notes
+goal: Write a short record that makes the one-tide result useful and auditable.
+opposition: A sparse result can be mistaken for a completed controlled test or an ongoing commitment.
+turn: Mara asks that the dry stores be recorded as a practical consequence, while Davin sees the risk of merging it with the repair record.
+decision: They separate the completed adjustment from the later public-path observation and leave the next-check field blank.
+outcome: The addendum names its reference, vantage, interval, result, and limits without assigning a watcher.
+knowledge:
+- The collar remained visibly aligned with the fixed datum from the public path through one tide.
+- Water stayed short of the shared stores during that interval.
+- No controlled measurement was taken during the tide.
+- The note does not assign a future duty or authorize equipment access.
+emotional_changes:
+- 'Davin: worried a concise note will be mistaken for an incomplete record -> satisfied it is auditable without assigning personal duty'
+arc_realizations:
+- Davin records the interval and limit without names or future availability.
+- Mara preserves the dry-store consequence without claiming lasting performance.

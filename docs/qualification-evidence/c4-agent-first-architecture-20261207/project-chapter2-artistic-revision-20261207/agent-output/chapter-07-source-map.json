@@ -1,0 +1,30 @@
+{
+  "chapter_index": 7,
+  "accepted_source_ref": "chapters/07/final.md",
+  "accepted_source_sha256": "c8d5c58973d0f6afbd135d7e16c2b4f1bdf878cd8b5e131f2891c6b4f6e7f116",
+  "partition_basis": "Exact contiguous accepted Chapter text partitioned in accepted Scene order; Scene 1 retains the Chapter title so clean Chapter export reconstructs the accepted source.",
+  "reconstructs_accepted_chapter_exactly": true,
+  "scenes": [
+    {
+      "scene_id": "the-separate-box",
+      "starts_at": "chapter title",
+      "next_scene_starts_at": "The chart room had been prepared for a comparison.",
+      "content_sha256": "d9d41d2293406db7456d191de9df2b5bc6cac216679f4f4c8534156588b92263",
+      "word_count": 854
+    },
+    {
+      "scene_id": "edge-reading",
+      "starts_at": "The chart room had been prepared for a comparison.",
+      "next_scene_starts_at": "Outside the chart room, a bell sounded from the harbor.",
+      "content_sha256": "35dc6029c2ef56b0b5f3c26b6bf7d098585d1cf11fcf6cfc044cf823ddaa8ed3",
+      "word_count": 997
+    },
+    {
+      "scene_id": "missed-crossing",
+      "starts_at": "Outside the chart room, a bell sounded from the harbor.",
+      "next_scene_starts_at": null,
+      "content_sha256": "ad99259f29123c1015ec5c3bdaa860c6225a63fe2ae6f9a20c590bbaa6ee1430",
+      "word_count": 1168
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+book_number: 8
+intent: 'Book 8 should be a new fair, bounded building mystery, not a return to the
+  rain-basin seep or an inference about a resident. I want to test what an appliance
+  counter actually counts: the shared washer total is one higher than the wash sign-up,
+  and the fair answer is an automatic tub-clean cycle that advances the same display.
+  The dated maintenance notice and visible clean-cycle indicator should let Inez establish
+  this without identifying anyone. Nessa wants the laundry room usable and the notice
+  clear without making a resident log. Ren is not a standing verifier; the record
+  should answer the question on its own. Keep the Series ongoing, preserve resident
+  choice and private details, and leave future care or access to fresh explicit choices.'
+relevance_refs:
+- artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+  revision: 1
+  fact_id: book7-physical-record-needs-no-resident-name
+- artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+  revision: 1
+  fact_id: book7-ren-date-check-is-sufficient
+- artifact_id: realization-bundle-rooms-in-common-book-7-quiet-basin-v1
+  revision: 1
+  fact_id: book7-rain-garden-seep-identified

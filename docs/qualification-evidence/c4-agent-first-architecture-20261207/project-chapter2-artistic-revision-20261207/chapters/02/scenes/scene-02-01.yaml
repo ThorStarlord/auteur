@@ -1,0 +1,39 @@
+id: scene_02_01
+chapter_id: chapter_02
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: lysa
+participants:
+- lysa
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nsource_scene_id:\
+  \ scene-02-01\ncanonical_scene_id: scene_02_01\naccepted_plan_path: chapters/02/outline.yaml\n\
+  accepted_plan_artifact_id: chapter_02\naccepted_plan_revision: 2\naccepted_plan_content_hash:\
+  \ sha256:d28f105160bfdefd042939414d32b8350202aadf1a6460ace802bd51aba0f53b\nplan_request_id:\
+  \ chapter-02-plan-c4-chapter2-refresh-plan-20261207:741436f88a3ff38e\nplan_request_sha256:\
+  \ 741436f88a3ff38e3bf8188c6e55b7e4d7e7d427386dbcd07ca33683e319fd64\nscene_plan:\n\
+  \  scene_id: scene-02-01\n  pov_character: Lysa\n  location: harbor quay\n  summary:\
+  \ A runner returns from the outer post with a wind reading taken without\n    seeing\
+  \ either sheet. The reading differs from what Lysa can see at the quay, but\n  \
+  \  its time and reference do not align cleanly with the chart's unlabeled mark or\n\
+  \    the ledger copy.\n  key_events:\n  - The ferry remains on the one-bell hold\
+  \ the master agreed to.\n  - Lysa records the reading before comparing it with either\
+  \ chart.\n  - The independent observation narrows the question without deciding\
+  \ which record\n    is reliable.\n  character_state_changes: []\n  arc_advancements:\
+  \ []\n  estimated_tension: 5\n  emotional_tone: The deadline sharpens while the\
+  \ evidence remains unsettled.\nprojection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

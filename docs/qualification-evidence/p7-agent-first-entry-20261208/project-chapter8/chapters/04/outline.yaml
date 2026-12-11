@@ -1,0 +1,76 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: Iri and the harbor master obtain a present observation of both inlets.
+  The observation records current conditions but does not explain the chart revision
+  or establish which crossing window is safe. Iri preserves the time, source, and
+  limits of the reading and continues seeking the update note.
+scenes:
+- scene_id: chapter-04-current-observation
+  pov_character: Iri
+  location: harbor observation station
+  summary: Iri and the harbor master compare a time-stamped observation of the two
+    inlets. The present conditions differ, but neither the older record nor this single
+    observation explains how the chart acquired its matching safe windows.
+  key_events:
+  - Iri asks the harbor master to obtain a current observation before making a crossing
+    claim.
+  - They record the observation time and distinguish the two inlets.
+  - The observed conditions differ, but the observation supplies no rule for translating
+    the current reading into the chart's safe window.
+  - Iri refuses to treat a present reading as an explanation of the earlier chart
+    revision.
+  character_state_changes:
+  - character: Iri
+    field: evidence practice
+    before: Has recorded a dated difference between the chart and an older tide record.
+    after: Records a present observation with its time and limits, separate from both
+      documents.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: alert restraint
+- scene_id: chapter-04-recording-limits
+  pov_character: Iri
+  location: harbor workroom
+  summary: Iri places the present observation beside the chart and older record. The
+    three sources answer different questions, so she and the harbor master keep the
+    crossing decision with him and continue seeking the update note.
+  key_events:
+  - Iri compares the present observation with the two dated records without treating
+    them as interchangeable.
+  - The harbor master asks whether the new observation settles the crossing question.
+  - Iri identifies what it can support and what remains unknown about the chart revision.
+  - They keep the route decision open and continue the request for the chart's update
+    note.
+  character_state_changes:
+  - character: Iri
+    field: response to uncertainty
+    before: Uses a dated comparison while separating source age from present safety.
+    after: Separates the current observation, the older record, and the chart revision
+      as distinct evidence.
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: controlled dread
+arc_pushes:
+- Iri sustains a bounded inquiry under pressure without taking the harbor master's
+  crossing authority.
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 6
+thematic_reinforcement: A current observation narrows what can be described now without
+  resolving the cost or source of the earlier change.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: p7-chapter-4-plan
+  request_id: chapter-04-plan-p7-chapter-4-plan:65c05b81b1a3bc1a
+  request_sha256: 65c05b81b1a3bc1abe4bf26b0f277ec040011a3d2b4d264a9512367556e57ace
+  source_fingerprint: b6f020ff7df548e304fdcd90cb9bd94e81609d174685e471a6af83b9911fa7a9
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md

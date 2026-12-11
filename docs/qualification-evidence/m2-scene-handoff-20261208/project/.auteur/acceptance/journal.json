@@ -1,0 +1,55 @@
+[
+  {
+    "operation_id": "81c483b70d8940c9b233f0b15828eb89",
+    "target_artifact_id": "beginner:workspace-m1-same-project:story_identity",
+    "candidate_id": "composed:9bcc3c997e1dc8a01b6d60eb196335ae50cd51f32c3cf466fffb3202f3ffb6f5",
+    "status": "started",
+    "error": "",
+    "command_id": "m1-accept-identity-4",
+    "result": null,
+    "recorded_at": "2026-12-08T13:09:08.241693+00:00"
+  },
+  {
+    "operation_id": "81c483b70d8940c9b233f0b15828eb89",
+    "target_artifact_id": "beginner:workspace-m1-same-project:story_identity",
+    "candidate_id": "composed:9bcc3c997e1dc8a01b6d60eb196335ae50cd51f32c3cf466fffb3202f3ffb6f5",
+    "status": "completed",
+    "error": "",
+    "command_id": "m1-accept-identity-4",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-m1-same-project:story_identity",
+      "canonical_artifact_id": "story_identity",
+      "fingerprint": "sha256:0573a77add9c3e7d2b6f6c3a563b4485cfc0b0c5ee1695d59e615acc3980c34b",
+      "milestone": "story_identity",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-08T13:09:08.268717+00:00"
+  },
+  {
+    "operation_id": "b8e90d9956be4c73bb7a72239f65c359",
+    "target_artifact_id": "beginner:workspace-m1-same-project:whole_story_structure",
+    "candidate_id": "workspace-m1-same-project:whole_story_structure:rev1:6fe1307e7c6aff42",
+    "status": "started",
+    "error": "",
+    "command_id": "m1-accept-structure-11",
+    "result": null,
+    "recorded_at": "2026-12-08T13:09:09.141388+00:00"
+  },
+  {
+    "operation_id": "b8e90d9956be4c73bb7a72239f65c359",
+    "target_artifact_id": "beginner:workspace-m1-same-project:whole_story_structure",
+    "candidate_id": "workspace-m1-same-project:whole_story_structure:rev1:6fe1307e7c6aff42",
+    "status": "completed",
+    "error": "",
+    "command_id": "m1-accept-structure-11",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:workspace-m1-same-project:whole_story_structure",
+      "fingerprint": "6fe1307e7c6aff42",
+      "milestone": "whole_story_structure",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-08T13:09:09.142386+00:00"
+  }
+]

@@ -1,0 +1,44 @@
+candidate_id: paired-sheets:prose_v001
+artifact_type: expression_scene_prose
+revision: 1
+lifecycle: accepted
+authority: canonical
+source_scene:
+  artifact_id: paired-sheets
+  revision: 2
+  content_hash: sha256:8ca9a58f40072c4dfdf433bb475c5b2040c750819f88611d9931e8454c61e148
+  path: chapters\08\scenes\paired-sheets.yaml
+transformation:
+  id: realization.generate_expression
+  category: generation
+  family: knowledge_creation
+  version: 1
+executor:
+  kind: host-agent
+  provider: UNAVAILABLE
+  model: UNAVAILABLE
+  configuration_hash: sha256:b65946299ccf0560ffe49c786f9c4570f501976753ea0f228f172b541a7e6838
+expression_constraints:
+  pov: null
+  tense: null
+  narrative_distance: null
+  voice_id: null
+  target_effect: null
+  content_boundaries: []
+content_hash: sha256:76f2b746905f3bf96510bd8b713761f08fb9b31d133bb565e4f82a60dbc73ced
+generated_at: '2026-12-08T01:09:16.079841+00:00'
+accepted_at: '2026-12-08T01:16:46.668152+00:00'
+accepted_by: simulated-author
+accepted_revision: 1
+validation_findings: []
+review_state: none
+metadata_revision: 2
+review_history:
+- state: revalidated
+  by: simulated-author
+  at: '2026-12-08T01:16:45.590673+00:00'
+  source_revision: 2
+  source_hash: sha256:8ca9a58f40072c4dfdf433bb475c5b2040c750819f88611d9931e8454c61e148
+realization_evidence: {}
+rejection: null
+reviewed_source: null

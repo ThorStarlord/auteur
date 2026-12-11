@@ -1,0 +1,20 @@
+{
+  "schema": "auteur_beginner_scene_realization_handoff_v1",
+  "status": "completed",
+  "workspace_id": "workspace-mapmaker-c2-grounded-v4",
+  "chapter_index": 1,
+  "scene_id": "scene_01_02",
+  "command_id": "v6-correct-scene_01_02-knowledge-state",
+  "request_id": "scene_01_02-v6-correct-scene_01_02-knowledge-state:cc569907b56d1a51",
+  "request_sha256": "cc569907b56d1a51acbaee4ba1ac470f49f3a35d9ddd51ce6ad65569ff5e5eb9",
+  "outline_sha256": "sha256:5b295d94200ca54fed0be267ea01476bd990301e134c69a5b6b9cdc81d238e22",
+  "chapter_sha256": "6b8546e6b839eeccc9f44654a9c6f0d762a7b695c7ab260a5ec16623bcf59307",
+  "excerpt_sha256": "bb64f5ec1a8c362e75a9bfb76eb6e1facceade9e5234a077486fb7b0d14106bd",
+  "source_excerpt": "A knock sounded on the open door. The mapmaker covered neither sheet.\n\nThe sibling stood with a folded cloth under one arm. Their gaze moved from the dates to the unfinished route, then back again.\n\n?Could you chart the old route??\n\n?Before the next tide??\n\n?Before it.?\n\nThe mapmaker waited. There was room to ask what the sibling needed the route for. The question rose and settled without being spoken. A request could be answered without making a private reason part of the record.\n\n?I can copy the marks that are supported,? the mapmaker said. ?I can leave the rest open.?\n\nThe sibling looked at the blank stretch. ?Will it be clear which is which??\n\n?It can be.?\n\nThat was not the same as making the route complete. The mapmaker took a clean sheet from the stack and set it between them. They copied the first mark, checked its date, then copied the next. At the place where the old line continued and the newer record did not, the mapmaker stopped the stroke. They drew a small border around the empty space, not a path through it.\n\nThe sibling watched the pencil move. They did not ask for an explanation the mapmaker could not give. The mapmaker did not ask for a promise about how the copy would be used.\n\nWhen the page was finished, the sibling held it by its edges. The marked route was shorter than the old one. The open part was larger than either of them had wanted it to be, but it was visible.\n\n?Is this enough to start with?? the sibling asked.\n\n?It is enough to show what we know.?\n\nThe sibling folded the page along its blank margin and tucked it beneath the cloth. They thanked the mapmaker, then left for the festival boards without saying more.\n\nThe mapmaker returned to the two charts. The matching marks remained where they had been. So did the gap. Outside, the bell sounded once again, this time with an answer from somewhere along the harbor. The mapmaker wrote the date beneath the copy and left the cause line empty.",
+  "request_file": "v6-correct-scene_01_02-knowledge-state.request.json",
+  "response_file": "v6-correct-scene_01_02-knowledge-state.response.json",
+  "candidate_file": "v6-correct-scene_01_02-knowledge-state.candidate.yaml",
+  "response_sha256": "403a3b24f790d8ff6f5721516cd91e86d00034e3f70000e59f5339b02f4eee31",
+  "candidate_sha256": "2e97cdb4ccd2f5f3542456c3e2ae812344352e1961fc1633d64dfbf078c2275c",
+  "candidate_status": "ready"
+}

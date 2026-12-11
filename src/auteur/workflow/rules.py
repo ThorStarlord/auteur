@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-from auteur.status import gather_status
+from auteur.status import _reasoning_stage_complete, gather_status
 from auteur.workflow.models import (
     AuthorityLevel,
     BlockerCategory,
@@ -51,16 +51,30 @@ def detect_stages(
 
     chapter_dirs = sorted(root.glob("chapters/*"))
     has_outlines = any((ch / "outline.yaml").exists() for ch in chapter_dirs if ch.is_dir())
-    has_drafts = bool(list(root.rglob("draft_v*.md")))
+    draft_files = list(root.rglob("draft_v*.md"))
     has_accepted = any(
         (ch / "expression" / "accepted.yaml").exists()
         for ch in chapter_dirs if ch.is_dir()
     )
+    has_drafts = bool(draft_files) or has_accepted
 
     book_acc = root / "book" / "expression" / "accepted.yaml"
-    has_book = book_acc.exists()
+    book_status = status.get("book") if isinstance(status, dict) else None
+    if not isinstance(book_status, dict):
+        book_status = {}
+    has_book = book_acc.exists() or book_status.get("accepted") is True
 
-    _detect_recon_complete = _reconciliation_done(root)
+    reconciliation_status = status.get("reconciliation") if isinstance(status, dict) else None
+    if not isinstance(reconciliation_status, dict):
+        reconciliation_status = {}
+    reconciliation_stage_complete = (
+        reconciliation_status.get("status") in {"accepted", "completed"}
+        or _reconciliation_done(root)
+    )
+    _detect_recon_complete = (
+        reconciliation_status.get("status") == "completed"
+        or _reconciliation_done(root)
+    )
 
     stages: list[StageProgress] = []
 
@@ -131,12 +145,12 @@ def detect_stages(
     stages.append(StageProgress(
         stage=WorkflowStage.DRAFTING,
         is_complete=has_drafts,
-        current_artifact="draft_v*.md" if has_drafts else None,
+        current_artifact=("draft_v*.md" if draft_files else "accepted Chapter Expression" if has_accepted else None),
         blockers=draft_blockers,
     ))
 
     # Reasoning
-    reasoning_complete = has_accepted
+    reasoning_complete = _reasoning_stage_complete(status)
     reasoning_blockers = []
     if has_drafts and not has_accepted:
         stale = any(
@@ -157,7 +171,7 @@ def detect_stages(
 
     # Reconciliation
     recon_blockers = []
-    if has_accepted and not _detect_recon_complete:
+    if reasoning_complete and not reconciliation_stage_complete:
         recon_blockers.append(WorkflowBlocker(
             category=BlockerCategory.UNRESOLVED_RECONCILIATION,
             severity=BlockerSeverity.WARNING,
@@ -165,7 +179,7 @@ def detect_stages(
         ))
     stages.append(StageProgress(
         stage=WorkflowStage.RECONCILIATION,
-        is_complete=_detect_recon_complete,
+        is_complete=reconciliation_stage_complete,
         blockers=recon_blockers,
     ))
 
@@ -184,16 +198,24 @@ def detect_stages(
     ))
 
     # Assembly
-    assembly_complete = (root / "book" / "expression" / "completion.yaml").exists()
+    assembly_complete = (
+        (root / "book" / "expression" / "completion.yaml").exists()
+        or _detect_recon_complete
+    )
     stages.append(StageProgress(
         stage=WorkflowStage.ASSEMBLY,
         is_complete=assembly_complete,
     ))
 
     # Publishing
-    pub_complete = any(
-        (root / ".auteur" / "publishing" / "releases").glob("*.yaml")
-    ) if (root / ".auteur" / "publishing" / "releases").exists() else False
+    publication = book_status.get("publication")
+    publication_status = (
+        publication.get("status") if isinstance(publication, dict) else None
+    )
+    pub_complete = publication_status == "published"
+    releases_dir = root / ".auteur" / "publishing" / "releases"
+    if not pub_complete and releases_dir.exists():
+        pub_complete = any(releases_dir.glob("*.yaml"))
     stages.append(StageProgress(
         stage=WorkflowStage.PUBLISHING,
         is_complete=pub_complete,
@@ -208,6 +230,34 @@ def current_stage(stages: list[StageProgress]) -> WorkflowStage | None:
         if not sp.is_complete:
             return sp.stage
     return None
+
+
+def _planned_chapter_progress(
+    status: dict[str, Any] | None,
+) -> tuple[int, tuple[int, ...]] | None:
+    """Return a planned Chapter count and its accepted numeric Chapters."""
+    blueprint = status.get("blueprint") if isinstance(status, dict) else None
+    planned = blueprint.get("planned_chapters") if isinstance(blueprint, dict) else None
+    if type(planned) is not int or planned < 1:
+        return None
+
+    chapter_rows = status.get("chapters") if isinstance(status, dict) else None
+    accepted: set[int] = set()
+    if isinstance(chapter_rows, list):
+        for row in chapter_rows:
+            if not isinstance(row, dict):
+                continue
+            expression = row.get("expression")
+            chapter_id = row.get("chapter_id")
+            if not isinstance(expression, str) or not expression.lower().startswith("accepted"):
+                continue
+            if not isinstance(chapter_id, str):
+                continue
+            number = chapter_id.removeprefix("chapter_")
+            if number.isdigit():
+                accepted.add(int(number))
+
+    return planned, tuple(sorted(accepted))
 
 
 def collect_blockers(stages: list[StageProgress]) -> list[WorkflowBlocker]:
@@ -360,6 +410,28 @@ def recommend_actions(
     if decisions:
         decision_actions = integrate_decision_actions(decisions, cs)
 
+    beginner_workspace = status.get("beginner_workspace") if isinstance(status, dict) else None
+    beginner_action: WorkflowAction | None = None
+    series = status.get("series") if isinstance(status, dict) else None
+    series_has_priority = isinstance(series, dict) and bool(series.get("next_command"))
+    if (
+        cs in {WorkflowStage.REALIZATION, WorkflowStage.DRAFTING}
+        and not series_has_priority
+        and isinstance(beginner_workspace, dict)
+        and beginner_workspace.get("status") == "chapter_draft_ready"
+        and isinstance(beginner_workspace.get("suggested_command"), str)
+    ):
+        beginner_action = WorkflowAction(
+            label="Prepare Chapter 1 from accepted Beginner plans",
+            command=beginner_workspace["suggested_command"],
+            authority=AuthorityLevel.CANDIDATE_GENERATION,
+            description=(
+                "Prepare a noncanonical Chapter request from this workspace's fresh, "
+                "accepted Outline, Chapter plan, and Scene plans. This does not draft "
+                "or accept literary material."
+            ),
+        )
+
     # When no decisions are open, pure workflow behavior
     if not decision_actions:
         if cs is None:
@@ -369,6 +441,10 @@ def recommend_actions(
                 authority=AuthorityLevel.READ_ONLY,
                 description="All workflow stages are complete.",
             ))
+            return actions
+
+        if beginner_action is not None:
+            actions.append(beginner_action)
             return actions
 
         if cs == WorkflowStage.IDENTITY:
@@ -401,18 +477,24 @@ def recommend_actions(
                     ),
                 ))
         elif cs == WorkflowStage.STRUCTURE:
-            actions.append(WorkflowAction(
-                label="Diagnose structure",
-                command="auteur structure diagnose blueprint.yaml",
-                authority=AuthorityLevel.READ_ONLY,
-                description="Run structural diagnostics on the blueprint.",
-            ))
-            actions.append(WorkflowAction(
-                label="Seed blueprint from identity",
-                command="auteur blueprint seed story_identity.yaml --output blueprint.yaml",
-                authority=AuthorityLevel.DERIVED_ARTIFACT,
-                description="Compile identity into a blueprint skeleton.",
-            ))
+            blueprint_exists = (
+                project_root is None
+                or (Path(project_root) / "blueprint.yaml").is_file()
+            )
+            if blueprint_exists:
+                actions.append(WorkflowAction(
+                    label="Diagnose structure",
+                    command="auteur structure diagnose blueprint.yaml",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description="Run structural diagnostics on the blueprint.",
+                ))
+            else:
+                actions.append(WorkflowAction(
+                    label="Seed blueprint from identity",
+                    command="auteur blueprint seed story_identity.yaml --output blueprint.yaml",
+                    authority=AuthorityLevel.DERIVED_ARTIFACT,
+                    description="Compile identity into a blueprint skeleton.",
+                ))
         elif cs == WorkflowStage.REALIZATION:
             actions.append(WorkflowAction(
                 label="Compile chapter outlines",
@@ -434,18 +516,51 @@ def recommend_actions(
                 description="Draft chapter 1 through the planning and iteration pipeline.",
             ))
         elif cs == WorkflowStage.REASONING:
-            actions.append(WorkflowAction(
-                label="Review reasoning findings",
-                command="auteur reasoning review PATH_TO_REVIEW --project .",
-                authority=AuthorityLevel.READ_ONLY,
-                description="Inspect derived reasoning reviews.",
-            ))
+            progress = _planned_chapter_progress(status)
+            planned, accepted = progress or (0, ())
+            next_chapter = next(
+                (number for number in range(1, planned + 1) if number not in accepted),
+                None,
+            )
+            if planned and accepted and next_chapter is not None:
+                actions.append(WorkflowAction(
+                    label=f"Continue with Chapter {next_chapter}",
+                    command=f"auteur plan render blueprint.yaml {next_chapter}",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description=(
+                        "Use the accepted whole-story Structure to continue the next planned Chapter. "
+                        f"Book reconciliation follows after all {planned} planned Chapters have accepted expressions."
+                    ),
+                ))
+            else:
+                actions.append(WorkflowAction(
+                    label="Review reasoning findings",
+                    command="auteur reasoning review PATH_TO_REVIEW --project .",
+                    authority=AuthorityLevel.READ_ONLY,
+                    description="Inspect derived reasoning reviews.",
+                ))
         elif cs == WorkflowStage.RECONCILIATION:
+            expression_id = _current_fresh_accepted_book_expression_id(project_root)
+            if expression_id is None:
+                command = ""
+                description = (
+                    "No fresh accepted Book Expression is available, so there is "
+                    "no executable manuscript comparison command."
+                )
+            else:
+                command = (
+                    "auteur expression inspect-book-manuscript "
+                    f"PATH_TO_MANUSCRIPT --against {expression_id} --project ."
+                )
+                description = (
+                    "Inspect an author-selected Book review manuscript against "
+                    "the current fresh accepted Book Expression."
+                )
             actions.append(WorkflowAction(
                 label="Inspect reconciliation",
-                command="auteur expression inspect-book-manuscript PATH_TO_MANUSCRIPT --project .",
+                command=command,
                 authority=AuthorityLevel.READ_ONLY,
-                description="Inspect book manuscript reconciliation status.",
+                description=description,
             ))
         elif cs == WorkflowStage.ACCEPTANCE:
             actions.append(WorkflowAction(
@@ -455,18 +570,23 @@ def recommend_actions(
                 description="Compose and accept the book-level expression.",
             ))
         elif cs == WorkflowStage.ASSEMBLY:
-            actions.append(WorkflowAction(
-                label="Complete assembly",
-                command="auteur expression complete-book-reconciliation ACCEPTANCE_ID --project .",
-                authority=AuthorityLevel.AUTHORITY_BEARING,
-                description="Complete book-level reconciliation.",
-            ))
+            acceptance_id = _current_book_acceptance_id(project_root, status)
+            if acceptance_id:
+                actions.append(WorkflowAction(
+                    label="Complete assembly",
+                    command=(
+                        "auteur expression complete-book-reconciliation "
+                        f"{acceptance_id} --project ."
+                    ),
+                    authority=AuthorityLevel.AUTHORITY_BEARING,
+                    description="Complete book-level reconciliation.",
+                ))
         elif cs == WorkflowStage.PUBLISHING:
             actions.append(WorkflowAction(
-                label="Create release",
-                command="auteur publishing release --project .",
-                authority=AuthorityLevel.AUTHORITY_BEARING,
-                description="Create a publishing release.",
+                label="Export accepted Book locally",
+                command="auteur publish --project . --format html,epub",
+                authority=AuthorityLevel.DERIVED_ARTIFACT,
+                description="Render the current accepted Book to local HTML and EPUB files.",
             ))
 
         return actions
@@ -477,6 +597,9 @@ def recommend_actions(
 
     # Append current-stage workflow action if it exists (for context)
     if cs is not None:
+        if beginner_action is not None:
+            actions.append(beginner_action)
+            return actions
         stage_labels = {
             WorkflowStage.IDENTITY: "Current stage: Identity — continue with story definition",
             WorkflowStage.STRUCTURE: "Current stage: Structure — continue with structural planning",
@@ -718,6 +841,60 @@ def _reconciliation_done(root: Path) -> bool:
         if completions:
             return True
     return False
+
+
+def _current_book_acceptance_id(
+    project_root: Path | None,
+    status: dict[str, Any] | None,
+) -> str | None:
+    """Resolve the complete owner ID for a pending Book reconciliation completion."""
+    if project_root is not None:
+        pointer = _read_yaml(
+            Path(project_root) / "book" / "expression" / "accepted-book-pointer.yaml"
+        )
+        if isinstance(pointer, dict):
+            acceptance_id = pointer.get("acceptance_id")
+            if isinstance(acceptance_id, str) and acceptance_id:
+                return acceptance_id
+
+    reconciliation = status.get("reconciliation") if isinstance(status, dict) else None
+    acceptance_id = reconciliation.get("acceptance") if isinstance(reconciliation, dict) else None
+    return acceptance_id if isinstance(acceptance_id, str) and acceptance_id else None
+
+
+def _current_fresh_accepted_book_expression_id(
+    project_root: Path | None,
+) -> str | None:
+    """Resolve a fresh accepted Book Expression for read-only comparison guidance."""
+    if project_root is None:
+        return None
+    pointer = _read_yaml(Path(project_root) / "book" / "expression" / "accepted.yaml")
+    if not isinstance(pointer, dict) or pointer.get("lifecycle") != "accepted":
+        return None
+    expression_id = pointer.get("book_expression_id")
+    book_id = pointer.get("book_id")
+    if not isinstance(expression_id, str) or not expression_id:
+        return None
+    if not isinstance(book_id, str) or not book_id:
+        return None
+
+    import yaml
+    from auteur.expression.book import BookExpressionStore
+
+    try:
+        inspected = BookExpressionStore(Path(project_root), book_id=book_id).inspect(
+            expression_id
+        )
+    except (FileNotFoundError, KeyError, OSError, TypeError, ValueError, yaml.YAMLError):
+        return None
+    metadata = inspected.get("metadata")
+    if (
+        not isinstance(metadata, dict)
+        or metadata.get("lifecycle") != "accepted"
+        or inspected.get("freshness") != "fresh"
+    ):
+        return None
+    return expression_id
 
 
 def _read_yaml(path: Path) -> dict | None:

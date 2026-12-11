@@ -1,0 +1,3 @@
+Published The Line Without a Date (snapshot pub_02a59d9cfb6cf131)
+  [html] C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-reentry-110c338f-20261208\project\agent-output\installed-current-book-reentry\book.html
+  [epub] C:\Users\Admin\AppData\Local\Temp\auteur-m1-installed-reentry-110c338f-20261208\project\agent-output\installed-current-book-reentry\book.epub

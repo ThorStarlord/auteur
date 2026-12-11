@@ -1,0 +1,97 @@
+scope: chapter
+chapter_index: 6
+chapter_summary: Lysa uses the final bounded interval to compare what the two register
+  dates can actually prove, then finds they cannot establish when the scale-key reference
+  reached the chart or whether the pale line is reliable. At the next bell she recommends
+  holding the ferry for an independent reading, and the master delays departure while
+  the cause and the danger remain unresolved.
+scenes:
+- scene_id: the-entry-date
+  pov_character: Lysa
+  location: harbor records office
+  summary: Lysa asks the keeper to distinguish the act each date records, and he can
+    support only that each reference was entered in a different record, not that a
+    key moved or was used on either date. She replaces the single implied chronology
+    with two bounded entries and marks the transfer as unproved.
+  key_events:
+  - The keeper reads the narrow heading as entered but cannot specify whether it dates
+    the reference or its entry into the volume.
+  - Lysa compares the index date and the separate register date without joining either
+    to the chart's transfer.
+  - She writes down what each record establishes and leaves the handler and the pale
+    line's cause unknown.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: wary
+- scene_id: two-readings
+  pov_character: Lysa
+  location: harbor chart room
+  summary: Lysa sets the earlier sheet and later copy beside the bounded record comparison
+    and tests whether either record can verify the pale line's scale. Without the
+    separate key or a witnessed transfer, the papers cannot distinguish deliberate
+    alteration, a safety choice, or a mistaken record, and they cannot certify the
+    chart for departure.
+  key_events:
+  - Lysa aligns the earlier sheet, the later copy, and her two date notes without
+    treating sequence as proof of transfer.
+  - The keeper confirms that the separate scale-key reference still supplies no key,
+    handler, or link to the pale line.
+  - Lysa crosses out her proposed single chronology on the working comparison and
+    marks the chart's reliability unverified.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 6
+  emotional_tone: concern
+- scene_id: the-next-bell
+  pov_character: Lysa
+  location: winter ferry gangplank
+  summary: At the next bell the master asks whether the comparison clears the chart
+    for use. Lysa recommends holding departure until an independent reading is available;
+    the master keeps the ferry moored, making the delay and her signed recommendation
+    visible to the waiting passengers without declaring what altered the chart.
+  key_events:
+  - The next bell sounds before Lysa can establish a transfer or certify the pale
+    line.
+  - Lysa signs a bounded recommendation to hold the ferry pending an independent reading,
+    naming no culprit or cause.
+  - The master delays departure and keeps the ferry at the gangplank; passengers see
+    Lysa take public responsibility for the recommendation.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 7
+  emotional_tone: resolve
+arc_pushes:
+- Lysa carries the accepted search into a public operational recommendation and accepts
+  the consequence of delay instead of replaying the commitment-to-search milestone.
+contract_compliance:
+- rule: Preserve the three open causal readings.
+  how_honored: The dates and chart comparison identify no culprit, motive, safety
+    choice, or mistaken-record cause.
+- rule: Keep the ferry decision consequential while evidence remains bounded.
+  how_honored: The master delays departure pending an independent reading, and the
+    chapter does not claim the chart is safe or dangerous.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 7
+thematic_reinforcement: Pursuing the truth costs Lysa a visible delay and the passengers'
+  scrutiny, while refusing to overstate what the records prove.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: c4-chapter6-plan-arc-crosswalk-20261207
+  request_id: chapter-06-plan-c4-chapter6-plan-arc-crosswalk-20261207:552759c4fa3f8997
+  request_sha256: 552759c4fa3f89974bec2c5586cbc15961f821c9f7fba2c735688d3dd8a07ce3
+  source_fingerprint: f28222b5baf1c1e4d6592312d116e4a52b84f278c305e993be1c5ee8f45fa024
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  - chapters/05/final.md

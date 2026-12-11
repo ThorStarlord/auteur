@@ -1,0 +1,18 @@
+source_plan_id: book_application_set_eeb3707c3ee11344
+source_inspection_id: inspection_20261207052615593390
+source_book_expression: book_01:expression_v001
+book_expression_id: book_01:expression_v001:application_preview
+revision: 1
+content_hash: sha256:2cc98af94cd5a236b5b6d5e2c2a49740620ebe528854130ed6e8fbb694df3a68
+candidate_sources: []
+accepted_chapter_sources:
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:57273fb8ad6e0f9db717e5d981e981d502cda4064b24fb3614800c79140d2302
+applied_proposals: []
+authority: derived
+lifecycle: proposed
+role: application_preview
+canonical: false
+publication_id: book_publication_eeb3707c3ee11344

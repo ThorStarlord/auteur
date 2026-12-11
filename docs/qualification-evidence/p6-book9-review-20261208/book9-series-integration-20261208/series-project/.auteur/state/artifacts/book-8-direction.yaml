@@ -1,0 +1,30 @@
+artifact_id: book-8-direction
+artifact_type: book_direction
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:89c94f67a00b56aff0bebca96a04acd6727a51e632913d6b7d8d56cc92d3f020
+dependencies:
+- artifact_id: series-direction
+  artifact_type: series_direction
+  path: .auteur\series\vertical-slice\accepted\series-direction.yaml
+  kind: semantic
+  source: declared
+  projection:
+    id: full
+    version: 1
+    fields: []
+  projected_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  full_content_hash: sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483
+  fields: []
+  revision: 1
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-07T02:59:19.247561+00:00'
+accepted_by: simulated-author/auteur-session
+rationale: Correct the previous disposable author entry after Windows console transport
+  replaced apostrophes. Preserve its accepted story intent and constraints; this explicit
+  owner revision restores the intended text.

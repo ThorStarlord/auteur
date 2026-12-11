@@ -1,0 +1,6 @@
+H:\GithubRepositories\auteur\.worktrees\series-book7-20261206\src\auteur\universe\constraints.py:27: UserWarning: Field name "schema" in "StructuredConstraint" shadows an attribute in parent "BaseModel"
+  class StructuredConstraint(BaseModel):
+usage: auteur expression compose-chapter [-h] --project PROJECT
+                                         [--scene SCENE]
+                                         chapter
+auteur expression compose-chapter: error: the following arguments are required: --project
