@@ -287,6 +287,7 @@ class TestRecommendActions:
         stages = detect_stages(root, status=status)
         actions = recommend_actions(stages, status=status, project_root=root)
 
+        assert status["stages"]["reasoning"]["complete"] is False
         assert current_stage(stages) == WorkflowStage.REASONING
         assert not stages[5].is_complete
         assert not any(

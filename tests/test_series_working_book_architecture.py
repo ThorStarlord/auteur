@@ -398,6 +398,24 @@ def test_book_history_projection_shows_exact_snapshot_and_stale_state_without_re
     assert context_path.read_bytes() == context_before
 
 
+def test_book_history_projection_checks_currentness_against_one_history_snapshot(monkeypatch, tmp_path):
+    service, _ = accepted_book1_history(tmp_path)
+    store = make_store(tmp_path)
+    calls = []
+    original = service.__class__.load_repeated_history_for_book
+
+    def counted_history(service_instance, book_number):
+        calls.append(book_number)
+        return original(service_instance, book_number)
+
+    monkeypatch.setattr(service.__class__, "load_repeated_history_for_book", counted_history)
+
+    result = book_accepted_series_history(store, 2)
+
+    assert result["state"] == "current"
+    assert calls == [2]
+
+
 def test_accepted_series_context_change_after_prepare_refuses_book_completion(tmp_path):
     service, fact = accepted_book1_history(tmp_path)
     proposal = service.propose_repeated_next_decision(

@@ -879,7 +879,7 @@ def _accepted_series_history(
             f"Book {book_number}'s saved Series context does not match current planning intent; "
             f"ask the Series owner to refresh it with '{refresh_command}'"
         )
-    if not service.repeated_book_context_is_current(book_number):
+    if not service.repeated_book_context_is_current(book_number, history=history):
         raise ValueError(
             f"Book {book_number}'s saved Series context does not match the current accepted history and planning intent; "
             f"ask the Series owner to refresh it with '{refresh_command}'"

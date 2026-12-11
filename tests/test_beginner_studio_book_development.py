@@ -23,6 +23,7 @@ from auteur.beginner.studio_book_development import (
     project_book_development,
 )
 from auteur.beginner.studio_series_context import project_series_context
+import auteur.beginner.studio_series_context as studio_series_context
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
 from auteur.series.vertical_slice_models import BookDirection, SeriesDirection
@@ -169,7 +170,6 @@ def test_studio_can_start_a_later_book_from_current_intent_and_direction(tmp_pat
     assert view["accepted_series_history"]["state"] == "current"
     assert view["accepted_book_direction"]["freshness"] == "current"
     assert fingerprint_outside_book(tmp_path, 2) == before
-
     started = prepare_initial_book_development(
         tmp_path, CANVAS, 2, {"expected_context": view["develop_context"]["expected_context"]}
     )
@@ -180,6 +180,31 @@ def test_studio_can_start_a_later_book_from_current_intent_and_direction(tmp_pat
     assert packet["accepted_book_direction"]["direction"]["book_number"] == 2
     assert not (tmp_path / ".auteur/beginner/studio/canvases" / CANVAS / "architecture/books/2/current.json").exists()
     assert fingerprint_outside_book(tmp_path, 2) == before
+
+
+def test_ready_planned_book_reuses_current_history_projection(monkeypatch, tmp_path):
+    seed.seed_planned_later_book(tmp_path)
+    history_projection_calls = []
+    original = studio_series_context.book_accepted_series_history
+
+    def counted_history_projection(store, book_number):
+        history_projection_calls.append(book_number)
+        return original(store, book_number)
+
+    monkeypatch.setattr(
+        studio_series_context,
+        "book_accepted_series_history",
+        counted_history_projection,
+    )
+
+    result = project_series_context(tmp_path, CANVAS)
+    (planned,) = result["sources"]["planned_books"]["books"]
+
+    assert planned["state"] == "ready"
+    assert history_projection_calls == []
+    assert planned["history_sha256"] == planned["expected_context"][
+        "accepted_series_history_sha256"
+    ]
 
 
 def test_initial_book_prepare_refuses_a_direction_changed_since_it_was_read(tmp_path):
