@@ -386,9 +386,13 @@
           <option value="place">Place</option>
           <option value="question">Question</option>
         </select>
+        <div id="scene-preview" hidden>
+          <h3>Scene prose</h3>
+          <p id="scene-preview-text" class="scene-preview-text muted"></p>
+          <button type="button" id="write">Write this scene</button>
+        </div>
         <label for="content">Notes / scene text</label><textarea id="content" rows="9" maxlength="20000"></textarea>
         <button type="button" id="save">Save working note</button>
-        <button type="button" id="write">Open scene editor</button>
         <h3>Connect to another item</h3>
         <label for="target">Target</label><select id="target"></select>
         <label for="relation">Why are they connected? (optional)</label><input id="relation" maxlength="120" placeholder="e.g. knows, suspects, occurs at">
@@ -415,32 +419,35 @@
             <ul id="scene-suggested-relationships"></ul></div>
         </section></div>
       <p>Exploratory text only. Nothing here becomes accepted story material automatically.</p>
-      <label for="scene-premise">Working story premise (required only for generation)</label>
-      <textarea id="scene-premise" rows="3" maxlength="4000" placeholder="What is this story about?"></textarea>
-      <button id="use-vision-as-premise" type="button">Copy Story Vision into premise (editable)</button>
-      <p class="muted">Story Vision may describe a mood, not a plot. Review the copied text as your own premise before generating; copying never starts the agent.</p>
-      <label for="scene-intent">What should happen in this scene? (required only for generation)</label>
-      <textarea id="scene-intent" rows="3" maxlength="4000" placeholder="Describe the scene you want, not a canonical fact."></textarea>
-      <button id="use-scene-as-intent" type="button">Use my existing scene notes as intent</button>
-      <button id="generate-scene" type="button">Request Quick Draft using host agent</button>
-      <button id="refresh-draft" type="button" hidden>Check generated scene</button>
-      <p id="generation-status" role="status" aria-live="polite"></p>
-      <details id="quick-draft-handoff" class="quick-draft-handoff" hidden>
-        <summary>Inspect pending coding-agent request</summary>
-        <p>This working request is staged, not automatically executed. The active coding agent can read the request file inside the current project:</p>
-        <p><code id="quick-draft-handoff-file" class="handoff-identifier"></code></p>
-        <p>Exact request SHA-256: <code id="quick-draft-handoff-sha" class="handoff-identifier"></code></p>
-        <p>Complete the matching host-agent request, then choose Check generated scene. No story facts are accepted here.</p>
-      </details>
-      <div id="generation-result" hidden>
-        <label for="generated-prose">Generated working candidate — never automatically accepted</label>
-        <textarea id="generated-prose" rows="10" readonly></textarea>
-        <button id="use-generated" type="button">Copy candidate into working scene</button>
-        <a id="open-quick-draft" href="/beginner.html" target="_self">Review discoveries in guided Quick Draft</a>
-      </div>
       <label for="scene-text">Your working prose</label>
       <textarea id="scene-text" rows="18" aria-label="Working scene prose" maxlength="20000"></textarea>
       <button type="button" id="save-scene">Save working scene</button>
+      <details id="scene-generation" class="scene-generation">
+        <summary>Generate a draft (optional)</summary>
+        <label for="scene-premise">Working story premise (required only for generation)</label>
+        <textarea id="scene-premise" rows="3" maxlength="4000" placeholder="What is this story about?"></textarea>
+        <button id="use-vision-as-premise" type="button">Copy Story Vision into premise (editable)</button>
+        <p class="muted">Story Vision may describe a mood, not a plot. Review the copied text as your own premise before generating; copying never starts the agent.</p>
+        <label for="scene-intent">What should happen in this scene? (required only for generation)</label>
+        <textarea id="scene-intent" rows="3" maxlength="4000" placeholder="Describe the scene you want, not a canonical fact."></textarea>
+        <button id="use-scene-as-intent" type="button">Use my existing scene notes as intent</button>
+        <button id="generate-scene" type="button">Request Quick Draft using host agent</button>
+        <button id="refresh-draft" type="button" hidden>Check generated scene</button>
+        <p id="generation-status" role="status" aria-live="polite"></p>
+        <details id="quick-draft-handoff" class="quick-draft-handoff" hidden>
+          <summary>Inspect pending coding-agent request</summary>
+          <p>This working request is staged, not automatically executed. The active coding agent can read the request file inside the current project:</p>
+          <p><code id="quick-draft-handoff-file" class="handoff-identifier"></code></p>
+          <p>Exact request SHA-256: <code id="quick-draft-handoff-sha" class="handoff-identifier"></code></p>
+          <p>Complete the matching host-agent request, then choose Check generated scene. No story facts are accepted here.</p>
+        </details>
+        <div id="generation-result" hidden>
+          <label for="generated-prose">Generated working candidate — never automatically accepted</label>
+          <textarea id="generated-prose" rows="10" readonly></textarea>
+          <button id="use-generated" type="button">Copy candidate into working scene</button>
+          <a id="open-quick-draft" href="/beginner.html" target="_self">Review discoveries in guided Quick Draft</a>
+        </div>
+      </details>
     </div>
   </section>
   <div class="status" id="status" role="status" aria-live="polite">Opening local working canvas...</div>

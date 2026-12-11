@@ -190,6 +190,7 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         page.locator('#nodes .node.realization[data-item-id="assembly_scene"]').click()
         page.locator("#realization-copy").click()
         page.locator("#write").click()
+        page.evaluate('document.getElementById("scene-generation").open = true')
 
         # The model's concrete proposal stays editable and working only.
         # Provenance is structured (#611): the manuscript starts empty, and the
@@ -316,6 +317,7 @@ def test_vision_to_premise_refuses_truncation_or_fabrication(tmp_path, browser):
             page.locator("#workspace-realization").click()
             page.locator("#write-shortcut").click()
             assert page.locator("#scene-premise").input_value() == ""
+            page.evaluate('document.getElementById("scene-generation").open = true')
             page.locator("#use-vision-as-premise").click()
             assert fragment in page.locator("#generation-status").inner_text()
             assert page.locator("#scene-premise").input_value() == ""
@@ -442,6 +444,7 @@ def test_legacy_footer_is_kept_and_a_duplicate_copy_is_never_restored(tmp_path, 
         page.locator('#nodes .node[data-item-id="legacy"]').click()
         page.locator("#write").click()
         assert page.locator("#scene-text").input_value() == footer
+        page.evaluate('document.getElementById("scene-generation").open = true')
         page.locator("#use-scene-as-intent").click()
         assert "provenance footer" in page.locator("#generation-status").inner_text()
         page.locator("#save-scene").click()
