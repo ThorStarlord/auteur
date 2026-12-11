@@ -1149,6 +1149,12 @@ class VerticalSliceStore:
             raise ValueError(
                 "Invalid accepted Book Direction dependency revision"
             )
+        status = self.artifact_store.status(path, "book_direction")
+        if status.health != "valid" or status.freshness != "fresh":
+            raise ValueError(
+                "Accepted Book Direction is not current against the accepted "
+                "Series Direction"
+            )
 
     def save_accepted_realization_bundle(
         self,
