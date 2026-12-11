@@ -1,0 +1,52 @@
+{
+  "method": "POST",
+  "url_path": "/api/beginner/studio/canvases/rooms-in-common-series/series/books/10/outcome",
+  "request": {
+    "summary": "The fair local mystery is resolved by a repeatable card test of the ribbed glass and stair rail; no watcher is implied. Nessa keeps the interview and possible move undecided. She and Inez choose one post-interview coffee only if both still want it, extending their earlier one-dinner connection without a standing obligation.",
+    "transitions": [
+      {
+        "transition_id": "book10-nessa-inez-shared-plan",
+        "subject": "Inez Vale and Nessa",
+        "attribute": "shared plan",
+        "before": "Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future.",
+        "after": "Nessa and Inez choose one coffee after her interview only if both still want it; no recurring arrangement is made.",
+        "explanation": "The accepted Book records one further mutually chosen occasion while keeping Nessa's interview outcome hers and their future contact optional."
+      }
+    ],
+    "resolved_commitment_ids": []
+  },
+  "http_status": 200,
+  "response": {
+    "candidate": {
+      "candidate_id": "studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7",
+      "book_number": 10,
+      "summary": "The fair local mystery is resolved by a repeatable card test of the ribbed glass and stair rail; no watcher is implied. Nessa keeps the interview and possible move undecided. She and Inez choose one post-interview coffee only if both still want it, extending their earlier one-dinner connection without a standing obligation.",
+      "transitions": [
+        {
+          "transition_id": "book10-nessa-inez-shared-plan",
+          "subject": "Inez Vale and Nessa",
+          "attribute": "shared plan",
+          "before": "Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future.",
+          "after": "Nessa and Inez choose one coffee after her interview only if both still want it; no recurring arrangement is made.",
+          "explanation": "The accepted Book records one further mutually chosen occasion while keeping Nessa's interview outcome hers and their future contact optional."
+        }
+      ],
+      "source_refs": [
+        {
+          "artifact_id": "book-10-direction",
+          "revision": 1
+        }
+      ],
+      "resolved_commitment_ids": [],
+      "source_book_expression": {
+        "book_number": 10,
+        "book_id": "book_01",
+        "revision": 3,
+        "expression_id": "book_01:accepted_v003",
+        "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+        "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+        "source_receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1"
+      }
+    }
+  }
+}

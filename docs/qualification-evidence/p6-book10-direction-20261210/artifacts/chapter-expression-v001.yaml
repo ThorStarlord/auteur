@@ -1,0 +1,78 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:ec0acaca23f8160e847a751a6b1c7ae95f0b7774a50bad7ac62924a487f3776f
+source_chapter_prose:
+  path: chapters/01/final.md
+  exists: true
+  content_hash: sha256:230a8169b73781c746ce1c07370f0ee5918d57410acd30c3cc858a774c5af9bb
+  title: '# The Glass Hour'
+source_scenes:
+- scene_id: recurring-stripe
+  expression_candidate_id: recurring-stripe:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:67a7a474b0c74801dad7c26ee78166f5d29c6d86320a69e29eb9816b2412aff5
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:78b8a31da0d8a0e091d35a9d135f720117ae11dcf109a84a4efc62599944d0e2
+  freshness: fresh
+  review_state: none
+- scene_id: invited-test
+  expression_candidate_id: invited-test:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:13902aec4357f9f583a89eae07f6f6e7853f592b895aee946199d73880c307c8
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:c8fce76b267c2034c6f93c38c4afb86f6277ec1e84fb516a1f48a49a7a2dcaa8
+  freshness: fresh
+  review_state: none
+- scene_id: repeatable-geometry
+  expression_candidate_id: repeatable-geometry:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:b3574ca1b19ef2e4d29f036fecfbd2e6cafb3b5e65fe6dbebfa4623e02d9197f
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:2f5fd7fe6bfc223c7130e3278e89b1549758f0eafbee3e840cc567f100f71368
+  freshness: fresh
+  review_state: none
+- scene_id: chosen-candor
+  expression_candidate_id: chosen-candor:prose_v001
+  expression_revision: 1
+  expression_content_hash: sha256:8930d6dd1fac50695c08d3f4f805f270f78b7079f5fac32c021c7c901a441d00
+  source_scene_revision: 2
+  source_scene_content_hash: sha256:069599a7577c34bdafc615c4673825743e43bd48bd1c49d50b5ada3f2b5ed545
+  freshness: fresh
+  review_state: none
+transitions: []
+transition_source_hash: null
+source_order:
+- recurring-stripe
+- invited-test
+- repeatable-geometry
+- chosen-candor
+section_map:
+- section_id: chapter_01:title
+  kind: chapter_title
+- section_id: recurring-stripe
+  kind: scene
+  expression_revision: 1
+- section_id: invited-test
+  kind: scene
+  expression_revision: 1
+- section_id: repeatable-geometry
+  kind: scene
+  expression_revision: 1
+- section_id: chosen-candor
+  kind: scene
+  expression_revision: 1
+content_hash: sha256:885fbe028f6a5a339e16e2415e2ca58d9a5c783b6a2d8f3478d9c90bb847fb07
+transformation:
+  id: expression.compose_chapter
+  version: 2
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-10T22:42:46.460260+00:00'
+accepted_by: simulated-author

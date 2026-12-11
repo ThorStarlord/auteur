@@ -1,0 +1,43 @@
+{
+  "kind": "served_studio_initial_book_request",
+  "authority": "working_noncanonical",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-direction-20261210",
+  "canvas_id": "rooms-in-common-series",
+  "book_number": 10,
+  "current_planning_projection": {
+    "state": "ready",
+    "title": "The Glass Hour",
+    "intent": "Develop Book 10 as a distinct whole-story mystery within Rooms in Common that gives Nessa an independent trajectory and tests how the significance of her single dinner with Inez can change. Explore alternatives in which Nessa accepts, declines, or reconsiders the interview without preselecting her decision; preserve her agency and do not turn the dinner into an ongoing obligation. Carry forward Inez's bounded evidence practice without repeating the theatre cue version history or the Book 8 washer-count mechanism. Keep the Series commitment to fair local evidence and resident-controlled choices.",
+    "intent_source": {
+      "owner": "series_vertical_slice",
+      "path": ".auteur/series/vertical-slice/workflow/book-planning-intent/book-10.yaml",
+      "authority": "explicit_planning_intent_not_canon",
+      "content_hash": "sha256:393ccf67236029308ca9e92683db220d4f9a060c2589547cf56e6bd72e44315f"
+    },
+    "direction_source": {
+      "owner": "series_vertical_slice",
+      "artifact": "book-10-direction",
+      "path": ".auteur/series/vertical-slice/accepted/book-10-direction.yaml",
+      "ref": null,
+      "revision": 1,
+      "content_hash": "sha256:b73debb7b0db68bcb84b2d4f7c620a124624693305b660b2ce85eb6e2fc5dea3"
+    },
+    "history_sha256": "35bc238262736ef4bb873ede9440133994551da676080fbb0466c1fcc5e02502",
+    "expected_context": {
+      "series_request_sha256": "cb6f36ce2cfa073af11d4f2406fd690c889c01577186e484dcd94a41786fd824",
+      "source_sha256": "9c308906419546dc90876941e3faadf68d0c2fc7348762621d5d0239a9970f7d",
+      "accepted_book_direction_sha256": "399df9ad30ca21fefe8fd44028d93d15cfadea2405b3426414f63f5a3dff04b1",
+      "accepted_series_history_sha256": "35bc238262736ef4bb873ede9440133994551da676080fbb0466c1fcc5e02502"
+    }
+  },
+  "http_method": "POST",
+  "endpoint": "http://127.0.0.1:54129/api/beginner/studio/canvases/rooms-in-common-series/books/10/develop",
+  "payload": {
+    "expected_context": {
+      "series_request_sha256": "cb6f36ce2cfa073af11d4f2406fd690c889c01577186e484dcd94a41786fd824",
+      "source_sha256": "9c308906419546dc90876941e3faadf68d0c2fc7348762621d5d0239a9970f7d",
+      "accepted_book_direction_sha256": "399df9ad30ca21fefe8fd44028d93d15cfadea2405b3426414f63f5a3dff04b1",
+      "accepted_series_history_sha256": "35bc238262736ef4bb873ede9440133994551da676080fbb0466c1fcc5e02502"
+    }
+  }
+}

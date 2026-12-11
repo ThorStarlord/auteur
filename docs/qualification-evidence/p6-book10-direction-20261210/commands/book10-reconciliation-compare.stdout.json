@@ -1,0 +1,103 @@
+{
+  "authority": "derived",
+  "lifecycle": "evaluated",
+  "role": "reconciliation_comparison",
+  "canonical": false,
+  "comparison_id": "book_comparison_5f4a5a4359c2498ed6b731166cc0d914",
+  "source_recomposition_id": "book_recomposition_book_publication_cd40a22ae432da41",
+  "source_recomposition_hash": "sha256:ad66d2c74ff5f03087e6b3a00ef9fbff1547109e4e884410ae6569c553668aae",
+  "source_publication_id": "book_publication_cd40a22ae432da41",
+  "external_manuscript": {
+    "path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\book\\expression\\book_v002.md",
+    "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "marker_contract_version": 1
+  },
+  "source_book_revision": 2,
+  "source_book_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+  "chapter_sources": [
+    {
+      "chapter_id": "chapter_01",
+      "accepted_expression_id": "chapter_01:expression_v001",
+      "revision": 1,
+      "content_hash": "sha256:885fbe028f6a5a339e16e2415e2ca58d9a5c783b6a2d8f3478d9c90bb847fb07"
+    }
+  ],
+  "book_owned_sources": [],
+  "summary": {
+    "exact_match": false,
+    "ready_for_review": false,
+    "ready_for_acceptance": false,
+    "ready_for_book_acceptance": false,
+    "residual_counts": {
+      "exact_match": 2,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 1,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    }
+  },
+  "findings": [
+    {
+      "finding_id": "finding_4b489c9d4a8e0be7c1a7cd31f1b4aa55",
+      "category": "exact_match",
+      "external_span": {
+        "start_line": 1,
+        "end_line": 1
+      },
+      "recomposed_span": {
+        "start_line": 1,
+        "end_line": 1
+      },
+      "ownership_analysis": {
+        "marker": null,
+        "routing_target": "title",
+        "confidence": "certain"
+      },
+      "reason": "title rendering identical",
+      "recommended_action": "no action: recomposition and external manuscript agree"
+    },
+    {
+      "finding_id": "finding_6678abc6b72b0434ae428d9f89562c54",
+      "category": "exact_match",
+      "external_span": {
+        "start_line": 0,
+        "end_line": 0
+      },
+      "recomposed_span": {
+        "start_line": 0,
+        "end_line": 0
+      },
+      "ownership_analysis": {
+        "marker": "separator",
+        "routing_target": "separator",
+        "confidence": "certain"
+      },
+      "reason": "separator identical",
+      "recommended_action": "no action: recomposition and external manuscript agree"
+    },
+    {
+      "finding_id": "finding_7154398ea93c5a0ff184fdfec6f443e9",
+      "category": "chapter_owned_residual",
+      "external_span": {
+        "start_line": 3,
+        "end_line": 79
+      },
+      "recomposed_span": {
+        "start_line": 3,
+        "end_line": 79
+      },
+      "ownership_analysis": {
+        "marker": "chapter_01",
+        "routing_target": "chapter_01",
+        "confidence": "certain"
+      },
+      "reason": "Chapter chapter_01 prose differs",
+      "recommended_action": "reconcile the Chapter prose difference through Chapter reconciliation before Book acceptance"
+    }
+  ],
+  "transformation": {
+    "id": "expression.compare_book_recomposition",
+    "version": 1
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "book_number": 11,
+  "title": "The Second Knock",
+  "function": {
+    "id": "book11-function",
+    "text": "A bounded local mystery lets Nessa and Inez examine a second knock in the shared stair through a permitted, repeatable fire-door test. Their one coffee is a single chosen meeting; the sound does not become evidence about any resident, and the meeting creates no future arrangement.",
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "refs": [
+      {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"},
+      {"kind": "series_node", "id": "local_mystery_engine"}
+    ],
+    "interpretation": "This is a working Book proposal. It applies the accepted Book 11 direction to one contained investigation and does not write a Series outcome or relationship state.",
+    "question": "Can Nessa and Inez test the second knock without turning a sound into a claim about a resident, while keeping their one coffee freely chosen and complete on its own?",
+    "pressure": "The sound seems to arrive from another landing, inviting a personal explanation. A fair answer needs a repeatable test by the building manager; no resident's identity, routine, or reason is needed."
+  },
+  "inherited": [
+    {
+      "id": "series-fair-evidence",
+      "text": "The current working Series architecture asks each local mystery to resolve through fair evidence while preserving resident choice. This Book applies that proposal to the shared stair door; it does not establish a new Series-wide rule.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "local_mystery_engine"},
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ]
+    },
+    {
+      "id": "book10-one-coffee-history",
+      "text": "Accepted Series history records artifact realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7, revision 1, fact book10-nessa-inez-shared-plan: Nessa and Inez choose one coffee after her interview only if both still want it, with no recurring arrangement. This Book proposes to show only that one meeting; it adds no continuing contact or duty.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ]
+    }
+  ],
+  "engines": [
+    {
+      "id": "second-knock-engine",
+      "text": "Nessa and Inez hear an apparent second knock in the public stair and could mistake its direction for a person entering. They choose a manager-permitted test. Repeated ordinary and slow closes reproduce the hinge rebound; a temporary pad quiets it, and no resident has to be identified.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"},
+        {"kind": "series_node", "id": "local_mystery_engine"}
+      ],
+      "interpretation": "The precise order of the coffee, sound, and test is proposed here; the hinge explanation and permission boundary come from the accepted Book Direction.",
+      "condition": "The shared fire door closes and a short vibration travels along the stair rail, so the second knock seems to come from the far landing.",
+      "choice": "Nessa and Inez describe only what they heard, then ask the building manager to test the closer from permitted public positions instead of speculating about a visitor.",
+      "consequence": "Without a test, neighbors might repeat an unsupported account of who entered; testing or adjusting the fire door without permission could create a safety and authority problem.",
+      "changed_state": "The manager's repeated test reproduces and quiets the sound. The mechanism is explained without a resident's movements; Nessa and Inez share one coffee and leave any later contact undecided.",
+      "new_possibility": "The one test can clarify a shared-space sound while leaving the Series open question about public explanations and privacy for later Books."
+    }
+  ],
+  "agents": [
+    {
+      "id": "nessa-agent",
+      "text": "Nessa wants to understand the sound without making it evidence about another person's routine. The accepted direction keeps her interview result and work or move choice hers; the exact amount she shares at coffee remains open.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "name": "Nessa Flores",
+      "name_source": {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+    },
+    {
+      "id": "inez-agent",
+      "text": "Inez participates in the single coffee only if both still want it and helps test the shared sound without claiming authority over Nessa's interview or future contact.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "name": "Inez Vale",
+      "name_source": {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+    },
+    {
+      "id": "building-manager-agent",
+      "text": "The unnamed building manager controls permission to test or adjust the fire-safety door. The Book Direction gives this role but supplies no personal name.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ]
+    }
+  ],
+  "choice": {
+    "id": "book11-test-choice",
+    "text": "How Nessa and Inez respond to the apparent second knock.",
+    "attribution": "derived",
+    "epistemic_status": "asserted",
+    "refs": [
+      {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"},
+      {"kind": "series_node", "id": "resident_choice_theme"}
+    ],
+    "options": [
+      {
+        "id": "manager-permitted-test",
+        "text": "Ask the building manager for repeated slow and ordinary closes from permitted public positions; use the temporary pad only as that manager's test.",
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "refs": [
+          {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+        ]
+      },
+      {
+        "id": "separate-coffee-and-repair",
+        "text": "Keep the coffee a one-time conversation and ask the manager to test the door separately, so the relationship moment does not become part of the investigation.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "hypothetical",
+        "refs": [
+          {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+        ]
+      },
+      {
+        "id": "infer-a-resident",
+        "text": "Try to identify who might have entered from the sound or from residents' routines.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "rejected",
+        "refs": [
+          {"kind": "series_node", "id": "resident_choice_theme"}
+        ]
+      }
+    ],
+    "chosen_option_id": "manager-permitted-test",
+    "costs_kept_visible": [
+      {
+        "id": "test-needs-permission",
+        "text": "A useful test depends on the manager's permission and access to the shared door; neither Nessa nor Inez may adjust it themselves.",
+        "attribution": "derived",
+        "epistemic_status": "asserted",
+        "refs": [
+          {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+        ]
+      },
+      {
+        "id": "coffee-has-no-promise",
+        "text": "The coffee is one chosen meeting. It does not settle Nessa's interview choice or guarantee another meeting.",
+        "attribution": "agent_proposed",
+        "epistemic_status": "asserted",
+        "refs": [
+          {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+        ]
+      }
+    ],
+    "transformation": {
+      "id": "book11-evidence-and-choice",
+      "text": "Nessa and Inez move from an ambiguous sound to a repeatable, permission-bound explanation. Nessa keeps control over what she shares about the interview, and neither person takes on a future duty.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"},
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ]
+    }
+  },
+  "local_resolution": [
+    {
+      "id": "sound-explained",
+      "text": "The repeated fire-door test identifies the hinge and strike-plate rebound as the second knock; the manager's temporary pad quiets the vibration without identifying a resident.",
+      "attribution": "derived",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "closure": true
+    },
+    {
+      "id": "nessa-interview-remains-open",
+      "text": "Nessa's interview result, possible move, and choice about how much to share remain hers; the accepted Book Direction does not settle them.",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "closure": false
+    },
+    {
+      "id": "future-contact-remains-open",
+      "text": "After the one coffee, any later contact remains a choice for each of them. No recurring plan or obligation is proposed.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "closure": false
+    }
+  ],
+  "series_consequences": [
+    {
+      "id": "one-coffee-in-series-history",
+      "text": "If accepted Book 11 later realizes this proposal, the current Book 10 fact (artifact realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7, revision 1, fact book10-nessa-inez-shared-plan) would be followed by one mutually chosen coffee. This does not resolve or create a recurring Series commitment.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "kind": "changes"
+    },
+    {
+      "id": "privacy-practice-preserved",
+      "text": "The proposed solution explains a shared mechanical sound through evidence and permission, without publishing or inferring a resident's private routine.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "resident_choice_theme"},
+        {"kind": "series_node", "id": "mystery_genre"}
+      ],
+      "kind": "preserves"
+    }
+  ],
+  "later_possibilities": [
+    {
+      "id": "future-meeting-if-mutual",
+      "text": "A later meeting is possible only if both choose it; this Book does not promise one or assign follow-up care.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "kind": "enabled"
+    },
+    {
+      "id": "resident-tracking-closed",
+      "text": "A continuing inquiry into which residents use the stair is closed as a story path; it is not needed to resolve the door's sound.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ],
+      "kind": "closed"
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "manager-available-for-test",
+      "text": "A manager-permitted test can happen while the sound is reproducible and before Nessa and Inez leave the shared area.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "asserted",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "reversal": "If the manager is unavailable or the sound cannot be reproduced with an authorized test, the characters do not manipulate the door or follow anyone; the Book leaves the mechanical explanation unconfirmed."
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "coffee-and-test-separate",
+      "text": "Nessa and Inez share the one coffee, then ask the manager to test the door at another permitted time; their meeting remains separate from the mystery.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "hypothetical",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ],
+      "title": "Keep the one meeting separate from the test",
+      "status": "hypothetical",
+      "rationale": "This preserves the same privacy and permission boundaries but lets the relationship scene stand without a shared investigation; the tradeoff is a less direct connection between the coffee and the fair test."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "exact-test-positions",
+      "text": "The exact two public positions and sequence that distinguish the hinge rebound from another door sound are still unspecified in the accepted direction.",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "source_item", "id": "series-book-direction-11-e4d7f83bedbb"}
+      ]
+    },
+    {
+      "id": "public-repair-explanation",
+      "text": "What the manager says publicly about the test and repair remains undecided; the Series question does not require exposing a resident or claiming this one notice settles privacy for every Book.",
+      "attribution": "agent_proposed",
+      "epistemic_status": "unresolved",
+      "refs": [
+        {"kind": "series_node", "id": "resident_choice_theme"}
+      ]
+    }
+  ],
+  "open_author_decisions": [
+    {
+      "id": "series-practice-privacy-decision",
+      "text": "For this Book's repair explanation, how much should the manager share so neighbors understand the sound without exposing any resident or treating this one answer as a Series-wide solution?",
+      "attribution": "derived",
+      "epistemic_status": "unresolved",
+      "refs": [],
+      "series_question_index": 0,
+      "series_question_sha256": "17e2589bc632610a5be94b187c5b68c4662cfa6408d1c0644d98d079e0c67794",
+      "series_question_id": "q-series-practice-privacy"
+    }
+  ],
+  "typed_edges": [
+    {
+      "id": "knock-pressures-test-choice",
+      "source": "second-knock-engine",
+      "target": {"kind": "book_element", "id": "book11-test-choice"},
+      "dependency": "pressures",
+      "function": "The sound's apparent direction makes an explanation necessary while leaving personal attribution unsupported."
+    },
+    {
+      "id": "test-choice-pays-off-engine",
+      "source": "book11-test-choice",
+      "target": {"kind": "book_element", "id": "sound-explained"},
+      "dependency": "sets_up",
+      "function": "The manager-permitted test is the evidence path that can close the mechanical puzzle."
+    },
+    {
+      "id": "sound-resolution-pays-off-series-engine",
+      "source": "sound-explained",
+      "target": {"kind": "series_node", "id": "local_mystery_engine"},
+      "dependency": "pays_off",
+      "function": "The Book proposes a reader-checkable local answer without treating resident care as a villainous act."
+    }
+  ]
+}

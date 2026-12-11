@@ -1,0 +1,93 @@
+{
+  "book_number": 10,
+  "identity": {
+    "title": "The Glass Hour",
+    "core_answer": "At the same late hour, a moving stripe on the lobby wall seems to cross toward a locked door. It is sunlight reflected through the ribbed courtyard glass and stair rail; a plain card test reproduces its path at the same solar angle without any person crossing.",
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "unease -> pattern testing -> recognition -> chosen candor",
+      "secondary": [
+        "tenderness",
+        "earned trust"
+      ],
+      "avoid": [
+        "surveillance conspiracy",
+        "forced intimacy"
+      ],
+      "primary_emotional_promise": "curiosity",
+      "secondary_palette": [
+        "tenderness",
+        "earned trust"
+      ],
+      "avoided_experiences": [
+        "unsupported accusation",
+        "forced intimacy"
+      ]
+    },
+    "story_type": {
+      "medium": "short_story",
+      "mode": "intimate",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": "short_story"
+    },
+    "central_engine": {
+      "want": "Nessa wants to understand the recurring lobby light while preparing for a job interview on her own terms; she does not want the decision about work or moving to become a test of her friendship with Inez.",
+      "resistance": "The moving stripe appears to end near residents' doors, and privacy concerns are reasonable even when the cause is unknown. Nessa has not decided what to share about her work, and Inez must not treat their single dinner as permission to manage that choice.",
+      "conflict": "Nessa follows the light's position across the lobby and tests its path with a card while Inez joins only by invitation. A repeatable angle through ribbed courtyard glass and the stair rail explains the stripe without invoking a watcher. Alongside that inquiry, Nessa decides what she wants to ask at the interview without settling whether she will take a role or move.",
+      "stakes": "An unsupported surveillance accusation could damage trust among neighbors or expose private routines. If Inez turns Nessa's interview into a mystery to solve, their new friendship becomes pressure instead of a freely chosen connection.",
+      "change": "Nessa presents the optical test without identifying or tracking residents, and keeps her career decision hers. Inez learns to share a question without converting curiosity into authority over another person's motives. They choose one further meeting together; it creates no standing obligation, and Nessa may leave the interview outcome open."
+    },
+    "hard_constraints": [
+      "Resolve the local mystery with visible, repeatable light and geometry evidence; do not reveal an actual watcher or unsupported culprit.",
+      "Keep Nessa's job and possible move decisions hers; do not infer her intention from private signs or require an outcome in this Book.",
+      "Carry Inez's bounded evidence practice into a distinct optical mechanism, not another count discrepancy, water path, or superseded document.",
+      "Do not expose residents' routines or private reasons in the explanation or any public demonstration.",
+      "Any further time together is chosen by both people for that occasion; create no recurring care, verification, or coordination duty.",
+      "Preserve the Rooms in Common Series commitments to fair local mysteries, current permission, and resident-controlled practice."
+    ],
+    "not_this": [
+      "A real surveillance plot or an accusation based on the moving light alone.",
+      "A mystery solved by interpreting Nessa's work materials, movements, or private behavior.",
+      "A second version-history, laundry-count, or courtyard-water puzzle.",
+      "An interview outcome chosen to reward or punish Inez's friendship.",
+      "A standing dinner plan or recurring resident role."
+    ],
+    "open_questions": [
+      "Which visible panel edge and stair angle let Nessa reproduce the light without using resident movement as evidence?",
+      "How does Nessa's preparation for the interview show what she wants independently of the relationship plot?",
+      "What one invitation lets Inez and Nessa choose a more candid conversation without implying a future obligation?"
+    ],
+    "confidence": null,
+    "alternatives": [],
+    "recommendation_mode": "opinionated",
+    "best_basis": "genre_aligned",
+    "why_this_is_best": "The accepted Book 10 planning intent asks for a distinct local mystery, Nessa's independent trajectory, and a changed but bounded relationship. The selected Series Focus recommends developing both lives independently. A repeatable light-and-geometry puzzle gives the mystery a new observable mechanism after Books 7-9, while leaving Nessa's career outcome unresolved and the shared relationship voluntary. This is an explicit simulated-author choice for a disposable Series project, not an audience or market claim.",
+    "rejected_directions": [
+      "Make Nessa's possible job move the mystery and infer her intent from private signs.",
+      "Reuse the laundry counter, rain-garden seep, or theatre prompt-book version chain.",
+      "Resolve the light through an unnamed resident's confession or a camera discovery."
+    ],
+    "author_overrides": [],
+    "characters": [
+      {
+        "name": "Nessa Flores",
+        "structural_role": "protagonist",
+        "undergoes_central_change": true,
+        "arc_type": "growth"
+      },
+      {
+        "name": "Inez Vale",
+        "structural_role": "supporting",
+        "undergoes_central_change": true,
+        "arc_type": "growth"
+      }
+    ]
+  },
+  "series_commitment_ids": [
+    "fair_local_mystery",
+    "permission_current_only",
+    "resident_controlled_practice"
+  ]
+}

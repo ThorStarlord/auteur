@@ -1,0 +1,20 @@
+{
+  "kind": "canvas_owner_update_item",
+  "authority": "working_noncanonical",
+  "project_root": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-direction-20261210",
+  "canvas_id": "rooms-in-common-series",
+  "command_id": "book10-vision-revise-20261210",
+  "action": "update-item",
+  "item_id": "story-vision",
+  "expected_revision": 7,
+  "result_revision": 8,
+  "before_content_sha256": "2de319d04764f6d9bce3f7db129ed3a9af03a701c2e979a2c1346f974d10b331",
+  "after_content_sha256": "ef5d9baf00dcfc35da98280c4c3a55b51348b2fac192ccb2b97bdb813991dd65",
+  "preserved_other_item_ids": [
+    "book-6-direction",
+    "book-8-source"
+  ],
+  "preserved_connection_count": 0,
+  "owner_verification": "fresh CanvasStore.load matched the new Vision, revision increment, unchanged other items, and unchanged connections",
+  "story_vision": "Rooms in Common remains an ongoing Series of fair, bounded mysteries in one shared building. Each local answer should follow from evidence readers can inspect and may clarify a shared practice without exposing residents or treating consensual care as suspicious. Preserve resident-controlled choices, private details, purpose-bounded access, and intervals that never renew themselves. Accepted Books 1-6 established dated offers and open intervals. In Book 7, The Quiet Basin, a measured refill and paper-wick test established a low fracture beneath the overflow as the observed seep; the one-day inspection permission ended with inspection, a resident name or reason was unnecessary, and Ren's requested date check remained one-time. Book 8, The Extra Turn, carried the washer display one cycle above its wash sign-up because its scheduled tub-clean program advances the same machine counter; its display and dated maintenance evidence distinguish a machine program from a resident. In accepted Book 9, The Missing Cue, the theatre cue discrepancy was resolved through the old and current prompt pages without exposing the performer. Nessa's possible job move remains undecided after one mutual dinner; no standing arrangement followed. The accepted Book 10 Direction is The Glass Hour: a repeatable late-day light stripe is its local optical mystery. Nessa's work choice remains independent, and Inez joins only by invitation. Keep Book 10's exact clue sequence, interview outcome, and relationship ending open for later construction. Continue toward curiosity, uncertainty, fair investigation, recognition, tenderness, and earned trust without adding surveillance, a personal duty, or a new Series promise. This is a noncanonical working Series vision; the accepted Series Direction remains ongoing."
+}

@@ -1,0 +1,183 @@
+{
+  "product_use": "P6 Book 10 completion, accepted Series outcome, and connected Book 11 Direction/Working Book development",
+  "source": {
+    "repository": "ThorStarlord/auteur",
+    "branch": "codex/book-scope-handoff-20261210",
+    "commit": "44509fe9219a1f83ec77812bb680020fd5f84484",
+    "python": "C:\\Python314\\python.exe",
+    "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\src\\auteur\\__init__.py",
+    "remote_pr": 703,
+    "remote_pr_branch": "codex/series-book7-20261206",
+    "remote_pr_head": "8174ac507978e73efa46440443d39db5cb978f5f"
+  },
+  "disposable_projects": {
+    "book_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project",
+    "series_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-direction-20261210",
+    "series_canvas_id": "rooms-in-common-series"
+  },
+  "accepted_book": {
+    "series_book_number": 10,
+    "title": "The Glass Hour",
+    "identity_candidate_sha256": "fa9393e9e1aaa0c640856113d426b76d32e6047145bb63b232604d154d0d2f5a",
+    "expression_id": "book_01:accepted_v003",
+    "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "revision": 3,
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "internal_manuscript_sha256": "d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "chapter_count": 1,
+    "chapter_expression_id": "chapter_01:expression_v001",
+    "chapter_expression_lifecycle": "accepted",
+    "chapter_expression_freshness": "fresh",
+    "scene_count": 4,
+    "local_export": {
+      "path": "The-Glass-Hour-export-v2.md",
+      "sha256": "230a8169b73781c746ce1c07370f0ee5918d57410acd30c3cc858a774c5af9bb",
+      "word_count": 4069,
+      "equals_accepted_chapter_prose": true,
+      "rendered_book_title_count": 1
+    }
+  },
+  "book_reconciliation": {
+    "completion_id": "book_completion_c142a7d69f04c11f77061940077aa343",
+    "pointer_id": "accepted_book_pointer_8ed81f64988beb17",
+    "pointer_revision": 3,
+    "pointer_current": true,
+    "exact_match": true,
+    "residual_counts": {
+      "exact_match": 3,
+      "book_owned_residual": 0,
+      "chapter_owned_residual": 0,
+      "structural_residual": 0,
+      "marker_residual": 0,
+      "unresolved_residual": 0
+    }
+  },
+  "series_source_import": {
+    "http_status": 200,
+    "book_number": 10,
+    "accepted_expression_id": "book_01:accepted_v003",
+    "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "content_sha256": "d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+    "source_receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1",
+    "accepted_identity_matches_direction": true
+  },
+  "series_outcome": {
+    "candidate_id": "studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7",
+    "accepted": true,
+    "source_current": true,
+    "source_expression_id": "book_01:accepted_v003",
+    "source_acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+    "state_key": "Inez Vale and Nessa.shared plan",
+    "previous_state": "Inez tells Nessa she looks forward to seeing her whether or not she stays. Nessa reciprocates; they choose one dinner after the next reading, with no standing arrangement or promise about the future.",
+    "accepted_state": "Nessa and Inez choose one coffee after her interview only if both still want it; no recurring arrangement is made.",
+    "resolved_commitment_ids": [],
+    "canonical_state_version": 8,
+    "realization_impact": {
+      "health": "valid",
+      "freshness": "fresh",
+      "semantic_impact": "clear",
+      "reconciliation_required": false
+    }
+  },
+  "book11_reentry": {
+    "planning_intent_ref": "B10-01~465395",
+    "intent": "Continue from Book 10 by exploring whether Nessa and Inez choose one coffee after Nessa's interview, only if both still want it. Keep Nessa's work or move decision hers and open; make no standing promise. Develop a fresh fair local mystery from public evidence, with no inference or display of residents' private lives. Let their changed relationship shape one bounded choice rather than a continuing care role.",
+    "focus_path": "docs/qualification-evidence/p6-book10-direction-20261210/commands/series-book11-focus.txt",
+    "accepted_history_through_book": 10,
+    "relevant_accepted_fact": "book10-nessa-inez-shared-plan",
+    "focus_map": "global-map-book-11",
+    "focus_freshness": "fresh",
+    "semantic_impact": "clear",
+    "book11_direction_accepted": true,
+    "working_book_started": true,
+    "book11_direction": {
+      "title": "The Second Knock",
+      "artifact_id": "book-11-direction",
+      "proposal_id": "book-direction-3b020f46e5f04ad8abeba7e05342702b",
+      "revision": 1,
+      "lifecycle": "accepted",
+      "content_hash": "sha256:e4d7f83bedbb3fda03fedd5e0951815fed972b24edcfb740f4c63485ebbbbdfa",
+      "source_item_id": "series-book-direction-11-e4d7f83bedbb",
+      "primary_experience": "curiosity",
+      "central_engine": "Nessa and Inez independently choose whether they still want one coffee after her interview, then pursue a repeatable, manager-permitted fire-door test without inferring a resident?s routine.",
+      "character_changes": [
+        "Nessa Flores: protagonist, growth",
+        "Inez Vale: supporting, growth"
+      ],
+      "open_decisions_preserved": 3,
+      "accepted_through_series_owner": true
+    },
+    "working_book": {
+      "request_sha256": "3d67eeaf54a2af4b764e68116ec3dfb90cfdd61fc3f89394686e391151ce4904",
+      "content_sha256": "7b7202091513e1faf45d6ce2790eaf4db087ff31604473043890bafc1eff7348",
+      "revision_number": 0,
+      "authority": "working_noncanonical",
+      "title": "The Second Knock",
+      "state": "working",
+      "freshness": "ready",
+      "semantic_impact": "clear",
+      "series_changed": false,
+      "source_changed": false,
+      "accepted_series_history_changed": false,
+      "accepted_book10_fact": "realization-bundle-studio-book-10-outcome-a54f7edc6c59445ba6bd3294e26bbfd7@1/book10-nessa-inez-shared-plan",
+      "open_author_decisions": 1,
+      "book11_prose_or_series_outcome_created": false
+    },
+    "fresh_process_resume": {
+      "process": "separate Python invocation",
+      "owner": "auteur.series.working_book_architecture.book_resume",
+      "freshness": "ready",
+      "semantic_impact": "clear",
+      "series_changed": false,
+      "source_changed": false,
+      "accepted_series_history_changed": false,
+      "artifact_recovered": true,
+      "history_through_book": 10,
+      "relevant_book10_fact_current": true
+    }
+  },
+  "defect_repairs": [
+    "A single-chapter blueprint now targets the complete story arc instead of assigning its only chapter a climax-phase tension label.",
+    "Book composition, inspection and recomposition comparison now treat a matching first-Chapter heading as the Book-owned title, preventing duplicate export headings and false Chapter edits.",
+    "Series Global Map freshness now compares the current ordered accepted-history sources as well as revisions already present in the prior Map, so a newly accepted source cannot leave an old Map marked fresh."
+  ],
+  "validation": {
+    "identity_and_structure_tests_collected": 35,
+    "identity_and_structure_tests_passed": 35,
+    "book_composition_and_reconciliation_tests_collected": 259,
+    "book_composition_and_reconciliation_tests_passed": 259,
+    "ruff": "passed",
+    "git_diff_check": "passed",
+    "package_import": "resolved to this worktree source"
+  },
+  "claim_ceiling": "This is focused source and actual disposable owner-flow evidence. Book 10 is accepted, completed, reconciled, and locally exported; its accepted Series outcome informed a fresh Book 11 Focus, accepted Series Book Direction, noncanonical Working Book, and fresh-process resume. This advances bounded P6/C9 and Book reconciliation behavior but does not establish joint C1-C12/M6 completion, full regression, release qualification, human usability, or independent creative effectiveness. Book 11 has no realized prose or accepted Series outcome.",
+  "execution_identity_observation": {
+    "initial_submission": "A CLI invocation without worktree source pin imported H:/GithubRepositories/auteur/src/auteur and retained the response as stale evidence.",
+    "classification": "execution_environment_identity mismatch; not a product defect",
+    "verification": "On the selected worktree source, the exact stored request?s current Series, Book source, and accepted-history fingerprints all matched; the same candidate then completed through the served Studio route with HTTP 200.",
+    "canonical_change": false,
+    "stale_attempt_artifact": "docs/qualification-evidence/p6-book10-direction-20261210/commands/book11-working-architecture-stale-response-base-checkout.json"
+  },
+  "studio_series_planning_implementation": {
+    "issue": 706,
+    "source_commit": "44509fe9219a1f83ec77812bb680020fd5f84484",
+    "served_routes": [
+      "GET /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/planning",
+      "POST /api/beginner/studio/canvases/{canvas}/series/books/{book_number}/planning"
+    ],
+    "owner_path": "SeriesVerticalSliceService.enter_repeated_book_planning -> build_global_map -> derive_focus_from_global_map",
+    "authority": "planning intent and derived Map/Focus remain noncanonical; no Book Direction, Identity, Blueprint, Prose, or Series outcome acceptance occurs",
+    "map_freshness_repair": "newly accepted history sources invalidate a prior Map and Focus before submission",
+    "validation": {
+      "tests/test_beginner_studio_series_planning.py tests/test_beginner_studio_series_context.py": "15 passed",
+      "tests/test_beginner_studio_atelier_series_browser.py": "13 passed",
+      "tests/test_series_vertical_slice_global_map.py tests/test_series_repeated_map_focus.py": "91 passed",
+      "ruff_changed_python_files": "passed",
+      "node_check_studio_js_and_studio_atelier_js": "passed",
+      "git_diff_check": "passed"
+    },
+    "result": "Studio saves and recovers the author's later-Book intent, derives current Map/Focus from accepted facts, rejects stale submissions before writes, and refreshes stale projections after newly accepted source history.",
+    "limits": "focused exact-source validation only; not full regression, human usability, release qualification, or M6 completion"
+  }
+}

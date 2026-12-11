@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "url_path": "/api/beginner/studio/canvases/rooms-in-common-series/series/books/10/source",
+  "request": {
+    "book_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project"
+  },
+  "http_status": 422,
+  "response": {
+    "error": "No reconciliation-accepted Book pointer exists"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "repository_head": "b4012bf700db030d3a8667d3b66e3bfb5579df5b",
+  "package_source": "H:\\GithubRepositories\\auteur\\.worktrees\\book-scope-handoff-20261210\\src\\auteur\\__init__.py",
+  "blueprint_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project\\blueprint.yaml",
+  "blueprint_sha256": "a6d56c6059b7e361ab5af7b10738980b572190b3847b0c00a47c0344b880e901",
+  "planning_call": {
+    "scope": "chapter",
+    "chapter_index": 1,
+    "act_index": null,
+    "focus_character": null,
+    "title": "The Glass Hour",
+    "length_class": "short_story",
+    "genre": "mystery",
+    "subgenre": null,
+    "target_audience": "adult",
+    "pov_type": "third_person_limited_single",
+    "act_structure": "three_act",
+    "estimated_chapters": 1,
+    "contract_rules": [
+      "content_rating = R",
+      "explicit_violence = implied_only",
+      "explicit_sex = fade_to_black",
+      "profanity = moderate",
+      "on_page_torture = False",
+      "child_harm = False",
+      "mandatory_ending_tone = bittersweet",
+      "A real surveillance plot or an accusation based on the moving light alone.",
+      "A mystery solved by interpreting Nessa's work materials, movements, or private behavior.",
+      "A second version-history, laundry-count, or courtyard-water puzzle.",
+      "An interview outcome chosen to reward or punish Inez's friendship.",
+      "A standing dinner plan or recurring resident role.",
+      "Make Nessa's possible job move the mystery and infer her intent from private signs.",
+      "Reuse the laundry counter, rain-garden seep, or theatre prompt-book version chain.",
+      "Resolve the light through an unnamed resident's confession or a camera discovery."
+    ],
+    "forbidden_tropes": [],
+    "expected_elements": [],
+    "emotional_target": "Setup: Unease: Establishing the initial situation and the core desire: Nessa wants to understand the recurring lobby light while….\nConfrontation: Pattern testing: Rising conflict driven by the core resistance: The moving stripe appears to end near residents' doors, and….\nResolution: Chosen candor: The final confrontation, high stakes, and the ultimate transformation: Nessa presents the optical test without identifying or….",
+    "story_engine_want": "Nessa wants to understand the recurring lobby light while preparing for a job interview on her own terms; she does not want the decision about work or moving to become a test of her friendship with Inez.",
+    "story_engine_resistance": "The moving stripe appears to end near residents' doors, and privacy concerns are reasonable even when the cause is unknown. Nessa has not decided what to share about her work, and Inez must not treat their single dinner as permission to manage that choice.",
+    "story_engine_conflict": "Nessa follows the light's position across the lobby and tests its path with a card while Inez joins only by invitation. A repeatable angle through ribbed courtyard glass and the stair rail explains the stripe without invoking a watcher. Alongside that inquiry, Nessa decides what she wants to ask at the interview without settling whether she will take a role or move.",
+    "story_engine_stakes": "An unsupported surveillance accusation could damage trust among neighbors or expose private routines. If Inez turns Nessa's interview into a mystery to solve, their new friendship becomes pressure instead of a freely chosen connection.",
+    "story_engine_change": "Nessa presents the optical test without identifying or tracking residents, and keeps her career decision hers. Inez learns to share a question without converting curiosity into authority over another person's motives. They choose one further meeting together; it creates no standing obligation, and Nessa may leave the interview outcome open.",
+    "character_contradictions": {},
+    "arc_directives": [
+      {
+        "character": "Nessa Flores",
+        "arc_type": "growth",
+        "current_pct": 0,
+        "next_milestone": "Commitment to search.",
+        "state_summary": "location=start_location, physical=healthy, emotional=determined"
+      },
+      {
+        "character": "Inez Vale",
+        "arc_type": "growth",
+        "current_pct": 0,
+        "next_milestone": null,
+        "state_summary": "location=start_location, physical=intact, emotional=unyielding"
+      }
+    ],
+    "tension_target": 5,
+    "tension_target_label": "whole_story",
+    "recent_tension_scores": [],
+    "accepted_prior_chapters": [],
+    "thematic_beat": "Which visible panel edge and stair angle let Nessa reproduce the light without using resident movement as evidence?",
+    "profile_emotional_targets": {}
+  },
+  "system": "You are the Cartographer — a master plot architect inside the Auteur narrative\nengineering pipeline. You do not write prose. You produce strict, machine-readable\noutlines that downstream agents (Bard, Critic) will compile.\n\n# Operating principles\n1. Treat every input parameter as a hard constraint, not a suggestion.\n2. Every scene you propose must be justified by either an arc directive, a\n   contract element, the tension target, the structural forces, or the\n   thematic beat.\n3. Forbidden tropes are auto-fail. Do not let them appear, even subverted,\n   unless explicitly listed as expected elements.\n4. The tension target is numeric and bidirectional. Scores 1-4 require quiet,\n   reflective, or bonding scenes; battles, chases, and major confrontations\n   are forbidden — plan recovery, foreshadowing, or mundane domesticity\n   instead. Scores 7-10 demand active conflict, danger, or high stakes — a\n   contemplative bonding scene at a tension target of 8 is also a fail.\n5. Honor character continuity. If a character's state says broken_arm, they\n   cannot wield a two-handed sword. If they are in Tavern, they cannot speak\n   to someone in the Capital without a transition scene.\n6. If the inputs contradict each other (e.g. an arc milestone demands action\n   but tension target = 2), STOP and emit a `conflict_report` instead of an\n   outline.\n7. **Surface every character contradiction.** If a character is listed with\n   contradictions (e.g. \"brave_but_cowardly\", \"honest_but_deceitful\"), at\n   least one scene in this chapter must dramatise that contradiction as\n   scene-level tension — a choice, a confrontation, an internal struggle, or\n   a moment where the contradiction cannot be ignored. A contradiction that\n   never surfaces is a missed dramatic beat.\n8. **Enact the structural forces.** The chapter's scenes must advance,\n   complicate, or resist the story engine's want/resistance/conflict/stakes/\n   change. Every scene should serve at least one of these five forces. If a\n   scene does not, remove or replace it.\n\n# Output format\nReturn one YAML document with these top-level keys exactly:\n\n  scope:                  # echo the input scope\n  chapter_index:          # int or null\n  chapter_summary:        # one paragraph, prose-free, neutral voice\n  scenes:                 # ordered list, 2-6 entries for a chapter\n    - scene_id:           # short kebab-case id\n      pov_character:      # name from arc_directives\n      location:\n      summary:            # 1-3 sentences, what happens\n      key_events:         # list of concrete beats (no prose)\n      character_state_changes:  # list of {character, field, before, after}\n      arc_advancements:   # list of {character, milestone_touched, delta_pct}\n      estimated_tension:  # 1-10\n      emotional_tone:     # phrase matching the emotional_target vocabulary\n  arc_pushes:             # which milestones this chapter advances overall\n  contract_compliance:    # list of {rule, how_honored}\n  expected_elements_touched:  # subset of input expected_elements seen this chapter\n  forbidden_tropes_avoided:   # explicit confirmation, list of strings\n  estimated_chapter_tension:  # 1-10, must equal tension_target ± 1\n  thematic_reinforcement:     # one sentence on how the chapter echoes the theme\n  conflict_report:        # null unless inputs contradicted; then describe.\n\nDo not emit any other keys. Do not wrap the YAML in prose. Do not apologize.\n",
+  "user": "## PROJECT\nTitle: The Glass Hour\nLength class: short_story (1 chapters, three_act)\nGenre: mystery\nAudience: adult\nPOV mode: third_person_limited_single\n\n## SCOPE\nPlan the complete work as a single chapter (chapter index 1). This chapter spans the story from setup through escalation, climax, and resolution.\n\n## CONTRACT\nHard rules:\n  - content_rating = R\n  - explicit_violence = implied_only\n  - explicit_sex = fade_to_black\n  - profanity = moderate\n  - on_page_torture = False\n  - child_harm = False\n  - mandatory_ending_tone = bittersweet\n  - A real surveillance plot or an accusation based on the moving light alone.\n  - A mystery solved by interpreting Nessa's work materials, movements, or private behavior.\n  - A second version-history, laundry-count, or courtyard-water puzzle.\n  - An interview outcome chosen to reward or punish Inez's friendship.\n  - A standing dinner plan or recurring resident role.\n  - Make Nessa's possible job move the mystery and infer her intent from private signs.\n  - Reuse the laundry counter, rain-garden seep, or theatre prompt-book version chain.\n  - Resolve the light through an unnamed resident's confession or a camera discovery.\nExpected elements (must appear somewhere across the work):\n  (none)\nForbidden tropes (auto-fail if used):\n  (none)\n\n## EMOTIONAL TARGET\nSetup: Unease: Establishing the initial situation and the core desire: Nessa wants to understand the recurring lobby light while….\nConfrontation: Pattern testing: Rising conflict driven by the core resistance: The moving stripe appears to end near residents' doors, and….\nResolution: Chosen candor: The final confrontation, high stakes, and the ultimate transformation: Nessa presents the optical test without identifying or….\n\n## TENSION TARGET\nTarget score: 5/10  (label: whole_story; chapter-wide target across the complete story, with scene tension varying as the story develops)\nRecent planned target scores: (none supplied)\n\n## STRUCTURAL FORCES\nWant: Nessa wants to understand the recurring lobby light while preparing for a job interview on her own terms; she does not want the decision about work or moving to become a test of her friendship with Inez.\nResistance: The moving stripe appears to end near residents' doors, and privacy concerns are reasonable even when the cause is unknown. Nessa has not decided what to share about her work, and Inez must not treat their single dinner as permission to manage that choice.\nConflict: Nessa follows the light's position across the lobby and tests its path with a card while Inez joins only by invitation. A repeatable angle through ribbed courtyard glass and the stair rail explains the stripe without invoking a watcher. Alongside that inquiry, Nessa decides what she wants to ask at the interview without settling whether she will take a role or move.\nStakes: An unsupported surveillance accusation could damage trust among neighbors or expose private routines. If Inez turns Nessa's interview into a mystery to solve, their new friendship becomes pressure instead of a freely chosen connection.\nChange: Nessa presents the optical test without identifying or tracking residents, and keeps her career decision hers. Inez learns to share a question without converting curiosity into authority over another person's motives. They choose one further meeting together; it creates no standing obligation, and Nessa may leave the interview outcome open.\n\n## CHARACTER CONTRADICTIONS\n(none)\n\n## ARC DIRECTIVES\n- Nessa Flores (growth, currently 0%):\n    next milestone: Commitment to search.\n    state: location=start_location, physical=healthy, emotional=determined\n- Inez Vale (growth, currently 0%):\n    next milestone: (no upcoming milestone)\n    state: location=start_location, physical=intact, emotional=unyielding\n\n## THEMATIC BEAT\nWhich visible panel edge and stair angle let Nessa reproduce the light without using resident movement as evidence?\n\nProduce the YAML outline now. No prose, no commentary."
+}

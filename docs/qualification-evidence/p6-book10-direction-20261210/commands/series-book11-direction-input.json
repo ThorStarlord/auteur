@@ -1,0 +1,78 @@
+{
+  "book_number": 11,
+  "identity": {
+    "title": "The Second Knock",
+    "core_answer": "The second knock that seems to come from the far stair landing is the common fire door's self-closing hinge rebounding against its strike plate. The building manager reproduces the sound with repeated permitted tests and fits a temporary pad; the stair rail had carried one vibration to the other landing, without anyone entering or leaving.",
+    "target_experience": {
+      "primary": "curiosity",
+      "progression": "unease -> competing explanations -> careful test -> recognition -> chosen candor",
+      "secondary": ["tenderness", "earned trust"],
+      "avoid": ["surveillance conspiracy", "forced intimacy"],
+      "primary_emotional_promise": "curiosity",
+      "secondary_palette": ["tenderness", "earned trust"],
+      "avoided_experiences": ["unsupported accusation", "forced intimacy"]
+    },
+    "story_type": {
+      "medium": "short_story",
+      "mode": "intimate",
+      "genre": "mystery",
+      "subgenres": [],
+      "target_audience": "adult",
+      "length_class": "short_story"
+    },
+    "central_engine": {
+      "want": "After her interview, Nessa wants to decide for herself whether she still wants the one coffee she and Inez left open, and understand why a second knock seems to follow the shared stair door.",
+      "resistance": "The sound seems to travel between landings, and neighbors could reasonably wonder whether someone has entered. Neither Nessa nor Inez has evidence about anyone's private schedule, and the door is a fire-safety fixture that only the building manager may test or adjust.",
+      "conflict": "Nessa and Inez first ask whether both still want the single coffee. When the sound recurs in the public stair, they describe only what they heard, ask the manager to test the closer, and compare repeated slow and ordinary closes from permitted positions. The manager's pad test reproduces and then quiets the vibration without identifying any resident.",
+      "stakes": "Treating an echo as evidence of a visitor could turn a harmless sound into rumor about residents; ignoring a genuinely loose closer could leave a shared door unrepaired. If the coffee or interview becomes a test of Nessa's future, their new trust becomes pressure.",
+      "change": "Nessa chooses one coffee and decides how much, if anything, to share about the interview. She and Inez solve the sound through an owner-permitted mechanical test, accept that no person's movements needed explaining, and leave any future meeting open rather than promised."
+    },
+    "hard_constraints": [
+      "Resolve the mystery with a repeatable hinge, strike-plate, and stair-rail vibration test; the sound does not indicate an unseen entrant.",
+      "Only the building manager tests or adjusts the fire door, and only through permitted public-area access.",
+      "Do not identify, follow, record, or infer the routines or motives of residents.",
+      "Nessa and Inez independently confirm that they want the one coffee; create no recurring plan, care assignment, verification duty, or promise.",
+      "Keep Nessa's interview outcome, work choice, and possible move hers and unresolved unless she chooses to disclose them.",
+      "Use the accepted Series commitments: fair local evidence, current bounded permission, and resident-controlled practice."
+    ],
+    "not_this": [
+      "A real watcher, intruder, culprit, or conspiracy behind the second knock.",
+      "A mystery solved by tracking who enters the building or reading private routines.",
+      "A repeat of Book 10's reflected-light mechanism or Books 8-9's public-record/version discrepancy.",
+      "An interview result that decides whether Nessa and Inez remain friends.",
+      "A standing meeting, neighborhood watch, or continuing door-check assignment."
+    ],
+    "open_questions": [
+      "Which two permitted positions make the sound's apparent change of landing observable without recording a resident?",
+      "How does the manager distinguish a hinge rebound from a second door closing before trying the pad?",
+      "What does Nessa choose to share about the interview during their one coffee, and what does she keep hers?"
+    ],
+    "recommendation_mode": "opinionated",
+    "best_basis": "faithful_to_input",
+    "why_this_is_best": "Book 11's current Series Focus names Book 10's accepted optional coffee as relevant and carries forward the fair-mystery, privacy, and bounded-permission commitments. This direction lets Nessa and Inez choose that one meeting, while a mechanical sound puzzle is distinct from Book 10's optical mystery and can be solved through a manager-permitted repeatable test. Nessa's career outcome and all future contact remain hers to decide. This is an explicit simulated-author choice in a disposable project, not an audience or market claim.",
+    "rejected_directions": [
+      "Investigate a real person by inferring who uses the stairwell, which would violate the Series privacy boundary.",
+      "Repeat Book 10 with another moving reflection or shadow.",
+      "Make a public schedule, counter, or version mismatch the central puzzle, repeating Books 8-9's record mechanisms."
+    ],
+    "characters": [
+      {
+        "name": "Nessa Flores",
+        "structural_role": "protagonist",
+        "undergoes_central_change": true,
+        "arc_type": "growth"
+      },
+      {
+        "name": "Inez Vale",
+        "structural_role": "supporting",
+        "undergoes_central_change": true,
+        "arc_type": "growth"
+      }
+    ]
+  },
+  "series_commitment_ids": [
+    "fair_local_mystery",
+    "permission_current_only",
+    "resident_controlled_practice"
+  ]
+}

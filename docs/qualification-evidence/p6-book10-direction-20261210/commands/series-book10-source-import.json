@@ -1,0 +1,48 @@
+{
+  "method": "POST",
+  "url_path": "/api/beginner/studio/canvases/rooms-in-common-series/series/books/10/source",
+  "request": {
+    "book_project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-book10-glass-hour-20261210\\whole-story-v2\\project"
+  },
+  "http_status": 200,
+  "response": {
+    "source": {
+      "book_number": 10,
+      "book_id": "book_01",
+      "revision": 3,
+      "expression_id": "book_01:accepted_v003",
+      "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+      "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+      "source_receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1"
+    },
+    "receipt": {
+      "schema_version": 1,
+      "authority": "reference_noncanonical",
+      "receipt_id": "book-expression-source-d9ed4edc6c2acbb5392b6f74e34444f1",
+      "source": {
+        "book_number": 10,
+        "book_id": "book_01",
+        "revision": 3,
+        "expression_id": "book_01:accepted_v003",
+        "acceptance_id": "book_acceptance_9a0f0fad092ada5f685e908dc30f1d4f",
+        "content_hash": "sha256:d76f914861aea67299833f42cc5a1a64598065e519f1b7526ace973e5f53466b",
+        "source_receipt_id": null
+      },
+      "identity_candidate_filename": "book-10-series-r1-direction-r1.yaml",
+      "identity_candidate_sha256": "sha256:fa9393e9e1aaa0c640856113d426b76d32e6047145bb63b232604d154d0d2f5a",
+      "accepted_identity_sha256": "sha256:fa9393e9e1aaa0c640856113d426b76d32e6047145bb63b232604d154d0d2f5a",
+      "book_direction_source": {
+        "artifact_id": "book-10-direction",
+        "artifact_type": "book_direction",
+        "revision": 1,
+        "content_hash": "sha256:b73debb7b0db68bcb84b2d4f7c620a124624693305b660b2ce85eb6e2fc5dea3"
+      },
+      "series_direction_source": {
+        "artifact_id": "series-direction",
+        "artifact_type": "series_direction",
+        "revision": 1,
+        "content_hash": "sha256:7c9f47607442c1fa5f44173d9663c362c5888b2ab269ddfda73142f2640b2483"
+      }
+    }
+  }
+}
