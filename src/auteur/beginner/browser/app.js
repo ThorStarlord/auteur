@@ -1921,6 +1921,9 @@
           html.push(listHtml((continuation.outline_proposal.chapters || []).map(function (chapter) {
             return "Chapter " + chapter.chapter_index + ": " + chapter.purpose;
           })));
+          if (continuation.outline_proposal.structure_constraints && continuation.outline_proposal.structure_constraints.length) {
+            html.push("<h4>Accepted Structure choices</h4>" + listHtml(continuation.outline_proposal.structure_constraints));
+          }
         }
         if (continuation && continuation.chapter_plan) {
           html.push("<h3>Chapter 1 plan</h3><p>" + escapeHtml(continuation.chapter_plan.what_changes) + "</p>");
@@ -1978,7 +1981,10 @@
             ? "<h4>Whole-story outline</h4>" +
               listHtml((continuation.outline_proposal.chapters || []).map(function (chapter) {
                 return "Chapter " + chapter.chapter_index + ": " + chapter.purpose;
-              }))
+              })) +
+              (continuation.outline_proposal.structure_constraints && continuation.outline_proposal.structure_constraints.length
+                ? "<h4>Accepted Structure choices</h4>" + listHtml(continuation.outline_proposal.structure_constraints)
+                : "")
             : "") +
           (continuation.scene_plans && continuation.scene_plans.length
             ? "<h4>Scene plan</h4>" +

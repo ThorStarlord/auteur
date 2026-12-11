@@ -432,8 +432,9 @@ class CountingDiscoveryRecommender:
         *,
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
+        guidance_genre: str | None = None,
     ) -> DiscoveryRecommendation:
-        del premise
+        del premise, guidance_genre
         self.calls += 1
         return self.result.model_copy(
             update={
