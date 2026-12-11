@@ -55,7 +55,7 @@ def project_scene_realization_handoff(
     for item in source["plans"]:
         scene_path = _project_path(
             source["root"],
-            source["chapter_dir"] / "scenes" / f"{item['scene_id']}.yaml",
+            source["chapter_dir"] / "scenes" / f"{item['projection_scene_id']}.yaml",
             "projected Scene Realization",
         )
         scene_status = store.status(scene_path, "scene_realization")
