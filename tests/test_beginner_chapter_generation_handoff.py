@@ -28,11 +28,20 @@ from auteur.status import format_status, gather_status
 from auteur.workflow.engine import WorkflowEngine, _normalize_windows_paths
 
 
-def _workspace(root: Path) -> BeginnerWorkspaceApplication:
+def _workspace(
+    root: Path,
+    *,
+    cartographer_outline: dict | None = None,
+) -> BeginnerWorkspaceApplication:
     identity = BeginnerWorkspaceApplication._default_identity()
     Project.init(root, compile_to_blueprint(identity))
     identity.to_yaml(root / "story_identity.yaml")
     (root / "bible.json").unlink()
+    if cartographer_outline is not None:
+        (root / "cartographer_outline.yaml").write_text(
+            yaml.safe_dump(cartographer_outline, sort_keys=False),
+            encoding="utf-8",
+        )
 
     app = BeginnerWorkspaceApplication(root, "discovery-workspace")
     app.create_workspace(
@@ -72,6 +81,90 @@ def _workspace(root: Path) -> BeginnerWorkspaceApplication:
             command_id=command_id,
         )
     return app
+
+
+def test_cartographer_scene_ids_are_mapped_to_chapter_scene_ids(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    source_outline = {
+        "title": "A choice about what to share",
+        "total_chapters": 1,
+        "chapters": [
+            {
+                "index": 1,
+                "scope": "chapter",
+                "chapter_index": 1,
+                "chapter_summary": "The mapmaker prepares a bounded route copy.",
+                "scenes": [
+                    {
+                        "scene_id": "opening-record",
+                        "pov_character": "Mapmaker",
+                        "location": "Chart room",
+                        "summary": "The mapmaker separates dated marks from blank stretches.",
+                        "key_events": ["Compare dated marks", "Mark the unknown gaps"],
+                        "character_state_changes": [],
+                        "arc_advancements": [],
+                        "estimated_tension": 3,
+                        "emotional_tone": "quiet unease",
+                    },
+                    {
+                        "scene_id": "festival-request",
+                        "pov_character": "Mapmaker",
+                        "location": "Festival table",
+                        "summary": "The sibling asks for the old route.",
+                        "key_events": ["Receive the request", "Offer a bounded copy"],
+                        "character_state_changes": [],
+                        "arc_advancements": [],
+                        "estimated_tension": 3,
+                        "emotional_tone": "cautious trust",
+                    },
+                ],
+                "arc_pushes": [],
+                "contract_compliance": [],
+                "expected_elements_touched": [],
+                "forbidden_tropes_avoided": [],
+                "estimated_chapter_tension": 3,
+                "thematic_reinforcement": "Share evidence while preserving uncertainty.",
+                "conflict_report": None,
+            }
+        ],
+    }
+    app = _workspace(root, cartographer_outline=source_outline)
+    chapter_dir = root / "chapters" / "01"
+    chapter_dir.mkdir(parents=True, exist_ok=True)
+    split_outline_path = chapter_dir / "outline.yaml"
+    split_outline_path.write_text(
+        yaml.safe_dump(source_outline["chapters"][0], sort_keys=False),
+        encoding="utf-8",
+    )
+
+    prepared = app.prepare_host_agent_chapter_structure(
+        expected_session_version=app.projection().session_version
+    )
+    chapter_outline = yaml.safe_load(prepared.chapter_outline_path.read_text(encoding="utf-8"))
+    preserved_cartographer_outline = yaml.safe_load(
+        (chapter_dir / "cartographer_outline.yaml").read_text(encoding="utf-8")
+    )
+
+    assert preserved_cartographer_outline == source_outline["chapters"][0]
+    assert chapter_outline["source_provenance"]["scene_id_map"] == {
+        "opening-record": "scene_01_01",
+        "festival-request": "scene_01_02",
+    }
+    assert [scene["summary"] for scene in chapter_outline["scenes"]] == [
+        "The mapmaker separates dated marks from blank stretches.",
+        "The sibling asks for the old route.",
+    ]
+    assert chapter_outline["source_provenance"]["cartographer_outline_ref"] == (
+        "cartographer_outline.yaml#chapter-1"
+    )
+
+    request = app.prepare_host_agent_chapter_drafting(
+        expected_session_version=app.projection().session_version,
+        command_id="cartographer-chapter-draft-request",
+    )
+
+    assert request.request_path.is_file()
+    assert load_host_agent_request(request.request_path).request_sha256 == request.request_sha256
 
 
 def test_status_and_workflow_continue_from_one_ready_beginner_workspace(

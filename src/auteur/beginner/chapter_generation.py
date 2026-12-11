@@ -13,6 +13,7 @@ from typing import Any
 import yaml
 
 from auteur.bard import MAX_TOKENS, TEMPERATURE, postprocess_draft, render_bard_prompt
+from auteur.cartographer_outline import CartographerOutline
 from auteur.host_agent import (
     HostAgentResponse,
     build_host_agent_request,
@@ -240,7 +241,11 @@ def _scene_structure_projection(
         ),
     }
     return SceneOutline(
-        id=_canonical_scene_id(source_scene_id, chapter_index),
+        id=_canonical_scene_id(
+            source_scene_id,
+            chapter_index,
+            position=position,
+        ),
         chapter_id=f"chapter_{chapter_index:02d}",
         status=SceneStatus.INCOMPLETE,
         narrative_position=position,
@@ -295,7 +300,11 @@ def prepare_chapter_structure_projection(
         source_scene_id = raw.get("scene_id")
         if not isinstance(source_scene_id, str) or not source_scene_id.strip():
             raise ValueError("accepted Scene Plan has no Scene ID")
-        canonical_id = _canonical_scene_id(source_scene_id, chapter_index)
+        canonical_id = _canonical_scene_id(
+            source_scene_id,
+            chapter_index,
+            position=position,
+        )
         if canonical_id in scene_id_map.values():
             raise ValueError("accepted Scene Plans map to duplicate canonical Scene IDs")
         scene_id_map[source_scene_id] = canonical_id
@@ -336,6 +345,20 @@ def prepare_chapter_structure_projection(
             },
         },
     }
+    source_cartographer_outline = planning_source.get("source_cartographer_outline")
+    if isinstance(source_cartographer_outline, dict):
+        source_json = json.dumps(
+            source_cartographer_outline,
+            ensure_ascii=False,
+            sort_keys=True,
+            separators=(",", ":"),
+        ).encode("utf-8")
+        chapter_outline["source_provenance"]["cartographer_outline_ref"] = (
+            f"cartographer_outline.yaml#chapter-{chapter_index}"
+        )
+        chapter_outline["source_provenance"]["cartographer_outline_sha256"] = (
+            hashlib.sha256(source_json).hexdigest()
+        )
     outline_path = _chapter_dir(root, chapter_index) / "outline.yaml"
     scene_paths = tuple(
         _chapter_dir(root, chapter_index) / "scenes" / f"{scene.id}.yaml"
@@ -356,9 +379,35 @@ def prepare_chapter_structure_projection(
             for path, scene in zip(scene_paths, scene_models, strict=True)
         ),
     ]
+    split_cartographer_bytes: bytes | None = None
     for path, content in outputs:
-        if path.exists() and path.read_text(encoding="utf-8") != content:
-            raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
+        if not path.exists():
+            continue
+        existing_bytes = path.read_bytes()
+        if existing_bytes.decode("utf-8") == content:
+            continue
+        if path == outline_path and isinstance(source_cartographer_outline, dict):
+            try:
+                existing_outline = yaml.safe_load(existing_bytes.decode("utf-8"))
+            except yaml.YAMLError:
+                existing_outline = None
+            if existing_outline == source_cartographer_outline:
+                split_cartographer_bytes = existing_bytes
+                continue
+        raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
+
+    if split_cartographer_bytes is not None:
+        preserved_path = outline_path.with_name("cartographer_outline.yaml")
+        if preserved_path.exists():
+            if preserved_path.read_bytes() != split_cartographer_bytes:
+                raise FileExistsError(
+                    f"Cartographer outline preservation target already exists: {preserved_path}"
+                )
+        os.replace(outline_path, preserved_path)
+        outputs[0] = (
+            outline_path,
+            yaml.safe_dump(chapter_outline, sort_keys=False, allow_unicode=True),
+        )
 
     temporaries: list[Path] = []
     try:
@@ -392,9 +441,9 @@ def prepare_accepted_chapter_plan_structure_projection(
     project_root: Path,
     chapter_index: int,
 ) -> PreparedChapterStructure:
-    """Project an accepted Chapter-N plan into unaccepted Scene Realization drafts."""
-    if type(chapter_index) is not int or chapter_index <= 1:
-        raise ValueError("accepted Chapter-N plan projection is for Chapters after the first")
+    """Project a current accepted Chapter plan into unaccepted Scene drafts."""
+    if type(chapter_index) is not int or chapter_index < 1:
+        raise ValueError("accepted Chapter plan projection requires a positive Chapter index")
     root = Path(project_root).resolve()
     outline_path = _chapter_dir(root, chapter_index) / "outline.yaml"
     if outline_path.is_symlink() or not outline_path.resolve().is_relative_to(root):
@@ -402,29 +451,47 @@ def prepare_accepted_chapter_plan_structure_projection(
     if not outline_path.is_file():
         raise FileNotFoundError(f"accepted Chapter {chapter_index} plan is missing")
 
-    from .chapter_planning import ensure_chapter_plan_current_for_drafting
+    if chapter_index > 1:
+        from .chapter_planning import ensure_chapter_plan_current_for_drafting
 
-    ensure_chapter_plan_current_for_drafting(root, chapter_index)
+        ensure_chapter_plan_current_for_drafting(root, chapter_index)
     outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
     if not isinstance(outline, dict) or outline.get("chapter_index") != chapter_index:
         raise ValueError("accepted Chapter plan belongs to a different Chapter")
     provenance = outline.get("source_provenance")
-    if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
+    if chapter_index == 1:
+        if provenance is not None:
+            raise ValueError(
+                "Chapter 1 accepted-plan projection requires the accepted plan directly, "
+                "without Beginner continuation provenance"
+            )
+        plan_model = CartographerOutline.model_validate(outline)
+        if plan_model.scope not in (None, "chapter"):
+            raise ValueError("accepted Chapter 1 plan has a different scope")
+    elif not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
         raise ValueError("Chapter-N Scene projection requires an accepted prior-context plan")
-    plan_status = ArtifactStore(root).status(outline_path, "chapter_outline")
+
+    store = ArtifactStore(root)
+    plan_status = store.status(outline_path, "chapter_outline")
     if (
         plan_status.lifecycle is not Lifecycle.ACCEPTED
         or plan_status.health != "valid"
         or plan_status.freshness != "fresh"
+        or (chapter_index == 1 and plan_status.content_hash != store.content_hash(outline_path))
     ):
-        raise ValueError("Chapter-N Scene projection requires a current accepted Chapter plan")
+        raise ValueError("Scene projection requires a current accepted Chapter plan")
+    if chapter_index == 1 and not _has_identity_and_blueprint_plan_dependencies(root, plan_status):
+        raise ValueError("accepted Chapter 1 plan must depend on the current Story Identity and Blueprint")
 
     source_scenes = outline.get("scenes")
     if not isinstance(source_scenes, list) or not source_scenes:
         raise ValueError("accepted Chapter plan contains no Scene Plans")
-    source_hash = ArtifactStore(root).content_hash(outline_path)
-    source_request_sha = provenance.get("request_sha256")
-    if not isinstance(source_request_sha, str) or not re.fullmatch(r"[0-9a-f]{64}", source_request_sha):
+    source_hash = store.content_hash(outline_path)
+    source_request_sha = provenance.get("request_sha256") if isinstance(provenance, dict) else None
+    if chapter_index > 1 and (
+        not isinstance(source_request_sha, str)
+        or not re.fullmatch(r"[0-9a-f]{64}", source_request_sha)
+    ):
         raise ValueError("accepted Chapter plan provenance has no request fingerprint")
 
     scene_models: list[SceneOutline] = []
@@ -454,23 +521,34 @@ def prepare_accepted_chapter_plan_structure_projection(
         if not actor_id:
             raise ValueError(f"accepted Chapter Scene Plan {source_scene_id} has an invalid POV character")
 
+        direct_chapter_one = chapter_index == 1
         source_scene = {
+            "kind": "accepted_chapter_one_plan" if direct_chapter_one else "accepted_prior_chapter_plan",
             "source_scene_id": source_scene_id,
             "canonical_scene_id": canonical_id,
             "accepted_plan_path": outline_path.relative_to(root).as_posix(),
             "accepted_plan_artifact_id": plan_status.artifact_id,
             "accepted_plan_revision": plan_status.revision,
             "accepted_plan_content_hash": source_hash,
-            "plan_request_id": provenance.get("request_id"),
+            "plan_request_id": provenance.get("request_id") if isinstance(provenance, dict) else None,
             "plan_request_sha256": source_request_sha,
             "scene_plan": raw,
             "projection": {
-                "id": "beginner.project_accepted_chapter_n_plan_to_scene_realization",
+                "id": (
+                    "beginner.project_accepted_chapter_one_plan_to_scene_realization"
+                    if direct_chapter_one
+                    else "beginner.project_accepted_chapter_n_plan_to_scene_realization"
+                ),
                 "version": 1,
                 "authority": "working_projection",
                 "unmodeled_fields_remain_open": True,
             },
         }
+        projection_prefix = (
+            "Working Scene projection from the accepted Chapter 1 plan. "
+            if direct_chapter_one
+            else "Working Scene projection from the accepted Chapter-N plan. "
+        )
         scene_models.append(
             SceneOutline(
                 id=canonical_id,
@@ -480,8 +558,8 @@ def prepare_accepted_chapter_plan_structure_projection(
                 pov_character_id=actor_id,
                 participants=[actor_id],
                 notes=(
-                    "Working Scene projection from the accepted Chapter-N plan. "
-                    "Use the accepted plan as bounded context; structure omitted from the plan remains open.\n"
+                    projection_prefix
+                    + "Use the accepted plan as bounded context; structure omitted from the plan remains open.\n"
                     + yaml.safe_dump(source_scene, sort_keys=False, allow_unicode=True).rstrip()
                 ),
             )
@@ -524,8 +602,26 @@ def prepare_accepted_chapter_plan_structure_projection(
         chapter_outline_path=outline_path,
         scene_paths=tuple(scene_paths),
         scene_id_map=scene_id_map,
-        continuation_fingerprint=provenance["source_fingerprint"],
+        continuation_fingerprint=(
+            source_hash if chapter_index == 1 else provenance["source_fingerprint"]
+        ),
     )
+
+
+def _has_identity_and_blueprint_plan_dependencies(root: Path, plan_status: Any) -> bool:
+    expected = {("story_identity", "story_identity.yaml"), ("blueprint", "blueprint.yaml")}
+    actual: set[tuple[str, str]] = set()
+    for dependency in plan_status.dependencies:
+        dependency_path = Path(dependency.path)
+        if dependency_path.is_absolute():
+            try:
+                relative_path = dependency_path.resolve().relative_to(root.resolve()).as_posix()
+            except ValueError:
+                continue
+        else:
+            relative_path = dependency_path.as_posix()
+        actual.add((dependency.artifact_type, relative_path))
+    return expected.issubset(actual) and all((root / relative).is_file() for _, relative in expected)
 
 
 def _revision_source(
@@ -593,6 +689,7 @@ def _render(
     revision_draft_version: int | None = None,
     planning_outline: dict[str, Any] | None = None,
     planning_source_fingerprint: str | None = None,
+    author_context: dict[str, Any] | None = None,
     allow_empty_initial_bible: bool = False,
 ) -> tuple[str, str, dict[str, Any], str]:
     if not (root / "bible.json").is_file():
@@ -600,15 +697,20 @@ def _render(
             raise FileNotFoundError("accepted story state is required before Chapter-N drafting")
         # Project.load creates the same empty initial StoryBible as Project.init.
         Project.load(root)
-    plan = build_contextual_chapter_plan(
-        root, chapter_index,
-        selected_expression_refs=selected_expression_refs,
-        artistic_goal=artistic_goal,
-    )
-    if not plan.draft_handoff_ready:
-        if planning_outline is None:
+    if author_context is None:
+        plan = build_contextual_chapter_plan(
+            root, chapter_index,
+            selected_expression_refs=selected_expression_refs,
+            artistic_goal=artistic_goal,
+        )
+        if not plan.draft_handoff_ready:
+            if planning_outline is None:
+                raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
+        author_context = plan.context.get("author_context")
+    else:
+        evidence_index = author_context.get("evidence_index")
+        if not isinstance(evidence_index, dict) or not evidence_index.get("accepted_chapter_refs"):
             raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
-    author_context = plan.context.get("author_context")
     if not isinstance(author_context, dict):
         raise ValueError("Chapter-N contextual plan is missing author_context")
     if not (root / "blueprint.yaml").is_file():
@@ -689,10 +791,42 @@ def prepare_chapter_generation(
             raise ValueError("accepted Chapter planning provenance requires its fingerprint")
     command_id = _safe_command_id(command_id)
     root = Path(project_root).resolve()
+    current_author_context: dict[str, Any] | None = None
     if chapter_index > 1:
-        from .chapter_planning import ensure_chapter_plan_current_for_drafting
+        from .chapter_planning import (
+            _chapter_outline_path,
+            _current_plan,
+            ensure_chapter_plan_current_for_drafting,
+        )
 
-        ensure_chapter_plan_current_for_drafting(root, chapter_index)
+        outline_path = _chapter_outline_path(root, chapter_index)
+        outline = yaml.safe_load(outline_path.read_text(encoding="utf-8")) if outline_path.is_file() else None
+        provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
+        uses_prior_context = (
+            isinstance(provenance, dict)
+            and provenance.get("kind") == "accepted_prior_chapter_context"
+        )
+        if uses_prior_context:
+            _, _, current_source_fingerprint, current_author_context = _current_plan(root, chapter_index)
+            ensure_chapter_plan_current_for_drafting(
+                root,
+                chapter_index,
+                current_source_fingerprint=current_source_fingerprint,
+            )
+            if selected_expression_refs or artistic_goal is not None:
+                plan = build_contextual_chapter_plan(
+                    root,
+                    chapter_index,
+                    selected_expression_refs=selected_expression_refs,
+                    artistic_goal=artistic_goal,
+                )
+                if not plan.draft_handoff_ready:
+                    raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
+                current_author_context = plan.context.get("author_context")
+            if not isinstance(current_author_context, dict):
+                raise ValueError("Chapter-N contextual plan is missing author_context")
+        else:
+            ensure_chapter_plan_current_for_drafting(root, chapter_index)
     artifacts = _generation_dir(root, chapter_index)
     receipt_path = artifacts / f"{command_id}.receipt.json"
     request_path = artifacts / f"{command_id}.request.json"
@@ -706,6 +840,7 @@ def prepare_chapter_generation(
             planning_source.get("continuation_fingerprint")
             if planning_source is not None else None
         ),
+        author_context=current_author_context,
         allow_empty_initial_bible=allow_empty_initial_bible,
     )
 
