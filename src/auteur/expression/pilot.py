@@ -179,6 +179,8 @@ class ExpressionStore:
         executor: dict[str, Any] | ExecutorRecord | None = None,
     ) -> ProseCandidate:
         source, scene_path = self._source(scene_path)
+        if source.freshness != "fresh":
+            raise ValueError("source Scene Realization must be fresh before Expression generation")
         text = prose() if callable(prose) else prose
         if not isinstance(text, str) or not text.strip():
             raise ValueError("generation produced no prose")

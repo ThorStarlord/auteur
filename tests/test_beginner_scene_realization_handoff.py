@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 import pytest
 
 from auteur.beginner.drafting import accept_beginner_chapter
 from auteur.beginner.post_draft import accept_latest_chapter
+from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.scene_realization_handoff import (
     accept_scene_realization_handoff,
     complete_scene_realization_handoff,
@@ -309,3 +311,65 @@ def test_incomplete_scene_candidate_cannot_be_accepted(tmp_path: Path) -> None:
             scene_id="scene_01_01",
             command_id="incomplete-first-scene",
         )
+
+
+def test_served_handoff_routes_review_and_accept_through_scene_owner(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    endpoint = (
+        f"http://127.0.0.1:{server.port}/api/beginner/workspaces/"
+        f"{app.workspace_id}/chapters/1/scene-realization"
+    )
+
+    def post(action: str, payload: dict) -> tuple[int, dict]:
+        request = Request(
+            f"{endpoint}/{action}",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urlopen(request, timeout=10) as response:
+            return response.status, json.loads(response.read())
+
+    try:
+        with urlopen(endpoint, timeout=10) as response:
+            initial = json.loads(response.read())
+        assert initial["chapter_accepted"] is True
+
+        status, prepared = post(
+            "prepare",
+            {
+                "command_id": "served-first-scene",
+                "scene_id": "scene_01_01",
+                "source_excerpt": "Mara copied the ledger entry before the ferry left.",
+            },
+        )
+        assert status == 202
+        request = load_host_agent_request(root / prepared["request_path"])
+        response = build_host_agent_response(request, json.dumps(_ready_scene()))
+        status, completed = post(
+            "complete",
+            {
+                "command_id": "served-first-scene",
+                "scene_id": "scene_01_01",
+                "response": response.model_dump(),
+            },
+        )
+        assert status == 200
+        assert completed["candidate_status"] == "awaiting_author_acceptance"
+        status, accepted = post(
+            "accept",
+            {"command_id": "served-first-scene", "scene_id": "scene_01_01"},
+        )
+
+        assert status == 200
+        assert accepted["accepted"] is True
+        assert ArtifactStore(root).status(
+            root / "chapters" / "01" / "scenes" / "scene_01_01.yaml",
+            "scene_realization",
+        ).lifecycle is Lifecycle.ACCEPTED
+    finally:
+        server.stop()
+        thread.join(timeout=2)
