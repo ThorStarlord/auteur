@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Iterable
 from pathlib import Path
 from typing import Any, Callable
 
@@ -252,23 +253,52 @@ class PipelineRunner:
         *,
         project: Project | Path | str | None = None,
     ) -> PlanResult:
-        prior_chapters: list[AcceptedPriorChapter] = []
+        return self.plan_chapters((chapter_index,), project=project)[chapter_index]
+
+    def plan_chapters(
+        self,
+        chapter_indices: Iterable[int],
+        *,
+        project: Project | Path | str | None = None,
+    ) -> dict[int, PlanResult]:
+        """Plan several Chapters from one consistent accepted-history read."""
+        indices = tuple(dict.fromkeys(chapter_indices))
+        if any(type(index) is not int or index < 1 for index in indices):
+            raise ValueError("chapter indices must be positive integers")
+        if not indices:
+            return {}
+
+        project_record: Project | None = None
+        accepted_prior_chapters: list[AcceptedPriorChapter] = []
         if project is not None:
             project_record = Project.load(Path(project)) if isinstance(project, (str, Path)) else project
             if not isinstance(project_record, Project):
                 raise TypeError("project must be a Project or a project directory path")
             if project_record.blueprint.model_dump(mode="json") != self.blueprint.model_dump(mode="json"):
                 raise ValueError("project Blueprint does not match the planning Blueprint")
-            prior_chapters = _accepted_prior_chapters(
-                Path(project_record.path), chapter_index,
+            accepted_prior_chapters = _accepted_prior_chapters(
+                Path(project_record.path), max(indices),
             )
-        call = PlanningCall.for_chapter(
-            self.blueprint,
-            chapter_index,
-            accepted_prior_chapters=prior_chapters,
-        )
-        system, user = render_cartographer_prompt(call)
-        return PlanResult(call=call, system_prompt=system, user_message=user)
+
+        results: dict[int, PlanResult] = {}
+        for chapter_index in indices:
+            prior = [
+                chapter
+                for chapter in accepted_prior_chapters
+                if chapter.chapter_index < chapter_index
+            ]
+            call = PlanningCall.for_chapter(
+                self.blueprint,
+                chapter_index,
+                accepted_prior_chapters=prior,
+            )
+            system, user = render_cartographer_prompt(call)
+            results[chapter_index] = PlanResult(
+                call=call,
+                system_prompt=system,
+                user_message=user,
+            )
+        return results
 
     def draft_chapter(
         self,
