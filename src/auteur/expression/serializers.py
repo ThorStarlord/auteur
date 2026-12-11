@@ -33,7 +33,7 @@ def serialize_export_chapter(
         .with_suffix(".md")
         .read_text(encoding="utf-8")
     )
-    output.write_text(text, encoding="utf-8")
+    output.write_bytes(text.encode("utf-8"))
     if clean:
         msg = "Warning: clean export removes Scene markers and is not round-trip-safe."
         if _err:
