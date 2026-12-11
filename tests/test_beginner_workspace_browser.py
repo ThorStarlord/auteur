@@ -65,9 +65,20 @@ def test_chapter_continuation_uses_the_existing_host_agent_owner_path():
     assert "write_host_agent_response" in js
     assert "--expected-session-version" in js
     assert "data-chapter-agent-check" in js
+    assert "review.review_error" in js
+    assert "Automated review unavailable" in js
     assert 'Use a configured provider instead' in js
     assert 'data-chapter-launch="draft"' in js
     assert 'data-testid="chapter-agent-handoff"' in js
+
+
+def test_browser_surfaces_explicit_blueprint_seed_before_chapter_work():
+    js = _read(APP)
+    assert 'available.indexOf("seed-blueprint") >= 0' in js
+    assert 'Create the working Blueprint' in js
+    assert 'data-continuation-action="seed-blueprint"' in js
+    assert 'sendAction("seed-blueprint"' in js
+    assert "accepted Story Identity" in js
 
 
 def test_browser_files_exist_and_nonempty():
