@@ -540,11 +540,27 @@ def recommend_actions(
                     description="Inspect derived reasoning reviews.",
                 ))
         elif cs == WorkflowStage.RECONCILIATION:
+            expression_id = _current_fresh_accepted_book_expression_id(project_root)
+            if expression_id is None:
+                command = ""
+                description = (
+                    "No fresh accepted Book Expression is available, so there is "
+                    "no executable manuscript comparison command."
+                )
+            else:
+                command = (
+                    "auteur expression inspect-book-manuscript "
+                    f"PATH_TO_MANUSCRIPT --against {expression_id} --project ."
+                )
+                description = (
+                    "Inspect an author-selected Book review manuscript against "
+                    "the current fresh accepted Book Expression."
+                )
             actions.append(WorkflowAction(
                 label="Inspect reconciliation",
-                command="auteur expression inspect-book-manuscript PATH_TO_MANUSCRIPT --project .",
+                command=command,
                 authority=AuthorityLevel.READ_ONLY,
-                description="Inspect book manuscript reconciliation status.",
+                description=description,
             ))
         elif cs == WorkflowStage.ACCEPTANCE:
             actions.append(WorkflowAction(
@@ -844,6 +860,41 @@ def _current_book_acceptance_id(
     reconciliation = status.get("reconciliation") if isinstance(status, dict) else None
     acceptance_id = reconciliation.get("acceptance") if isinstance(reconciliation, dict) else None
     return acceptance_id if isinstance(acceptance_id, str) and acceptance_id else None
+
+
+def _current_fresh_accepted_book_expression_id(
+    project_root: Path | None,
+) -> str | None:
+    """Resolve a fresh accepted Book Expression for read-only comparison guidance."""
+    if project_root is None:
+        return None
+    pointer = _read_yaml(Path(project_root) / "book" / "expression" / "accepted.yaml")
+    if not isinstance(pointer, dict) or pointer.get("lifecycle") != "accepted":
+        return None
+    expression_id = pointer.get("book_expression_id")
+    book_id = pointer.get("book_id")
+    if not isinstance(expression_id, str) or not expression_id:
+        return None
+    if not isinstance(book_id, str) or not book_id:
+        return None
+
+    import yaml
+    from auteur.expression.book import BookExpressionStore
+
+    try:
+        inspected = BookExpressionStore(Path(project_root), book_id=book_id).inspect(
+            expression_id
+        )
+    except (FileNotFoundError, KeyError, OSError, TypeError, ValueError, yaml.YAMLError):
+        return None
+    metadata = inspected.get("metadata")
+    if (
+        not isinstance(metadata, dict)
+        or metadata.get("lifecycle") != "accepted"
+        or inspected.get("freshness") != "fresh"
+    ):
+        return None
+    return expression_id
 
 
 def _read_yaml(path: Path) -> dict | None:
