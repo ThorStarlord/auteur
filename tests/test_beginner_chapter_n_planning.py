@@ -16,11 +16,15 @@ from auteur.beginner.chapter_generation import (
     prepare_chapter_generation,
 )
 from auteur.beginner.chapter_planning import (
+    _accepted_prior_pov_context,
+    _accepted_source_manifest,
     accept_chapter_plan,
     complete_chapter_plan,
     prepare_chapter_plan,
     project_chapter_planning,
 )
+from auteur.beginner.continuation import build_contextual_chapter_plan
+from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.expression.pilot import build_scene_prompt
 from auteur.host_agent import (
@@ -35,7 +39,13 @@ from auteur.narrative_realization.schema.scene_outline import SceneOutline, Scen
 
 ROOT = Path(__file__).resolve().parents[1]
 
-def _accept_chapter(root: Path, chapter_index: int, prose: str) -> None:
+def _accept_chapter(
+    root: Path,
+    chapter_index: int,
+    prose: str,
+    *,
+    pov_character: str = "Mara",
+) -> None:
     chapter_id = f"chapter_{chapter_index:02d}"
     scene_id = f"scene_{chapter_index:02d}_01"
     chapter_dir = root / "chapters" / f"{chapter_index:02d}"
@@ -48,7 +58,15 @@ def _accept_chapter(root: Path, chapter_index: int, prose: str) -> None:
                 "chapter_id": chapter_id,
                 "chapter_index": chapter_index,
                 "chapter_summary": f"Carry the story through Chapter {chapter_index}.",
-                "scenes": [scene_id],
+                "scenes": [
+                    {
+                        "scene_id": scene_id,
+                        "pov_character": pov_character,
+                        "summary": prose,
+                        "key_events": [prose],
+                        "emotional_tone": "resolve",
+                    }
+                ],
             },
             sort_keys=False,
         ),
@@ -80,12 +98,28 @@ def _accept_chapter(root: Path, chapter_index: int, prose: str) -> None:
     chapters.accept(assembly.artifact_id, accepted_by="simulated-author")
 
 
-def _project(root: Path) -> None:
+def _project(
+    root: Path,
+    *,
+    generic_archetypes: bool = False,
+    pov_character: str = "Mara",
+) -> None:
     from auteur.blueprint import StoryBlueprint
 
     blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    if generic_archetypes:
+        for character in blueprint.characters:
+            if character.role.value == "protagonist":
+                character.name = "Detective"
+            elif character.role.value == "antagonist":
+                character.name = "Culprit"
     Project.init(root, blueprint)
-    _accept_chapter(root, 1, "Mara copied the ledger entry before the ferry left.")
+    _accept_chapter(
+        root,
+        1,
+        "Mara copied the ledger entry before the ferry left.",
+        pov_character=pov_character,
+    )
 
 
 def _chapter_two_plan() -> str:
@@ -232,6 +266,117 @@ def test_chapter_n_plan_rejects_response_after_accepted_context_changes(tmp_path
         )
     assert not (root / "chapters" / "02" / "outline.yaml").exists()
 
+
+def test_chapter_n_plan_rejects_response_after_a_prior_accepted_event_changes(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    bible_path = root / "bible.json"
+    bible = json.loads(bible_path.read_text(encoding="utf-8"))
+    bible["events"].append(
+        {"chapter_index": 1, "summary": "The first accepted event remains current.", "deltas": {"test": "before"}}
+    )
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+
+    prepared = prepare_chapter_plan(root, 2, command_id="stale-chapter-2-event-plan")
+    request = load_host_agent_request(prepared.request_path)
+    response = build_host_agent_response(request, _chapter_two_plan())
+    bible["events"][-1]["deltas"]["test"] = "changed"
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="stale"):
+        complete_chapter_plan(
+            root,
+            2,
+            command_id="stale-chapter-2-event-plan",
+            response_payload=response.model_dump(),
+        )
+    assert not (root / "chapters" / "02" / "outline.yaml").exists()
+
+
+def test_chapter_plan_uses_named_pov_from_accepted_prior_outline(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root, generic_archetypes=True)
+
+    prepared = prepare_chapter_plan(root, 2, command_id="chapter-2-named-pov")
+    request = load_host_agent_request(prepared.request_path)
+
+    assert "Mara" in request.user
+    assert "chapters/01/outline.yaml" in request.user
+    assert "generic Blueprint archetype" in request.system
+    assert "accepted prior Chapter POV evidence" in request.system
+    assert "target was supplied" in request.system
+
+
+def test_chapter_plan_response_is_stale_after_accepted_prior_pov_changes(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    context = build_contextual_chapter_plan(root, 2).context["author_context"]
+    before = _accepted_source_manifest(
+        root,
+        context,
+        chapter_index=2,
+        accepted_prior_pov_context=_accepted_prior_pov_context(root, 2),
+    )
+    outline_path = root / "chapters" / "01" / "outline.yaml"
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    outline["scenes"][0]["pov_character"] = "Lena"
+    outline_path.write_text(yaml.safe_dump(outline, sort_keys=False), encoding="utf-8")
+    ArtifactStore(root).accept(
+        outline_path,
+        "chapter_outline",
+        accepted_by="simulated-author",
+        rationale="Revise the accepted POV evidence through its owner.",
+    )
+    after = _accepted_source_manifest(
+        root,
+        context,
+        chapter_index=2,
+        accepted_prior_pov_context=_accepted_prior_pov_context(root, 2),
+    )
+
+    assert "chapters/01/outline.yaml" in before["file_hashes"]
+    assert before["file_hashes"]["chapters/01/outline.yaml"] != after["file_hashes"]["chapters/01/outline.yaml"]
+
+
+def test_generic_prior_pov_label_is_not_promoted_to_a_character_name(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root, pov_character="protagonist")
+
+    assert _accepted_prior_pov_context(root, 2) == []
+
+
+def test_stale_accepted_plan_does_not_supply_current_prior_pov_evidence(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    bible_path = root / "bible.json"
+    bible = json.loads(bible_path.read_text(encoding="utf-8"))
+    bible["events"].append(
+        {"chapter_index": 1, "summary": "The accepted event before planning.", "deltas": {}}
+    )
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+    prepared = prepare_chapter_plan(root, 2, command_id="chapter-2-pov-freshness")
+    request = load_host_agent_request(prepared.request_path)
+    proposed = complete_chapter_plan(
+        root,
+        2,
+        command_id="chapter-2-pov-freshness",
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=proposed.candidate_id,
+        command_id="accept-chapter-2-pov-freshness",
+    )
+
+    bible["events"][-1]["summary"] = "The accepted event changed after planning."
+    bible_path.write_text(json.dumps(bible, indent=2), encoding="utf-8")
+    outline_path = root / "chapters" / "02" / "outline.yaml"
+    assert ArtifactStore(root).status(outline_path, "chapter_outline").freshness == "fresh"
+
+    current_povs = _accepted_prior_pov_context(root, 3)
+    assert [item["chapter_index"] for item in current_povs] == [1]
+
 def test_chapter_plan_conflict_response_is_idempotent_and_cannot_be_replaced(tmp_path: Path) -> None:
     root = tmp_path / "project"
     _project(root)
@@ -342,6 +487,19 @@ def test_chapter_n_plan_is_proposed_then_explicitly_accepted_before_drafting(tmp
     assert completed.draft_version == 1
     assert (root / "chapters" / "02" / "draft_v1.md").is_file()
     assert not (root / "chapters" / "02" / "final.md").exists()
+
+    acceptance = accept_latest_chapter(
+        root,
+        2,
+        command_id="accept-chapter-2-after-plan",
+    )
+    assert (root / "chapters" / "02" / "final.md").is_file()
+    assert acceptance.authority_result.is_success
+    projected = prepare_accepted_chapter_plan_structure_projection(root, 2)
+    assert projected.scene_id_map == {
+        "scene-02-01": "scene_02_01",
+        "scene-02-02": "scene_02_02",
+    }
 
 
 def test_chapter_plan_proposal_receipt_cannot_redirect_to_an_external_file(tmp_path: Path) -> None:
