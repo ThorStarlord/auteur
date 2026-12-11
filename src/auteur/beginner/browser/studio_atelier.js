@@ -1591,6 +1591,181 @@
       sec.append(el('h4','atl-section-title',title));if(note)sec.append(el('p','atl-note',note));folio.append(sec);return sec;}
     function readTime(c){return c&&c.readAt?c.readAt.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'}):'';}
     function day(iso){var t=Date.parse(iso);return isNaN(t)?String(iso).slice(0,10):new Date(t).toLocaleDateString([],{year:'numeric',month:'short',day:'numeric'});}
+    function renderBookDirectionWorkflow(parent,n,lifecycle,result){
+      var box=el('section','atl-series-record atl-book-direction');box.setAttribute('aria-label','Book '+n+' Direction handoff');
+      box.append(el('h5','atl-series-subtitle','Book '+n+' Direction'));
+      function note(message,tone){box.append(toneLine({tone:tone||'info',text:message}));}
+      function jsonField(label,value,rows){
+        var field=el('textarea','atl-book-text');field.readOnly=true;field.rows=rows||8;
+        field.setAttribute('aria-label',label);field.value=JSON.stringify(value,null,2);
+        var wrap=el('label','atl-bookdev-label',label);wrap.append(field);box.append(wrap);return field;
+      }
+      if(result.state==='accepted'){
+        note('The Series owner accepted this Book Direction. Start a working Book from the current Series view.','ok');
+        jsonField('Accepted Book Direction',result.accepted,6);
+      }else if(result.state==='proposal_ready'){
+        var proposal=result.proposal,direction=proposal&&proposal.direction||{};
+        note('Review this noncanonical proposal. Nothing has been accepted; acceptance is a separate action through the Series owner.','warn');
+        box.append(el('p','atl-series-line',(direction.identity&&direction.identity.title)||('Book '+n+' Direction candidate')));
+        jsonField('Complete proposed Book Direction',direction,10);
+        var rationaleLabel=el('label','atl-bookdev-label','Acceptance rationale (optional)');
+        var rationale=el('textarea','atl-book-text');rationale.rows=2;rationale.maxLength=1200;
+        rationale.setAttribute('aria-label','Acceptance rationale');rationaleLabel.append(rationale);box.append(rationaleLabel);
+        var accept=actionButton(box,'Accept this Book Direction',function(){
+          accept.disabled=true;note('Checking that the Series Direction and planning context are still current…');
+          lifecycle.acceptDirection(n,proposal.proposal_id,rationale.value.trim()||null).then(function(){
+            S.seriesStale=true;readSeries(true,false,true);
+          }).catch(function(error){
+            accept.disabled=false;note('Not accepted: '+(error&&error.message||String(error))+'. Nothing was accepted.','bad');
+          });
+        },'series-book-direction-accept:'+n);accept.classList.add('atl-action-primary');
+      }else if(result.state==='awaiting_host_agent'){
+        note('Give this exact request to your host agent, then paste its complete HostAgentResponse JSON. The Studio does not call a model.','info');
+        var requestField=jsonField('Exact host-agent request',result.request,8);
+        actionButton(box,'Copy request',function(){
+          function select(){requestField.focus();requestField.select();}
+          try{global.navigator.clipboard.writeText(requestField.value).catch(select);}catch(_){select();}
+        },'series-book-direction-copy:'+n).classList.add('atl-action-quiet');
+        var responseLabel=el('label','atl-bookdev-label','Host-agent response JSON');
+        var response=el('textarea','atl-book-text');response.rows=7;response.setAttribute('aria-label','Host-agent response JSON');
+        response.placeholder='Paste the complete response envelope from your host agent.';responseLabel.append(response);box.append(responseLabel);
+        var submit=actionButton(box,'Review proposed Book Direction',function(){
+          var payload;try{payload=JSON.parse(response.value);}catch(_){note('Paste one complete HostAgentResponse JSON object. Nothing was submitted.','bad');return;}
+          submit.disabled=true;note('Checking the response and current planning sources…');
+          lifecycle.completeDirection(n,payload).then(function(updated){
+            var host=box.parentNode;box.remove();renderBookDirectionWorkflow(host,n,lifecycle,updated);
+          }).catch(function(error){
+            submit.disabled=false;note('Not reviewed: '+(error&&error.message||String(error))+'. No proposal was accepted.','bad');
+          });
+        },'series-book-direction-submit:'+n);submit.classList.add('atl-action-primary');
+      }else if(result.state==='current'){
+        note('Current planning sources are ready for a host-agent Book Direction request. Preparing it writes no proposal and accepts no narrative state.');
+        var prepare=actionButton(box,'Prepare Book Direction request',function(){
+          prepare.disabled=true;note('Binding the request to the current Series Direction, planning intent, Map and Focus…');
+          lifecycle.prepareDirection(n).then(function(updated){
+            var host=box.parentNode;box.remove();renderBookDirectionWorkflow(host,n,lifecycle,updated);
+          }).catch(function(error){
+            prepare.disabled=false;note('Request not prepared: '+(error&&error.message||String(error))+'.','bad');
+          });
+        },'series-book-direction-prepare:'+n);prepare.classList.add('atl-action-primary');
+      }else{
+        note(result.source_state&&result.source_state.reason||'Save current planning intent and refresh its Map and Focus before preparing this Direction.',
+          result.state==='stale'?'warn':'info');
+      }
+      parent.append(box);
+    }
+    function renderRepeatedPlanning(parent,data,lifecycle){
+      var source=data&&data.sources&&data.sources.repeated_planning;
+      var saved=source&&source.books||[];
+      if(saved.length){
+      var records=leafSection('Later-Book planning','Explicit planning intent and derived continuity context are noncanonical. A separate Series-owner review is required before accepting a Book Direction.');
+        saved.forEach(function(plan){
+          var card=el('section','atl-repeat-plan');card.setAttribute('aria-label','Book '+plan.book_number+' planning context');
+          card.append(el('h5','atl-series-subtitle','Book '+plan.book_number+' planning'));
+          if(plan.state==='unreadable'){
+            card.append(toneLine({tone:'bad',text:'The saved planning context could not be read: '+(plan.reason||'owner record unavailable')+'.'}));
+            records.append(card);return;
+          }
+          card.append(el('p','atl-note','Noncanonical Series planning context · '+plan.state+'.'));
+          if(plan.planning_intent)card.append(el('p','atl-series-text',plan.planning_intent.intent));
+          var map=plan.global_map||{},snapshot=map.snapshot;
+          card.append(el('p','atl-series-line','Global Map: '+(map.state||'unavailable')+
+            (snapshot?' · '+snapshot.entries.length+' entries · '+snapshot.source_revisions.length+' accepted sources':'')));
+          if(snapshot&&snapshot.source_revisions.length){
+            var sourceList=el('ul','atl-repeat-sources');
+            snapshot.source_revisions.forEach(function(ref){sourceList.append(el('li','atl-note',ref.artifact_id+' @ revision '+ref.revision));});
+            card.append(sourceList);
+          }
+          var focus=plan.focus||{},context=focus.context;
+          card.append(el('p','atl-series-line','Focus: '+(focus.state||'unavailable')+
+            (context?' · '+context.entries.length+' active entries · '+context.groups.length+' pressure groups':'')));
+          if(context){
+            var entries=(context.entries||[]).concat(context.history_entries||[]);
+            if(entries.length){var list=el('ul','atl-repeat-focus');entries.forEach(function(entry){
+              list.append(el('li','atl-series-text',entry.summary+' · '+entry.disposition));
+            });card.append(list);}
+            if((context.trigger_refs||[]).length){
+              card.append(el('p','atl-note','Author-selected accepted facts: '+context.trigger_refs.map(function(ref){
+                return ref.artifact_id+' @ revision '+ref.revision+' / '+ref.fact_id;
+              }).join('; ')+'.'));
+            }
+          }
+          if(lifecycle&&lifecycle.readDirection&&plan.state==='current'){
+            actionButton(card,'Continue to Book '+plan.book_number+' Direction',function(){
+              var button=card.querySelector('[data-key="series-book-direction-open:'+plan.book_number+'"]');
+              button.disabled=true;
+              lifecycle.readDirection(plan.book_number).then(function(result){
+                var old=card.querySelector('.atl-book-direction');if(old)old.remove();
+                renderBookDirectionWorkflow(card,plan.book_number,lifecycle,result);
+              }).catch(function(error){
+                button.disabled=false;card.append(toneLine({tone:'bad',text:'Could not read the Book Direction handoff: '+
+                  (error&&error.message||String(error))}));
+              });
+            },'series-book-direction-open:'+plan.book_number).classList.add('atl-action-quiet');
+          }
+          records.append(card);
+        });
+        parent.append(records);
+      }
+      var direction=source&&data.sources.series_direction&&data.sources.series_direction.series;
+      if(!lifecycle||!direction||direction.state!=='accepted')return;
+      var form=leafSection('Plan a later Book','Choose a Book number, read its current accepted history, and record what you want to develop. Saving refreshes the Series owner’s Global Map and Focus; nothing is accepted.');
+      form.classList.add('atl-series-planning');
+      var numberId='atl-series-plan-book-number',numberLabel=el('label','atl-bookdev-label','Book number');
+      numberLabel.htmlFor=numberId;form.append(numberLabel);
+      var number=el('input','atl-book-text');number.id=numberId;number.type='number';number.min='2';number.step='1';
+      number.required=true;number.setAttribute('aria-label','Book number to plan');form.append(number);
+      var controls=el('div','atl-actions');
+      var read=actionButton(controls,'Read accepted history',loadHistory,'series-planning-read');
+      read.classList.add('atl-action-primary');form.append(controls);
+      var work=el('div','atl-series-planning-work');form.append(work);
+      var status=el('p','atl-note atl-series-planning-status','');status.setAttribute('role','status');status.setAttribute('aria-live','polite');form.append(status);
+      if(S.seriesPlanningMessage){status.textContent=S.seriesPlanningMessage;S.seriesPlanningMessage=null;}
+      function loadHistory(){
+        var n=Number(number.value);
+        if(!Number.isInteger(n)||n<=1){status.textContent='Choose a Book number greater than 1.';number.focus();return;}
+        status.textContent='Reading current accepted history for Book '+n+'…';read.disabled=true;
+        lifecycle.readPlanning(n).then(function(plan){
+          read.disabled=false;work.replaceChildren();
+          work.append(el('p','atl-note','Accepted history read for Book '+n+'. Select only facts you want this intent to keep in view.'));
+          var selected=plan.planning_intent&&plan.planning_intent.relevance_refs||[];
+          var options=plan.accepted_facts||[];
+          if(options.length){
+            var fieldset=el('fieldset','atl-book-scope'),legend=el('legend','','Relevant accepted facts (optional)');fieldset.append(legend);
+            options.forEach(function(option,index){
+              var label=el('label','atl-book-choice'),check=el('input','');check.type='checkbox';check.value=option.token;
+              check.id='atl-series-fact-'+index;check.checked=selected.some(function(ref){
+                return ref.artifact_id===option.source.artifact_id&&ref.revision===option.source.revision&&ref.fact_id===option.source.fact_id;
+              });label.htmlFor=check.id;label.append(check,document.createTextNode(option.summary+' ('+
+                option.source.artifact_id+' @ revision '+option.source.revision+' / '+option.source.fact_id+')'));fieldset.append(label);
+            });work.append(fieldset);
+          }else work.append(el('p','atl-note','No accepted facts are available for this Book yet. You can still record the planning intent.'));
+          var intentId='atl-series-plan-intent',intentLabel=el('label','atl-bookdev-label','What do you want to develop in this Book?');
+          intentLabel.htmlFor=intentId;work.append(intentLabel);
+          var intent=el('textarea','atl-book-text');intent.id=intentId;intent.rows=4;intent.required=true;
+          intent.setAttribute('aria-label','Planning intent for Book '+n);
+          intent.value=plan.planning_intent&&plan.planning_intent.intent||'';work.append(intent);
+          var save=actionButton(work,'Save intent and refresh Map and Focus',function(){
+            var tokens=Array.from(work.querySelectorAll('input[type="checkbox"]:checked')).map(function(input){return input.value;});
+            if(!intent.value.trim()){status.textContent='Enter a planning intent before saving.';intent.focus();return;}
+            save.disabled=true;status.textContent='Saving the intent and refreshing its accepted-history context…';
+            lifecycle.enterPlanning(n,intent.value,tokens).then(function(result){
+              S.seriesPlanningMessage='Saved as noncanonical planning context. Map '+result.global_map.state+'; Focus '+result.focus.state+'.';
+              S.seriesStale=true;
+              readSeries(true,false,true);
+            }).catch(function(error){
+              S.seriesPlanningMessage='Not saved: '+(error&&error.message||String(error))+
+                '. Read accepted history again before retrying.';
+              S.seriesStale=true;
+              readSeries(true,false,true);
+            });
+          },'series-planning-save');save.classList.add('atl-action-primary');
+        }).catch(function(error){
+          read.disabled=false;work.replaceChildren();status.textContent='Could not read accepted history for Book '+n+': '+
+            (error&&error.message||String(error))+'. No planning context was changed.';
+        });
+      }
+    }
     function renderSeriesLeaf(){
       // The view re-reads whenever the Architecture changed or the last read is old.
       readSeries(false);
@@ -1612,6 +1787,7 @@
       folio.append(el('p','atl-note atl-series-status',status));
       folio.append(el('p','atl-note','Reading a plan here changes nothing. Each plan keeps its own owner, revision and acceptance; a working Book changes only when you apply a revision you reviewed.'));
       if(!d)return;
+      renderRepeatedPlanning(folio,d,binding.seriesLifecycle);
       // What the author opened comes first: the Book they asked for, or the overview when they asked for it.
       var bookFirst=!!(l.book&&!l.impact);
       if(!bookFirst)renderImpactOverview(d,from,l);
