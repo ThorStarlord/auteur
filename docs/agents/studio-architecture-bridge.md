@@ -472,3 +472,51 @@ Use the existing commands as a repertoire, not a mandatory six-stage recipe. Sta
 **Use knowledge for the decision, not for coverage.** For the completed Meridian House Book, the question at the end is not which greater hazard Ines should conquer: it is how her acquired professional power changes her experience of ordinary life. Consult [the whole-work source reconciliation](../creative-knowledge/progression-fantasy/meridian-house-extraordinary-families.md#8-completed-compact-book-i--earning-a-place-in-the-world-2026-12-05) for concrete earlier passages and the [artistic realization companion](../creative-knowledge/progression-fantasy/artistic-realization-and-revision.md) for contrasting approaches. A change from freight to passenger service changes fictional conditions and calls for governing construction. The choice to place Ines's father beside her at a window instead of requiring a second contest concerns the experience of that established event. The earlier lamp and first chart can support the later Expression without becoming universal requirements. Use the relevant owner rather than enforcing a phase count.
 
 If the connected package is unavailable, direct construction and source-linked consultation remain useful; no request, response or working-state transition is implied. A completed finite work is a valid endpoint. Resume another creative responsibility only when a genuine next artistic ambition or observed product friction warrants it. Do not extend a Book, add another registered Pack, or build a coordination layer merely because the existing interfaces are numerous.
+
+## Optional literary discovery before shaping
+
+In Home, save the Quick Draft, expand **Explore what the prose makes possible
+with your agent**, then **Prepare reading**. The request contains the saved
+prose, original draft inputs and question. It does not consult other projects
+or establish whether an invention is new across a Series. The ordinary quick
+discovery suggestions remain available independently.
+
+Read the displayed request with `auteur.host_agent.load_host_agent_request`.
+Use its output contract to write a JSON answer. An empty findings list is valid.
+Wrap the JSON text with `build_host_agent_response(request, text)`, save with
+`write_host_agent_response(path, response)`, then run
+
+    python -m auteur.beginner.literary_discovery --project <project> --session <session> complete-file --request <request_sha256> --candidate <response.json>
+
+**Check results** compares the saved prose and inputs with each request.
+Historical readings remain visible. An exact passage anchors an interpretation
+but cannot establish reader response. Prepare again for a second opinion.
+Only the author can add a possibility and its tradeoff to the editable shaping
+note. Review that note before shaping, especially after a revision. It is
+temporary and saving prose does not save it.
+
+### What can somebody now discern?
+
+A way to reason from an accomplishment to its consequences is to give two
+observers the same event and different prior knowledge. Change one line to
+redistribute that knowledge. See which future action or feeling becomes
+available and which disappears. These are working alternatives from readings
+of two drafts, with their endings left intact.
+
+* In [Two Futures](https://github.com/ThorStarlord/auteur/pull/714), Sel can
+  pick out individual peas before she can pick out a third note. Dara's haste
+  may have trained Sel's ear even as it separated them. Or Sel has waited
+  until she can no longer hear Dara. Try moving the coats into the experiment.
+  “With both coats over her arm Sel tipped the bowl.” The third note now
+  needs a small feat of balance. The absent partner has weight in the music.
+  Keep the coats earlier to let Sel have a moment entirely to herself.
+* In [Nine Yards](https://github.com/ThorStarlord/auteur/pull/719), the
+  terrace counts steps. The customer and the launderer know the garment
+  carries a dozen crossings. “How many has she got left?” gives the champion
+  a new role as the first spectator to fear for Ula. Yet a step may not
+  consume a crossing. Keep his order for another pair to let readers discover
+  that dread at different times, or share only his appetite to fly.
+
+The transferable discovery is a difference in *when* an audience can make
+an inference. Even a reader who misses it on first reading can experience
+a different ending on returning to the opening price or the sound of the spill.

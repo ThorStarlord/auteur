@@ -177,6 +177,11 @@ def test_server_exposes_two_input_quick_draft_edit_and_discovery(tmp_path: Path)
             f"{base}/api/beginner/quick-draft/{session_id}/discoveries"
         )
         values = {item["value"] for item in discoveries["discoveries"]}
+        url = f"{base}/api/beginner/quick-draft/{session_id}/readings"
+        assert _json(url)["readings"] == []
+        staged = _json(url, method="POST", payload={"question": "What changes with the alibi?"})
+        assert len(staged["request"]["request_sha256"]) == 64
+        assert _json(f"{base}/api/beginner/quick-draft/{session_id}")["draft_text"] == edited["draft_text"]
         assert "Sister Beatrice" in values
         assert any("abandoned seaside convent" in value.lower() for value in values)
     finally:

@@ -35,6 +35,7 @@ from pydantic import ValidationError
 from auteur.llm import LLMClient
 from auteur.llm.factory import build_client
 
+from . import literary_discovery
 from .application import BeginnerWorkspaceApplication, BeginnerWorkspaceError
 from .architecture_analysis import (
     ArchitectureAnalyzer,
@@ -569,6 +570,19 @@ class _RequestHandler(BaseHTTPRequestHandler):
             if (
                 len(parts) == 5
                 and parts[:3] == ["api", "beginner", "quick-draft"]
+                and parts[4] == "readings"
+            ):
+                try:
+                    result = literary_discovery.project(
+                        self.project_root, parts[3]
+                    )
+                    self._send_json(200, result)
+                except (OSError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (
+                len(parts) == 5
+                and parts[:3] == ["api", "beginner", "quick-draft"]
                 and parts[4] == "discoveries"
             ):
                 self._send_json(200, project_quick_draft_discoveries(self.project_root, parts[3]))
@@ -1063,6 +1077,20 @@ class _RequestHandler(BaseHTTPRequestHandler):
                             ),
                         )
                 except (OSError, RuntimeError, ValueError, ImportError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (
+                len(parts) == 5
+                and parts[:3] == ["api", "beginner", "quick-draft"]
+                and parts[4] == "readings"
+            ):
+                question = self._read_json().get("question", "")
+                try:
+                    result = literary_discovery.prepare(
+                        self.project_root, parts[3], question
+                    )
+                    self._send_json(200, result)
+                except (OSError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc
                 return
             if (
