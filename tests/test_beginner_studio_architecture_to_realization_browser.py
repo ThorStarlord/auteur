@@ -270,6 +270,9 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         assert page.locator("#scene-intent").input_value() == authored_scene
         assert page.locator("#scene-reader-experience").input_value() == authored_experience
         assert page.locator("#refresh-draft").is_visible()
+        page.locator("#scene-reader-experience").fill("Only the unease remains.")
+        assert "linked Quick Draft" in page.locator("#generation-status").inner_text()
+        assert len(quick_draft_requests) == 1
 
         # Copying the same proposal again after re-entry selects the working copy.
         page.locator("#workspace-realization").click()
