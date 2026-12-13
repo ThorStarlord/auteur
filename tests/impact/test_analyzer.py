@@ -169,6 +169,17 @@ class TestImpactPropagation:
 
 
 class TestPreservation:
+    def test_no_change_finding_id_is_stable(self) -> None:
+        from auteur.impact.analyzer import _classify_impact
+
+        graph = DependencyGraph()
+        graph.add_node(ArtifactRef(artifact_id="a", artifact_type="blueprint", content_hash="sha256:content"))
+
+        first = _classify_impact(graph, [], graph.nodes())
+        second = _classify_impact(graph, [], graph.nodes())
+
+        assert first[0].finding_id == second[0].finding_id
+
     def test_unchanged_preserved(self) -> None:
         """Artifacts with no changes should be PRESERVE."""
         from auteur.impact.analyzer import _classify_impact
