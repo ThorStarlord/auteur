@@ -1,6 +1,9 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
+import subprocess
+import sys
 
 import pytest
 import yaml
@@ -136,6 +139,71 @@ def test_selected_proposal_can_replace_a_blueprint_list_field(tmp_path: Path):
     assert application.state == "applied"
     assert application.target_results
     assert all(result.success for result in application.target_results)
+    updated = StoryBlueprint.from_yaml(project / "blueprint.yaml")
+    assert [item.name for item in updated.characters] == ["Reviewed protagonist"]
+
+
+def test_revision_apply_cli_supports_cp1252_terminal_output(tmp_path: Path):
+    project = _valid_project(tmp_path)
+    blueprint = StoryBlueprint.from_yaml(project / "blueprint.yaml")
+    character = blueprint.characters[0].model_dump(mode="json")
+    character["name"] = "Reviewed protagonist"
+    proposal_path = _write(
+        project,
+        _proposal({"characters": [character]}, selected=True),
+    )
+    plan = RevisionService(project).plan(proposal_path=proposal_path)
+
+    repository = Path(__file__).resolve().parents[1]
+    env = os.environ.copy()
+    env["PYTHONPATH"] = str(repository / "src")
+    env["PYTHONIOENCODING"] = "cp1252"
+    validation = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "auteur.cli",
+            "structure",
+            "revision",
+            "validate",
+            plan.plan_id,
+            "--project",
+            str(project),
+        ],
+        cwd=repository,
+        env=env,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=False,
+    )
+    assert validation.returncode == 0, validation.stdout + validation.stderr
+    assert "ok blueprint" in validation.stdout.lower()
+
+    result = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "auteur.cli",
+            "structure",
+            "revision",
+            "apply",
+            plan.plan_id,
+            "--project",
+            str(project),
+            "--confirm",
+        ],
+        cwd=repository,
+        env=env,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=False,
+    )
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert "ok blueprint" in result.stdout.lower()
+    assert RevisionService(project).status(plan.plan_id)["state"] == "applied"
     updated = StoryBlueprint.from_yaml(project / "blueprint.yaml")
     assert [item.name for item in updated.characters] == ["Reviewed protagonist"]
 

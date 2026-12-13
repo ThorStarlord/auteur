@@ -67,9 +67,22 @@ def detect_stages(
     )
 
     book_acc = root / "book" / "expression" / "accepted.yaml"
-    has_book = book_acc.exists()
+    book_status = status.get("book") if isinstance(status, dict) else None
+    if not isinstance(book_status, dict):
+        book_status = {}
+    has_book = book_acc.exists() or book_status.get("accepted") is True
 
-    _detect_recon_complete = _reconciliation_done(root)
+    reconciliation_status = status.get("reconciliation") if isinstance(status, dict) else None
+    if not isinstance(reconciliation_status, dict):
+        reconciliation_status = {}
+    reconciliation_stage_complete = (
+        reconciliation_status.get("status") in {"accepted", "completed"}
+        or _reconciliation_done(root)
+    )
+    _detect_recon_complete = (
+        reconciliation_status.get("status") == "completed"
+        or _reconciliation_done(root)
+    )
 
     stages: list[StageProgress] = []
 
@@ -166,7 +179,7 @@ def detect_stages(
 
     # Reconciliation
     recon_blockers = []
-    if reasoning_complete and not _detect_recon_complete:
+    if reasoning_complete and not reconciliation_stage_complete:
         recon_blockers.append(WorkflowBlocker(
             category=BlockerCategory.UNRESOLVED_RECONCILIATION,
             severity=BlockerSeverity.WARNING,
@@ -174,7 +187,7 @@ def detect_stages(
         ))
     stages.append(StageProgress(
         stage=WorkflowStage.RECONCILIATION,
-        is_complete=_detect_recon_complete,
+        is_complete=reconciliation_stage_complete,
         blockers=recon_blockers,
     ))
 
@@ -193,16 +206,24 @@ def detect_stages(
     ))
 
     # Assembly
-    assembly_complete = (root / "book" / "expression" / "completion.yaml").exists()
+    assembly_complete = (
+        (root / "book" / "expression" / "completion.yaml").exists()
+        or _detect_recon_complete
+    )
     stages.append(StageProgress(
         stage=WorkflowStage.ASSEMBLY,
         is_complete=assembly_complete,
     ))
 
     # Publishing
-    pub_complete = any(
-        (root / ".auteur" / "publishing" / "releases").glob("*.yaml")
-    ) if (root / ".auteur" / "publishing" / "releases").exists() else False
+    publication = book_status.get("publication")
+    publication_status = (
+        publication.get("status") if isinstance(publication, dict) else None
+    )
+    pub_complete = publication_status == "published"
+    releases_dir = root / ".auteur" / "publishing" / "releases"
+    if not pub_complete and releases_dir.exists():
+        pub_complete = any(releases_dir.glob("*.yaml"))
     stages.append(StageProgress(
         stage=WorkflowStage.PUBLISHING,
         is_complete=pub_complete,
@@ -509,18 +530,23 @@ def recommend_actions(
                 description="Compose and accept the book-level expression.",
             ))
         elif cs == WorkflowStage.ASSEMBLY:
-            actions.append(WorkflowAction(
-                label="Complete assembly",
-                command="auteur expression complete-book-reconciliation ACCEPTANCE_ID --project .",
-                authority=AuthorityLevel.AUTHORITY_BEARING,
-                description="Complete book-level reconciliation.",
-            ))
+            acceptance_id = _current_book_acceptance_id(project_root, status)
+            if acceptance_id:
+                actions.append(WorkflowAction(
+                    label="Complete assembly",
+                    command=(
+                        "auteur expression complete-book-reconciliation "
+                        f"{acceptance_id} --project ."
+                    ),
+                    authority=AuthorityLevel.AUTHORITY_BEARING,
+                    description="Complete book-level reconciliation.",
+                ))
         elif cs == WorkflowStage.PUBLISHING:
             actions.append(WorkflowAction(
-                label="Create release",
-                command="auteur publishing release --project .",
-                authority=AuthorityLevel.AUTHORITY_BEARING,
-                description="Create a publishing release.",
+                label="Export accepted Book locally",
+                command="auteur publish --project . --format html,epub",
+                authority=AuthorityLevel.DERIVED_ARTIFACT,
+                description="Render the current accepted Book to local HTML and EPUB files.",
             ))
 
         return actions
@@ -772,6 +798,25 @@ def _reconciliation_done(root: Path) -> bool:
         if completions:
             return True
     return False
+
+
+def _current_book_acceptance_id(
+    project_root: Path | None,
+    status: dict[str, Any] | None,
+) -> str | None:
+    """Resolve the complete owner ID for a pending Book reconciliation completion."""
+    if project_root is not None:
+        pointer = _read_yaml(
+            Path(project_root) / "book" / "expression" / "accepted-book-pointer.yaml"
+        )
+        if isinstance(pointer, dict):
+            acceptance_id = pointer.get("acceptance_id")
+            if isinstance(acceptance_id, str) and acceptance_id:
+                return acceptance_id
+
+    reconciliation = status.get("reconciliation") if isinstance(status, dict) else None
+    acceptance_id = reconciliation.get("acceptance") if isinstance(reconciliation, dict) else None
+    return acceptance_id if isinstance(acceptance_id, str) and acceptance_id else None
 
 
 def _read_yaml(path: Path) -> dict | None:
