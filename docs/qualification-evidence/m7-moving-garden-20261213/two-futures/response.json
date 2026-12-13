@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "realization-02c20b494c70b8a3d9af5b69:d181303f7e947cae",
+  "candidate_id": "realization-02c20b494c70b8a3d9af5b69",
+  "request_sha256": "d181303f7e947cae2373d357f5d44c57fc74a50d5c4302d2e8498db7c3bc82cc",
+  "text": "{\"schema_version\": 1, \"summary\": \"One garden divides into two frontiers.\", \"elements\": [{\"id\": \"break\", \"kind\": \"scene\", \"title\": \"The other sky\", \"description\": \"At a bench spanning fixed clay and living shell, Dara wants to ride far enough to trace water entering a seam. Sel longs to join her until she sees an inverted bloom below the bed. A hand fitting the bowl through a narrow gap costs them the last chance to touch.\", \"architecture_refs\": [\"intimate_story_thread\", \"ecological_change\"]}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-13T20:13:51.972449+00:00",
+  "elapsed_seconds": null
+}

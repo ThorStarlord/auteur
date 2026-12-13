@@ -41,3 +41,19 @@ The scaffold carries the stated reader experience into the provisional target an
 - No canonical story state was changed. The host-agent response and independent agent review are retained as development evidence, not as human-author or audience evidence.
 
 To inspect the recorded behavior, compare the request, response, scaffold, and scene files. `SHA256SUMS.txt` records SHA-256 digests of the committed payload blobs (excluding this README and the checksum file), so they are stable across checkout line endings. To repeat the journey, use a fresh disposable project on the source commit above and the same existing owners; do not write these artifacts into an author-owned project.
+
+## Two futures
+
+Read [the revised story](two-futures/scene_draft.md). The limits above concern the original opening. This continuation is a complete working short story with no acceptance or reader study.
+
+On d8d803f7 I copied the original disposable Architecture project, used keep-intention to record [Two appetites](two-futures/canvas.json), and prepared [Story Realization](two-futures/request.json) on intimate_story_thread and ecological_change. The host agent supplied [a scene proposal](two-futures/current.json). To reproduce the transfer, use that element's description as the Quick Draft premise in the same project and the active directive as reader_experience. I passed those values explicitly through the Python owners. The [draft request](two-futures/host_agent_request.json) preserves both. The agent also read the earlier opening separately. Auteur did not automatically retrieve that text or infer how to resolve the choice. On abc68bc7 the proposal reopened ready and the Quick Draft revision owner saved the final acoustic adjustment.
+
+### Making a choice cost something
+
+An independent literary agent suggested three endings. Both could ride while Dara abandons their shared gardening work, leaving Sel reaching for help with a tray. Both could stay while Sel dismantles their irrigation to see how the host flowers freely, costing Dara her nursery stock. The first asks for an earlier history of exhaustion, the second for a reckoning over shared property. I chose separation because the opening already gives Dara an experiment and Sel an appetite for discovery.
+
+Give each person a future the other would want. Show the attraction before the deadline, or staying can read as a penalty for being conscientious. Here the fixed clay and moving shell each reveal a different world. The salt test gives Dara grounds to keep looking and unexpectedly lets Sel taste their first winter again. The same gesture advances the investigation and makes leaving hurt.
+
+Compare [the first ending](two-futures/scene_draft_v001.md) with [the revision](two-futures/scene_draft_v002.md). In the first, the bowl passes between them and the sky returns as an image. In revision the handle briefly offers a last touch. Both coats end up on one side. Sel then uses the hollow shell to find a third note. For another story, try giving the parting object an unfamiliar use that only becomes possible after the loss. Check whether that use changes what the character can do while leaving the loss intact.
+
+The agent invented these events and revised the language. Auteur preserved the working direction, source references and successive drafts. The immediate reader-experience warning in #712 protects that distinction during editing. A changed aim warrants a fresh request before treating an earlier draft as responsive to it.

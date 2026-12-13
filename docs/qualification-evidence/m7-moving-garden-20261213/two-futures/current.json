@@ -1,0 +1,25 @@
+{
+  "request_sha256": "d181303f7e947cae2373d357f5d44c57fc74a50d5c4302d2e8498db7c3bc82cc",
+  "source_sha256": "364aad9716db3eda4ee5fc8c9c0b5dfbb66ad7e2abbd6bf7d12a6de26dbc99e3",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "One garden divides into two frontiers.",
+    "elements": [
+      {
+        "id": "break",
+        "kind": "scene",
+        "title": "The other sky",
+        "description": "At a bench spanning fixed clay and living shell, Dara wants to ride far enough to trace water entering a seam. Sel longs to join her until she sees an inverted bloom below the bed. A hand fitting the bowl through a narrow gap costs them the last chance to touch.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "intimate_story_thread",
+          "ecological_change"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": []
+  }
+}
