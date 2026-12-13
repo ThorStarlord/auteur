@@ -65,6 +65,18 @@
           <button id="quick-draft-discover" type="button">What did we discover?</button>
           <button id="quick-draft-shape" type="button">Shape this story →</button>
         </div>
+        <details id="reading-panel" class="quick-draft-handoff">
+          <summary>Explore what the prose makes possible with your agent</summary>
+          <p class="hint">Save edits first. Preparing a reading creates a local request for your agent. Nothing is sent or accepted automatically.</p>
+          <label for="reading-question">What would you like to understand?</label>
+          <textarea id="reading-question" rows="2" maxlength="2000" placeholder="What does this prose make possible now?"></textarea>
+          <div class="surface-actions">
+            <button type="button" id="reading-prepare">Prepare reading</button>
+            <button type="button" id="reading-check">Check results</button>
+          </div>
+          <p class="hint handoff-identifier" id="reading-status" role="status"></p>
+          <div id="draft-readings"></div>
+        </details>
         <label for="draft-insight">What did writing reveal that you want to explore? (optional)</label>
         <textarea id="draft-insight" rows="3" maxlength="1200" placeholder="A choice, a surprising ability, or a change of direction"></textarea>
         <p class="hint">Shape this story includes your note in the working premise. Save changes saves only the prose.</p>

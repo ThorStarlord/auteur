@@ -344,6 +344,8 @@
       state.quickDraftPollAttempts = 0;
     }
     if (state.insightSession !== projection.session_id) $("draft-insight").value = "";
+    if (state.insightSession !== projection.session_id) $("reading-question").value = "";
+    resetReadings();
     state.insightSession = projection.session_id;
     state.quickDraftSessionId = projection.session_id;
     var inputs = (projection.scaffold || {}).inputs || {};
@@ -375,6 +377,7 @@
     var pending = draft.status === "awaiting_host_agent" || draft.status === "generating";
     $("quick-draft-editor").disabled = pending;
     $("quick-draft-save").disabled = pending;
+    $("reading-panel").hidden = pending;
     $("quick-draft-discover").disabled = pending;
     $("quick-draft-shape").disabled = pending;
     var elapsed = typeof draft.elapsed_seconds === "number"
@@ -495,6 +498,82 @@
         $("home-status").textContent = "Could not save Quick Draft: " + error.message;
         return null;
       });
+  }
+
+  function resetReadings() {
+    state.readingToken = null;
+    $("draft-readings").innerHTML = "";
+    $("reading-status").textContent = "";
+  }
+
+  async function readDraft(prepare) {
+    resetReadings();
+    var session = state.quickDraftSessionId;
+    var status = $("reading-status");
+    if (!session || state.quickDraftDirty) {
+      status.textContent = "Save your changes before exploring the draft.";
+      return;
+    }
+    var token = state.readingToken = {};
+    function current() {
+      return state.readingToken === token && session === state.quickDraftSessionId && !state.quickDraftDirty;
+    }
+    try {
+      var url = "/api/beginner/quick-draft/" + encodeURIComponent(session) + "/readings";
+      var data = await fetch(url, prepare ? {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: $("reading-question").value.trim() || "What does this prose make possible now?" }),
+      } : {}).then(readJson);
+      if (!current()) return;
+      if (prepare) {
+        var sha = data.request.request_sha256;
+        status.textContent = "Ask your agent to read .auteur/quick_draft/" + session + "/readings/" +
+          sha + "/request.json and save a bound response as reading.json using auteur.host_agent.build_host_agent_response. " +
+          "From the project folder run python -m auteur.beginner.literary_discovery --project . --session " +
+          session + " complete-file --request " + sha + " --candidate reading.json then check results.";
+        return;
+      }
+      status.textContent = data.readings.length ? "Working interpretations. Add a possibility to your editable note or propose your own." :
+        "No completed readings yet.";
+      if (data.unavailable) status.textContent += " Unavailable readings: " + data.unavailable + ".";
+      var list = $("draft-readings");
+      data.readings.forEach(function (reading) {
+        var heading = document.createElement("h3");
+        heading.textContent = (reading.historical ? "Historical source - " : "") + (reading.question || "Reading");
+        list.appendChild(heading);
+        if (!reading.findings.length) {
+          var empty = document.createElement("p");
+          empty.textContent = "No finding grounded in this passage.";
+          list.appendChild(empty);
+        }
+        reading.findings.forEach(function (item) {
+          var entry = document.createElement("article");
+          entry.innerHTML = "<blockquote>" + escapeHtml(item.passage) + "</blockquote><p>" +
+            escapeHtml(item.kind) + ": " + escapeHtml(item.interpretation) + "</p><p>Another reading: " +
+            escapeHtml(item.alternative) + "</p><p>Possibility: " + escapeHtml(item.possibility) +
+            "</p><p>Tradeoff: " + escapeHtml(item.cost) + "</p>";
+          list.appendChild(entry);
+          if (reading.historical) return;
+          var use = document.createElement("button");
+          use.type = "button";
+          use.textContent = "Add possibility to my note";
+          use.addEventListener("click", function () {
+            if (!current()) return;
+            var note = $("draft-insight");
+            var next = (note.value ? note.value + "\n" : "") + item.possibility + " Tradeoff: " + item.cost;
+            if (next.length > note.maxLength) {
+              status.textContent = "This would exceed the note limit. Try putting it in your own words.";
+              return;
+            }
+            note.value = next;
+            use.disabled = true;
+          });
+          entry.appendChild(use);
+        });
+      });
+    } catch (error) {
+      if (current()) status.textContent = "Could not access the reading: " + error.message;
+    }
   }
 
   function discoverQuickDraftElements() {
@@ -2476,11 +2555,14 @@
     });
     $("quick-draft-editor").addEventListener("input", function () {
       state.quickDraftDirty = true;
+      resetReadings();
       state.quickDraftDiscoveriesVisible = false;
       state.quickDraftDiscoveries = [];
       $("quick-draft-discoveries").innerHTML =
         '<p class="muted">Draft changed. Save it before reviewing discoveries.</p>';
     });
+    $("reading-prepare").addEventListener("click", function () { readDraft(true); });
+    $("reading-check").addEventListener("click", function () { readDraft(false); });
     $("quick-draft-save").addEventListener("click", saveQuickDraft);
     $("quick-draft-discover").addEventListener("click", discoverQuickDraftElements);
     $("quick-draft-shape").addEventListener("click", shapeQuickDraftStory);

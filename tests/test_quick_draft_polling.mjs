@@ -14,7 +14,7 @@ assert.equal(source.split(initMarker).length, 2, 'browser init marker must be un
 const instrumented = source.replace(initMarker,
   '  window.__pollTest = { state, shapingPremise, scheduleQuickDraftPoll, showWorkspace, ' +
   'checkQuickDraftResult, renderQuickDraftProjection, loadQuickDraftSession, ' +
-  'startQuickDraft };\n' + initMarker);
+  'readDraft, startQuickDraft };\n' + initMarker);
 
 function fixture() {
   const elements = new Map();
@@ -24,14 +24,15 @@ function fixture() {
   function element(id) {
     if (!elements.has(id)) elements.set(id, {
       hidden: true, textContent: '', innerHTML: '', value: '', disabled: false,
-      scrollIntoView() {},
+      scrollIntoView() {}, children: [], appendChild(node) { this.children.push(node); },
+      addEventListener(event, handler) { this[event] = handler; },
     });
     return elements.get(id);
   }
   element('home-surface').hidden = false;
   const document = {
     readyState: 'loading', hidden: false,
-    getElementById: element,
+    getElementById: element, createElement: () => element(Symbol()),
     addEventListener() {},
   };
   const window = {
@@ -59,6 +60,40 @@ function fixture() {
   }
   return { control, document, element, requests, timeouts, tick };
 }
+
+test('agent readings preserve rival readings and unsaved notes until explicit use', async () => {
+  const f = fixture();
+  const note = f.element('draft-insight');
+  note.value = 'My idea';
+  const result = f.element('draft-readings');
+  const finding = { passage: '<p>', kind: 'effect', interpretation: 'delight',
+    alternative: 'panic', possibility: 'Give away the key', cost: 'Lose access' };
+  const response = { ok: true, json: async () => ({ readings: [
+    { question: 'Then?', historical: true, findings: [finding] },
+    { question: 'Now?', historical: false, findings: [finding] },
+  ] }) };
+  const check = f.control.readDraft(false);
+  f.requests[0].resolve(response);
+  await check;
+  assert.match(result.children[1].innerHTML, /panic/);
+  assert.match(result.children[1].innerHTML, /&lt;p&gt;/);
+  assert.equal(note.value, 'My idea');
+  assert.equal(result.children[1].children.length, 0);
+  result.children[3].children[0].click();
+  assert.match(note.value, /^My idea.*Give away the key.*Lose access/s);
+  f.control.state.quickDraftDirty = true;
+  await f.control.readDraft(true);
+  assert.equal(f.requests.length, 1);
+});
+
+test('late reading cannot render after editing the source', async () => {
+  const f = fixture();
+  const prepare = f.control.readDraft(true);
+  f.control.state.quickDraftDirty = true;
+  f.requests[0].resolve({ ok: true, json: async () => ({request:{request_sha256:'a'.repeat(64)}}) });
+  await prepare;
+  assert.doesNotMatch(f.element('reading-status').textContent, /request.json/);
+});
 
 function readyResponse() {
   return {
