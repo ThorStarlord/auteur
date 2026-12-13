@@ -78,7 +78,7 @@ from .studio_architecture_inquiry import (
 from .studio_mentor import complete_mentor, prepare_mentor, project_mentor
 from .studio_realization import (
     apply_realization_review, complete_realization, prepare_realization, project_realization,
-    realization_proposal_source,
+    realization_proposal_source, literary_context, historical_literary_sources, literary_source_fingerprints,
 )
 from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
@@ -557,7 +557,14 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 )
                 return
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "quick-draft"]:
-                self._send_json(200, project_quick_draft_session(self.project_root, parts[3]))
+                projection = project_quick_draft_session(self.project_root, parts[3])
+                source = (projection["draft"].get("backend_request") or {}).get("literary_source")
+                if source is not None:
+                    try:
+                        projection["historical_sources"] = historical_literary_sources(self.project_root, source)
+                    except (OSError, ValueError, KeyError, TypeError, BeginnerPersistenceError, BeginnerConcurrencyError):
+                        projection["literary_source_unavailable"] = True
+                self._send_json(200, projection)
                 return
             if (
                 len(parts) == 5
@@ -997,6 +1004,15 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 premise = payload.get("premise")
                 first_scene = payload.get("first_scene")
                 reader_experience = payload.get("reader_experience", "")
+                story = payload.get("complete_story", False)
+                source = payload.get("scene_source")
+                if not isinstance(story, bool) or (source is not None and (
+                    not isinstance(source, dict) or not isinstance(source.get("canvas_id"), str)
+                    or not isinstance(source.get("item_id"), str) or type(source.get("revision")) is not int
+                )):
+                    raise BeginnerRequestError(400, "Invalid draft scope or saved scene reference.")
+                if (story or source) and payload.get("backend", "host-agent") != "host-agent":
+                    raise BeginnerRequestError(400, "Use the host agent for this draft request.")
                 backend = payload.get("backend", "host-agent")
                 if not isinstance(premise, str) or not premise.strip():
                     raise BeginnerRequestError(400, "premise must be a non-empty string")
@@ -1012,9 +1028,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     )
                 try:
                     if backend == "host-agent":
+                        context = literary_context(
+                            CanvasStore(self.project_root, source["canvas_id"]),
+                            source["item_id"], source["revision"],
+                        ) if source else None
                         prepared = prepare_quick_draft_host_agent_request(
                             premise,
                             first_scene,
+                            complete_story=story,
+                            literary_context=context,
+                            literary_source=literary_source_fingerprints(context) if context else None,
                             reader_experience=reader_experience,
                             project_root=self.project_root,
                         )

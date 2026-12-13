@@ -1,7 +1,6 @@
 """Read-only, source-bound graph-agent inquiry lifecycle; never a working revision."""
 from __future__ import annotations
 
-import copy
 import json
 
 import pytest
@@ -35,7 +34,8 @@ def intent(store, operation="explain", anchors=None):
         "canvas_id": store.canvas_id,
         "operation": operation,
         "expected_candidate_request_sha256": projection["candidate_request_sha256"],
-        "anchors": anchors or [{"kind": "node", "id": "wonder-engine"}],
+        "anchors": ([{"kind": "node", "id": "wonder-engine"}]
+                    if anchors is None else anchors),
         "author_text": "What other narratives could this engine support?",
     }
 

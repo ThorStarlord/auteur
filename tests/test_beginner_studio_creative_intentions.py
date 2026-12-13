@@ -253,7 +253,7 @@ def test_inquiry_discloses_authorial_purpose_but_does_not_record_emergent_intent
     _record_inquiry_intention(store, "retired", "Maximize spectacle.", "superseded")
     _record_inquiry_intention(store, "withdrawn", "Explain every mystery.", "withdrawn")
     before = project_architecture_resume(store)
-    pending = prepare_architecture_inquiry(store, intent(store, operation="compare"))
+    pending = prepare_architecture_inquiry(store, intent(store, operation="compare", anchors=[]))
     request = pending["request"]
     user = json.loads(request["user"])
     assert {row["id"]: row["status"] for row in user["creative_intentions"]} == {
@@ -313,7 +313,11 @@ def test_changed_intention_remains_historical_context_even_when_change_is_beyond
                 command_id="refine-purpose-tail", payload={"item": item})
     from auteur.beginner.studio_architecture_inquiry import project_architecture_inquiry
     assert project_architecture_inquiry(store)["status"] == "stale"
-    follow = prepare_architecture_inquiry(store, intent(store, operation="compare"))
+    follow = prepare_architecture_inquiry(store, intent(
+        store, operation="compare",
+        anchors=[{"kind": "node", "id": "wonder-engine"},
+                 {"kind": "node", "id": "dread-engine"}],
+    ))
     user = json.loads(follow["request"]["user"])
     assert user["creative_intentions"][0]["directive"] == snapshot["directive"]
     assert follow["request"]["settings"]["intention_sha256"] != first["request"]["settings"]["intention_sha256"]

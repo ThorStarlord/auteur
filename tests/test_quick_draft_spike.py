@@ -541,6 +541,29 @@ def test_quick_draft_generation_failure_remains_projectable(
     assert projection["discoveries"] == []
 
 
+def test_complete_story_scope_survives_drafting_and_handoff(tmp_path: Path) -> None:
+    from auteur.host_agent import load_host_agent_request
+
+    prepared = prepare_quick_draft_host_agent_request(
+        PREMISE, "Bring the choice to a close. Leave the cause unexplained.",
+        complete_story=True, project_root=tmp_path, literary_context={"selected": "the lost key"},
+    )
+    request = load_host_agent_request(prepared.request_path)
+    assert "complete short story" in request.system
+    assert "Story intent:" in request.user
+    assert '"selected": "the lost key"' in request.user
+    for text in (request.user, prepared.scaffold_path.read_text(encoding="utf-8")):
+        assert "Do not invent a whole-story ending" not in text
+        assert "What larger story" not in text
+    response = build_host_agent_response(request, "She kept the key.", runtime="test", model="test")
+    complete_quick_draft_host_agent_response(tmp_path, prepared.session_id, response)
+    projection = save_quick_draft_revision(tmp_path, prepared.session_id, "She left the key.")
+    assert projection["scaffold"]["inputs"]["complete_story"] is True
+    assert projection["draft"]["accepted"] is False
+    handoff = prepare_quick_draft_shape_handoff(tmp_path, prepared.session_id, "story")
+    assert yaml.safe_load(handoff.read_text(encoding="utf-8"))["complete_story"] is True
+
+
 def test_quick_draft_host_agent_path_requires_no_provider_and_writes_exact_request(
     tmp_path: Path,
 ) -> None:
@@ -559,6 +582,7 @@ def test_quick_draft_host_agent_path_requires_no_provider_and_writes_exact_reque
     assert request.request_sha256 == prepared.request_sha256
     assert PREMISE in request.user
     assert FIRST_SCENE in request.user
+    assert "Do not invent a whole-story ending" in request.user
     assert request.settings == {"temperature": 0.85, "max_tokens": 1800}
 
     scaffold = yaml.safe_load(prepared.scaffold_path.read_text(encoding="utf-8"))

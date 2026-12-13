@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import os
 import time
 from dataclasses import dataclass
@@ -151,6 +152,7 @@ def _session_id(premise: str, first_scene: str, reader_experience: str = "") -> 
 
 def _provisional_identity(
     premise: str, first_scene: str, reader_experience: str = "",
+    *, complete_story: bool = False,
 ) -> StoryIdentity:
     short_title = " ".join(premise.strip().split())[:72].rstrip(" .,:;-")
     experience = reader_experience.strip() or "Not specified by the author."
@@ -172,24 +174,28 @@ def _provisional_identity(
         central_engine=HighLevelCentralEngine(
             want=first_scene.strip(),
             resistance=(
+                "A pressure makes the central desire costly." if complete_story else
                 "An immediate obstacle, uncertainty, or opposing desire prevents "
                 "the opening intention from resolving cleanly."
             ),
             conflict=(
+                "The central desire meets resistance and forces a choice or discovery." if complete_story else
                 "The first-scene intention meets resistance and forces a concrete "
                 "choice or discovery."
             ),
             stakes=(
+                "The outcome matters to someone in the story." if complete_story else
                 "The opening must create a meaningful reason for the reader and "
                 "the viewpoint character to continue."
             ),
             change=(
+                "The ending reveals the consequences of what changed." if complete_story else
                 "By the end of the first scene, the situation is meaningfully "
                 "different from how it began."
             ),
         ),
         open_questions=[
-            "What larger story does this first scene imply?",
+            "What does the ending change?" if complete_story else "What larger story does this first scene imply?",
             "Which provisional details should the author keep after seeing the draft?",
         ],
         confidence=0.25,
@@ -202,6 +208,7 @@ def _provisional_identity(
 
 def _scene_outline(
     premise: str, first_scene: str, reader_experience: str = "",
+    *, complete_story: bool = False,
 ) -> dict[str, Any]:
     emotional_tone = reader_experience.strip() or "Not specified by the author; keep this open."
     return {
@@ -227,7 +234,8 @@ def _scene_outline(
                 ),
                 "continuity_constraints": [
                     f"Premise: {premise.strip()}",
-                    "Do not invent a whole-story ending or lock future structure.",
+                    ("Bring the story to an ending while respecting deliberate ambiguity."
+                     if complete_story else "Do not invent a whole-story ending or lock future structure."),
                     "If viewpoint or location is ambiguous, keep it flexible rather than treating an inference as established fact.",
                 ],
             }
@@ -248,6 +256,7 @@ def _scaffold_payload(
     premise: str,
     first_scene: str,
     reader_experience: str = "",
+    complete_story: bool = False,
     identity: StoryIdentity,
     outline: dict[str, Any],
     provider: str,
@@ -271,6 +280,7 @@ def _scaffold_payload(
             "premise": premise.strip(),
             "first_scene_intent": first_scene.strip(),
             "reader_experience": reader_experience.strip(),
+            **({"complete_story": True} if complete_story else {}),
         },
         "inferred_scaffolding": {
             "status": STATUS,
@@ -353,12 +363,13 @@ def _quick_draft_prompt(
     reader_experience: str,
     *,
     session_dir: Path,
+    complete_story: bool = False,
 ) -> tuple[StoryIdentity, dict[str, Any], str, str]:
-    identity = _provisional_identity(premise, first_scene, reader_experience)
+    identity = _provisional_identity(premise, first_scene, reader_experience, complete_story=complete_story)
     blueprint = compile_to_blueprint(identity)
     blueprint.structure.estimated_chapters = 1
     blueprint.structure.estimated_word_count = 1400
-    outline = _scene_outline(premise, first_scene, reader_experience)
+    outline = _scene_outline(premise, first_scene, reader_experience, complete_story=complete_story)
     bible = StoryBible(session_dir / "provisional_bible.json")
     system, user = render_bard_prompt(
         outline=outline,
@@ -368,10 +379,16 @@ def _quick_draft_prompt(
         prior_draft=None,
         findings=None,
     )
+    if complete_story:
+        system += (
+            "\nThe single outlined chapter is a complete short story. Give it an ending "
+            "that fulfills the author's intent, including any deliberately unresolved questions."
+        )
+    intent_label = "Story intent" if complete_story else "First-scene intent"
     user += (
         "\n\n## QUICK DRAFT AUTHOR INPUT\n"
         f"Premise: {premise}\n"
-        f"First-scene intent: {first_scene}\n"
+        f"{intent_label}: {first_scene}\n"
         f"Desired reader experience: {reader_experience or '(not specified; leave open)'}\n"
         "Any schema-default emotional progression is not author intent; leave it open unless the author states one.\n"
         "Treat these author inputs as controlling creative evidence. "
@@ -385,6 +402,9 @@ def prepare_quick_draft_host_agent_request(
     first_scene: str,
     *,
     reader_experience: str = "",
+    complete_story: bool = False,
+    literary_context: dict | None = None,
+    literary_source: dict | None = None,
     project_root: Path = Path("."),
 ) -> QuickDraftHostAgentRequest:
     """Prepare a Quick Draft request for the active host coding agent.
@@ -393,6 +413,8 @@ def prepare_quick_draft_host_agent_request(
     packet that a surrounding coding agent can fulfill using its current
     model/session.
     """
+    if not isinstance(complete_story, bool):
+        raise ValueError("complete_story must be a boolean")
     premise, first_scene, reader_experience = _normalized_quick_draft_inputs(
         premise, first_scene, reader_experience,
     )
@@ -408,7 +430,18 @@ def prepare_quick_draft_host_agent_request(
         first_scene,
         reader_experience,
         session_dir=session_dir,
+        complete_story=complete_story,
     )
+    if literary_context is not None:
+        system += (
+            "\nTreat SELECTED LITERARY CONTEXT as working material. Preserve the author's "
+            "current purpose while freely transforming proposed possibilities. Let tensions "
+            "surface in action or image. Respect prior prose and deliberate revisions. "
+            "Only the author can adopt a discovery, change an intention or establish canon."
+        )
+        user += "\n\n## SELECTED LITERARY CONTEXT\n" + json.dumps(
+            literary_context, ensure_ascii=False, sort_keys=True,
+        )
     request = build_host_agent_request(
         candidate_id=session_id,
         role="quick_draft_scene",
@@ -424,12 +457,14 @@ def prepare_quick_draft_host_agent_request(
                 premise=premise,
                 first_scene=first_scene,
                 reader_experience=reader_experience,
+                complete_story=complete_story,
                 identity=identity,
                 outline=outline,
                 provider="host-agent/awaiting-response",
                 draft_status="awaiting_host_agent",
                 backend_request={
                     "file": request_path.name,
+                    **({"literary_source": literary_source} if literary_source else {}),
                     "request_id": request.request_id,
                     "request_sha256": request.request_sha256,
                 },
@@ -812,6 +847,7 @@ def prepare_quick_draft_shape_handoff(
         "premise": str(inputs.get("premise", "")),
         "first_scene_intent": str(inputs.get("first_scene_intent", "")),
         "reader_experience": str(inputs.get("reader_experience", "")),
+        **({"complete_story": True} if inputs.get("complete_story") is True else {}),
         "selected_discoveries": selected,
         "note": (
             "This handoff preserves author-selected Quick Draft context. "

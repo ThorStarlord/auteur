@@ -21,7 +21,8 @@ from auteur.host_agent import (
 from .persistence import BeginnerConcurrencyError, _FilesystemLock
 from .studio_store import CanvasStore
 from .studio_architecture import (
-    _candidate as architecture_current, _current_candidate_is_stale, _dependency_parts, _digest, _read,
+    _candidate as architecture_current, _creative_intentions, _current_candidate_is_stale,
+    _dependency_parts, _digest, _read,
     architecture_genre_pack_context,
     _recorded_scene_ids, _source,
 )
@@ -117,6 +118,18 @@ to construct relevant concrete choices and experiences. It is not a new story
 commitment or a live pack lookup. Respect the usage and preserve the author's
 purpose, local experiential value, and meaningful costs; propose rather than
 impose genre conventions."""
+
+
+_AUTHOR_INTENTION_GUIDANCE = """source.creative_intentions contains bounded, noncanonical author-directed guidance.
+Preserve active intentions where relevant. Provisional intentions are possibilities
+to explore, not commitments. If an intention conflicts with the selected
+architecture or another current direction, name the tension and offer a compatible
+possibility rather than silently overriding the author. An omitted intention count
+means additional provisional directions were not supplied; all active intentions
+are included, along with up to eight provisional intentions. Treat
+directive_is_excerpt as a hard boundary and do not infer the omitted text. These
+directions do not establish accepted story facts, character identity,
+relationships, or canonical choices."""
 
 
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
@@ -279,7 +292,7 @@ def _anchor_views(candidate: dict, anchors: list[dict]) -> list[dict]:
 def _source_snapshot(
     store: CanvasStore, focus_ids: list[str], previous: dict | None,
     *, source_format: int = 2, anchors: list[dict] | None = None,
-    creative_context: dict | None = None,
+    creative_context: dict | None = None, intention_context: bool = False,
 ) -> dict:
     architecture = architecture_current(store)
     if not architecture:
@@ -310,6 +323,10 @@ def _source_snapshot(
         result["creative_anchors"] = anchors
     if creative_context is not None:
         result["creative_context"] = creative_context
+    if intention_context:
+        result["creative_intentions"], result["omitted_provisional_intention_count"] = (
+            _intention_context(store)
+        )
     if source_format == 2:
         dropped_items = working["working_items"][12:]
         omitted = working["omitted_working_item_count"] + len(dropped_items)
@@ -326,6 +343,7 @@ def _source_snapshot(
 def _dependencies(
     store: CanvasStore, focus_ids: list[str], previous: dict | None, anchors: list[dict] | None,
     source_scene_ids: list[str] | None = None,
+    *, intention_context: bool = False,
 ) -> dict[str, str]:
     """Freshness format 3: the Architecture baseline, request scope and governing sources only.
 
@@ -336,9 +354,16 @@ def _dependencies(
     if not architecture:
         raise ValueError("develop Narrative Architecture before generating Story Realization")
     components, _ = _dependency_parts(store, source_scene_ids)
-    return {"architecture": architecture["request_sha256"],
-            "scope": _digest({"focus_ids": focus_ids, "previous": previous, "anchors": anchors}),
-            **components}
+    result = {"architecture": architecture["request_sha256"],
+              "scope": _digest({"focus_ids": focus_ids, "previous": previous, "anchors": anchors}),
+              **components}
+    if intention_context:
+        intentions, omitted = _intention_context(store)
+        result["creative_intentions"] = _digest({
+            "creative_intentions": intentions,
+            "omitted_provisional_intention_count": omitted,
+        })
+    return result
 
 
 def _dependencies_changed(
@@ -348,7 +373,8 @@ def _dependencies_changed(
     recorded = settings["dependency_components"]
     try:
         now = _dependencies(store, source["focus_ids"], previous, source.get("creative_anchors"),
-                            _recorded_scene_ids(recorded))
+                            _recorded_scene_ids(recorded),
+                            intention_context=settings.get("intention_context_version") == 1)
     except ValueError:
         return ["architecture"]
     if "creative_context" in source:
@@ -368,6 +394,83 @@ def _dependencies_changed(
 def _source_format(original: dict) -> int:
     """Honor the source projection used when a prior agent request was staged."""
     return 2 if original.get("working_source_format") == 2 else 1
+
+
+def _intention_context(store: CanvasStore) -> tuple[list[dict], int]:
+    """Bound current author guidance for one Realization request; retain exact freshness input."""
+    current = [
+        entry for entry in _creative_intentions(store)
+        if entry["status"] in {"active", "provisional"}
+    ]
+    active = sorted(
+        (entry for entry in current if entry["status"] == "active"),
+        key=lambda entry: entry["id"],
+    )
+    provisional = sorted(
+        (entry for entry in current if entry["status"] == "provisional"),
+        key=lambda entry: entry["id"],
+    )
+    visible_provisional = provisional[:8]
+    visible = [*active, *visible_provisional]
+    projected = []
+    for entry in visible:
+        directive = entry["directive"]
+        projected.append({
+            **entry,
+            "directive": directive[:2000],
+            "directive_characters": len(directive),
+            "directive_is_excerpt": len(directive) > 2000,
+        })
+    return projected, len(provisional) - len(visible_provisional)
+
+
+def literary_source_fingerprints(context: dict) -> dict:
+    return {
+        "canvas_id": context["canvas_id"], "item_id": context["item_id"],
+        "prose": _digest(context["prior_prose"]),
+        "intentions": _digest([context["creative_intentions"], context["omitted_provisional_intention_count"]]),
+    }
+
+
+def historical_literary_sources(root: Path, recorded: dict) -> list[str]:
+    """Compare only material used by the draft. Linking itself advances the canvas revision."""
+    store = CanvasStore(root, recorded["canvas_id"])
+    current = literary_context(store, recorded["item_id"], store.load().revision)
+    live = literary_source_fingerprints(current)
+    return [label for key, label in (("prose", "saved prose"), ("intentions", "creative intentions"))
+            if live[key] != recorded[key]]
+
+
+def literary_context(store: CanvasStore, item_id: str, revision: int) -> dict:
+    """Read one saved scene and its original proposal, even after later revisions."""
+    with _FilesystemLock(store._path(".canvas.lock")):
+        canvas = store.load()
+        item = next((row for row in canvas.items if row.id == item_id), None)
+        if canvas.revision != revision or not item or item.kind != "scene":
+            raise ValueError("The saved scene changed. Reload it before requesting a draft.")
+        intentions, omitted = _intention_context(store)
+        packet = {
+            "canvas_id": canvas.canvas_id, "revision": revision, "item_id": item_id,
+            "prior_prose": item.content, "creative_intentions": intentions,
+            "omitted_provisional_intention_count": omitted,
+        }
+        origin = item.proposal_origin
+        if origin and origin.source_kind == "realization_element":
+            base = _root(store) / "requests" / origin.request_sha
+            request = load_host_agent_request(base / "request.json")
+            response = validate_host_agent_response(request, _read(base / "response.json") or {})
+            source = json.loads(request.user)["source"]
+            model = ContextualRealizationCandidate if "creative_context" in source else RealizationCandidate
+            proposal = model.model_validate_json(response.text)
+            element = next((row for row in proposal.elements if row.id == origin.focus_id), None)
+            if (request.request_sha256 != origin.request_sha or request.role != "studio_realization"
+                    or request.settings.get("canvas_id") != canvas.canvas_id
+                    or source["architecture_request_sha256"] != origin.architecture_request_sha
+                    or not element or element.kind != "scene" or element.architecture_refs != origin.architecture_refs):
+                raise ValueError("The original scene possibility could not be verified.")
+            packet["origin"] = origin.model_dump(mode="json")
+            packet["possibility"] = element.model_dump(mode="json")
+        return packet
 
 
 def _diff(old: dict, new: dict) -> dict:
@@ -519,6 +622,7 @@ def project_realization(store: CanvasStore) -> dict:
                     store, original["focus_ids"], original["previous_realization"],
                     source_format=_source_format(original),
                     anchors=original.get("creative_anchors"),
+                    intention_context=source_request.settings.get("intention_context_version") == 1,
                 )
                 stale = _digest(latest) != current["source_sha256"]
             except ValueError:
@@ -575,8 +679,12 @@ def prepare_realization(
         creative_context = select_context(store, prior_context, creative_refs, book_element_refs, inquiry_refs)
         context = _source_snapshot(
             store, focus_ids or [], previous, anchors=anchor_views, creative_context=creative_context,
+            intention_context=True,
         )
-        dependencies = _dependencies(store, context["focus_ids"], previous, context.get("creative_anchors"))
+        dependencies = _dependencies(
+            store, context["focus_ids"], previous, context.get("creative_anchors"),
+            intention_context=True,
+        )
         if creative_context is not None:
             dependencies["creative_context"] = _digest(creative_context)
         sha = _digest(context)
@@ -588,6 +696,7 @@ def prepare_realization(
                   if creative_context.get("inquiry_refs") else _SYSTEM_CONTEXTUAL)
         if goal is not None:
             system += _CREATIVE_GOAL_GUIDANCE
+        system += "\n" + _AUTHOR_INTENTION_GUIDANCE
         if creative_context is not None and len(creative_context.get("inquiry_refs", [])) > 1:
             system += _COMPARATIVE_REALIZATION_GUIDANCE
         request = build_host_agent_request(
@@ -597,6 +706,7 @@ def prepare_realization(
             user=user,
             settings={"canvas_id": store.canvas_id, "source_sha256": sha,
                       "freshness_format": 3,
+                      "intention_context_version": 1,
                       "dependency_components": dependencies,
                       "operation": "revise" if instruction.strip() else "develop"},
         )
@@ -669,6 +779,7 @@ def complete_realization(store: CanvasStore, payload: dict) -> dict:
             source_format=_source_format(original_source),
             anchors=original_source.get("creative_anchors"),
             creative_context=original_source.get("creative_context"),
+            intention_context=request.settings.get("intention_context_version") == 1,
         )
         changed = (_dependencies_changed(store, request.settings, original_source, previous)
                    if request.settings.get("freshness_format") == 3
@@ -725,6 +836,7 @@ def apply_realization_review(store: CanvasStore, request_sha256: str) -> dict:
                     store, source["focus_ids"], current["candidate"],
                     source_format=_source_format(source),
                     anchors=source.get("creative_anchors"),
+                    intention_context=request.settings.get("intention_context_version") == 1,
                 )) != request.settings["source_sha256"]):
             raise BeginnerConcurrencyError("architecture or working source changed; review again")
         _atomic_json_write(_root(store) / "current.json", {

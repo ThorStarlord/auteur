@@ -3300,6 +3300,12 @@
       $("generation-status").textContent +=
         " This linked Quick Draft was requested with earlier scene inputs. Request another draft for your current edits.";
     }
+    if (projection.literary_source_unavailable) {
+      $("generation-status").textContent += " The original literary source could not be checked. Review this draft as historical.";
+    } else if (projection.historical_sources && projection.historical_sources.length) {
+      $("generation-status").textContent += " This draft uses earlier " + projection.historical_sources.join(" and ") +
+        ". Keep it for comparison or request a new draft with current context.";
+    }
     if (projection.draft_text) {
       $("generation-result").hidden = false;
       $("generated-prose").value = projection.draft_text;
@@ -3331,6 +3337,8 @@
     captureScene();
     var premise = item.scene_premise.trim(), intent = item.scene_intent.trim();
     var readerExperience = item.scene_reader_experience.trim();
+    var story = $("draft-story").checked, includeContext = $("draft-context").checked;
+    var canvasId = remote.canvasId;
     if (!premise || !intent) {
       $("generation-status").textContent = "Enter both a working story premise and a scene intent before generation.";
       return;
@@ -3340,6 +3348,11 @@
     Promise.resolve(queueSave()).then(function () {
       if (remote.failed) throw new Error("The working canvas was not saved.");
       var payload = { premise: premise, first_scene: intent };
+      if (story) payload.complete_story = true;
+      if (includeContext) {
+        if (canvasId !== remote.canvasId || item !== selected()) throw new Error("Reopen the selected scene.");
+        payload.scene_source = {canvas_id: canvasId, item_id: item.id, revision: remote.revision};
+      }
       if (readerExperience) payload.reader_experience = readerExperience;
       return fetch("/api/beginner/quick-draft", {
         method: "POST", headers: { "Content-Type": "application/json" },
@@ -3395,6 +3408,7 @@
     $("scene-text").value = item.content;
     $("scene-premise").value = item.scene_premise || "";
     $("scene-intent").value = item.scene_intent || "";
+    $("draft-story").checked = $("draft-context").checked = false;
     $("scene-reader-experience").value = item.scene_reader_experience || "";
     $("generation-result").hidden = true;
     $("quick-draft-handoff").hidden = true;
