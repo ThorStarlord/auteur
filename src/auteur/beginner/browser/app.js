@@ -343,8 +343,11 @@
       clearQuickDraftPoll();
       state.quickDraftPollAttempts = 0;
     }
+    if (state.insightSession !== projection.session_id) $("draft-insight").value = "";
+    state.insightSession = projection.session_id;
     state.quickDraftSessionId = projection.session_id;
     var inputs = (projection.scaffold || {}).inputs || {};
+    state.completeStory = inputs.complete_story === true;
     state.quickDraftPremise = inputs.premise || state.quickDraftPremise;
     state.quickDraftFirstScene = inputs.first_scene_intent || state.quickDraftFirstScene;
     state.quickDraftReaderExperience = Object.prototype.hasOwnProperty.call(inputs, "reader_experience")
@@ -530,10 +533,14 @@
   function shapingPremise(selected) {
     var parts = [state.quickDraftPremise];
     if (state.quickDraftFirstScene) {
-      parts.push("First scene I want: " + state.quickDraftFirstScene);
+      parts.push((state.completeStory ? "Story intent: " : "First scene I want: ") + state.quickDraftFirstScene);
     }
     if (state.quickDraftReaderExperience) {
       parts.push("Desired reader experience: " + state.quickDraftReaderExperience);
+    }
+    var insight = $("draft-insight").value.trim();
+    if (insight && state.insightSession === state.quickDraftSessionId) {
+      parts.push("My working discovery from the draft (may revise my earlier aim): " + insight);
     }
     if (selected.length) {
       parts.push(
