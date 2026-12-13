@@ -278,12 +278,10 @@ def _book_status(project_root: Path) -> dict[str, Any]:
     if book_dir.exists():
         for path in book_dir.glob("book_v*.yaml"):
             manifest = _read_yaml(path)
-            revision = manifest.get("revision") if manifest else None
-            if (
-                manifest
-                and manifest.get("lifecycle") == "proposed"
-                and type(revision) is int
-            ):
+            if not isinstance(manifest, dict):
+                continue
+            revision = manifest.get("revision")
+            if manifest.get("lifecycle") == "proposed" and type(revision) is int:
                 proposed_manifests.append((revision, path, manifest))
 
     if proposed_manifests:

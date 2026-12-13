@@ -65,6 +65,16 @@ def test_status_reports_proposed_book_expression_without_claiming_acceptance(
     )
 
 
+def test_non_mapping_proposal_cannot_hide_an_accepted_book(tmp_path: Path) -> None:
+    project = _make_accepted_book(tmp_path)
+    (project / "book" / "expression" / "book_v999.yaml").write_text(
+        "- orphan", encoding="utf-8"
+    )
+    book = gather_status(project)["book"]
+    assert book["accepted"] is True
+    assert book["proposal"] is None
+
+
 def test_status_preserves_accepted_book_while_reporting_new_proposal(
     tmp_path: Path,
 ) -> None:
