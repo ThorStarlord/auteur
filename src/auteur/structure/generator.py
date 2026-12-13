@@ -330,7 +330,10 @@ def generate_subordinate_threads(
         threads.append(GeneratedThread(
             name=f"{protagonist.name}_arc",
             thread_type=ThreadType.CHARACTER_ARC,
-            want=f"{protagonist.name} wants to {forces.change.lower()}",
+            want=(
+                f"{protagonist.name} wants their choices to lead toward this change: "
+                f"{forces.change}"
+            ),
             function="pressures_change",
             carriers=[protagonist.name],
             confidence=0.85,
@@ -350,7 +353,9 @@ def generate_subordinate_threads(
                 function="mirrors" if "antagonist" not in (a.role.value, b.role.value) else "contrasts",
                 carriers=[a.name, b.name],
                 confidence=0.7,
-                rationale=f"Relationship {dyn_type} between {a.name} and {b.name} explores themes of connection."
+                rationale=(
+                    f"The {dyn_type} between {a.name} and {b.name} shapes how the main conflict develops."
+                )
             ))
 
     # Thematic echo thread using character carriers
