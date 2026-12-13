@@ -12,7 +12,7 @@ function take(start, end) {
   return code.slice(from, to);
 }
 const functions = take('function renderQuickDraftHandoff(', 'function generateScene()');
-const inputListener = take('["scene-premise", "scene-intent"].forEach', '$("use-vision-as-premise").addEventListener');
+const inputListener = take('["scene-premise", "scene-intent"', '$("use-vision-as-premise").addEventListener');
 
 function scenario() {
   const elements = new Map(), requests = [];
