@@ -95,6 +95,11 @@ def parse_quick_draft_args(argv: list[str]) -> argparse.Namespace:
             "when standalone provider credentials are intentionally configured."
         ),
     )
+    parser.add_argument(
+        "--reader-experience",
+        default="",
+        help="Optional author-stated reader experience to preserve as working intent.",
+    )
     return parser.parse_args(argv)
 
 
@@ -133,22 +138,28 @@ def _build_quick_draft_client() -> tuple[LLMClient, str]:
     )
 
 
-def _session_id(premise: str, first_scene: str) -> str:
+def _session_id(premise: str, first_scene: str, reader_experience: str = "") -> str:
+    source = premise.strip() + "\n" + first_scene.strip()
+    if reader_experience.strip():
+        source += "\nreader-experience:" + reader_experience.strip()
     digest = hashlib.sha256(
-        (premise.strip() + "\n" + first_scene.strip()).encode("utf-8")
+        source.encode("utf-8")
     ).hexdigest()[:8]
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     return f"quick-{stamp}-{digest}"
 
 
-def _provisional_identity(premise: str, first_scene: str) -> StoryIdentity:
+def _provisional_identity(
+    premise: str, first_scene: str, reader_experience: str = "",
+) -> StoryIdentity:
     short_title = " ".join(premise.strip().split())[:72].rstrip(" .,:;-")
+    experience = reader_experience.strip() or "Not specified by the author."
     return StoryIdentity(
         title=short_title or "Quick Draft",
         core_answer=premise.strip(),
         target_experience=TargetExperience(
-            primary="curiosity and forward momentum",
-            progression="curiosity -> tension -> change",
+            primary=experience,
+            progression="",
             avoid=[],
         ),
         story_type=StoryType(
@@ -183,13 +194,16 @@ def _provisional_identity(premise: str, first_scene: str) -> StoryIdentity:
         ],
         confidence=0.25,
         why_this_is_best=(
-            "Quick Draft uses intentionally generic defaults so prose can provide "
-            "evidence before the author is asked to commit to story architecture."
+            "Quick Draft uses provisional scaffolding so prose can provide evidence "
+            "before the author is asked to commit to story architecture."
         ),
     )
 
 
-def _scene_outline(premise: str, first_scene: str) -> dict[str, Any]:
+def _scene_outline(
+    premise: str, first_scene: str, reader_experience: str = "",
+) -> dict[str, Any]:
+    emotional_tone = reader_experience.strip() or "Not specified by the author; keep this open."
     return {
         "scope": "chapter",
         "chapter_index": 1,
@@ -204,7 +218,7 @@ def _scene_outline(premise: str, first_scene: str) -> dict[str, Any]:
                 "character_state_changes": [],
                 "arc_advancements": [],
                 "estimated_tension": 5,
-                "emotional_tone": "immediate, concrete, forward-moving",
+                "emotional_tone": emotional_tone,
                 "entry_state": premise.strip(),
                 "immediate_goal": first_scene.strip(),
                 "conflict": (
@@ -233,6 +247,7 @@ def _scaffold_payload(
     session_id: str,
     premise: str,
     first_scene: str,
+    reader_experience: str = "",
     identity: StoryIdentity,
     outline: dict[str, Any],
     provider: str,
@@ -255,6 +270,7 @@ def _scaffold_payload(
         "inputs": {
             "premise": premise.strip(),
             "first_scene_intent": first_scene.strip(),
+            "reader_experience": reader_experience.strip(),
         },
         "inferred_scaffolding": {
             "status": STATUS,
@@ -269,6 +285,13 @@ def _scaffold_payload(
                 "target_experience": {
                     "status": STATUS,
                     "value": identity.target_experience.model_dump(mode="json"),
+                    "author_input_status": "author_stated" if reader_experience.strip() else "not_specified",
+                    "author_input": reader_experience.strip() or None,
+                    "progression_status": "not_author_specified",
+                    "note": (
+                        "Any schema-default progression is provisional scaffolding, "
+                        "not an author-selected emotional trajectory."
+                    ),
                 },
                 "story_type": {
                     "status": STATUS,
@@ -309,27 +332,33 @@ def _scaffold_payload(
 
 
 
-def _normalized_quick_draft_inputs(premise: str, first_scene: str) -> tuple[str, str]:
+def _normalized_quick_draft_inputs(
+    premise: str, first_scene: str, reader_experience: str = "",
+) -> tuple[str, str, str]:
     premise = " ".join(premise.split()).strip()
     first_scene = " ".join(first_scene.split()).strip()
+    reader_experience = " ".join(reader_experience.split()).strip()
     if not premise:
         raise ValueError("premise must not be empty")
     if not first_scene:
         raise ValueError("first-scene intent must not be empty")
-    return premise, first_scene
+    if len(reader_experience) > 1200:
+        raise ValueError("reader experience must be 1200 characters or fewer")
+    return premise, first_scene, reader_experience
 
 
 def _quick_draft_prompt(
     premise: str,
     first_scene: str,
+    reader_experience: str,
     *,
     session_dir: Path,
 ) -> tuple[StoryIdentity, dict[str, Any], str, str]:
-    identity = _provisional_identity(premise, first_scene)
+    identity = _provisional_identity(premise, first_scene, reader_experience)
     blueprint = compile_to_blueprint(identity)
     blueprint.structure.estimated_chapters = 1
     blueprint.structure.estimated_word_count = 1400
-    outline = _scene_outline(premise, first_scene)
+    outline = _scene_outline(premise, first_scene, reader_experience)
     bible = StoryBible(session_dir / "provisional_bible.json")
     system, user = render_bard_prompt(
         outline=outline,
@@ -343,6 +372,8 @@ def _quick_draft_prompt(
         "\n\n## QUICK DRAFT AUTHOR INPUT\n"
         f"Premise: {premise}\n"
         f"First-scene intent: {first_scene}\n"
+        f"Desired reader experience: {reader_experience or '(not specified; leave open)'}\n"
+        "Any schema-default emotional progression is not author intent; leave it open unless the author states one.\n"
         "Treat these author inputs as controlling creative evidence. "
         "Do not replace them with generic scaffold defaults."
     )
@@ -353,6 +384,7 @@ def prepare_quick_draft_host_agent_request(
     premise: str,
     first_scene: str,
     *,
+    reader_experience: str = "",
     project_root: Path = Path("."),
 ) -> QuickDraftHostAgentRequest:
     """Prepare a Quick Draft request for the active host coding agent.
@@ -361,8 +393,10 @@ def prepare_quick_draft_host_agent_request(
     packet that a surrounding coding agent can fulfill using its current
     model/session.
     """
-    premise, first_scene = _normalized_quick_draft_inputs(premise, first_scene)
-    session_id = _session_id(premise, first_scene)
+    premise, first_scene, reader_experience = _normalized_quick_draft_inputs(
+        premise, first_scene, reader_experience,
+    )
+    session_id = _session_id(premise, first_scene, reader_experience)
     root = Path(project_root).resolve()
     session_dir = root / ".auteur" / "quick_draft" / session_id
     session_dir.mkdir(parents=True, exist_ok=False)
@@ -372,6 +406,7 @@ def prepare_quick_draft_host_agent_request(
     identity, outline, system, user = _quick_draft_prompt(
         premise,
         first_scene,
+        reader_experience,
         session_dir=session_dir,
     )
     request = build_host_agent_request(
@@ -388,6 +423,7 @@ def prepare_quick_draft_host_agent_request(
                 session_id=session_id,
                 premise=premise,
                 first_scene=first_scene,
+                reader_experience=reader_experience,
                 identity=identity,
                 outline=outline,
                 provider="host-agent/awaiting-response",
@@ -533,11 +569,14 @@ def run_quick_draft(
     premise: str,
     first_scene: str,
     *,
+    reader_experience: str = "",
     project_root: Path = Path("."),
     llm: LLMClient | None = None,
     provider_label: str | None = None,
 ) -> QuickDraftResult:
-    premise, first_scene = _normalized_quick_draft_inputs(premise, first_scene)
+    premise, first_scene, reader_experience = _normalized_quick_draft_inputs(
+        premise, first_scene, reader_experience,
+    )
 
     started = time.monotonic()
     if llm is None:
@@ -545,7 +584,7 @@ def run_quick_draft(
     else:
         provider = provider_label or "test/facade"
 
-    session_id = _session_id(premise, first_scene)
+    session_id = _session_id(premise, first_scene, reader_experience)
     root = Path(project_root).resolve()
     session_dir = root / ".auteur" / "quick_draft" / session_id
     session_dir.mkdir(parents=True, exist_ok=False)
@@ -553,6 +592,7 @@ def run_quick_draft(
     identity, outline, system, user = _quick_draft_prompt(
         premise,
         first_scene,
+        reader_experience,
         session_dir=session_dir,
     )
     scaffold_path = session_dir / "scaffold.yaml"
@@ -564,6 +604,7 @@ def run_quick_draft(
                 session_id=session_id,
                 premise=premise,
                 first_scene=first_scene,
+                reader_experience=reader_experience,
                 identity=identity,
                 outline=outline,
                 provider=provider,
@@ -596,6 +637,7 @@ def run_quick_draft(
                     session_id=session_id,
                     premise=premise,
                     first_scene=first_scene,
+                    reader_experience=reader_experience,
                     identity=identity,
                     outline=outline,
                     provider=provider,
@@ -617,6 +659,7 @@ def run_quick_draft(
                 session_id=session_id,
                 premise=premise,
                 first_scene=first_scene,
+                reader_experience=reader_experience,
                 identity=identity,
                 outline=outline,
                 provider=provider,
@@ -768,6 +811,7 @@ def prepare_quick_draft_shape_handoff(
         "source_draft_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
         "premise": str(inputs.get("premise", "")),
         "first_scene_intent": str(inputs.get("first_scene_intent", "")),
+        "reader_experience": str(inputs.get("reader_experience", "")),
         "selected_discoveries": selected,
         "note": (
             "This handoff preserves author-selected Quick Draft context. "
@@ -800,6 +844,7 @@ def dispatch_quick_draft_argv(argv: list[str]) -> int:
             prepared = prepare_quick_draft_host_agent_request(
                 args.premise,
                 args.first_scene,
+                reader_experience=args.reader_experience,
             )
         except Exception as exc:
             print(f"Quick Draft could not start: {exc}")
@@ -815,7 +860,10 @@ def dispatch_quick_draft_argv(argv: list[str]) -> int:
         return 0
 
     try:
-        result = run_quick_draft(args.premise, args.first_scene)
+        result = run_quick_draft(
+            args.premise, args.first_scene,
+            reader_experience=args.reader_experience,
+        )
     except Exception as exc:
         print(f"Quick Draft could not start: {exc}")
         return 1

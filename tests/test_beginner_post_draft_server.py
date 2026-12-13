@@ -146,11 +146,15 @@ def test_server_exposes_two_input_quick_draft_edit_and_discovery(tmp_path: Path)
             payload={
                 "premise": "Detective Miller investigates conflicting memories of one murder.",
                 "first_scene": "Miller questions Suspect Vance about the murder.",
+                "reader_experience": "Unease with a late turn toward wonder.",
                 "backend": "direct-provider",
             },
         )
         assert created["status"] == "inferred_provisional"
         assert "Miller watched Vance smile" in created["draft_text"]
+        assert created["scaffold"]["inputs"]["reader_experience"] == (
+            "Unease with a late turn toward wonder."
+        )
         session_id = created["session_id"]
 
         reopened = _json(f"{base}/api/beginner/quick-draft/{session_id}")

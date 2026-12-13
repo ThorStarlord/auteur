@@ -30,6 +30,7 @@
     quickDraftSessionId: null,
     quickDraftPremise: "",
     quickDraftFirstScene: "",
+    quickDraftReaderExperience: "",
     quickDraftDiscoveries: [],
     quickDraftDiscoveriesVisible: false,
     quickDraftDirty: false,
@@ -346,8 +347,12 @@
     var inputs = (projection.scaffold || {}).inputs || {};
     state.quickDraftPremise = inputs.premise || state.quickDraftPremise;
     state.quickDraftFirstScene = inputs.first_scene_intent || state.quickDraftFirstScene;
+    state.quickDraftReaderExperience = Object.prototype.hasOwnProperty.call(inputs, "reader_experience")
+      ? inputs.reader_experience || ""
+      : state.quickDraftReaderExperience;
     if (state.quickDraftPremise) $("new-story-premise").value = state.quickDraftPremise;
     if (state.quickDraftFirstScene) $("quick-draft-first-scene").value = state.quickDraftFirstScene;
+    $("quick-draft-reader-experience").value = state.quickDraftReaderExperience;
     state.quickDraftDirty = false;
     $("quick-draft-result").hidden = false;
     $("quick-draft-editor").value = projection.draft_text || "";
@@ -394,6 +399,7 @@
   function startQuickDraft() {
     var premise = $("new-story-premise").value.trim();
     var firstScene = $("quick-draft-first-scene").value.trim();
+    var readerExperience = $("quick-draft-reader-experience").value.trim();
     if (!premise) {
       $("home-status").textContent = "Add a story idea first.";
       return;
@@ -408,11 +414,16 @@
     state.quickDraftDiscoveries = [];
     state.quickDraftPremise = premise;
     state.quickDraftFirstScene = firstScene;
+    state.quickDraftReaderExperience = readerExperience;
     $("home-status").textContent = "Writing your first scene…";
     return fetch("/api/beginner/quick-draft", {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ premise: premise, first_scene: firstScene }),
+      body: JSON.stringify({
+        premise: premise,
+        first_scene: firstScene,
+        reader_experience: readerExperience,
+      }),
     })
       .then(readJson)
       .then(function (projection) {
@@ -520,6 +531,9 @@
     var parts = [state.quickDraftPremise];
     if (state.quickDraftFirstScene) {
       parts.push("First scene I want: " + state.quickDraftFirstScene);
+    }
+    if (state.quickDraftReaderExperience) {
+      parts.push("Desired reader experience: " + state.quickDraftReaderExperience);
     }
     if (selected.length) {
       parts.push(

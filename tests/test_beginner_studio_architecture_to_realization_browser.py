@@ -224,10 +224,12 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         # The explicit copy must not overwrite a user-edited premise.
         authored_premise = "A town decides how to share the water and repair the canal."
         authored_scene = "The assembly refuses a seemingly fair but harmful compromise."
+        authored_experience = "Wonder at communal care, with unease about what it costs."
         page.locator("#scene-premise").fill(authored_premise)
         page.locator("#use-vision-as-premise").click()
         assert page.locator("#scene-premise").input_value() == authored_premise
         page.locator("#scene-intent").fill(authored_scene)
+        page.locator("#scene-reader-experience").fill(authored_experience)
 
         # Quick Draft is staged only through a fresh, explicit action.
         with page.expect_response(
@@ -237,7 +239,9 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
             page.locator("#generate-scene").click()
         assert staging.value.status == 202
         assert quick_draft_requests == [{
-            "premise": authored_premise, "first_scene": authored_scene,
+            "premise": authored_premise,
+            "first_scene": authored_scene,
+            "reader_experience": authored_experience,
         }]
         page.wait_for_function(
             'document.querySelector("#generation-status").textContent'
@@ -252,6 +256,7 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         assert len(copied) == 1
         assert copied[0].scene_premise == authored_premise
         assert copied[0].scene_intent == authored_scene
+        assert copied[0].scene_reader_experience == authored_experience
         assert copied[0].quick_draft_session_id
         assert copied[0].proposal_origin == copied_origin
         assert not (tmp_path / "story_identity.yaml").exists()
@@ -263,7 +268,11 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         page.locator("#write").click()
         assert page.locator("#scene-premise").input_value() == authored_premise
         assert page.locator("#scene-intent").input_value() == authored_scene
+        assert page.locator("#scene-reader-experience").input_value() == authored_experience
         assert page.locator("#refresh-draft").is_visible()
+        page.locator("#scene-reader-experience").fill("Only the unease remains.")
+        assert "linked Quick Draft" in page.locator("#generation-status").inner_text()
+        assert len(quick_draft_requests) == 1
 
         # Copying the same proposal again after re-entry selects the working copy.
         page.locator("#workspace-realization").click()
