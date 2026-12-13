@@ -133,6 +133,13 @@ def test_reconciled_book_title_is_accepted_published_and_projected(tmp_path: Pat
     assert status["reconciliation"]["status"] == "completed"
     assert status["book"]["publication"]["status"] == "published"
 
+    from auteur.workflow.engine import WorkflowEngine
+
+    workflow = WorkflowEngine(project).analyze()
+    assert workflow.stages[3].is_complete
+    assert workflow.current_stage != workflow.stages[3].stage
+    assert not any(action.label == "Draft first chapter" for action in workflow.actions)
+
     pointer_path = project / "book" / "expression" / "accepted-book-pointer.yaml"
     pointer = yaml.safe_load(pointer_path.read_text(encoding="utf-8"))
     pointer["content_hash"] = "sha256:tampered"
