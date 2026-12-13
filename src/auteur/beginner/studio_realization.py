@@ -126,9 +126,10 @@ to explore, not commitments. If an intention conflicts with the selected
 architecture or another current direction, name the tension and offer a compatible
 possibility rather than silently overriding the author. An omitted intention count
 means additional provisional directions were not supplied; all active intentions
-are included. Treat directive_is_excerpt as a hard boundary and do not infer the
-omitted text. These directions do not establish accepted story facts, character
-identity, relationships, or canonical choices."""
+are included, along with up to eight provisional intentions. Treat
+directive_is_excerpt as a hard boundary and do not infer the omitted text. These
+directions do not establish accepted story facts, character identity,
+relationships, or canonical choices."""
 
 
 _SYSTEM = """You are Auteur's STORY REALIZATION agent. Create optional concrete
@@ -409,7 +410,7 @@ def _intention_context(store: CanvasStore) -> tuple[list[dict], int]:
         (entry for entry in current if entry["status"] == "provisional"),
         key=lambda entry: entry["id"],
     )
-    visible_provisional = provisional[:max(0, 8 - len(active))]
+    visible_provisional = provisional[:8]
     visible = [*active, *visible_provisional]
     projected = []
     for entry in visible:

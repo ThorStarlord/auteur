@@ -116,11 +116,12 @@ def test_realization_intention_context_is_bounded_and_reports_omitted_entries(tm
     prepared = prepare_realization(store, ["growth"])
     source = json.loads(prepared["request"]["user"])["source"]
 
-    assert len(source["creative_intentions"]) == 9
-    assert {row["status"] for row in source["creative_intentions"]} == {"active"}
-    assert source["omitted_provisional_intention_count"] == 9
+    assert len(source["creative_intentions"]) == 17
+    assert sum(row["status"] == "active" for row in source["creative_intentions"]) == 9
+    assert sum(row["status"] == "provisional" for row in source["creative_intentions"]) == 8
+    assert source["omitted_provisional_intention_count"] == 1
     assert all(len(row["directive"]) == 2000 and row["directive_is_excerpt"]
-               for row in source["creative_intentions"])
+               for row in source["creative_intentions"] if row["status"] == "active")
 
     provisional_store = store_with_architecture(tmp_path / "provisional")
     for index in range(9):
