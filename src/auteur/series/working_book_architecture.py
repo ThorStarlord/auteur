@@ -1035,7 +1035,7 @@ def book_prepare(
     targets: tuple[str, ...] = (), holistic: bool = False, expect: RevisionExpectation | None = None,
     associations: tuple[dict, ...] = (), proposals: tuple[str, ...] = (),
     creative: tuple[str, ...] = (), prior: tuple[int, ...] = (),
-    series_decision_id: str | None = None,
+    series_decision_id: str | None = None, expected_develop_context: dict | None = None,
 ) -> dict:
     """Develop a Book when none exists. With an instruction or requested associations, prepare a reviewed revision.
 
@@ -1052,7 +1052,8 @@ def book_prepare(
         # Sorted, so the same inputs give the same packet and identity whatever order the caller gives them.
         return _prepare_develop(store, book_number, tuple(sorted(dict.fromkeys(proposals))),
                                 tuple(sorted(dict.fromkeys(creative))), predecessors,
-                                series_decision_id=series_decision_id)
+                                series_decision_id=series_decision_id,
+                                expected_context=expected_develop_context)
     if proposals:
         raise ValueError("Series synthesis proposals are carried into a develop request only, not into a revision")
     # A revision may newly engage creative proposals and predecessor records (2026-11-28 lineage increment); those its
@@ -1115,13 +1116,18 @@ def _series_proposals(store: CanvasStore, shas: tuple[str, ...]) -> dict:
 def _prepare_develop(
     store: CanvasStore, book_number: int, proposals: tuple[str, ...] = (),
     creative: tuple[str, ...] = (), predecessors: tuple[int, ...] = (),
-    *, series_decision_id: str | None = None,
+    *, series_decision_id: str | None = None, expected_context: dict | None = None,
 ) -> dict:
     """Open a develop request for one Book, built on the current working Series architecture."""
     with _FilesystemLock(store._path(".canvas.lock")):
-        if _read(_book_root(store, book_number) / "current.json") is not None:
+        base = _book_root(store, book_number)
+        if _read(base / "current.json") is not None:
             raise ValueError(
                 f"Book {book_number} already has a working architecture; prepare a revision with --instruction and --target"
+            )
+        if expected_context is not None and _read(base / "latest_request.json") is not None:
+            raise BeginnerConcurrencyError(
+                f"Book {book_number} already has an open development request; read it before preparing another"
             )
         series = _candidate(store)
         if series is None or _current_candidate_freshness(store, series) != "ready":
@@ -1131,6 +1137,26 @@ def _prepare_develop(
         source = _author_source(store, book_number)
         if not source["book_source"]:
             raise ValueError(f"record Book {book_number}'s source as working items in group 'book-{book_number}'")
+        accepted_history = _accepted_series_history(store, book_number, series_decision_id)
+        if expected_context is not None:
+            actual_context = {
+                "series_request_sha256": series["request_sha256"],
+                "source_sha256": _digest(source),
+                "accepted_book_direction_sha256": (source.get("accepted_book_direction") or {}).get("snapshot_sha256"),
+                "accepted_series_history_sha256": (accepted_history or {}).get("snapshot_sha256"),
+            }
+            if actual_context != expected_context:
+                raise BeginnerConcurrencyError(
+                    f"Book {book_number}'s Series, source or planning context changed since you read it; read it again"
+                )
+            if not actual_context["accepted_book_direction_sha256"] or not actual_context["accepted_series_history_sha256"]:
+                raise ValueError(
+                    f"Book {book_number} needs a verified accepted Book Direction and current explicit Series planning intent"
+                )
+            if source["accepted_book_direction"]["freshness"] != "current":
+                raise BeginnerConcurrencyError(
+                    f"Book {book_number}'s accepted Book Direction is no longer current; read the Series context again"
+                )
         questions = series["candidate"].get("open_questions", [])
         identities = series["candidate"].get("open_question_ids")
         packet = {
@@ -1152,9 +1178,6 @@ def _prepare_develop(
         }
         if "accepted_book_direction" in source:
             packet["accepted_book_direction"] = source["accepted_book_direction"]
-        accepted_history = _accepted_series_history(
-            store, book_number, series_decision_id
-        )
         if accepted_history is not None:
             packet["accepted_series_history"] = accepted_history
         if proposals:
@@ -1193,6 +1216,45 @@ def _prepare_develop(
         write_host_agent_request(base / "requests" / request.request_sha256 / "request.json", request)
         _atomic_json_write(base / "latest_request.json", {"request_sha256": request.request_sha256})
     return book_project(store, book_number)
+
+
+def book_develop_context(store: CanvasStore, book_number: int) -> dict:
+    """Read the exact current sources for a first Book request without preparing one."""
+    _check_number(book_number)
+    if book_number <= 1:
+        return {"state": "blocked", "reason": "This Studio entry path starts a later Book from explicit Series planning."}
+    # Read only: the eventual prepare compares all four hashes again under the canvas write lock.
+    base = _book_root(store, book_number)
+    if _read(base / "current.json") is not None:
+        return {"state": "already_started"}
+    if _read(base / "latest_request.json") is not None:
+        return {"state": "request_open"}
+    series = _candidate(store)
+    if series is None or _current_candidate_freshness(store, series) != "ready":
+        return {"state": "blocked", "reason": "The working Series architecture must be current before developing a Book."}
+    source = _author_source(store, book_number)
+    if not source["book_source"]:
+        return {"state": "blocked", "reason": f"Book {book_number} needs a source item before it can be developed."}
+    try:
+        history = _accepted_series_history(store, book_number)
+    except (OSError, ValueError, KeyError) as exc:
+        return {"state": "blocked", "reason": str(exc)}
+    direction = source.get("accepted_book_direction")
+    if book_number > 1 and (history is None or direction is None):
+        return {"state": "blocked", "reason": "A later Book needs a current explicit Series planning intent and an accepted Book Direction."}
+    if direction is not None and direction["freshness"] != "current":
+        return {"state": "blocked", "reason": "The accepted Book Direction was recorded against an earlier Series Direction."}
+    return {
+        "state": "ready",
+        "expected_context": {
+            "series_request_sha256": series["request_sha256"],
+            "source_sha256": _digest(source),
+            "accepted_book_direction_sha256": (direction or {}).get("snapshot_sha256"),
+            "accepted_series_history_sha256": (history or {}).get("snapshot_sha256"),
+        },
+        "accepted_series_history": history,
+        "accepted_book_direction": direction,
+    }
 
 
 _MAX_PREDECESSORS = 4

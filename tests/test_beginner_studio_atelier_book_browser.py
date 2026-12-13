@@ -64,6 +64,7 @@ def pristine(tmp_path_factory):
     seed_atelier(context, "atelier-small", SPECIMENS["atelier-small"])
     shutil.copyfile(seed.FULL_PLAN, context / "series_identity.yaml")
     seed.seed_sparse(context)
+    seed.seed_planned_later_book(root / "planned")
     return root
 
 
@@ -130,6 +131,43 @@ def outside_book(project):
     book = book_dir(project)
     return {str(p.relative_to(project)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(project.rglob("*"))
             if p.is_file() and book not in p.parents and not p.name.endswith(".lock")}
+
+
+def outside_book_number(project, number):
+    book = project / ".auteur/beginner/studio/canvases" / CANVAS / f"architecture/books/{number}"
+    return {str(p.relative_to(project)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(project.rglob("*"))
+            if p.is_file() and book not in p.parents and not p.name.endswith(".lock")}
+
+
+def complete_initial_book_with_owner(project):
+    """Respond in a fresh process through the owner CLI, using a retained valid candidate shape."""
+    view = project_book_development(project, CANVAS, 2)
+    candidate = json.loads((seed.EVIDENCE / "as-qualified/book-24-candidate.json").read_text(encoding="utf-8"))
+    candidate["book_number"] = 2
+    source_id = view["accepted_book_direction"]["source_item_id"]
+
+    def replace_source_refs(value):
+        if isinstance(value, dict):
+            if value.get("kind") == "source_item" and value.get("id") == "book-24-source":
+                value["id"] = source_id
+            for child in value.values():
+                replace_source_refs(child)
+        elif isinstance(value, list):
+            for child in value:
+                replace_source_refs(child)
+
+    replace_source_refs(candidate)
+    env = dict(os.environ, PYTHONPATH=str(REPO / "src"), PYTHONUTF8="1")
+    base = [sys.executable, "-m", "auteur.series.working_book_architecture", "--project", str(project),
+            "--canvas", CANVAS]
+    shown = subprocess.run([*base, "book-show", "--book", "2"], capture_output=True, text=True, encoding="utf-8",
+                           env=env, check=True)
+    assert json.loads(shown.stdout)["status"] == "awaiting_host_agent"
+    path = project.parent / "book-2-agent-proposal.json"
+    path.write_text(json.dumps(candidate), encoding="utf-8")
+    completed = subprocess.run([*base, "book-complete-file", "--book", "2", "--candidate", str(path)],
+                               capture_output=True, text=True, encoding="utf-8", env=env, check=True)
+    return json.loads(completed.stdout)
 
 
 def candidate(project, *, beyond=False):
@@ -423,6 +461,53 @@ def test_plans_without_a_working_book_offer_no_revision(browser, served):
     assert page.locator("#studio-atelier [data-key^='book-']").count() == 0
     assert "Develop" not in page.evaluate(FOLIO)
     assert not log["books"] and not log["writes"] and not log["errors"]
+
+
+def test_currently_planned_later_book_starts_in_the_studio_and_resumes(browser, served):
+    project, base = served("planned")
+    outside = outside_book_number(project, 2)
+    page, log = open_atelier(browser, base)
+    page.evaluate(CLICK, LEDGER)
+    page.wait_for_function("document.querySelector('#studio-atelier .atl-series .atl-series-status')", timeout=10000)
+    page.locator(q("series-open")).click()
+    page.wait_for_function(f"({SNAP}).series.status === 'ready'", timeout=10000)
+    projection = page.request.get(base + "/api/beginner/studio/canvases/" + CANVAS + "/series-context").json()
+    assert page.locator(q("book-start:2")).count() == 1
+    assert "Carry public access into a conflict over who may interpret it." in page.evaluate(FOLIO), projection["sources"]["planned_books"]
+    assert not log["writes"]
+
+    page.locator(q("book-start:2")).click()
+    wait_for(page, "book-copy:2")
+    assert page.locator(q("book-agent:2")).get_attribute("open") is not None
+    assert "nothing is accepted" in page.evaluate(FOLIO).lower()
+    assert not (project / ".auteur/beginner/studio/canvases" / CANVAS / "architecture/books/2/current.json").exists()
+    assert outside_book_number(project, 2) == outside
+    assert any("books/2/develop" in item for item in log["writes"])
+
+    completed = complete_initial_book_with_owner(project)
+    assert completed["status"] == "ready"
+    record_path = project / ".auteur/beginner/studio/canvases" / CANVAS / "architecture/books/2/current.json"
+    assert json.loads(record_path.read_text(encoding="utf-8"))["book_number"] == 2
+    page.locator(q("book-check:2")).click()
+    page.wait_for_function("document.querySelector('[data-key=\"book-note:2\"]')?.textContent.includes('created a noncanonical')", timeout=10000)
+    folio = page.evaluate(FOLIO)
+    note = page.locator(q("book-note:2")).inner_text()
+    assert "noncanonical Book proposal" in note, {"note": note, "folio": folio}
+    assert "not accepted" in note.lower()
+    assert page.locator(q("book-review:2")).count() == 0
+    assert page.locator(q("book-apply:2")).count() == 0
+    assert outside_book_number(project, 2) == outside
+
+    env = dict(os.environ, PYTHONPATH=str(REPO / "src"), PYTHONUTF8="1")
+    resumed = subprocess.run(
+        [sys.executable, "-m", "auteur.series.working_book_architecture", "--project", str(project),
+         "--canvas", CANVAS, "book-resume", "--book", "2"],
+        capture_output=True, text=True, encoding="utf-8", env=env, check=True,
+    )
+    packet = json.loads(resumed.stdout)
+    assert packet["freshness"] == "ready" and packet["revision"]["number"] == 0
+    assert packet["artifact"]["book_number"] == 2
+    assert not log["errors"]
 
 
 def test_the_ordinary_studio_never_asks_for_books(browser, served):

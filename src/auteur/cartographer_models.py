@@ -41,6 +41,21 @@ class ArcDirective(BaseModel):
     )
 
 
+class AcceptedArcMilestone(BaseModel):
+    character: str
+    milestone: str
+
+
+class AcceptedPriorChapter(BaseModel):
+    """Compact, accepted continuity evidence supplied to the next Chapter plan."""
+
+    chapter_index: int
+    summary: str
+    arc_advancements: list[str] = Field(default_factory=list)
+    milestones_touched: list[AcceptedArcMilestone] = Field(default_factory=list)
+    estimated_tension: int | None = None
+
+
 class PlanningCall(BaseModel):
     """Everything the Cartographer needs for one planning call. No hidden state."""
 
@@ -102,6 +117,7 @@ class PlanningCall(BaseModel):
     tension_target: int | None
     tension_target_label: str | None
     recent_tension_scores: list[int]
+    accepted_prior_chapters: list[AcceptedPriorChapter] = Field(default_factory=list)
 
     # Theme
     thematic_beat: str
@@ -109,7 +125,11 @@ class PlanningCall(BaseModel):
 
     @classmethod
     def for_chapter(
-        cls, blueprint: StoryBlueprint, chapter_index: int
+        cls,
+        blueprint: StoryBlueprint,
+        chapter_index: int,
+        *,
+        accepted_prior_chapters: list[AcceptedPriorChapter] | None = None,
     ) -> Self:
         if chapter_index < 1 or chapter_index > (
             blueprint.structure.estimated_chapters or 0
@@ -156,6 +176,7 @@ class PlanningCall(BaseModel):
             tension_target=tension.score if tension else None,
             tension_target_label=tension.label if tension else None,
             recent_tension_scores=blueprint.tension_waveform.recent(3),
+            accepted_prior_chapters=accepted_prior_chapters or [],
             thematic_beat=blueprint.theme.central_question,
         )
 

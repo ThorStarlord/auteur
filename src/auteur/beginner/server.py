@@ -78,7 +78,7 @@ from .studio_architecture_inquiry import (
 from .studio_mentor import complete_mentor, prepare_mentor, project_mentor
 from .studio_realization import (
     apply_realization_review, complete_realization, prepare_realization, project_realization,
-    realization_proposal_source, literary_context,
+    realization_proposal_source, literary_context, historical_literary_sources, literary_source_fingerprints,
 )
 from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
@@ -86,7 +86,7 @@ from .studio_architecture_question_projection import project_architecture_questi
 from .studio_series_context import project_series_context
 from .studio_book_development import (
     apply_book_revision, book_number_from_path, complete_book_revision, prepare_book_revision,
-    preview_book_scope, project_book_development,
+    prepare_initial_book_development, preview_book_scope, project_book_development,
 )
 from .workspace_index import list_workspace_summaries
 from .projections import WorkspaceProjection
@@ -557,7 +557,14 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 )
                 return
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "quick-draft"]:
-                self._send_json(200, project_quick_draft_session(self.project_root, parts[3]))
+                projection = project_quick_draft_session(self.project_root, parts[3])
+                source = (projection["draft"].get("backend_request") or {}).get("literary_source")
+                if source is not None:
+                    try:
+                        projection["historical_sources"] = historical_literary_sources(self.project_root, source)
+                    except (OSError, ValueError, KeyError, TypeError, BeginnerPersistenceError, BeginnerConcurrencyError):
+                        projection["literary_source_unavailable"] = True
+                self._send_json(200, projection)
                 return
             if (
                 len(parts) == 5
@@ -853,12 +860,14 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     raise BeginnerRequestError(404, "working canvas not found") from exc
                 return
             if (len(parts) == 8 and parts[:4] == ["api", "beginner", "studio", "canvases"]
-                    and parts[5] == "books" and parts[7] in {"prepare", "host-agent-response", "apply"}):
+                    and parts[5] == "books" and parts[7] in {"develop", "prepare", "host-agent-response", "apply"}):
                 # The Working Book owner prepares, validates and applies; the Studio only relays.
                 payload = self._read_json()
                 try:
                     number = book_number_from_path(parts[6])
-                    if parts[7] == "prepare":
+                    if parts[7] == "develop":
+                        self._send_json(202, prepare_initial_book_development(self.project_root, parts[4], number, payload))
+                    elif parts[7] == "prepare":
                         self._send_json(202, prepare_book_revision(self.project_root, parts[4], number, payload))
                     elif parts[7] == "apply":
                         self._send_json(200, apply_book_revision(self.project_root, parts[4], number, payload))
@@ -1019,14 +1028,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     )
                 try:
                     if backend == "host-agent":
+                        context = literary_context(
+                            CanvasStore(self.project_root, source["canvas_id"]),
+                            source["item_id"], source["revision"],
+                        ) if source else None
                         prepared = prepare_quick_draft_host_agent_request(
                             premise,
                             first_scene,
                             complete_story=story,
-                            literary_context=literary_context(
-                                CanvasStore(self.project_root, source["canvas_id"]),
-                                source["item_id"], source["revision"],
-                            ) if source else None,
+                            literary_context=context,
+                            literary_source=literary_source_fingerprints(context) if context else None,
                             reader_experience=reader_experience,
                             project_root=self.project_root,
                         )

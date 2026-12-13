@@ -404,6 +404,7 @@ def prepare_quick_draft_host_agent_request(
     reader_experience: str = "",
     complete_story: bool = False,
     literary_context: dict | None = None,
+    literary_source: dict | None = None,
     project_root: Path = Path("."),
 ) -> QuickDraftHostAgentRequest:
     """Prepare a Quick Draft request for the active host coding agent.
@@ -463,6 +464,7 @@ def prepare_quick_draft_host_agent_request(
                 draft_status="awaiting_host_agent",
                 backend_request={
                     "file": request_path.name,
+                    **({"literary_source": literary_source} if literary_source else {}),
                     "request_id": request.request_id,
                     "request_sha256": request.request_sha256,
                 },

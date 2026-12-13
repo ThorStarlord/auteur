@@ -198,15 +198,44 @@ class TestGenerateSubordinateThreads:
         assert len(arc_threads) >= 1
         assert "Kael" in arc_threads[0].name
 
-    def test_generates_relationship_arcs_for_primary_pairs(self, blueprint: StoryBlueprint) -> None:
-        forces = synthesize_structural_forces(blueprint)
-        assert forces is not None
+    def test_character_arc_want_handles_full_change_sentence(self, blueprint: StoryBlueprint) -> None:
+        forces = StructuralForcesSynthesis(
+            want="the protagonist seeks redemption",
+            resistance="The past will not release its grip",
+            conflict="Facing the past shatters the present illusion",
+            stakes="Identity and peace",
+            change="The protagonist learns to name the truth before acting",
+            rationale="Test.",
+        )
         main = generate_main_thread(blueprint, forces)
         threads = generate_subordinate_threads(blueprint, forces, main)
+        arc = next(t for t in threads if t.thread_type == ThreadType.CHARACTER_ARC)
+        assert arc.want == (
+            "Kael wants their choices to lead toward this change: "
+            "The protagonist learns to name the truth before acting"
+        )
+        assert "wants to the protagonist" not in arc.want
+
+    def test_generates_relationship_arcs_for_primary_pairs(self, blueprint: StoryBlueprint) -> None:
+        data = deepcopy(_MINIMAL_BLUEPRINT_DATA)
+        data["characters"].append({
+            "name": "Reva",
+            "role": "deuteragonist",
+            "arc_type": "growth",
+            "arc_start_percentage": 0,
+            "arc_end_percentage": 100,
+        })
+        relationship_blueprint = StoryBlueprint.model_validate(data)
+        forces = synthesize_structural_forces(relationship_blueprint)
+        assert forces is not None
+        main = generate_main_thread(relationship_blueprint, forces)
+        threads = generate_subordinate_threads(relationship_blueprint, forces, main)
         rel_threads = [t for t in threads if t.thread_type == ThreadType.RELATIONSHIP_ARC]
         assert len(rel_threads) >= 1
         rivalry_threads = [t for t in rel_threads if "rivalry" in t.name]
         assert len(rivalry_threads) >= 1
+        assert all("Relationship relationship" not in thread.rationale for thread in rel_threads)
+        assert any("The relationship between" in thread.rationale for thread in rel_threads)
 
     def test_generates_thematic_echo(self, blueprint: StoryBlueprint) -> None:
         forces = synthesize_structural_forces(blueprint)
