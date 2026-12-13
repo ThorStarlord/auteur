@@ -1,6 +1,11 @@
 """Integration and unit tests for auteur state CLI commands."""
 
 import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
 import pytest
 import yaml
 from pydantic import BaseModel
@@ -68,6 +73,24 @@ def test_state_check_empty_blueprint(test_project, capsys):
     assert artifact_path.exists()
     report = json.loads(artifact_path.read_text(encoding="utf-8"))
     assert len(report["diagnostics"]) > 0
+
+
+def test_state_check_runs_with_cp1252_console(test_project):
+    source = Path(__file__).resolve().parents[1] / "src"
+    env = dict(os.environ, PYTHONPATH=str(source), PYTHONIOENCODING="cp1252")
+    env.pop("PYTHONUTF8", None)
+    code = "from auteur.cli import main; import sys; sys.exit(main(sys.argv[1:]))"
+    result = subprocess.run(
+        [sys.executable, "-c", code, "state", "check", str(test_project)],
+        capture_output=True,
+        text=True,
+        encoding="cp1252",
+        env=env,
+    )
+
+    assert result.returncode == 4, result.stderr
+    assert "Story State Report" in result.stdout
+    assert "+---" in result.stdout
 
 
 def test_state_update_blueprint_success(test_project, capsys):

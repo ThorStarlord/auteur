@@ -5,25 +5,123 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any, Callable
 
+import yaml
 
 from auteur.bard import draft_chapter as bard_draft
 from auteur.bible import StoryBible
 from auteur.cartographer import render_cartographer_prompt
-from auteur.cartographer_models import PlanningCall
+from auteur.cartographer_models import AcceptedArcMilestone, AcceptedPriorChapter, PlanningCall
 from auteur.blueprint import StoryBlueprint
 from auteur.critic import CriticFinding, ValidationReport
 from auteur.critic.repair_writer import write_critic_proposals
+from auteur.expression import ChapterExpression, ChapterExpressionStore
 from auteur.llm import LLMClient, LLMRequest
 from auteur.llm.counting import _CountingClient
 from auteur.pipeline.extraction import extract_character_state_changes
 from auteur.pipeline.models import DraftResult, PlanResult
 from auteur.pipeline.parsing import _parse_outline_yaml
+from auteur.provenance import ArtifactStore, Lifecycle
+from auteur.project import Project
 from auteur.reasoning.draft_critics import register_draft_critics
 from auteur.reasoning.runtime import CriticRegistry, ReasoningRuntime, RuntimeRequest
 
 
 CARTOGRAPHER_TEMPERATURE = 0.4
 CARTOGRAPHER_MAX_TOKENS = 4000
+
+
+def _accepted_arc_advancements(
+    outline: dict[str, Any],
+) -> tuple[list[str], list[AcceptedArcMilestone]]:
+    result: list[str] = []
+    milestones: list[AcceptedArcMilestone] = []
+
+    def add(value: Any) -> None:
+        if isinstance(value, str) and value.strip():
+            result.append(value.strip())
+        elif isinstance(value, dict):
+            parts = [f"{key}: {item}" for key, item in value.items() if item is not None]
+            if parts:
+                result.append("; ".join(parts))
+            character = value.get("character")
+            milestone = value.get("milestone_touched")
+            if isinstance(character, str) and character.strip() and isinstance(milestone, str) and milestone.strip():
+                milestones.append(AcceptedArcMilestone(
+                    character=character.strip(),
+                    milestone=milestone.strip(),
+                ))
+
+    for item in outline.get("arc_pushes", []) or []:
+        add(item)
+    for item in outline.get("arc_advancements", []) or []:
+        add(item)
+    for scene in outline.get("scenes", []) or []:
+        if isinstance(scene, dict):
+            for item in scene.get("arc_advancements", []) or []:
+                add(item)
+    return result, milestones
+
+
+def _accepted_prior_chapters(project_path: Path, chapter_index: int) -> list[AcceptedPriorChapter]:
+    artifact_store = ArtifactStore(project_path)
+    expression_store = ChapterExpressionStore(project_path)
+    accepted: list[AcceptedPriorChapter] = []
+    for prior_index in range(1, chapter_index):
+        chapter_id = f"chapter_{prior_index:02d}"
+        outline_path = project_path / "chapters" / f"{prior_index:02d}" / "outline.yaml"
+        pointer_path = expression_store.chapter_dir(prior_index) / "accepted.yaml"
+        try:
+            outline_status = artifact_store.status(outline_path, "chapter_outline")
+            # ArtifactStore.status checks upstream dependencies; this also guards
+            # against edits to the accepted outline itself after its snapshot.
+            if (
+                outline_status.lifecycle is not Lifecycle.ACCEPTED
+                or outline_status.health != "valid"
+                or outline_status.freshness != "fresh"
+                or outline_status.content_hash != artifact_store.content_hash(outline_path)
+            ):
+                continue
+            outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+            if not isinstance(outline, dict):
+                continue
+            summary = outline.get("chapter_summary")
+            if not isinstance(summary, str) or not summary.strip():
+                continue
+
+            if not pointer_path.is_file():
+                continue
+            pointer = ChapterExpression.model_validate(
+                yaml.safe_load(pointer_path.read_text(encoding="utf-8"))
+            )
+            if (
+                pointer.lifecycle is not Lifecycle.ACCEPTED
+                or pointer.source_chapter.get("artifact_id") != chapter_id
+            ):
+                continue
+            stored = expression_store.inspect(pointer.artifact_id)
+            if stored.model_dump(mode="json") != pointer.model_dump(mode="json"):
+                continue
+            expression_status = expression_store.status(pointer.artifact_id)
+            if (
+                expression_status["lifecycle"] != Lifecycle.ACCEPTED.value
+                or expression_status["health"] != "valid"
+                or expression_status["freshness"] != "fresh"
+            ):
+                continue
+
+            tension = outline.get("estimated_chapter_tension")
+            arc_advancements, milestones_touched = _accepted_arc_advancements(outline)
+            accepted.append(AcceptedPriorChapter(
+                chapter_index=prior_index,
+                summary=summary.strip(),
+                arc_advancements=arc_advancements,
+                milestones_touched=milestones_touched,
+                estimated_tension=tension if isinstance(tension, int) and 1 <= tension <= 10 else None,
+            ))
+        except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError):
+            # Unavailable or malformed earlier evidence cannot be treated as accepted continuity.
+            continue
+    return accepted
 
 # Lazy-global ReasoningRuntime, initialised on first use.
 _REASONING_RUNTIME: ReasoningRuntime | None = None
@@ -135,8 +233,27 @@ class PipelineRunner:
         self.bible = bible
         self._reasoning_runtime = reasoning_runtime
 
-    def plan_chapter(self, chapter_index: int) -> PlanResult:
-        call = PlanningCall.for_chapter(self.blueprint, chapter_index)
+    def plan_chapter(
+        self,
+        chapter_index: int,
+        *,
+        project: Project | Path | str | None = None,
+    ) -> PlanResult:
+        prior_chapters: list[AcceptedPriorChapter] = []
+        if project is not None:
+            project_record = Project.load(Path(project)) if isinstance(project, (str, Path)) else project
+            if not isinstance(project_record, Project):
+                raise TypeError("project must be a Project or a project directory path")
+            if project_record.blueprint.model_dump(mode="json") != self.blueprint.model_dump(mode="json"):
+                raise ValueError("project Blueprint does not match the planning Blueprint")
+            prior_chapters = _accepted_prior_chapters(
+                Path(project_record.path), chapter_index,
+            )
+        call = PlanningCall.for_chapter(
+            self.blueprint,
+            chapter_index,
+            accepted_prior_chapters=prior_chapters,
+        )
         system, user = render_cartographer_prompt(call)
         return PlanResult(call=call, system_prompt=system, user_message=user)
 
@@ -163,7 +280,7 @@ class PipelineRunner:
         counted_llm = _CountingClient(llm)
 
         if initial_outline is None:
-            plan = self.plan_chapter(chapter_index)
+            plan = self.plan_chapter(chapter_index, project=project)
             cart_resp = counted_llm.complete(LLMRequest(
                 system=plan.system_prompt,
                 user=plan.user_message,

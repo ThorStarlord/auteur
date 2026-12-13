@@ -46,10 +46,10 @@ from auteur.series.vertical_slice_store import VerticalSliceStore
 from auteur.beginner.studio_architecture import _candidate, architecture_revision_chain, architecture_versions
 from auteur.series.working_book_architecture import (
     _digest as _book_digest, book_numbers, book_pending_state, book_project, book_requested_numbers,
-    book_series_references,
+    book_accepted_series_history, book_develop_context, book_series_references,
 )
 
-SCHEMA = "studio-series-context/2"
+SCHEMA = "studio-series-context/3"
 SERIES_PLAN_PATH = "series_identity.yaml"
 NO_LINK = (
     "Nothing in the working Architecture or in these plans records that they refer to each other. "
@@ -500,6 +500,53 @@ def _guarded(read, owner: str, label: str) -> dict[str, Any]:
         return {"owner": owner, "label": label, "state": "unreadable", "reason": _first_line(exc), "books": []}
 
 
+def _planned_books(root: Path, store: CanvasStore, direction: dict) -> list[dict[str, Any]]:
+    """Project explicit later-Book intent with exact owner currentness for a possible Studio entry action."""
+    if direction.get("state") in {"absent", "unreadable"}:
+        return []
+    vertical = VerticalSliceStore(root)
+    rows = []
+    for book in direction.get("books", []):
+        number = book.get("book_number")
+        if book.get("state") != "accepted" or not isinstance(number, int) or number <= 1:
+            continue
+        try:
+            intent = vertical.load_book_planning_intent(number)
+            if intent is None:
+                continue
+            path = vertical.book_planning_intent_path(number)
+            raw_hash = hashlib.sha256(path.read_bytes()).hexdigest()
+            history = book_accepted_series_history(store, number)
+            context = book_develop_context(store, number)
+        except Exception as exc:  # noqa: BLE001 - an unreadable planning record cannot open a construction action
+            rows.append({"book_number": number, "state": "blocked", "reason": _first_line(exc),
+                         "title": book.get("title"), "direction_source": book.get("source")})
+            continue
+        if context.get("state") != "request_open" and history.get("state") != "current":
+            context = {"state": "blocked", "reason": history.get("reason") or
+                       "Refresh the saved accepted Series context through the Series owner before continuing."}
+        if context.get("state") != "request_open" and book.get("freshness") != "current":
+            context = {"state": "blocked", "reason": "This Book Direction was accepted against an earlier Series Direction."}
+        rows.append({
+            "book_number": number,
+            "state": context.get("state", "blocked"),
+            "reason": context.get("reason"),
+            "title": book.get("title"),
+            "intent": intent.intent,
+            "relevance_refs": [ref.model_dump(mode="json") for ref in intent.relevance_refs],
+            "intent_source": {
+                "owner": "series_vertical_slice",
+                "path": path.relative_to(root).as_posix(),
+                "authority": "explicit_planning_intent_not_canon",
+                "content_hash": "sha256:" + raw_hash,
+            },
+            "direction_source": book.get("source"),
+            "history_sha256": history.get("snapshot_sha256"),
+            "expected_context": context.get("expected_context") if context.get("state") == "ready" else None,
+        })
+    return rows
+
+
 def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]:
     """Project the Book and Series plans this canvas and its project keep, read-only.
 
@@ -512,6 +559,11 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
     plan = _guarded(lambda: _series_plan(root), "series_identity", "Series plan")
     direction = _guarded(lambda: _series_direction(root), "series_vertical_slice", "Series and Book Directions")
     outcomes = _guarded(lambda: _series_outcomes(root), "series_vertical_slice", "Accepted Book outcomes")
+    def read_planned_books() -> dict[str, Any]:
+        books = _planned_books(root, store, direction)
+        return {"state": "available" if books else "absent", "books": books}
+
+    planned_books = _guarded(read_planned_books, "working_book_architecture", "Planned later Books")
     sources = [working, plan, direction, outcomes]
     available = [s for s in sources if s["state"] not in {"absent"}]
     fingerprint = json.dumps([
@@ -527,6 +579,9 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
           b.get("accepted_at"), b.get("accepted_by"))
          for b in outcomes.get("outcomes", [])],
         outcomes.get("state"), outcomes.get("reason"),
+        [(b.get("book_number"), b.get("state"), b.get("intent_source", {}).get("content_hash"),
+          b.get("direction_source", {}).get("content_hash"), b.get("history_sha256"), b.get("expected_context"),
+          b.get("reason")) for b in planned_books.get("books", [])],
     ], sort_keys=True)
     return {
         "schema": SCHEMA,
@@ -542,5 +597,5 @@ def project_series_context(project_root: Path, canvas_id: str) -> dict[str, Any]
         "available": bool(available),
         "version": "sha256:" + hashlib.sha256(fingerprint.encode("utf-8")).hexdigest(),
         "sources": {"working_books": working, "series_plan": plan, "series_direction": direction,
-                    "series_outcomes": outcomes},
+                    "series_outcomes": outcomes, "planned_books": planned_books},
     }

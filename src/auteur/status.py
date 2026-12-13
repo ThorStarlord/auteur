@@ -14,6 +14,7 @@ from typing import Any
 
 import yaml
 
+from auteur.expression.book import BookExpressionStore
 from auteur.publish import PublishError, PublishingSnapshot
 
 
@@ -130,9 +131,53 @@ def _artifact_status(path: Path) -> str:
     return f"{lifecycle}/{authority}"
 
 
+def _legacy_chapter_prose_status(project_root: Path, chapter_id: str) -> str:
+    """Report legacy Chapter prose separately from accepted Chapter Expression."""
+    chapter_dir = project_root / "chapters" / chapter_id
+    final_path = chapter_dir / "final.md"
+    if not final_path.is_file():
+        return "working" if any(chapter_dir.glob("draft_v*.md")) else "missing"
+
+    try:
+        chapter_index = int(chapter_id.removeprefix("chapter_"))
+    except ValueError:
+        return "unverified"
+
+    bible = _read_json(project_root / "bible.json") or {}
+    events = bible.get("events", [])
+    if not isinstance(events, list):
+        return "unverified"
+    manual_acceptances = [
+        event
+        for event in events
+        if isinstance(event, dict)
+        and event.get("chapter_index") == chapter_index
+        and isinstance(event.get("deltas"), dict)
+        and event["deltas"].get("manually_accepted") is True
+    ]
+    if not manual_acceptances:
+        return "unverified"
+    latest_acceptance = manual_acceptances[-1]
+    try:
+        current_hash = "sha256:" + hashlib.sha256(final_path.read_bytes()).hexdigest()
+    except OSError:
+        return "unverified"
+    return (
+        "accepted"
+        if latest_acceptance.get("accepted_content_sha256") == current_hash
+        else "unverified"
+    )
+
+
 def _chapter_status(project_root: Path, chapter_id: str) -> dict[str, Any]:
     """Gather status for a single chapter."""
-    result: dict[str, Any] = {"chapter_id": chapter_id, "expression": "missing", "reconciliation": "missing", "scenes": 0}
+    result: dict[str, Any] = {
+        "chapter_id": chapter_id,
+        "expression": "missing",
+        "prose": _legacy_chapter_prose_status(project_root, chapter_id),
+        "reconciliation": "missing",
+        "scenes": 0,
+    }
 
     for chap_dir in sorted(project_root.glob("chapters/*")):
         if not chap_dir.is_dir():
@@ -189,6 +234,7 @@ def _book_status(project_root: Path) -> dict[str, Any]:
         "latest_acceptance": None,
         "latest_completion": None,
         "accepted": False,
+        "proposal": None,
     }
 
     book_dir = project_root / "book" / "expression"
@@ -227,6 +273,48 @@ def _book_status(project_root: Path) -> dict[str, Any]:
             manuscripts = sorted(book_dir.glob("book_v*.md"))
             if manuscripts:
                 result["manuscript"] = f"exists ({manuscripts[-1].name})"
+
+    proposed_manifests = []
+    if book_dir.exists():
+        for path in book_dir.glob("book_v*.yaml"):
+            manifest = _read_yaml(path)
+            if not isinstance(manifest, dict):
+                continue
+            revision = manifest.get("revision")
+            if manifest.get("lifecycle") == "proposed" and type(revision) is int:
+                proposed_manifests.append((revision, path, manifest))
+
+    if proposed_manifests:
+        revision, manifest_path, manifest = max(
+            proposed_manifests, key=lambda item: item[0]
+        )
+        expression_id = manifest.get("book_expression_id")
+        try:
+            inspected = BookExpressionStore(project_root).inspect(expression_id)
+            freshness = inspected["freshness"]
+        except (
+            FileNotFoundError,
+            OSError,
+            AttributeError,
+            KeyError,
+            TypeError,
+            ValueError,
+            yaml.YAMLError,
+        ):
+            freshness = "unavailable"
+        manuscript_path = manifest_path.with_suffix(".md")
+        manuscript = manuscript_path.name if manuscript_path.exists() else "missing"
+        result["proposal"] = {
+            "expression_id": expression_id,
+            "revision": revision,
+            "freshness": freshness,
+            "manuscript": manuscript,
+        }
+        if not result["accepted"] and result["expression"] == "missing":
+            result["expression"] = f"proposed (rev {revision})"
+            result["manuscript"] = (
+                f"candidate ({manuscript})" if manuscript != "missing" else "missing"
+            )
 
     reconciliation_dir = _book_reconciliation_dir(project_root)
 
@@ -389,10 +477,13 @@ def _suggest_command(project_root: Path) -> str | None:
     if not has_accepted_chapters:
         for ch in chapter_dirs:
             if ch.is_dir():
+                if _legacy_chapter_prose_status(project_root, ch.name) == "accepted":
+                    continue
                 try:
                     return f"auteur draft {int(ch.name)} --project {project_root}"
                 except ValueError:
                     return f"auteur draft {ch.name} --project {project_root}"
+        return None
 
     book_acc = project_root / "book" / "expression" / "accepted.yaml"
     if not book_acc.exists():
@@ -544,12 +635,17 @@ def gather_status(project_root: Path) -> dict[str, Any]:
     # Compute chapter counts for stage status
     ch_accepted = 0
     ch_drafted = 0
+    chapters_with_content = 0
     if chapters:
         for ch in chapters:
             if isinstance(ch, dict):
-                if "accepted" in ch.get("expression", ""):
+                expression = ch.get("expression", "missing")
+                prose = ch.get("prose", "missing")
+                if expression != "missing" or prose != "missing":
+                    chapters_with_content += 1
+                if "accepted" in expression:
                     ch_accepted += 1
-                elif ch.get("expression", "missing") not in ("missing",):
+                elif expression != "missing":
                     ch_drafted += 1
 
     stages["structure"] = {
@@ -561,8 +657,8 @@ def gather_status(project_root: Path) -> dict[str, Any]:
         "detail": f"{scene_accepted} of {scene_total} scenes accepted" if scene_total > 0 else "no scenes",
     }
     stages["drafting"] = {
-        "complete": ch_drafted > 0 or ch_accepted > 0,
-        "detail": f"{ch_drafted + ch_accepted} chapters with content" if (ch_drafted + ch_accepted) > 0 else "no drafts",
+        "complete": chapters_with_content > 0,
+        "detail": f"{chapters_with_content} chapters with content" if chapters_with_content > 0 else "no drafts",
     }
     stages["reasoning"] = {
         "complete": False,
@@ -668,7 +764,10 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     # Blueprint
     bp_s = status.get("blueprint", {})
     if bp_s.get("status") == "present":
-        ch_count = bp_s.get("chapters", bp_s.get("chapter_count", "?"))
+        ch_count = bp_s.get(
+            "planned_chapters",
+            bp_s.get("chapters", bp_s.get("chapter_count", "?")),
+        )
         lines.append(f"\nBlueprint: published ({ch_count} chapters planned)")
         if bp_s.get("published"):
             lines.append(f"  Published: {bp_s['published']}")
@@ -702,19 +801,50 @@ def format_status(status: dict[str, Any], verbose: bool = False) -> str:
     chapters = status.get("chapters")
     if chapters:
         total = len(chapters)
-        accepted = sum(1 for ch in chapters if "accepted" in ch.get("expression", ""))
-        drafted = sum(1 for ch in chapters if ch.get("expression", "missing") not in ("missing", "accepted") and ch.get("expression") != "missing")
-        missing = sum(1 for ch in chapters if ch.get("expression", "missing") == "missing")
-        lines.append(f"\nChapters: {total} total ({accepted} accepted, {drafted} drafted, {missing} missing)")
+        expression_accepted = sum(
+            1 for ch in chapters if "accepted" in ch.get("expression", "")
+        )
+        expression_drafted = sum(
+            1
+            for ch in chapters
+            if ch.get("expression", "missing") != "missing"
+            and "accepted" not in ch.get("expression", "")
+        )
+        prose_accepted = sum(1 for ch in chapters if ch.get("prose") == "accepted")
+        prose_working = sum(
+            1 for ch in chapters if ch.get("prose") in {"working", "unverified"}
+        )
+        missing = sum(
+            1
+            for ch in chapters
+            if ch.get("expression", "missing") == "missing"
+            and ch.get("prose", "missing") == "missing"
+        )
+        lines.append(
+            f"\nChapters: {total} total ({expression_accepted} expression accepted, "
+            f"{expression_drafted} expression drafted, {prose_accepted} prose accepted, "
+            f"{prose_working} prose working or unverified, {missing} missing)"
+        )
         for ch in chapters:
             sc = ch.get("scenes", 0)
             expr = ch.get("expression", "missing")
+            prose = ch.get("prose", "missing")
             recon = ch.get("reconciliation", "not_started")
-            lines.append(f"  {ch['chapter_id']}:  {expr}, {sc} scenes, reconciliation: {recon}")
+            lines.append(
+                f"  {ch['chapter_id']}:  expression {expr}, prose {prose}, "
+                f"{sc} scenes, reconciliation: {recon}"
+            )
     # Book
     book = status.get("book", {})
     lines.append("\nBook:")
     lines.append(f"  Expression: {book.get('expression', 'missing')}")
+    proposal = book.get("proposal")
+    if isinstance(proposal, dict):
+        lines.append(
+            f"  Proposal: rev {proposal.get('revision', '?')} "
+            f"({proposal.get('freshness', 'unknown')}), candidate: "
+            f"{proposal.get('manuscript', 'missing')}"
+        )
     lines.append(f"  Acceptances: {book.get('acceptances', 0)}")
     if book.get("completions"):
         lines.append(f"  Completions: {book.get('completions', 0)}")

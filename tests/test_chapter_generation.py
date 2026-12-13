@@ -15,6 +15,8 @@ from auteur.expression import ChapterExpressionStore, ExpressionStore
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.project import Project
 from auteur.provenance import ArtifactStore
+from auteur.pipeline import PipelineRunner
+from auteur.llm import LLMResponse
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -128,19 +130,28 @@ def request_for(prepared):
     return load_host_agent_request(prepared.request_path)
 
 
-def accept_expression_chapter(root: Path, chapter_index: int, prose: str) -> Path:
+def accept_expression_chapter(
+    root: Path,
+    chapter_index: int,
+    prose: str,
+    *,
+    outline_overrides: dict | None = None,
+) -> Path:
     chapter_id = f"chapter_{chapter_index:02d}"
     scene_id = f"scene_{chapter_index:02d}_01"
     chapter_dir = root / "chapters" / f"{chapter_index:02d}"
     outline = chapter_dir / "outline.yaml"
     outline.parent.mkdir(parents=True, exist_ok=True)
-    outline.write_text(yaml.safe_dump({
+    outline_data = {
         "id": chapter_id,
         "chapter_id": chapter_id,
         "chapter_index": chapter_index,
         "chapter_summary": f"Carry the story through Chapter {chapter_index}.",
         "scenes": [scene_id],
-    }, sort_keys=False), encoding="utf-8")
+    }
+    if outline_overrides:
+        outline_data.update(outline_overrides)
+    outline.write_text(yaml.safe_dump(outline_data, sort_keys=False), encoding="utf-8")
     ArtifactStore(root).accept(outline, "chapter_outline")
 
     scene = chapter_dir / "scenes" / f"{scene_id}.yaml"
@@ -748,3 +759,132 @@ def test_generation_completion_reuses_legacy_current_chapter_directory(tmp_path,
     assert generation.complete_chapter_generation(
         root, 6, command_id="legacy", response_payload=response,
     ) == completed
+
+
+def test_cartographer_planning_uses_only_accepted_prior_chapter_context(tmp_path):
+    root = tmp_path / "planning-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    first_milestone = blueprint.characters[0].next_milestone().description
+    accept_expression_chapter(
+        root,
+        1,
+        "Accepted prose for Chapter 1.",
+        outline_overrides={
+            "chapter_summary": "Mara preserves the disputed measurement for a bounded comparison.",
+            "arc_pushes": ["Mara chooses evidence over an immediate repair."],
+            "arc_advancements": [{
+                "character": blueprint.characters[0].name,
+                "milestone_touched": first_milestone,
+                "delta_pct": 25,
+            }],
+            "estimated_chapter_tension": 4,
+        },
+    )
+
+    draft_outline = root / "chapters" / "02" / "outline.yaml"
+    draft_outline.parent.mkdir(parents=True, exist_ok=True)
+    draft_outline.write_text(
+        "chapter_index: 2\nchapter_summary: An unaccepted draft beat.\nscenes: []\n",
+        encoding="utf-8",
+    )
+    runner = PipelineRunner(blueprint)
+    before = blueprint.model_dump(mode="json")
+
+    plan = runner.plan_chapter(3, project=root)
+
+    assert "ACCEPTED PRIOR CHAPTERS" in plan.user_message
+    assert "Mara preserves the disputed measurement" in plan.user_message
+    assert "Mara chooses evidence over an immediate repair." in plan.user_message
+    assert "Accepted estimate: 4/10 (not a realized measurement)" in plan.user_message
+    assert "accepted outline history records this milestone as touched in Chapter 1" in plan.user_message
+    assert "Preserve the authored percentage." in plan.user_message
+    assert "An unaccepted draft beat." not in plan.user_message
+    assert blueprint.model_dump(mode="json") == before
+
+
+def test_cartographer_planning_omits_stale_or_pointer_mismatched_chapters(tmp_path):
+    root = tmp_path / "planning-book"
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    Project.init(root, blueprint)
+    accept_expression_chapter(root, 1, "Accepted prose for Chapter 1.")
+    accept_expression_chapter(root, 2, "Accepted prose for Chapter 2.")
+
+    stale_outline = root / "chapters" / "01" / "outline.yaml"
+    stale_data = yaml.safe_load(stale_outline.read_text(encoding="utf-8"))
+    stale_data["chapter_summary"] = "A post-acceptance edit that requires review."
+    stale_outline.write_text(yaml.safe_dump(stale_data), encoding="utf-8")
+
+    pointer = root / "chapters" / "02" / "expression" / "accepted.yaml"
+    pointer_data = yaml.safe_load(pointer.read_text(encoding="utf-8"))
+    pointer_data["artifact_id"] = "chapter_02:expression_v999"
+    pointer.write_text(yaml.safe_dump(pointer_data), encoding="utf-8")
+
+    plan = PipelineRunner(blueprint).plan_chapter(3, project=root)
+
+    assert "ACCEPTED PRIOR CHAPTERS" not in plan.user_message
+    assert "Carry the story through Chapter 1." not in plan.user_message
+    assert "Carry the story through Chapter 2." not in plan.user_message
+
+
+def test_draft_pipeline_passes_project_continuity_to_cartographer(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    project = Project.init(tmp_path / "planning-book", blueprint)
+    accept_expression_chapter(
+        project.path,
+        1,
+        "Accepted prose for Chapter 1.",
+        outline_overrides={
+            "chapter_summary": "The first Chapter establishes the disputed measurement.",
+        },
+    )
+
+    class CaptureClient:
+        request = None
+
+        def complete(self, request):
+            self.request = request
+            return LLMResponse(
+                text="conflict_report: Planning test stops before drafting.",
+                input_tokens=0,
+                output_tokens=1,
+            )
+
+    client = CaptureClient()
+    result = PipelineRunner(blueprint, bible=project.bible).draft_chapter(
+        2, llm=client, project=project,
+    )
+
+    assert result.conflict_report == "Planning test stops before drafting."
+    assert client.request is not None
+    assert "The first Chapter establishes the disputed measurement." in client.request.user
+
+
+def test_cartographer_planning_without_project_keeps_legacy_blueprint_only_mode():
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+
+    plan = PipelineRunner(blueprint).plan_chapter(2)
+
+    assert "ACCEPTED PRIOR CHAPTERS" not in plan.user_message
+    assert "Recent planned target scores" in plan.user_message
+
+
+def test_plan_render_requires_project_to_own_the_supplied_blueprint(tmp_path, capsys):
+    from auteur.cli import main
+
+    blueprint = StoryBlueprint.from_yaml(ROOT / "examples" / "sample_blueprint.yaml")
+    root = tmp_path / "planning-book"
+    other = tmp_path / "other-book"
+    Project.init(root, blueprint)
+    Project.init(other, blueprint)
+    accept_expression_chapter(root, 1, "Accepted prose for Chapter 1.")
+
+    assert main([
+        "plan", "render", str(root / "blueprint.yaml"), "2", "--project", str(root),
+    ]) == 0
+    assert "Carry the story through Chapter 1." in capsys.readouterr().out
+
+    assert main([
+        "plan", "render", str(other / "blueprint.yaml"), "2", "--project", str(root),
+    ]) == 1
+    assert "project that owns the supplied blueprint" in capsys.readouterr().err
