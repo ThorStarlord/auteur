@@ -1,0 +1,274 @@
+{
+  "request_sha256": "e0055a751f701b4db99e6fa2fe29f5a176e3e7521d1918896a090b9a8d03ee36",
+  "source_sha256": "c7d35c09d8e363522580b7ec8e04c57ab37be62cd7e341f6715dc7b12b55471f",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A working speculative narrative in which a living host carries a garden according to its own needs. An intimate story thread asks which forms of care and belonging can travel, while allowing loss and exhilaration to remain together.",
+    "nodes": [
+      {
+        "id": "desired_experience",
+        "title": "Exhilaration with an ache of loss",
+        "category": "reader_experience",
+        "summary": "The author wants to feel the exhilaration of a living place changing and the ache of deciding what deserves to be carried forward.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "speculative_fiction",
+        "title": "Speculative fiction (working hypothesis)",
+        "category": "genre",
+        "summary": "A speculative mode may let ecological change act with agency; neither subgenre nor the literal mechanism is selected.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "ecological_change",
+        "title": "A garden carried by another life",
+        "category": "engine",
+        "summary": "A nonhuman living host carries part of a garden along its own needs and timing. People can accompany and care for it, but cannot decide its route or restore every former condition.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "continuity_choice",
+        "title": "What care can carry",
+        "category": "thread",
+        "summary": "People must choose which living forms, practices, memories, or obligations to carry with the host, knowing these cannot preserve the old place intact. The author has not chosen what matters most.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "adaptive_care",
+        "title": "Care without possession",
+        "category": "theme",
+        "summary": "A provisional thematic interpretation: care may mean responding to another life and allowing a beloved form to change, rather than owning or restoring it.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "finite_transformation",
+        "title": "One complete change of home",
+        "category": "structure",
+        "summary": "A finite progression meets the host on its own terms, confronts a consequential choice about continuity, and inhabits a changed relation to home. This is a complete Book possibility, not a repeating migration formula.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "sensory_attention",
+        "title": "Living movement made tangible",
+        "category": "aesthetic",
+        "summary": "Let movement appear through changing texture, scent, sound, growth, and practical disruption before anyone explains what the change means.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "intimate_story_thread",
+        "title": "An intimate bond under change",
+        "category": "thread",
+        "summary": "The author wants an intimate relationship at the center. How people differ in what they call home, and what they decide to carry, remains open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "situated_home",
+        "title": "Home as an ongoing relation",
+        "category": "theme",
+        "summary": "A working possibility: belonging may persist through practices and mutual care even when the original place cannot be retained.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "host-shapes-continuity",
+        "source": "ecological_change",
+        "target": "continuity_choice",
+        "function": "Sets the conditions of what can travel"
+      },
+      {
+        "id": "relationship-faces-choice",
+        "source": "intimate_story_thread",
+        "target": "continuity_choice",
+        "function": "Makes continuity consequential between people"
+      },
+      {
+        "id": "choice-expresses-care",
+        "source": "continuity_choice",
+        "target": "adaptive_care",
+        "function": "Makes care consequential"
+      },
+      {
+        "id": "care-shapes-experience",
+        "source": "adaptive_care",
+        "target": "desired_experience",
+        "function": "Holds loss with exhilaration"
+      },
+      {
+        "id": "sensory-makes-change-felt",
+        "source": "sensory_attention",
+        "target": "desired_experience",
+        "function": "Makes living change tangible"
+      },
+      {
+        "id": "home-survives-change",
+        "source": "situated_home",
+        "target": "adaptive_care",
+        "function": "Gives care a changed place to inhabit"
+      },
+      {
+        "id": "genre-literalizes-ecology",
+        "source": "speculative_fiction",
+        "target": "ecological_change",
+        "function": "Allows a living host to set terms"
+      }
+    ],
+    "phases": [
+      {
+        "id": "meet_the_host",
+        "title": "Meet a life already in motion",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [],
+        "genre_activations": [],
+        "reader_experience": "Wonder at a living system that does not wait for human interpretation",
+        "aesthetic": null,
+        "narrative_function": "Let the host and the carried garden show their own needs through sensory encounter and practical consequence before people decide what they mean.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "decide_what_travels",
+        "title": "Choose what can travel",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [],
+        "genre_activations": [],
+        "reader_experience": "Tenderness and friction as people discover that care cannot preserve everything",
+        "aesthetic": null,
+        "narrative_function": "Make the continuity choice affect an intimate story thread and the host, while leaving the author to choose which losses and obligations matter.",
+        "transition": null,
+        "parallel_with": []
+      },
+      {
+        "id": "inhabit_a_changed_home",
+        "title": "Inhabit a changed home",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [],
+        "genre_activations": [],
+        "reader_experience": "Bittersweet exhilaration in a bond that continues without restoring the former place",
+        "aesthetic": null,
+        "narrative_function": "Pay off the choice through a changed practice or relation; preserve a concrete absence so adaptation does not cancel grief.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Which form of continuity would the author grieve losing most: a species, a place, a practice, a memory, or a relationship?",
+      "Should the ending leave exhilaration and grief unresolved together, or let one transform the other?",
+      "What does the intimate story thread ask of each person when the host moves on its own terms?",
+      "Which need or limit of the host should make human care difficult without turning the host into an obstacle?"
+    ],
+    "open_question_ids": [
+      "q-valued-continuity",
+      "q-emotional-culmination",
+      "q-relational-demand",
+      "q-host-need"
+    ],
+    "opportunities": [
+      {
+        "id": "reciprocal_ecology",
+        "title": "The host benefits from what it carries",
+        "why_it_matters": "A reciprocal dependence could make care mutual rather than a human rescue, while creating new obligations.",
+        "scope": "other",
+        "relationship": "deepens",
+        "artistic_potential": "The relationship between people and place could become materially reciprocal.",
+        "intention_fidelity": "Supports a living world with agency; the tradeoff is more ecological complexity.",
+        "requires_author_decision": true,
+        "provisional_primary": false
+      },
+      {
+        "id": "uneven_departure",
+        "title": "Not everyone can accompany the host",
+        "why_it_matters": "A departure that separates people could make the meaning of carrying forward relational rather than purely ecological.",
+        "scope": "relationship",
+        "relationship": "deepens",
+        "artistic_potential": "An intimate bond could persist through distance and changed practice.",
+        "intention_fidelity": "Could intensify the requested ache; the tradeoff is a sharper interpersonal conflict.",
+        "requires_author_decision": true,
+        "provisional_primary": false
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "host_has_its_own_timing",
+        "interpretation": "For this working alternative, the host moves according to needs that people cannot schedule. This gives the nonhuman world agency; its species, route, and timing remain undecided.",
+        "affects": [
+          "ecological_change"
+        ],
+        "consequences": "People must respond to the host rather than treating it as transport or scenery.",
+        "alternative": "The host could move in response to human tending, giving people more influence but less independent agency.",
+        "author_decision_required": true
+      },
+      {
+        "id": "continuity_is_not_restoration",
+        "interpretation": "I interpret carrying forward as preserving selected living practices or relationships, not rebuilding the former garden elsewhere.",
+        "affects": [
+          "continuity_choice",
+          "adaptive_care",
+          "situated_home"
+        ],
+        "consequences": "Some loss remains visible after the choice, so an adapted home cannot erase the original absence.",
+        "alternative": "The carried garden could nearly restore the former place, making the story more consoling and less about selective continuity.",
+        "author_decision_required": true
+      }
+    ],
+    "emotion_targets": [
+      {
+        "id": "joy_of_living_change",
+        "emotion": "joy",
+        "role": "primary",
+        "intended_effect": "Exhilaration at a living system changing beyond a human design.",
+        "eliciting_condition": "The system changes in ways that open possibilities as well as impose costs.",
+        "aesthetic_strategy": "Use sensory, specific changes in growth and movement before explaining their significance.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "sadness_of_selective_continuity",
+        "emotion": "sadness",
+        "role": "supporting",
+        "intended_effect": "An ache for a beloved form that cannot be carried unchanged.",
+        "eliciting_condition": "A choice preserves some continuity while leaving a meaningful part behind.",
+        "aesthetic_strategy": "Let the absent form remain visible in the changed practice instead of resolving grief with a lesson.",
+        "provenance": "agent_proposed"
+      }
+    ],
+    "complex_emotions": [],
+    "genre_contracts": [
+      {
+        "genre_node_id": "speculative_fiction",
+        "role": "governing",
+        "emotion_target_ids": [
+          "joy_of_living_change",
+          "sadness_of_selective_continuity"
+        ],
+        "complex_emotion_ids": [],
+        "trope_functions": [
+          "A home whose living conditions change before its inhabitants decide what to do",
+          "Care as adaptation rather than restoration"
+        ],
+        "narrative_engine": "Ecological change limits what can remain intact; people make selective choices that alter their relationship with the living world.",
+        "structural_pattern": "One finite transformation from encounter, through consequential selection, to changed continuance; no recurring mystery or sequel mechanism is required.",
+        "aesthetic_strategies": [
+          "Sensory attention to growth and decay",
+          "Human interpretation remains provisional beside nonhuman processes"
+        ],
+        "payoff_expectations": [
+          "A chosen continuity appears in changed form while something valued remains genuinely absent."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "design_guidance_sha256": "bd5bf1c7e075936ed39818a9fc9fc196380ea9ecbd5aae479b5fd3ba9967f71c"
+}

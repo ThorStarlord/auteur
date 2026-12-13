@@ -1,0 +1,44 @@
+﻿{
+  "schema_version": 2,
+  "summary": "A desire-led speculative narrative where a living ecology changes on its own terms and a finite choice about continuity lets exhilaration and loss remain together. The source of movement is still open.",
+  "nodes": [
+    {"id":"desired_experience","title":"Exhilaration with an ache of loss","category":"reader_experience","summary":"The author wants to feel the exhilaration of a living place changing and the ache of deciding what deserves to be carried forward.","scope":"whole_story"},
+    {"id":"speculative_fiction","title":"Speculative fiction (working hypothesis)","category":"genre","summary":"A speculative mode may let ecological change act with agency; neither subgenre nor the literal mechanism is selected.","scope":"whole_story"},
+    {"id":"ecological_change","title":"A changing living system","category":"engine","summary":"A living system changes on a timescale it does not control. People can respond, but cannot restore every former condition. The source of movement remains open.","scope":"whole_story"},
+    {"id":"continuity_choice","title":"What is carried forward","category":"thread","summary":"Some forms of continuity can be carried through change, while others cannot remain intact. Which matter most is an open author choice.","scope":"whole_story"},
+    {"id":"adaptive_care","title":"Care that allows change","category":"theme","summary":"A provisional thematic interpretation: care may preserve a relationship by adapting to change rather than restoring a beloved form.","scope":"whole_story"},
+    {"id":"finite_transformation","title":"One complete transformation","category":"structure","summary":"A finite progression encounters living change, makes a consequential continuity choice, and reaches a changed form of belonging. It need not repeat as a case pattern or continue as a Series.","scope":"whole_story"},
+    {"id":"sensory_attention","title":"Sensory attention to living change","category":"aesthetic","summary":"Make change legible through the material texture of growth, decay, movement and cultivation before explaining it abstractly.","scope":"whole_story"}
+  ],
+  "links": [
+    {"id":"ecology-forces-continuity","source":"ecological_change","target":"continuity_choice","function":"Changes what can continue"},
+    {"id":"choice-expresses-care","source":"continuity_choice","target":"adaptive_care","function":"Makes care consequential"},
+    {"id":"care-shapes-experience","source":"adaptive_care","target":"desired_experience","function":"Holds loss with exhilaration"},
+    {"id":"sensory-makes-change-felt","source":"sensory_attention","target":"desired_experience","function":"Makes living change tangible"},
+    {"id":"genre-literalizes-ecology","source":"speculative_fiction","target":"ecological_change","function":"Allows the living system to set terms"}
+  ],
+  "phases": [
+    {"id":"encounter_change","title":"Encounter change","order":1,"reader_experience":"Wonder at an active, changing living place","narrative_function":"Let the living system establish its own pace and terms before people interpret it."},
+    {"id":"choose_continuity","title":"Choose what continues","order":2,"reader_experience":"Tension and tenderness around what cannot all be kept","narrative_function":"Make the author's desired continuity concrete through competing costs, without assuming the choice yet."},
+    {"id":"inhabit_changed_form","title":"Inhabit a changed form","order":3,"reader_experience":"Bittersweet exhilaration in a continuing relationship with an altered world","narrative_function":"Pay off the choice through changed practice or relation, leaving a real absence visible."}
+  ],
+  "open_questions": [
+    "Should change come from migrating ground, a moving nonhuman host, or people carrying a garden practice between places?",
+    "Which form of continuity would the author grieve losing most: a species, a place, a practice, a memory, or a relationship?",
+    "Should the ending leave exhilaration and grief unresolved together, or let one transform the other?"
+  ],
+  "open_question_ids": ["q-source-of-movement","q-valued-continuity","q-emotional-culmination"],
+  "opportunities": [
+    {"id":"migrating_ground","title":"The ground itself travels","why_it_matters":"Movement is driven by the living environment rather than a human plan; the choice becomes how to remain in relation to land that cannot stay put.","scope":"other","relationship":"reinterprets","artistic_potential":"The world can feel active and indifferent at once.","intention_fidelity":"Strongly fits a desire for a living place that changes; the cost is less human control over the timing of change.","requires_author_decision":true},
+    {"id":"garden_host","title":"Another life carries the garden","why_it_matters":"The garden depends on a migrating living host, so its movement makes care reciprocal and requires humans to adapt to another life.","scope":"other","relationship":"reinterprets","artistic_potential":"The world has agency beyond human stewardship, and carrying forward becomes a relationship rather than possession.","intention_fidelity":"Fits the author's wish for a living place in motion; the cost is a more demanding interdependence.","requires_author_decision":true},
+    {"id":"carried_practice","title":"People carry the garden as practice","why_it_matters":"The ground can remain while people move; continuity is rebuilt from seeds, soil knowledge and shared habits rather than preserved as one place.","scope":"theme","relationship":"reinterprets","artistic_potential":"The story can distinguish a place from the practices that make it home.","intention_fidelity":"Fits the question of what deserves carrying; the cost is less wonder in a physically moving landscape.","requires_author_decision":true}
+  ],
+  "emotion_targets": [
+    {"id":"joy_of_living_change","emotion":"joy","role":"primary","intended_effect":"Exhilaration at a living system changing beyond a human design.","eliciting_condition":"The system changes in ways that open possibilities as well as impose costs.","aesthetic_strategy":"Use sensory, specific changes in growth and movement before explaining their significance.","provenance":"agent_proposed"},
+    {"id":"sadness_of_selective_continuity","emotion":"sadness","role":"supporting","intended_effect":"An ache for a beloved form that cannot be carried unchanged.","eliciting_condition":"A choice preserves some continuity while leaving a meaningful part behind.","aesthetic_strategy":"Let the absent form remain visible in the changed practice instead of resolving grief with a lesson.","provenance":"agent_proposed"}
+  ],
+  "genre_contracts": [
+    {"genre_node_id":"speculative_fiction","role":"governing","emotion_target_ids":["joy_of_living_change","sadness_of_selective_continuity"],"complex_emotion_ids":[],"trope_functions":["A home whose living conditions change before its inhabitants decide what to do","Care as adaptation rather than restoration"],"narrative_engine":"Ecological change limits what can remain intact; people make selective choices that alter their relationship with the living world.","structural_pattern":"One finite transformation from encounter, through consequential selection, to changed continuance; no recurring mystery or sequel mechanism is required.","aesthetic_strategies":["Sensory attention to growth and decay","Human interpretation remains provisional beside nonhuman processes"],"payoff_expectations":["A chosen continuity appears in changed form while something valued remains genuinely absent."]}
+  ],
+  "genre_interactions": []
+}

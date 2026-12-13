@@ -144,6 +144,24 @@ M0/M1 and M2/M3 integration may overlap; M4/M5 may exercise existing later-scope
 | M6 — Functional convergence | All above bounded capabilities may exist at different evidence levels | Reconcile C1–C12 against one exact integrated supported baseline, usable journeys and documented limitations. No essential unresolved target blocker. Explicitly label remaining maturity questions. | All obligations; not a declaration based on file count, merge, or tests alone. |
 | M7 — Progressive maturity | After bounded functional completion; knowledge and research can also grow earlier | Ongoing artistic domain depth, longer horizons, human usefulness, reliability, performance, real comparative advantage and richer workflow scope; evidence and support claims expand together. | No terminal exhaustion; separate deliberate version/support extensions. |
 
+### Selected M7 artistic development focus
+
+M7 develops the atelier's qualitative artistic capability and the creative value authors can realize through it. It uses the M6 support boundary as a foundation and does not add completion obligations to C1–C12.
+
+The developmental directions remain open areas for purposeful growth:
+
+- Understand an incompletely articulated creative desire and develop materially different story possibilities from it.
+- Transform narrative and literary material through source-aware alternatives that change consequence, emotional cost, or thematic meaning while preserving commitments the author keeps.
+- Develop characters and worlds with their own motives, needs, histories, and capacity to surprise the author.
+- Sustain thematic development across changing relationships, choices, and narrative horizons.
+- Carry the author's creative purpose through an integrated author-agent collaboration from possibility development into architecture, realized scenes, revision, and resumption.
+
+The first selected M7 undertaking is a finite speculative story about a moving garden. Its starting desire is exhilaration at a living world changing together with the ache of deciding what can be carried forward. A disposable Studio Architecture project surfaced three materially different carriers for the change; the simulated author selected a nonhuman host. The Architecture owner rejected a revision that crossed its abstract-thread boundary, so the working candidate was revised through that owner without creating character or relationship canon. A later Quick Draft journey carried the stated reader experience into a provisional scene request. The resulting 1,163-word scene makes the host's movement reveal new terrain and life, while leaving the companions' relationship and final choice open. It remains working, unreviewed, and unaccepted. The retained [moving-garden journey evidence](../qualification-evidence/m7-moving-garden-20261213/README.md) supports product discovery and review, not a claim of broad artistic effectiveness.
+
+The Quick Draft exercise exposed a concrete intent-loss boundary: its scaffold supplied a generic emotional target even when the author wanted a different experience. The bounded change in [PR #712](https://github.com/ThorStarlord/auteur/pull/712) carries optional reader experience through the existing Home, Studio, persistence, request, and handoff paths. The scaffold marks progression as not author-specified and identifies any schema default as provisional. The source change and one scene do not establish that Architecture context and Realization now form a complete creative journey; that remains a distinct integration question if later meaningful use warrants it.
+
+Book 13, *The Pale Stripe* (retained in [#703](https://github.com/ThorStarlord/auteur/pull/703)), is an artistic advance with a distinct choice about preserving a beloved imperfect object. It still uses the established anomaly-and-test mystery engine, so it is not the next meaningful differentiation target and does not warrant extending the Series for additional lifecycle evidence. Future work should be selected by the artistic capability or creative value it can change in actual work. No fixed manuscript length, Book count, genre coverage, comparative score, or new acceptance gate is introduced by this direction.
+
 ### Six development directions as coordinated streams
 
 | Stream | Primary milestone contribution | Cross-stream connection |

@@ -1,12 +1,24 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-6 exercised; C11 Studio Realization Check/Apply and Series journeys; Book reconciliation no-change path repaired; M6 remains open)
+**Last reconciled:** 2026-12-13 (preserved local M6 candidate independently reviewed; first code-only integration packages prepared; M7 artistic direction selected)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `0e0cf1148d7e0a0c815a61185154c8a86ab4eee2` (PR #697 merge; current development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `005e8edc132a70408d1cb81759a9ca1e3c50072a` (current development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
+
+## 2026-12-13 M6 candidate and M7 transition
+
+**Preserved M6 candidate:** `58f76b1eee1c8fe7a68cf97e339f249c45520120` remains an exact local integrated candidate on `codex/m6-integrated-candidate-20261211`; its C1–C12 reconciliation remains in that candidate's `STATUS.md`. The candidate is local and has not been pushed or merged. Its `src/` tree (`f2da6f24f54e654173ca81f527d3075a1f07c7c3`) and `tests/` tree (`3b8b035116f29662b9f1d2315ca264d821707988`) match both the original 47-commit code-only stack and the 50-commit semantic review stack. M6 is claimed at the defined bounded local support scope on that candidate, not on `main` and not as release qualification.
+
+**C5/C9/C11/C12 review:** an independent read-only review found no consequential deficiency within that claim ceiling. C5/C9 use the Dec 10 Book 11 cross-horizon case: the Working Book owner reviewed a source-bound alternative, preserved 27 unchanged elements, applied it only as `working_noncanonical`, left accepted Series bytes untouched, and resumed fresh at the exercised source `6c141cc4b0b10b4fee0be14dc7e220d86e18d49e`, an ancestor of the candidate. It is a developed subsequent Book direction, not accepted Book 11 prose. C11's served handoff and reload evidence and C12's exact-source/focused-validation records remain in the candidate. Human usability, independent artistic effectiveness, L3 regression, and release qualification are outside this M6 claim.
+
+**Code-only integration sequence:** [#710](https://github.com/ThorStarlord/auteur/pull/710) is the first semantic package (P01, exact head `153fbb626480799919be49256cf12b5c494b8a8e`). [#713](https://github.com/ThorStarlord/auteur/pull/713) is P02, stacked directly on P01 at `aa624e0dc2c3b5fca1bab7355c7927539ba52475`. P03, “Carry accepted continuity into Chapter planning,” is next after P02. These review packages make the candidate recoverable without making the evidence-heavy [#703](https://github.com/ThorStarlord/auteur/pull/703) draft an integration prerequisite. P02 must be replayed and its focused slice rerun if P01 integrates or `main` advances. No package has been merged by this checkpoint.
+
+**Studio report reconciliation:** [#711](https://github.com/ThorStarlord/auteur/pull/711) repairs inherited browser and Quick Draft freshness expectations and the Stage-B saved-focus assumption. The browser errors were reproduced on both `main` and the exact M6 candidate; the failing modules matched the inherited set. The Stage-B served Chromium journey passes with saved focus retained. These focused checks did not demonstrate a production defect in those boundaries or qualify the full Studio. [#708](https://github.com/ThorStarlord/auteur/pull/708) and its continuity follow-up [#709](https://github.com/ThorStarlord/auteur/pull/709) remain separate review candidates with unique contributions; no bulk disposition was made.
+
+**M7 direction:** develop qualitative artistic capability through meaningful authoring work. The selected first undertaking is a finite moving-garden speculative story, retained with its limits in [the construction journey evidence](docs/qualification-evidence/m7-moving-garden-20261213/README.md). The optional author-stated reader-experience handoff is implemented in [#712](https://github.com/ThorStarlord/auteur/pull/712). The M7 artistic focus is recorded in the existing [Product Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md); Book 13 does not warrant extending the Series solely for more lifecycle evidence.
 
 ## 2026-12-05 Product convergence — operational checkpoint
 
