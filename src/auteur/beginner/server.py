@@ -78,7 +78,7 @@ from .studio_architecture_inquiry import (
 from .studio_mentor import complete_mentor, prepare_mentor, project_mentor
 from .studio_realization import (
     apply_realization_review, complete_realization, prepare_realization, project_realization,
-    realization_proposal_source, literary_context,
+    realization_proposal_source, literary_context, historical_literary_sources, literary_source_fingerprints,
 )
 from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
@@ -557,7 +557,14 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 )
                 return
             if len(parts) == 4 and parts[:3] == ["api", "beginner", "quick-draft"]:
-                self._send_json(200, project_quick_draft_session(self.project_root, parts[3]))
+                projection = project_quick_draft_session(self.project_root, parts[3])
+                source = (projection["draft"].get("backend_request") or {}).get("literary_source")
+                if source is not None:
+                    try:
+                        projection["historical_sources"] = historical_literary_sources(self.project_root, source)
+                    except (OSError, ValueError, KeyError, TypeError, BeginnerPersistenceError, BeginnerConcurrencyError):
+                        projection["literary_source_unavailable"] = True
+                self._send_json(200, projection)
                 return
             if (
                 len(parts) == 5
@@ -1019,14 +1026,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     )
                 try:
                     if backend == "host-agent":
+                        context = literary_context(
+                            CanvasStore(self.project_root, source["canvas_id"]),
+                            source["item_id"], source["revision"],
+                        ) if source else None
                         prepared = prepare_quick_draft_host_agent_request(
                             premise,
                             first_scene,
                             complete_story=story,
-                            literary_context=literary_context(
-                                CanvasStore(self.project_root, source["canvas_id"]),
-                                source["item_id"], source["revision"],
-                            ) if source else None,
+                            literary_context=context,
+                            literary_source=literary_source_fingerprints(context) if context else None,
                             reader_experience=reader_experience,
                             project_root=self.project_root,
                         )

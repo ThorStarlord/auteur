@@ -3300,6 +3300,12 @@
       $("generation-status").textContent +=
         " This linked Quick Draft was requested with earlier scene inputs. Request another draft for your current edits.";
     }
+    if (projection.literary_source_unavailable) {
+      $("generation-status").textContent += " The original literary source could not be checked. Review this draft as historical.";
+    } else if (projection.historical_sources && projection.historical_sources.length) {
+      $("generation-status").textContent += " This draft uses earlier " + projection.historical_sources.join(" and ") +
+        ". Keep it for comparison or request a new draft with current context.";
+    }
     if (projection.draft_text) {
       $("generation-result").hidden = false;
       $("generated-prose").value = projection.draft_text;

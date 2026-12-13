@@ -424,6 +424,23 @@ def _intention_context(store: CanvasStore) -> tuple[list[dict], int]:
     return projected, len(provisional) - len(visible_provisional)
 
 
+def literary_source_fingerprints(context: dict) -> dict:
+    return {
+        "canvas_id": context["canvas_id"], "item_id": context["item_id"],
+        "prose": _digest(context["prior_prose"]),
+        "intentions": _digest([context["creative_intentions"], context["omitted_provisional_intention_count"]]),
+    }
+
+
+def historical_literary_sources(root: Path, recorded: dict) -> list[str]:
+    """Compare only material used by the draft. Linking itself advances the canvas revision."""
+    store = CanvasStore(root, recorded["canvas_id"])
+    current = literary_context(store, recorded["item_id"], store.load().revision)
+    live = literary_source_fingerprints(current)
+    return [label for key, label in (("prose", "saved prose"), ("intentions", "creative intentions"))
+            if live[key] != recorded[key]]
+
+
 def literary_context(store: CanvasStore, item_id: str, revision: int) -> dict:
     """Read one saved scene and its original proposal, even after later revisions."""
     with _FilesystemLock(store._path(".canvas.lock")):

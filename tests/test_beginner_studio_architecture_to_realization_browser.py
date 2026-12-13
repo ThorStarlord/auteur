@@ -296,6 +296,37 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         page.locator("#realization-copy").click()
         assert "Already copied" in page.locator("#status").inner_text()
         assert [item.title for item in store.load().items].count("Assembly after the storm") == 1
+
+        # Linked candidates survive subsequent source edits. Compare actual sources,
+        # since merely linking a request has already advanced the canvas revision.
+        from auteur.quick_draft import complete_quick_draft_host_agent_response
+        session = copied[0].quick_draft_session_id
+        url = f"http://127.0.0.1:{server.port}/api/beginner/quick-draft/{session}"
+        assert not page.request.get(url).json().get("historical_sources")
+        page.goto("about:blank")
+        current = store.load()
+        saved_item = next(row for row in current.items if row.id == copied[0].id)
+        store.apply("update-item", expected_revision=current.revision, command_id="new-prose",
+                    payload={"item": saved_item.model_copy(update={"content": "Grit on the benches."})
+                             .model_dump(mode="json")})
+        assert page.request.get(url).json()["historical_sources"] == ["saved prose"]
+        store.apply("create-item", expected_revision=store.load().revision, command_id="new-direction",
+                    payload={"item": {"id": "aim", "kind": "note", "title": "Cost",
+                                      "content": "Let the compromise hurt.", "intention_status": "active"},
+                             "position": {"x": 15, "y": 35}})
+        complete_quick_draft_host_agent_response(tmp_path, session, build_host_agent_response(
+            HostAgentRequest(**staged), "Earlier working prose.", runtime="browser-test", model="fixture",
+        ))
+        page.goto(f"http://127.0.0.1:{server.port}/studio.html?canvas=scene-bridge")
+        page.wait_for_function('!document.querySelector("#canvas-picker").disabled')
+        page.locator("#write").click()
+        page.locator("#refresh-draft").click()
+        page.wait_for_function(
+            'document.querySelector("#generation-status").textContent.includes("saved prose and creative intentions")'
+        )
+        assert page.locator("#generated-prose").input_value().strip() == "Earlier working prose."
+        assert (path / "scene_draft.md").read_text(encoding="utf8").strip() == "Earlier working prose."
+        assert len(quick_draft_requests) == 1
     finally:
         page.close()
         server.stop()
