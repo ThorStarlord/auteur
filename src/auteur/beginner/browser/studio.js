@@ -4276,7 +4276,7 @@
     $("expand-scene").setAttribute("aria-pressed", String(expanded));
     rememberFocus();
   });
-  ["scene-premise", "scene-intent"].forEach(function (field) {
+  ["scene-premise", "scene-intent", "scene-reader-experience"].forEach(function (field) {
     $(field).addEventListener("input", function () {
       var item = selected();
       if (item && item.kind === "scene" && item.quick_draft_session_id) {
