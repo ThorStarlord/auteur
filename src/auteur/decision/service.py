@@ -23,7 +23,7 @@ from auteur.decision.models import (
     AcceptancePreparation,
 )
 from auteur.decision.persistence import DecisionStore
-from auteur.impact.models import ImpactFinding, ImpactPreview
+from auteur.impact.models import ImpactFinding, ImpactPreview, ImpactSeverity
 from auteur.impact.persistence import ImpactStore
 from auteur.provenance.store import ArtifactStore
 from auteur.state_validity import ArtifactValidity
@@ -100,6 +100,8 @@ class DecisionWorkspaceService:
             # Decisions from impact findings
             impact_findings = self._load_impact_findings()
             for finding in impact_findings:
+                if finding.severity == ImpactSeverity.NONE:
+                    continue
                 decision = self._decision_from_impact_finding(finding)
                 if self._passes_filters(decision, chapter_index, readiness, stale, requires_author, bypass_low_priority):
                     decisions[decision.decision_id] = decision

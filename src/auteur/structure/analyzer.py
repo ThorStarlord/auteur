@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from auteur.blueprint import StoryBlueprint, EndingTone
+from auteur.blueprint import MainThread, StoryBlueprint, StoryThread, EndingTone
 from auteur.genre_packs.models import AdherencePosture
 from auteur.structure.diagnostics import (
     DiagnosticLayer,
@@ -1531,13 +1531,16 @@ def _add_layer9_resonance_diagnostics(
     # 1. Motif alignment — do motifs appear in the story engine or character data?
     motifs = blueprint.theme.motifs
     if motifs:
+        def thread_text(thread: MainThread | StoryThread) -> str:
+            parts = [thread.thematic_function]
+            for force_name in ("want", "resistance", "conflict", "stakes", "change"):
+                force = getattr(thread, force_name)
+                parts.append(force.author_text)
+                parts.extend(force.checkable_claims)
+            return " ".join(parts)
+
         engine_text = " ".join(
-            [
-                engine.main_thread.want.author_text,
-                engine.main_thread.change.author_text,
-                engine.main_thread.thematic_function,
-                *(t.thematic_function for t in engine.threads),
-            ]
+            thread_text(thread) for thread in [engine.main_thread, *engine.threads]
         ).casefold()
         char_text = " ".join(
             [c.name for c in blueprint.characters]

@@ -74,6 +74,44 @@ class TestEngineLifecycle:
         state = engine.analyze()
         assert isinstance(state.actions, list)
 
+    def test_impact_decision_ids_reopen_in_fresh_service(self, tmp_path):
+        project = tmp_path / "project"
+        (project / ".auteur").mkdir(parents=True)
+        identity = project / "story_identity.yaml"
+        blueprint = project / "blueprint.yaml"
+        identity.write_text("title: Test\ngenre: mystery\ncore_answer: first\n", encoding="utf-8")
+        blueprint.write_text("chapters:\n  chapter_01:\n    function: opening\n", encoding="utf-8")
+
+        from auteur.provenance import ArtifactStore
+        store = ArtifactStore(project)
+        store.accept(identity, "story_identity")
+        store.accept(blueprint, "blueprint")
+        identity.write_text("title: Test\ngenre: mystery\ncore_answer: changed\n", encoding="utf-8")
+
+        from auteur.decision.service import DecisionWorkspaceService
+        first_service = DecisionWorkspaceService(project)
+        first = first_service.list_decisions()
+        second = DecisionWorkspaceService(project).list_decisions()
+
+        assert first
+        assert [(item.target_artifact_id, item.decision_id) for item in first] == [
+            (item.target_artifact_id, item.decision_id) for item in second
+        ]
+        reopened = DecisionWorkspaceService(project).inspect(first[0].decision_id)
+        assert reopened.decision_id == first[0].decision_id
+
+    def test_no_change_impact_does_not_create_open_lifecycle_decision(self, project_root):
+        identity = project_root / "story_identity.yaml"
+        identity.write_text("title: Test\ngenre: mystery\n", encoding="utf-8")
+        from auteur.provenance import ArtifactStore
+        ArtifactStore(project_root).accept(identity, "story_identity")
+
+        from auteur.decision.service import DecisionWorkspaceService
+        decisions = DecisionWorkspaceService(project_root).list_decisions()
+
+        assert decisions == []
+        assert LifecycleService(project_root).summary().total_decisions == 0
+
 
 # =========================================================================
 # Workflow CLI with lifecycle

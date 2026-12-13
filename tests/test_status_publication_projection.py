@@ -6,8 +6,11 @@ from pathlib import Path
 import yaml
 
 from auteur.expression.book import BookExpressionStore
+from auteur.blueprint import StoryBlueprint
+from auteur.cli_handlers import handle_accept
 from auteur.publish import publish
-from auteur.status import _suggest_command, gather_status
+from auteur.project import Project
+from auteur.status import _suggest_command, format_status, gather_status
 from conftest import copy_bootstrap_template
 
 
@@ -144,6 +147,72 @@ def test_current_reconciliation_takes_precedence_over_legacy_completion(
     assert status["reconciliation"]["status"] == "inspected"
     assert status["stages"]["reconciliation"]["complete"] is False
     assert status["suggested_command"] is not None
+
+
+def test_status_reports_legacy_accepted_chapter_prose_without_claiming_expression(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "legacy-chapter-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_outline(
+        1,
+        {"chapter_summary": "A bounded test is proposed.", "estimated_chapter_tension": 3},
+    )
+    project.write_draft(1, 1, "The reference remained unknown.\n")
+
+    acceptance = handle_accept(Project.load(project_path), 1)
+    assert acceptance.is_success
+
+    status = gather_status(project_path)
+    chapter = status["chapters"][0]
+    assert chapter["expression"] == "missing"
+    assert chapter["prose"] == "accepted"
+    assert status["stages"]["realization"]["complete"] is False
+    assert status["stages"]["drafting"]["complete"] is True
+    assert status["suggested_command"] is None
+
+    output = format_status(status)
+    assert "prose accepted" in output
+    assert "expression missing" in output
+    assert f"{status['blueprint']['planned_chapters']} chapters planned" in output
+
+
+def test_status_does_not_treat_unowned_final_prose_as_accepted(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "unverified-final-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_final(1, "A file exists without an acceptance event.\n")
+
+    status = gather_status(project_path)
+
+    assert status["chapters"][0]["prose"] == "unverified"
+    assert status["stages"]["drafting"]["complete"] is True
+
+
+def test_status_does_not_reuse_old_acceptance_after_final_prose_changes(
+    tmp_path: Path,
+) -> None:
+    project_path = tmp_path / "changed-final-project"
+    blueprint = StoryBlueprint.from_yaml(
+        Path(__file__).parents[1] / "examples" / "sample_blueprint.yaml"
+    )
+    project = Project.init(project_path, blueprint)
+    project.write_draft(1, 1, "The accepted version.\n")
+    assert handle_accept(Project.load(project_path), 1).is_success
+    (project_path / "chapters" / "01" / "final.md").write_text(
+        "A later pipeline or file write replaced it.\n", encoding="utf-8"
+    )
+
+    status = gather_status(project_path)
+
+    assert status["chapters"][0]["prose"] == "unverified"
 
 
 def test_reconciliation_status_selects_latest_completion_by_timestamp(
