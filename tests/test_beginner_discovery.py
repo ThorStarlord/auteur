@@ -61,6 +61,18 @@ def test_design_context_marks_analysis_as_derived_not_canon() -> None:
     assert "erotic betrayal melodrama" in generation_request.system.casefold()
 
 
+def test_design_context_carries_author_genre_guidance_without_accepting_it() -> None:
+    client = HybridStoryDiscoveryClient()
+    StoryDiscoveryRecommender(client=client).recommend(
+        premise=HYBRID_MYSTERY_PREMISE,
+        analysis=HYBRID_ANALYSIS,
+        guidance_genre="mystery",
+    )
+    generation_request = client.calls[0]
+    assert '"genre": "mystery"' in generation_request.system.casefold()
+    assert "author-supplied guidance / not accepted identity" in generation_request.system.casefold()
+
+
 def test_deterministic_discovery_offers_distinct_directions_without_a_recommendation() -> None:
     from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
     from auteur.beginner.discovery import DeterministicDiscoveryRecommender
@@ -108,6 +120,24 @@ def test_deterministic_discovery_preserves_the_supplied_premise_in_each_directio
         for direction in result.directions
     }
     assert len(proposed_actions) >= 2
+
+
+def test_deterministic_discovery_uses_guidance_genre_for_generic_identity_candidates() -> None:
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery import DeterministicDiscoveryRecommender
+
+    premise = "Before the winter ferry launches, Lysa must discover who altered the harbor wind chart."
+    analysis = DeterministicArchitectureAnalyzer().analyze(premise=premise, source_provenance=())
+    result = DeterministicDiscoveryRecommender().recommend(
+        premise=premise,
+        analysis=analysis,
+        guidance_genre="mystery",
+    )
+
+    assert all(
+        direction.identity_candidate.story_type.genre.value == "mystery"
+        for direction in result.directions
+    )
 
 
 def test_deterministic_discovery_candidate_identity_is_valid() -> None:

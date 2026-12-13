@@ -9,6 +9,7 @@ receipts.
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from .continuation import (
@@ -25,6 +26,33 @@ from .contracts import SessionEnvelope
 
 class ContinuationTransitionError(ValueError):
     """A requested continuation transition is not valid from the current state."""
+
+
+def _accepted_structure_constraints(session: SessionEnvelope) -> tuple[str, ...]:
+    references = [
+        reference
+        for reference in session.accepted_milestones
+        if reference.milestone_id == "whole_story_structure"
+    ]
+    if not references:
+        return ()
+    content = references[-1].accepted_content
+    if not content:
+        return ()
+    try:
+        accepted = json.loads(content)
+    except json.JSONDecodeError:
+        return ()
+    if not isinstance(accepted, dict):
+        return ()
+    return tuple(
+        f"{card_id.partition('.')[2].replace('-', ' ').capitalize()}: {choice.strip()}"
+        for card_id, choice in accepted.items()
+        if isinstance(card_id, str)
+        and card_id.startswith("structure.")
+        and isinstance(choice, str)
+        and choice.strip()
+    )
 
 
 def propose_outline(
@@ -48,6 +76,7 @@ def propose_outline(
         title=identity_title,
         source_refs=("story_identity", "whole_story_structure"),
         source_fingerprint=accepted_milestone_fingerprint(session.accepted_milestones),
+        structure_constraints=_accepted_structure_constraints(session),
         chapters=derive_outline_chapters(project_root, premise=session.premise),
     )
     return ContinuationState(outline_proposal=proposal)
@@ -121,6 +150,7 @@ def propose_scene_plans(current: ContinuationState | None) -> ContinuationState:
         ),
         continuity_constraints=(
             "Preserve accepted StoryIdentity and Structure commitments.",
+            *current.outline_proposal.structure_constraints,
         ),
     )
     return current.model_copy(update={"scene_plans": (scene,)})

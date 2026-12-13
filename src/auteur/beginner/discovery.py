@@ -37,6 +37,7 @@ from .discovery_models import (
 def discovery_basis_fingerprint(
     analysis: NarrativeArchitectureAnalysis,
     composition: WorkingComposition | None,
+    guidance_genre: str | None = None,
 ) -> str:
     """Fingerprint only material inputs that may change Discovery guidance."""
     dimensions = []
@@ -63,6 +64,7 @@ def discovery_basis_fingerprint(
     payload = {
         "analysis_id": analysis.analysis_id,
         "analysis_basis": analysis_basis_fingerprint(analysis),
+        "guidance_genre": guidance_genre,
         "dimensions": dimensions,
     }
     encoded = json.dumps(
@@ -80,6 +82,7 @@ class DiscoveryRecommender(Protocol):
         *,
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
+        guidance_genre: str | None = None,
     ) -> DiscoveryRecommendation:
         raise NotImplementedError
 
@@ -93,9 +96,10 @@ class UnavailableDiscoveryRecommender:
         *,
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
+        guidance_genre: str | None = None,
     ) -> DiscoveryRecommendation:
         del premise
-        basis = analysis_basis_fingerprint(analysis)
+        basis = discovery_basis_fingerprint(analysis, None, guidance_genre)
         return DiscoveryRecommendation(
             recommendation_id=f"discovery:unavailable:{basis[:16]}",
             source_analysis_id=analysis.analysis_id,
@@ -107,7 +111,10 @@ class UnavailableDiscoveryRecommender:
         )
 
 
-def _design_context(analysis: NarrativeArchitectureAnalysis) -> dict[str, object]:
+def _design_context(
+    analysis: NarrativeArchitectureAnalysis,
+    guidance_genre: str | None = None,
+) -> dict[str, object]:
     active = [
         {
             "component_id": component.component_id,
@@ -140,7 +147,7 @@ def _design_context(analysis: NarrativeArchitectureAnalysis) -> dict[str, object
         for component in analysis.components
         if component.certainty is ArchitectureCertainty.UNCERTAIN
     ]
-    return {
+    context: dict[str, object] = {
         "architecture_summary": analysis.summary,
         "active_interpretation": active,
         "consequential_unresolved_interpretation": unresolved,
@@ -150,6 +157,16 @@ def _design_context(analysis: NarrativeArchitectureAnalysis) -> dict[str, object
             "payoff, or Story Identity, resolve them as distinct coherent directions rather than independent checkboxes."
         ),
     }
+    if guidance_genre:
+        context["author_guidance"] = {
+            "genre": guidance_genre,
+            "authority_status": "AUTHOR-SUPPLIED GUIDANCE / NOT ACCEPTED IDENTITY",
+            "instruction": (
+                "Use this genre guidance as relevant creative context while developing options. "
+                "Keep it open to author review and do not treat it as accepted canon."
+            ),
+        }
+    return context
 
 
 def _architecture_summary(analysis: NarrativeArchitectureAnalysis) -> str:
@@ -203,8 +220,9 @@ class StoryDiscoveryRecommender:
         *,
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
+        guidance_genre: str | None = None,
     ) -> DiscoveryRecommendation:
-        basis = analysis_basis_fingerprint(analysis)
+        basis = discovery_basis_fingerprint(analysis, None, guidance_genre)
         try:
             result = handle_identity_recommend(
                 client=self.client,
@@ -212,7 +230,7 @@ class StoryDiscoveryRecommender:
                 recommend_mode="open_ended",
                 candidates_count=self.requested_candidates,
                 strict_candidate_count=False,
-                design_context=_design_context(analysis),
+                design_context=_design_context(analysis, guidance_genre),
             )
         except RetriableError:
             result = None
@@ -484,8 +502,9 @@ class DeterministicDiscoveryRecommender:
     """Bounded curated story directions used when rich search is unavailable.
 
     Deterministic Curated Mode: directions are derived from the active working
-    architecture with curated templates, never from model inference. No
-    recommendation is manufactured; the author chooses the direction.
+    architecture and author-supplied genre guidance with curated templates,
+    never from model inference. No recommendation is manufactured; the author
+    chooses the direction.
     """
 
     def recommend(
@@ -493,8 +512,9 @@ class DeterministicDiscoveryRecommender:
         *,
         premise: str,
         analysis: NarrativeArchitectureAnalysis,
+        guidance_genre: str | None = None,
     ) -> DiscoveryRecommendation:
-        basis = analysis_basis_fingerprint(analysis)
+        basis = discovery_basis_fingerprint(analysis, None, guidance_genre)
         active = tuple(
             component
             for component in analysis.components
@@ -533,6 +553,11 @@ class DeterministicDiscoveryRecommender:
 
         engine_template = _ENGINE_TEMPLATES.get(engine_component.label) if engine_component else None
         primary_genre = engine_template.genre if engine_template is not None else Genre.OTHER
+        if primary_genre is Genre.OTHER and guidance_genre:
+            try:
+                primary_genre = Genre(guidance_genre.casefold())
+            except ValueError:
+                pass
         if genre_component is not None:
             primary_genre = _GENRE_BY_LABEL.get(genre_component.label, primary_genre)
 
