@@ -75,6 +75,89 @@ def candidate():
     }
 
 
+def add_intention(store, identifier, directive, status):
+    canvas = store.load()
+    store.apply(
+        "create-item", expected_revision=canvas.revision,
+        command_id="record-" + identifier,
+        payload={"item": {"id": identifier, "kind": "note", "title": identifier,
+                          "content": directive, "intention_status": status},
+                 "position": {"x": 20, "y": 20}},
+    )
+
+
+def test_realization_request_carries_only_current_author_intentions(tmp_path):
+    store = store_with_architecture(tmp_path)
+    add_intention(store, "active-purpose", "Let discovery restore a damaged place.", "active")
+    add_intention(store, "possible-purpose", "Keep the outcome intimate.", "provisional")
+    add_intention(store, "retired-purpose", "Make every mystery explicit.", "withdrawn")
+    add_intention(store, "superseded-purpose", "Resolve the conflict through spectacle.", "superseded")
+
+    prepared = prepare_realization(store, ["growth"])
+    request = prepared["request"]
+    source = json.loads(request["user"])["source"]
+
+    assert [(row["id"], row["status"]) for row in source["creative_intentions"]] == [
+        ("active-purpose", "active"), ("possible-purpose", "provisional"),
+    ]
+    assert source["creative_intentions"][0]["directive"] == "Let discovery restore a damaged place."
+    assert source["creative_intentions"][0]["authority"] == "author_directed_working_intention"
+    assert request["settings"]["intention_context_version"] == 1
+    assert "creative_intentions" in request["settings"]["dependency_components"]
+    assert "noncanonical author-directed guidance" in request["system"]
+
+
+def test_realization_intention_context_is_bounded_and_reports_omitted_entries(tmp_path):
+    store = store_with_architecture(tmp_path)
+    for index in range(9):
+        add_intention(store, f"aim-{index}", f"Aim {index}: " + "x" * 2050, "active")
+        add_intention(store, f"possibility-{index}", f"Possibility {index}.", "provisional")
+
+    prepared = prepare_realization(store, ["growth"])
+    source = json.loads(prepared["request"]["user"])["source"]
+
+    assert len(source["creative_intentions"]) == 9
+    assert {row["status"] for row in source["creative_intentions"]} == {"active"}
+    assert source["omitted_provisional_intention_count"] == 9
+    assert all(len(row["directive"]) == 2000 and row["directive_is_excerpt"]
+               for row in source["creative_intentions"])
+
+    provisional_store = store_with_architecture(tmp_path / "provisional")
+    for index in range(9):
+        add_intention(provisional_store, f"possible-{index}", f"Possibility {index}.", "provisional")
+    provisional_request = prepare_realization(provisional_store, ["growth"])
+    provisional_source = json.loads(provisional_request["request"]["user"])["source"]
+    assert len(provisional_source["creative_intentions"]) == 8
+    assert {row["status"] for row in provisional_source["creative_intentions"]} == {"provisional"}
+    assert provisional_source["omitted_provisional_intention_count"] == 1
+
+
+def test_realization_intention_change_stales_candidate_and_rejects_pending_response(tmp_path):
+    store = store_with_architecture(tmp_path)
+    add_intention(store, "care", "Keep care present when the mystery sharpens.", "active")
+    pending = prepare_realization(store, ["growth"])
+    canvas = store.load()
+    item = next(item for item in canvas.items if item.id == "care")
+    store.apply(
+        "update-item", expected_revision=canvas.revision, command_id="withdraw-care",
+        payload={"item": item.model_copy(update={"intention_status": "withdrawn"}).model_dump(mode="json")},
+    )
+    with pytest.raises(BeginnerConcurrencyError, match=r"changed \(creative_intentions\)"):
+        complete_realization(store, respond(pending, candidate()))
+
+    fresh = prepare_realization(store, ["growth"])
+    complete_realization(store, respond(fresh, candidate()))
+    canvas = store.load()
+    item = next(item for item in canvas.items if item.id == "care")
+    store.apply(
+        "update-item", expected_revision=canvas.revision, command_id="restore-care",
+        payload={"item": item.model_copy(update={"intention_status": "active"}).model_dump(mode="json")},
+    )
+    projected = project_realization(store)
+    assert projected["status"] == "stale"
+    assert "creative_intentions" in projected["changed_sources"]
+
+
 def test_manuscript_first_realization_marks_partial_source_without_inventing_text(tmp_path):
     store = CanvasStore(tmp_path, "manuscript-realization")
     store.create()
@@ -133,6 +216,7 @@ def test_manuscript_first_realization_marks_partial_source_without_inventing_tex
     legacy = _source_snapshot(store, ["growth"], None, source_format=1)
     assert "working_source_format" not in legacy
     assert "content_is_excerpt" not in legacy["working_items"][0]
+    assert "creative_intentions" not in legacy
 
     # Editing unseen prose is manuscript drafting (owner decision A, #612): it no longer invalidates
     # the pending request, and the completed candidate stays a working proposal, never canon.
