@@ -11,7 +11,7 @@ function take(start, end) {
   assert.ok(from !== -1 && to > from, `Cannot find source boundary ${start}`);
   return code.slice(from, to);
 }
-const functions = take('function draftStatus(', 'function generateScene()');
+const functions = take('function renderQuickDraftHandoff(', 'function generateScene()');
 const inputListener = take('["scene-premise", "scene-intent"].forEach', '$("use-vision-as-premise").addEventListener');
 
 function scenario() {

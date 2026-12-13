@@ -190,13 +190,21 @@ try:
             {"view": pg2.input_value("#layer-view"), "content": pg2.input_value("#content")},
         )
         pg2.goto(BASE + "/", wait_until="networkidle")
-        pg2.wait_for_function("document.querySelector('#layer-view').value === 'book'")
+        pg2.wait_for_function("document.querySelector('#layer-view').value === 'create'")
         check(
-            "ordinary re-entry foregrounds Book orientation",
-            pg2.locator("#book-orientation").is_visible()
-            and "Chapter 1 · Kept" in pg2.locator("#book-heading").inner_text(),
+            "ordinary re-entry restores saved working focus",
+            pg2.input_value("#layer-view") == "create" and pg2.input_value("#content") == "alpha text one",
+            {"view": pg2.input_value("#layer-view"), "content": pg2.input_value("#content")},
+        )
+        pg2.select_option("#layer-view", "book")
+        pg2.locator("#book-orientation").wait_for(state="visible")
+        check(
+            "Book orientation remains reachable from working focus",
+            pg2.locator("#book-heading").inner_text().startswith("Chapter 1"),
             pg2.locator("#book-heading").inner_text(),
         )
+        pg2.select_option("#layer-view", "create")
+        pg2.wait_for_function("document.querySelector('#layer-view').value === 'create'")
         pg2.locator("summary:visible", has_text="More tools").first.click()
         pg2.wait_for_timeout(200)
         pg2.click("#new-canvas")
