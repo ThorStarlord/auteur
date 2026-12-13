@@ -43,7 +43,9 @@ from auteur.beginner.studio_architecture import (  # noqa: E402
 )
 from auteur.beginner.studio_store import CanvasStore  # noqa: E402
 from auteur.host_agent import HostAgentRequest, build_host_agent_response  # noqa: E402
-from auteur.series.vertical_slice_models import BookDirection, SeriesDirection  # noqa: E402
+from auteur.series.vertical_slice_models import (  # noqa: E402
+    AcceptedFactRef, ArtifactRef, BookDirection, RealizationCandidate, SeriesDirection, StateTransition,
+)
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService  # noqa: E402
 from auteur.series.working_book_architecture import book_complete, book_prepare  # noqa: E402
 
@@ -109,6 +111,44 @@ def seed_sparse(project: Path) -> None:
     proposal = service.propose_series_direction(revised)
     service.accept_series_direction(proposal.proposal_id, accepted_by="author (study seed)",
                                     rationale="Sharpened the Series pressure.")
+
+
+def seed_planned_later_book(project: Path) -> None:
+    """Seed a current Book 2 intent and Direction through the Series owners for Studio construction tests."""
+    seed_spring(project)
+    service = SeriesVerticalSliceService(project)
+    series = SeriesDirection.model_validate(
+        yaml.safe_load((SPARSE / "series_direction.yaml").read_text(encoding="utf-8"))
+    )
+    service.accept_series_direction(service.propose_series_direction(series).proposal_id, accepted_by="study author")
+    book1 = BookDirection.model_validate(
+        yaml.safe_load((SPARSE / "book_1_direction.yaml").read_text(encoding="utf-8"))
+    )
+    accepted_book1 = service.accept_book_direction(
+        service.propose_book_direction(book1).proposal_id, accepted_by="study author"
+    )
+    outcome = RealizationCandidate(
+        candidate_id="book-1-history-for-studio",
+        book_number=1,
+        summary="An accepted choice establishes a consequence for the next Book.",
+        transitions=[StateTransition(
+            transition_id="public-ledger-choice", subject="the council", attribute="ledger access",
+            after="the record is publicly readable", explanation="The council accepts public access.",
+        )],
+        source_refs=[ArtifactRef(artifact_id=accepted_book1.artifact_id, revision=1)],
+    )
+    accepted_outcome = service.accept_realization(
+        service.propose_realization(outcome).candidate_id, accepted_by="study author"
+    )
+    service.enter_repeated_book_planning(
+        2, entered_by="study author", intent="Carry public access into a conflict over who may interpret it.",
+        relevance_refs=[AcceptedFactRef(
+            artifact_id=accepted_outcome.artifact_id, revision=1, fact_id="public-ledger-choice",
+        )],
+    )
+    service.derive_repeated_book_context(2)
+    book2 = book1.model_copy(update={"book_number": 2})
+    service.accept_book_direction(service.propose_book_direction(book2).proposal_id, accepted_by="study author")
 
 
 def main() -> None:
