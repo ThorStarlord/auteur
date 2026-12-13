@@ -85,6 +85,7 @@ class CanvasItem(BaseModel):
     content: str = Field(default="", max_length=20000)
     scene_premise: str = Field(default="", max_length=4000)
     scene_intent: str = Field(default="", max_length=4000)
+    scene_reader_experience: str = Field(default="", max_length=1200)
     quick_draft_session_id: str = Field(default="", max_length=120)
     group: str = Field(default="", max_length=80)
     architecture_role: ArchitectureRole | None = None
@@ -102,6 +103,8 @@ class CanvasItem(BaseModel):
         data = handler(self)
         if data.get("source_authority") is None:
             data.pop("source_authority", None)
+        if not data.get("scene_reader_experience"):
+            data.pop("scene_reader_experience", None)
         return data
 
     @model_validator(mode="after")

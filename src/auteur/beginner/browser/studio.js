@@ -3266,6 +3266,7 @@
     item.content = $("scene-text").value;
     item.scene_premise = $("scene-premise").value;
     item.scene_intent = $("scene-intent").value;
+    item.scene_reader_experience = $("scene-reader-experience").value;
   }
   function renderQuickDraftHandoff(projection) {
     var draft = projection.draft || {};
@@ -3294,7 +3295,8 @@
     var original = projection.scaffold && projection.scaffold.inputs;
     if (original && selected() && selected().kind === "scene" &&
         ($("scene-premise").value.trim() !== String(original.premise || "").trim() ||
-         $("scene-intent").value.trim() !== String(original.first_scene_intent || "").trim())) {
+         $("scene-intent").value.trim() !== String(original.first_scene_intent || "").trim() ||
+         $("scene-reader-experience").value.trim() !== String(original.reader_experience || "").trim())) {
       $("generation-status").textContent +=
         " This linked Quick Draft was requested with earlier scene inputs. Request another draft for your current edits.";
     }
@@ -3328,6 +3330,7 @@
     if (!item || item.kind !== "scene" || remote.failed || !remote.ready) return;
     captureScene();
     var premise = item.scene_premise.trim(), intent = item.scene_intent.trim();
+    var readerExperience = item.scene_reader_experience.trim();
     if (!premise || !intent) {
       $("generation-status").textContent = "Enter both a working story premise and a scene intent before generation.";
       return;
@@ -3336,9 +3339,11 @@
     $("generation-status").textContent = "Preserving scene intent before staging host-agent request...";
     Promise.resolve(queueSave()).then(function () {
       if (remote.failed) throw new Error("The working canvas was not saved.");
+      var payload = { premise: premise, first_scene: intent };
+      if (readerExperience) payload.reader_experience = readerExperience;
       return fetch("/api/beginner/quick-draft", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ premise: premise, first_scene: intent })
+        body: JSON.stringify(payload)
       }).then(apiJson);
     }).then(function (projection) {
       if (!state.items.includes(item)) return;
@@ -3390,6 +3395,7 @@
     $("scene-text").value = item.content;
     $("scene-premise").value = item.scene_premise || "";
     $("scene-intent").value = item.scene_intent || "";
+    $("scene-reader-experience").value = item.scene_reader_experience || "";
     $("generation-result").hidden = true;
     $("quick-draft-handoff").hidden = true;
     $("quick-draft-handoff-file").textContent = "";
@@ -4320,7 +4326,7 @@
   $("generate-scene").addEventListener("click", generateScene);
   $("refresh-draft").addEventListener("click", refreshDraft);
   $("use-generated").addEventListener("click", useGenerated);
-  ["scene-premise", "scene-intent", "scene-text"].forEach(function (id) {
+  ["scene-premise", "scene-intent", "scene-reader-experience", "scene-text"].forEach(function (id) {
     $(id).addEventListener("input", function () { captureScene(); scheduleSave(); rememberFocus(); });
   });
   ["scene-text", "content"].forEach(function (id) {

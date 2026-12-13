@@ -5,7 +5,7 @@ Routes (all JSON):
 - GET /api/beginner/workspaces/<workspace_id> -> full projection read.
 - POST /api/beginner/workspaces/<workspace_id>/commands/<command> -> journey
   command with a full MutationCommand envelope; 200 + full projection.
-- POST /api/beginner/quick-draft -> two-input provisional first-scene draft.
+- POST /api/beginner/quick-draft -> provisional first-scene draft with optional reader-experience intent.
 - GET/POST /api/beginner/quick-draft/<session>/... -> inspect/edit provisional draft.
 - POST /api/beginner/chapters/<chapter>/reconcile-new-elements -> explicit
   keep/update-story, intentional-divergence, or revise-to-plan decision.
@@ -994,11 +994,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 payload = self._read_json()
                 premise = payload.get("premise")
                 first_scene = payload.get("first_scene")
+                reader_experience = payload.get("reader_experience", "")
                 backend = payload.get("backend", "host-agent")
                 if not isinstance(premise, str) or not premise.strip():
                     raise BeginnerRequestError(400, "premise must be a non-empty string")
                 if not isinstance(first_scene, str) or not first_scene.strip():
                     raise BeginnerRequestError(400, "first_scene must be a non-empty string")
+                if not isinstance(reader_experience, str):
+                    raise BeginnerRequestError(400, "reader_experience must be a string")
+                if len(reader_experience) > 1200:
+                    raise BeginnerRequestError(400, "reader_experience must be 1200 characters or fewer")
                 if backend not in {"host-agent", "direct-provider"}:
                     raise BeginnerRequestError(
                         400, "backend must be 'host-agent' or 'direct-provider'"
@@ -1008,6 +1013,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         prepared = prepare_quick_draft_host_agent_request(
                             premise,
                             first_scene,
+                            reader_experience=reader_experience,
                             project_root=self.project_root,
                         )
                         self._send_json(
@@ -1020,6 +1026,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         result = run_quick_draft(
                             premise,
                             first_scene,
+                            reader_experience=reader_experience,
                             project_root=self.project_root,
                             llm=self.dependencies.drafting_client,
                             provider_label="beginner-server",

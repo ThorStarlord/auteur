@@ -24,7 +24,8 @@ def test_browser_surfaces_host_agent_waiting_state():
     js = _read(APP)
     assert 'draft.status === "awaiting_host_agent"' in js
     assert "Waiting for the active coding agent" in js
-    assert 'body: JSON.stringify({ premise: premise, first_scene: firstScene })' in js
+    assert "first_scene: firstScene" in js
+    assert "reader_experience: readerExperience" in js
 
 
 def test_pending_quick_draft_exposes_safe_refresh_and_agent_handoff():
@@ -491,6 +492,7 @@ def test_browser_offers_optional_two_input_quick_draft_without_replacing_explore
         'id="new-story-premise"',
         "Explore this story →",
         'id="quick-draft-first-scene"',
+        'id="quick-draft-reader-experience"',
         'id="quick-draft-start"',
         "Start writing now →",
         'id="quick-draft-editor"',
@@ -562,4 +564,5 @@ def test_quick_draft_home_cleanup_and_reopen_restore_inputs():
     assert '$("quick-draft-result").hidden = true' in js
     assert '$("new-story-premise").value = state.quickDraftPremise' in js
     assert '$("quick-draft-first-scene").value = state.quickDraftFirstScene' in js
+    assert '$("quick-draft-reader-experience").value = state.quickDraftReaderExperience' in js
 

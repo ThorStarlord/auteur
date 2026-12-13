@@ -57,6 +57,11 @@ def test_quick_draft_parser_accepts_exactly_two_story_inputs() -> None:
     assert args.premise == PREMISE
     assert args.first_scene == FIRST_SCENE
 
+    with_experience = parse_quick_draft_args([
+        PREMISE, FIRST_SCENE, "--reader-experience", "wonder and grief together",
+    ])
+    assert with_experience.reader_experience == "wonder and grief together"
+
     with pytest.raises(SystemExit):
         parse_quick_draft_args([PREMISE])
     with pytest.raises(SystemExit):
@@ -195,6 +200,60 @@ def test_quick_draft_scaffold_is_explicitly_inferred_provisional(
     assert "structure: not_accepted" in text
     assert "canon_acceptance: deferred_until_after_draft" in text
 
+
+def test_quick_draft_preserves_explicit_reader_experience_and_leaves_trajectory_open(
+    tmp_path: Path,
+) -> None:
+    experience = "Exhilaration at a changing living world with an ache of selective continuity."
+    llm = FakeDraftLLM()
+    result = run_quick_draft(
+        PREMISE,
+        FIRST_SCENE,
+        reader_experience=experience,
+        project_root=tmp_path,
+        llm=llm,
+        provider_label="fake",
+    )
+
+    scaffold = yaml.safe_load(result.scaffold_path.read_text(encoding="utf-8"))
+    inputs = scaffold["inputs"]
+    target = scaffold["inferred_scaffolding"]["identity_container"]["target_experience"]
+    identity = target["value"]
+    scene = scaffold["inferred_scaffolding"]["scene_plan"]
+
+    assert inputs["reader_experience"] == experience
+    assert identity["primary"] == experience
+    assert identity["primary_emotional_promise"] == experience
+    assert target["author_input_status"] == "author_stated"
+    assert target["author_input"] == experience
+    assert target["progression_status"] == "not_author_specified"
+    assert "not an author-selected emotional trajectory" in target["note"]
+    assert scene["emotional_tone"] == experience
+    assert "Desired reader experience: " + experience in llm.requests[0].user
+    assert "leave it open unless the author states one" in llm.requests[0].user
+
+
+def test_quick_draft_without_reader_experience_does_not_invent_a_generic_target(
+    tmp_path: Path,
+) -> None:
+    result = run_quick_draft(
+        PREMISE,
+        FIRST_SCENE,
+        project_root=tmp_path,
+        llm=FakeDraftLLM(),
+        provider_label="fake",
+    )
+
+    scaffold = yaml.safe_load(result.scaffold_path.read_text(encoding="utf-8"))
+    target = scaffold["inferred_scaffolding"]["identity_container"]["target_experience"]
+    identity = target["value"]
+
+    assert scaffold["inputs"]["reader_experience"] == ""
+    assert identity["primary"] == "Not specified by the author."
+    assert target["author_input_status"] == "not_specified"
+    assert target["progression_status"] == "not_author_specified"
+    assert identity["primary"] != "curiosity and forward momentum"
+
 def test_quick_draft_is_visible_in_top_level_help() -> None:
     help_text = build_parser().format_help()
     assert "quick-draft" in help_text
@@ -306,9 +365,11 @@ def test_quick_draft_edits_preserve_history_and_surface_new_elements(
 def test_quick_draft_shape_handoff_carries_only_explicitly_selected_discoveries(
     tmp_path: Path,
 ) -> None:
+    experience = "Wonder at change with a lingering ache of loss."
     result = run_quick_draft(
         PREMISE,
         FIRST_SCENE,
+        reader_experience=experience,
         project_root=tmp_path,
         llm=FakeDraftLLM(),
         provider_label="fake",
@@ -335,6 +396,7 @@ def test_quick_draft_shape_handoff_carries_only_explicitly_selected_discoveries(
     assert payload["canonical"] is False
     assert payload["status"] == "working_context"
     assert payload["workspace_id"] == "workspace-quick"
+    assert payload["reader_experience"] == experience
     assert payload["selected_discoveries"] == [sister]
     assert "abandoned seaside convent" not in {
         item["value"] for item in payload["selected_discoveries"]
