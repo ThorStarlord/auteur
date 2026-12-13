@@ -231,6 +231,9 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         page.locator("#scene-intent").fill(authored_scene)
         page.locator("#scene-reader-experience").fill(authored_experience)
 
+        page.locator("#scene-text").fill("The hall smelled of river mud.")
+        page.locator("#draft-story").check()
+        page.locator("#draft-context").check()
         # Quick Draft is staged only through a fresh, explicit action.
         with page.expect_response(
             lambda res: res.url.endswith("/api/beginner/quick-draft")
@@ -242,6 +245,8 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
             "premise": authored_premise,
             "first_scene": authored_scene,
             "reader_experience": authored_experience,
+            "complete_story": True,
+            "scene_source": quick_draft_requests[0]["scene_source"],
         }]
         page.wait_for_function(
             'document.querySelector("#generation-status").textContent'
@@ -259,6 +264,12 @@ def test_realization_scene_carries_editable_intent_to_quick_draft(tmp_path, brow
         assert copied[0].scene_reader_experience == authored_experience
         assert copied[0].quick_draft_session_id
         assert copied[0].proposal_origin == copied_origin
+        path = tmp_path / ".auteur" / "quick_draft" / copied[0].quick_draft_session_id
+        staged = json.loads((path / "host_agent_request.json").read_text(encoding="utf8"))
+        context = json.loads(staged["user"].split("## SELECTED LITERARY CONTEXT\n")[1])
+        assert context["prior_prose"] == "The hall smelled of river mud."
+        assert context["possibility"]["description"] == scene
+        assert context["origin"]["request_sha"] == request.request_sha256
         assert not (tmp_path / "story_identity.yaml").exists()
         assert not (tmp_path / "blueprint.yaml").exists()
         assert not (tmp_path / "chapters").exists()

@@ -424,6 +424,38 @@ def _intention_context(store: CanvasStore) -> tuple[list[dict], int]:
     return projected, len(provisional) - len(visible_provisional)
 
 
+def literary_context(store: CanvasStore, item_id: str, revision: int) -> dict:
+    """Read one saved scene and its original proposal, even after later revisions."""
+    with _FilesystemLock(store._path(".canvas.lock")):
+        canvas = store.load()
+        item = next((row for row in canvas.items if row.id == item_id), None)
+        if canvas.revision != revision or not item or item.kind != "scene":
+            raise ValueError("The saved scene changed. Reload it before requesting a draft.")
+        intentions, omitted = _intention_context(store)
+        packet = {
+            "canvas_id": canvas.canvas_id, "revision": revision, "item_id": item_id,
+            "prior_prose": item.content, "creative_intentions": intentions,
+            "omitted_provisional_intention_count": omitted,
+        }
+        origin = item.proposal_origin
+        if origin and origin.source_kind == "realization_element":
+            base = _root(store) / "requests" / origin.request_sha
+            request = load_host_agent_request(base / "request.json")
+            response = validate_host_agent_response(request, _read(base / "response.json") or {})
+            source = json.loads(request.user)["source"]
+            model = ContextualRealizationCandidate if "creative_context" in source else RealizationCandidate
+            proposal = model.model_validate_json(response.text)
+            element = next((row for row in proposal.elements if row.id == origin.focus_id), None)
+            if (request.request_sha256 != origin.request_sha or request.role != "studio_realization"
+                    or request.settings.get("canvas_id") != canvas.canvas_id
+                    or source["architecture_request_sha256"] != origin.architecture_request_sha
+                    or not element or element.kind != "scene" or element.architecture_refs != origin.architecture_refs):
+                raise ValueError("The original scene possibility could not be verified.")
+            packet["origin"] = origin.model_dump(mode="json")
+            packet["possibility"] = element.model_dump(mode="json")
+        return packet
+
+
 def _diff(old: dict, new: dict) -> dict:
     result = {}
     for field in ("elements", "links", "architecture_feedback"):

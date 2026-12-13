@@ -78,7 +78,7 @@ from .studio_architecture_inquiry import (
 from .studio_mentor import complete_mentor, prepare_mentor, project_mentor
 from .studio_realization import (
     apply_realization_review, complete_realization, prepare_realization, project_realization,
-    realization_proposal_source,
+    realization_proposal_source, literary_context,
 )
 from .studio_projection import project_studio_graph
 from .studio_impact import preview_studio_impact
@@ -995,6 +995,15 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 premise = payload.get("premise")
                 first_scene = payload.get("first_scene")
                 reader_experience = payload.get("reader_experience", "")
+                story = payload.get("complete_story", False)
+                source = payload.get("scene_source")
+                if not isinstance(story, bool) or (source is not None and (
+                    not isinstance(source, dict) or not isinstance(source.get("canvas_id"), str)
+                    or not isinstance(source.get("item_id"), str) or type(source.get("revision")) is not int
+                )):
+                    raise BeginnerRequestError(400, "Invalid draft scope or saved scene reference.")
+                if (story or source) and payload.get("backend", "host-agent") != "host-agent":
+                    raise BeginnerRequestError(400, "Use the host agent for this draft request.")
                 backend = payload.get("backend", "host-agent")
                 if not isinstance(premise, str) or not premise.strip():
                     raise BeginnerRequestError(400, "premise must be a non-empty string")
@@ -1013,6 +1022,11 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         prepared = prepare_quick_draft_host_agent_request(
                             premise,
                             first_scene,
+                            complete_story=story,
+                            literary_context=literary_context(
+                                CanvasStore(self.project_root, source["canvas_id"]),
+                                source["item_id"], source["revision"],
+                            ) if source else None,
                             reader_experience=reader_experience,
                             project_root=self.project_root,
                         )
