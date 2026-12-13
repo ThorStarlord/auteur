@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-13
 
-**Purpose:** retain a bounded product-use journey that informed M7 direction and the Quick Draft intent change.
+**Purpose:** retain a bounded product-use journey that informed M7 direction and two source-bound creative-intent handoffs.
 **Quick Draft source candidate:** `4c461d91bd4c30150945e69d79eba9b20d266715`, PR [#712](https://github.com/ThorStarlord/auteur/pull/712), based on `main@005e8edc132a70408d1cb81759a9ca1e3c50072a`.
 
 This work used disposable author projects under the local temporary directory. It did not touch a user-owned project or accepted canonical narrative state. Simulated-author choices were made through the existing Studio, Architecture, Story Discovery, and Quick Draft owners. Working proposals remained working unless their owner recorded an explicit decision.
@@ -29,12 +29,14 @@ The scaffold carries the stated reader experience into the provisional target an
 
 - The existing Architecture owner can hold materially different working possibilities, and its review boundary can catch over-specific revisions.
 - Quick Draft can now carry an optional author-stated reader experience through its request, saved context, and later shape handoff (implementation in PR #712).
+- New Story Realization requests can carry current creative intentions from the Architecture owner (implementation in PR #715); changed supplied intentions stale completed proposals or reject pending responses.
 - A concrete scene can make a living world's change feel exhilarating while retaining an unresolved cost.
 
 ## Supported limits and claim ceiling
 
 - This is one working, unreviewed, unaccepted scene in a short-story setup. Quick Draft remains a scene-sized provisional entry point; it does not complete a Book.
 - The Architecture and Quick Draft work happened in separate disposable projects. The scene request restated premise and scene intent; this evidence does not show that Architecture context is automatically carried into Realization.
+- PR #715 subsequently adds the Architecture-intention-to-Realization request handoff. New requests include every active intention and up to eight provisional intentions from the current Canvas (which permits at most 200 items); each directive is excerpted at 2,000 characters, and additional provisional entries are counted. Focused owner and served Studio tests verify the handoff and freshness behavior, but the retained scene was created before that change and does not demonstrate it in use.
 - No final author choice, Book completion, Series continuation, human usability result, comparative artistic assessment, or general creative-effectiveness claim follows.
 - No canonical story state was changed. The host-agent response and independent agent review are retained as development evidence, not as human-author or audience evidence.
 
