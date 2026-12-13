@@ -12,7 +12,7 @@ const source = readFileSync(
 const initMarker = '  if (document.readyState === "loading") {';
 assert.equal(source.split(initMarker).length, 2, 'browser init marker must be unique');
 const instrumented = source.replace(initMarker,
-  '  window.__pollTest = { state, scheduleQuickDraftPoll, showWorkspace, ' +
+  '  window.__pollTest = { state, shapingPremise, scheduleQuickDraftPoll, showWorkspace, ' +
   'checkQuickDraftResult, renderQuickDraftProjection, loadQuickDraftSession, ' +
   'startQuickDraft };\n' + initMarker);
 
@@ -241,4 +241,17 @@ test('pending instructions identify the verified request and start bounded polli
   assert.match(f.element('quick-draft-agent-instructions').textContent, /a{64}/);
   assert.equal(f.timeouts.size, 1);
   assert.equal(f.control.state.quickDraftPending, true);
+});
+
+test('author discoveries follow only the draft being shaped', async () => {
+  const {control, element} = fixture();
+  const draft = await readyResponse().json();
+  draft.scaffold.inputs.complete_story = true;
+  control.renderQuickDraftProjection(draft);
+  element('draft-insight').value = 'The runner moves the destination.';
+  control.renderQuickDraftProjection(draft);
+  assert.match(control.shapingPremise([]), /Story intent: Opening/);
+  assert.match(control.shapingPremise([]), /The runner moves the destination/);
+  control.renderQuickDraftProjection({...draft, session_id:'session-b'});
+  assert.doesNotMatch(control.shapingPremise([]), /runner/);
 });
