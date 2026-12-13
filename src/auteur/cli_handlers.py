@@ -466,13 +466,18 @@ def handle_init(blueprint: StoryBlueprint, project_path: Path, force: bool = Fal
 # ---------------------------------------------------------------------------
 
 
-def handle_plan(blueprint: StoryBlueprint, chapter_index: int) -> HandlerResult:
+def handle_plan(
+    blueprint: StoryBlueprint,
+    chapter_index: int,
+    *,
+    project_path: Path | None = None,
+) -> HandlerResult:
     """Render the cartographer prompt for a chapter (no LLM call).
 
     Returns PlanData with system_prompt and user_message.
     """
     try:
-        result = PipelineRunner(blueprint).plan_chapter(chapter_index)
+        result = PipelineRunner(blueprint).plan_chapter(chapter_index, project=project_path)
     except Exception as exc:
         return HandlerResult.failure(f"Failed to plan chapter: {exc}")
 
