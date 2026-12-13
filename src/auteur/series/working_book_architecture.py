@@ -846,6 +846,10 @@ def _accepted_series_history(
     """
     if book_number <= 1:
         return None
+    cache = getattr(store, "_accepted_series_history_cache", None)
+    cache_key = (book_number, series_decision_id)
+    if cache is not None and cache_key in cache:
+        return cache[cache_key]
     from auteur.series.vertical_slice_models import AcceptedFactRef
     from auteur.series.vertical_slice_service import SeriesVerticalSliceService
 
@@ -856,6 +860,8 @@ def _accepted_series_history(
             raise ValueError(
                 f"Book {book_number} has no explicit Series planning intent for a selected decision"
             )
+        if cache is not None:
+            cache[cache_key] = None
         return None
     context = service.store.load_repeated_book_context(book_number)
     refresh_command = (
@@ -922,6 +928,8 @@ def _accepted_series_history(
                 series_decision_id, book_number
             )
     snapshot["snapshot_sha256"] = _digest(snapshot)
+    if cache is not None:
+        cache[cache_key] = snapshot
     return snapshot
 
 

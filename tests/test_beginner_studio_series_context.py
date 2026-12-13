@@ -16,8 +16,10 @@ import pytest
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_series_context import project_series_context
+from auteur.beginner.studio_store import CanvasStore
 from auteur.series.vertical_slice_models import ArtifactRef, RealizationCandidate, StateTransition
 from auteur.series.vertical_slice_service import SeriesVerticalSliceService
+from auteur.series.working_book_architecture import book_complete, book_prepare
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
@@ -67,6 +69,40 @@ def test_book_references_are_exactly_what_the_book_records(linked):
     # The project keeps no Series plan or Directions: nothing is invented for them.
     assert result["sources"]["series_plan"]["state"] == "absent"
     assert result["sources"]["series_direction"]["state"] == "absent"
+
+
+def test_projection_reuses_accepted_history_reads_for_an_existing_later_book(tmp_path, monkeypatch):
+    project = tmp_path / "planned"
+    seed.seed_planned_later_book(project)
+    store = CanvasStore(project, seed.SPRING)
+    waiting = book_prepare(store, 2)
+    candidate_path = seed.EVIDENCE / "as-qualified/book-24-candidate.json"
+    candidate = json.loads(candidate_path.read_text(encoding="utf-8").replace("book-24-source", "story-vision"))
+    candidate["book_number"] = 2
+    book_complete(store, 2, seed._reply(waiting["request"], candidate, "series-context-cache-test"))
+    before = tree_digest(project)
+
+    reads = []
+    load_history = SeriesVerticalSliceService.load_repeated_history_for_book
+
+    def count_history_reads(service, book_number):
+        reads.append(book_number)
+        return load_history(service, book_number)
+
+    monkeypatch.setattr(SeriesVerticalSliceService, "load_repeated_history_for_book", count_history_reads)
+    result = project_series_context(project, seed.SPRING)
+
+    book = next(row for row in result["sources"]["working_books"]["books"] if row["book_number"] == 2)
+    planned = next(row for row in result["sources"]["planned_books"]["books"] if row["book_number"] == 2)
+    assert (book["freshness"], book["source_changed"], book["series_changed"]) == ("ready", False, False)
+    assert planned["state"] == "already_started"
+    assert reads.count(2) == 1
+    assert tree_digest(project) == before
+
+    repeated = project_series_context(project, seed.SPRING)
+    assert repeated == result
+    assert reads.count(2) == 2  # the next read rechecks owner state instead of reusing a stale cache
+    assert tree_digest(project) == before
 
 
 def test_a_removed_concept_makes_the_book_stale_and_contradictory(tmp_path):
