@@ -125,16 +125,29 @@ def _accepted_prior_pov_context(
     chapter_index: int,
     *,
     plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+    status_cache: dict[int, Any] | None = None,
 ) -> list[dict[str, Any]]:
     if plan_cache is None:
         plan_cache = {}
-    accepted_povs: list[dict[str, Any]] = []
     store = ArtifactStore(root)
+    if status_cache is None:
+        prior_outlines = []
+        for prior_index in range(1, chapter_index):
+            outline_path = _chapter_outline_path(root, prior_index)
+            if outline_path.is_file():
+                prior_outlines.append((prior_index, outline_path))
+        statuses = store.status_many(
+            [(path, "chapter_outline") for _, path in prior_outlines]
+        )
+        status_cache = {index: statuses[path] for index, path in prior_outlines}
+    accepted_povs: list[dict[str, Any]] = []
     for prior_index in range(1, chapter_index):
         outline_path = _chapter_outline_path(root, prior_index)
         if not outline_path.is_file():
             continue
-        metadata = store.status(outline_path, "chapter_outline")
+        metadata = status_cache.get(prior_index)
+        if metadata is None:
+            metadata = store.status(outline_path, "chapter_outline")
         if (
             metadata.lifecycle is not Lifecycle.ACCEPTED
             or metadata.health != "valid"
@@ -154,6 +167,7 @@ def _accepted_prior_pov_context(
                 root,
                 prior_index,
                 _plan_cache=plan_cache,
+                _status_cache=status_cache,
             )
             if provenance.get("source_fingerprint") != source_fingerprint:
                 continue
@@ -337,12 +351,23 @@ def _current_plan(
     chapter_index: int,
     *,
     _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+    _status_cache: dict[int, Any] | None = None,
 ) -> tuple[str, str, str, dict[str, Any]]:
     if _plan_cache is None:
         _plan_cache = {}
     cached = _plan_cache.get(chapter_index)
     if cached is not None:
         return cached
+    if _status_cache is None:
+        prior_outlines = []
+        for prior_index in range(1, chapter_index):
+            outline_path = _chapter_outline_path(root, prior_index)
+            if outline_path.is_file():
+                prior_outlines.append((prior_index, outline_path))
+        statuses = ArtifactStore(root).status_many(
+            [(path, "chapter_outline") for _, path in prior_outlines]
+        )
+        _status_cache = {index: statuses[path] for index, path in prior_outlines}
 
     _chapter_outline_path(root, chapter_index)
     project = Project.load(root)
@@ -358,6 +383,7 @@ def _current_plan(
         root,
         chapter_index,
         plan_cache=_plan_cache,
+        status_cache=_status_cache,
     )
     arc_crosswalk = _accepted_protagonist_arc_crosswalk(
         project.blueprint,

@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from enum import Enum
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 
 import yaml
 
@@ -396,6 +396,43 @@ class ArtifactStore:
         return self._write(metadata)
 
     def status(self, path: Path, artifact_type: str) -> ArtifactMetadata:
+        return self._status(path, artifact_type, self._project_artifact_id_counts())
+
+    def status_many(
+        self,
+        artifacts: Iterable[tuple[Path, str]],
+    ) -> dict[Path, ArtifactMetadata]:
+        """Project artifact statuses with one duplicate-ID scan for this snapshot."""
+        requested = list(artifacts)
+        if not requested:
+            return {}
+        artifact_id_counts = self._project_artifact_id_counts()
+        return {
+            path: self._status(path, artifact_type, artifact_id_counts)
+            for path, artifact_type in requested
+        }
+
+    def _project_artifact_id_counts(self) -> dict[str, int]:
+        counts: dict[str, int] = {}
+        for candidate in self.project.rglob("*.yaml"):
+            if ".auteur" in candidate.parts:
+                continue
+            try:
+                candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
+            except (OSError, yaml.YAMLError):
+                continue
+            candidate_id = self._artifact_id(candidate)
+            if isinstance(candidate_data, dict) and candidate_data.get("id"):
+                candidate_id = str(candidate_data["id"])
+            counts[candidate_id] = counts.get(candidate_id, 0) + 1
+        return counts
+
+    def _status(
+        self,
+        path: Path,
+        artifact_type: str,
+        artifact_id_counts: dict[str, int],
+    ) -> ArtifactMetadata:
         artifact_id = self._artifact_id(path)
         metadata = self._load(artifact_id)
         if metadata is None:
@@ -414,20 +451,7 @@ class ArtifactStore:
         else:
             try:
                 yaml.safe_load(path.read_text(encoding="utf-8"))
-                matching_ids = 0
-                for candidate in self.project.rglob("*.yaml"):
-                    if ".auteur" in candidate.parts:
-                        continue
-                    try:
-                        candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
-                    except (OSError, yaml.YAMLError):
-                        continue
-                    candidate_id = self._artifact_id(candidate)
-                    if isinstance(candidate_data, dict) and candidate_data.get("id"):
-                        candidate_id = str(candidate_data["id"])
-                    if candidate_id == artifact_id:
-                        matching_ids += 1
-                if matching_ids > 1:
+                if artifact_id_counts.get(artifact_id, 0) > 1:
                     invalid.append("duplicate_artifact_id")
             except (OSError, yaml.YAMLError):
                 invalid.append("malformed_schema")
