@@ -1,6 +1,10 @@
 import json
+import hashlib
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+
+import pytest
 
 from auteur.beginner.server import (
     BeginnerRuntimeDependencies,
@@ -9,6 +13,10 @@ from auteur.beginner.server import (
 )
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.llm import LLMResponse
+from auteur.llm.fake import FakeClient
+from auteur.beginner.post_draft import chapter_review_upstream_fingerprint
+from auteur.blueprint import StoryBlueprint
+from auteur.project import Project
 
 
 def _json(url: str, *, method: str = "GET", payload: dict | None = None) -> dict:
@@ -21,6 +29,31 @@ def _json(url: str, *, method: str = "GET", payload: dict | None = None) -> dict
     )
     with urlopen(request, timeout=5) as response:
         return json.loads(response.read().decode("utf-8"))
+
+
+def _review_project(root: Path) -> tuple[Project, Path]:
+    blueprint_path = Path(__file__).parent.parent / "examples" / "sample_blueprint.yaml"
+    project = Project.init(root / "project", StoryBlueprint.from_yaml(blueprint_path))
+    project.bible.save()
+    project.write_outline(
+        1,
+        {
+            "scope": "chapter",
+            "chapter_index": 1,
+            "chapter_summary": "Record what the clue does and does not establish.",
+            "scenes": [{"scene_id": "scene-01-01", "pov_character": "Mara"}],
+        },
+    )
+    draft = project.write_draft(1, 1, "Mara recorded the clue without claiming what it proved.")
+    (project.chapter_dir(1) / "draft_v1.meta.json").write_text(
+        json.dumps({
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(project.path, 1),
+            "status": "working",
+        }),
+        encoding="utf-8",
+    )
+    return project, draft
 
 
 def test_server_exposes_review_and_contextual_plan(tmp_path: Path) -> None:
@@ -40,10 +73,71 @@ def test_server_exposes_review_and_contextual_plan(tmp_path: Path) -> None:
         assert review["source_draft"] == "draft_v1.md"
         assert review["draft_text"] == "candidate"
         assert review["production_status"] == "candidate_draft"
+        assert review["automated_review_available"] is False
 
         plan = _json(f"{base}/api/beginner/chapters/2/plan")
         assert plan["plan"]["chapter_index"] == 2
         assert plan["plan"]["continuation"]["current_chapter_index"] == 2
+    finally:
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_server_runs_current_chapter_critics_only_after_explicit_hash_bound_request(tmp_path: Path) -> None:
+    project, draft = _review_project(tmp_path)
+    client = FakeClient([
+        LLMResponse(text="findings: []", input_tokens=3, output_tokens=2)
+        for _ in range(5)
+    ])
+    base_dependencies = default_runtime_dependencies()
+    dependencies = BeginnerRuntimeDependencies(
+        architecture_analyzer=base_dependencies.architecture_analyzer,
+        discovery_recommender=base_dependencies.discovery_recommender,
+        drafting_client=client,
+    )
+    server = BeginnerWorkspaceServer(project.path, port=0, dependencies=dependencies)
+    thread = server.start_in_thread()
+    try:
+        base = f"http://127.0.0.1:{server.port}"
+        review = _json(f"{base}/api/beginner/chapters/1/review")
+        assert review["automated_review_available"] is True
+        assert review["draft_sha256"] == hashlib.sha256(draft.read_bytes()).hexdigest()
+
+        payload = {
+            "draft_version": 1,
+            "candidate_sha256": review["draft_sha256"],
+        }
+        result = _json(f"{base}/api/beginner/chapters/1/review", method="POST", payload=payload)
+
+        assert result["reused"] is False
+        assert result["validation_artifact"] == "chapters/01/validation_v1.json"
+        assert len(client.calls) == 5
+        assert not (project.chapter_dir(1) / "final.md").exists()
+        current = _json(f"{base}/api/beginner/chapters/1/review")
+        assert current["review_available"] is True
+        assert current["automated_review_available"] is False
+
+        replay = _json(f"{base}/api/beginner/chapters/1/review", method="POST", payload=payload)
+        assert replay["reused"] is True
+        assert len(client.calls) == 5
+    finally:
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_server_requires_configured_provider_before_running_chapter_critics(tmp_path: Path) -> None:
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    try:
+        request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/chapters/1/review",
+            data=json.dumps({"draft_version": 1, "candidate_sha256": "0" * 64}).encode("utf-8"),
+            method="POST",
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+        )
+        with pytest.raises(HTTPError) as error:
+            urlopen(request, timeout=5)
+        assert error.value.code == 503
     finally:
         server.stop()
         thread.join(timeout=5)
