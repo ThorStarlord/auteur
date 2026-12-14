@@ -193,6 +193,13 @@ def test_scripted_novice_reaches_contextual_chapter_two_without_mechanical_dead_
 
         assert continuation.continuation.draft_handoff is not None
         assert continuation.continuation.draft_handoff.status == "ready"
+        assert "prepare-host-agent-chapter" in continuation.available_actions
+        assert "draft-chapter-1" in continuation.available_actions
+        assert continuation.primary_action.action_id == "prepare-host-agent-chapter"
+        assert continuation.primary_action.label == "Ask your coding agent to draft Chapter 1"
+        assert continuation.primary_action.reason == (
+            "Carry accepted Chapter planning into a reviewable working draft."
+        )
 
         chapter_one = tmp_path / "chapters" / "01"
         chapter_one.mkdir(parents=True, exist_ok=True)

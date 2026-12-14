@@ -156,6 +156,8 @@ def test_upstream_change_marks_downstream_continuation_stale(tmp_path) -> None:
     assert stale.continuation.stale is True
     assert stale.continuation.draft_handoff.status == "stale"
     assert "review-stale-continuation" in stale.available_actions
+    assert "prepare-host-agent-chapter" not in stale.available_actions
+    assert "draft-chapter-1" not in stale.available_actions
 
 
 def test_restart_reload_preserves_continuation_and_replays_receipt(tmp_path) -> None:
