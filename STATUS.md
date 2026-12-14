@@ -1,13 +1,31 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-06 (M0/P1 closed; C9/P6 Books 3-6 exercised; C11 Studio Realization Check/Apply and Series journeys; Book reconciliation no-change path repaired; M6 remains open)
+**Last reconciled:** 2026-12-14 (P01–P50 integrated; C1–C12 reconciled against `72a2a3bfd99fe017f7fa29fd67ea118e77676b27`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `0e0cf1148d7e0a0c815a61185154c8a86ab4eee2` (PR #697 merge; current development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `72a2a3bfd99fe017f7fa29fd67ea118e77676b27` (PR #765 merge; development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
+## 2026-12-14 Canonical convergence and developmental checkpoint
+
+**Exact canonical main:** `72a2a3bfd99fe017f7fa29fd67ea118e77676b27`. P01–P50 are integrated. P19a/b merged through #740/#741; reconstructed #737/#738 are closed as superseded. P43–P44 merged as #762, P45–P47 as #763, and P48–P50 as #764. The inherited Studio disclosure check was corrected in #765 and verified on this baseline.
+
+**M6 standing:** not established. PR #703's claim belongs to non-ancestor candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120`; it does not transfer to current main. The C1–C12 reconciliation and evidence limits are in the [Product Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md). Package checks and retained journeys demonstrate substantial capabilities but not the joint current-main completion observations, especially current-head consequence-aware transformation, complete Book reconciliation/export, connected Series continuation, and re-entry.
+
+**Current focused evidence:**
+
+- #762 P43–P44 candidate `f19a270c`: seven focused continuation, drafting, Chapter planning/generation, and pipeline modules passed; Ruff and diff checks passed.
+- #763 P45–P47 candidate `a928ea12`: focused Scene realization, acceptance, Cartographer replay, Book reconciliation, and Expression composition modules passed; Ruff and diff checks passed. Independent review found no consequential regression.
+- #764 P48–P50 candidate `e169c2ed`: focused workspace, identity, provenance, Series map, Chapter preservation, and workflow modules passed; Ruff and diff checks passed. Independent review found no consequential regression.
+- #765 Stage-B served Studio check: 22/22 passed on the current baseline; the two affected browser modules passed 28 tests. The check now opens the Quick Draft disclosure through its visible summary.
+
+The focused pytest runs exited successfully. Windows emitted a post-run pytest temp-cleanup `PermissionError`; #765's browser server also logged a client-disconnect traceback during teardown. No hosted CI, full L3 regression, release qualification, or human UX qualification was performed.
+
+**M7 progress:** PR #739 adopted whole-Book experiential composition as the developmental center. PR #760 retains working, noncanonical Crown ending alternatives and craft knowledge; the source manuscript and accepted narrative state remain unchanged. PR #761 makes working prose primary in Studio while leaving Quick Draft optional. These are real artistic and author-experience contributions, not evidence of human usefulness or comparative artistic effectiveness.
+
+**Next responsibility:** use one bounded current-main creative undertaking, reusing valuable existing literary material, to connect current Discovery/Architecture/Realization/Chapter/Book owners through explicit decisions, revision, reconciliation/export and fresh re-entry. If accepted Book history supports it, exercise one meaningful later-Book decision. Reconcile only the C observations affected by that journey; do not repeat sufficient package checks or the historical #703 candidate experiment.
 ## 2026-12-05 Product convergence — operational checkpoint
 
 The owner endorsed the integrated narrative atelier as the intended development destination, with the bounded [1.0 Support Scope](docs/1.0-scope.md) as an intermediate milestone. The [Integrated Product Construction and Convergence Roadmap](docs/product/auteur-product-convergence-roadmap.md) maps the existing Mission/PRD to twelve bounded functional completion obligations, cumulative product states and a coordinated execution program. It is a development planning contract, not a change to the Mission, 1.0 release promise, architecture, existing acceptance owners or current qualification status.
