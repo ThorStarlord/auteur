@@ -1,0 +1,190 @@
+{
+  "request_sha256": "f187e1d4daa225a67376353f6508199c9a5ac8bff1ee9687986feed370493d8e",
+  "source_sha256": "7024acd83d885454da4d968aba240d8531e5d19c35b6931de998f907077b18fd",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "Sorrel search advances through archival traces that open questions without proving the blue capital. Ren independent scholarship changes how she understands the search; Jessa station remains a separate desirable accomplishment.",
+    "nodes": [
+      {
+        "id": "archival_search",
+        "title": "Search through incomplete records",
+        "category": "engine",
+        "summary": "Each trace makes the search more specific while preserving the gap between historical evidence and present destination.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "sorrel_city",
+        "title": "Sorrel wants the blue capital",
+        "category": "thread",
+        "summary": "Her childhood desire remains real; new evidence changes possible routes without resolving arrival.",
+        "scope": "whole_story",
+        "parent_id": "archival_search"
+      },
+      {
+        "id": "ren_scholarship",
+        "title": "Ren independent scholarship",
+        "category": "thread",
+        "summary": "His careful distinctions are an achievement in their own right and expose network history Sorrel had not seen.",
+        "scope": "whole_story",
+        "parent_id": "archival_search"
+      },
+      {
+        "id": "jessa_station",
+        "title": "Jessa maintainable station",
+        "category": "thread",
+        "summary": "She wants a useful station for her grandmother; its design remains her own career, informed but not subsumed by the expedition.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "wonder_uncertainty",
+        "title": "Wonder with uncertainty",
+        "category": "reader_experience",
+        "summary": "A historical name can enlarge possibility without proving place or function.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "records_to_search",
+        "source": "archival_search",
+        "target": "sorrel_city",
+        "function": "advances pursuit without proving arrival"
+      },
+      {
+        "id": "scholarship_to_view",
+        "source": "ren_scholarship",
+        "target": "sorrel_city",
+        "function": "changes how Sorrel maps the pursuit"
+      },
+      {
+        "id": "clue_to_wonder",
+        "source": "archival_search",
+        "target": "wonder_uncertainty",
+        "function": "opens possibility while leaving gaps"
+      }
+    ],
+    "phases": [],
+    "open_questions": [
+      "Does Sorrel seek the Gate as evidence or a possible passage?",
+      "How does Ren distinction change her map?",
+      "Does Jessa use an expedition observation in her design?",
+      "Should the closing drawing change or only add the station?"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "network_view",
+        "interpretation": "The Gate name can make the search feel inhabited without locating the capital.",
+        "affects": [
+          "archival_search",
+          "sorrel_city",
+          "ren_scholarship"
+        ],
+        "consequences": "Sorrel can want the city and its uncertain routes; Ren work remains central and independent.",
+        "alternative": "Keep the name as a clue and let their relationship change remain local.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [],
+    "complex_emotions": [],
+    "genre_contracts": [],
+    "genre_interactions": []
+  },
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "A finite story: Sorrel wants to find the blue capital. Ren's archival scholarship is his own achievement and changes what Sorrel sees. Jessa wants a station her grandmother can use and maintain. A Gate name advances the search without proving a location or route. Preserve wonder, companionship, independent desires, and open futures.",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": null,
+      "commitments": {}
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "archival_search",
+        "jessa_station",
+        "ren_scholarship",
+        "sorrel_city",
+        "wonder_uncertainty"
+      ],
+      "links": [
+        "clue_to_wonder",
+        "records_to_search",
+        "scholarship_to_view"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "Does Sorrel seek the Gate as evidence or a possible passage?",
+        "How does Ren distinction change her map?",
+        "Does Jessa use an expedition observation in her design?",
+        "Should the closing drawing change or only add the station?"
+      ]
+    }
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 1,
+    "items": [
+      {
+        "id": "network_view",
+        "interpretation": "The Gate name can make the search feel inhabited without locating the capital.",
+        "affects": [
+          "archival_search",
+          "sorrel_city",
+          "ren_scholarship"
+        ],
+        "consequences": "Sorrel can want the city and its uncertain routes; Ren work remains central and independent.",
+        "alternative": "Keep the name as a clue and let their relationship change remain local.",
+        "author_decision_required": false
+      }
+    ],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [],
+  "question_changes": {
+    "identity_introduced": false,
+    "questions": [
+      {
+        "id": null,
+        "index": 0,
+        "text": "Does Sorrel seek the Gate as evidence or a possible passage?",
+        "status": "no_identity"
+      },
+      {
+        "id": null,
+        "index": 1,
+        "text": "How does Ren distinction change her map?",
+        "status": "no_identity"
+      },
+      {
+        "id": null,
+        "index": 2,
+        "text": "Does Jessa use an expedition observation in her design?",
+        "status": "no_identity"
+      },
+      {
+        "id": null,
+        "index": 3,
+        "text": "Should the closing drawing change or only add the station?",
+        "status": "no_identity"
+      }
+    ],
+    "removed": []
+  },
+  "design_guidance_sha256": "bd5bf1c7e075936ed39818a9fc9fc196380ea9ecbd5aae479b5fd3ba9967f71c"
+}
