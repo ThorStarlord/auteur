@@ -120,7 +120,14 @@ def _fingerprint(system: str, user: str) -> str:
     ).hexdigest()
 
 
-def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str, Any]]:
+def _accepted_prior_pov_context(
+    root: Path,
+    chapter_index: int,
+    *,
+    plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+) -> list[dict[str, Any]]:
+    if plan_cache is None:
+        plan_cache = {}
     accepted_povs: list[dict[str, Any]] = []
     store = ArtifactStore(root)
     for prior_index in range(1, chapter_index):
@@ -143,7 +150,11 @@ def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str
             isinstance(provenance, dict)
             and provenance.get("kind") == "accepted_prior_chapter_context"
         ):
-            _, _, source_fingerprint, _ = _current_plan(root, prior_index)
+            _, _, source_fingerprint, _ = _current_plan(
+                root,
+                prior_index,
+                _plan_cache=plan_cache,
+            )
             if provenance.get("source_fingerprint") != source_fingerprint:
                 continue
         names = list(
@@ -165,6 +176,77 @@ def _accepted_prior_pov_context(root: Path, chapter_index: int) -> list[dict[str
                 }
             )
     return accepted_povs
+
+
+def _accepted_protagonist_arc_crosswalk(
+    blueprint: Any,
+    planning_call: Any,
+    accepted_prior_pov_context: list[dict[str, Any]],
+) -> str:
+    named_povs = {
+        name.strip()
+        for item in accepted_prior_pov_context
+        for name in item.get("names", [])
+        if isinstance(name, str) and name.strip()
+    }
+    if len(named_povs) != 1:
+        return ""
+    accepted_pov = next(iter(named_povs))
+
+    generic_protagonists = [
+        character
+        for character in blueprint.characters
+        if character.role.value == "protagonist"
+        and character.name.strip().casefold() in _GENERIC_POV_LABELS
+    ]
+    if len(generic_protagonists) != 1:
+        return ""
+    protagonist = generic_protagonists[0]
+    directive = next(
+        (
+            item
+            for item in planning_call.arc_directives
+            if item.character.strip().casefold() == protagonist.name.strip().casefold()
+        ),
+        None,
+    )
+    if directive is None or not directive.next_milestone:
+        return ""
+
+    milestone_key = _milestone_match_key(directive.next_milestone)
+    touched_in = [
+        chapter.chapter_index
+        for chapter in planning_call.accepted_prior_chapters
+        if any(
+            item.character.strip().casefold() == accepted_pov.casefold()
+            and _milestone_match_key(item.milestone) == milestone_key
+            for item in chapter.milestones_touched
+        )
+    ]
+    if not touched_in:
+        return ""
+
+    chapters = ", ".join(f"Chapter {index}" for index in touched_in)
+    source_refs = ", ".join(
+        str(item.get("source_ref"))
+        for item in accepted_prior_pov_context
+        if accepted_pov in item.get("names", [])
+    )
+    return (
+        "# PLANNING-ONLY PROTAGONIST ARC CROSSWALK\n"
+        f"Blueprint archetype: {protagonist.name} (protagonist).\n"
+        f"Accepted named POV: {accepted_pov}; accepted POV source: {source_refs}.\n"
+        f"The matching milestone {directive.next_milestone!r} was touched in {chapters} "
+        f"under {accepted_pov}'s accepted Chapter history. For this planning request only, "
+        f"compare {protagonist.name}'s protagonist-arc milestone against that named history; "
+        "continue from its consequences instead of replaying it. Preserve the authored "
+        "Blueprint label and percentage. This does not rename the Blueprint or identify "
+        "the Culprit, a personal identity, or a mystery cause."
+    )
+
+
+def _milestone_match_key(value: str) -> str:
+    return " ".join(value.casefold().split()).rstrip(".!?")
 
 
 def _accepted_source_manifest(
@@ -250,7 +332,18 @@ def _read_json(path: Path) -> dict[str, Any]:
     return value
 
 
-def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[str, Any]]:
+def _current_plan(
+    root: Path,
+    chapter_index: int,
+    *,
+    _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
+) -> tuple[str, str, str, dict[str, Any]]:
+    if _plan_cache is None:
+        _plan_cache = {}
+    cached = _plan_cache.get(chapter_index)
+    if cached is not None:
+        return cached
+
     _chapter_outline_path(root, chapter_index)
     project = Project.load(root)
     result = PipelineRunner(project.blueprint).plan_chapter(chapter_index, project=project)
@@ -261,7 +354,16 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
     prior_refs = context.get("evidence_index", {}).get("accepted_chapter_refs", [])
     if not prior_refs:
         raise ValueError(f"Chapter {chapter_index} needs an accepted earlier Chapter before continuation planning")
-    accepted_prior_pov_context = _accepted_prior_pov_context(root, chapter_index)
+    accepted_prior_pov_context = _accepted_prior_pov_context(
+        root,
+        chapter_index,
+        plan_cache=_plan_cache,
+    )
+    arc_crosswalk = _accepted_protagonist_arc_crosswalk(
+        project.blueprint,
+        result.call,
+        accepted_prior_pov_context,
+    )
     system = result.system_prompt + (
         "\n\n# Chapter-N continuation character-name precedence\n"
         "For Chapter-N planning, a specifically named POV in the accepted prior Chapter POV evidence "
@@ -274,6 +376,13 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
         "consistent with the act tone; the target plus-or-minus-one check applies only when a numeric "
         "target was supplied."
     )
+    if arc_crosswalk:
+        system += (
+            "\n\nA planning-only protagonist arc crosswalk appears in the user context. "
+            "It applies only to the identically worded milestone already touched in accepted "
+            "history. Preserve the authored Blueprint label and percentage; do not extend the "
+            "crosswalk to the antagonist, an unresolved character, or a mystery cause."
+        )
     context_yaml = yaml.safe_dump(context, sort_keys=False, allow_unicode=True).rstrip()
     user = (
         result.user_message
@@ -288,6 +397,8 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
             allow_unicode=True,
         ).rstrip()
     )
+    if arc_crosswalk:
+        user += "\n\n" + arc_crosswalk
     source_user = (
         result.user_message
         + "\n\n# ACCEPTED SOURCE MANIFEST\n"
@@ -302,7 +413,9 @@ def _current_plan(root: Path, chapter_index: int) -> tuple[str, str, str, dict[s
             sort_keys=True,
         )
     )
-    return system, user, _fingerprint(system, source_user), context
+    result = system, user, _fingerprint(system, source_user), context
+    _plan_cache[chapter_index] = result
+    return result
 
 
 def _outline_state(
