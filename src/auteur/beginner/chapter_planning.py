@@ -1,4 +1,4 @@
-"""Chapter-N planning state, source currentness, and receipt safety."""
+"""Chapter-N plan proposals routed through the existing Cartographer and Structure owners."""
 
 from __future__ import annotations
 
@@ -126,7 +126,15 @@ def _accepted_prior_pov_context(
     *,
     plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
     status_cache: dict[int, Any] | None = None,
+    book_orientation: Any | None = None,
+    project: Project | None = None,
+    runner: PipelineRunner | None = None,
+    pipeline_plans: dict[int, Any] | None = None,
 ) -> list[dict[str, Any]]:
+    if book_orientation is None:
+        from .book_orientation import project_book_orientation
+
+        book_orientation = project_book_orientation(root)
     if plan_cache is None:
         plan_cache = {}
     store = ArtifactStore(root)
@@ -163,11 +171,19 @@ def _accepted_prior_pov_context(
             isinstance(provenance, dict)
             and provenance.get("kind") == "accepted_prior_chapter_context"
         ):
+            if project is None:
+                project = Project.load(root)
+            if runner is None:
+                runner = PipelineRunner(project.blueprint)
             _, _, source_fingerprint, _ = _current_plan(
                 root,
                 prior_index,
                 _plan_cache=plan_cache,
                 _status_cache=status_cache,
+                _book_orientation=book_orientation,
+                _project=project,
+                _runner=runner,
+                _pipeline_plans=pipeline_plans,
             )
             if provenance.get("source_fingerprint") != source_fingerprint:
                 continue
@@ -352,12 +368,29 @@ def _current_plan(
     *,
     _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
     _status_cache: dict[int, Any] | None = None,
+    _book_orientation: Any | None = None,
+    _project: Project | None = None,
+    _runner: PipelineRunner | None = None,
+    _pipeline_plans: dict[int, Any] | None = None,
 ) -> tuple[str, str, str, dict[str, Any]]:
     if _plan_cache is None:
         _plan_cache = {}
     cached = _plan_cache.get(chapter_index)
     if cached is not None:
         return cached
+    if _book_orientation is None:
+        from .book_orientation import project_book_orientation
+
+        _book_orientation = project_book_orientation(root)
+    if _project is None:
+        _project = Project.load(root)
+    if _runner is None:
+        _runner = PipelineRunner(_project.blueprint)
+    if _pipeline_plans is None:
+        _pipeline_plans = _runner.plan_chapters(
+            range(1, chapter_index + 1),
+            project=_project,
+        )
     if _status_cache is None:
         prior_outlines = []
         for prior_index in range(1, chapter_index):
@@ -370,9 +403,12 @@ def _current_plan(
         _status_cache = {index: statuses[path] for index, path in prior_outlines}
 
     _chapter_outline_path(root, chapter_index)
-    project = Project.load(root)
-    result = PipelineRunner(project.blueprint).plan_chapter(chapter_index, project=project)
-    context_plan = build_contextual_chapter_plan(root, chapter_index)
+    result = _pipeline_plans[chapter_index]
+    context_plan = build_contextual_chapter_plan(
+        root,
+        chapter_index,
+        book_orientation=_book_orientation,
+    )
     context = context_plan.context.get("author_context")
     if not isinstance(context, dict):
         raise ValueError("Chapter planning requires current accepted author context")
@@ -384,9 +420,13 @@ def _current_plan(
         chapter_index,
         plan_cache=_plan_cache,
         status_cache=_status_cache,
+        book_orientation=_book_orientation,
+        project=_project,
+        runner=_runner,
+        pipeline_plans=_pipeline_plans,
     )
     arc_crosswalk = _accepted_protagonist_arc_crosswalk(
-        project.blueprint,
+        _project.blueprint,
         result.call,
         accepted_prior_pov_context,
     )
@@ -481,6 +521,57 @@ def _outline_ready(metadata: Any | None, source_current: bool) -> bool:
     )
 
 
+def _matches_cartographer_chapter_split(
+    root: Path,
+    chapter_index: int,
+    outline: Any,
+) -> bool:
+    source_path = root / "cartographer_outline.yaml"
+    _validate_outline_path(root, source_path)
+    if not source_path.is_file():
+        return False
+    source = yaml.safe_load(source_path.read_text(encoding="utf-8"))
+    if not isinstance(source, dict) or not isinstance(source.get("chapters"), list):
+        return False
+    return any(
+        isinstance(chapter, dict)
+        and chapter.get("chapter_index") == chapter_index
+        and chapter == outline
+        for chapter in source["chapters"]
+    )
+
+
+def _preserve_cartographer_chapter_split(
+    root: Path,
+    chapter_index: int,
+    outline_path: Path,
+    command_id: str,
+) -> None:
+    archive_path = _chapter_dir(root, chapter_index) / "cartographer_outline.yaml"
+    _validate_outline_path(root, archive_path)
+    source_bytes = outline_path.read_bytes()
+    if archive_path.exists():
+        if archive_path.read_bytes() != source_bytes:
+            raise FileExistsError(
+                f"Chapter {chapter_index} Cartographer source archive already exists; it was preserved"
+            )
+        return
+    temporary = archive_path.with_name(f".{archive_path.name}.{command_id}.tmp")
+    if temporary.is_symlink():
+        raise ValueError("Chapter Cartographer source archive must stay inside the project")
+    temporary.write_bytes(source_bytes)
+    try:
+        try:
+            os.link(temporary, archive_path)
+        except FileExistsError:
+            if archive_path.read_bytes() != source_bytes:
+                raise FileExistsError(
+                    f"Chapter {chapter_index} Cartographer source archive already exists; it was preserved"
+                )
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
 def prepare_chapter_plan(
     project_root: Path,
     chapter_index: int,
@@ -546,6 +637,7 @@ def prepare_chapter_plan(
         response_path=response_path,
     )
 
+
 def _outline_from_response(text: str, chapter_index: int) -> tuple[dict[str, Any], str | None]:
     cleaned = text.strip()
     if cleaned.startswith("```"):
@@ -566,6 +658,7 @@ def _outline_from_response(text: str, chapter_index: int) -> tuple[dict[str, Any
     if len({scene.scene_id for scene in outline.scenes}) != len(outline.scenes):
         raise ValueError("Cartographer response contains duplicate Scene IDs")
     return outline.model_dump(mode="json"), None
+
 
 def complete_chapter_plan(
     project_root: Path,
@@ -756,6 +849,9 @@ def accept_chapter_plan(
             if _outline_ready(metadata, source_current):
                 raise FileExistsError(f"Chapter {chapter_index} already has a current accepted outline")
             replace_stale_outline = True
+        elif _matches_cartographer_chapter_split(root, chapter_index, current):
+            _preserve_cartographer_chapter_split(root, chapter_index, outline_path, command_id)
+            replace_stale_outline = True
         else:
             raise FileExistsError(f"Chapter {chapter_index} outline already exists; it was preserved")
     else:
@@ -861,7 +957,13 @@ def project_chapter_planning(project_root: Path, chapter_index: int) -> dict[str
         "candidate": latest_candidate,
     }
 
-def ensure_chapter_plan_current_for_drafting(project_root: Path, chapter_index: int) -> None:
+
+def ensure_chapter_plan_current_for_drafting(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    current_source_fingerprint: str | None = None,
+) -> None:
     """Reject a stale accepted prior-context plan on every Chapter drafting surface."""
     if type(chapter_index) is not int or chapter_index <= 1:
         return
@@ -871,11 +973,20 @@ def ensure_chapter_plan_current_for_drafting(project_root: Path, chapter_index: 
         return
     outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
     provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
-    if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
-        return
-    metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
+    if current_source_fingerprint is None:
+        if not isinstance(provenance, dict) or provenance.get("kind") != "accepted_prior_chapter_context":
+            return
+        metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
+    else:
+        metadata = ArtifactStore(root).status(outline_path, "chapter_outline")
+        source_current = (
+            not isinstance(provenance, dict)
+            or provenance.get("kind") != "accepted_prior_chapter_context"
+            or provenance.get("source_fingerprint") == current_source_fingerprint
+        )
     if not _outline_ready(metadata, source_current):
         raise ValueError(f"Chapter {chapter_index} accepted plan is stale or invalid; prepare a current plan first")
+
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Chapter-N Cartographer host-agent handoff.")
