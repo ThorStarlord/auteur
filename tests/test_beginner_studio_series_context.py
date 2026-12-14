@@ -32,6 +32,13 @@ def tree_digest(root: Path) -> dict[str, str]:
             for p in sorted(root.rglob("*")) if p.is_file()}
 
 
+def refresh_book_direction(service: SeriesVerticalSliceService, book_number: int) -> None:
+    accepted = service.load_accepted_book_direction(book_number)
+    assert accepted is not None
+    proposal = service.propose_book_direction(accepted.direction)
+    service.accept_book_direction(proposal.proposal_id, accepted_by="projection test author")
+
+
 @pytest.fixture(scope="module")
 def linked(tmp_path_factory):
     project = tmp_path_factory.mktemp("linked")
@@ -144,6 +151,7 @@ def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp
     project = tmp_path / "accepted-outcome"
     shutil.copytree(context, project)
     service = SeriesVerticalSliceService(project)
+    refresh_book_direction(service, 1)
     book_metadata = service.load_book_direction_metadata(1)
     assert book_metadata is not None
     candidate = RealizationCandidate(
@@ -175,7 +183,7 @@ def test_accepted_book_outcomes_are_projected_with_owner_provenance(context, tmp
     before = tree_digest(project)
     result = project_series_context(project, "atelier-small")
     assert tree_digest(project) == before
-    assert result["schema"] == "studio-series-context/3"
+    assert result["schema"] == "studio-series-context/4"
     outcomes = result["sources"]["series_outcomes"]
     assert outcomes["state"] == "available"
     (outcome,) = outcomes["outcomes"]
@@ -206,6 +214,7 @@ def test_damaged_accepted_outcome_history_is_withheld_without_hiding_directions(
     project = tmp_path / "damaged-outcome"
     shutil.copytree(context, project)
     service = SeriesVerticalSliceService(project)
+    refresh_book_direction(service, 1)
     book_metadata = service.load_book_direction_metadata(1)
     assert book_metadata is not None
     candidate = RealizationCandidate(
@@ -282,7 +291,8 @@ def test_a_project_without_plans_says_so(tmp_path):
     assert result["available"] is False
     assert {k: v["state"] for k, v in result["sources"].items()} == {
         "working_books": "absent", "series_plan": "absent", "series_direction": "absent",
-        "series_outcomes": "absent", "planned_books": "absent"}
+        "series_outcomes": "absent", "book_expression_sources": "absent",
+        "series_outcome_proposals": "absent", "planned_books": "absent"}
 
 
 def test_route_is_read_only_and_canvas_scoped(context):
@@ -292,7 +302,7 @@ def test_route_is_read_only_and_canvas_scoped(context):
         base = f"http://127.0.0.1:{server.port}/api/beginner/studio/canvases"
         before = tree_digest(context)
         body = json.loads(urlopen(f"{base}/atelier-small/series-context").read())
-        assert body["schema"] == "studio-series-context/3" and body["canvas_id"] == "atelier-small"
+        assert body["schema"] == "studio-series-context/4" and body["canvas_id"] == "atelier-small"
         assert tree_digest(context) == before
         for bad, code in (("missing-canvas", 404), ("..%2F..", 400)):
             with pytest.raises(HTTPError) as raised:
