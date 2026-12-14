@@ -492,8 +492,11 @@ def dispatch(args: argparse.Namespace) -> int:
         return _draft_retry(args, is_retry=False)
     # === accept ===
     if args.command == "accept":
-        proj = Project.load(args.project)
-        result = handle_accept(proj, args.chapter)
+        from auteur.beginner.persistence import _FilesystemLock
+
+        with _FilesystemLock(args.project / ".auteur" / "beginner" / "chapter-review.lock"):
+            proj = Project.load(args.project)
+            result = handle_accept(proj, args.chapter)
         if not result.is_success:
             _err(result.error)
             return result.exit_code
