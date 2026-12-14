@@ -476,11 +476,7 @@ def _identity_from_template(
     # The deterministic template cannot paraphrase the source without inference.
     return StoryIdentity(
         title=template.title,
-        core_answer=(
-            f"{premise}\n\n{template.core_answer}"
-            if premise
-            else template.core_answer
-        ),
+        core_answer=premise or template.core_answer,
         story_type=StoryType(genre=genre, mode=StoryMode.OTHER),
         target_experience=TargetExperience(
             primary=experience_override or template.target_experience,
@@ -595,11 +591,14 @@ class DeterministicDiscoveryRecommender:
                 experience_override,
                 source_premise=premise,
             )
+            summary = identity_candidate.core_answer
+            if premise.strip():
+                summary = f"{premise.strip()}\n\nPossible focus: {template.core_answer}"
             directions.append(
                 DiscoveryDirection(
                     direction_id=f"direction:{digest}",
                     title=template.title,
-                    summary=identity_candidate.core_answer,
+                    summary=summary,
                     identity_candidate=identity_candidate,
                     architecture_summary=architecture_summary,
                     tradeoffs=(template.resistance,),

@@ -1617,6 +1617,10 @@
       if(!bookFirst)renderImpactOverview(d,from,l);
       renderLeafBooks(d,from,l);
       if(bookFirst)renderImpactOverview(d,from,l);renderLeafPlan(d,from);renderLeafDirections(d,from);renderLeafOutcomes(d);
+      if(global.AuteurAtelierSeriesLifecycle&&binding.seriesLifecycle)
+        global.AuteurAtelierSeriesLifecycle.render(folio,d,binding.seriesLifecycle,function(){
+          S.seriesStale=true;readSeries(true,false,true);
+        });
       if(d.separate_owners_note)folio.append(el('p','atl-note',d.separate_owners_note));
       var s=d.sources,missing=[];
       if(s.working_books.state==='absent')missing.push('working Book architectures for this canvas');
