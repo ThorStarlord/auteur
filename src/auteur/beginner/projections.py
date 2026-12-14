@@ -453,6 +453,7 @@ def _primary_action_projection(
     """
 
     continuation_labels = {
+        "seed-blueprint": "Create Blueprint from accepted Identity",
         "review-stale-continuation": "Review stale continuation",
         "propose-outline": "Create outline proposal",
         "accept-outline": "Continue with this outline",
@@ -505,6 +506,9 @@ def _primary_action_projection(
             continue
         if action_id in continuation_labels:
             reason = (
+                "Create the Blueprint derived from accepted Identity before Chapter work."
+                if action_id == "seed-blueprint"
+                else
                 "Carry accepted Chapter planning into a reviewable working draft."
                 if action_id in {"prepare-host-agent-chapter", "draft-chapter-1"}
                 else "Continue the current accepted story state through the next bounded planning step."
@@ -558,6 +562,7 @@ def build_workspace_projection(
     mapping_preview: object | None = None,
     story_orientation: StoryOrientationProjection | None = None,
     continuation: ContinuationState | None = None,
+    blueprint_available: bool = True,
 ) -> WorkspaceProjection:
     """Build every workspace surface from one session/domain snapshot."""
     exploratory = dict(exploratory_answers or {})
@@ -726,7 +731,13 @@ def build_workspace_projection(
         elif not continuation.stale:
             continuation = continuation.model_copy(update={"stale": False, "stale_reason": None})
         if not continuation.stale:
-            if continuation.outline_proposal is None and "whole_story_structure" in accepted_ids:
+            if (
+                not blueprint_available
+                and {"story_identity", "whole_story_structure"}.issubset(accepted_ids)
+                and active_revision_id is None
+            ):
+                actions.append("seed-blueprint")
+            elif continuation.outline_proposal is None and "whole_story_structure" in accepted_ids:
                 actions.append("propose-outline")
             elif continuation.outline_proposal is not None and not continuation.outline_accepted:
                 actions.append("accept-outline")

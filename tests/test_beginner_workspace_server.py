@@ -297,9 +297,9 @@ def test_default_server_carries_accepted_structure_into_chapter_scene_plan(tmp_p
         projection = command_json(server, workspace_id, "accept-scene-plans", projection, {})
 
         from auteur.beginner.continuation import ContinuationState
-        from auteur.beginner.drafting import _outline_from_continuation
+        from auteur.beginner.drafting import outline_from_accepted_continuation
 
-        draft_outline = _outline_from_continuation(
+        draft_outline = outline_from_accepted_continuation(
             ContinuationState.model_validate(projection["continuation"])
         )
         draft_constraints = draft_outline["scenes"][0]["continuity_constraints"]
