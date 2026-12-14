@@ -3,6 +3,35 @@ from auteur.structure import DiagnosticLayer, DiagnosticSeverity, analyze_struct
 from tests.test_structure_analyzer import _blueprint_data_with_story_engine
 
 
+def test_runway_flow_uses_genre_neutral_language_for_mystery():
+    data = _blueprint_data_with_story_engine()
+    data["identity"]["genre"] = "mystery"
+    data["identity"]["length_class"] = "short_story"
+
+    blueprint = StoryBlueprint.model_validate(data)
+    diagnostics = analyze_structure(blueprint)
+
+    diagnostic = next(
+        d for d in diagnostics if d.rule == "genre.setup_contract.insufficient_runway"
+    )
+    flow = diagnostic.genre_recommendation_flow
+    assert flow is not None
+    assert flow["selected_genre"] == "mystery"
+    assert flow["load_bearing_expectation"] == "emotional_runway"
+    assert flow["user_override"] == "compress_setup"
+
+    guidance = " ".join([
+        diagnostic.message,
+        flow["consequence"],
+        *[item["recommendation"] for item in flow["options"].values()],
+        *diagnostic.repair_options.preserve_intent,
+        *diagnostic.repair_options.challenge_intent,
+    ]).lower()
+    assert "betrayal" not in guidance
+    assert "netorare" not in guidance
+    assert "brutality" not in guidance
+
+
 def test_runway_no_override_has_flow():
     # Netorare with short_story has runway mismatch and generates the recommendation flow
     data = _blueprint_data_with_story_engine()
@@ -68,6 +97,29 @@ def test_runway_override_compression():
     assert d.layer == DiagnosticLayer.SCOPE
     assert "overridden via compression" in d.message
     assert "override_type = compression" in d.evidence
+
+
+def test_runway_override_safe_variation_is_not_reported_as_compression():
+    data = _blueprint_data_with_story_engine()
+    data["identity"]["genre"] = "mystery"
+    data["identity"]["length_class"] = "short_story"
+    data["identity"]["genre_overrides"] = {
+        "emotional_runway": {
+            "load_bearing_expectation": "emotional_runway",
+            "user_override": "use a compact, observation-led setup",
+            "override_type": "safe_variation",
+            "rationale": "The accepted story direction uses an intimate short-story scope.",
+        }
+    }
+
+    blueprint = StoryBlueprint.model_validate(data)
+    diagnostics = analyze_structure(blueprint)
+
+    diagnostic = next(
+        d for d in diagnostics if d.rule == "genre.setup_contract.insufficient_runway.safe_variation"
+    )
+    assert "adapted through a safe variation" in diagnostic.message
+    assert "compression" not in diagnostic.message
 
 
 def test_runway_override_subversion():
