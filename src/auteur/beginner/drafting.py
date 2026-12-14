@@ -21,6 +21,7 @@ from auteur.pipeline.runner import _run_critics_via_runtime
 from auteur.project import Project
 
 from .continuation import ContinuationState
+from .persistence import _FilesystemLock
 
 
 @dataclass(frozen=True)
@@ -124,7 +125,7 @@ def _completed_result(project: Project, version: int) -> CandidateDraftResult | 
     return CandidateDraftResult(1, draft_path, validation_path, report.passed)
 
 
-def draft_candidate_chapter(
+def _draft_candidate_chapter_locked(
     project_root: Path,
     continuation: ContinuationState | None,
     *,
@@ -212,8 +213,10 @@ def draft_candidate_chapter(
         },
     )
 
+    reviewed_bytes = draft_path.read_bytes()
+    reviewed_sha256 = hashlib.sha256(reviewed_bytes).hexdigest()
     report = _run_critics_via_runtime(
-        draft=prose,
+        draft=reviewed_bytes.decode("utf-8"),
         outline=outline,
         blueprint=project.blueprint,
         bible=project.bible,
@@ -222,14 +225,16 @@ def draft_candidate_chapter(
         llm=llm,
         report_dir=project_root / ".auteur" / "reasoning",
     )
+    if draft_path.read_bytes() != reviewed_bytes:
+        raise RuntimeError("Chapter draft changed while its critics were running; no review was saved")
     project.write_validation(1, version, report)
     _write_json_atomic(
         meta_path,
         {
-            "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "candidate_sha256": reviewed_sha256,
             "upstream_fingerprint": upstream_fingerprint,
             "validation_artifact": validation_path.name,
-            "reviewed_candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+            "reviewed_candidate_sha256": reviewed_sha256,
             "reviewed_upstream_fingerprint": upstream_fingerprint,
             "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
             "status": "validated",
@@ -239,7 +244,7 @@ def draft_candidate_chapter(
     return CandidateDraftResult(1, draft_path, validation_path, report.passed)
 
 
-def review_candidate_chapter(
+def _review_candidate_chapter_locked(
     project_root: Path,
     chapter_index: int,
     *,
@@ -321,6 +326,8 @@ def review_candidate_chapter(
     latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
     if (
         hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
+        or any(path != draft_path for path in chapter_dir.glob("draft_v*.md"))
+        or (final_path.is_file() and final_path.read_bytes() == draft_bytes)
         or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
         or not isinstance(latest_metadata, dict)
         or latest_metadata.get("candidate_sha256") != current_candidate_sha
@@ -347,8 +354,33 @@ def review_candidate_chapter(
     )
 
 
+def review_candidate_chapter(project_root, chapter_index, *, draft_version, candidate_sha256, llm):
+    root = Path(project_root).resolve()
+    with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
+        return _review_candidate_chapter_locked(
+            root, chapter_index, draft_version=draft_version,
+            candidate_sha256=candidate_sha256, llm=llm,
+        )
+
+
+def draft_candidate_chapter(project_root, continuation, *, llm, command_id):
+    root = Path(project_root).resolve()
+    lock = root / ".auteur" / "beginner" / "chapter-review.lock"
+    with _FilesystemLock(lock):
+        return _draft_candidate_chapter_locked(
+            root, continuation, llm=llm, command_id=command_id
+        )
+
+
 def accept_beginner_chapter(project_root: Path, chapter_index: int) -> Any:
     """Delegate explicit acceptance through the existing chapter owner."""
+    root = Path(project_root).resolve()
+    lock = root / ".auteur" / "beginner" / "chapter-review.lock"
+    with _FilesystemLock(lock):
+        return _accept_beginner_chapter_locked(root, chapter_index)
+
+
+def _accept_beginner_chapter_locked(project_root: Path, chapter_index: int) -> Any:
     identity_path = Path(project_root) / "story_identity.yaml"
     if not identity_path.is_file():
         raise FileNotFoundError("accepted Story Identity is required before Chapter acceptance")

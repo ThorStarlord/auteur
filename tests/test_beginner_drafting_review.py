@@ -149,3 +149,32 @@ def test_review_candidate_becomes_stale_when_upstream_outline_changes(tmp_path: 
     assert projection.stale is True
     assert projection.review_available is False
     assert projection.review_error == "The draft was prepared against an older story plan."
+
+
+
+@pytest.mark.parametrize("mutation", ["replace", "newer", "accept"])
+def test_review_discards_results_when_candidate_changes_during_critics(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, mutation: str
+) -> None:
+    import auteur.beginner.drafting as drafting
+
+    project, draft = _candidate_project(tmp_path)
+    candidate_sha = hashlib.sha256(draft.read_bytes()).hexdigest()
+
+    def mutate(**_kwargs):
+        if mutation == "replace":
+            draft.write_text("New prose arrived during review.", encoding="utf-8")
+        elif mutation == "newer":
+            project.write_draft(1, 2, "A newer draft arrived during review.")
+        else:
+            (project.chapter_dir(1) / "final.md").write_bytes(draft.read_bytes())
+        return drafting.ValidationReport(chapter_index=1, iteration=1, passed=True, findings=[])
+
+    monkeypatch.setattr(drafting, "_run_critics_via_runtime", mutate)
+    with pytest.raises(RuntimeError, match="changed while its review was running"):
+        review_candidate_chapter(
+            project.path, 1, draft_version=1, candidate_sha256=candidate_sha, llm=_review_client()
+        )
+    assert not (project.chapter_dir(1) / "validation_v1.json").exists()
+    metadata = json.loads((project.chapter_dir(1) / "draft_v1.meta.json").read_text(encoding="utf-8"))
+    assert "reviewed_candidate_sha256" not in metadata
