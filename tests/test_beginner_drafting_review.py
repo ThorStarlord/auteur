@@ -1,5 +1,6 @@
 import hashlib
 import json
+import threading
 from pathlib import Path
 
 import pytest
@@ -178,3 +179,41 @@ def test_review_discards_results_when_candidate_changes_during_critics(
     assert not (project.chapter_dir(1) / "validation_v1.json").exists()
     metadata = json.loads((project.chapter_dir(1) / "draft_v1.meta.json").read_text(encoding="utf-8"))
     assert "reviewed_candidate_sha256" not in metadata
+
+
+def test_duplicate_review_waits_without_blocking_project_writes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import auteur.beginner.drafting as drafting
+    from auteur.beginner.persistence import _FilesystemLock
+
+    project, draft = _candidate_project(tmp_path)
+    candidate_sha = hashlib.sha256(draft.read_bytes()).hexdigest()
+    critic_started = threading.Event()
+    release_critic = threading.Event()
+    calls = 0
+    results = []
+
+    def critics(**_kwargs):
+        nonlocal calls
+        calls += 1
+        critic_started.set()
+        assert release_critic.wait(timeout=5)
+        return drafting.ValidationReport(chapter_index=1, iteration=1, passed=True, findings=[])
+
+    monkeypatch.setattr(drafting, "_run_critics_via_runtime", critics)
+    request = dict(project_root=project.path, chapter_index=1, draft_version=1,
+                   candidate_sha256=candidate_sha, llm=_review_client())
+    first = threading.Thread(target=lambda: results.append(review_candidate_chapter(**request)))
+    second = threading.Thread(target=lambda: results.append(review_candidate_chapter(**request)))
+    first.start()
+    assert critic_started.wait(timeout=5)
+    # Authoring can still acquire the project mutation lock while a review is waiting on its provider.
+    with _FilesystemLock(project.path / ".auteur" / "beginner" / "chapter-review.lock"):
+        pass
+    second.start()
+    release_critic.set()
+    first.join(timeout=5)
+    second.join(timeout=5)
+    assert not first.is_alive() and not second.is_alive()
+    assert calls == 1
+    assert len(results) == 2
+    assert sorted(result.reused for result in results) == [False, True]

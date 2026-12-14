@@ -19,6 +19,7 @@ from typing import Any
 import yaml
 
 from .creative_divergence import infer_creative_discoveries, proposal_target_for
+from .persistence import _FilesystemLock
 
 
 class ChapterProductionStatus(str, Enum):
@@ -449,7 +450,8 @@ def accept_latest_chapter(
             from auteur.project import Project
 
             project = Project.load(project_root)
-            result = handle_accept(project, chapter_index)
+            with _FilesystemLock(project_root / ".auteur" / "beginner" / "chapter-review.lock"):
+                result = handle_accept(project, chapter_index)
             if hasattr(result, "is_success") and not result.is_success:
                 raise RuntimeError(f"acceptance owner refused chapter {chapter_index}: {result.error or result}")
         else:

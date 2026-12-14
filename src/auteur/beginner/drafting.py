@@ -294,16 +294,18 @@ def _review_candidate_chapter_locked(
 
     validation_path = chapter_dir / f"validation_v{draft_version}.json"
     if validation_path.is_file():
-        if (
-            metadata.get("reviewed_candidate_sha256") != current_candidate_sha
-            or metadata.get("reviewed_upstream_fingerprint") != upstream_fingerprint
+        if metadata.get("reviewed_candidate_sha256") == current_candidate_sha and (
+            metadata.get("reviewed_upstream_fingerprint") == upstream_fingerprint
         ):
+            report = ValidationReport.model_validate_json(validation_path.read_text(encoding="utf-8"))
+            return CandidateReviewResult(
+                chapter_index, draft_version, draft_path, validation_path,
+                current_candidate_sha, report, True,
+            )
+        if metadata.get("reviewed_candidate_sha256") or metadata.get("reviewed_upstream_fingerprint"):
             raise ValueError("a different or stale review already exists for this draft version")
-        report = ValidationReport.model_validate_json(validation_path.read_text(encoding="utf-8"))
-        return CandidateReviewResult(
-            chapter_index, draft_version, draft_path, validation_path,
-            current_candidate_sha, report, True,
-        )
+        # A report without its metadata commit marker is an interrupted write.
+        # Re-run and replace it after currentness checks instead of trapping the author.
 
     outline_path = chapter_dir / "outline.yaml"
     if not outline_path.is_file():
@@ -323,31 +325,48 @@ def _review_candidate_chapter_locked(
         report_dir=root / ".auteur" / "reasoning",
     )
 
-    latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
-    if (
-        hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
-        or any(path != draft_path for path in chapter_dir.glob("draft_v*.md"))
-        or (final_path.is_file() and final_path.read_bytes() == draft_bytes)
-        or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
-        or not isinstance(latest_metadata, dict)
-        or latest_metadata.get("candidate_sha256") != current_candidate_sha
-        or latest_metadata.get("upstream_fingerprint") != upstream_fingerprint
-    ):
-        raise RuntimeError("Chapter or story context changed while its review was running")
+    with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
+        latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        if (
+            hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
+            or any(path != draft_path for path in chapter_dir.glob("draft_v*.md"))
+            or (final_path.is_file() and final_path.read_bytes() == draft_bytes)
+            or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
+            or not isinstance(latest_metadata, dict)
+            or latest_metadata.get("candidate_sha256") != current_candidate_sha
+            or latest_metadata.get("upstream_fingerprint") != upstream_fingerprint
+        ):
+            raise RuntimeError("Chapter or story context changed while its review was running")
 
-    project.write_validation(chapter_index, draft_version, report)
-    _write_json_atomic(
-        metadata_path,
-        {
-            **latest_metadata,
-            "candidate_sha256": current_candidate_sha,
-            "upstream_fingerprint": upstream_fingerprint,
-            "validation_artifact": validation_path.name,
-            "reviewed_candidate_sha256": current_candidate_sha,
-            "reviewed_upstream_fingerprint": upstream_fingerprint,
-            "status": "validated",
-        },
-    )
+        if (
+            latest_metadata.get("reviewed_candidate_sha256") == current_candidate_sha
+            and latest_metadata.get("reviewed_upstream_fingerprint") == upstream_fingerprint
+            and validation_path.is_file()
+        ):
+            existing_report = ValidationReport.model_validate_json(
+                validation_path.read_text(encoding="utf-8")
+            )
+            return CandidateReviewResult(
+                chapter_index, draft_version, draft_path, validation_path,
+                current_candidate_sha, existing_report, True,
+            )
+
+        _write_json_atomic(
+            validation_path,
+            report.model_dump(mode="json") if hasattr(report, "model_dump") else report,
+        )
+        _write_json_atomic(
+            metadata_path,
+            {
+                **latest_metadata,
+                "candidate_sha256": current_candidate_sha,
+                "upstream_fingerprint": upstream_fingerprint,
+                "validation_artifact": validation_path.name,
+                "reviewed_candidate_sha256": current_candidate_sha,
+                "reviewed_upstream_fingerprint": upstream_fingerprint,
+                "status": "validated",
+            },
+        )
     return CandidateReviewResult(
         chapter_index, draft_version, draft_path, validation_path,
         current_candidate_sha, report, False,
@@ -356,7 +375,8 @@ def _review_candidate_chapter_locked(
 
 def review_candidate_chapter(project_root, chapter_index, *, draft_version, candidate_sha256, llm):
     root = Path(project_root).resolve()
-    with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
+    review_lock = root / ".auteur" / "beginner" / f"chapter-review-{chapter_index}-{draft_version}.lock"
+    with _FilesystemLock(review_lock):
         return _review_candidate_chapter_locked(
             root, chapter_index, draft_version=draft_version,
             candidate_sha256=candidate_sha256, llm=llm,

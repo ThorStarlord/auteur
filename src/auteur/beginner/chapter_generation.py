@@ -28,6 +28,7 @@ from auteur.project import Project, resolve_chapter_directory
 from auteur.provenance import ArtifactStore, Lifecycle
 
 from .continuation import build_contextual_chapter_plan
+from .persistence import _FilesystemLock
 
 
 @dataclass(frozen=True)
@@ -749,7 +750,7 @@ def _completed(root: Path, receipt: dict[str, Any]) -> CompletedChapterGeneratio
     )
 
 
-def complete_chapter_generation(
+def _complete_chapter_generation_locked(
     project_root: Path,
     chapter_index: int,
     *,
@@ -871,6 +872,25 @@ def complete_chapter_generation(
     _write_json(metadata_path, metadata)
     _write_json(receipt_path, {**receipt, "status": "complete"})
     return _completed(root, _read_json(receipt_path))
+
+
+def complete_chapter_generation(
+    project_root: Path,
+    chapter_index: int,
+    *,
+    command_id: str,
+    response_payload: HostAgentResponse | dict[str, Any],
+    planning_outline: dict[str, Any] | None = None,
+    planning_source: dict[str, Any] | None = None,
+) -> CompletedChapterGeneration:
+    root = Path(project_root).resolve()
+    with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
+        return _complete_chapter_generation_locked(
+            root, chapter_index, command_id=command_id,
+            response_payload=response_payload,
+            planning_outline=planning_outline,
+            planning_source=planning_source,
+        )
 
 
 def replay_completed_chapter_generation(
