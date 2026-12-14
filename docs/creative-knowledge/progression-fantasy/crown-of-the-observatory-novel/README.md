@@ -17,6 +17,8 @@ Counts are whitespace-delimited chapter words including headings. Compression is
 
 Examples of the editorial intervention: Saren's field is perceived through reach, sound and practiced motion rather than an abstract power comparison; Eri stops an attractive historical inference at the dates; the first hall failure is bodily and emotionally immediate; Aya's objections to financing her gallery emerge through her own remembered experience and dialogue; the later practice and storm sequences use concrete recurring movements; the gallery opening resolves her commercial work rather than Ruan's finances. These are same-agent craft judgments. No independent reader test or matched generation comparison occurred.
 
+The completed manuscript remains unchanged. A separate, explicitly unaccepted deliberation on Chapter 20's ending and its competing reader effects is retained in [The Narrow Gallery — unaccepted ending alternatives](20-the-narrow-gallery-ending-alternatives.md).
+
 ## Part One — Northward
 
 1. [The man from the Jade Rain](01-the-man-from-the-jade-rain.md)
