@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from auteur.expression.book import BookExpressionStore
-from auteur.expression.book_reconciliation import BookReconciliationStore
+from auteur.expression.book_reconciliation import BookManuscriptParser, BookReconciliationStore
 
 
 def make_book(tmp_path: Path) -> tuple[Path, str]:
@@ -15,6 +15,26 @@ def make_book(tmp_path: Path) -> tuple[Path, str]:
     return project, book["book_expression_id"]
 
 
+def test_book_parser_keeps_chapter_title_markers_inside_chapter_ownership() -> None:
+    manuscript = """<!-- auteur:chapter id=chapter_07 expression_revision=2 -->
+<!-- auteur:chapter-title id=chapter_07 -->
+# The Column
+<!-- auteur:end-chapter-title id=chapter_07 -->
+<!-- auteur:scene id=scene_07_01 expression_revision=1 -->
+The accepted Scene prose.
+<!-- auteur:end-scene id=scene_07_01 -->
+<!-- auteur:end-chapter id=chapter_07 -->
+"""
+
+    parsed = BookManuscriptParser().parse(manuscript)
+
+    assert parsed["findings"] == []
+    assert parsed["chapters"][0]["text"].startswith(
+        "<!-- auteur:chapter-title id=chapter_07 -->\n# The Column\n"
+    )
+    assert "<!-- auteur:scene id=scene_07_01 expression_revision=1 -->" in parsed["chapters"][0]["text"]
+
+
 def test_marked_unchanged_book_has_no_findings_and_markerless_is_unresolved(tmp_path: Path) -> None:
     project, book_id = make_book(tmp_path)
     store = BookReconciliationStore(project)
@@ -26,6 +46,78 @@ def test_marked_unchanged_book_has_no_findings_and_markerless_is_unresolved(tmp_
     result = store.inspect(markerless, book_id)
     assert result["status"] == "unresolved"
     assert [item["classification"] for item in result["unresolved_findings"]] == ["markerless"]
+
+
+def test_recomposition_uses_the_book_title_once_when_first_chapter_matches(tmp_path: Path) -> None:
+    project, _ = make_book(tmp_path)
+    books = BookExpressionStore(project)
+    first_chapter = books._accepted_chapter("chapter_01")
+    chapter_text = books._chapter_text(first_chapter)
+    chapter_title = next(line[2:].strip() for line in chapter_text.splitlines() if line.startswith("# "))
+    recomposed = {
+        "title_rendering": chapter_title,
+        "separator": "---",
+        "chapters": [{"chapter_id": "chapter_01", "accepted_revision": 1}],
+    }
+
+    rendered = BookReconciliationStore(project)._render_recomposition_text(recomposed)
+
+    assert rendered.count(f"# {chapter_title}") == 1
+
+
+def test_inspection_does_not_treat_book_owned_title_as_chapter_edit(tmp_path: Path) -> None:
+    project, _ = make_book(tmp_path)
+    books = BookExpressionStore(project)
+    first_chapter = books._accepted_chapter("chapter_01")
+    chapter_text = books._chapter_text(first_chapter)
+    chapter_title = next(
+        line[2:].strip() for line in chapter_text.splitlines() if line.startswith("# ")
+    )
+    book = books.compose(["chapter_01"], title=chapter_title)
+
+    inspection = BookReconciliationStore(project).inspect(
+        books._path(book["revision"], "md"), book["book_expression_id"]
+    )
+
+    assert inspection["status"] == "no_changes"
+    assert inspection["chapter_findings"] == []
+
+
+def test_recomposition_comparison_uses_book_owned_title_for_first_chapter(tmp_path: Path) -> None:
+    project, _ = make_book(tmp_path)
+    books = BookExpressionStore(project)
+    first_chapter = books._accepted_chapter("chapter_01")
+    chapter_text = books._chapter_text(first_chapter)
+    chapter_title = next(
+        line[2:].strip() for line in chapter_text.splitlines() if line.startswith("# ")
+    )
+    book = books.compose(["chapter_01"], title=chapter_title)
+    books.accept(book["book_expression_id"], accepted_by="simulated-author")
+    manuscript = books._path(book["revision"], "md")
+    reconciliation = BookReconciliationStore(project)
+
+    inspection = reconciliation.inspect(manuscript, book["book_expression_id"])
+    reconciliation.route(inspection["inspection_id"])
+    plan = reconciliation.plan(inspection["inspection_id"], [])
+    publication = reconciliation.publish(plan["plan_id"])
+    ready, recomposed = reconciliation.recompose_book_from_accepted_sources(
+        publication["publication_id"]
+    )
+    assert ready
+    compared, report = reconciliation.compare_book_recomposition(
+        recomposed["recomposition_id"], manuscript
+    )
+
+    assert compared
+    assert report["summary"]["exact_match"] is True
+    assert report["summary"]["residual_counts"] == {
+        "exact_match": 3,
+        "book_owned_residual": 0,
+        "chapter_owned_residual": 0,
+        "structural_residual": 0,
+        "marker_residual": 0,
+        "unresolved_residual": 0,
+    }
 
 
 def test_separator_edit_creates_book_proposal_without_canonical_mutation(tmp_path: Path) -> None:

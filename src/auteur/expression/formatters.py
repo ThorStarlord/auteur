@@ -739,7 +739,7 @@ def format_book_compare_recomposition(
     else:
         action = "re-approve sources"
     return (
-        f"Rebuilt Book comparison (working versions, reviewed, not accepted yet)\n"
+        f"Rebuilt Book comparison (derived, evaluated, noncanonical)\n"
         f"Comparison: {result['comparison_id']}\n"
         f"Exact match: {counts['exact_match']}\n"
         f"Ready for Book acceptance: "

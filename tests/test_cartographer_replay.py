@@ -221,3 +221,22 @@ def test_replay_uses_existing_compile_outline_parser(tmp_path, blueprint_with_ps
     )
     result = yaml.safe_load(output.read_text(encoding="utf-8"))
     assert result["chapters"][0]["scenes"][0]["scene_id"] == "archived"
+
+
+def test_single_chapter_prompt_covers_the_complete_work(blueprint_with_psychology):
+    blueprint = blueprint_with_psychology.model_copy(
+        update={
+            "structure": blueprint_with_psychology.structure.model_copy(
+                update={"estimated_chapters": 1}
+            )
+        }
+    )
+
+    call = PlanningCall.for_chapter(blueprint, 1)
+    _, prompt = render_cartographer_prompt(call)
+
+    assert call.act_index is None
+    assert "Plan the complete work as a single chapter" in prompt
+    assert "chapter-wide target across the complete story" in prompt
+    for tone in blueprint.emotional_design.per_act_tones:
+        assert f"{tone.label}: {tone.tone}" in prompt

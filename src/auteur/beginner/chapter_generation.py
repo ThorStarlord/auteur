@@ -572,10 +572,27 @@ def prepare_accepted_chapter_plan_structure_projection(
         (path, yaml.safe_dump(model.model_dump(mode="json"), sort_keys=False, allow_unicode=True))
         for path, model in zip(scene_paths, scene_models, strict=True)
     ]
+    store = ArtifactStore(root)
+    required_scene_sources = {
+        ("chapter_outline", outline_path.relative_to(root).as_posix()),
+        ("accepted_chapter_prose", (_chapter_dir(root, chapter_index) / "final.md").relative_to(root).as_posix()),
+    }
     for path, content in outputs:
         if path.is_symlink() or not path.resolve().is_relative_to(root):
             raise ValueError("projected Scene path must stay inside the project")
         if path.exists() and path.read_text(encoding="utf-8") != content:
+            status = store.status(path, "scene_realization")
+            dependencies = {
+                (dependency.artifact_type, Path(dependency.path).as_posix())
+                for dependency in status.dependencies
+            }
+            if (
+                status.lifecycle is Lifecycle.ACCEPTED
+                and status.health == "valid"
+                and status.freshness == "fresh"
+                and required_scene_sources.issubset(dependencies)
+            ):
+                continue
             raise FileExistsError(f"Chapter Structure projection target already exists: {path}")
 
     temporaries: list[Path] = []

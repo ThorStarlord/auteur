@@ -37,4 +37,5 @@ def test_book_composes_accepts_stales_and_exports_from_accepted_chapters(tmp_pat
         + "\n"
     )
     assert exported == expected
+    assert output.read_bytes() == expected.encode("utf-8")
     assert "auteur:scene" not in exported
