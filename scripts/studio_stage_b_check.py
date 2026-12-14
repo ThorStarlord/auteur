@@ -229,6 +229,7 @@ try:
         pg2.fill("#title", "Stair scene")
         pg2.click("#write")
         pg2.wait_for_timeout(500)
+        pg2.locator("#scene-generation > summary").click()
         pg2.fill("#scene-premise", "A disgraced archivist uncovers a buried city.")
         pg2.fill("#scene-intent", "The archivist finds steps below the reading room.")
         pg2.fill("#scene-text", "The steps were cold.")
