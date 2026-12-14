@@ -578,11 +578,18 @@ class _RequestHandler(BaseHTTPRequestHandler):
             if (
                 len(parts) == 7
                 and parts[:3] == ["api", "beginner", "workspaces"]
-                and parts[4:] == ["chapters", "1", "scene-realization"]
+                and parts[4] == "chapters"
+                and parts[6] == "scene-realization"
             ):
                 try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Chapter index must be an integer") from exc
+                if chapter_index < 1:
+                    raise BeginnerRequestError(400, "Chapter index must be positive")
+                try:
                     projection = project_scene_realization_handoff(
-                        self._app_for(parts[3]), chapter_index=1
+                        self._app_for(parts[3]), chapter_index=chapter_index
                     )
                 except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc
@@ -903,9 +910,16 @@ class _RequestHandler(BaseHTTPRequestHandler):
             if (
                 len(parts) == 8
                 and parts[:3] == ["api", "beginner", "workspaces"]
-                and parts[4:7] == ["chapters", "1", "scene-realization"]
+                and parts[4] == "chapters"
+                and parts[6] == "scene-realization"
                 and parts[7] in {"prepare", "complete", "accept"}
             ):
+                try:
+                    chapter_index = int(parts[5])
+                except ValueError as exc:
+                    raise BeginnerRequestError(400, "Chapter index must be an integer") from exc
+                if chapter_index < 1:
+                    raise BeginnerRequestError(400, "Chapter index must be positive")
                 payload = self._read_json()
                 command_id = payload.get("command_id")
                 scene_id = payload.get("scene_id")
@@ -918,7 +932,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     if parts[7] == "prepare":
                         result = prepare_scene_realization_handoff(
                             app,
-                            chapter_index=1,
+                            chapter_index=chapter_index,
                             scene_id=scene_id,
                             command_id=command_id,
                             source_excerpt=payload.get("source_excerpt"),
@@ -933,7 +947,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                             )
                         result = complete_scene_realization_handoff(
                             app,
-                            chapter_index=1,
+                            chapter_index=chapter_index,
                             scene_id=scene_id,
                             command_id=command_id,
                             response_payload=response,
@@ -942,7 +956,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     else:
                         result = accept_scene_realization_handoff(
                             app,
-                            chapter_index=1,
+                            chapter_index=chapter_index,
                             scene_id=scene_id,
                             command_id=command_id,
                         )

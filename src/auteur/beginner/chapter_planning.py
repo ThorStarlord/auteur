@@ -455,7 +455,10 @@ def _outline_state(
         return None, False
     if outline is None:
         outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
-    metadata = ArtifactStore(root).status(outline_path, "chapter_outline")
+    artifacts = ArtifactStore(root)
+    metadata = artifacts.status(outline_path, "chapter_outline")
+    if metadata.content_hash != artifacts.content_hash(outline_path):
+        return metadata, False
     source_provenance = outline.get("source_provenance", {}) if isinstance(outline, dict) else {}
     if not isinstance(source_provenance, dict):
         source_provenance = {}

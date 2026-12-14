@@ -5,7 +5,18 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 import pytest
+import yaml
 
+from auteur.beginner.chapter_generation import (
+    complete_chapter_generation,
+    prepare_accepted_chapter_plan_structure_projection,
+    prepare_chapter_generation,
+)
+from auteur.beginner.chapter_planning import (
+    accept_chapter_plan,
+    complete_chapter_plan,
+    prepare_chapter_plan,
+)
 from auteur.beginner.drafting import accept_beginner_chapter
 from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.beginner.server import BeginnerWorkspaceServer
@@ -19,6 +30,7 @@ from auteur.expression import ExpressionStore
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.provenance import ArtifactStore, Lifecycle
 
+from tests.test_beginner_chapter_n_planning import _chapter_two_plan
 from tests.test_beginner_chapter_generation_handoff import _workspace
 
 
@@ -78,6 +90,49 @@ def _accepted_chapter_workspace(root: Path):
         owner=accept_beginner_chapter,
     )
     return app
+
+
+def _accepted_chapter_two(root: Path) -> None:
+    command_id = "scene-realization-chapter-2-plan"
+    prepared = prepare_chapter_plan(root, 2, command_id=command_id)
+    request = load_host_agent_request(prepared.request_path)
+    proposed = complete_chapter_plan(
+        root,
+        2,
+        command_id=command_id,
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=proposed.candidate_id,
+        command_id="accept-scene-realization-chapter-2-plan",
+    )
+    projection = prepare_accepted_chapter_plan_structure_projection(root, 2)
+    assert projection.scene_id_map == {
+        "scene-02-01": "scene_02_01",
+        "scene-02-02": "scene_02_02",
+    }
+
+    draft_command = "scene-realization-chapter-2-draft"
+    generation = prepare_chapter_generation(root, 2, command_id=draft_command)
+    generation_request = load_host_agent_request(generation.request_path)
+    prose = (
+        "Mara tests the copied ledger entry beside the fixed datum. The references do not align, "
+        "so she records the mismatch without deciding what caused it. She returns to the harbor "
+        "workroom and asks that the chart and note remain together while she traces how the entries were made."
+    )
+    complete_chapter_generation(
+        root,
+        2,
+        command_id=draft_command,
+        response_payload=build_host_agent_response(generation_request, prose).model_dump(),
+    )
+    accept_latest_chapter(
+        root,
+        2,
+        command_id="accept-scene-realization-chapter-2",
+    )
 
 
 def test_projection_uses_accepted_chapter_and_scene_plan_sources(tmp_path: Path) -> None:
@@ -373,6 +428,125 @@ def test_served_handoff_routes_review_and_accept_through_scene_owner(tmp_path: P
     finally:
         server.stop()
         thread.join(timeout=2)
+
+
+def test_served_scene_realization_handoff_supports_accepted_chapter_two(
+    tmp_path: Path,
+) -> None:
+    playwright_api = pytest.importorskip("playwright.sync_api")
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    _accepted_chapter_two(root)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    endpoint = (
+        f"http://127.0.0.1:{server.port}/api/beginner/workspaces/"
+        f"{app.workspace_id}/chapters/2/scene-realization"
+    )
+
+    def post(action: str, payload: dict) -> tuple[int, dict]:
+        request = Request(
+            f"{endpoint}/{action}",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with urlopen(request, timeout=10) as response:
+            return response.status, json.loads(response.read())
+
+    try:
+        with urlopen(endpoint, timeout=10) as response:
+            initial = json.loads(response.read())
+        assert initial["chapter_index"] == 2
+        assert [item["scene_id"] for item in initial["scenes"]] == [
+            "scene_02_01",
+            "scene_02_02",
+        ]
+
+        excerpt = (
+            "Mara tests the copied ledger entry beside the fixed datum. The references do not align, "
+            "so she records the mismatch without deciding what caused it."
+        )
+        status, prepared = post(
+            "prepare",
+            {
+                "command_id": "served-chapter-two-scene",
+                "scene_id": "scene_02_01",
+                "source_excerpt": excerpt,
+            },
+        )
+        assert status == 202
+        request = load_host_agent_request(root / prepared["request_path"])
+        candidate = _ready_scene()
+        candidate["id"] = "scene_02_01"
+        candidate["chapter_id"] = "chapter_02"
+        response = build_host_agent_response(request, json.dumps(candidate))
+        status, completed = post(
+            "complete",
+            {
+                "command_id": "served-chapter-two-scene",
+                "scene_id": "scene_02_01",
+                "response": response.model_dump(),
+            },
+        )
+        assert status == 200
+        assert completed["candidate_status"] == "awaiting_author_acceptance"
+        status, accepted = post(
+            "accept",
+            {"command_id": "served-chapter-two-scene", "scene_id": "scene_02_01"},
+        )
+        assert status == 200
+        assert accepted["accepted"] is True
+
+        scene_path = root / "chapters" / "02" / "scenes" / "scene-02-01.yaml"
+        scene_status = ArtifactStore(root).status(scene_path, "scene_realization")
+        assert scene_status.lifecycle is Lifecycle.ACCEPTED
+        assert scene_status.health == "valid"
+        assert scene_status.freshness == "fresh"
+        assert any(
+            Path(item.path).as_posix().endswith("chapters/02/outline.yaml")
+            for item in scene_status.dependencies
+        )
+        assert any(
+            Path(item.path).as_posix().endswith("chapters/02/final.md")
+            for item in scene_status.dependencies
+        )
+
+        errors: list[str] = []
+        with playwright_api.sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
+            page = browser.new_page()
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            try:
+                page.goto(
+                    f"http://127.0.0.1:{server.port}/beginner.html"
+                    f"?workspace={app.workspace_id}&chapter=2"
+                )
+                page.locator("#scene-realization-handoff").wait_for(state="visible")
+                assert "scene_02_02" in page.locator("#scene-realization-scenes").inner_text()
+                assert page.locator("#post-draft-plan-next").is_hidden()
+                assert errors == []
+            finally:
+                page.close()
+                browser.close()
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+
+
+def test_chapter_two_scene_realization_rejects_a_modified_accepted_plan(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    _accepted_chapter_two(root)
+    outline_path = root / "chapters" / "02" / "outline.yaml"
+    outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+    outline["chapter_summary"] += " The accepted context has changed."
+    outline_path.write_text(yaml.safe_dump(outline, sort_keys=False), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="stale"):
+        project_scene_realization_handoff(app, chapter_index=2)
 
 
 def test_browser_exposes_review_and_explicit_scene_acceptance_controls() -> None:
