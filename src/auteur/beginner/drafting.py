@@ -286,6 +286,8 @@ def _review_candidate_chapter_locked(
     metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
     if not isinstance(metadata, dict):
         raise ValueError("Chapter draft metadata is invalid")
+    if metadata.get("status") == "validation_pending":
+        raise ValueError("Chapter draft review is unavailable while its draft checks are running")
     if metadata.get("candidate_sha256") != current_candidate_sha:
         raise ValueError("Chapter draft metadata does not match its current bytes")
     upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
@@ -385,7 +387,8 @@ def review_candidate_chapter(project_root, chapter_index, *, draft_version, cand
 
 def draft_candidate_chapter(project_root, continuation, *, llm, command_id):
     root = Path(project_root).resolve()
-    lock = root / ".auteur" / "beginner" / "chapter-review.lock"
+    command_fingerprint = hashlib.sha256(str(command_id).encode("utf-8")).hexdigest()
+    lock = root / ".auteur" / "beginner" / f"chapter-generation-{command_fingerprint}.lock"
     with _FilesystemLock(lock):
         return _draft_candidate_chapter_locked(
             root, continuation, llm=llm, command_id=command_id
