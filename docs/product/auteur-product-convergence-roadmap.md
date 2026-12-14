@@ -92,6 +92,20 @@ Do not select new mandatory experiments merely to prove the roadmap; use normal 
 
 ## 4. Baseline and convergence gap map
 
+### Current evidence reconciliation (2026-12-14)
+
+The bounded M6 claim recorded in PR #703 applies to exact candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120`. That checkout is not present in the current local worktrees. Its retained report is historical evidence and does not transfer to a later `main` SHA without affected-boundary reconciliation. Current canonical `main` at this review is `e67772da7ebd395a0e92c757fad7b202d3e88c18`; P01–P18 have merged with package-level focused checks. Those checks demonstrate implemented and exercised boundaries, not all completion journeys jointly.
+
+| Evidence class | Obligations | Current claim |
+| --- | --- | --- |
+| Implemented with focused integration evidence on canonical `main` | C1, C2, C3, C4, C6, C10 | Entry, discovery, contextual knowledge, structure and Book planning, drafting, and authority owners exist and have focused package tests. A single understandable connected author journey across them remains unproven. |
+| Previously reported on the exact bounded M6 candidate; not re-established on current `main` | C5, C9, C11, C12 | PR #703 reports a reviewed Book alternative preserving accepted Series state, bounded connected-Book observations, served handoff/reload, and local supported execution on `58f76b1`. Retained evidence does not by itself establish those outcomes on `e67772d`. |
+| Implemented in owners; whole supported outcome remains insufficiently exercised on current `main` | C7, C8 | Book completion, persistence, source freshness, resume, and local export mechanisms exist. The current baseline still needs one connected acceptance/reconciliation/export/reopen journey and a fresh-process continuity check. |
+| Active engineering responsibility | C6, C7, C8, C10, C11, C12 | P19 Chapter review is reconstructed in open #737/#738. The review must bind the exact critic input to persisted evidence and coordinate with concurrent draft and acceptance writes before integration. |
+| M7 maturity, not added M6 requirements | — | Human usability, independent artistic effectiveness, broad comparative advantage, wider genre coverage, arbitrary Series scale, and release qualification remain distinct future claims. |
+
+This is a provisional evidence map, not an M6 pass/fail score. The smallest next M6 responsibility is to resolve and verify P19 freshness, then exercise a connected Chapter review → explicit acceptance → Expression update → Book reconciliation/export → fresh resume slice on current `main`. Reuse existing checks for unaffected obligations. Update these claims only when concrete baseline and journey evidence changes them.
+
 Evidence snapshot, not a second status tracker. Re-read exact refs and issue/PR evidence at execution time. The latest retrieved `main` is November 30. [STATUS](../../STATUS.md) has a November 5 reconciliation header and a November 13 targeted update; later PRs must be considered separately. `pyproject.toml` 1.0.0 is development metadata; published release [v0.37.1](https://github.com/ThorStarlord/auteur/releases/tag/v0.37.1) is distinct.
 
 Legend: **I** = integrated mechanism on main (not necessarily full end-to-end qualified); **D** = draft/source-level candidate or bounded component evidence outside main; **R** = retained research/advisory method; **G** = unresolved integration, usability, depth or evidence gap. Labels describe individual observations, not maturity scores.
@@ -154,6 +168,46 @@ M0/M1 and M2/M3 integration may overlap; M4/M5 may exercise existing later-scope
 | Deep Creative Domain Expertise | M3,M4,M7 | Contextual craft knowledge informs concrete construction, receives lessons back from real literary work. |
 | Longitudinal Literary Realization | M3,M4,M5 | Realized prose and artistic aims inform subsequent development; working revision preserves selected source. |
 | Long-Horizon Narrative Architecture | M4,M5,M7 | Supports growth, renewal, thematic and relational trajectories, and knowing when to conclude. |
+
+### M7 developmental roadmap — progressive artistic and experiential maturity
+
+M7 is the continuing development of artistic capability after, and where independently useful alongside, bounded M6 convergence. It does not enlarge the C1–C12 contract. The purpose is to increase what authors and agents can accomplish together in consequential literary work, while preserving explicit author choice and the existing five-layer architecture.
+
+Three centers of development are plausible. Desire discovery can help an author recognize the experience they want by constructing materially different realizations, with a risk of endless comparison. Whole-Book experiential composition can make accomplishments, separate character desires and expertise change the meaning of later events, with a risk of overdetermining character life. Longitudinal renewal can give carried meaning new functions across Books and generations, with a risk of expanding scope before the work earns it. The selected center is whole-Book composition. Desire discovery serves as an entry; situated expertise supports construction; Series renewal follows demonstrated Book-scale value.
+
+#### Purpose and vision
+
+Auteur should help an author move from an imprecise artistic appetite through meaningful construction to a work whose characters, events, images and later perceptions transform one another. The author can inspect alternative interpretations, select useful knowledge, revise direction after discovery, and explicitly decide what becomes accepted narrative state. The agent contributes grounded invention and judgment. It does not claim that available knowledge has been understood or that a proposed effect has been achieved merely because a source was supplied.
+
+#### Target product states
+
+| State | New artistic and author experience |
+| --- | --- |
+| M7-A Situated appropriation | Relevant craft or genre knowledge changes a concrete creative decision. The author can see which mechanism applies, where it does not, and what a different choice would cost. |
+| M7-B Interacting Book trajectories | Across multiple Chapters, independent desires and accomplishments intersect. A later choice changes the audience's and protagonist's understanding of earlier work without erasing either character's purpose. |
+| M7-C Experiential composition | The author can shape thematic, dramatic and aesthetic relationships as experiences in scenes, then revise them when realized prose yields a discovery. |
+| M7-D Longitudinal renewal | Meaning carried across Books or generations can acquire a new function through transformed relationships and capabilities. The product helps the author conclude a trajectory as deliberately as extend it. |
+
+These states are qualitative directions, not a new acceptance gate or fixed backlog. Human usefulness, comparative artistic effectiveness and expanded support claims require evidence appropriate to those claims.
+
+#### Developmental architecture
+
+Continue using existing owners. Desired experience and intention inform working Architecture. Selected references and genre expertise inform inquiry and Realization. Concrete Chapters and prose reveal capabilities, relationships, and consequences that were not evident in plans. Discovery and revision return those consequences to author deliberation. The author may change an intention, reinterpret an earlier event, retain a rival reading, or decline the proposed transformation. If the author explicitly accepts a narrative decision, the existing semantic owner remains responsible for that mutation.
+
+The developmental loop is reciprocal: artistic desire guides expertise selection; expertise opens possibilities; literary construction tests and transforms those possibilities; new consequences alter desire and interpretation; author deliberation determines the next construction. Context availability is a precondition for some judgments, not proof of effective appropriation. Do not add a runtime subsystem where bounded selection, inquiry, discovery, and revision already support the work.
+
+#### Roadmap, programs, and work packages
+
+| Transition | Product work | Meaningful dependency |
+| --- | --- | --- |
+| From relevant knowledge to changed decision | Select a bounded source for a live author question, explain the operative mechanism and its limits, and construct a materially different alternative in existing prose. | Existing context selection, inquiry, and author-controlled revision. |
+| From changed decision to interacting Chapter trajectories | Carry distinct character desires and consequences across a finite multi-Chapter work; show how one trajectory changes another's available actions or perception. | Current Chapter planning/review owners and a connected recoverable Book journey. |
+| From interacting trajectories to experiential composition | Construct and revise an earned thematic, dramatic, or aesthetic relationship in scenes while keeping rival interpretations legible. | Realized prose, continuity and revision evidence from the same working Book. |
+| From Book composition to longitudinal renewal | Let accepted prior work inform a later Book or generation through a consequential transformation, then preserve the earlier work's meaning and closure. | A completed and explicitly accepted source, with existing Series authority. |
+
+Program A continues canonical M6 convergence against C1–C12 and one identifiable supported baseline. Program B develops artistic intelligence through selected expertise, construction, judgment and transformation. Program C makes those capabilities an understandable author experience from entry through re-entry and explicit decision. Programs B and C share actual creative journeys, but neither requires completion of every M6 integration package before bounded, reversible work may proceed. Conversely, speculative maturity work does not substitute for unresolved essential completion obligations.
+
+Work packages remain adaptive. For each warranted increment: identify the consequential author decision; select the smallest relevant knowledge and existing owner; construct or revise actual literary material; inspect what changed for character and reader; record competing interpretations and tradeoffs; then make any justified software improvement at the lowest owning boundary. A package is executable only when its source material, working project, author decision boundary, focused evidence and stop point are named. This roadmap does not authorize a permanent feature inventory, new scoring system, manuscript quota, automatic canon mutation, hosted qualification campaign, or release.
 
 ## 6. Executable work program
 
