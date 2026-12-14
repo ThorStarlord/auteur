@@ -3,16 +3,54 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
+
 from auteur.beginner.drafting import accept_beginner_chapter
 from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.beginner.scene_realization_handoff import (
+    accept_scene_realization_handoff,
+    complete_scene_realization_handoff,
     prepare_scene_realization_handoff,
     project_scene_realization_handoff,
 )
+from auteur.expression import ExpressionStore
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.provenance import ArtifactStore, Lifecycle
 
 from tests.test_beginner_chapter_generation_handoff import _workspace
+
+
+def _ready_scene() -> dict:
+    return {
+        "id": "scene_01_01",
+        "chapter_id": "chapter_01",
+        "status": "ready",
+        "narrative_position": 1,
+        "story_time": "after the ferry departs",
+        "pov_character_id": "mara",
+        "participants": ["mara"],
+        "goal": {"actor_id": "mara", "objective": "preserve the ledger entry"},
+        "opposition": {"source_id": "external", "pressure": "the ferry is leaving"},
+        "turn": {
+            "type": "discovery",
+            "event": "the ledger exposes an earlier notation",
+            "impact": "the clue remains unresolved",
+        },
+        "decision": {
+            "actor_id": "mara",
+            "choice": "copy the notation before leaving",
+        },
+        "outcome": {
+            "result": "partial",
+            "knowledge_added": [],
+            "knowledge_questioned": [],
+            "emotional_shifts": {},
+            "consequences": ["the notation can be checked later"],
+        },
+        "entry_state": {"knowledge": [], "emotional": {}},
+        "exit_state": {"knowledge": [], "emotional": {}},
+        "notes": "The record does not establish who wrote the notation.",
+    }
 
 
 def _accepted_chapter_workspace(root: Path):
@@ -100,3 +138,174 @@ def test_prepare_binds_scene_proposal_to_accepted_plan_and_prose(tmp_path: Path)
     assert replay["request_id"] == prepared["request_id"]
     assert scene_path.read_bytes() == scene_before
     assert ArtifactStore(root).status(scene_path, "scene_realization").lifecycle is Lifecycle.DRAFT
+
+
+def test_complete_creates_reviewable_candidate_without_mutating_scene(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    scene_path = root / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    scene_before = scene_path.read_bytes()
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="complete-first-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    response = build_host_agent_response(request, json.dumps(_ready_scene()))
+
+    completed = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="complete-first-scene",
+        response_payload=response.model_dump(),
+    )
+    replay = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="complete-first-scene",
+        response_payload=response.model_dump(),
+    )
+
+    assert completed["candidate"]["status"] == "ready"
+    assert completed["candidate_status"] == "awaiting_author_acceptance"
+    assert completed["replayed"] is False
+    assert replay["replayed"] is True
+    assert replay["candidate_sha256"] == completed["candidate_sha256"]
+    assert scene_path.read_bytes() == scene_before
+    assert ArtifactStore(root).status(scene_path, "scene_realization").lifecycle is Lifecycle.DRAFT
+
+
+def test_complete_rejects_response_after_accepted_chapter_prose_changes(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="stale-first-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    response = build_host_agent_response(request, json.dumps(_ready_scene()))
+    draft = root / "chapters" / "01" / "draft_v2.md"
+    draft.write_text(
+        "Mara copied the ledger entry before the ferry left. She later learned what the mark meant.",
+        encoding="utf-8",
+    )
+    accept_latest_chapter(
+        root,
+        1,
+        command_id="accept-revised-chapter-for-stale-scene",
+        owner=accept_beginner_chapter,
+    )
+
+    with pytest.raises(ValueError, match="stale"):
+        complete_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="stale-first-scene",
+            response_payload=response.model_dump(),
+        )
+
+
+def test_accept_records_chapter_and_plan_dependencies_then_exposes_staleness(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="accept-first-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    response = build_host_agent_response(request, json.dumps(_ready_scene()))
+    complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="accept-first-scene",
+        response_payload=response.model_dump(),
+    )
+
+    accepted = accept_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="accept-first-scene",
+    )
+    replay = accept_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="accept-first-scene",
+    )
+    scene_path = root / "chapters" / "01" / "scenes" / "scene_01_01.yaml"
+    status = ArtifactStore(root).status(scene_path, "scene_realization")
+
+    assert accepted["accepted"] is True
+    assert accepted["replayed"] is False
+    assert replay["replayed"] is True
+    assert status.lifecycle is Lifecycle.ACCEPTED
+    assert status.health == "valid"
+    assert status.freshness == "fresh"
+    assert any(item.path.endswith("final.md") for item in status.dependencies)
+    assert any(item.path.endswith("outline.yaml") for item in status.dependencies)
+
+    chapter_path = root / "chapters" / "01" / "final.md"
+    expression = ExpressionStore(root).generate(
+        scene_path,
+        chapter_path.read_text(encoding="utf-8"),
+    )
+    assert expression.source_scene.content_hash == ArtifactStore(root).content_hash(scene_path)
+    (root / "chapters" / "01" / "draft_v2.md").write_text(
+        "Mara copied the ledger entry before the ferry left. She learned what the mark meant.",
+        encoding="utf-8",
+    )
+    accept_latest_chapter(
+        root,
+        1,
+        command_id="accept-chapter-after-scene-realization",
+        owner=accept_beginner_chapter,
+    )
+    stale = ArtifactStore(root).status(scene_path, "scene_realization")
+    assert stale.freshness == "stale"
+
+
+def test_incomplete_scene_candidate_cannot_be_accepted(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="incomplete-first-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    incomplete = _ready_scene()
+    incomplete["status"] = "incomplete"
+    response = build_host_agent_response(request, json.dumps(incomplete))
+    completed = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="incomplete-first-scene",
+        response_payload=response.model_dump(),
+    )
+
+    assert completed["candidate_status"] == "needs_author_revision"
+    with pytest.raises(ValueError, match="ready before the author can accept"):
+        accept_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="incomplete-first-scene",
+        )

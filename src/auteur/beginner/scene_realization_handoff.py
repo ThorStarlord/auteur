@@ -3,29 +3,43 @@
 from __future__ import annotations
 
 import json
+import hashlib
 from typing import Any
 
 import yaml
 
 from auteur.host_agent import (
+    HostAgentResponse,
     build_host_agent_request,
     load_host_agent_request,
     model_output_contract,
+    validate_host_agent_response,
     write_host_agent_request,
+    write_host_agent_response,
 )
-from auteur.narrative_realization.schema.scene_outline import SceneOutline
-from auteur.provenance import ArtifactStore
+from auteur.narrative_realization.schema.scene_outline import SceneOutline, SceneStatus
+from auteur.narrative_realization.validator.knowledge_validator import KnowledgeValidator
+from auteur.provenance import (
+    ArtifactStore,
+    DependencyKind,
+    DependencySource,
+    DependencySpec,
+    Lifecycle,
+)
 
 from .application import BeginnerWorkspaceApplication
 from .scene_realization_context import (
     _artifact_paths,
     _candidate_projection,
     _current_source,
+    _json_hash,
+    _load_candidate,
     _load_receipt,
     _operation_dir,
     _project_path,
     _safe_command_id,
     _safe_scene_id,
+    _write_bytes_atomic,
     _write_json_atomic,
 )
 
@@ -182,7 +196,220 @@ def prepare_scene_realization_handoff(
     }
 
 
+def complete_scene_realization_handoff(
+    app: BeginnerWorkspaceApplication,
+    *,
+    chapter_index: int,
+    scene_id: str,
+    command_id: str,
+    response_payload: HostAgentResponse | dict[str, Any],
+) -> dict[str, Any]:
+    command_id = _safe_command_id(command_id)
+    scene_id = _safe_scene_id(scene_id)
+    root = app.session_store.workspace_root.resolve()
+    receipt_path = _artifact_paths(
+        root / ".auteur" / "beginner" / "scene_realization" / f"chapter-{chapter_index:02d}" / scene_id,
+        command_id,
+    )["receipt"]
+    receipt = _load_receipt(receipt_path)
+    source = _current_source(
+        app,
+        chapter_index=chapter_index,
+        scene_id=scene_id,
+        source_excerpt=receipt.get("source_excerpt"),
+    )
+    paths = _artifact_paths(_operation_dir(source, scene_id), command_id)
+    if (
+        receipt.get("outline_sha256") != source["outline_hash"]
+        or receipt.get("chapter_sha256") != source["prose_hash"]
+        or receipt.get("excerpt_sha256") != source["source_excerpt_hash"]
+    ):
+        raise ValueError("accepted Scene Plan or Chapter prose changed; Scene Realization response is stale")
+    request = load_host_agent_request(paths["request"])
+    response = validate_host_agent_response(request, response_payload)
+    candidate = SceneOutline.model_validate_json(response.text)
+    if candidate.id != scene_id or candidate.chapter_id != f"chapter_{chapter_index:02d}":
+        raise ValueError("Scene Realization response belongs to a different Scene or Chapter")
+    if candidate.status not in {SceneStatus.INCOMPLETE, SceneStatus.READY}:
+        raise ValueError("Scene Realization response must be incomplete or ready")
+
+    response_sha256 = _json_hash(response.model_dump())
+    candidate_content = yaml.safe_dump(
+        candidate.model_dump(mode="json", exclude_none=False),
+        sort_keys=False,
+        allow_unicode=True,
+    ).encode("utf-8")
+    candidate_sha256 = hashlib.sha256(candidate_content).hexdigest()
+    if receipt.get("status") in {"completed", "accepted"}:
+        if (
+            receipt.get("candidate_sha256") != candidate_sha256
+            or receipt.get("response_sha256") != response_sha256
+        ):
+            raise ValueError("Scene Realization request already completed with a different response")
+        return {
+            "chapter_index": chapter_index,
+            "scene_id": scene_id,
+            "command_id": command_id,
+            "candidate": candidate.model_dump(mode="json"),
+            "candidate_status": (
+                "accepted"
+                if receipt.get("status") == "accepted"
+                else "awaiting_author_acceptance"
+                if candidate.status is SceneStatus.READY
+                else "needs_author_revision"
+            ),
+            "candidate_sha256": candidate_sha256,
+            "replayed": True,
+        }
+
+    write_host_agent_response(paths["response"], response)
+    _write_bytes_atomic(paths["candidate"], candidate_content)
+    receipt.update(
+        {
+            "status": "completed",
+            "response_sha256": response_sha256,
+            "candidate_sha256": candidate_sha256,
+            "candidate_status": candidate.status.value,
+        }
+    )
+    _write_json_atomic(paths["receipt"], receipt)
+    return {
+        "chapter_index": chapter_index,
+        "scene_id": scene_id,
+        "command_id": command_id,
+        "candidate": candidate.model_dump(mode="json"),
+        "candidate_status": (
+            "awaiting_author_acceptance"
+            if candidate.status is SceneStatus.READY
+            else "needs_author_revision"
+        ),
+        "candidate_sha256": candidate_sha256,
+        "replayed": False,
+    }
+
+
+def accept_scene_realization_handoff(
+    app: BeginnerWorkspaceApplication,
+    *,
+    chapter_index: int,
+    scene_id: str,
+    command_id: str,
+) -> dict[str, Any]:
+    command_id = _safe_command_id(command_id)
+    scene_id = _safe_scene_id(scene_id)
+    root = app.session_store.workspace_root.resolve()
+    receipt_path = _artifact_paths(
+        root / ".auteur" / "beginner" / "scene_realization" / f"chapter-{chapter_index:02d}" / scene_id,
+        command_id,
+    )["receipt"]
+    receipt = _load_receipt(receipt_path)
+    source = _current_source(
+        app,
+        chapter_index=chapter_index,
+        scene_id=scene_id,
+        source_excerpt=receipt.get("source_excerpt"),
+    )
+    paths = _artifact_paths(_operation_dir(source, scene_id), command_id)
+    if receipt.get("status") == "accepted":
+        current = ArtifactStore(source["root"]).status(source["scene_path"], "scene_realization")
+        if (
+            current.lifecycle is Lifecycle.ACCEPTED
+            and current.content_hash == receipt.get("accepted_content_hash")
+            and current.freshness == "fresh"
+        ):
+            return {
+                "chapter_index": chapter_index,
+                "scene_id": scene_id,
+                "accepted": True,
+                "replayed": True,
+                "revision": current.revision,
+                "content_hash": current.content_hash,
+                "freshness": current.freshness,
+            }
+    if (
+        receipt.get("status") != "completed"
+        or receipt.get("outline_sha256") != source["outline_hash"]
+        or receipt.get("chapter_sha256") != source["prose_hash"]
+        or receipt.get("excerpt_sha256") != source["source_excerpt_hash"]
+    ):
+        raise ValueError("Scene Realization candidate is missing, stale, or not ready for author review")
+    candidate = _load_candidate(paths["candidate"])
+    if candidate.id != scene_id or candidate.chapter_id != f"chapter_{chapter_index:02d}":
+        raise ValueError("Scene Realization candidate belongs to a different Scene or Chapter")
+    if candidate.status is not SceneStatus.READY:
+        raise ValueError("Scene Realization must be ready before the author can accept it")
+    candidate_content = paths["candidate"].read_bytes()
+    candidate_hash = hashlib.sha256(candidate_content).hexdigest()
+    if candidate_hash != receipt.get("candidate_sha256"):
+        raise ValueError("Scene Realization candidate changed after author review")
+    validation = KnowledgeValidator().validate_scene(candidate)
+    if not validation.is_valid:
+        raise ValueError("Scene Realization failed Layer 3 knowledge validation")
+
+    scene_path = source["scene_path"]
+    if scene_path is None:
+        raise ValueError("Scene Realization target is missing")
+    _write_bytes_atomic(scene_path, candidate_content)
+    store = ArtifactStore(source["root"])
+    dependencies = [
+        dependency
+        for dependency in store._infer_dependencies(scene_path, "scene_realization")
+        if dependency.artifact_type != "chapter_outline"
+    ]
+    dependencies.append(
+        DependencySpec(
+            artifact_id=store.artifact_id_for(source["outline_path"]),
+            artifact_type="chapter_outline",
+            path=source["outline_path"],
+            kind=DependencyKind.STRUCTURAL,
+            source=DependencySource.DECLARED,
+        )
+    )
+    dependencies.append(
+        DependencySpec(
+            artifact_id=f"chapter_{chapter_index:02d}_accepted_prose",
+            artifact_type="accepted_chapter_prose",
+            path=source["final_path"],
+            kind=DependencyKind.SEMANTIC,
+            source=DependencySource.DECLARED,
+        )
+    )
+    metadata = store.accept(
+        scene_path,
+        "scene_realization",
+        dependencies=dependencies,
+        accepted_by="author",
+        rationale="Accepted after review in the Beginner Scene Realization handoff.",
+        record_accepted_at=True,
+    )
+    if metadata is None:
+        raise ValueError("archived Scene Realization cannot be accepted")
+    status = store.status(scene_path, "scene_realization")
+    if status.health != "valid" or status.freshness != "fresh":
+        raise ValueError("accepted Scene Realization did not retain valid, fresh source state")
+    receipt.update(
+        {
+            "status": "accepted",
+            "accepted_content_hash": status.content_hash,
+            "accepted_revision": status.revision,
+        }
+    )
+    _write_json_atomic(paths["receipt"], receipt)
+    return {
+        "chapter_index": chapter_index,
+        "scene_id": scene_id,
+        "accepted": True,
+        "replayed": False,
+        "revision": status.revision,
+        "content_hash": status.content_hash,
+        "health": status.health,
+        "freshness": status.freshness,
+    }
+
+
 __all__ = [
+    "accept_scene_realization_handoff",
+    "complete_scene_realization_handoff",
     "prepare_scene_realization_handoff",
     "project_scene_realization_handoff",
 ]
