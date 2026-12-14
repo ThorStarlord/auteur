@@ -3894,6 +3894,40 @@
         },
         // Completed Book continuation is explicit and routed through the Series import/proposal/acceptance owners.
         seriesLifecycle: {
+          readDirection: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction", {cache:"no-store"}).then(apiJson);
+          },
+          prepareDirection: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/prepare", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({})}).then(apiJson);
+          },
+          completeDirection: function(bookNumber, response){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/host-agent-response", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({response:response})}).then(apiJson);
+          },
+          acceptDirection: function(bookNumber, proposalId, rationale){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/direction/accept", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({proposal_id:proposalId, rationale:rationale||null})}).then(apiJson);
+          },
+          readPlanning: function(bookNumber){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {cache:"no-store"}).then(apiJson);
+          },
+          enterPlanning: function(bookNumber, intent, relevanceTokens){
+            if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
+            return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
+              encodeURIComponent(bookNumber) + "/planning", {method:"POST", headers:{"Content-Type":"application/json"},
+              body:JSON.stringify({intent:intent, relevance_tokens:relevanceTokens||[]})}).then(apiJson);
+          },
           importBookSource: function(bookNumber, bookProject){
             if (!remote.canvasId) return Promise.reject(new Error("no working canvas is open"));
             return fetch("/api/beginner/studio/canvases/" + encodeURIComponent(remote.canvasId) + "/series/books/" +
@@ -4397,6 +4431,19 @@
   });
   $("layer-view").value = state.view;
   render();
-  $("evidence-workspace").value = new URLSearchParams(window.location.search).get("workspace") || "";
+  var workspaceId = new URLSearchParams(window.location.search).get("workspace") || "";
+  $("evidence-workspace").value = workspaceId;
+  if (workspaceId) {
+    var returnLink = $("studio-workspace-return");
+    returnLink.href = "/index.html?workspace=" + encodeURIComponent(workspaceId);
+    returnLink.textContent = "Return to this Auteur workspace";
+  } else {
+    var canvasId = new URLSearchParams(window.location.search).get("canvas") || "";
+    if (canvasId) {
+      var visionLink = $("studio-workspace-return");
+      visionLink.href = "/index.html?studio_canvas=" + encodeURIComponent(canvasId);
+      visionLink.textContent = "Continue this Story Vision in Auteur";
+    }
+  }
   openRemote();
 }());
