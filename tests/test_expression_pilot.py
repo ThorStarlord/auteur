@@ -1,10 +1,17 @@
 from pathlib import Path
 
 import yaml
+import pytest
 
 from auteur.cli import main
 from auteur.expression import ExpressionStore, build_scene_prompt
-from auteur.provenance import ArtifactStore, Lifecycle
+from auteur.provenance import (
+    ArtifactStore,
+    DependencyKind,
+    DependencySource,
+    DependencySpec,
+    Lifecycle,
+)
 
 
 def write_yaml(path: Path, payload: dict) -> None:
@@ -56,6 +63,33 @@ def test_generate_persists_versioned_candidate_and_transformation_metadata(tmp_p
     assert candidate.source_scene.content_hash.startswith("sha256:")
     assert (store.candidate_dir(scene) / "prose_v001.md").is_file()
     assert (store.candidate_dir(scene) / "prose_v001.yaml").is_file()
+
+
+def test_generate_rejects_stale_scene_dependency(tmp_path: Path) -> None:
+    project, scene = make_project(tmp_path)
+    chapter = project / "chapters" / "07" / "final.md"
+    chapter.parent.mkdir(parents=True, exist_ok=True)
+    chapter.write_text("Accepted Chapter text.", encoding="utf-8")
+    ArtifactStore(project).accept(
+        scene,
+        "scene_realization",
+        dependencies=[
+            DependencySpec(
+                "chapter_07_accepted_prose",
+                "accepted_chapter_prose",
+                chapter,
+                DependencyKind.SEMANTIC,
+                DependencySource.DECLARED,
+            )
+        ],
+    )
+    chapter.write_text("Revised Chapter text.", encoding="utf-8")
+    store = ExpressionStore(project)
+
+    assert ArtifactStore(project).status(scene, "scene_realization").freshness == "stale"
+    with pytest.raises(ValueError, match="fresh"):
+        store.generate(scene, "Mara considers the ledger.")
+    assert not store.candidate_dir(scene).exists()
 
 
 def test_multiple_candidates_coexist_without_overwrite(tmp_path: Path) -> None:
