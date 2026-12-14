@@ -268,6 +268,21 @@ def test_duplicate_artifact_ids_are_invalid(tmp_path: Path) -> None:
     assert store.status(identity, "story_identity").health == "invalid"
 
 
+def test_preserved_pre_provenance_chapter_outline_does_not_duplicate_active_plan(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    outline = project / "chapters" / "01" / "outline.yaml"
+    snapshot = outline.with_name("chapter_outline_before_source_provenance.yaml")
+    outline.parent.mkdir(parents=True)
+    write_yaml(outline, {"id": "chapter_01", "chapter_index": 1, "scenes": []})
+    write_yaml(snapshot, {"id": "chapter_01", "chapter_index": 1, "scenes": []})
+    store = ArtifactStore(project)
+    store.accept(outline, "chapter_outline", accepted_by="simulated-author")
+
+    assert store.status(outline, "chapter_outline").health == "valid"
+
+
 def test_status_many_scans_project_once_and_matches_individual_status(
     tmp_path: Path,
     monkeypatch,
@@ -390,6 +405,36 @@ def test_impossible_knowledge_is_invalid_after_predecessor_revision(tmp_path: Pa
     status = store.status(current, "scene_realization")
     assert status.freshness == "stale"
     assert any("impossible_knowledge" in reason for reason in status.invalid_reasons)
+
+
+def test_scene_dependency_resolves_canonical_id_in_projected_scene_filename(
+    tmp_path: Path,
+) -> None:
+    project = tmp_path / "project"
+    previous = project / "chapters" / "02" / "scenes" / "festival-board.yaml"
+    current = project / "chapters" / "02" / "scenes" / "dated-records.yaml"
+    previous.parent.mkdir(parents=True)
+    write_yaml(previous, {"id": "scene_02_01", "chapter_id": "chapter_02"})
+    write_yaml(
+        current,
+        {
+            "id": "scene_02_02",
+            "chapter_id": "chapter_02",
+            "temporal_relation": {"follows_scene": "scene_02_01"},
+        },
+    )
+
+    state_order = [
+        dependency
+        for dependency in ArtifactStore(project)._infer_dependencies(
+            current, "scene_realization"
+        )
+        if dependency.kind is DependencyKind.STATE_ORDER
+    ]
+
+    assert len(state_order) == 1
+    assert state_order[0].artifact_id == "scene_02_01"
+    assert state_order[0].path == previous
 
 
 def test_state_adopt_and_status_cli(tmp_path: Path, capsys) -> None:

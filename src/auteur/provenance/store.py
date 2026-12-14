@@ -331,6 +331,19 @@ class ArtifactStore:
                 follows = ((data.get("temporal_relation") or {}).get("follows_scene"))
                 if follows:
                     previous = next((candidate for candidate in (path.parent / f"{follows}.yaml", self.project / "scenes" / f"{follows}.yaml") if candidate.exists()), None)
+                    if previous is None:
+                        matches = []
+                        for candidate in path.parent.glob("*.yaml"):
+                            if candidate.resolve() == path.resolve():
+                                continue
+                            try:
+                                candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))
+                            except (OSError, yaml.YAMLError):
+                                continue
+                            if isinstance(candidate_data, dict) and candidate_data.get("id") == follows:
+                                matches.append(candidate)
+                        if len(matches) == 1:
+                            previous = matches[0]
                     if previous:
                         specs.append(DependencySpec(str(follows), "scene_realization", previous, DependencyKind.STATE_ORDER, DependencySource.INFERRED))
             except (OSError, yaml.YAMLError):
@@ -416,6 +429,9 @@ class ArtifactStore:
         counts: dict[str, int] = {}
         for candidate in self.project.rglob("*.yaml"):
             if ".auteur" in candidate.parts:
+                continue
+            # Chapter planning retains this pre-provenance copy beside the live outline.
+            if candidate.name == "chapter_outline_before_source_provenance.yaml":
                 continue
             try:
                 candidate_data = yaml.safe_load(candidate.read_text(encoding="utf-8"))

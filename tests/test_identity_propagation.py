@@ -483,6 +483,22 @@ class TestRoleRule:
         applied_rules = [o.rule for o in bp.identity_propagation.outcomes]
         assert "identity.role_rule.correction" not in applied_rules
 
+    def test_explicit_protagonist_arc_type_is_preserved_by_blueprint_compile(self):
+        identity = _with_characters(_make_base_identity(), [
+            {
+                "name": "Rowan",
+                "structural_role": "protagonist",
+                "undergoes_central_change": True,
+                "arc_type": "growth",
+            },
+        ])
+
+        bp = compile_to_blueprint(identity)
+
+        assert bp.characters[0].name == "Rowan"
+        assert bp.characters[0].role.value == "protagonist"
+        assert bp.characters[0].arc_type.value == "growth"
+
     def test_category2_explicit_opponent_who_changes_not_recast(self):
         """A changing explicit opponent is never recast (opposition precedence)."""
         identity = _with_characters(_make_base_identity(), [

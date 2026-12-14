@@ -1507,10 +1507,16 @@ class SeriesVerticalSliceService:
         snapshot = self.store.load_global_map(book_number)
         if snapshot is None:
             return None
+        history = self.load_repeated_history_for_book(book_number)
+        current_source_revisions = [
+            history.series_ref,
+            *history.book_refs,
+            *history.realization_refs,
+        ]
         current_refs = {
             ref.artifact_id: ref.revision for ref in snapshot.source_revisions
         }
-        stale = any(
+        stale = current_source_revisions != snapshot.source_revisions or any(
             (metadata := self.store.artifact_store.current(artifact_id)) is None
             or metadata.revision != revision
             for artifact_id, revision in current_refs.items()
@@ -1658,7 +1664,7 @@ class SeriesVerticalSliceService:
         *,
         history: AcceptedHistorySnapshot | None = None,
     ) -> bool:
-        """Check a saved continuity context or Map-derived Focus without saving."""
+        """Check a saved continuity context or Map-derived Focus against current owner inputs."""
         if self.store.load_planning_entry(book_number) is None:
             return False
         saved = self.store.load_repeated_book_context(book_number)
@@ -1672,6 +1678,7 @@ class SeriesVerticalSliceService:
             return True
         if not saved.derivation_version.endswith("+global-map"):
             return False
+        # Map-derived Focus shares the persisted context slot, but its validity follows the exact current Map.
         snapshot = self.load_global_map(book_number)
         planning_intent = self.store.load_book_planning_intent(book_number)
         if snapshot is None or snapshot.freshness != "fresh" or planning_intent is None:
