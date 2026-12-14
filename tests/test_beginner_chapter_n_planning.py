@@ -3,9 +3,12 @@ from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
 import pytest
 import yaml
 
+from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.chapter_generation import (
     complete_chapter_generation,
     main as chapter_generation_main,
@@ -18,7 +21,11 @@ from auteur.beginner.chapter_planning import (
     project_chapter_planning,
 )
 from auteur.expression import ChapterExpressionStore, ExpressionStore
-from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.host_agent import (
+    build_host_agent_response,
+    load_host_agent_request,
+    write_host_agent_response,
+)
 from auteur.pipeline.runner import _accepted_prior_chapters
 from auteur.project import Project
 from auteur.provenance import ArtifactStore, Lifecycle
@@ -335,6 +342,23 @@ def test_changed_accepted_chapter_context_blocks_drafting_from_old_plan(
     assert "stale" in capsys.readouterr().err.casefold()
     assert not (root / ".auteur" / "beginner" / "chapter_generation" / "chapter-02" / "stale-cli-draft.request.json").exists()
 
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    try:
+        generation_request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/generation/prepare",
+            data=b'{"command_id":"stale-context-draft"}',
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with pytest.raises(HTTPError) as error:
+            urlopen(generation_request)
+        assert error.value.code == 422
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
+
     replacement_request = prepare_chapter_plan(root, 2, command_id="replacement-chapter-2-plan")
     replacement_host_request = load_host_agent_request(replacement_request.request_path)
     replacement_response = build_host_agent_response(replacement_host_request, _chapter_two_plan())
@@ -394,3 +418,79 @@ def test_chapter_plan_projection_rejects_outline_symlink_before_read(
     monkeypatch.setattr(Path, "read_text", reject_outside_read)
     with pytest.raises(ValueError, match="inside the project"):
         project_chapter_planning(root, 2)
+
+
+def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    (root / "chapters" / "2").mkdir()
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    try:
+        with urlopen(f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/plan") as response:
+            context = yaml.safe_load(response.read().decode("utf-8"))
+        assert context["planning"]["context"]["author_context"]["evidence_index"]["accepted_chapter_refs"]
+
+        prepare_request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/plan/prepare",
+            data=b'{"command_id":"served-chapter-2-plan"}',
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urlopen(prepare_request) as response:
+            prepared = yaml.safe_load(response.read().decode("utf-8"))
+        host_request = load_host_agent_request(root / prepared["request_path"])
+        response_payload = build_host_agent_response(host_request, _chapter_two_plan())
+        write_host_agent_response(root / prepared["response_path"], response_payload)
+        completed = complete_chapter_plan(
+            root,
+            2,
+            command_id=prepared["command_id"],
+            response_payload=response_payload.model_dump(),
+        )
+        assert completed.status == "proposed"
+
+        with urlopen(f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/plan") as response:
+            proposal = yaml.safe_load(response.read().decode("utf-8"))["planning"]
+        assert proposal["latest_plan"]["status"] == "proposed"
+        assert proposal["candidate"]["chapter_summary"].startswith("Mara tests what the ledger")
+
+        accept_request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/plan/accept",
+            data=b'{"candidate_id":"served-chapter-2-plan","command_id":"served-accept-chapter-2-plan"}',
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        with urlopen(accept_request) as response:
+            accepted = yaml.safe_load(response.read().decode("utf-8"))
+        assert accepted["status"] == "accepted"
+        assert accepted["accepted_snapshot_path"] == (
+            ".auteur/beginner/chapter_planning/chapter-02/served-chapter-2-plan.candidate.yaml"
+        )
+        assert accepted["canonical_outline_path"] == "chapters/2/outline.yaml"
+        snapshot_bytes = (root / accepted["accepted_snapshot_path"]).read_bytes()
+        assert hashlib.sha256(snapshot_bytes).hexdigest() == accepted["content_hash"]
+        accepted_plan = project_chapter_planning(root, 2)
+        assert accepted_plan["outline_ready"], {
+            key: accepted_plan[key]
+            for key in ("outline_status", "outline_health", "outline_freshness", "outline_source_current")
+        }
+
+        generation_request = Request(
+            f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/generation/prepare",
+            data=b'{"command_id":"served-chapter-2-draft"}',
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+            method="POST",
+        )
+        try:
+            with urlopen(generation_request) as response:
+                generation = yaml.safe_load(response.read().decode("utf-8"))
+        except HTTPError as error:
+            pytest.fail(f"generation prepare returned {error.code}: {error.read().decode('utf-8')}")
+        draft_request = load_host_agent_request(root / generation["request_path"])
+        assert draft_request.role == "chapter_generation"
+        assert "Mara copied the ledger entry" in draft_request.user
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
