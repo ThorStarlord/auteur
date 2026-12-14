@@ -2361,6 +2361,11 @@
     if (!item) return;
     $("title").value = item.title; $("group").value = item.group || ""; $("kind").value = item.kind; $("content").value = item.content;
     $("write").hidden = item.kind !== "scene";
+    var preview = item.kind === "scene" ? String(item.content || "").trim() : "";
+    $("scene-preview").hidden = item.kind !== "scene";
+    $("scene-preview-text").textContent = preview
+      ? (preview.length > 280 ? preview.slice(0, 280).trimEnd() + "…" : preview)
+      : "No prose yet. Write this scene to start drafting.";
     var target = $("target"); target.replaceChildren();
     state.items.filter(function (entry) { return entry.id !== item.id; }).forEach(function (entry) {
       var opt = document.createElement("option"); opt.value = entry.id; opt.textContent = entry.title; target.appendChild(opt);
@@ -3335,6 +3340,7 @@
     var item = selected();
     if (!item || item.kind !== "scene" || remote.failed || !remote.ready) return;
     captureScene();
+    $("scene-generation").open = true;
     var premise = item.scene_premise.trim(), intent = item.scene_intent.trim();
     var readerExperience = item.scene_reader_experience.trim();
     var story = $("draft-story").checked, includeContext = $("draft-context").checked;
@@ -3411,6 +3417,7 @@
     $("draft-story").checked = $("draft-context").checked = false;
     $("scene-reader-experience").value = item.scene_reader_experience || "";
     $("generation-result").hidden = true;
+    $("scene-generation").open = !!item.quick_draft_session_id;
     $("quick-draft-handoff").hidden = true;
     $("quick-draft-handoff-file").textContent = "";
     $("quick-draft-handoff-sha").textContent = "";
