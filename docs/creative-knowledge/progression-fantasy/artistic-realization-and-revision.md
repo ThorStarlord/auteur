@@ -95,7 +95,19 @@ Lissa's lamp and Eri's authored survey are separate accomplishments, not consola
 
 **Tradeoff:** independent trajectories can disperse focus in a tightly finite work. A single protagonist's feat may legitimately be the center. Shared ownership, chosen dependence, patronage, support and unequal expertise can be desired experiences. Do not impose independence as a universal moral preference. In this story, independent professional origin is Aya's established desire, not an obligation every romance must adopt.
 
-### 2.6 Narrative significance of recurring possessions — keep the ordinary object ordinary when that is its value
+### 2.6 Reciprocal development ? let an independent accomplishment change what the protagonist can experience
+
+The compact Book I of *The Meridian House* develops a reciprocal relation among professional accomplishment, character growth and perception. Ines's discovered road gives an apprentice a more attainable return from her training. Yet the apprentice's glaze work does not exist to reward Ines or certify the route. On the crossing she teaches Ines to see how the same joined samples change under blue light. Ines's expertise in measuring the sky remains real. It is simply not the skill that answers this question.
+
+The sequence gains force from earlier exchanges. Davit first cannot recover the hidden waiting time from Ines's chart. She later delights in the safe decision he makes beyond what she imagined. At the window, Ines receives the comparable pleasure from a young maker whose question matters to her for different reasons. The new road carries the chance encounter, but the apprentice's separate training gives it substance. Ines wants to try the tiles, then returns to watching the crossing with her father. Her help has enlarged the lives aboard and her own attention without converting every encounter into another project.
+
+**Construct:** distinguish the protagonist's contribution from another character's own desire, practice, and expertise. Let the protagonist's accomplishment alter the conditions of encounter. Let the other character's development offer a perception, capacity, or invitation the protagonist could not have produced alone. Show the protagonist receiving it in an action or altered experience. Preserve the other character's purpose after that exchange.
+
+**Alternative:** not every supporting character needs a reciprocal lesson, and an asymmetric act of care or spectacular protagonist-centered payoff can be the desired form. Do not make other characters useful only insofar as they change the protagonist. When both trajectories interact, avoid turning the other's mastery into a token reward or a moral endorsement of the protagonist's ambition.
+
+**Source and limits:** direct comparison across *Two Futures*, *Nine Yards*, and the three movements of *The Meridian House*, with this latest revision independently reviewed. In *Two Futures*, the bowl makes another touch possible before parting and changes function under the bells. In *Nine Yards*, Ula's mastery lets the working narrator predict a move and delight in being right. In *Meridian House*, the road creates an encounter where another person's independent expertise changes Ines's perception. The manuscripts are authored examples, not audience studies or claims of measured reader effect.
+
+### 2.7 Narrative significance of recurring possessions — keep the ordinary object ordinary when that is its value
 
 The repair holder is introduced in Ruan's family life, carried north, employed at Lissa's direction for a small trial fitting, returned to Ren and discussed at home. It grants no cultivation power. The model of the tower is admired, temporarily reserved, bought after settling costs, and placed in Aya's window. Its inaccurate proportions are part of its charm. The coat begins as an affordable object of prestige, appears in romantic contact and accompanies both the failed and successful attempts.
 
