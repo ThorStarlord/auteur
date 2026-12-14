@@ -88,25 +88,41 @@
   });
   complete.addEventListener('click',()=>{try{if(onComplete)onComplete(JSON.parse(response.value));}catch(error){status.textContent='Response JSON could not be read: '+error.message;}});
   clear.addEventListener('click',()=>{setSelection([],[]);setBookEvidence(null);setDiscoveryOrigin(null);if(onClear)onClear();});
-  function chooseAlternative(hypothesisId,inquirySha,wholeAnswer=false){
-    if(!wholeAnswer&&!anchors.length){status.textContent='Select a recorded graph element first.';return}
+  function chooseAlternative(hypothesisId,inquirySha,wholeAnswer=false,sourceAnchors=null){
+    const selectedAnchors=wholeAnswer?[]:(Array.isArray(sourceAnchors)?sourceAnchors.slice():anchors.slice());
+    if(!wholeAnswer&&!selectedAnchors.length){status.textContent='Select a recorded graph element first.';return}
     const authorText=instruction.value;
     if(!authorText.trim()){status.textContent='Write what you want to develop from '+hypothesisId+' first.';
       if(instruction.focus){instruction.focus({preventScroll:true});if(instruction.scrollIntoView)instruction.scrollIntoView({block:'center'});}return}
-    if(onUseAlternative)onUseAlternative({anchors:wholeAnswer?[]:anchors.slice(),authorText,
+    if(onUseAlternative)onUseAlternative({anchors:selectedAnchors,authorText,
       selectedAlternative:{inquiryRequestSha256:inquirySha,hypothesisId:hypothesisId}});
   }
-  function renderHistory(entries){history.replaceChildren();
+  function renderHistory(entries,selectable=false,currentRequestSha=null){history.replaceChildren();
     if(!Array.isArray(entries)||!entries.length)return;
     history.append(make('h4','Earlier exchanges for this source (noncanonical)'));
     for(const entry of entries.slice(0,8)){
       const box=make('div');box.dataset.exchangeSha=entry.request_sha256||'';
-      box.append(make('strong',(entry.scope==='whole_architecture'?'Whole architecture · ':'')+(entry.operation||'inquiry')+' · '+(entry.author_question||'')));
+      box.append(make('strong',(entry.scope==='whole_architecture'?'Whole architecture \u00b7 ':'')+(entry.operation||'inquiry')+' \u00b7 '+(entry.author_question||'')));
       const alternatives=(entry.hypotheses||[]).map(h=>(h.id||'')+' '+h.title).join('; ');
       if(alternatives)box.append(make('p','Alternatives: '+alternatives));
+      if(selectable&&onUseAlternative&&entry.request_sha256!==currentRequestSha){
+        (entry.hypotheses||[]).forEach((hypothesis,index)=>{
+          const id=hypothesis.id||('h'+(index+1));
+          const wholeAnswer=entry.scope==='whole_architecture';
+          const sourceAnchors=Array.isArray(entry.anchors)?entry.anchors:[];
+          if(!wholeAnswer&&!sourceAnchors.length)return;
+          const use=make('button',wholeAnswer?'Develop earlier whole-architecture alternative '+id+' (prepares a revision request)':
+            'Develop earlier alternative '+id+' from this selection (prepares a revision request)');
+          use.type='button';use.dataset.alternativeId=id;use.dataset.inquiryRequestSha256=entry.request_sha256;
+          use.className='creative-history-alternative';
+          use.addEventListener('click',()=>chooseAlternative(id,entry.request_sha256,wholeAnswer,sourceAnchors));
+          box.append(use);
+        });
+      }
       history.append(box);
     }
   }
+
   function renderLineage(entries){lineage.replaceChildren();
     if(!Array.isArray(entries)||!entries.length)return;
     lineage.append(make('h4','Earlier exchanges on a superseded architecture (historical; not selectable)'));
@@ -130,7 +146,7 @@
     packet.value=value.request?JSON.stringify(value.request,null,2):'';
     // Evidence the owner reports changed is not offered again as if it were the Book's record.
     if(evidence&&(value.book_evidence_status==='changed'||value.book_evidence_status==='unreadable')){evidence=null;renderEvidence();}
-    renderHistory(value.history);
+    renderHistory(value.history,s==='ready'&&!!value.request_sha256,value.request_sha256);
     renderLineage(value.superseded_history);
   }
   // What the recorded-history packet of a comparison was, grouped by basis. Labels say what kind of evidence each item is;
