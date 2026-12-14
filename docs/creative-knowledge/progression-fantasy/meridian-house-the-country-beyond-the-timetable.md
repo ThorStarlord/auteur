@@ -18,13 +18,21 @@ She had rented the arrival shed and taken a second warehouse farther up the hill
 
 Ines had thought about goods traveling between the islands. She had not thought about the people on either end wanting to do things differently because they could expect those goods to arrive.
 
-The girl with the accounts wanted to study glaze chemistry at the Kest glassworks. She showed Ines a little book of samples, the colors painted in irregular squares. There were two places left on the spring apprenticeship course, and the usual passenger fare around the North Stair was more than her mother had saved.
+The girl with the accounts wanted to study glaze chemistry at the Kest glassworks. She showed Ines a little book of samples, little squares of fired clay sewn to the pages in rows. There were two places left on the spring apprenticeship course, and the usual passenger fare around the North Stair was more than her mother had saved.
 
 "Will there be a passenger ship on your road?" she asked.
 
 "I don't know yet."
 
-The girl looked disappointed but returned to her sums.
+The girl looked disappointed. She turned back to the order.
+
+"Forty the same?" she asked Salma.
+
+"If you can."
+
+Her mother said something from inside the shop.
+
+"She says she can do you forty different ones by Thursday."
 
 At supper, in a room overlooking the harbor, Salma produced an account of the first freight season. Ines's share of the chart fees was enough to pay back the original instrument deposit, repair her little rented room and buy the expensive desk she had seen in the carpenter's shop.
 
@@ -132,7 +140,13 @@ The company acquired a small passenger vessel with a glazed cabin. The seats fac
 
 A ship full of chairs. What a wonderfully different object from the crowded little launch in which she had lost her papers overboard.
 
-She imagined the girl with the glaze samples sitting beside that window.
+She imagined the girl with the glaze samples sitting beside that window. She sat a little lower in the chair to see how much of the terraces the girl would see. A good deal of the view was going to be taken up by a brass catch.
+
+"Can you put this at the top? I have a passenger about so high."
+
+The carpenter tried it with his hand.
+
+"Then how's she going to reach it?"
 
 ## IV. The view from the cabin
 
@@ -158,11 +172,45 @@ The morning of the first passenger departure, Ines went aboard as an observer, n
 
 At the entrance to the Blank she recognized the edge of the turning cloud. Davit gave an instruction to the crew. She waited for the ship to climb, and it did.
 
-The girl with the glaze samples was traveling in the front row. Her mother and Salma had shared the cost of the outward ticket on the North Stair so she could attend the apprenticeship interviews in Kest. Now she was returning to Oriel for a week before her term began. She carried a folded letter from the glassworks. Ines had not seen the letter, but she had seen the girl's mother in the market, smiling at everybody.
+Across the aisle from Ines sat the girl with the glaze samples. Her mother and Salma had shared the cost of the outward ticket on the North Stair so she could attend the apprenticeship interviews in Kest. Now she was returning to Oriel for a week before her term began. She carried a folded letter from the glassworks. Ines had not seen the letter, but she had seen the girl's mother in the market, smiling at everybody.
 
 A child pressed both hands against the window. His sister was trying to explain the clouds to him.
 
 The ship entered the high channel.
+
+The girl pulled the blind down.
+
+Ines had her mouth open to tell her about the birds.
+
+"Excuse me," the girl said. "Could I have a little of yours?"
+
+Ines moved her knees. The girl leaned across her and opened her book on the sill. A strip of white light fell across the page. She took two little glaze tiles from her pocket and fitted the tooth on one into the nick in the other. In the white light they made one purple square.
+
+"Can you see where they join?"
+
+Ines could see the crack quite plainly. She said so.
+
+"Shut your eyes a bit."
+
+Ines half closed her eyes. The crack went away.
+
+"Now come over here."
+
+She followed the girl across the aisle. The girl lifted the blind as far as the brass catch. In the blue light the joined tiles were two different purples. The browner purple bit deep into the other.
+
+"Oh," said Ines.
+
+"One went in with the first twenty bowls and one with the second. Mother says she's made forty purple bowls." The girl grinned. "I say she's made twenty of each."
+
+"Did Salma mind?"
+
+"She took the lot. It's me that minds."
+
+She fished in her pocket again. Out came a green pair, a red pair and two clear as water over sand.
+
+Ines wanted to try them. She was just working out how to ask when the girl took a pencil out of her hair and began to write, very fast, up the narrow margin of the page.
+
+Ines went back to her seat.
 
 For nearly an hour the windows were blue on one side and white on the other. The sunlight came through the cloud in soft broad columns. Where the terraces ended, the sea lay so far below that it was difficult to tell whether it was water or the polished inside of a shell.
 
@@ -174,7 +222,7 @@ He did not ask her about the current or the charts. He sat looking out of the wi
 
 Ines could not remember the last time she had crossed a piece of sky without needing to do something to it.
 
-She sat beside him and watched.
+She settled beside him and watched.
 
 ## V. A place to put things
 
@@ -204,7 +252,7 @@ Her father brought her a cup of tea.
 
 "I haven't seen it either."
 
-She laughed. She thought of the blue channel and the first silver bell, of Davit in his carrier's jacket and Sera's letter, of the young woman who would arrive at the glassworks next week with a book of colored squares.
+She laughed. She thought of the blue channel and the first silver bell, of Davit in his carrier's jacket and Sera's letter, of the young woman who would arrive at the glassworks next week with a pocketful of colors that changed when the light did.
 
 She wanted to go north someday. She wanted to learn a great many things. But she had an office here, and a freight ship that would leave in the morning if the air permitted it, and a table at which she could invite her family to dinner.
 
