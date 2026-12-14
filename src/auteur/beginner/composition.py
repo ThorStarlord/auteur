@@ -7,7 +7,7 @@ from collections import defaultdict
 
 from pydantic import BaseModel, ConfigDict
 
-from auteur.blueprint import Genre
+from auteur.blueprint import Genre, LengthClass
 from auteur.identity import StoryIdentity
 
 from .contracts import (
@@ -44,6 +44,14 @@ def _apply_mapping(identity: StoryIdentity, mapping: MappingRecord) -> StoryIden
     if mapping.destination_field == "story_type.genre":
         return identity.model_copy(
             update={"story_type": identity.story_type.model_copy(update={"genre": Genre(mapping.proposed_value)})}
+        )
+    if mapping.destination_field == "story_type.length_class":
+        return identity.model_copy(
+            update={
+                "story_type": identity.story_type.model_copy(
+                    update={"length_class": LengthClass(mapping.proposed_value)}
+                )
+            }
         )
     if mapping.destination_field == "story_type.subgenres":
         values = list(identity.story_type.subgenres)

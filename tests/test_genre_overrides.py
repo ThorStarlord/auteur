@@ -22,10 +22,10 @@ def test_runway_no_override_has_flow():
 
     flow = d.genre_recommendation_flow
     assert flow["selected_genre"] == "netorare"
-    assert flow["load_bearing_expectation"] == "emotional_runway_before_betrayal"
-    assert flow["user_override"] == "remove_long_build_up"
+    assert flow["load_bearing_expectation"] == "emotional_runway"
+    assert flow["user_override"] == "compress_setup"
     assert flow["auteur_diagnosis"] == "genre_contract_risk"
-    assert "betrayal impact" in flow["consequence"]
+    assert "expected setup" in flow["consequence"]
 
     options = flow["options"]
     assert "preserve_genre" in options
@@ -33,9 +33,9 @@ def test_runway_no_override_has_flow():
     assert "reclassify" in options
     assert "override_anyway" in options
 
-    assert "compressed emotional runway" in options["preserve_genre"]["recommendation"]
-    assert "shock, destabilization, brutality" in options["subvert_genre"]["recommendation"]
-    assert "betrayal vignette" in options["reclassify"]["recommendation"]
+    assert "compression strategies" in options["preserve_genre"]["recommendation"]
+    assert "alternative promise and its cost" in options["subvert_genre"]["recommendation"]
+    assert "explicitly chosen" in options["reclassify"]["recommendation"]
 
 
 def test_runway_override_compression():
@@ -94,7 +94,7 @@ def test_runway_override_subversion():
     assert d.severity == DiagnosticSeverity.WARNING
     assert d.layer == DiagnosticLayer.SCOPE
     assert "overridden via subversion" in d.message
-    assert "shock, destabilization, or brutality" in d.message
+    assert "alternative audience effect" in d.message
 
 
 def test_runway_override_reclassification():
@@ -121,7 +121,7 @@ def test_runway_override_reclassification():
     assert d.severity == DiagnosticSeverity.WARNING
     assert d.layer == DiagnosticLayer.SCOPE
     assert "overridden via reclassification" in d.message
-    assert "breaks the standard Netorare contract" in d.message
+    assert "does not infer a replacement genre" in d.message
 
 
 def test_ending_tone_override():

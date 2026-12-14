@@ -77,6 +77,7 @@ class DimensionCategory(str, Enum):
     EMOTIONAL_AESTHETIC = "EMOTIONAL_AESTHETIC"
     RELATIONSHIP_THEMATIC = "RELATIONSHIP_THEMATIC"
     SETTING_WORLD = "SETTING_WORLD"
+    BOOK_LENGTH = "BOOK_LENGTH"
 
 
 class DimensionOrigin(str, Enum):
