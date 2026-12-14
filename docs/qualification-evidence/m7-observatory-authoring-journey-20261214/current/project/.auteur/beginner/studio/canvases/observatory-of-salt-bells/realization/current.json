@@ -1,0 +1,27 @@
+{
+  "request_sha256": "6ec5cb05dbb8ae29d57bca3826137197f19c33e7ebcc0fe6b04bdefac78e1716",
+  "source_sha256": "0a63cf3f21a7b9d113d620fea0d7cb3465046ecd51128ac96b7692844a15e2d7",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "Working return scene: Sorrel keeps her imagined city while choosing to follow Ren independent archival question; source does not establish the Gate location.",
+    "elements": [
+      {
+        "id": "ferry-map-scene",
+        "kind": "scene",
+        "title": "Two question marks on the ferry map",
+        "description": "On the return ferry, Sorrel copies the possible island from Ren atlas and leaves her imagined city on a separate page. She asks which records he wants to compare next. Ren chooses the marginal hands because he wants to understand who kept the routes legible, then the receiving stations. Sorrel lets his distinction change the order of her search. She draws a dotted line toward the imagined harbor and stops it short: the record does not join them. Their shared inquiry changes how she pursues the city without making Ren scholarship a device for her arrival or deciding whether the capital will be found.",
+        "scope": "scene",
+        "architecture_refs": [
+          "sorrel_city",
+          "ren_scholarship"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Does the record imply a geographic relation between the Gate and the possible island? It remains unknown."
+    ]
+  }
+}
