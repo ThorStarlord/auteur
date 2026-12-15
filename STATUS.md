@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01–P50 and source-grounded Studio-to-Project and Outline work integrated through PRs #773–#778; canonical main `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01–P50 and source-grounded Studio-to-Project, Outline, and Chapter continuation integrated through PRs #773–#779; canonical main `bf8f315b48d650767632bae60f6a3008a97ae5be`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee`; product-code baseline `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee` (includes #773–#778; this is a development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `bf8f315b48d650767632bae60f6a3008a97ae5be`; product-code baseline `bf8f315b48d650767632bae60f6a3008a97ae5be` (includes #773–#779; this is a development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -26,9 +26,9 @@ The served disposable Observatory journey exercised source selection, Identity r
 
 PR [#777](https://github.com/ThorStarlord/auteur/pull/777) integrated the implementation as `5474ad7278f5659dc166e1636e15b0335d5db65c`. Its merge tree exactly matches reviewed PR head `f614409a4f945f128fcd8955944f29c021f24da9` (tree `957bdd8300ddd83fbcbab1ba36c2942e3824c5ef`). Follow-up PR [#778](https://github.com/ThorStarlord/auteur/pull/778) added focused coverage for the real five-division source-reader prompt and exact per-section quote verification (8 tests); Ruff and diff checks passed. It merged as `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee`; no hosted CI or release qualification was run.
 
-## 2026-12-15 Source-grounded Chapter continuation candidate
+## 2026-12-15 Source-grounded Chapter continuation
 
-Code candidate `d7e94aae9d678c8638a47c660a02aefca568719e` is built on canonical main `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee`. The existing working Scene proposal can now be revised, split, or removed before explicit acceptance. Prior Scene proposals remain in session history; acceptance still gates the Chapter handoff. An explicitly cleared event list survives the existing Chapter outline conversion, while the legacy Cartographer event fallback remains for plans not marked as author-overridden. Changes pass through the existing continuation owner, including its accepted-input and source freshness checks.
+Code candidate `d7e94aae9d678c8638a47c660a02aefca568719e`, built on `642f2c74b4c5e5517718fdd5d414b44e1ac8f2ee`, was integrated by PR [#779](https://github.com/ThorStarlord/auteur/pull/779) as canonical main `bf8f315b48d650767632bae60f6a3008a97ae5be`. The merge tree exactly matches the reviewed candidate tree `801d1b3ef158c66eda79f8ad661e073c8703b3ed`. The existing working Scene proposal can now be revised, split, or removed before explicit acceptance. Prior Scene proposals remain in session history; acceptance still gates the Chapter handoff. An explicitly cleared event list survives the existing Chapter outline conversion, while the legacy Cartographer event fallback remains for plans not marked as author-overridden. Changes pass through the existing continuation owner, including its accepted-input and source freshness checks.
 
 The served disposable Observatory journey used the existing Studio source, Identity and Structure owners; revised and accepted the five-Chapter Outline; revised and accepted three working Scene divisions for its first source Chapter; and prepared the existing source-bound Chapter request. The test host-agent response supplied the exact preserved Chapter I text (no model/provider call). The Chapter owner wrote it as `draft_v1.md`; the served review displayed it, and a fresh server process resumed the same source, Scene history, request provenance and working draft. The candidate remains unaccepted (`final.md` absent), and the retained manuscript and accepted narrative state were not modified. Separate focused coverage confirms source edits after request preparation are refused. Independent review found and the implementation corrected event-list fallback that otherwise would have contradicted an explicit empty Scene revision.
 
