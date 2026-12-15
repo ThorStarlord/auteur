@@ -533,6 +533,10 @@ def prepare_accepted_chapter_plan_structure_projection(
             "plan_request_id": provenance.get("request_id") if isinstance(provenance, dict) else None,
             "plan_request_sha256": source_request_sha,
             "scene_plan": raw,
+            "studio_source_context": (
+                provenance.get("studio_source_context")
+                if isinstance(provenance, dict) else None
+            ),
             "projection": {
                 "id": (
                     "beginner.project_accepted_chapter_one_plan_to_scene_realization"
@@ -853,7 +857,12 @@ def prepare_chapter_generation(
             and provenance.get("kind") == "accepted_prior_chapter_context"
         )
         if uses_prior_context:
-            _, _, current_source_fingerprint, current_author_context = _current_plan(root, chapter_index)
+            workspace_id = provenance.get("studio_workspace_id")
+            if workspace_id is not None and not isinstance(workspace_id, str):
+                raise ValueError("accepted Chapter plan has invalid Studio source identity")
+            _, _, current_source_fingerprint, current_author_context = _current_plan(
+                root, chapter_index, workspace_id=workspace_id
+            )
             ensure_chapter_plan_current_for_drafting(
                 root,
                 chapter_index,

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import nullcontext
 import hashlib
 import json
 import os
@@ -28,6 +29,9 @@ from auteur.project import Project, resolve_chapter_directory
 from auteur.provenance import ArtifactStore, Lifecycle
 
 from .continuation import build_contextual_chapter_plan
+from .continuation import accepted_milestone_fingerprint
+from .literary_formalization import load_literary_source, source_chapter_sections
+from .persistence import BeginnerSessionStore, _FilesystemLock
 
 
 _GENERIC_POV_LABELS = {"protagonist", "antagonist", "detective", "culprit"}
@@ -120,6 +124,60 @@ def _fingerprint(system: str, user: str) -> str:
     ).hexdigest()
 
 
+def _studio_chapter_context(
+    root: Path, chapter_index: int, workspace_id: str | None
+) -> dict[str, Any] | None:
+    """Return the selected working Studio division for this Chapter, if present."""
+    if workspace_id is None:
+        return None
+    source = load_literary_source(root, workspace_id)
+    if source is None:
+        return None
+    store = BeginnerSessionStore(root, workspace_id)
+    session = store.load()
+    continuation = session.continuation
+    if continuation is None or continuation.stale or not continuation.outline_accepted:
+        raise ValueError("the selected Studio Outline must be current and accepted before Chapter planning")
+    proposal = continuation.outline_proposal
+    if proposal is None or proposal.source_manifest_sha256 is None:
+        raise ValueError("the selected manuscript source has no source-bound working Outline")
+    if source is None or source.manifest_sha256 != proposal.source_manifest_sha256:
+        raise ValueError("the selected Studio literary source changed after Outline review")
+    accepted_inputs = proposal.accepted_inputs_fingerprint or (
+        proposal.source_fingerprint if proposal.source_manifest_sha256 is None else ""
+    )
+    if accepted_inputs != accepted_milestone_fingerprint(session.accepted_milestones):
+        raise ValueError("accepted Identity or Structure changed after Studio Outline review")
+    sections = dict(
+        (alignment.chapter_index, (alignment, section))
+        for alignment, section in source_chapter_sections(source)
+    )
+    selected = sections.get(chapter_index)
+    outline_chapter = next(
+        (chapter for chapter in proposal.chapters if chapter.chapter_index == chapter_index), None
+    )
+    if selected is None or outline_chapter is None:
+        raise ValueError(f"the accepted Studio Outline has no source division for Chapter {chapter_index}")
+    alignment, section = selected
+    if (
+        outline_chapter.source_item_id != alignment.source_item_id
+        or outline_chapter.source_heading != alignment.source_heading
+        or outline_chapter.source_section_sha256 != alignment.source_section_sha256
+    ):
+        raise ValueError(f"the accepted Studio Outline no longer matches the source division for Chapter {chapter_index}")
+    return {
+        "authority": "working_source_and_accepted_working_outline; not accepted native Chapter content",
+        "workspace_id": workspace_id,
+        "source_manifest_sha256": source.manifest_sha256,
+        "source_item_id": alignment.source_item_id,
+        "source_heading": alignment.source_heading,
+        "source_section_sha256": alignment.source_section_sha256,
+        "source_section": section,
+        "outline_chapter": outline_chapter.model_dump(mode="json"),
+        "accepted_inputs_fingerprint": accepted_inputs,
+    }
+
+
 def _accepted_prior_pov_context(
     root: Path,
     chapter_index: int,
@@ -178,6 +236,11 @@ def _accepted_prior_pov_context(
             _, _, source_fingerprint, _ = _current_plan(
                 root,
                 prior_index,
+                workspace_id=(
+                    provenance.get("studio_workspace_id")
+                    if isinstance(provenance.get("studio_workspace_id"), str)
+                    else None
+                ),
                 _plan_cache=plan_cache,
                 _status_cache=status_cache,
                 _book_orientation=book_orientation,
@@ -366,6 +429,7 @@ def _current_plan(
     root: Path,
     chapter_index: int,
     *,
+    workspace_id: str | None = None,
     _plan_cache: dict[int, tuple[str, str, str, dict[str, Any]]] | None = None,
     _status_cache: dict[int, Any] | None = None,
     _book_orientation: Any | None = None,
@@ -479,6 +543,18 @@ def _current_plan(
             sort_keys=True,
         )
     )
+    studio_context = _studio_chapter_context(root, chapter_index, workspace_id)
+    if studio_context is not None:
+        system += (
+            "\n\n# Selected Studio source division\n"
+            "The supplied literary division and its accepted working Outline entry are source material and "
+            "author-reviewed working interpretation. They are not accepted native Chapter events or facts. "
+            "Use this division only as the source for the matching Chapter; preserve uncertainty and do not "
+            "silently promote proposed developments into canon."
+        )
+        studio_yaml = yaml.safe_dump(studio_context, sort_keys=False, allow_unicode=True).rstrip()
+        user += "\n\n# SELECTED STUDIO SOURCE DIVISION AND WORKING OUTLINE\n" + studio_yaml
+        source_user += "\n\n# SELECTED STUDIO SOURCE DIVISION AND WORKING OUTLINE\n" + studio_yaml
     result = system, user, _fingerprint(system, source_user), context
     _plan_cache[chapter_index] = result
     return result
@@ -504,8 +580,13 @@ def _outline_state(
         source_provenance = {}
     if source_provenance.get("kind") != "accepted_prior_chapter_context":
         return metadata, True
+    workspace_id = source_provenance.get("studio_workspace_id")
+    if workspace_id is not None and not isinstance(workspace_id, str):
+        return metadata, False
     try:
-        _, _, source_fingerprint, _ = _current_plan(root, chapter_index)
+        _, _, source_fingerprint, _ = _current_plan(
+            root, chapter_index, workspace_id=workspace_id
+        )
     except ValueError:
         return metadata, False
     return metadata, source_provenance.get("source_fingerprint") == source_fingerprint
@@ -577,6 +658,7 @@ def prepare_chapter_plan(
     chapter_index: int,
     *,
     command_id: str,
+    workspace_id: str | None = None,
 ) -> PreparedChapterPlan:
     if type(chapter_index) is not int or chapter_index <= 1:
         raise ValueError("Chapter-N planning is for Chapters after the first accepted Chapter")
@@ -586,7 +668,11 @@ def prepare_chapter_plan(
     existing_metadata, existing_source_current = _outline_state(root, chapter_index, outline_path)
     if _outline_ready(existing_metadata, existing_source_current):
         raise ValueError(f"Chapter {chapter_index} already has a current accepted outline")
-    system, user, source_fingerprint, context = _current_plan(root, chapter_index)
+    if workspace_id is not None:
+        _safe_id(workspace_id)
+    system, user, source_fingerprint, context = _current_plan(
+        root, chapter_index, workspace_id=workspace_id
+    )
     request_path = _planning_dir(root, chapter_index) / f"{command_id}.request.json"
     response_path = _planning_dir(root, chapter_index) / f"{command_id}.response.json"
     receipt_path = _receipt_path(root, chapter_index, command_id)
@@ -618,6 +704,7 @@ def prepare_chapter_plan(
                 "status": "awaiting_host_agent",
                 "chapter_index": chapter_index,
                 "command_id": command_id,
+                "workspace_id": workspace_id,
                 "candidate_id": command_id,
                 "request_id": request.request_id,
                 "request_sha256": request.request_sha256,
@@ -679,7 +766,12 @@ def complete_chapter_plan(
     request = load_host_agent_request(request_path)
     if receipt.get("request_sha256") != request.request_sha256:
         raise ValueError("Chapter plan receipt does not match its request")
-    _, _, source_fingerprint, context = _current_plan(root, chapter_index)
+    workspace_id = receipt.get("workspace_id")
+    if workspace_id is not None and not isinstance(workspace_id, str):
+        raise ValueError("Chapter plan receipt has an invalid Studio workspace identity")
+    _, _, source_fingerprint, context = _current_plan(
+        root, chapter_index, workspace_id=workspace_id
+    )
     if receipt.get("source_fingerprint") != source_fingerprint:
         raise ValueError("Chapter plan response is stale because accepted story context changed")
     response = validate_host_agent_response(request, response_payload)
@@ -726,10 +818,24 @@ def complete_chapter_plan(
         "accepted_chapter_refs": context["evidence_index"]["accepted_chapter_refs"],
         "accepted_expression_refs": context["evidence_index"]["accepted_expression_refs"],
     }
+    studio_context = _studio_chapter_context(root, chapter_index, workspace_id)
+    if studio_context is not None:
+        outline["source_provenance"].update(
+            {
+                "studio_workspace_id": workspace_id,
+                "studio_source_context": studio_context,
+            }
+        )
     candidate_path = _planning_dir(root, chapter_index) / f"{command_id}.candidate.yaml"
     candidate_path.parent.mkdir(parents=True, exist_ok=True)
     candidate_path.write_text(yaml.safe_dump(outline, sort_keys=False, allow_unicode=True), encoding="utf-8", newline="\n")
     candidate_hash = hashlib.sha256(candidate_path.read_bytes()).hexdigest()
+    _, _, final_source_fingerprint, _ = _current_plan(
+        root, chapter_index, workspace_id=workspace_id
+    )
+    if final_source_fingerprint != source_fingerprint:
+        candidate_path.unlink(missing_ok=True)
+        raise ValueError("Chapter plan response became stale before proposal persistence")
     _write_json(
         receipt_path,
         {
@@ -796,7 +902,12 @@ def accept_chapter_plan(
         )
     if receipt.get("status") != "proposed":
         raise ValueError("only a current Chapter plan proposal can be accepted")
-    _, _, source_fingerprint, _ = _current_plan(root, chapter_index)
+    workspace_id = receipt.get("workspace_id")
+    if workspace_id is not None and not isinstance(workspace_id, str):
+        raise ValueError("Chapter plan receipt has an invalid Studio workspace identity")
+    _, _, source_fingerprint, _ = _current_plan(
+        root, chapter_index, workspace_id=workspace_id
+    )
     if receipt.get("source_fingerprint") != source_fingerprint:
         raise ValueError("Chapter plan proposal is stale because accepted story context changed")
     candidate_path = _candidate_path(root, receipt)
@@ -859,39 +970,51 @@ def accept_chapter_plan(
     if not outline_path.parent.resolve().is_relative_to(root):
         raise ValueError("Chapter outline directory must stay inside the project")
     temporary = outline_path.with_name(f".{outline_path.name}.{command_id}.tmp")
-    temporary.write_bytes(candidate_bytes)
-    try:
-        if replace_stale_outline:
-            os.replace(temporary, outline_path)
-        else:
-            try:
-                os.link(temporary, outline_path)
-            except FileExistsError as exc:
-                raise FileExistsError(f"Chapter {chapter_index} outline was created concurrently; it was preserved") from exc
-    finally:
-        temporary.unlink(missing_ok=True)
-    accepted = store.accept(
-        outline_path,
-        "chapter_outline",
-        accepted_by="author",
-        rationale=f"Explicitly accepted Chapter planning proposal {candidate_id} (command {command_id}).",
-        record_accepted_at=True,
+    workspace_store = BeginnerSessionStore(root, workspace_id) if workspace_id is not None else None
+    acceptance_lock = (
+        _FilesystemLock(workspace_store._session_lock_for_io())
+        if workspace_store is not None
+        else nullcontext()
     )
-    if accepted is None or accepted.lifecycle is not Lifecycle.ACCEPTED:
-        raise ValueError("Chapter Outline owner did not accept the proposed plan")
-    content_hash = hashlib.sha256(outline_path.read_bytes()).hexdigest()
-    _write_json(
-        receipt_path,
-        {
-            **receipt,
-            "status": "accepted",
-            "acceptance_command_id": command_id,
-            "accepted_artifact_id": accepted.artifact_id,
-            "accepted_revision": accepted.revision,
-            "accepted_artifact_content_hash": accepted.content_hash,
-            "accepted_content_sha256": content_hash,
-        },
-    )
+    with acceptance_lock:
+        temporary.write_bytes(candidate_bytes)
+        try:
+            _, _, final_source_fingerprint, _ = _current_plan(
+                root, chapter_index, workspace_id=workspace_id
+            )
+            if final_source_fingerprint != source_fingerprint:
+                raise ValueError("Chapter plan proposal became stale before author acceptance")
+            if replace_stale_outline:
+                os.replace(temporary, outline_path)
+            else:
+                try:
+                    os.link(temporary, outline_path)
+                except FileExistsError as exc:
+                    raise FileExistsError(f"Chapter {chapter_index} outline was created concurrently; it was preserved") from exc
+        finally:
+            temporary.unlink(missing_ok=True)
+        accepted = store.accept(
+            outline_path,
+            "chapter_outline",
+            accepted_by="author",
+            rationale=f"Explicitly accepted Chapter planning proposal {candidate_id} (command {command_id}).",
+            record_accepted_at=True,
+        )
+        if accepted is None or accepted.lifecycle is not Lifecycle.ACCEPTED:
+            raise ValueError("Chapter Outline owner did not accept the proposed plan")
+        content_hash = hashlib.sha256(outline_path.read_bytes()).hexdigest()
+        _write_json(
+            receipt_path,
+            {
+                **receipt,
+                "status": "accepted",
+                "acceptance_command_id": command_id,
+                "accepted_artifact_id": accepted.artifact_id,
+                "accepted_revision": accepted.revision,
+                "accepted_artifact_content_hash": accepted.content_hash,
+                "accepted_content_sha256": content_hash,
+            },
+        )
     return AcceptedChapterPlan(
         chapter_index,
         command_id,
@@ -979,10 +1102,10 @@ def ensure_chapter_plan_current_for_drafting(
         metadata, source_current = _outline_state(root, chapter_index, outline_path, outline)
     else:
         metadata = ArtifactStore(root).status(outline_path, "chapter_outline")
-        source_current = (
-            not isinstance(provenance, dict)
-            or provenance.get("kind") != "accepted_prior_chapter_context"
-            or provenance.get("source_fingerprint") == current_source_fingerprint
+        source_current = bool(
+            isinstance(provenance, dict)
+            and provenance.get("kind") == "accepted_prior_chapter_context"
+            and provenance.get("source_fingerprint") == current_source_fingerprint
         )
     if not _outline_ready(metadata, source_current):
         raise ValueError(f"Chapter {chapter_index} accepted plan is stale or invalid; prepare a current plan first")
