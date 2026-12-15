@@ -624,7 +624,12 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 source = (projection["draft"].get("backend_request") or {}).get("literary_source")
                 if source is not None:
                     try:
-                        projection["historical_sources"] = historical_literary_sources(self.project_root, source)
+                        projection["historical_sources"] = historical_literary_sources(
+                            self.project_root,
+                            source,
+                            candidate_session_id=projection.get("session_id"),
+                            candidate_text=projection.get("draft_text"),
+                        )
                     except (OSError, ValueError, KeyError, TypeError, BeginnerPersistenceError, BeginnerConcurrencyError):
                         projection["literary_source_unavailable"] = True
                 self._send_json(200, projection)
