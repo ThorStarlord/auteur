@@ -317,19 +317,41 @@ def test_realization_projection_reports_stale_but_retains_concrete_proposal(tmp_
     assert old["candidate"]["elements"][0]["id"] == "paladin"
 
 
-def test_realization_cli_wraps_raw_candidate_without_faking_agent_output(tmp_path, capsys):
+def test_realization_cli_accepts_exact_host_agent_response_envelope(tmp_path, capsys):
     from auteur.beginner.studio_realization import main
-    store_with_architecture(tmp_path)
+    store = store_with_architecture(tmp_path)
     args = ["--project", str(tmp_path), "--canvas", "realization-one"]
-    assert main(args + ["prepare", "--focus", "growth"]) == 0
-    packet = json.loads(capsys.readouterr().out)
-    assert packet["request"]["role"] == "studio_realization"
-    output = tmp_path / "concrete-proposal.json"
-    output.write_text(json.dumps(candidate()), encoding="utf-8")
-    assert main(args + ["complete-file", "--candidate", str(output)]) == 0
+    prepared = prepare_realization(store, ["growth"])
+    response = respond(prepared, candidate())
+    output = tmp_path / "host-agent-response.json"
+    output.write_text(json.dumps(response), encoding="utf-8")
+    assert main(args + ["complete-file", "--response", str(output)]) == 0
     completed = json.loads(capsys.readouterr().out)
     assert completed["status"] == "ready"
     assert completed["candidate"]["elements"][0]["architecture_refs"] == ["growth", "generosity"]
+
+
+def test_realization_cli_rejects_response_bound_to_superseded_request(tmp_path):
+    from auteur.beginner.studio_realization import main
+
+    store = store_with_architecture(tmp_path)
+    args = ["--project", str(tmp_path), "--canvas", "realization-one"]
+    earlier = prepare_realization(store, ["growth"])
+    earlier_response = respond(earlier, candidate())
+    complete_realization(store, earlier_response)
+    response_file = tmp_path / "earlier-response.json"
+    response_file.write_text(json.dumps(earlier_response), encoding="utf-8")
+
+    newer = prepare_realization(
+        store, ["growth"], instruction="Use a different local realization emphasis."
+    )
+    assert newer["request"]["request_sha256"] != earlier["request"]["request_sha256"]
+    with pytest.raises(ValueError, match="belongs to a different request"):
+        main(args + ["complete-file", "--response", str(response_file)])
+
+    pending = project_realization(store)
+    assert pending["status"] == "awaiting_host_agent"
+    assert pending["request"]["request_sha256"] == newer["request"]["request_sha256"]
 
 
 def test_stale_architecture_blocks_new_concrete_realization(tmp_path):
@@ -385,14 +407,15 @@ def test_pending_realization_projects_self_describing_agent_handoff(tmp_path, ca
     handoff = prepared["handoff"]
     base = _realization_handoff_base(tmp_path)
     assert handoff["show"] == f"{base} show"
-    assert handoff["complete"] == f"{base} complete-file --candidate <realization.json>"
+    assert handoff["complete"] == f"{base} complete-file --response <host-agent-response.json>"
     assert "apply" not in handoff
     assert handoff["guide"] == "docs/agents/studio-architecture-bridge.md"
     assert "environment" not in handoff
     message = handoff["message"]
     assert handoff["show"] in message and handoff["complete"] in message
     assert "PYTHONUTF8" not in message
-    assert "first realization becomes the current proposal" in message
+    assert "build_host_agent_response" in message
+    assert "do not rebind a response prepared for an earlier request" in message
     assert "never accepts prose" in message
     assert realization_main(["--project", str(tmp_path), "--canvas", "realization-one", "show"]) == 0
     capsys.readouterr()

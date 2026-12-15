@@ -381,13 +381,14 @@ the implementation provisional and explain the uncertainty instead of
 inventing an accepted story fact. The validator enforces reference coverage;
 these additional instructions guide interpretation, not a guarantee of
 narrative quality or acceptance. The active local coding agent can read it,
-create *raw* RealizationCandidate JSON,
-and complete it through the neutral CLI without any provider API configured:
+create a RealizationCandidate, bind it to the exact persisted request with
+`build_host_agent_response`, and submit the resulting HostAgentResponse envelope
+through the neutral CLI without any provider API configured:
 
 ```powershell
 python -m auteur.beginner.studio_realization --project $scratch --canvas $canvasId show
-# The coding agent writes raw, schema-valid concrete candidate JSON.
-python -m auteur.beginner.studio_realization --project $scratch --canvas $canvasId complete-file --candidate .\concrete-proposal.json
+# The coding agent writes a HostAgentResponse envelope with the exact request identity.
+python -m auteur.beginner.studio_realization --project $scratch --canvas $canvasId complete-file --response .\host-agent-response.json
 ```
 
 The author can inspect source-linked proposals, copy them to editable working

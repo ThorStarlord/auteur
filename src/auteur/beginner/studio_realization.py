@@ -16,7 +16,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from auteur.host_agent import (
     _atomic_json_write, HostAgentRequest, build_host_agent_request,
-    build_host_agent_response, load_host_agent_request,
+    load_host_agent_request,
     validate_host_agent_response, write_host_agent_request, write_host_agent_response,
 )
 from .persistence import BeginnerConcurrencyError, _FilesystemLock
@@ -593,7 +593,7 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
         "guide": REALIZATION_GUIDE,
     }
     if status == "awaiting_host_agent":
-        handoff["complete"] = f"{base} complete-file --candidate <realization.json>"
+        handoff["complete"] = f"{base} complete-file --response <host-agent-response.json>"
         revision = bool(request and request.settings.get("operation") == "revise")
         outcome = (
             "A revision is stored as a review; the author applies it in Studio, and applying changes only the "
@@ -604,9 +604,10 @@ def realization_handoff(store: CanvasStore, *, status: str, request: HostAgentRe
         handoff["message"] = (
             f'Please fulfil the pending Story Realization request for the Auteur canvas "{store.canvas_id}".\n'
             f"1. Read the request: {handoff['show']}\n"
-            f"2. Write the complete realization candidate as ONE JSON object, following the request's instructions "
-            f"and {REALIZATION_GUIDE}.\n"
-            f"3. Submit it: {handoff['complete']}\n"
+            f"2. Fulfil the exact request and use build_host_agent_response with that persisted request and your "
+            f"candidate text. Save the complete HostAgentResponse envelope, including its request_id, candidate_id "
+            f"and request_sha256; do not rebind a response prepared for an earlier request.\n"
+            f"3. Submit the envelope: {handoff['complete']}\n"
             f"{outcome} Every realization is a noncanonical proposal and never accepts prose."
         )
     elif status == "review_ready":
@@ -912,7 +913,8 @@ def main(argv: list[str] | None = None) -> int:
     prepare.add_argument("--creative-goal", default=None,
                          help="Artistic aim for development or revision; empty text clears a retained aim")
     finish = commands.add_parser("complete-file")
-    finish.add_argument("--candidate", required=True)
+    finish.add_argument("--response", required=True,
+                        help="HostAgentResponse JSON envelope built from the exact request being completed")
     args = parser.parse_args(argv)
     store = CanvasStore(Path(args.project), args.canvas)
     if args.command == "prepare":
@@ -926,11 +928,8 @@ def main(argv: list[str] | None = None) -> int:
         pending = project_realization(store)
         if pending["status"] != "awaiting_host_agent" or not pending["request"]:
             raise ValueError("no pending realization request to complete")
-        request = HostAgentRequest(**pending["request"])
-        reply = build_host_agent_response(
-            request, Path(args.candidate).read_text(encoding="utf-8")
-        )
-        result = complete_realization(store, reply.model_dump())
+        response = json.loads(Path(args.response).read_text(encoding="utf-8"))
+        result = complete_realization(store, response)
     else:
         result = project_realization(store)
     print(json.dumps(result, indent=2, ensure_ascii=True))
