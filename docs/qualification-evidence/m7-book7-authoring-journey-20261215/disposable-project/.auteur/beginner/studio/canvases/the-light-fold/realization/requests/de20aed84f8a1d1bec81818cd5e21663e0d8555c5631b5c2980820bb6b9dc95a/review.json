@@ -1,0 +1,51 @@
+{
+  "request_sha256": "de20aed84f8a1d1bec81818cd5e21663e0d8555c5631b5c2980820bb6b9dc95a",
+  "prior_request_sha256": "c1528737dd848249a3d6555dd476136380e3518b62f8e638359b8b795b69eea1",
+  "source_sha256": "bd2913cfcf539681e602dacf6ac03239410bf93a683038bac066725c3c64ad0d",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "At late afternoon Inez sees the folding screen set at two angles before anyone explains why. Two unnamed residents are independently absorbed in useful activities, and an observable hinge trace shows that a panel has moved while leaving the mover, timing, and motive unresolved. The scene offers a first fair physical observation, not the mystery?s solution.",
+    "elements": [
+      {
+        "id": "the-room-at-four",
+        "kind": "scene",
+        "title": "The Room at Four",
+        "description": "Inez enters the common room as the western light thins. One resident has angled a panel to soften glare on a small repair table; nearby, another tests cut-paper shapes against the painted face to see what shadows they cast. Neither activity waits on the other, and each has its own quiet pleasure. The screen no longer reads as a single uninterrupted picture. When Inez shifts to the side, the painted branch on one panel seems to meet its continuation across a narrow lit seam, then separates again. At the nearest hinge, a crescent of pale wood interrupts the older blue pigment, a visible trace that this panel has turned past its more familiar position. The mark establishes movement but not when it happened, who moved it, or whether either resident?s use explains it. Their activities remain distinct; the screen is useful in both without their purposes becoming one. Inez asks if she may inspect the hinge more closely. The scene ends on the question, before explanation or permission, keeping the observation fair and the residents? privacy intact.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "screen-mystery",
+          "independent-use-thread",
+          "tactile-light"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Does the pale crescent come from repeated ordinary adjustment or one recent turn? The visible mark does not establish timing.",
+      "Will the story later show the two uses remaining separate, or a temporary shared configuration neither resident must maintain?"
+    ]
+  },
+  "changes": {
+    "elements": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        "the-room-at-four"
+      ]
+    },
+    "links": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "architecture_feedback": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "summary_changed": true
+  },
+  "creative_goal": "Create a provisional opening scene in which Inez notices the changed screen before explanation, sees two unnamed residents independently absorbed in different useful activities, and finds one fair physical trace of panel movement. Preserve privacy and uncertainty; this is a working possibility, not accepted story history."
+}

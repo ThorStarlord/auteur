@@ -1,0 +1,369 @@
+identity:
+  title: The Light Behind the Fold
+  author_intent: 'The community-room screen was not stolen: its hinged panels were
+    separated and put to different current uses, each leaving a fair physical trace.
+    Inez can reconstruct the change without exposing private reasons or making either
+    resident a culprit; the residents then decide how the screen may remain useful
+    in more than one arrangement.'
+  target_experience:
+    primary: curiosity
+    progression: misreading -> tactile investigation -> recognition -> renewed possibility
+    secondary:
+    - tenderness
+    - delight
+    - "a slight ache for an object\u2019s former unity"
+    avoid:
+    - a culprit reveal
+    - another schedule or permission puzzle
+    - a forced consensus
+    primary_emotional_promise: curiosity
+    secondary_palette:
+    - tenderness
+    - delight
+    - "a slight ache for an object\u2019s former unity"
+    avoided_experiences:
+    - a culprit reveal
+    - another schedule or permission puzzle
+    - a forced consensus
+    emotional_trajectory: null
+    genre_emotion_stack: null
+    pov_experience_contracts: null
+  length_class: novella
+  genre: mystery
+  subgenre: fair-play community mystery
+  subgenres:
+  - fair-play community mystery
+  mode: intimate
+  medium: novella
+  medium_contract:
+    medium: novella
+    format: novella
+    release_model: complete_release
+    interaction_model: passive_reader
+    unit_of_delivery: chapter
+    representation_units:
+    - prose narration
+    - scenes
+    - chapters
+    modulation_biases:
+    - focused escalation
+    - limited subplot spread
+    medium_failure_modes:
+    - novel-scale machinery crowds the shorter form
+  target_audience: adult
+  pov_type: third_person_limited_single
+  genre_contract_snapshot:
+    genre_id: mystery
+    display_name: Mystery
+    core_truth: The truth exists, can be discovered through logic, and has a cost.
+    audience_product: Intellectual satisfaction, epistemic certainty, revelation.
+    primary_excitement_beats:
+    - the crime or puzzle presented
+    - red herring or false lead
+    - key clue discovered
+    - the detective endangered or high stakes
+    - the final revelation or confrontation
+    required_tropes:
+    - clue logic
+    - clever deduction
+    - suspect pool
+    optional_tropes:
+    - noir detective
+    - locked room puzzle
+    - unreliable witness
+    forbidden_mismatches:
+    - no logical explanation
+    - unsolvable puzzle
+    - the real mystery is forgiving oneself
+    - random culprit introduced at the last minute without clues
+    common_failure_modes:
+    - The detective spends more time in therapy than investigating clues
+    - The puzzle is resolved by a magic coincidence rather than deduction
+    psychology_budget:
+      level: functional
+      reason: Mystery runs on clue logic, deduction, and final revelation. The detective
+        needs motivation clarity and sharp texture, but too much therapeutic wound
+        weakens the puzzle.
+      motivation_clarity: required
+      psychological_depth: optional
+      character_texture: encouraged
+    scope_profile:
+      natural_lengths:
+      - short_story
+      - novella
+      - novel
+      minimum_viable_length: short_story
+      default_length: novel
+      narrative_runway: medium
+      recommended_complexity: standard
+      mechanical_load: medium
+      worldbuilding_load: low
+      cast_load: medium
+      compression_strategies:
+      - Use a compact suspect pool.
+      - Limit clue logic to one central chain.
+      - Avoid parallel timelines unless length expands.
+      expansion_strategies:
+      - Add suspects, red herrings, procedural detail, or institutional coverup only
+        with more runway.
+      scope_failure_modes:
+      - Too many suspects for the chosen length.
+      - Layered clue logic has no room for fair setup and payoff.
+    setup_contract:
+      emotional_runway: medium
+      relationship_establishment: optional
+      baseline_world_establishment: required
+      minimum_setup_beats:
+      - Establish the detective's context or state of the world
+      - Introduce the victim or situation before the crime is discovered (or right
+        at the crime scene)
+      - Establish the legitimacy of the investigation
+      forbidden_shortcuts:
+      - Stating the crime's significance without showing why the community/victim
+        mattered
+      compression_strategies:
+      - Begin immediately at the crime scene and backfill the victim's ordinary bond
+        via physical clues
+    default_engine_biases:
+    - Deductive logic and plot progression are primary; interiority serves clue logic
+    recommended_subversions:
+    - The detective solves the mystery perfectly but the social/legal outcome is compromised
+  genre_overrides: {}
+structure:
+  estimated_chapters: 8
+  estimated_word_count: 35000
+  act_structure: three_act
+  max_pov_characters: 2
+  max_characters_total: 12
+  subplot_budget: 1
+  scope_contract:
+    recommended_complexity: standard
+    narrative_runway: medium
+    mechanical_load: medium
+    setting_footprint: null
+    timeframe: null
+    worldbuilding_load: low
+    cast_load: medium
+    trope_load: null
+    scope_notes:
+    - Auto-generated from Mystery contract.
+    - 'Natural lengths: short_story, novella, novel.'
+    scope_warnings: []
+story_engine:
+  main_thread:
+    type: main_plot
+    want:
+      author_text: "Inez wants to find the painted folding screen before the shared\
+        \ room\u2019s open evening and understand why its familiar image no longer\
+        \ fits together."
+      checkable_claims:
+      - "protagonist acts on desire: Inez wants to find the painted folding screen\
+        \ before the shared room\u2019s open\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    resistance:
+      author_text: The panels have been used apart, their backs bear as much history
+        as their painted fronts, and two residents have independent reasons to keep
+        the configurations they found useful.
+      checkable_claims:
+      - "resistance from: The panels have been used apart, their backs bear as much\u2026"
+      - "resistance from: two residents have independent reasons to keep the\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    conflict:
+      author_text: "Following hinge wear, pigment, light, and the panels\u2019 displaced\
+        \ shadows, Inez must reconstruct how the screen changed use without turning\
+        \ a practical disagreement into an accusation or demanding private explanations."
+      checkable_claims:
+      - "collision point emerges: Following hinge wear, pigment, light, and the panels\u2019\
+        \ displaced shadows, Inez\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    stakes:
+      author_text: A restoration to one original display could erase the successful
+        uses the neighbors discovered; keeping every panel apart could lose an image
+        and a shared pleasure that still matter.
+      checkable_claims:
+      - "external stakes are tested: A restoration to one original display could erase\
+        \ the successful uses the\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    change:
+      author_text: "Inez learns that fair evidence can explain a shared object\u2019\
+        s changed form without requiring one owner\u2019s single purpose to prevail;\
+        \ she helps the residents choose a repair that leaves more than one future\
+        \ possible."
+      checkable_claims:
+      - "protagonist undergoes transformation: Inez learns that fair evidence can\
+        \ explain a shared object\u2019s changed form\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    thematic_function: 'Explores the central question: Which physical traces allow
+      Inez to reconstruct the sequence without identifying a culprit?'
+  threads: []
+contract:
+  content_rating: R
+  explicit_violence: implied_only
+  explicit_sex: fade_to_black
+  profanity: moderate
+  on_page_torture: false
+  child_harm: false
+  mandatory_ending_tone: bittersweet
+  expected_elements: []
+  forbidden_tropes: []
+  rejected_outcomes: []
+  profile_emotional_targets: {}
+  custom_rules:
+  - A secret removal, theft, sabotage, or villainous caretaker.
+  - A puzzle resolved by asking Ren to verify a record or by inspecting a schedule.
+  - An argument settled because one resident's use is declared more important.
+  - A final repair that restores the screen so completely the neighbors' discoveries
+    disappear.
+  - Another rota/date/offer mystery; Book 6 closes that specific arc.
+  - A culprit-centered missing-object plot, which would violate the Series promise
+    and turn neighborly adaptation into wrongdoing.
+emotional_design:
+  overall_emotional_arc: A intimate arc focusing on curiosity.
+  per_act_tones:
+  - act_index: 1
+    label: Setup
+    tone: "Misreading: Establishing the initial situation and the core desire: Inez\
+      \ wants to find the painted folding screen before the\u2026."
+  - act_index: 2
+    label: Confrontation
+    tone: "Tactile investigation: Rising conflict driven by the core resistance: The\
+      \ panels have been used apart, their backs bear as much\u2026."
+  - act_index: 3
+    label: Resolution
+    tone: "Renewed possibility: The final confrontation, high stakes, and the ultimate\
+      \ transformation: Inez learns that fair evidence can explain a shared\u2026."
+characters:
+- name: Inez Vale
+  role: protagonist
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Commitment to search.
+  - at_percentage: 50
+    description: The point of no return.
+  - at_percentage: 75
+    description: The lowest ebb.
+  - at_percentage: 100
+    description: The final choice.
+  current_state:
+    location: start_location
+    physical: healthy
+    emotional: determined
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity: null
+  categorization: null
+- name: Culprit
+  role: antagonist
+  arc_type: flat
+  arc_start_percentage: 0
+  arc_end_percentage: 0
+  current_arc_percentage: 0
+  key_milestones: []
+  current_state:
+    location: start_location
+    physical: intact
+    emotional: unyielding
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity: null
+  categorization: null
+tension_waveform:
+  target_curve:
+  - chapter_index: 1
+    score: 3
+    label: opening
+  - chapter_index: 4
+    score: 7
+    label: midpoint
+  - chapter_index: 7
+    score: 9
+    label: climax
+  - chapter_index: 8
+    score: 5
+    label: coda
+  realized_scores: []
+theme:
+  central_question: Which physical traces allow Inez to reconstruct the sequence without
+    identifying a culprit?
+  thesis: "The pursuit of Inez wants to find the\u2026 leads to Following hinge wear,\u2026\
+    , resulting in Inez learns that fair\u2026."
+  motifs:
+  - clues
+  - secrets
+  - shadows
+profile_derivation: null
+identity_propagation:
+  outcomes:
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[0]
+    value: A secret removal, theft, sabotage, or villainous caretaker.
+    source: not_this[0]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[1]
+    value: A puzzle resolved by asking Ren to verify a record or by inspecting a schedule.
+    source: not_this[1]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[2]
+    value: An argument settled because one resident's use is declared more important.
+    source: not_this[2]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[3]
+    value: A final repair that restores the screen so completely the neighbors' discoveries
+      disappear.
+    source: not_this[3]
+    reason: null
+  - rule: identity.rejected_directions.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[4]
+    value: Another rota/date/offer mystery; Book 6 closes that specific arc.
+    source: rejected_directions[0]
+    reason: null
+  - rule: identity.rejected_directions.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[5]
+    value: A culprit-centered missing-object plot, which would violate the Series
+      promise and turn neighborly adaptation into wrongdoing.
+    source: rejected_directions[1]
+    reason: null
+  - rule: identity.naming.protagonist
+    classification: DIRECT_DETERMINISTIC
+    destination: characters[0].name
+    value: Inez Vale
+    source: characters[0].name
+    reason: null
+  - rule: identity.propagation.role_rule.ambiguous_subject
+    classification: BLOCKED_INSUFFICIENT_EXPLICIT_INPUT
+    destination: null
+    value: Mara Venn
+    source: characters[1].undergoes_central_change
+    reason: Multiple declared transformation subjects; no single unambiguous correspondence
+      exists (BLOCKED, no mutation).
+  - rule: identity.propagation.role_rule.ambiguous_subject
+    classification: BLOCKED_INSUFFICIENT_EXPLICIT_INPUT
+    destination: null
+    value: Tomas Bell
+    source: characters[2].undergoes_central_change
+    reason: Multiple declared transformation subjects; no single unambiguous correspondence
+      exists (BLOCKED, no mutation).
+structural_referents: []
+cartographer_model: null
+bard_model: null
+critic_model: null
