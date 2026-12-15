@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01-P50 integrated; current main `54b3a3df2f8ec1539b4f81d6a62b1af593e1df78`; executable product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01-P50 integrated; canonical main `7f8c4010cbb4e937246229181c9298959205ab20`; host-agent Chapter review and provisional Book III development integrated; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `54b3a3df2f8ec1539b4f81d6a62b1af593e1df78`; executable product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a` (no runtime-code change after #785; main adds later docs and working literary material)
+**Main reviewed for this reconciliation:** `7f8c4010cbb4e937246229181c9298959205ab20`; PR #792 runtime/evidence tree `d816c4678d05bdbed4021a46a02845197dc6ddff`; PR #794 provisional literary material is included in main.
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -19,7 +19,26 @@ PR [#782](https://github.com/ThorStarlord/auteur/pull/782), code candidate `54ce
 
 PR [#783](https://github.com/ThorStarlord/auteur/pull/783) retains a provisional *The Nine-Block Sun* exhibition scene in the existing Bearing Crown development resource. The scene explores Iria's deliberate, exhilarating public mastery while keeping Nemi's ambition and disappointment real and Tovan's professional future independent. An independent reader saw only the scene and found its win satisfying without making Nemi's loss a consolation; this was not a continuity review. The scene remains working prose: Nemi's specific desire is a new interpretation awaiting author selection, and no accepted Book/Series state was changed. PR #783 merged as canonical main `035d25714e000b5511ca5c4b268920464ad0435f`.
 
-**M6 standing:** remains open. The exact earlier M6 candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` is not an ancestor of current main `54b3a3df2f8ec1539b4f81d6a62b1af593e1df78`. PR #782 carries the selected source division and reviewed working Outline into Chapter-N planning/Scene projection; PR #785 carries that context into the Scene Realization request after native Chapter acceptance. Their focused owner-bound checks do not demonstrate an actual Observatory Chapter-N critic/review, Book reconciliation, or fresh-process re-entry. The retained Observatory snapshot is a Studio CanvasStore without an accepted native Beginner Project or Chapter I. This environment has neither an Anthropic nor OpenAI API key configured, so no product Chapter critic/provider was run and no results are fabricated. A faithful continuation requires valid predecessor decisions through the owners and an available critic. C1-C12 remain reconciled in the roadmap; M6 is not established.
+**M6 standing:** remains open. The exact earlier M6 candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` is not an ancestor of current main `7f8c4010cbb4e937246229181c9298959205ab20`; its claim is not transferred. PR #792 supplies an agent-first host route when configured-provider credentials are absent. A disposable copy of the retained accepted *Open Interval* Chapter was revised as an unaccepted candidate and reviewed by an actual Codex host response through the served prepare/response endpoints. The five critics returned three findings, including one error; fresh-process review showed them as `revision_required`, with the accepted final unchanged. The exact request, response, candidate, hashes, findings, and the discovered projection repair are retained in [the host-agent Chapter review record](docs/qualification-evidence/host-agent-chapter-review-20261215/). The historical project snapshot emitted its existing schema-v0 compatibility warning. This proves an operable review handoff and response path, not a completed Chapter lifecycle, accepted literary transformation, passing critic review, or configured-provider execution. PR #794 adds provisional Book III working scenes; they change no accepted narrative state and are not a completed Book.
+
+### Current C1-C12 reconciliation on canonical main
+
+| Obligation | Current standing and evidence limit |
+| --- | --- |
+| C1 - Entry and orientation | Partial: prior Studio/Beginner entry and source-selection journeys remain; no single complete source-grounded Chapter-to-Book re-entry was demonstrated here. |
+| C2 - Creative discovery | Partial: the retained default Discovery case remains bounded; the Open Interval revision began from existing prose, not a newly articulated desire. |
+| C3 - Contextual knowledge | Partial: earlier source-grounded pack composition remains; no specialist knowledge was selected and shown changing this review's artistic choice. |
+| C4 - Whole-work construction | Partial: retained completed Book journeys remain, but this increment did not carry selected Studio source through a whole native Book. |
+| C5 - Consequence-aware exploration | Partial: a source-bound ending revision candidate was staged; critics identified a tension-target mismatch and remaining repeated explanation, and it was not accepted. |
+| C6 - Literary realization and revision | Partial: actual host-agent critique ran against the exact revised candidate; findings were shown, but no author revision or acceptance followed. |
+| C7 - Book reconciliation | Retained bounded accepted multi-Chapter Book reconciliation/export journeys remain applicable to their named projects; no new reconciliation occurred in this increment. |
+| C8 - Persistent continuity | Partial: exact review request/result survived a fresh server process and remained bound to the same accepted source; the historic project snapshot is schema-v0 and this was not a full-project cold re-entry. |
+| C9 - Series development | Retained connected Book 3-6 evidence remains scoped to its recorded Series, with reconstructed early history in some replays; no new subsequent-Book intention was asserted. |
+| C10 - Authority and recovery | Partial: source hash and accepted-final snapshot were checked and preserved; no narrative acceptance occurred. |
+| C11 - Integrated author experience | Partial: served host-agent request, response, and fresh GET displayed the findings; the full Studio-to-Chapter-to-Book author journey remains open. |
+| C12 - Operable supported baseline | Partial: the merged code passed the focused suite and served local exercise; this is not full product qualification or release evidence. |
+
+The roadmap's original completion observations remain controlling. Reused evidence is not promoted beyond its recorded baseline or journey. C1-C12 are not jointly satisfied on one integrated support-envelope journey, so M6 is not established. The next useful responsibility is to connect actual author deliberation after source-bound review to the existing Chapter/Outline owners, while using the new host route for legitimate working drafts and keeping accepted predecessors untouched.
 
 ## 2026-12-15 Bearing Crown Book III working scene
 
