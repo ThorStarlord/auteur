@@ -1,7 +1,11 @@
 from __future__ import annotations
 
+import pytest
+
 from auteur.beginner.discovery import StoryDiscoveryRecommender, UnavailableDiscoveryRecommender
 from auteur.beginner.discovery_models import DiscoveryRecommendationStatus
+from auteur.beginner.literary_formalization import build_literary_source_manifest
+from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
 from auteur.llm import LLMRequest, RetriableError
 from tests.fixtures.beginner_hybrid_mystery import (
     HYBRID_ANALYSIS,
@@ -71,6 +75,208 @@ def test_design_context_carries_author_genre_guidance_without_accepting_it() -> 
     generation_request = client.calls[0]
     assert '"genre": "mystery"' in generation_request.system.casefold()
     assert "author-supplied guidance / not accepted identity" in generation_request.system.casefold()
+
+
+def test_literary_source_reading_separates_claim_types_and_requires_verbatim_sources() -> None:
+    import json
+
+    from auteur.beginner.discovery import _read_literary_source
+    from auteur.llm import LLMResponse
+
+    canvas = WorkingCanvas(
+        canvas_id="source-reading",
+        revision=2,
+        items=[
+            CanvasItem(
+                id="manuscript", kind="scene", title="Full manuscript",
+                content="Sorrel checks the old plate. The city remains unknown.",
+            )
+        ],
+        positions={"manuscript": CanvasPosition(x=0, y=0)},
+    )
+    source = build_literary_source_manifest(
+        canvas, expected_revision=2, item_ids=["manuscript"], scope="book"
+    )
+
+    class Reader:
+        request = None
+
+        def complete(self, request):
+            self.request = request
+            return LLMResponse(
+                text=json.dumps({
+                    "source_manifest_sha256": source.manifest_sha256,
+                    "explicit_meanings": [{
+                        "statement": "Sorrel examines an old plate.",
+                        "evidence": "Sorrel checks the old plate.",
+                        "source_item_ids": ["manuscript"],
+                    }],
+                    "supported_interpretations": [],
+                    "uncertain_inferences": [{
+                        "statement": "The city is not yet identified.",
+                        "evidence": "The city remains unknown.",
+                        "source_item_ids": ["manuscript"],
+                    }],
+                    "proposed_developments": [],
+                }), input_tokens=1, output_tokens=1,
+            )
+
+    reader = Reader()
+    result = _read_literary_source(
+        reader, premise="Keep the city unknown for now.", source=source
+    )
+
+    assert len(result.explicit_meanings) == 1
+    assert len(result.uncertain_inferences) == 1
+    assert result.supported_interpretations == ()
+    assert "Keep the city unknown for now." in reader.request.user
+    assert "The city remains unknown." in reader.request.user
+
+    from auteur.beginner.discovery_models import LiterarySourceClaim, LiterarySourceReading
+
+    malformed = LiterarySourceReading(
+        source_manifest_sha256=source.manifest_sha256,
+        explicit_meanings=(LiterarySourceClaim(
+            statement="Unsupported claim.", evidence="not in source",
+            source_item_ids=("manuscript",),
+        ),),
+    )
+    with pytest.raises(ValueError, match="quote a selected source verbatim"):
+        malformed.validate_against_sources({"manuscript": canvas.items[0].content})
+    with pytest.raises(ValueError, match="at most 1 item"):
+        LiterarySourceClaim(
+            statement="The same quote is attributed to two sections.",
+            evidence="The city remains unknown.",
+            source_item_ids=("manuscript", "another-section"),
+        )
+
+
+def test_source_grounded_discovery_keeps_snapshot_identity_when_provider_is_unavailable() -> None:
+    from auteur.beginner.discovery import StoryDiscoveryRecommender
+    from auteur.beginner.literary_formalization import build_literary_source_manifest
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
+
+    canvas = WorkingCanvas(
+        canvas_id="source-unavailable",
+        revision=1,
+        items=[CanvasItem(id="story", kind="scene", title="Story", content="A sourced literary work.")],
+        positions={"story": CanvasPosition(x=0, y=0)},
+    )
+    source = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["story"], scope="book"
+    )
+
+    result = StoryDiscoveryRecommender(client=AlwaysRetriableErrorClient()).recommend_from_literary_source(
+        premise="Preserve the work's open ending.",
+        analysis=HYBRID_ANALYSIS,
+        source=source,
+    )
+
+    assert result.status is DiscoveryRecommendationStatus.UNAVAILABLE
+    assert result.directions == ()
+    assert result.literary_source_manifest_sha256 == source.manifest_sha256
+
+
+def test_source_grounded_discovery_proposes_identity_from_reading_without_selecting_it(monkeypatch) -> None:
+    import json
+
+    import auteur.beginner.discovery as discovery
+    from auteur.beginner.discovery import StoryDiscoveryRecommender
+    from auteur.beginner.discovery_models import DiscoveryRecommendationStatus
+    from auteur.beginner.literary_formalization import build_literary_source_manifest
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
+    from auteur.cli_handlers import CandidateOutput, HandlerResult, RecommendOpenEndedData
+    from auteur.identity import BestBasis, StoryIdentity, StoryIdentityCandidate
+    from auteur.llm import LLMResponse
+
+    canvas = WorkingCanvas(
+        canvas_id="source-grounded",
+        revision=3,
+        items=[CanvasItem(
+            id="manuscript", kind="scene", title="V. The returning door",
+            content="The Gate remains a question; the station is not a restored route.",
+        )],
+        positions={"manuscript": CanvasPosition(x=0, y=0)},
+    )
+    source = build_literary_source_manifest(
+        canvas, expected_revision=3, item_ids=["manuscript"], scope="book"
+    )
+    reading_payload = {
+        "source_manifest_sha256": source.manifest_sha256,
+        "explicit_meanings": [{
+            "statement": "The Gate remains unresolved.",
+            "evidence": "The Gate remains a question",
+            "source_item_ids": ["manuscript"],
+        }],
+        "supported_interpretations": [],
+        "uncertain_inferences": [],
+        "proposed_developments": [],
+    }
+
+    class Reader:
+        def complete(self, request):
+            assert "The Gate remains a question" in request.user
+            return LLMResponse(text=json.dumps(reading_payload), input_tokens=1, output_tokens=1)
+
+    candidate_metadata = StoryIdentityCandidate(
+        candidate_id="candidate_1", path="", label="Faithful to source",
+        best_basis=BestBasis.FAITHFUL_TO_INPUT, lens="emotional_payoff",
+        lens_rationale="Preserve the source", recommendation_summary="The Gate remains a question.",
+        validation_status="valid", content_hash="sha256:" + "a" * 64,
+    )
+    identity = StoryIdentity.model_validate({
+        "title": "The Gate Remains a Question",
+        "core_answer": "Sorrel follows an archival lead that makes the lost capital more imaginable without proving its location or route.",
+        "story_type": {
+            "medium": "short_story", "mode": "adventure", "genre": "other",
+            "subgenres": [], "length_class": "short_story",
+        },
+        "target_experience": {
+            "primary": "wonder", "progression": "expectation to uncertainty to wonder", "avoid": [],
+        },
+        "central_engine": {
+            "want": "Understand what the new Gate name contributes to the search.",
+            "resistance": "The surviving records cannot verify a location or usable route.",
+            "conflict": "The desire for a destination meets careful but incomplete evidence.",
+            "stakes": "Whether the search expands into a credible possibility or a false certainty.",
+            "change": "Sorrel carries forward a richer question while leaving the capital unresolved.",
+        },
+        "recommendation_mode": "open_ended",
+        "best_basis": "faithful_to_input",
+        "open_questions": ["Where was the Gate of Blue Rain?", "Does a usable route remain?"],
+    })
+    output = CandidateOutput(
+        candidate_id="candidate_1", yaml_content="title: source-grounded",
+        identity=identity, candidate=candidate_metadata,
+    )
+    payload = RecommendOpenEndedData(
+        candidates=[output], rec_set=None, comparison_lines=[]
+    )
+    generation_context = {}
+
+    def generate(**kwargs):
+        generation_context.update(kwargs)
+        return HandlerResult.success(payload)
+
+    monkeypatch.setattr(discovery, "handle_identity_recommend", generate)
+
+    result = StoryDiscoveryRecommender(client=Reader()).recommend_from_literary_source(
+        premise="Preserve the unresolved Gate and the finite undertaking.",
+        analysis=HYBRID_ANALYSIS,
+        source=source,
+    )
+
+    assert result.status is DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE
+    assert result.recommended_direction_id is None
+    assert result.selected_direction_id is None
+    assert result.literary_source_manifest_sha256 == source.manifest_sha256
+    assert result.literary_source_reading.explicit_meanings[0].evidence == "The Gate remains a question"
+    assert result.directions[0].identity_candidate is identity
+    context = generation_context["design_context"]["literary_source_reading"]
+    assert context["source_manifest_sha256"] == source.manifest_sha256
+    assert "The Gate remains a question" in json.dumps(context)
+    assert generation_context["premise_text"] == "Preserve the unresolved Gate and the finite undertaking."
+    assert generation_context["discovery_lenses"] == ["faithful_to_input"]
 
 
 def test_deterministic_discovery_offers_distinct_directions_without_a_recommendation() -> None:

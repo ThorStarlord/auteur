@@ -16,6 +16,7 @@ from auteur.identity import (
     StoryType,
 )
 from auteur.llm import LLMClient, RetriableError
+from auteur.llm import LLMRequest
 from auteur.story_discovery_recommend import recommend_candidate_outputs
 
 from .architecture_analysis import analysis_basis_fingerprint
@@ -31,13 +32,16 @@ from .discovery_models import (
     DiscoveryDirection,
     DiscoveryRecommendation,
     DiscoveryRecommendationStatus,
+    LiterarySourceReading,
 )
+from .literary_formalization import LiterarySourceManifest
 
 
 def discovery_basis_fingerprint(
     analysis: NarrativeArchitectureAnalysis,
     composition: WorkingComposition | None,
     guidance_genre: str | None = None,
+    literary_source_sha256: str | None = None,
 ) -> str:
     """Fingerprint only material inputs that may change Discovery guidance."""
     dimensions = []
@@ -65,6 +69,7 @@ def discovery_basis_fingerprint(
         "analysis_id": analysis.analysis_id,
         "analysis_basis": analysis_basis_fingerprint(analysis),
         "guidance_genre": guidance_genre,
+        "literary_source_sha256": literary_source_sha256,
         "dimensions": dimensions,
     }
     encoded = json.dumps(
@@ -206,6 +211,51 @@ def _recommendation_id(
     return f"discovery:{digest}"
 
 
+def _read_literary_source(
+    client: LLMClient,
+    *,
+    premise: str,
+    source: LiterarySourceManifest,
+) -> LiterarySourceReading:
+    source_text = {
+        item.item_id: item.canvas_item.content for item in source.items
+    }
+    request = LLMRequest(
+        system=(
+            "You are a literary reader preparing a working interpretation for an author. "
+            "Return one JSON object with four arrays: explicit_meanings, supported_interpretations, "
+            "uncertain_inferences, proposed_developments. Each claim has statement, evidence, "
+            "source_item_ids. Evidence must be an exact contiguous quotation from one cited item. "
+            "Explicit meaning is directly established by the prose. Supported interpretation is "
+            "a defensible reading, not a fact. Uncertain inference must say what remains unknown. "
+            "Proposed development is new and must not be attributed to the manuscript or author. "
+            "Preserve distinct character purposes and open questions. Do not summarize, extract a "
+            "cast list, resolve ambiguity, or prescribe a plot. Empty arrays are acceptable."
+        ),
+        user=json.dumps(
+            {
+                "author_intention": premise,
+                "source_manifest_sha256": source.manifest_sha256,
+                "selected_source_items": [
+                    {"item_id": item.item_id, "title": item.canvas_item.title, "content": item.canvas_item.content}
+                    for item in source.items
+                ],
+            },
+            ensure_ascii=False,
+        ),
+        max_tokens=2500,
+        temperature=0.2,
+    )
+    raw = client.complete(request).text.strip()
+    if raw.startswith("```"):
+        raw = raw.removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+    reading = LiterarySourceReading.model_validate_json(raw)
+    if reading.source_manifest_sha256 != source.manifest_sha256:
+        raise ValueError("literary reading refers to a different source snapshot")
+    reading.validate_against_sources(source_text)
+    return reading
+
+
 class StoryDiscoveryRecommender:
     """Reuse Story Discovery search and judgment without writing files or canon."""
 
@@ -214,6 +264,102 @@ class StoryDiscoveryRecommender:
             raise ValueError("beginner Discovery requires at least two requested candidates")
         self.client = client
         self.requested_candidates = requested_candidates
+
+    def recommend_from_literary_source(
+        self,
+        *,
+        premise: str,
+        analysis: NarrativeArchitectureAnalysis,
+        source: LiterarySourceManifest,
+        composition: WorkingComposition | None = None,
+        guidance_genre: str | None = None,
+    ) -> DiscoveryRecommendation:
+        """Prepare one source-grounded Identity direction without auto-selecting it."""
+        basis = discovery_basis_fingerprint(
+            analysis, composition, guidance_genre, source.manifest_sha256
+        )
+        reading: LiterarySourceReading | None = None
+        try:
+            reading = _read_literary_source(
+                self.client, premise=premise, source=source
+            )
+            context = _design_context(analysis, guidance_genre)
+            context["literary_source_reading"] = {
+                "authority": "WORKING INTERPRETATION / NOT ACCEPTED IDENTITY",
+                "source_manifest_sha256": source.manifest_sha256,
+                "explicit_meanings": [item.model_dump(mode="json") for item in reading.explicit_meanings],
+                "supported_interpretations": [item.model_dump(mode="json") for item in reading.supported_interpretations],
+                "uncertain_inferences": [item.model_dump(mode="json") for item in reading.uncertain_inferences],
+                "proposed_developments": [item.model_dump(mode="json") for item in reading.proposed_developments],
+                "current_working_composition": [
+                    {
+                        "category": dimension.category.value,
+                        "label": dimension.label,
+                        "status": dimension.status.value,
+                        "author_rationale": dimension.author_rationale,
+                    }
+                    for dimension in (composition.dimensions if composition is not None else ())
+                    if dimension.activation.value == "ACTIVE"
+                ],
+                "instruction": (
+                    "Compose one faithful working StoryIdentity for the existing undertaking. "
+                    "Preserve explicit meanings and distinguish interpretation from uncertainty. "
+                    "Do not turn proposed developments into facts, enlarge the literary scope, or "
+                    "invent a new ending. Leave unresolved meanings open in open_questions."
+                ),
+            }
+            result = handle_identity_recommend(
+                client=self.client,
+                premise_text=premise,
+                recommend_mode="open_ended",
+                candidates_count=1,
+                discovery_lenses=["faithful_to_input"],
+                strict_candidate_count=True,
+                design_context=context,
+            )
+        except (RetriableError, ValueError):
+            result = None
+
+        if result is None or not result.is_success or not isinstance(result.data, RecommendOpenEndedData) or not result.data.candidates:
+            return DiscoveryRecommendation(
+                recommendation_id=f"discovery:unavailable:{basis[:16]}",
+                source_analysis_id=analysis.analysis_id,
+                source_basis_fingerprint=basis,
+                status=DiscoveryRecommendationStatus.UNAVAILABLE,
+                recommended_direction_id=None,
+                rationale="Source-grounded Identity preparation is temporarily unavailable; the selected source remains preserved.",
+                directions=(),
+                literary_source_manifest_sha256=source.manifest_sha256,
+                literary_source_reading=reading,
+            )
+
+        candidate = result.data.candidates[0]
+        direction = DiscoveryDirection(
+            direction_id=f"direction:{candidate.candidate_id}",
+            title=candidate.identity.title,
+            summary=candidate.identity.core_answer,
+            identity_candidate=candidate.identity,
+            architecture_summary=_architecture_summary(analysis),
+            tradeoffs=tuple(candidate.candidate.tradeoffs),
+            risks=tuple(candidate.candidate.risks),
+            source_analysis_id=analysis.analysis_id,
+            source_component_ids=tuple(item.component_id for item in analysis.components),
+        )
+        return DiscoveryRecommendation(
+            recommendation_id=_recommendation_id(basis, (direction,), None),
+            source_analysis_id=analysis.analysis_id,
+            source_basis_fingerprint=basis,
+            status=DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE,
+            recommended_direction_id=None,
+            rationale=(
+                "A source-grounded Story Identity proposal is ready for author review. "
+                "The reading below separates what the manuscript states from interpretation, "
+                "uncertainty, and newly proposed development. Nothing has been accepted."
+            ),
+            directions=(direction,),
+            literary_source_manifest_sha256=source.manifest_sha256,
+            literary_source_reading=reading,
+        )
 
     def recommend(
         self,

@@ -850,11 +850,18 @@ class BeginnerWorkspaceApplication:
             intent = existing_receipt.operation_intent or {}
             session = self.session_store.load()
             recommendation = session.discovery_recommendation
+            recovered_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
+            recovered_source_digest = (
+                recovered_source.manifest_sha256 if recovered_source is not None else None
+            )
             if (
                 intent.get("operation") == "continue_from_architecture"
                 and recommendation is not None
                 and recommendation.source_analysis_id == intent.get("source_analysis_id")
                 and recommendation.source_basis_fingerprint == intent.get("discovery_basis_fingerprint")
+                and intent.get("literary_source_sha256") == recovered_source_digest
             ):
                 result = cast(
                     JsonValue,
@@ -887,10 +894,15 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "architecture analysis is stale; reanalyze the premise before continuing"
             )
+        literary_source = load_literary_source(
+            self.session_store.workspace_root, self.workspace_id
+        )
+        source_digest = literary_source.manifest_sha256 if literary_source else None
         basis = discovery_basis_fingerprint(
             analysis,
             session.working_composition,
             session.guidance_genre,
+            source_digest,
         )
         operation_payload = {
             "operation": "continue_from_architecture",
@@ -898,6 +910,7 @@ class BeginnerWorkspaceApplication:
             "source_analysis_id": analysis.analysis_id,
             "analysis_basis_fingerprint": analysis_basis_fingerprint(analysis),
             "discovery_basis_fingerprint": basis,
+            "literary_source_sha256": source_digest,
             "expected_session_version": expected_session_version,
         }
         encoded_operation = json.dumps(
@@ -924,13 +937,37 @@ class BeginnerWorkspaceApplication:
         if session.discovery_recommendation is not None:
             recommendation = session.discovery_recommendation
         else:
-            recommendation = self.discovery_recommender.recommend(
-                premise=session.premise,
-                analysis=analysis,
-                guidance_genre=session.guidance_genre,
+            source_recommender = getattr(
+                self.discovery_recommender, "recommend_from_literary_source", None
             )
+            if literary_source is not None:
+                if source_recommender is None:
+                    recommendation = UnavailableDiscoveryRecommender(
+                        "This configured Discovery provider cannot yet interpret selected literary sources."
+                    ).recommend(
+                        premise=session.premise,
+                        analysis=analysis,
+                        guidance_genre=session.guidance_genre,
+                    )
+                else:
+                    recommendation = source_recommender(
+                        premise=session.premise,
+                        analysis=analysis,
+                        source=literary_source,
+                        composition=session.working_composition,
+                        guidance_genre=session.guidance_genre,
+                    )
+            else:
+                recommendation = self.discovery_recommender.recommend(
+                    premise=session.premise,
+                    analysis=analysis,
+                    guidance_genre=session.guidance_genre,
+                )
             recommendation = recommendation.model_copy(
-                update={"source_basis_fingerprint": basis}
+                update={
+                    "source_basis_fingerprint": basis,
+                    "literary_source_manifest_sha256": source_digest,
+                }
             )
             pending_supersedes = self._journey.get("pending_discovery_supersedes")
             if isinstance(pending_supersedes, str) and pending_supersedes:
@@ -1443,6 +1480,11 @@ class BeginnerWorkspaceApplication:
         recommendation = session.discovery_recommendation
         if recommendation is None or recommendation.status is DiscoveryRecommendationStatus.UNAVAILABLE:
             raise BeginnerWorkspaceError("no current rich Discovery direction is available")
+        current_source = load_literary_source(
+            self.session_store.workspace_root, self.workspace_id
+        )
+        if current_source is not None:
+            self._validate_source_reading(recommendation, current_source)
         try:
             recommendation.direction(direction_id)
         except KeyError as exc:
@@ -2772,15 +2814,23 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "Discovery recommendation does not match the current interpretation"
             )
+        literary_source = load_literary_source(
+            self.session_store.workspace_root, self.workspace_id
+        )
+        source_digest = literary_source.manifest_sha256 if literary_source else None
         current_discovery_basis = discovery_basis_fingerprint(
             analysis,
             session.working_composition,
             session.guidance_genre,
+            source_digest,
         )
         if recommendation.source_basis_fingerprint != current_discovery_basis:
             raise BeginnerWorkspaceError(
                 "discovery recommendation is stale; regenerate Discovery before accepting"
             )
+        reading = recommendation.literary_source_reading
+        if literary_source is not None:
+            self._validate_source_reading(recommendation, literary_source)
         if recommendation.selected_direction_id is None:
             raise BeginnerWorkspaceError("select a Story Discovery direction before accepting it")
         try:
@@ -2798,6 +2848,10 @@ class BeginnerWorkspaceApplication:
             {
                 "direction_id": direction.direction_id,
                 "source_analysis_id": analysis.analysis_id,
+                "source_manifest_sha256": source_digest,
+                "literary_source_reading": (
+                    reading.model_dump(mode="json") if reading is not None else None
+                ),
                 "identity_candidate": direction.identity_candidate.model_dump(mode="json"),
             },
             sort_keys=True,
@@ -2941,7 +2995,31 @@ class BeginnerWorkspaceApplication:
             expected_session_version=expected_session_version,
             command_id=command_id,
         )
-        active_composition = self._active_working_composition(self.session_store.load())
+        acceptance_session = self.session_store.load()
+        literary_source = load_literary_source(
+            self.session_store.workspace_root, self.workspace_id
+        )
+        source_reading = (
+            acceptance_session.discovery_recommendation.literary_source_reading
+            if acceptance_session.discovery_recommendation is not None else None
+        )
+        source_bound_digest = (
+            acceptance_session.discovery_recommendation.literary_source_manifest_sha256
+            if acceptance_session.discovery_recommendation is not None else None
+        )
+        if source_bound_digest is not None and literary_source is None:
+            raise BeginnerWorkspaceError(
+                "cannot accept Story Identity because its source snapshot is unavailable"
+            )
+        if literary_source is not None:
+            if acceptance_session.discovery_recommendation is None:
+                raise BeginnerWorkspaceError(
+                    "cannot accept Story Identity without its source-grounded Discovery"
+                )
+            self._validate_source_reading(
+                acceptance_session.discovery_recommendation, literary_source
+            )
+        active_composition = self._active_working_composition(acceptance_session)
         accepted_mappings = []
         for mapping in preview.mapping_records:
             record = mapping.model_dump(mode="json")
@@ -2967,6 +3045,16 @@ class BeginnerWorkspaceApplication:
                 for item in (active_composition.unmapped_remainders if active_composition is not None else ())
             ],
             "semantic_changes": [change.model_dump(mode="json") for change in preview.semantic_changes],
+            "literary_source": (
+                {
+                    "manifest_sha256": literary_source.manifest_sha256,
+                    "canvas_id": literary_source.canvas_id,
+                    "canvas_revision": literary_source.canvas_revision,
+                    "scope": literary_source.scope,
+                    "reading": source_reading.model_dump(mode="json"),
+                }
+                if literary_source is not None and source_reading is not None else None
+            ),
         }
         candidate_digest = hashlib.sha256(
             preview.candidate_identity.model_dump_json().encode("utf-8")
@@ -4155,6 +4243,26 @@ class BeginnerWorkspaceApplication:
             ).identity_candidate
         except KeyError:
             return None
+
+    @staticmethod
+    def _validate_source_reading(
+        recommendation, source: LiterarySourceManifest
+    ) -> None:
+        reading = recommendation.literary_source_reading
+        if (
+            recommendation.literary_source_manifest_sha256 != source.manifest_sha256
+            or reading is None
+            or reading.source_manifest_sha256 != source.manifest_sha256
+        ):
+            raise BeginnerWorkspaceError(
+                "source-grounded Discovery is stale; reread the selected literary snapshot"
+            )
+        try:
+            reading.validate_against_sources(
+                {item.item_id: item.canvas_item.content for item in source.items}
+            )
+        except ValueError as exc:
+            raise BeginnerWorkspaceError(f"invalid source-grounded Discovery: {exc}") from exc
 
     def _refresh_composition(
         self,
