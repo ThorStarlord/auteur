@@ -77,6 +77,34 @@ def test_review_candidate_runs_existing_critics_and_records_exact_fresh_artifact
     assert review.review_action_ready is False
 
 
+def test_review_candidate_allows_older_retained_draft_versions(tmp_path: Path) -> None:
+    project, draft_v1 = _candidate_project(tmp_path)
+    draft_v2 = project.write_draft(1, 2, "Mara revisits the clue without claiming what it proved.")
+    (project.chapter_dir(1) / "draft_v2.meta.json").write_text(
+        json.dumps({
+            "candidate_sha256": hashlib.sha256(draft_v2.read_bytes()).hexdigest(),
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(project.path, 1),
+            "status": "working",
+        }),
+        encoding="utf-8",
+    )
+
+    result = review_candidate_chapter(
+        project.path,
+        1,
+        draft_version=2,
+        candidate_sha256=hashlib.sha256(draft_v2.read_bytes()).hexdigest(),
+        llm=_review_client(),
+    )
+
+    assert draft_v1.is_file()
+    assert result.draft_path == draft_v2
+    assert result.report.passed is True
+    metadata = json.loads((project.chapter_dir(1) / "draft_v2.meta.json").read_text(encoding="utf-8"))
+    assert metadata["reviewed_candidate_sha256"] == hashlib.sha256(draft_v2.read_bytes()).hexdigest()
+    assert metadata["validation_artifact"] == "validation_v2.json"
+
+
 def test_review_candidate_rejects_stale_hash_before_provider_calls(tmp_path: Path) -> None:
     project, _draft = _candidate_project(tmp_path)
     client = _review_client()
@@ -132,6 +160,78 @@ def test_review_candidate_reuses_existing_matching_report_without_second_provide
     assert len(client.calls) == 5
 
 
+def test_review_recovers_report_written_before_review_marker(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import auteur.beginner.drafting as drafting
+
+    project, draft = _candidate_project(tmp_path)
+    candidate_sha = hashlib.sha256(draft.read_bytes()).hexdigest()
+    client = _review_client()
+    write_json = drafting._write_json_atomic
+    interrupted = False
+
+    def interrupt_after_report(path: Path, payload: dict) -> None:
+        nonlocal interrupted
+        write_json(path, payload)
+        if path.name == "validation_v1.json" and not interrupted:
+            interrupted = True
+            raise OSError("simulated interruption after validation write")
+
+    monkeypatch.setattr(drafting, "_write_json_atomic", interrupt_after_report)
+    with pytest.raises(OSError, match="simulated interruption"):
+        review_candidate_chapter(
+            project.path, 1, draft_version=1, candidate_sha256=candidate_sha, llm=client
+        )
+    metadata_path = project.chapter_dir(1) / "draft_v1.meta.json"
+    assert "reviewed_candidate_sha256" not in json.loads(metadata_path.read_text(encoding="utf-8"))
+
+    result = review_candidate_chapter(
+        project.path, 1, draft_version=1, candidate_sha256=candidate_sha, llm=client
+    )
+
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    assert result.reused is False
+    assert len(client.calls) == 10
+    assert metadata["reviewed_candidate_sha256"] == candidate_sha
+    assert metadata["validation_artifact"] == "validation_v1.json"
+
+
+def test_source_change_during_review_persistence_is_projected_stale(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import auteur.beginner.drafting as drafting
+
+    project, draft = _candidate_project(tmp_path)
+    candidate_sha = hashlib.sha256(draft.read_bytes()).hexdigest()
+    outline_path = project.chapter_dir(1) / "outline.yaml"
+    original_outline = outline_path.read_bytes()
+    original_write = drafting._write_json_atomic
+    changed = False
+
+    def change_source_after_report(path: Path, payload: dict) -> None:
+        nonlocal changed
+        original_write(path, payload)
+        if path.name == "validation_v1.json" and not changed:
+            changed = True
+            outline_path.write_bytes(original_outline + b"\n# changed during persistence\n")
+
+    monkeypatch.setattr(drafting, "_write_json_atomic", change_source_after_report)
+    with pytest.raises(RuntimeError, match="changed while its review was being saved"):
+        review_candidate_chapter(
+            project.path,
+            1,
+            draft_version=1,
+            candidate_sha256=candidate_sha,
+            llm=_review_client(),
+        )
+
+    review = project_draft_review(project.path, 1)
+    assert review.stale is True
+    assert review.review_available is False
+    metadata = json.loads((project.chapter_dir(1) / "draft_v1.meta.json").read_text(encoding="utf-8"))
+    assert metadata["reviewed_candidate_sha256"] == candidate_sha
+    assert metadata["reviewed_upstream_fingerprint"] != chapter_review_upstream_fingerprint(project.path, 1)
+
+
 def test_review_candidate_becomes_stale_when_upstream_outline_changes(tmp_path: Path) -> None:
     project, draft = _candidate_project(tmp_path)
     client = _review_client()
@@ -153,7 +253,7 @@ def test_review_candidate_becomes_stale_when_upstream_outline_changes(tmp_path: 
 
 
 
-@pytest.mark.parametrize("mutation", ["replace", "newer", "accept"])
+@pytest.mark.parametrize("mutation", ["replace", "newer", "accept", "source"])
 def test_review_discards_results_when_candidate_changes_during_critics(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, mutation: str
 ) -> None:
@@ -167,8 +267,11 @@ def test_review_discards_results_when_candidate_changes_during_critics(
             draft.write_text("New prose arrived during review.", encoding="utf-8")
         elif mutation == "newer":
             project.write_draft(1, 2, "A newer draft arrived during review.")
-        else:
+        elif mutation == "accept":
             (project.chapter_dir(1) / "final.md").write_bytes(draft.read_bytes())
+        else:
+            outline = project.chapter_dir(1) / "outline.yaml"
+            outline.write_text(outline.read_text(encoding="utf-8") + "\n# changed during review\n", encoding="utf-8")
         return drafting.ValidationReport(chapter_index=1, iteration=1, passed=True, findings=[])
 
     monkeypatch.setattr(drafting, "_run_critics_via_runtime", mutate)

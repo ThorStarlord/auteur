@@ -157,7 +157,8 @@ def _draft_candidate_chapter_locked(
     project_root = Path(project_root)
     project = _project_for_candidate(project_root)
     outline = outline_from_accepted_continuation(continuation)
-    project.write_outline(1, outline)
+    with _FilesystemLock(project_root / ".auteur" / "beginner" / "chapter-review.lock"):
+        project.write_outline(1, outline)
 
     receipt_path = project_root / ".auteur" / "beginner" / "drafting" / f"{command_id}.json"
     receipt: dict[str, Any] | None = None
@@ -211,21 +212,23 @@ def _draft_candidate_chapter_locked(
             prior_draft=prior_draft,
             findings=prior_findings,
         )
-        project.write_draft(1, version, prose)
+    with _FilesystemLock(project_root / ".auteur" / "beginner" / "chapter-review.lock"):
+        if not draft_path.is_file():
+            project.write_draft(1, version, prose)
 
-    meta_path = chapter_dir / f"{draft_path.stem}.meta.json"
-    from .post_draft import chapter_review_upstream_fingerprint
+        meta_path = chapter_dir / f"{draft_path.stem}.meta.json"
+        from .post_draft import chapter_review_upstream_fingerprint
 
-    upstream_fingerprint = chapter_review_upstream_fingerprint(project_root, 1)
-    _write_json_atomic(
-        meta_path,
-        {
-            "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
-            "upstream_fingerprint": upstream_fingerprint,
-            "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
-            "status": "validation_pending",
-        },
-    )
+        upstream_fingerprint = chapter_review_upstream_fingerprint(project_root, 1)
+        _write_json_atomic(
+            meta_path,
+            {
+                "candidate_sha256": hashlib.sha256(draft_path.read_bytes()).hexdigest(),
+                "upstream_fingerprint": upstream_fingerprint,
+                "planning_fingerprint": continuation.draft_handoff.source_fingerprint,
+                "status": "validation_pending",
+            },
+        )
 
     reviewed_bytes = draft_path.read_bytes()
     reviewed_sha256 = hashlib.sha256(reviewed_bytes).hexdigest()
@@ -291,7 +294,8 @@ def _review_candidate_chapter_locked(
     if current_candidate_sha != candidate_sha256:
         raise ValueError("Chapter draft candidate changed; reload its current review before retrying")
     final_path = chapter_dir / "final.md"
-    if final_path.is_file() and final_path.read_bytes() == draft_bytes:
+    initial_final_bytes = final_path.read_bytes() if final_path.is_file() else None
+    if initial_final_bytes == draft_bytes:
         raise ValueError("the latest Chapter draft is already accepted")
 
     metadata_path = draft_path.with_suffix(".meta.json")
@@ -343,10 +347,14 @@ def _review_candidate_chapter_locked(
 
     with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
         latest_metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        latest_drafts = sorted(chapter_dir.glob("draft_v*.md"), key=_draft_version)
+        current_final_bytes = final_path.read_bytes() if final_path.is_file() else None
         if (
             hashlib.sha256(draft_path.read_bytes()).hexdigest() != current_candidate_sha
-            or any(path != draft_path for path in chapter_dir.glob("draft_v*.md"))
-            or (final_path.is_file() and final_path.read_bytes() == draft_bytes)
+            or not latest_drafts
+            or latest_drafts[-1] != draft_path
+            or current_final_bytes != initial_final_bytes
+            or current_final_bytes == draft_bytes
             or chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint
             or not isinstance(latest_metadata, dict)
             or latest_metadata.get("candidate_sha256") != current_candidate_sha
@@ -383,6 +391,8 @@ def _review_candidate_chapter_locked(
                 "status": "validated",
             },
         )
+        if chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint:
+            raise RuntimeError("Chapter or story context changed while its review was being saved")
     return CandidateReviewResult(
         chapter_index, draft_version, draft_path, validation_path,
         current_candidate_sha, report, False,
