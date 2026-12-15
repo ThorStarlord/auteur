@@ -133,3 +133,11 @@ The next try went wrong. The body disappeared into the bright seam. He lowered t
 That was enough for the afternoon.
 
 The old cutout remained in his pocket. Tomas unfolded the square, studied the main crease along one wing, then folded it back along the same line. The bird came from the paper without a cut; that wing could still open or close. Tomorrow he might find a better angle, or discover that the small image had already said what he wanted. He left the screen in its uneven light and carried the folded square with him.
+
+## Subsequent working scene
+
+The next Inez scene, **The Range of the Hinge**, was drafted from the exact Quick Draft request bound to *The Room at Four* at Canvas revision 27, then revised through Quick Draft save and retained byte for byte in Canvas revision 30. Its full final text is in [inez-hinge-range.md](inez-hinge-range.md); the exact request, response, and revision history are in [studio-state/quick-draft-inez-hinge-range](studio-state/quick-draft-inez-hinge-range/). It remains working, noncanonical prose.
+
+## Following Inez scene
+
+[The River at Another Angle](inez-river-angle.md) is a source-bound Quick Draft response to request `quick-20261215T231850169776Z-f3d3a42a:fe018f43a741334a`, grounded in the exact preceding Inez scene. It remains a working, unreviewed draft.
