@@ -1,6 +1,6 @@
 # Tomas Realization and working prose continuation
 
-This continuation preserves a later working state of the same disposable Studio Canvas. It does not change the Story Identity, accept a Chapter, create a native Book, or claim Chapter critic execution. The exact Canvas revision 30 is in [studio-state/canvas-revision-30.json](studio-state/canvas-revision-30.json); [working-scenes.md](working-scenes.md) preserves the earlier scenes and [The Range of the Hinge](inez-hinge-range.md) is the latest working scene.
+This continuation preserves the working Story Realization and Quick Draft state as of Canvas revision 30. The latest Canvas is revision 32 in [studio-state/canvas-revision-32.json](studio-state/canvas-revision-32.json), and [The River at Another Angle](inez-river-angle.md) is the latest working scene. Neither state changes accepted Story Identity, accepts a Chapter, creates a native Book, or claims Chapter critic execution.
 
 ## Request identity reconciliation
 
@@ -31,7 +31,7 @@ The exact Inez Quick Draft request, response, scaffold, final draft, and two sup
 
 An independent reader caught that the first draft incorrectly said Tomas moved the screen during his fold-only experiment, contrary to the prior scene. The author revised the timeline: Tomas's relevant panel adjustment occurred in *The Room at Four*; he left the panel still while testing the fold. A second reading then caught a morning-light line that implied a future return after the scene had been reset to the morning. The author changed it to describe the light in the current scene. After the final author edit, the Canvas item was refreshed through its owner so its exact content, including original line endings, matches the current Quick Draft candidate byte for byte. The final 1,146-word draft remains `draft_ready`, `not_reviewed`, and `accepted: false`; it has not received Chapter critic execution. The author saved it to working Canvas item `inez-hinge-range` at revision 30.
 
-A source-bound workspace was formed from the earlier revision-27 source snapshot, not revision 30. Its exact manifest and session are retained in [studio-state/source-bound-workspace-v27](studio-state/source-bound-workspace-v27/). The deterministic fallback returned no literary-source reading or Discovery directions, so no Identity, Structure, or Outline decision followed. The newer Inez scene remains preserved in the Studio Canvas and is not claimed as included in the revision-27 Project snapshot.
+A source-bound workspace was formed from the earlier revision-27 source snapshot, not later Canvas revisions 30 or 32. Its exact manifest and session are retained in [studio-state/source-bound-workspace-v27](studio-state/source-bound-workspace-v27/). The deterministic fallback returned no literary-source reading or Discovery directions, so no Identity, Structure, or Outline decision followed. The later Inez scenes remain preserved in the Studio Canvas and are not claimed as included in the revision-27 Project snapshot.
 
 ## Current developmental meaning
 
