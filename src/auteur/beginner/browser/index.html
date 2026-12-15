@@ -27,6 +27,21 @@
       <form id="new-story-form" class="new-story-form">
         <label for="new-story-premise">Your story idea</label>
         <textarea id="new-story-premise" rows="7" required placeholder="A young superhero begins noticing strange inconsistencies around the people closest to him..."></textarea>
+        <section id="studio-source-picker" class="quick-draft-entry" aria-label="Continue Studio material" hidden>
+          <p><strong>Continue this work into a Project</strong></p>
+          <p class="hint">Choose the working scope and exact Studio items to carry forward. The Project preserves them as working sources; it does not infer or accept Story Identity or Structure here. Select at most 25 items and 20,000 characters total.</p>
+          <p id="studio-source-revision" class="hint"></p>
+          <label for="formalization-scope">Intended scope</label>
+          <select id="formalization-scope" required>
+            <option value="" disabled selected>Choose the undertaking's scope</option>
+            <option value="book">Book</option>
+            <option value="series">Series</option>
+            <option value="universe">Universe</option>
+            <option value="chapter">Chapter</option>
+            <option value="scene">Scene</option>
+          </select>
+          <div id="studio-source-options" aria-label="Available Studio sources"></div>
+        </section>
         <button type="submit" class="continue-button">Explore this story →</button>
         <div class="quick-draft-entry">
           <p><strong>Want to write before planning?</strong></p>
@@ -120,6 +135,11 @@
 
     <main class="workspace-main">
       <p id="status-line" role="status" aria-live="polite" class="status-line"></p>
+      <details id="literary-source-context" class="quick-draft-handoff" hidden>
+        <summary>Working sources carried from Studio</summary>
+        <p id="literary-source-summary" class="hint"></p>
+        <div id="literary-source-items"></div>
+      </details>
 
       <div class="workspace-columns">
         <section id="decision-workspace" class="decision-workspace" aria-label="Current story work">

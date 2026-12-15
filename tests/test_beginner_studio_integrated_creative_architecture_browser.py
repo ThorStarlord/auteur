@@ -347,3 +347,158 @@ def test_canvas_without_saved_story_vision_does_not_create_workspace(tmp_path, b
         page.close()
         server.stop()
         thread.join(timeout=5)
+
+
+def test_studio_material_forms_a_source_bound_working_project_and_resumes(tmp_path, browser):
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition
+
+    store = working_store(tmp_path, "A finite story about a crossing.")
+    canvas = store.load()
+    store.apply(
+        "create-item",
+        expected_revision=canvas.revision,
+        command_id="add-observatory-chapter",
+        payload={
+            "item": CanvasItem(
+                id="movement-one", kind="scene", title="I. The blue thread",
+                content="At the threshold, Sorrel discovers a blue thread and cannot tell whether it is a map or a remnant.",
+                scene_intent="Preserve wonder without proving what the Gate is.",
+            ).model_dump(mode="json"),
+            "position": CanvasPosition(x=180, y=120).model_dump(mode="json"),
+        },
+    )
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?studio_canvas=story-one")
+        expect(page.locator("#studio-source-picker")).to_be_visible()
+        expect(page.locator("#studio-source-options")).to_contain_text("I. The blue thread")
+        expect(page.locator("#studio-source-options")).to_contain_text("movement-one")
+        expect(page.locator("#studio-source-revision")).to_contain_text("revision 2")
+        page.locator("input[name='studio-source-item'][value='movement-one']").check()
+        page.locator("#formalization-scope").select_option("book")
+        page.locator("#new-story-form button[type=submit]").click()
+        expect(page.locator("#workspace-meta")).to_contain_text("story-one")
+        source_panel = page.locator("#literary-source-context")
+        expect(source_panel).to_be_visible()
+        expect(source_panel).to_contain_text("Working book scope")
+        expect(source_panel).to_contain_text("I. The blue thread")
+        expect(source_panel).to_contain_text("cannot tell whether it is a map")
+        assert not errors
+
+        server.stop()
+        thread.join(timeout=5)
+        assert not thread.is_alive()
+        server = BeginnerWorkspaceServer(tmp_path, port=0)
+        thread = server.start_in_thread()
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?workspace=story-one&studio_canvas=story-one")
+        expect(page.locator("#literary-source-context")).to_contain_text("revision")
+        expect(page.locator("#literary-source-context")).to_contain_text("I. The blue thread")
+        assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp_path, browser):
+    from pathlib import Path
+
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition
+
+    manuscript_path = (
+        Path(__file__).parents[1]
+        / "docs"
+        / "creative-knowledge"
+        / "progression-fantasy"
+        / "the-observatory-of-salt-and-bells.md"
+    )
+    manuscript = manuscript_path.read_text(encoding="utf-8")
+    assert "This five-chapter undertaking" in manuscript
+    store = working_store(
+        tmp_path,
+        "A finite story: Sorrel wants to find the blue capital. Preserve wonder and open futures.",
+    )
+    canvas = store.load()
+    store.apply(
+        "create-item",
+        expected_revision=canvas.revision,
+        command_id="add-exact-observatory-manuscript",
+        payload={
+            "item": CanvasItem(
+                id="observatory-manuscript",
+                kind="note",
+                title="The Observatory of Salt and Bells - complete five-chapter manuscript",
+                content=manuscript,
+            ).model_dump(mode="json"),
+            "position": CanvasPosition(x=180, y=120).model_dump(mode="json"),
+        },
+    )
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?studio_canvas={store.canvas_id}")
+        page.locator(
+            "input[name='studio-source-item'][value='observatory-manuscript']"
+        ).check()
+        page.locator("#formalization-scope").select_option("book")
+        page.locator("#new-story-form button[type=submit]").click()
+        expect(page.locator("#literary-source-context")).to_be_visible()
+        projection = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        manifest = projection["workspace"]["literary_source"]
+        assert manifest["scope"] == "book"
+        assert manifest["items"][0]["canvas_item"]["id"] == "story-vision"
+        carried = manifest["items"][1]["canvas_item"]["content"]
+        assert carried == manuscript
+        import re
+
+        assert re.findall(r"(?m)^## ([IVX]+\..*)$", carried) == [
+            "I. A holiday that counts as school",
+            "II. The white country",
+            "III. The wrong blue city",
+            "IV. The room above the water",
+            "V. The returning door",
+        ]
+        assert projection["canonical_refs"] == []
+
+        page.locator("#continue-architecture").click()
+        expect(page.locator("#discovery-surface")).to_be_visible()
+        expect(page.locator("#discovery-directions")).to_contain_text("The inward cost")
+        expect(page.locator("#discovery-directions")).to_contain_text("The outward reckoning")
+        discovery = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        assert discovery["discovery"]["status"] == "needs_author_choice"
+        assert discovery["canonical_refs"] == []
+        assert discovery["workspace"]["literary_source"]["manifest_sha256"] == manifest["manifest_sha256"]
+
+        server.stop()
+        thread.join(timeout=5)
+        assert not thread.is_alive()
+        server = BeginnerWorkspaceServer(tmp_path, port=0)
+        thread = server.start_in_thread()
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?workspace={store.canvas_id}")
+        resumed = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        assert resumed["workspace"]["literary_source"]["manifest_sha256"] == manifest["manifest_sha256"]
+        assert resumed["workspace"]["literary_source"]["items"][1]["canvas_item"]["content"] == manuscript
+        assert resumed["canonical_refs"] == []
+        assert resumed["discovery"]["status"] == "needs_author_choice"
+        assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)

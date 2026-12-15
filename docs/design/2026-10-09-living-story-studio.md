@@ -449,3 +449,39 @@ Within the existing Full Architecture mode, the optional composition reading sec
 Explicit Explore and Compare actions on these records open the existing coding-agent panel with source-qualified anchors and an operation the current graph owner offers. They prepare **no** request until the author presses the existing submit control. Use exact applied response and canvas identity; stale or superseded working context refuses the handoff. Do not silently retarget an unsent author question or carry unrelated Book/discovery/consequence context to the new selection. Existing inquiry alternatives, holistic revision, review and application remain the only paths to their respective effects. Pending comparison records are read-only. Full mode, focused inspection and the agent-first Story Vision workflow remain available. This bounded presentation continuation does not change schemas, default workspace, canonical ownership, or rollout qualification.
 
 Actual served interaction and literary usefulness remain open qualification questions. A matched-brief probe should separate the ordinary Architecture contract, composition-only guidance, and selected-genre-plus-composition guidance, with separate disposable projects and exact host request/response receipts. Compare artistic value and tradeoffs, not counts of fields; distinguish construction validity, creative quality and author preference.
+
+## 15. Progressive Literary Formalization (owner-selected 2026-12-15)
+
+Progressive Literary Formalization lets an author develop exploratory Studio work into sustained Project, Identity, Structure, Chapter, Scene, Realization, Expression, Book and Series work without reconstructing its source or prematurely accepting its meaning.
+
+### Selected author experience: guided Project formation
+
+Three product shapes were considered:
+
+- **Explicit transfer/export:** keeps the source visible, but asks authors to reconstruct scope, source choices and earlier decisions in the next workspace. This leaves the central continuity problem with the author.
+- **Guided Project formation:** begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
+- **One continuous workspace/store:** can make transitions visually seamless, but risks collapsing CanvasStore and Project authorities or introducing a second canon. It is broader than this product gap requires.
+
+Use guided Project formation. Keep CanvasStore as the exploratory source and existing Project/Beginner state as the structured working destination. Do not merge these stores or create a parallel narrative owner.
+
+### Author and authority sequence
+
+1. From a Studio Canvas, explicitly continue the work into a Project. Existing behavior may prefill the editable premise with Story Vision; that text remains a working interpretation and can be revised.
+2. Choose the intended undertaking and scope (Universe, Series, Book, Chapter or Scene) and select the source items/manuscript passages to carry. Show their current titles, content, exact source identities and unresolved/unsupported material before creation. Never assume every Canvas item is relevant.
+3. Create a recoverable, noncanonical Project working session with a source manifest bound to Canvas ID, revision/content hash, selected item IDs/content hashes, proposal origins and, where supplied, manuscript identity/hash. Preserve source text or the selected excerpts needed to resume; report omissions rather than silently dropping them.
+4. Use the existing Beginner composition, review, mapping and promotion path to propose Story Identity. Keep mapped decisions, conflicts, unmapped remainders and unresolved interpretations inspectable. Apply revisions as working decisions.
+5. Develop a proposed whole-story Structure from selected source and the chosen scope. For *The Observatory of Salt and Bells*, the manuscript's Standing and Continuity section explicitly calls it a five-chapter undertaking and the literary text has sections I-V. This supports a one-to-one five-Chapter **proposal**. It does not establish accepted native Structure, Chapter plans, Scene boundaries or Expression history.
+6. Accept Story Identity and whole-story Structure separately through their existing owners. Only then seed the derived Blueprint through its existing owner. Continue into current Chapter, Scene Realization, Expression, Book and Series owners.
+7. Resume in a fresh process from the Project's saved source manifest, working decisions and accepted owner refs. The manifest is an immutable snapshot: Studio edits made after Project formation do not silently alter or stale the Project's copy. To use later Studio work, form a separately reviewable Project snapshot; compare it with the earlier Project and retain both. In-place refresh and snapshot lineage are not currently supported.
+
+### Source, freshness and limits
+
+- A handoff creates working state only. Creating a Project, copying prose, proposing an Identity/Structure, or selecting a source does not accept narrative meaning.
+- Do not rewrite Studio material when constructing Project state. Keep source and working revisions distinguishable; accept only via existing owners and author actions.
+- Bind in-flight Project-formation and Chapter proposals to the selected source snapshot and intended scope. Refuse a Studio source revision change between inspection and Project formation, and refuse a response if the Project's saved manifest changes before persistence. A later Studio revision is a distinct source candidate; it does not retroactively change an already formed Project snapshot.
+- The chosen scope is recorded as working intent in the source manifest and Chapter request. It does not yet configure a native Project, Book, Series, Universe or Scene owner. Do not describe the label as completed native scope formalization.
+- Keep source selection bounded and visible. Carry selected evidence needed for the next creative decision, not every artifact in the repository or every earlier conversation.
+- Preserve source text and proposal origins even where Identity/Structure cannot represent them. The composition remainder/tension mechanisms remain the review surface; unsupported material stays explicit.
+- Existing Creative Vision to Beginner workspace handoff remains compatible. It currently carries the Vision as editable premise text and links by Canvas ID; it does not yet carry selected excerpts, Architecture, working prose or revision history.
+- The served generic route can offer its existing inward/outward curated Story Discovery directions. Those derive from the working Vision/Architecture and explicitly remain choices; selected manuscript excerpts are not yet composed into a source-led Story Identity candidate. If neither direction faithfully continues the source work, keep them unselected. The current Beginner experience lacks a source-led Identity composition route for an existing manuscript. The Project snapshot and Chapter handoff provide working continuity, but they do not satisfy that missing transition or imply native Identity/Structure acceptance. The lower-level application also has no default discovery recommender; do not confuse that unit construction default with the served runtime's curated directions.
+- This capability adds no semantic layer, canonical store, acceptance owner, automatic provider call or release authority. The existing five layers and five scopes remain canonical.

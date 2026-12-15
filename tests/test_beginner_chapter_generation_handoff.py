@@ -225,6 +225,121 @@ def test_status_and_workflow_continue_from_one_ready_beginner_workspace(
     assert not (root / "chapters" / "01" / "final.md").exists()
 
 
+def test_studio_source_is_available_to_the_existing_chapter_request_owner(tmp_path: Path) -> None:
+    from auteur.beginner.literary_formalization import build_literary_source_manifest, persist_literary_source
+    from auteur.beginner.post_draft import project_draft_review
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition, CanvasStore
+
+    root = tmp_path / "source-bound-project"
+    app = _workspace(root)
+    store = CanvasStore(root, app.workspace_id)
+    canvas = store.create()
+    canvas = store.apply(
+        "create-item",
+        expected_revision=canvas.revision,
+        command_id="source-item",
+        payload={
+            "item": CanvasItem(
+                id="story-vision", kind="note", title="Story Vision",
+                content="A finite crossing story with unresolved wonder.",
+            ).model_dump(mode="json"),
+            "position": CanvasPosition(x=0, y=0).model_dump(mode="json"),
+        },
+    )
+    manifest = build_literary_source_manifest(
+        canvas,
+        expected_revision=canvas.revision,
+        item_ids=["story-vision"],
+        scope="book",
+    )
+    persist_literary_source(root, app.workspace_id, manifest)
+
+    request = app.prepare_host_agent_chapter_drafting(
+        expected_session_version=app.projection().session_version,
+        command_id="source-aware-chapter-request",
+    )
+    host_request = load_host_agent_request(request.request_path)
+    assert "working_literary_source" in host_request.user
+    assert "A finite crossing story with unresolved wonder." in host_request.user
+    assert manifest.manifest_sha256 in host_request.user
+    assert "not accepted narrative fact" in host_request.user
+    assert (root / "story_identity.yaml").is_file()
+    assert not (root / "chapters" / "01" / "final.md").exists()
+
+    response = build_host_agent_response(
+        host_request,
+        "Sorrel followed the blue thread only as far as the crossing, then stopped where its end disappeared beneath the grass.",
+    )
+    completed = app.complete_host_agent_chapter_generation(
+        expected_session_version=app.projection().session_version,
+        command_id="source-aware-chapter-request",
+        response_payload=response,
+    )
+    review = project_draft_review(root, 1)
+    assert completed.draft_path == root / "chapters" / "01" / review.source_draft
+    assert "blue thread" in (review.draft_text or "")
+    assert review.accepted is False
+    assert (root / "chapters" / "01" / "final.md").exists() is False
+
+
+def test_chapter_response_is_refused_when_saved_studio_source_changes(tmp_path: Path) -> None:
+    from auteur.beginner.literary_formalization import build_literary_source_manifest, persist_literary_source
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition, CanvasStore
+
+    root = tmp_path / "source-change-project"
+    app = _workspace(root)
+    store = CanvasStore(root, app.workspace_id)
+    canvas = store.create()
+    canvas = store.apply(
+        "create-item",
+        expected_revision=canvas.revision,
+        command_id="create-source-item",
+        payload={
+            "item": CanvasItem(
+                id="story-vision", kind="note", title="Story Vision",
+                content="A crossing story whose ending remains open.",
+            ).model_dump(mode="json"),
+            "position": CanvasPosition(x=0, y=0).model_dump(mode="json"),
+        },
+    )
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=canvas.revision, item_ids=["story-vision"], scope="book",
+    )
+    persist_literary_source(root, app.workspace_id, manifest)
+    request = app.prepare_host_agent_chapter_drafting(
+        expected_session_version=app.projection().session_version,
+        command_id="source-change-chapter-request",
+    )
+    host_request = load_host_agent_request(request.request_path)
+    response = build_host_agent_response(
+        host_request, "The crossing opened into a field of blue grass, and Sorrel did not know who had planted it."
+    )
+
+    changed_canvas = store.apply(
+        "update-item",
+        expected_revision=canvas.revision,
+        command_id="revise-source-item",
+        payload={"item": canvas.items[0].model_copy(update={"content": "A crossing story with a newly chosen ending."}).model_dump(mode="json")},
+    )
+    changed_manifest = build_literary_source_manifest(
+        changed_canvas,
+        expected_revision=changed_canvas.revision,
+        item_ids=["story-vision"],
+        scope="book",
+    )
+    source_path = root / ".auteur" / "beginner" / "workspaces" / app.workspace_id / "literary-source.json"
+    source_path.write_text(changed_manifest.model_dump_json(indent=2), encoding="utf-8")
+
+    with pytest.raises(BeginnerWorkspaceError, match="response is stale because story context changed"):
+        app.complete_host_agent_chapter_generation(
+            expected_session_version=app.projection().session_version,
+            command_id="source-change-chapter-request",
+            response_payload=response,
+        )
+    assert not (root / "chapters" / "01" / "draft_v1.md").exists()
+    assert not (root / "chapters" / "01" / "final.md").exists()
+
+
 def test_status_does_not_choose_between_beginner_workspaces(tmp_path: Path) -> None:
     root = tmp_path / "project"
     _workspace(root)
