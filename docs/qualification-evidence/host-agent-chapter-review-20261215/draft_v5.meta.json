@@ -1,0 +1,15 @@
+{
+  "candidate_sha256": "026b8e4a96d64f0f04a979234f99883ca4975f772e25a830b5db9be42d07496f",
+  "upstream_fingerprint": "bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "planning_fingerprint": "retained Chapter 1 planning; author revision remains a working candidate",
+  "status": "validated",
+  "validation_artifact": "validation_v5.json",
+  "reviewed_candidate_sha256": "026b8e4a96d64f0f04a979234f99883ca4975f772e25a830b5db9be42d07496f",
+  "reviewed_upstream_fingerprint": "bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "Codex",
+    "model": "GPT-6",
+    "request_sha256": "61c2aed74bd7a8f1e4f9c14b044620200fb420530886dfe1d589afea47f6bea8"
+  }
+}

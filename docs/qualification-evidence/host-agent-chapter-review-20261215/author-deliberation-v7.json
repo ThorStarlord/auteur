@@ -1,0 +1,18 @@
+{
+  "actor": "delegated simulated author in disposable Project",
+  "status": "working_decisions_only",
+  "accepted_narrative_mutation": false,
+  "accepted_final_sha256": "e31ffc1dd7384ff93547356a3a92fcc85cc4edfca2e4a63107c04ca6c22c2a9f",
+  "prior_candidate_sha256": "b7742647d87172073cecbe7898b1d99da21bb497db18890e8ec7613729137bc3",
+  "candidate_sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc",
+  "upstream_fingerprint": "bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "choices": [
+    "Lower the working Chapter tension estimate from 9 to 4, with scene 2 at 5; bounded privacy and misreading stakes do not warrant climactic tension.",
+    "Do not pad to satisfy the inherited 5,000-word estimate; retain that warning for author review.",
+    "Compress repeated explanation while preserving the date check, practical concern, privacy choice, independent reader check, and ending image.",
+    "Restore the distinct copy-sheet layout and reduce the shortened ending to roughly a 40% estimated-length drift, retaining the inherited estimate as a warning rather than padding.",
+    "Do not accept v5 yet; remove its duplicate independent-reader reading and adjacent summary after independent whole-chapter review.",
+    "Keep the first physical choice to leave entries unlinked; remove its later restatement. Compress the explanation after Ren confirms the date while preserving Inez's decision not to ask him for unsupported meaning."
+  ],
+  "supersedes_candidate_sha256": "e0ccb02763418277868c370972424be0fc65c003ca94a38bc4b6baa8b3de0bf9"
+}

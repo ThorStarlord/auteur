@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:5:026b8e4a96d64f0f04a979234f99883ca4975f772e25a830b5db9be42d07496f:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8:61c2aed74bd7a8f1",
+  "candidate_id": "chapter-review:1:5:026b8e4a96d64f0f04a979234f99883ca4975f772e25a830b5db9be42d07496f:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "request_sha256": "61c2aed74bd7a8f1e4f9c14b044620200fb420530886dfe1d589afea47f6bea8",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: warning\\n    rule: pacing:word_count_drift\\n    evidence: The draft is 3,162 words against the 5,000-word target, about 36.8% short.\\n    requested_change: Reconcile the remaining scope with the author through the owning planning decision, or add substantive material if the 5,000-word target remains intended; do not pad.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings:\\n  - severity: warning\\n    rule: slop:repeated_explanation\\n    evidence: The neighbor repeats ‘It ends, then this one has nothing, then that comes later’ twice, and the surrounding passages again explain the same sequence.\\n    requested_change: Remove the duplicated reading and compress the adjacent explanation so the neighbor’s first correct reading carries the beat.\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-15T17:20:40.927792+00:00",
+  "elapsed_seconds": null
+}
