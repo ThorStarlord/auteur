@@ -1,12 +1,22 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01–P50 and source-grounded Studio-to-Project, Outline, and Chapter continuation integrated through PRs #773–#779; canonical main `bf8f315b48d650767632bae60f6a3008a97ae5be`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01–P50 integrated; current main `035d25714e000b5511ca5c4b268920464ad0435f`; exact product-code candidate `54ce8aba954351c045219b815924c34edbfb461a`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `bf8f315b48d650767632bae60f6a3008a97ae5be`; product-code baseline `bf8f315b48d650767632bae60f6a3008a97ae5be` (includes #773–#779; this is a development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `035d25714e000b5511ca5c4b268920464ad0435f`; product-code baseline `54ce8aba954351c045219b815924c34edbfb461a` (includes PR #782; this is a development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
+
+## 2026-12-15 Chapter freshness, source continuity, and artistic development
+
+PR [#781](https://github.com/ThorStarlord/auteur/pull/781) corrected the Chapter-review freshness check so retained older drafts no longer invalidate the current version. It preserves exact candidate evidence, catches newer drafts/source and acceptance changes, and keeps duplicate/interrupted-review recovery. Thirteen focused review tests passed, Ruff and diff checks passed, and independent technical review found no blocker. It merged normally as `a746e786ee521b61b666d8236c098cbce9c1a733`.
+
+PR [#782](https://github.com/ThorStarlord/auteur/pull/782), code candidate `54ce8aba954351c045219b815924c34edbfb461a`, continues a selected Studio manuscript division into the matching Chapter-N owner. It binds the exact source section and accepted working Outline entry to request freshness, preserves source-free planning and accepted native predecessors, and carries provenance into the existing Scene projection. On the merged product-code tree, `tests/test_beginner_chapter_n_planning.py` collected 20 cases: 19 passed and 1 symlink case was skipped because the environment could not create a symlink. The final five focused regressions covered exact division selection, stale response, source-free compatibility, stale acceptance, and served owner operation. Ruff, Node syntax, and diff checks passed. Independent technical review found no remaining blocker. It merged normally as `476c5a0c653ecb0b4b4e1edca81506e030cd8977`, whose tree exactly matches the reviewed code candidate; no hosted CI or release qualification was run. Pytest exited 0; Windows emitted a temporary-directory cleanup `PermissionError` afterward.
+
+PR [#783](https://github.com/ThorStarlord/auteur/pull/783) retains a provisional *The Nine-Block Sun* exhibition scene in the existing Bearing Crown development resource. The scene explores Iria's deliberate, exhilarating public mastery while keeping Nemi's ambition and disappointment real and Tovan's professional future independent. An independent reader saw only the scene and found its win satisfying without making Nemi's loss a consolation; this was not a continuity review. The scene remains working prose: Nemi's specific desire is a new interpretation awaiting author selection, and no accepted Book/Series state was changed. PR #783 merged as canonical main `035d25714e000b5511ca5c4b268920464ad0435f`.
+
+**M6 standing:** remains open. The exact earlier M6 candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` is not an ancestor of this main and its claim is not promoted. PR #782 demonstrates a source-bound Chapter-N handoff on a disposable source fixture, not actual Observatory Chapter-N construction, creative-provider output, Book reconciliation, or fresh-process re-entry. The Product Convergence Roadmap now records C1–C12 against the current exact main and product-code candidate. The next selected product responsibility is a meaningful source-selected Chapter-N authoring journey through existing Chapter/Scene/Expression owners and explicit review; independent artistic work may continue without waiting for the Observatory's full lifecycle.
 
 ## 2026-12-15 Source-grounded formalization checkpoint
 
