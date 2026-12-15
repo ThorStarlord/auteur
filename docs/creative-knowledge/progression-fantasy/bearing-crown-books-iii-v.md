@@ -231,6 +231,59 @@ She wanted it badly enough to practice again.
 
 **Independent scene-only reception of the revised passage:** A reader given only this scene found the uneven lift and Iria's correction legible. The assessor's open offer makes her refusal meaningful: she chooses to wait for the feat she wants remembered rather than take the crowd's attention for a smaller, still-real success. The ending provides modest satisfaction through renewed practice while leaving the exhibition outcome open. No material confusion was reported. This is reception of the revised scene alone, not continuity review or evidence of reader response to the complete Book.
 
+
+
+## Working scene: The next mark
+
+**Status:** provisional sub-agent-drafted and primary-revised working prose, not accepted fiction or Series history. Set early in the additional training season, after *The Early Exhibition* and before the public pavilion event. The seven-block sustained test is proposed and not earned. A separate moving-load drill does not establish peak margin or exhibition readiness. The fixtures and procedures are fictional, not engineering advice.
+
+The first card still read six blocks. Iria had earned that sustained hold. The second card, for seven, was blank.
+
+An attendant raised the test frame by counterweight until the paired lines were taut, then stepped away. The seven-block load settled into Iria's hands. There was no start to the test, only the held weight and the bell she had to outlast.
+
+At first the frame stayed level. Then the right line began to hum harder. Iria corrected before the frame dipped, but the effort kept climbing. The assessor signaled the stop before the bell. The catch took the frame back to its padded bed.
+
+"I had it," Iria said.
+
+"For a while." The assessor left the seven-block space blank. "Six is still your rating. We'll try again after more training."
+
+She looked at the blank line. The season was not a staircase just because it had numbered steps. She wanted the nine-block pavilion lifted before a crowd. Seven was not hers yet, even standing still.
+
+The next morning they set a separate movement drill at a recorded training load. It was not a rating test. The lane ended at a chalk mark, with the catch trolley beneath the frame.
+
+Iria started the lift. The right end gathered speed sooner than the left. She heard the lines change and pulled to brake, but the frame crossed the mark before it settled. The trolley caught its edge.
+
+"I had it level," she said.
+
+"At the start."
+
+"I corrected."
+
+"After it was moving past the mark."
+
+They reset the frame at the same load. This time Iria listened for the first change in the lines. When it came, she began braking. The frame slowed, still level, and stopped a handspan short of the chalk. She eased the lines until it rested on the bed.
+
+The assessor nodded toward the mark. "Earlier."
+
+"Not there yet."
+
+"No."
+
+The seven-block card remained blank. The drill had given her one better stop at one training load. It had not measured her greatest force or shown what reserve she could build.
+
+Across the square, the pavilion's folded ribs made a gold circle on the platform. Iria wanted the crowd to see the full ascent, the held line, the clean landing. She did not know how long it would take to earn that lift. She knew what to practice next.
+
+She took the lines again.
+
+**Artistic intent:** Iria's ambition remains public excellence. The seven-block sustained test is unsuccessful; the separate movement drill improves at its recorded training load without certifying peak force or a general reserve. Nemi and Tovan do not appear; their purposes remain independent. This advances one control skill while leaving the nine-block accomplishment unearned and open.
+
+**Independent scene-only reception:** A reader of this exact revision found the test distinction clear and not overwhelming, and considered the improved but short stop a meaningful bounded result. The final return to the lines felt directed by Iria's desire and the specific lesson she learned. This is scene-only reception, not whole-Book effectiveness evidence.
+
+**Independent continuity review:** The counterweighted no-start hold ends before the bell; six remains Iria's rating and seven stays blank. The separate drill claims only a better stop at its recorded load. Peak force, reserve, and nine-block readiness remain unestablished.
+
+**Open mechanical decision:** The proposed seven-block test, exact drill load and movement envelope, and later peak/start-stop reserve checks remain for reconciliation with the Book's technical rules. Nothing in this passage implies readiness for the nine-block exhibition.
+
+
 ## Book IV — Where the River Turns
 
 **Artistic center:** expeditionary discovery and a different type of mastery. The gorge is worth visiting in its own right.
