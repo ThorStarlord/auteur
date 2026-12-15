@@ -574,6 +574,7 @@ def build_workspace_projection(
     blueprint_available: bool = True,
     source_organization: SourceOrganizationProposal | None = None,
     source_organization_notice: str | None = None,
+    source_manifest_sha256: str | None = None,
 ) -> WorkspaceProjection:
     """Build every workspace surface from one session/domain snapshot."""
     exploratory = dict(exploratory_answers or {})
@@ -721,11 +722,31 @@ def build_workspace_projection(
     if continuation is not None:
         current_fingerprint = accepted_milestone_fingerprint(session.accepted_milestones)
         proposal_fingerprint = (
-            continuation.outline_proposal.source_fingerprint
+            (
+                continuation.outline_proposal.accepted_inputs_fingerprint
+                or (
+                    continuation.outline_proposal.source_fingerprint
+                    if continuation.outline_proposal.source_manifest_sha256 is None
+                    else ""
+                )
+            )
             if continuation.outline_proposal is not None
             else ""
         )
-        if proposal_fingerprint and proposal_fingerprint != current_fingerprint:
+        proposal_source = (
+            continuation.outline_proposal.source_manifest_sha256
+            if continuation.outline_proposal is not None
+            else None
+        )
+        if (
+            (proposal_fingerprint and proposal_fingerprint != current_fingerprint)
+            or (proposal_source is not None and proposal_source != source_manifest_sha256)
+            or (
+                proposal_source is not None
+                and continuation.outline_proposal is not None
+                and not continuation.outline_proposal.accepted_inputs_fingerprint
+            )
+        ):
             continuation = continuation.model_copy(
                 update={
                     "stale": True,
@@ -749,7 +770,7 @@ def build_workspace_projection(
             ):
                 actions.append("seed-blueprint")
             elif continuation.outline_proposal is None and "whole_story_structure" in accepted_ids:
-                actions.append("propose-outline")
+                actions.append("reopen-outline" if continuation.outline_rejected else "propose-outline")
             elif continuation.outline_proposal is not None and not continuation.outline_accepted:
                 actions.append("accept-outline")
             elif continuation.outline_accepted and continuation.chapter_plan is None:
@@ -768,6 +789,13 @@ def build_workspace_projection(
                 elif continuation.draft_status != "accepted":
                     actions.append("prepare-host-agent-chapter")
                     actions.append("draft-chapter-1")
+            if (
+                continuation.outline_accepted
+                and continuation.outline_proposal is not None
+                and continuation.outline_proposal.source_manifest_sha256 is not None
+                and continuation.draft_status not in {"drafted", "accepted"}
+            ):
+                actions.append("reopen-outline")
         else:
             structure_entry = next(
                 (entry for entry in navigator if entry.stage is DecisionStage.STORY_STRUCTURE),

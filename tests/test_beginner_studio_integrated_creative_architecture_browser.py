@@ -414,11 +414,13 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         DiscoveryDirection,
         DiscoveryRecommendation,
         DiscoveryRecommendationStatus,
+        LiteraryChapterReading,
         LiterarySourceClaim,
         LiterarySourceReading,
     )
     from auteur.beginner.server import BeginnerRuntimeDependencies
     from auteur.beginner.studio_store import CanvasItem, CanvasPosition
+    from auteur.beginner.literary_formalization import source_chapter_sections
     from auteur.identity import StoryIdentity
 
     manuscript_path = (
@@ -476,6 +478,39 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
                     evidence="The exact blue-capital location, long-distance frame recovery, moving-anchor milestone and eventual first entry remain prospective.",
                     source_item_ids=("observatory-manuscript",),
                 ),),
+                chapter_readings=tuple(
+                    LiteraryChapterReading(
+                        chapter_index=alignment.chapter_index,
+                        source_item_id=alignment.source_item_id,
+                        source_heading=alignment.source_heading,
+                        source_section_sha256=alignment.source_section_sha256,
+                        literary_function=(
+                            "Establish the expedition's distinct purposes" if alignment.chapter_index == 1 else
+                            "Develop the companions' independent purposes through the expedition" if alignment.chapter_index < 5 else
+                            "Close the expedition while keeping future choices open"
+                        ),
+                        advancing_threads=("Sorrel's search for the blue capital", "The companions' independent aims"),
+                        character_pressure="The discoveries test how the travelers value different measures of success.",
+                        setups=("Sorrel's tile does not establish a destination",) if alignment.chapter_index == 1 else (),
+                        payoffs=("Sorrel adds a question-marked island to her imagined map",) if alignment.chapter_index == 5 else (),
+                        reader_after="The reader holds wonder and evidential uncertainty together.",
+                        interpretation=(
+                            "Distinct purposes establish different measures of value before the companions share the expedition."
+                            if alignment.chapter_index == 1 else
+                            "Travel makes the coastal place valuable in its own right while Jessa forms an independent station ambition."
+                            if alignment.chapter_index == 2 else
+                            "Sorrel recognizes Ren's key research as independent scholarship, repairing their exchange without settling their future."
+                            if alignment.chapter_index == 3 else
+                            "Ren's archival method and Sorrel's remembered name make a fragmentary lead newly resonant without proving a route."
+                            if alignment.chapter_index == 4 else
+                            "The expedition closes while practical gains, independent accomplishments, and Sorrel's open search remain together."
+                        ),
+                        uncertainty=("The blue capital's location remains unknown.",),
+                        proposed_developments=(),
+                        evidence=section.splitlines()[2] if len(section.splitlines()) > 2 else section.splitlines()[0],
+                    )
+                    for alignment, section in source_chapter_sections(source)
+                ),
             )
             identity = StoryIdentity.model_validate({
                 "title": "The Observatory of Salt and Bells",
@@ -608,6 +643,88 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert source_organization["scene_boundaries_proposed"] is False
         assert "whole_story_structure" not in [ref["milestone_id"] for ref in organization["canonical_refs"]]
 
+        # This is a disposable Project with attributed simulated author choices.
+        # Use the served decision and acceptance owners to establish Structure;
+        # never seed an accepted prerequisite directly into session files.
+        def current_projection():
+            response = page.request.get(f"{base_url}/api/beginner/workspaces/{store.canvas_id}")
+            assert response.ok
+            return response.json()
+
+        def command(slug, payload=None):
+            current = current_projection()
+            response = page.request.post(
+                f"{base_url}/api/beginner/workspaces/{store.canvas_id}/commands/{slug}",
+                data={
+                    "workspace_id": store.canvas_id,
+                    "expected_session_version": current["session_version"],
+                    "command_id": f"observatory-{slug}-{current['session_version']}",
+                    "payload": payload or {},
+                },
+            )
+            assert response.ok, response.text()
+            return response.json()
+
+        structure = current_projection()
+        turns = 0
+        while not structure["reviews"]["story_structure"]["review_available"]:
+            card = structure["decision_card"]
+            assert card is not None
+            option = card.get("recommendation")
+            if option not in card["options"]:
+                option = card["options"][0]
+            command("select", {"card_id": card["card_id"], "option": option})
+            command("continue", {"card_id": card["card_id"]})
+            structure = current_projection()
+            turns += 1
+            assert turns < 100
+        command("open-review", {"stage": "story_structure"})
+        structure = command("accept-structure")
+        assert "whole_story_structure" in [ref["milestone_id"] for ref in structure["canonical_refs"]]
+        assert structure["continuation"]["outline_proposal"] is None
+        command("seed-blueprint")
+
+        # The live served UI now forms a substantive source-grounded Outline,
+        # lets the simulated author revise it, and preserves the prior reading.
+        page.reload()
+        page.locator("[data-continuation-action='propose-outline']").click()
+        editor = page.locator("[aria-label='Review and revise source-grounded Outline']")
+        expect(editor).to_be_visible()
+        assert editor.locator(".source-outline-chapter").count() == 5
+        expect(editor).to_contain_text("Ren's key research")
+        purpose = editor.locator('[data-outline-chapter="3"][data-outline-field="purpose"]')
+        purpose.fill("Ren's independent scholarship lets Sorrel see the archival lead more clearly.")
+        version_before_revision = current_projection()["session_version"]
+        page.locator("[data-save-source-outline]").click()
+        page.wait_for_function(
+            "version => document.querySelector('#workspace-meta').textContent.includes('version ' + version)",
+            arg=version_before_revision + 1,
+        )
+        revised = current_projection()
+        assert revised["continuation"]["outline_proposal"]["chapters"][2]["purpose"].startswith("Ren's independent")
+        assert len(revised["continuation"]["outline_history"]) == 1
+        assert revised["continuation"]["outline_history"][0]["chapters"][2]["purpose"] != revised["continuation"]["outline_proposal"]["chapters"][2]["purpose"]
+        version_before_acceptance = current_projection()["session_version"]
+        page.locator("[data-continuation-action='accept-outline']").click()
+        page.wait_for_function(
+            "version => document.querySelector('#workspace-meta').textContent.includes('version ' + version)",
+            arg=version_before_acceptance + 1,
+        )
+        accepted_outline = current_projection()
+        assert accepted_outline["continuation"]["outline_accepted"]
+        assert len(accepted_outline["continuation"]["outline_proposal"]["chapters"]) == 5
+        expect(page.locator("[data-reopen-source-outline]")).to_be_visible()
+        assert page.locator("[aria-label='Review and revise source-grounded Outline']").count() == 0
+        version_before_chapter = accepted_outline["session_version"]
+        page.locator("[data-continuation-action='propose-chapter-plan']").click()
+        page.wait_for_function(
+            "version => document.querySelector('#workspace-meta').textContent.includes('version ' + version)",
+            arg=version_before_chapter + 1,
+        )
+        chapter_plan = current_projection()
+        assert chapter_plan["continuation"]["chapter_plan"]["chapter_index"] == 1
+        assert "Distinct purposes" in chapter_plan["continuation"]["chapter_plan"]["what_changes"]
+
         server.stop()
         thread.join(timeout=5)
         assert not thread.is_alive()
@@ -625,6 +742,10 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert "story_identity" in resumed_milestones
         assert resumed["identity_candidate"]["literary_source_reading"]["source_manifest_sha256"] == manifest["manifest_sha256"]
         assert resumed["source_organization"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert len(resumed["continuation"]["outline_proposal"]["chapters"]) == 5
+        assert len(resumed["continuation"]["outline_history"]) == 1
+        assert resumed["continuation"]["outline_proposal"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert resumed["continuation"]["chapter_plan"]["chapter_index"] == 1
         assert [entry["source_heading"] for entry in resumed["source_organization"]["chapters"]] == [
             "I. A holiday that counts as school",
             "II. The white country",
@@ -632,7 +753,7 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
             "IV. The room above the water",
             "V. The returning door",
         ]
-        assert "whole_story_structure" not in resumed_milestones
+        assert "whole_story_structure" in resumed_milestones
         assert resumed["discovery"]["status"] == "needs_author_choice"
         assert not errors
     finally:

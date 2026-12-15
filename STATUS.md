@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01–P50 integrated; source-bound Studio-to-Project work integrated through PR #775; current main `b1a153de24ac2330b47cd9a1240f89a6fb3069d2`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01–P50 integrated; source-bound Studio-to-Project work integrated through PRs #773–#776; canonical main `6c11cbbeb63b0410dd9f0c5d99af757a0c8fa137`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `b1a153de24ac2330b47cd9a1240f89a6fb3069d2`; product-code baseline `b1a153de24ac2330b47cd9a1240f89a6fb3069d2` (includes #773–#775; this is a development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `6c11cbbeb63b0410dd9f0c5d99af757a0c8fa137`; product-code baseline `b1a153de24ac2330b47cd9a1240f89a6fb3069d2` (includes #773–#775; #776 reconciles documentation; this is a development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -15,6 +15,16 @@ PRs [#773](https://github.com/ThorStarlord/auteur/pull/773), [#774](https://gith
 The served disposable-project journey exercised source selection, source-grounded Discovery, simulated-author Story Identity acceptance through its existing owner, five-division alignment review, and fresh-process resumption with source identity preserved. The recovery regression confirms that a malformed saved source snapshot leaves workspace projection available; source-dependent continuation and acceptance fail closed in the owning application methods. Exact focused evidence on the PR #775 candidate: 29 focused unit/application tests passed; the served Observatory browser journey passed; Ruff, Node syntax, and diff checks passed. The pytest process emitted a Windows temporary-directory cleanup `PermissionError` after exit 0; it did not change the test result.
 
 This advances evidence for C3, C8, C10, C11, and C12 on the new development baseline. It does not jointly establish C1–C12 or M6. Earlier C1–C12 completion evidence for exact candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` remains scoped to that candidate and is not promoted to current main. The next source-led responsibility is to connect source divisions to a functional, reviewable Chapter outline through the existing Outline/Structure owners while preserving the current source and explicit acceptance boundaries.
+
+## 2026-12-15 Source-grounded literary Structure and Outline candidate
+
+Candidate `5fe90b5cc1238212e0dd2da7a097b3aed0f4cb0f` is built directly on canonical main `6c11cbbeb63b0410dd9f0c5d99af757a0c8fa137`. It extends the existing source-reading request with per-division literary function, independent character pressures and threads, setups/payoffs, reader transformation, uncertainty, proposed development, and exact quotation evidence. The bounded path recognizes one selected Book manuscript with exactly ordered I–V headings; evidence must match its exact section and digest. No extra provider request, parallel Outline owner, or new semantic layer was introduced.
+
+After the existing whole-story Structure acceptance, the existing Outline owner now creates a five-Chapter working proposal tied to the exact source manifest, section digests, and accepted Identity/Structure fingerprint. Authors can revise or reject the working proposal, retain previous readings, explicitly accept it, reopen it before drafting, and continue into a Chapter 1 plan. Changed or unverifiable source/upstream inputs fail closed. The source-free generic Outline path and legacy source-free fingerprints remain compatible. No Scene boundaries are inferred from the manuscript divisions.
+
+The served disposable Observatory journey exercised source selection, Identity review/acceptance, Structure decisions/review/acceptance, source-grounded Outline formation, author revision and acceptance, Chapter planning, and fresh-process resumption. The retained manuscript and its real narrative state were not changed. On candidate `5fe90b5`, the focused source-grounded Outline, Discovery, continuation/application/contracts, workspace server/browser, and served Observatory tests passed. Changed-file Ruff, JavaScript syntax, and diff checks passed. Windows emitted a pytest temporary-directory cleanup `PermissionError` after its successful exit; this is not reported as a test failure.
+
+This advances exercised evidence for C1–C5, C8, and C10–C12; C6 literary realization/revision, C7 Book reconciliation, and C9 connected Series development did not advance in this journey. No single candidate establishes all C1–C12 or M6. Human usability, full L3 regression, hosted CI, and release qualification remain unclaimed. Candidate PR/integration status must be checked before treating this work as canonical.
 
 ## 2026-12-15 Observatory lifecycle boundary and artistic review
 

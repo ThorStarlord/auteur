@@ -24,6 +24,13 @@ class OutlineChapter(BaseModel):
     payoff: tuple[str, ...] = ()
     reader_after: str = Field(min_length=1)
     source_cartographer_outline: dict[str, Any] | None = None
+    source_heading: str | None = None
+    source_item_id: str | None = None
+    source_section_sha256: str | None = None
+    source_evidence: str | None = None
+    source_interpretation: str | None = None
+    source_uncertainties: tuple[str, ...] = ()
+    proposed_developments: tuple[str, ...] = ()
 
 
 class OutlineProposal(BaseModel):
@@ -35,6 +42,8 @@ class OutlineProposal(BaseModel):
     source_fingerprint: str = ""
     structure_constraints: tuple[str, ...] = ()
     chapters: tuple[OutlineChapter, ...]
+    source_manifest_sha256: str | None = None
+    accepted_inputs_fingerprint: str = ""
 
 
 class ChapterPlan(BaseModel):
@@ -77,13 +86,17 @@ class DraftHandoff(BaseModel):
     command: str = Field(min_length=1)
     status: str = "ready"
     source_fingerprint: str = ""
+    accepted_inputs_fingerprint: str = ""
+    source_manifest_sha256: str | None = None
 
 
 class ContinuationState(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     outline_proposal: OutlineProposal | None = None
+    outline_history: tuple[OutlineProposal, ...] = ()
     outline_accepted: bool = False
+    outline_rejected: bool = False
     chapter_plan: ChapterPlan | None = None
     chapter_plan_accepted: bool = False
     scene_plans: tuple[ScenePlan, ...] = ()

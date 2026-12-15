@@ -20,6 +20,27 @@ class LiterarySourceClaim(BaseModel):
     source_item_ids: tuple[str, ...] = Field(min_length=1, max_length=1)
 
 
+class LiteraryChapterReading(BaseModel):
+    """A source-grounded, noncanonical interpretation of one literary division."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
+
+    chapter_index: int = Field(ge=1)
+    source_item_id: str = Field(min_length=1)
+    source_heading: str = Field(min_length=1)
+    source_section_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    literary_function: str = Field(min_length=1)
+    advancing_threads: tuple[str, ...] = Field(min_length=1)
+    character_pressure: str = Field(min_length=1)
+    setups: tuple[str, ...] = ()
+    payoffs: tuple[str, ...] = ()
+    reader_after: str = Field(min_length=1)
+    interpretation: str = Field(min_length=1)
+    uncertainty: tuple[str, ...] = ()
+    proposed_developments: tuple[str, ...] = ()
+    evidence: str = Field(min_length=1)
+
+
 class LiterarySourceReading(BaseModel):
     """Interpretation categories remain visible and never imply accepted canon."""
 
@@ -30,8 +51,13 @@ class LiterarySourceReading(BaseModel):
     supported_interpretations: tuple[LiterarySourceClaim, ...] = ()
     uncertain_inferences: tuple[LiterarySourceClaim, ...] = ()
     proposed_developments: tuple[LiterarySourceClaim, ...] = ()
+    chapter_readings: tuple[LiteraryChapterReading, ...] = ()
 
-    def validate_against_sources(self, sources: dict[str, str]) -> None:
+    def validate_against_sources(
+        self,
+        sources: dict[str, str],
+        chapter_sections: tuple[tuple[object, str], ...] = (),
+    ) -> None:
         """Refuse claims with invented source IDs or nonverbatim evidence."""
         for claims in (
             self.explicit_meanings,
@@ -44,6 +70,24 @@ class LiterarySourceReading(BaseModel):
                     raise ValueError("literary reading cites a source item outside the selected snapshot")
                 if not any(claim.evidence in sources[source_id] for source_id in claim.source_item_ids):
                     raise ValueError("literary reading evidence must quote a selected source verbatim")
+        if not chapter_sections:
+            if self.chapter_readings:
+                raise ValueError("chapter readings require a recognized source organization")
+            return
+        if len(self.chapter_readings) != len(chapter_sections):
+            raise ValueError("source-grounded chapter reading must cover every source division")
+        for reading, (alignment, section) in zip(
+            self.chapter_readings, chapter_sections, strict=True
+        ):
+            if (
+                reading.chapter_index != alignment.chapter_index
+                or reading.source_item_id != alignment.source_item_id
+                or reading.source_heading != alignment.source_heading
+                or reading.source_section_sha256 != alignment.source_section_sha256
+            ):
+                raise ValueError("chapter reading does not match its exact source division")
+            if reading.evidence not in section:
+                raise ValueError("chapter reading evidence must quote its exact source division")
 
 
 class DiscoveryRecommendationStatus(str, Enum):
