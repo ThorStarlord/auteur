@@ -131,13 +131,33 @@ def prepare_scene_realization_handoff(
             "otherwise return a structurally valid 'incomplete' SceneOutline. This is a working proposal and "
             "must not be treated as accepted canon."
         )
-        user = "\n\n".join(
+        user_parts = [
+            f"Chapter: {chapter_index:02d}; canonical Scene ID: {scene_id}.",
+            f"Accepted Scene Plan SHA-256: {source['outline_hash']}",
+            f"Accepted Chapter prose SHA-256: {source['prose_hash']}",
+            "Accepted Scene Plan (planning intent):\n"
+            + json.dumps(source["selected"]["plan"], ensure_ascii=False, indent=2),
+        ]
+        planning_source = source.get("planning_source")
+        studio_source_context = (
+            planning_source.get("studio_source_context")
+            if isinstance(planning_source, dict)
+            else None
+        )
+        if isinstance(studio_source_context, dict):
+            system += (
+                " The source-bound Studio division and its reviewed working Outline, when supplied, "
+                "are interpretive source material rather than accepted Chapter events or facts. "
+                "Use them to preserve relevant literary organization and intent, while the accepted "
+                "native Scene Plan and prose remain authoritative for this Scene."
+            )
+            user_parts.append(
+                "Selected source division and reviewed working Outline "
+                "(not accepted native Chapter content):\n"
+                + json.dumps(studio_source_context, ensure_ascii=False, indent=2)
+            )
+        user_parts.extend(
             [
-                f"Chapter: {chapter_index:02d}; canonical Scene ID: {scene_id}.",
-                f"Accepted Scene Plan SHA-256: {source['outline_hash']}",
-                f"Accepted Chapter prose SHA-256: {source['prose_hash']}",
-                "Accepted Scene Plan (planning intent):\n"
-                + json.dumps(source["selected"]["plan"], ensure_ascii=False, indent=2),
                 "Exact passage selected from accepted Chapter prose:\n" + source["source_excerpt"],
                 (
                     "Author's revision instruction:\n" + instruction
@@ -153,6 +173,7 @@ def prepare_scene_realization_handoff(
                 "Return the SceneOutline JSON object only. Do not return prose or a second Scene.",
             ]
         )
+        user = "\n\n".join(user_parts)
         request = build_host_agent_request(
             candidate_id=f"{scene_id}-{command_id}",
             role="scene_realization",

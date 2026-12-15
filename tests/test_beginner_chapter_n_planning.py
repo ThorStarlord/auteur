@@ -16,6 +16,7 @@ from auteur.beginner.chapter_generation import (
     prepare_accepted_chapter_plan_structure_projection,
     prepare_chapter_generation,
 )
+from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.chapter_planning import (
     _accepted_prior_pov_context,
     _accepted_source_manifest,
@@ -40,6 +41,7 @@ from auteur.beginner.literary_formalization import (
 from auteur.beginner.persistence import BeginnerSessionStore
 from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
 from auteur.beginner.post_draft import accept_latest_chapter
+from auteur.beginner.scene_realization_handoff import prepare_scene_realization_handoff
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.expression.pilot import build_scene_prompt
 from auteur.host_agent import (
@@ -282,6 +284,42 @@ def test_chapter_n_plan_uses_only_its_accepted_studio_source_division(tmp_path: 
     assert any(
         item["chapter_index"] == 2 for item in _accepted_prior_pov_context(root, 3)
     )
+
+    prepared_draft = prepare_chapter_generation(
+        root, 2, command_id="chapter-two-source-draft"
+    )
+    draft_request = load_host_agent_request(prepared_draft.request_path)
+    prose = (
+        "Mara compares the copied mark with the fixed datum. The entries do not align. "
+        "She records the discrepancy and asks to keep both pages together for another reading."
+    )
+    complete_chapter_generation(
+        root,
+        2,
+        command_id="chapter-two-source-draft",
+        response_payload=build_host_agent_response(draft_request, prose).model_dump(),
+    )
+    accept_latest_chapter(
+        root,
+        2,
+        command_id="accept-chapter-two-source-draft",
+    )
+
+    app = BeginnerWorkspaceApplication(root, workspace_id)
+    handoff = prepare_scene_realization_handoff(
+        app,
+        chapter_index=2,
+        scene_id="scene_02_01",
+        command_id="chapter-two-source-scene",
+        source_excerpt="Mara compares the copied mark with the fixed datum. The entries do not align.",
+    )
+    scene_request = load_host_agent_request(root / handoff["request_path"])
+    assert "Unique source passage for division II." in scene_request.user
+    assert "Unique source passage for division I." not in scene_request.user
+    assert "Unique source passage for division III." not in scene_request.user
+    assert '"purpose": "Purpose 2"' in scene_request.user
+    assert '"purpose": "Purpose 1"' not in scene_request.user
+    assert "not accepted native Chapter content" in scene_request.user
 
 
 def test_source_free_chapter_n_planning_ignores_optional_workspace_identity(tmp_path: Path) -> None:
