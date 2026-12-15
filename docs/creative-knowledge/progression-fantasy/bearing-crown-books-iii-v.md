@@ -131,6 +131,104 @@ The pavilion remained in its sockets, bright above the square.
 
 **Independent scene-only reception:** A reader who saw only this passage found the lift suspenseful and legible, the two ambitions distinct, and the victory enriching the rivalry without turning Nemi's loss into consolation. The contained ending felt satisfying while Tovan's drawing and Dessa's gesture remained open. The reader noted that “That was yours” sounds polished and declarative, though consistent with the restrained exchange. This is a reception of the scene alone, not a continuity review or evidence of reader response in the intended book.
 
+## Working scene: The Early Exhibition
+
+**Status:** provisional sub-agent-authored working prose for Book III movement 3, created outside the Auteur runtime; not accepted fiction or Series history. It develops the planned braking failure and refusal of an early public attempt. The existing sources establish Iria's six-block starting capacity, Sevi's earlier lesson in reversing the lines to stop a moving frame, the local assessor, and the later nine-block exhibition. The public-practice register and this exact exchange are new working interpretations.
+
+The practice frame was smaller than the pavilion, but its lifting eyes had been set to the marks the assessor wanted Iria to learn. The spring bed waited beneath it. A yellow band marked where she was supposed to slow, hold, and begin the descent.
+
+"Again," the assessor said.
+
+Iria set her feet on the chalk marks. She had inspected the anchors, paired the lines, and held the load at rest until she knew its weight in her hands.
+
+The spring released.
+
+The frame rose. Iria lifted through the first mark, then the second. At the yellow band she pulled both lines to brake.
+
+The left side slowed. The right kept climbing.
+
+She corrected. The frame tilted; one edge touched the trolley before the assessor called the stop.
+
+No one was hurt. Nothing had broken. The tilt stayed in her palms like a slanted memory.
+
+"I held it," she said.
+
+"You held it when it was still."
+
+"I stopped it."
+
+"You stopped one side."
+
+The assessor reset the bed and checked the clearances. Iria watched the empty lines sway. "I thought I could give more to the left."
+
+"You can. But you have to know when the frame asks for it."
+
+"I knew."
+
+"When?"
+
+She looked at the frame. She remembered Sevi's small practice load moving sideways, two fingers at a time, and the reversal that stopped its drift. The idea carried over. Its timing did not. This load rose; she had heard the lines change and reacted only after the frame began to tilt.
+
+"I heard it too late," she said.
+
+The assessor stepped away from the bed. Iria pictured the yellow band, then the space before it. The frame would not stop because she wanted it to. She had to begin changing the pull while the movement was still level.
+
+"Again," she said.
+
+The spring released. She listened. At the first change in the lines, she began braking. The frame slowed, crossed the mark, and settled level above the next band.
+
+Iria let out a breath.
+
+"Better," the assessor said.
+
+"It missed."
+
+"It stopped level."
+
+"Too high."
+
+"Then you know what to practice."
+
+She hated that he was right.
+
+A clerk had left the exhibition's public-practice register open on the table. Bearers could sign for an announced attempt before the official event. The time board would show who had tried; the practice marks would not count toward the result.
+
+There was a blank line beneath Iria's name.
+
+"You could take the morning slot," the assessor said. "A clean lift at your current load would still bring a crowd."
+
+She imagined stepping to the lines while the square was full. She wanted the board, the noise, the moment people stopped to look. A clean lift at her current load would be real. It would not be the nine-block rise she wanted them to see.
+
+"I know," she said.
+
+"I'm not telling you not to."
+
+"I know that, too."
+
+Iria lifted the register and found the clerk. "Take me off the public-practice list."
+
+The clerk erased her name.
+
+"Will you try at the exhibition?" the assessor asked.
+
+"Yes."
+
+"When?"
+
+"When I can stop the frame where I mean to."
+
+"Then we have work."
+
+Iria returned to the yellow band. Outside, someone tested the pavilion's folded ribs, and their low hum traveled through the wall. She wanted the board with her name at the top. She wanted the crowd to see her bring the sun into the air.
+
+She wanted it badly enough to practice again.
+
+**Independent reception of the initial draft:** A reader who saw only that scene found the failed lift, delayed correction, and imperfect second attempt legible. The choice to leave the public list read as active restraint rather than diminished ambition. The reader recommended removing a confusing chart/safety detail and reducing two explanatory phrases; those changes are reflected here. The second attempt still misses its intended mark, keeping the later exhibition outcome unearned. This is scene-only reception of the initial draft, not a continuity review or evidence of reader response to the completed Book.
+
+**Developmental consequence:** Sevi's earlier lateral-control lesson becomes an available comparison, not a ready-made solution. Iria recognizes the principle of reversing force while discovering that the new load changes its timing. Her ambition remains public recognition; the new choice is to wait until the feat she wants to display is real. This passage remains provisional and does not resolve the subsequent training, Nemi's independent progress, or Tovan's commission.
+
+**Open continuity point for later training:** This scene leaves the practice load unstated. Later movement must distinguish Iria's established six-block sustained rating, the load used in each training attempt, the separate peak margin needed for controlled movement, and the nine-block exhibition target. The scene does not claim those are interchangeable.
+
 ## Book IV — Where the River Turns
 
 **Artistic center:** expeditionary discovery and a different type of mastery. The gorge is worth visiting in its own right.
