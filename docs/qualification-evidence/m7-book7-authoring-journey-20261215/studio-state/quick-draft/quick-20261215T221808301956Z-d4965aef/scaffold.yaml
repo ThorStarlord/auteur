@@ -1,0 +1,160 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261215T221808301956Z-d4965aef
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: Tomas tries to make a still paper bird bank across the painted screen,
+    pursuing a small visual accomplishment for its own pleasure.
+  first_scene_intent: 'Revise the current working scene to carry forward its preceding
+    promise: Tomas makes the next bird from a plain square folded without cutting.
+    The earlier cutout may serve only as a brief comparison. Use one crease in a wing,
+    the paper distance, wrist angle, late window light and screen as the materials
+    of the craft problem. Let a failed attempt show why the folded bird loses its
+    silhouette or motion; give one modest, repeatable success that belongs to Tomas.
+    Keep the practice private and separate from Inez inquiry and Maras repair. Preserve
+    the open future and the quiet scale.'
+  reader_experience: Let the reader share the sensory pleasure of testing an image,
+    noticing failure, adjusting the fold and seeing a fleeting but earned turn.
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: Tomas tries to make a still paper bird bank across the painted screen,
+      p
+    core_answer: Tomas tries to make a still paper bird bank across the painted screen,
+      pursuing a small visual accomplishment for its own pleasure.
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: Let the reader share the sensory pleasure of testing an image, noticing
+          failure, adjusting the fold and seeing a fleeting but earned turn.
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: Let the reader share the sensory pleasure of testing
+          an image, noticing failure, adjusting the fold and seeing a fleeting but
+          earned turn.
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: author_stated
+      author_input: Let the reader share the sensory pleasure of testing an image,
+        noticing failure, adjusting the fold and seeing a fleeting but earned turn.
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: 'Revise the current working scene to carry forward its preceding promise:
+          Tomas makes the next bird from a plain square folded without cutting. The
+          earlier cutout may serve only as a brief comparison. Use one crease in a
+          wing, the paper distance, wrist angle, late window light and screen as the
+          materials of the craft problem. Let a failed attempt show why the folded
+          bird loses its silhouette or motion; give one modest, repeatable success
+          that belongs to Tomas. Keep the practice private and separate from Inez
+          inquiry and Maras repair. Preserve the open future and the quiet scale.'
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: 'Revise the current working scene to carry forward its preceding promise:
+      Tomas makes the next bird from a plain square folded without cutting. The earlier
+      cutout may serve only as a brief comparison. Use one crease in a wing, the paper
+      distance, wrist angle, late window light and screen as the materials of the
+      craft problem. Let a failed attempt show why the folded bird loses its silhouette
+      or motion; give one modest, repeatable success that belongs to Tomas. Keep the
+      practice private and separate from Inez inquiry and Maras repair. Preserve the
+      open future and the quiet scale.'
+    key_events:
+    - 'Revise the current working scene to carry forward its preceding promise: Tomas
+      makes the next bird from a plain square folded without cutting. The earlier
+      cutout may serve only as a brief comparison. Use one crease in a wing, the paper
+      distance, wrist angle, late window light and screen as the materials of the
+      craft problem. Let a failed attempt show why the folded bird loses its silhouette
+      or motion; give one modest, repeatable success that belongs to Tomas. Keep the
+      practice private and separate from Inez inquiry and Maras repair. Preserve the
+      open future and the quiet scale.'
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: Let the reader share the sensory pleasure of testing an image,
+      noticing failure, adjusting the fold and seeing a fleeting but earned turn.
+    entry_state: Tomas tries to make a still paper bird bank across the painted screen,
+      pursuing a small visual accomplishment for its own pleasure.
+    immediate_goal: 'Revise the current working scene to carry forward its preceding
+      promise: Tomas makes the next bird from a plain square folded without cutting.
+      The earlier cutout may serve only as a brief comparison. Use one crease in a
+      wing, the paper distance, wrist angle, late window light and screen as the materials
+      of the craft problem. Let a failed attempt show why the folded bird loses its
+      silhouette or motion; give one modest, repeatable success that belongs to Tomas.
+      Keep the practice private and separate from Inez inquiry and Maras repair. Preserve
+      the open future and the quiet scale.'
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: Tomas tries to make a still paper bird bank across the painted screen,
+      pursuing a small visual accomplishment for its own pleasure.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: draft_ready
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/Codex/GPT-6
+  current_file: scene_draft.md
+  edit_count: 4
+  backend_request:
+    file: host_agent_request.json
+    literary_source:
+      canvas_id: the-light-fold
+      item_id: tomas-turn-in-shadow
+      prose: f69c0f9387d0f26299d46d363c0a80d9c3fad3e752f0830d3bdbd988a28552ce
+      intentions: a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d
+    request_id: quick-20261215T221808301956Z-d4965aef:8e830bf661b45065
+    request_sha256: 8e830bf661b450652d0d848de0e49e6a224880aa30ada17231aee1701b0a3a49
+  candidate_sha256: 757c55cf7d71eaf3fdc9d608c760e64e8fd87305a7d927ed10b5e420fb6b63b3
+  backend_response:
+    file: host_agent_response.json
+    runtime: Codex
+    model: GPT-6
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.

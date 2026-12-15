@@ -1,18 +1,18 @@
 # The Light Behind the Fold - working authoring record
 
-This folder preserves a disposable Book 7 authoring undertaking and the working scenes made through Auteur on 2026-12-15. The exact Studio Canvas, Story Realization, Quick Draft and Project owner state are in [disposable-project](disposable-project/); [working-scenes.md](working-scenes.md) is a readable transcript of the three working scenes.
+This folder preserves a disposable Book 7 authoring undertaking and the working scenes made through Auteur on 2026-12-15. The disposable Project identity and Blueprint snapshot are in [disposable-project](disposable-project/). The exact current Studio Canvas and Story Realization/Quick Draft owner records are preserved in [studio-state](studio-state/); [working-scenes.md](working-scenes.md) is a readable transcript of the original three scenes and the later Tomas revision.
 
 ## Artistic responsibility
 
 The direction is an intimate fair-play mystery about Inez reading physical changes in a painted folding screen while Mara and Tomas have separate, worthwhile uses for it. Tomas's purpose is private visual craft: finding the moment when his paper bird's shadow beak meets a painted branch among the screen's reeds. His purpose does not depend on Inez's inquiry or Mara's repair.
 
-The working sequence contains:
+The initial working sequence contains:
 
 1. **The Room at Four** - the screen's changed position, Mara's ceramic repair, Tomas's shadow play on painted reeds, and Inez's unresolved request to inspect a hinge.
 2. **A Softer Light** - Mara returns the following afternoon, tests the repair, and notices a hinge mark without claiming who moved the panel.
 3. **The Branch in Shadow** - later that afternoon, Tomas adjusts the paper cut, distance, and panel angle. The small image fails, meets the painted branch, and changes again as the light shifts. The scene leaves his practice and the screen's future open.
 
-All three scenes remain **working, noncanonical prose**. The Book 7 Story Identity was accepted only in the disposable Project through its existing owner. No native Structure, accepted Chapter, accepted Book, or Series canon was created from this undertaking.
+The three original scenes and Tomas's later revision remain **working, noncanonical prose**. The Book 7 Story Identity was accepted only in the disposable Project through its existing owner. No native Structure, accepted Chapter, accepted Book, or Series canon was created from this undertaking.
 
 ## Exact owner provenance
 
@@ -35,6 +35,11 @@ A later artifact inspection found literal question-mark substitutions in the sav
 
 An independent reader, blind to the Architecture, found Tomas's scene physically consistent with the source, locally satisfying, and distinct from Inez's inquiry and Mara's repair. The reader asked only that its same-afternoon timing be clear; that wording was revised. This is one independent literary reading, not human usability or independent creative-effectiveness evidence.
 
-The retained native Project contains a generated Blueprint scaffold with generic defaults, including an eight-Chapter estimate. It was not treated as a source-grounded or author-reviewed Structure. The native Chapters directory remains empty. The next authoring responsibility is to determine whether these three scenes support a faithful Structure/Outline proposal through existing owners; do not infer accepted predecessors from the scaffold or claim a completed multi-Chapter Book.
+The retained native Project contains a generated Blueprint scaffold with generic defaults, including an eight-Chapter estimate. It was not treated as a source-grounded or author-reviewed Structure. The native Chapters directory remains empty. The next authoring responsibility is to determine whether these four working scenes support a faithful Structure/Outline proposal through existing owners; do not infer accepted predecessors from the scaffold or claim a completed multi-Chapter Book.
 
 Canonical product code at preservation is main `6e049f9eb4e59baa0c9430d17592efd173efae4a`. PR #799 integrates exact-candidate freshness for Quick Draft; PR #800 integrates exact-request identity checks for Story Realization's `complete-file` handoff. Neither PR accepts this working narrative.
+
+
+## Tomas continuation
+
+The exact identity reconciliation, source dependencies, host-agent Realization and Quick Draft envelopes, revision history, independent reading, and current limitations are recorded in [tomas-continuation.md](tomas-continuation.md). The full current Canvas and owner records are preserved in [studio-state](studio-state/). Tomas now has a fourth working scene, **The Turn in the Shadow**, revised to fulfill the prior no-cut folded-bird promise. It remains working prose without Chapter critic review or acceptance.

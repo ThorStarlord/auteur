@@ -1,0 +1,169 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261215T210953872310Z-c1720f6a
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: A source-grounded, noncanonical scene following The Room at Four and A
+    Softer Light in the disposable Book 7 canvas. Tomas privately works a paper bird
+    shadow across the folding screen's painted reeds; the shadow beak meets a painted
+    branch when he changes cut, distance and angle. Keep the receiving surface on
+    the screen itself. His pleasure belongs to visual craft, not to Inez's evidence
+    and not to public display. Preserve the room's afternoon chronology and the screen's
+    uncertain future.
+  first_scene_intent: Write the next-afternoon scene in close third person from Tomas's
+    perspective. Develop the intrinsic pleasure and one small frustration of trying
+    to make the bird seem to turn while the paper stays almost still. Use the screen's
+    painted reeds as the shadow surface. Let cut, distance, panel angle and fading
+    light matter physically. Keep his activity private and separate from Inez's clue
+    trail and Mara's repair. Do not force a meeting, performance, moral choice, or
+    final arrangement. Produce actual literary prose with a quiet but satisfying local
+    accomplishment and an open future.
+  reader_experience: ''
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: A source-grounded, noncanonical scene following The Room at Four and A
+      S
+    core_answer: A source-grounded, noncanonical scene following The Room at Four
+      and A Softer Light in the disposable Book 7 canvas. Tomas privately works a
+      paper bird shadow across the folding screen's painted reeds; the shadow beak
+      meets a painted branch when he changes cut, distance and angle. Keep the receiving
+      surface on the screen itself. His pleasure belongs to visual craft, not to Inez's
+      evidence and not to public display. Preserve the room's afternoon chronology
+      and the screen's uncertain future.
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: Not specified by the author.
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: Not specified by the author.
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: not_specified
+      author_input: null
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: Write the next-afternoon scene in close third person from Tomas's perspective.
+          Develop the intrinsic pleasure and one small frustration of trying to make
+          the bird seem to turn while the paper stays almost still. Use the screen's
+          painted reeds as the shadow surface. Let cut, distance, panel angle and
+          fading light matter physically. Keep his activity private and separate from
+          Inez's clue trail and Mara's repair. Do not force a meeting, performance,
+          moral choice, or final arrangement. Produce actual literary prose with a
+          quiet but satisfying local accomplishment and an open future.
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: Write the next-afternoon scene in close third person from Tomas's perspective.
+      Develop the intrinsic pleasure and one small frustration of trying to make the
+      bird seem to turn while the paper stays almost still. Use the screen's painted
+      reeds as the shadow surface. Let cut, distance, panel angle and fading light
+      matter physically. Keep his activity private and separate from Inez's clue trail
+      and Mara's repair. Do not force a meeting, performance, moral choice, or final
+      arrangement. Produce actual literary prose with a quiet but satisfying local
+      accomplishment and an open future.
+    key_events:
+    - Write the next-afternoon scene in close third person from Tomas's perspective.
+      Develop the intrinsic pleasure and one small frustration of trying to make the
+      bird seem to turn while the paper stays almost still. Use the screen's painted
+      reeds as the shadow surface. Let cut, distance, panel angle and fading light
+      matter physically. Keep his activity private and separate from Inez's clue trail
+      and Mara's repair. Do not force a meeting, performance, moral choice, or final
+      arrangement. Produce actual literary prose with a quiet but satisfying local
+      accomplishment and an open future.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: Not specified by the author; keep this open.
+    entry_state: A source-grounded, noncanonical scene following The Room at Four
+      and A Softer Light in the disposable Book 7 canvas. Tomas privately works a
+      paper bird shadow across the folding screen's painted reeds; the shadow beak
+      meets a painted branch when he changes cut, distance and angle. Keep the receiving
+      surface on the screen itself. His pleasure belongs to visual craft, not to Inez's
+      evidence and not to public display. Preserve the room's afternoon chronology
+      and the screen's uncertain future.
+    immediate_goal: Write the next-afternoon scene in close third person from Tomas's
+      perspective. Develop the intrinsic pleasure and one small frustration of trying
+      to make the bird seem to turn while the paper stays almost still. Use the screen's
+      painted reeds as the shadow surface. Let cut, distance, panel angle and fading
+      light matter physically. Keep his activity private and separate from Inez's
+      clue trail and Mara's repair. Do not force a meeting, performance, moral choice,
+      or final arrangement. Produce actual literary prose with a quiet but satisfying
+      local accomplishment and an open future.
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: A source-grounded, noncanonical scene following The Room at Four and
+      A Softer Light in the disposable Book 7 canvas. Tomas privately works a paper
+      bird shadow across the folding screen''s painted reeds; the shadow beak meets
+      a painted branch when he changes cut, distance and angle. Keep the receiving
+      surface on the screen itself. His pleasure belongs to visual craft, not to Inez''s
+      evidence and not to public display. Preserve the room''s afternoon chronology
+      and the screen''s uncertain future.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: draft_ready
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/Codex/GPT-6
+  current_file: scene_draft.md
+  edit_count: 1
+  backend_request:
+    file: host_agent_request.json
+    request_id: quick-20261215T210953872310Z-c1720f6a:679ed393ca2a073c
+    request_sha256: 679ed393ca2a073cffd20a022787ac1b5eee2afcd303fc91598c82ecc556983d
+  candidate_sha256: 6c73d2d16cdb81e7ba83bb7deacffd862c40413c22782c2c20c9123601906877
+  backend_response:
+    file: host_agent_response.json
+    runtime: Codex
+    model: GPT-6
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.
