@@ -3461,7 +3461,10 @@
       setStatus("Preparing Chapter " + chapter + " plan request…");
       fetch("/api/beginner/chapters/" + chapter + "/plan/prepare", {
         method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ command_id: nextCommandId("chapter-plan") }),
+        body: JSON.stringify({
+          command_id: nextCommandId("chapter-plan"),
+          workspace_id: state.workspaceId || null,
+        }),
       }).then(readJson).then(function () { return refreshNextChapterPlan(chapter); })
         .catch(function (error) { setStatus("Could not prepare Chapter plan: " + error.message); });
     } else if (action === "check-plan") {

@@ -24,7 +24,21 @@ from auteur.beginner.chapter_planning import (
     prepare_chapter_plan,
     project_chapter_planning,
 )
-from auteur.beginner.continuation import build_contextual_chapter_plan
+from auteur.beginner.continuation import (
+    ContinuationState,
+    OutlineChapter,
+    OutlineProposal,
+    accepted_milestone_fingerprint,
+    build_contextual_chapter_plan,
+)
+from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef, SessionEnvelope
+from auteur.beginner.literary_formalization import (
+    build_literary_source_manifest,
+    persist_literary_source,
+    source_chapter_sections,
+)
+from auteur.beginner.persistence import BeginnerSessionStore
+from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
 from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.expression import BookExpressionStore, ChapterExpressionStore, ExpressionStore
 from auteur.expression.pilot import build_scene_prompt
@@ -172,6 +186,183 @@ def _chapter_two_plan() -> str:
         },
         sort_keys=False,
     )
+
+
+def _source_bound_workspace(root: Path) -> str:
+    workspace_id = "observatory-source"
+    manuscript = "\n\n".join(
+        f"## {roman}. Chapter {roman}\n\nUnique source passage for division {roman}."
+        for roman in ("I", "II", "III", "IV", "V")
+    )
+    canvas = WorkingCanvas(
+        canvas_id="observatory-canvas",
+        revision=1,
+        items=[CanvasItem(id="observatory-manuscript", title="Observatory", content=manuscript)],
+        positions={"observatory-manuscript": CanvasPosition(x=0, y=0)},
+    )
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["observatory-manuscript"], scope="book"
+    )
+    persist_literary_source(root, workspace_id, manifest)
+    accepted = [
+        AcceptedMilestoneReference(
+            milestone_id="story_identity",
+            revision=RevisionRef(artifact_id="identity", revision=1),
+            fingerprint="identity-v1",
+        ),
+        AcceptedMilestoneReference(
+            milestone_id="whole_story_structure",
+            revision=RevisionRef(artifact_id="structure", revision=1),
+            fingerprint="structure-v1",
+        ),
+    ]
+    chapters = tuple(
+        OutlineChapter(
+            chapter_index=alignment.chapter_index,
+            role=f"Role {alignment.chapter_index}",
+            purpose=f"Purpose {alignment.chapter_index}",
+            character_pressure=f"Pressure {alignment.chapter_index}",
+            reader_after=f"Reader change {alignment.chapter_index}",
+            source_heading=alignment.source_heading,
+            source_item_id=alignment.source_item_id,
+            source_section_sha256=alignment.source_section_sha256,
+            source_evidence=f"Division {alignment.chapter_index} evidence",
+        )
+        for alignment, _section in source_chapter_sections(manifest)
+    )
+    proposal = OutlineProposal(
+        proposal_id="outline:observatory-source:1",
+        title="Observatory",
+        source_refs=("story_identity", "whole_story_structure", "studio-source:observatory-manuscript"),
+        chapters=chapters,
+        source_manifest_sha256=manifest.manifest_sha256,
+        accepted_inputs_fingerprint=accepted_milestone_fingerprint(accepted),
+    )
+    session = SessionEnvelope.new("observatory-source", "fantasy", "A source-grounded undertaking.").model_copy(
+        update={
+            "accepted_milestones": accepted,
+            "continuation": ContinuationState(outline_proposal=proposal, outline_accepted=True),
+        }
+    )
+    BeginnerSessionStore(root, workspace_id).create(session)
+    return workspace_id
+
+
+def test_chapter_n_plan_uses_only_its_accepted_studio_source_division(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    workspace_id = _source_bound_workspace(root)
+
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="chapter-two-source-plan", workspace_id=workspace_id
+    )
+    request = load_host_agent_request(prepared.request_path)
+    assert "Unique source passage for division II." in request.user
+    assert "Unique source passage for division I." not in request.user
+    assert "Unique source passage for division III." not in request.user
+    assert "not accepted native Chapter events or facts" in request.system
+
+    completed = complete_chapter_plan(
+        root,
+        2,
+        command_id=prepared.command_id,
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    assert completed.status == "proposed"
+    accept_chapter_plan(
+        root,
+        2,
+        candidate_id=completed.candidate_id,
+        command_id="accept-chapter-two-source-plan",
+    )
+    prepare_accepted_chapter_plan_structure_projection(root, 2)
+    projected_scene = root / "chapters" / "02" / "scenes" / "scene-02-01.yaml"
+    assert "Unique source passage for division II." in projected_scene.read_text(encoding="utf-8")
+    assert "Unique source passage for division I." not in projected_scene.read_text(encoding="utf-8")
+    assert any(
+        item["chapter_index"] == 2 for item in _accepted_prior_pov_context(root, 3)
+    )
+
+
+def test_source_free_chapter_n_planning_ignores_optional_workspace_identity(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="source-free-plan", workspace_id="canvas-without-literary-source"
+    )
+    request = load_host_agent_request(prepared.request_path)
+    assert "SELECTED STUDIO SOURCE DIVISION" not in request.user
+
+
+def test_chapter_n_source_bound_response_is_stale_after_working_outline_changes(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    workspace_id = _source_bound_workspace(root)
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="chapter-two-stale-source-plan", workspace_id=workspace_id
+    )
+    request = load_host_agent_request(prepared.request_path)
+    store = BeginnerSessionStore(root, workspace_id)
+    session = store.load()
+    continuation = session.continuation
+    proposal = continuation.outline_proposal
+    updated_chapters = (
+        proposal.chapters[0],
+        proposal.chapters[1].model_copy(update={"purpose": "Revised author-reviewed purpose."}),
+        *proposal.chapters[2:],
+    )
+    updated_proposal = proposal.model_copy(update={"chapters": updated_chapters})
+    store.update(
+        session.session_version,
+        lambda current: current.model_copy(
+            update={"continuation": current.continuation.model_copy(update={"outline_proposal": updated_proposal})}
+        ),
+    )
+    with pytest.raises(ValueError, match="stale"):
+        complete_chapter_plan(
+            root,
+            2,
+            command_id=prepared.command_id,
+            response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+        )
+
+
+def test_chapter_n_acceptance_refuses_a_changed_working_outline(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    workspace_id = _source_bound_workspace(root)
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="chapter-two-acceptance-stale-plan", workspace_id=workspace_id
+    )
+    request = load_host_agent_request(prepared.request_path)
+    completed = complete_chapter_plan(
+        root,
+        2,
+        command_id=prepared.command_id,
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    store = BeginnerSessionStore(root, workspace_id)
+    session = store.load()
+    continuation = session.continuation
+    proposal = continuation.outline_proposal
+    revised = proposal.chapters[1].model_copy(update={"purpose": "A changed reviewed purpose."})
+    updated_proposal = proposal.model_copy(
+        update={"chapters": (proposal.chapters[0], revised, *proposal.chapters[2:])}
+    )
+    store.update(
+        session.session_version,
+        lambda current: current.model_copy(
+            update={"continuation": current.continuation.model_copy(update={"outline_proposal": updated_proposal})}
+        ),
+    )
+    with pytest.raises(ValueError, match="stale"):
+        accept_chapter_plan(
+            root,
+            2,
+            candidate_id=completed.candidate_id,
+            command_id="accept-stale-studio-plan",
+        )
+    assert not (root / "chapters" / "02" / "outline.yaml").exists()
 
 def test_accepted_chapter_plan_projects_through_scene_chapter_and_book_expression_owners(
     tmp_path: Path,
@@ -800,6 +991,7 @@ def test_chapter_plan_projection_rejects_outline_symlink_before_read(
 def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: Path) -> None:
     root = tmp_path / "project"
     _project(root)
+    workspace_id = _source_bound_workspace(root)
     (root / "chapters" / "2").mkdir()
     server = BeginnerWorkspaceServer(root, port=0)
     thread = server.start_in_thread()
@@ -810,13 +1002,18 @@ def test_served_chapter_n_plan_and_draft_handoff_uses_existing_owners(tmp_path: 
 
         prepare_request = Request(
             f"http://127.0.0.1:{server.port}/api/beginner/chapters/2/plan/prepare",
-            data=b'{"command_id":"served-chapter-2-plan"}',
+            data=json.dumps(
+                {"command_id": "served-chapter-2-plan", "workspace_id": workspace_id}
+            ).encode("utf-8"),
             headers={"Content-Type": "application/json", "Accept": "application/json"},
             method="POST",
         )
         with urlopen(prepare_request) as response:
             prepared = yaml.safe_load(response.read().decode("utf-8"))
         host_request = load_host_agent_request(root / prepared["request_path"])
+        assert "Unique source passage for division II." in host_request.user
+        assert "Unique source passage for division I." not in host_request.user
+        assert "Unique source passage for division III." not in host_request.user
         response_payload = build_host_agent_response(host_request, _chapter_two_plan())
         write_host_agent_response(root / prepared["response_path"], response_payload)
         completed = complete_chapter_plan(

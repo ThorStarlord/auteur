@@ -1191,9 +1191,15 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 command_id = payload.get("command_id")
                 if not isinstance(command_id, str) or not command_id:
                     raise BeginnerRequestError(400, "command_id must be a non-empty string")
+                workspace_id = payload.get("workspace_id")
+                if workspace_id is not None and not isinstance(workspace_id, str):
+                    raise BeginnerRequestError(400, "workspace_id must be a string when supplied")
                 try:
                     prepared = prepare_chapter_plan(
-                        self.project_root, chapter_index, command_id=command_id
+                        self.project_root,
+                        chapter_index,
+                        command_id=command_id,
+                        workspace_id=workspace_id,
                     )
                 except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc
