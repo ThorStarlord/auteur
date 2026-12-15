@@ -1,0 +1,122 @@
+﻿{
+  "project": "C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-current-main-book5-reentry-20261214",
+  "gathered_at": "2026-12-15T00:05:06.313182+00:00",
+  "identity": {
+    "status": "present",
+    "genre": "mystery",
+    "mode": "intimate",
+    "medium": "short_story",
+    "title": "Before the Strip Turns"
+  },
+  "blueprint": {
+    "status": "present",
+    "chapters": 0,
+    "planned_chapters": 3
+  },
+  "structure_diagnostics": {
+    "errors": 0,
+    "warnings": 8,
+    "total": 9
+  },
+  "scenes": {
+    "total": 6,
+    "accepted": 6
+  },
+  "stages": {
+    "identity": {
+      "complete": true,
+      "detail": "Before the Strip Turns"
+    },
+    "structure": {
+      "complete": true,
+      "detail": "0 errors, 8 warnings"
+    },
+    "realization": {
+      "complete": true,
+      "detail": "6 of 6 scenes accepted"
+    },
+    "drafting": {
+      "complete": true,
+      "detail": "3 chapters with content"
+    },
+    "reasoning": {
+      "complete": true,
+      "detail": "3 of 3 planned Chapters accepted"
+    },
+    "reconciliation": {
+      "complete": true,
+      "detail": "completed"
+    },
+    "acceptance": {
+      "complete": true,
+      "detail": "1 acceptances"
+    },
+    "assembly": {
+      "complete": true,
+      "detail": "accepted (rev 2)"
+    },
+    "publishing": {
+      "complete": true,
+      "detail": "published (html, epub)"
+    }
+  },
+  "current_stage": null,
+  "chapters": [
+    {
+      "chapter_id": "01",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "02",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 2
+    },
+    {
+      "chapter_id": "03",
+      "expression": "accepted (rev 1)",
+      "prose": "missing",
+      "reconciliation": "not_started",
+      "scenes": 2
+    }
+  ],
+  "book": {
+    "expression": "accepted (rev 2)",
+    "manuscript": "exists (book_book_01_v002_accepted.yaml)",
+    "acceptances": 1,
+    "completions": 1,
+    "latest_acceptance": "2026-12-06T06:28:43.041375+00:00",
+    "latest_completion": "2026-12-06T06:29:29.769863+00:00",
+    "accepted": true,
+    "proposal": null,
+    "accepted_at": "2026-12-06T06:28:43.041268+00:00",
+    "publication": {
+      "status": "published",
+      "formats": [
+        "html",
+        "epub"
+      ],
+      "created_at": "2026-12-15T00:02:23.313210+00:00"
+    }
+  },
+  "series": null,
+  "beginner_workspace": null,
+  "reconciliation": {
+    "status": "completed",
+    "inspection": "inspection_202612060",
+    "publication": null,
+    "acceptance": "book_acceptance_6e6bc0c68704c178",
+    "completion": "book_completion_00c3a8c44c9ba03c",
+    "routing": "routing_inspection_2",
+    "plan": "book_application_set"
+  },
+  "lifecycle": {},
+  "commitment": {},
+  "stale": [],
+  "blocks": [],
+  "suggested_command": null
+}
