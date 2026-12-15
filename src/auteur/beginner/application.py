@@ -183,7 +183,9 @@ from .persistence import (
     JsonObject,
     JsonValue,
     ReceiptAcquisition,
+    _FilesystemLock,
 )
+from .literary_formalization import LiterarySourceManifest, load_literary_source, persist_literary_source
 from .promotion import PromotionPreview, build_promotion_preview
 from ..story_design_packs.models import PackProvenance
 from .projections import (
@@ -719,35 +721,111 @@ class BeginnerWorkspaceApplication:
         project_id: str,
         premise: str,
         guidance_genre: str = "mystery",
+        literary_source: dict[str, Any] | None = None,
     ) -> SessionEnvelope:
-        """Create the workspace session; replays the recorded result on retry."""
-        acquisition = self.receipt_store.begin(command_id, command_type="create_workspace")
-        if acquisition.outcome == "completed_replay":
-            return self.session_store.load()
-        if acquisition.outcome != "owner_claim":
-            raise BeginnerWorkspaceError(f"command already in progress: {command_id}")
-        try:
-            session = SessionEnvelope.new(
-                project_id=project_id,
-                guidance_genre=guidance_genre,
-                premise=premise,
+        """Create a working session and recover only an exact interrupted intent."""
+        source = (
+            LiterarySourceManifest.model_validate_json(
+                json.dumps(literary_source, ensure_ascii=False), strict=True
             )
-            analysis = self.architecture_analyzer.analyze(
-                premise=premise,
-                source_provenance=self._available_dimension_sources(session),
-            )
-            session = session.model_copy(update={"architecture_analysis": analysis})
-            session = session.model_copy(update={"working_composition": self._initial_composition(session)})
-            saved = self.session_store.create(session)
-        except (BeginnerPersistenceError, ValueError):
-            raise
-        self._journey["basis_digest"] = self._current_digest(saved)
-        self._save_journey()
-        self.receipt_store.complete(
-            acquisition,
-            {"workspace_id": self.workspace_id, "session_version": saved.session_version},
+            if literary_source is not None else None
         )
-        return saved
+        operation_intent: JsonObject | None = (
+            {
+                "operation": "create_workspace",
+                "project_id": project_id,
+                "guidance_genre": guidance_genre,
+                "premise_sha256": hashlib.sha256(premise.encode("utf-8")).hexdigest(),
+                "literary_source_sha256": source.manifest_sha256,
+            }
+            if source is not None else None
+        )
+        creation_lock = self.session_store.session_path.parent / ".create-workspace.lock"
+        with _FilesystemLock(creation_lock):
+            acquisition = self.receipt_store.begin(
+                command_id,
+                command_type="create_workspace",
+                operation_intent=operation_intent,
+            )
+            if acquisition.outcome == "completed_replay":
+                return self.session_store.load()
+            if acquisition.outcome == "existing_in_progress":
+                existing = (
+                    self.session_store.load()
+                    if self.session_store.session_path.exists() else None
+                )
+                if existing is not None:
+                    if (existing.project_id, existing.guidance_genre, existing.premise) != (
+                        project_id, guidance_genre, premise
+                    ):
+                        raise BeginnerWorkspaceError("interrupted Project creation does not match this request")
+                    stored_source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+                    expected_source_sha = (
+                        operation_intent.get("literary_source_sha256")
+                        if operation_intent is not None else None
+                    )
+                    if (stored_source.manifest_sha256 if stored_source else None) != expected_source_sha:
+                        raise BeginnerWorkspaceError("interrupted Project source snapshot does not match this request")
+                    self.receipt_store.recover_complete(
+                        command_id,
+                        command_type="create_workspace",
+                        operation_intent=operation_intent,
+                        result={"workspace_id": self.workspace_id, "session_version": existing.session_version},
+                    )
+                    return existing
+                if source is None and operation_intent is not None:
+                    raise BeginnerWorkspaceError("interrupted Project creation requires its original Studio snapshot")
+                if source is not None:
+                    persist_literary_source(self.session_store.workspace_root, self.workspace_id, source)
+                session = SessionEnvelope.new(
+                    project_id=project_id,
+                    guidance_genre=guidance_genre,
+                    premise=premise,
+                )
+                analysis = self.architecture_analyzer.analyze(
+                    premise=premise,
+                    source_provenance=self._available_dimension_sources(session),
+                )
+                session = session.model_copy(update={"architecture_analysis": analysis})
+                session = session.model_copy(update={"working_composition": self._initial_composition(session)})
+                saved = self.session_store.create(session)
+                self._journey["basis_digest"] = self._current_digest(saved)
+                self._save_journey()
+                self.receipt_store.recover_complete(
+                    command_id,
+                    command_type="create_workspace",
+                    operation_intent=operation_intent,
+                    result={"workspace_id": self.workspace_id, "session_version": saved.session_version},
+                )
+                return saved
+            if acquisition.outcome != "owner_claim":
+                raise BeginnerWorkspaceError(f"command already in progress: {command_id}")
+            try:
+                if source is not None:
+                    if source.canvas_id != self.workspace_id:
+                        raise ValueError("Studio Canvas identity must match the working Project identity")
+                    persist_literary_source(self.session_store.workspace_root, self.workspace_id, source)
+                session = SessionEnvelope.new(
+                    project_id=project_id,
+                    guidance_genre=guidance_genre,
+                    premise=premise,
+                )
+                analysis = self.architecture_analyzer.analyze(
+                    premise=premise,
+                    source_provenance=self._available_dimension_sources(session),
+                )
+                session = session.model_copy(update={"architecture_analysis": analysis})
+                session = session.model_copy(update={"working_composition": self._initial_composition(session)})
+                saved = self.session_store.create(session)
+            except (BeginnerPersistenceError, ValueError):
+                raise
+            self._journey["basis_digest"] = self._current_digest(saved)
+            self._save_journey()
+            self.receipt_store.complete(
+                acquisition,
+                {"workspace_id": self.workspace_id, "session_version": saved.session_version},
+            )
+            return saved
 
     def continue_from_architecture(
         self,
@@ -1230,8 +1308,10 @@ class BeginnerWorkspaceApplication:
             prepare_chapter_generation,
             prepare_chapter_structure_projection,
         )
-
         try:
+            literary_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
             prepare_chapter_structure_projection(
                 self.session_store.workspace_root,
                 chapter_index,
@@ -1245,6 +1325,9 @@ class BeginnerWorkspaceApplication:
                 planning_outline=outline,
                 planning_source=source,
                 allow_empty_initial_bible=True,
+                literary_source=(
+                    literary_source.model_dump(mode="json") if literary_source else None
+                ),
             )
         except (FileExistsError, FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
             raise BeginnerWorkspaceError(str(exc)) from exc
@@ -1263,13 +1346,19 @@ class BeginnerWorkspaceApplication:
             complete_chapter_generation,
             replay_completed_chapter_generation,
         )
-
         try:
+            literary_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
+            literary_source_data = (
+                literary_source.model_dump(mode="json") if literary_source else None
+            )
             replay = replay_completed_chapter_generation(
                 self.session_store.workspace_root,
                 1,
                 command_id=command_id,
                 response_payload=response_payload,
+                literary_source=literary_source_data,
             )
             if replay is not None:
                 return replay
@@ -1281,6 +1370,7 @@ class BeginnerWorkspaceApplication:
                 response_payload=response_payload,
                 planning_outline=outline,
                 planning_source=source,
+                literary_source=literary_source_data,
             )
         except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
             raise BeginnerWorkspaceError(str(exc)) from exc

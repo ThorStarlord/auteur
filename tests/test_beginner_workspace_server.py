@@ -7,6 +7,8 @@ from contextlib import contextmanager
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+import pytest
+
 from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef, SessionEnvelope
 from auteur.beginner.server import BeginnerRuntimeDependencies, BeginnerWorkspaceServer
@@ -127,6 +129,58 @@ def create_degraded_workspace(server, payload=None):
     )
     assert projection["discovery"]["status"] == "unavailable"
     return status, projection
+
+
+def test_studio_project_creation_refuses_source_changed_after_inspection(tmp_path):
+    from auteur.beginner.studio_store import CanvasItem, CanvasPosition, CanvasStore
+
+    canvas_store = CanvasStore(tmp_path, "formalize-canvas")
+    canvas = canvas_store.create()
+    canvas = canvas_store.apply(
+        "create-item",
+        expected_revision=canvas.revision,
+        command_id="add-vision",
+        payload={
+            "item": CanvasItem(
+                id="story-vision", kind="note", title="Story Vision", content="A finite story."
+            ).model_dump(mode="json"),
+            "position": CanvasPosition(x=0, y=0).model_dump(mode="json"),
+        },
+    )
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    try:
+        canvas_store.apply(
+            "update-item",
+            expected_revision=canvas.revision,
+            command_id="change-vision",
+            payload={
+                "item": CanvasItem(
+                    id="story-vision", kind="note", title="Story Vision", content="A materially changed story."
+                ).model_dump(mode="json"),
+            },
+        )
+        with pytest.raises(HTTPError) as error:
+            post_json(server, "/api/beginner/workspaces", {
+                "command_id": "formalize-stale",
+                "workspace_id": "formalize-canvas",
+                "project_id": "formalize-canvas",
+                "premise": "A finite story.",
+                "studio_source": {
+                    "canvas_id": "formalize-canvas",
+                    "expected_revision": canvas.revision,
+                    "item_ids": ["story-vision"],
+                    "scope": "book",
+                },
+            })
+        assert error.value.code == 409
+        assert "changed after inspection" in error.value.read().decode("utf-8")
+        _, workspaces = get_json(server, "/api/beginner/workspaces")
+        assert workspaces["workspaces"] == []
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+        assert not thread.is_alive()
 
 
 def test_create_and_read_beginner_workspace(tmp_path):

@@ -54,6 +54,7 @@ from .discovery import (
 from .contracts import MutationCommand
 from .persistence import BeginnerConcurrencyError, BeginnerPersistenceError
 from .studio_store import CanvasStore, list_canvas_summaries
+from .literary_formalization import build_literary_source_manifest, load_literary_source
 from .studio_full_evidence import project_legacy_genre_evidence
 from .studio_architecture import (
     apply_architecture_review, complete_architecture, prepare_architecture, project_architecture,
@@ -184,14 +185,21 @@ def _json_value(value: Any) -> Any:
     return value
 
 
-def projection_to_dict(projection: WorkspaceProjection, *, workspace_id: str) -> dict[str, Any]:
+def projection_to_dict(
+    projection: WorkspaceProjection, *, workspace_id: str, project_root: Path | None = None
+) -> dict[str, Any]:
     card = projection.decision_card
     decision_workspace = projection.decision_workspace
     guidance_inspector = projection.guidance_inspector
+    literary_source = (
+        load_literary_source(project_root, workspace_id)
+        if project_root is not None else None
+    )
     return {
         "workspace": {
             "workspace_id": workspace_id,
             "session_version": projection.session_version,
+            "literary_source": None if literary_source is None else literary_source.model_dump(mode="json"),
         },
         "session_version": projection.session_version,
         "navigator": [
@@ -900,7 +908,9 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     projection = self._app_for(workspace_id).projection()
                 except BeginnerPersistenceError as exc:
                     raise BeginnerRequestError(404, str(exc)) from exc
-                self._send_json(200, projection_to_dict(projection, workspace_id=workspace_id))
+                self._send_json(200, projection_to_dict(
+                    projection, workspace_id=workspace_id, project_root=self.project_root
+                ))
                 return
             self._send_json(404, {"error": "Not found"})
         except Exception as exc:
@@ -1733,6 +1743,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
         premise = payload.get("premise")
         quick_draft_session_id = payload.get("quick_draft_session_id")
         quick_draft_discoveries = payload.get("quick_draft_discoveries", [])
+        studio_source_request = payload.get("studio_source")
         workspace_id = payload.get("workspace_id") or f"workspace-{secrets.token_hex(4)}"
         project_id = payload.get("project_id") or workspace_id
         if not isinstance(command_id, str) or not command_id:
@@ -1743,8 +1754,32 @@ class _RequestHandler(BaseHTTPRequestHandler):
             raise BeginnerRequestError(400, "premise must be a non-empty string")
         if not isinstance(workspace_id, str) or not workspace_id:
             raise BeginnerRequestError(400, "workspace_id must be a non-empty string")
-        if guidance_genre != "mystery":
+        if guidance_genre not in {"mystery", "generic"}:
             raise BeginnerRequestError(422, f"unsupported guidance_genre: {guidance_genre!r}")
+        literary_source = None
+        if studio_source_request is not None:
+            if not isinstance(studio_source_request, dict):
+                raise BeginnerRequestError(400, "studio_source must be an object")
+            canvas_id = studio_source_request.get("canvas_id")
+            expected_revision = studio_source_request.get("expected_revision")
+            item_ids = studio_source_request.get("item_ids")
+            scope = studio_source_request.get("scope")
+            if canvas_id != workspace_id or type(expected_revision) is not int or not isinstance(item_ids, list):
+                raise BeginnerRequestError(400, "studio_source must identify the current Canvas, revision, selected items, and scope")
+            if type(scope) is not str or not all(isinstance(item_id, str) for item_id in item_ids):
+                raise BeginnerRequestError(400, "studio_source scope and item_ids are invalid")
+            try:
+                canvas = CanvasStore(self.project_root, canvas_id).load()
+                source_manifest = build_literary_source_manifest(
+                    canvas,
+                    expected_revision=expected_revision,
+                    item_ids=item_ids,
+                    scope=scope,
+                )
+                literary_source = source_manifest.model_dump(mode="json")
+            except (FileNotFoundError, OSError, ValueError) as exc:
+                raise BeginnerRequestError(409, str(exc)) from exc
+            guidance_genre = "generic"
         if quick_draft_session_id is not None and (
             not isinstance(quick_draft_session_id, str) or not quick_draft_session_id
         ):
@@ -1780,6 +1815,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 project_id=project_id,
                 premise=premise,
                 guidance_genre=guidance_genre,
+                literary_source=literary_source,
             )
             if quick_draft_session_id is not None:
                 prepare_quick_draft_shape_handoff(
@@ -1795,7 +1831,9 @@ class _RequestHandler(BaseHTTPRequestHandler):
         except ValueError as exc:
             raise BeginnerRequestError(400, str(exc)) from exc
         projection = app.projection()
-        self._send_json(201, projection_to_dict(projection, workspace_id=workspace_id))
+        self._send_json(201, projection_to_dict(
+            projection, workspace_id=workspace_id, project_root=self.project_root
+        ))
 
     def _handle_command(self, workspace_id: str, slug: str, payload: dict[str, Any]) -> None:
         method_name = _COMMAND_HANDLERS.get(slug)
@@ -1848,7 +1886,9 @@ class _RequestHandler(BaseHTTPRequestHandler):
         else:
             handler(command=envelope)
         projection = app.projection()
-        self._send_json(200, projection_to_dict(projection, workspace_id=workspace_id))
+        self._send_json(200, projection_to_dict(
+            projection, workspace_id=workspace_id, project_root=self.project_root
+        ))
 
 
 class _StudioHTTPServer(ThreadingHTTPServer):

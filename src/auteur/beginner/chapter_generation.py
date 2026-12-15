@@ -708,6 +708,7 @@ def _render(
     planning_source_fingerprint: str | None = None,
     author_context: dict[str, Any] | None = None,
     allow_empty_initial_bible: bool = False,
+    literary_source: dict[str, Any] | None = None,
 ) -> tuple[str, str, dict[str, Any], str]:
     if not (root / "bible.json").is_file():
         if not allow_empty_initial_bible or chapter_index != 1:
@@ -730,6 +731,33 @@ def _render(
             raise ValueError(f"Chapter {chapter_index} is not ready for drafting")
     if not isinstance(author_context, dict):
         raise ValueError("Chapter-N contextual plan is missing author_context")
+    if literary_source is not None:
+        from .literary_formalization import LiterarySourceManifest
+
+        try:
+            manifest = LiterarySourceManifest.model_validate_json(
+                json.dumps(literary_source, ensure_ascii=False), strict=True
+            )
+        except ValueError as exc:
+            raise ValueError(f"working Studio source snapshot is invalid: {exc}") from exc
+        author_context = {
+            **author_context,
+            "working_literary_source": {
+                "authority": "working source material; not accepted narrative fact",
+                "scope": manifest.scope,
+                "source_ref": f"Studio Canvas {manifest.canvas_id} revision {manifest.canvas_revision}",
+                "canvas_sha256": manifest.canvas_sha256,
+                "manifest_sha256": manifest.manifest_sha256,
+                "selected_items": [
+                    {
+                        "item_id": item.item_id,
+                        "content_sha256": item.content_sha256,
+                        "source_item": item.canvas_item.model_dump(mode="json"),
+                    }
+                    for item in manifest.items
+                ],
+            },
+        }
     if not (root / "blueprint.yaml").is_file():
         raise FileNotFoundError("accepted blueprint is required before Chapter drafting")
     prior_draft = None
@@ -793,6 +821,7 @@ def prepare_chapter_generation(
     planning_outline: dict[str, Any] | None = None,
     planning_source: dict[str, Any] | None = None,
     allow_empty_initial_bible: bool = False,
+    literary_source: dict[str, Any] | None = None,
 ) -> PreparedChapterGeneration:
     """Prepare the exact Bard request for the active host coding agent."""
     if chapter_index < 1:
@@ -859,6 +888,7 @@ def prepare_chapter_generation(
         ),
         author_context=current_author_context,
         allow_empty_initial_bible=allow_empty_initial_bible,
+        literary_source=literary_source,
     )
 
     if receipt_path.is_file():
@@ -952,6 +982,7 @@ def _complete_chapter_generation_locked(
     response_payload: HostAgentResponse | dict[str, Any],
     planning_outline: dict[str, Any] | None = None,
     planning_source: dict[str, Any] | None = None,
+    literary_source: dict[str, Any] | None = None,
 ) -> CompletedChapterGeneration:
     """Validate an exact, current response and write one Working draft."""
     if chapter_index < 1:
@@ -1003,6 +1034,7 @@ def _complete_chapter_generation_locked(
             planning_source.get("continuation_fingerprint")
             if planning_source is not None else None
         ),
+        literary_source=literary_source,
     )
     if receipt.get("source_fingerprint") != current_fingerprint:
         raise ValueError("Chapter generation response is stale because story context changed")
@@ -1076,6 +1108,7 @@ def complete_chapter_generation(
     response_payload: HostAgentResponse | dict[str, Any],
     planning_outline: dict[str, Any] | None = None,
     planning_source: dict[str, Any] | None = None,
+    literary_source: dict[str, Any] | None = None,
 ) -> CompletedChapterGeneration:
     root = Path(project_root).resolve()
     with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
@@ -1084,6 +1117,7 @@ def complete_chapter_generation(
             response_payload=response_payload,
             planning_outline=planning_outline,
             planning_source=planning_source,
+            literary_source=literary_source,
         )
 
 
@@ -1093,6 +1127,7 @@ def replay_completed_chapter_generation(
     *,
     command_id: str,
     response_payload: HostAgentResponse | dict[str, Any],
+    literary_source: dict[str, Any] | None = None,
 ) -> CompletedChapterGeneration | None:
     """Replay an exact completed response through the existing Chapter owner."""
     root = Path(project_root).resolve()
@@ -1109,6 +1144,7 @@ def replay_completed_chapter_generation(
         response_payload=response_payload,
         planning_outline=receipt.get("planning_outline"),
         planning_source=receipt.get("planning_source"),
+        literary_source=literary_source,
     )
 
 

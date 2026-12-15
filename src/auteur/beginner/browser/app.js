@@ -19,6 +19,7 @@
   var state = {
     workspaceId: null,
     studioCanvasId: null,
+    studioCanvasSnapshot: null,
     sessionVersion: 0,
     currentCardId: null,
     commandCounter: 0,
@@ -736,7 +737,21 @@
 
   function createStoryFromHome() {
     var premise = $("new-story-premise").value.trim();
-    return createStoryFromPremise(premise, {});
+    if (!state.studioCanvasId || !state.studioCanvasSnapshot) {
+      return createStoryFromPremise(premise, {});
+    }
+    var selected = Array.prototype.slice.call(
+      document.querySelectorAll("input[name='studio-source-item']:checked")
+    ).map(function (input) { return input.value; });
+    return createStoryFromPremise(premise, {
+      guidance_genre: "generic",
+      studio_source: {
+        canvas_id: state.studioCanvasId,
+        expected_revision: state.studioCanvasSnapshot.revision,
+        item_ids: selected,
+        scope: $("formalization-scope").value,
+      },
+    });
   }
 
   function loadProjection() {
@@ -2374,6 +2389,31 @@
     renderReviews(projection);
     renderWorkingComposition(projection);
     renderContinuation(projection);
+    renderLiterarySource(projection.workspace && projection.workspace.literary_source);
+  }
+
+  function renderLiterarySource(source) {
+    var panel = $("literary-source-context");
+    if (!panel) return;
+    if (!source) {
+      panel.hidden = true;
+      return;
+    }
+    panel.hidden = false;
+    $("literary-source-summary").textContent =
+      "Working " + source.scope + " scope from Studio Canvas " + source.canvas_id +
+      " revision " + source.canvas_revision + ". This snapshot is preserved as source material; Identity and Structure decisions remain separate.";
+    $("literary-source-items").innerHTML = (source.items || []).map(function (item) {
+      var sourceItem = item.canvas_item || {};
+      return '<details><summary>' + escapeHtml(sourceItem.title) + ' · ' + escapeHtml(sourceItem.kind) +
+        '</summary><p class="hint">Source item ' + escapeHtml(item.item_id) +
+        ' · content SHA-256 ' + escapeHtml(item.content_sha256) + '</p><pre>' +
+        escapeHtml(sourceItem.content) + '</pre>' +
+        (sourceItem.scene_intent ? '<p><strong>Scene intention:</strong> ' + escapeHtml(sourceItem.scene_intent) + '</p>' : '') +
+        (sourceItem.scene_reader_experience ? '<p><strong>Reader experience:</strong> ' + escapeHtml(sourceItem.scene_reader_experience) + '</p>' : '') +
+        (sourceItem.scene_premise ? '<p><strong>Scene premise:</strong> ' + escapeHtml(sourceItem.scene_premise) + '</p>' : '') +
+        '</details>';
+    }).join("");
   }
 
   function bookUpdateStatusLabel(status) {
@@ -3384,7 +3424,9 @@
           throw new Error("This canvas has no saved Story Vision. No workspace was created.");
         }
         state.studioCanvasId = canvasId;
+        state.studioCanvasSnapshot = canvas;
         $("new-story-premise").value = vision.content;
+        renderStudioSourceOptions(canvas);
         $("home-status").textContent =
           "Your saved Story Vision is ready as a working idea. No project or accepted story decisions have been created yet.";
         return canvas;
@@ -3393,6 +3435,23 @@
         $("home-status").textContent = "Could not open this Story Vision: " + error.message;
         return null;
       });
+  }
+
+  function renderStudioSourceOptions(canvas) {
+    var section = $("studio-source-picker");
+    if (!section) return;
+    section.hidden = false;
+    $("studio-source-revision").textContent =
+      "Source Canvas " + canvas.canvas_id + " · revision " + canvas.revision +
+      ". The saved Project will retain this exact snapshot.";
+    $("studio-source-options").innerHTML = (canvas.items || []).map(function (item) {
+      var checked = item.id === "story-vision" ? " checked" : "";
+      return '<div class="studio-source-choice"><label><input type="checkbox" name="studio-source-item" value="' +
+        escapeHtml(item.id) + '"' + checked + '> Carry “' + escapeHtml(item.title) + '” (' +
+        escapeHtml(item.kind) + ') into the Project</label><p class="hint">Source item ID: <code>' +
+        escapeHtml(item.id) + '</code></p><details><summary>Inspect this source</summary><p>' +
+        escapeHtml(item.content) + '</p></details></div>';
+    }).join("");
   }
 
   function restoreStudioCanvasForWorkspace(workspaceId, canvasId) {
