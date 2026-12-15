@@ -19,6 +19,242 @@ The exhibition has a public plaza and a week of secondary attractions: different
 5. After the performance, Dessa invites Iria to visit her school. She has noticed the way Iria controls changing imbalance, not merely the result board. The nine-block victory does not establish superiority to Dessa's eighteen-block historical feat.
 6. An independent professional opportunity: Tovan presents an approach sketch at the exhibition and accepts a survey commission in the northern gorge. Iria buys the miniature of the nine-block pavilion and later decides to see the northern crossing. Their two ambitions happen to converge for a period, but his commission is not contingent on her prize.
 
+### Working scene: The letter at Orchard Bridge
+
+**Status:** provisional working prose for movement 1, not accepted fiction or established Series history. It develops a real choice between immediate professional work and Iria's public-excellence aspiration, while giving Sevi a professional future of her own. The commission and exact exchange are interpretations of the existing movement, not established events.
+
+The letter came folded inside a sheet of sailcloth, its corners held down with four small stones. The messenger had walked from the lower ferry and was still breathing hard when he found them at the orchard landing.
+
+Sevi read the first page standing up. Iria watched the old bearer read the second one twice.
+
+"They want the east approach moved before the spring market," Sevi said. "The bank is firmer there. They have enough timber and a crew, but they need someone to set the lines and place the first span."
+
+The messenger nodded. "They asked whether Iria Vale would join the crew for the first placement."
+
+Iria took the letter when Sevi held it out. A drawing showed a narrow channel between two shelves of dark rock. The proposed crossing was smaller than the orchard bridge. Its scale made the work seem almost simple; the hand that had drawn it had left the anchor points blank.
+
+"I could go," Iria said.
+
+The sentence came out before she had decided whether she meant it. She could already see the trip: a week of unfamiliar stone, a crew waiting for her to say where the lines should go, the first member settling into its cradle. Work that would make her better. Work someone would remember as a bridge she helped place.
+
+Sevi rested one thumb over the empty anchor marks. "You could."
+
+On the table behind her lay the exhibition notice. The provincial city had sent it weeks ago, printed on yellow paper with a picture of the sun-shaped pavilion. Iria had kept it because the artist had drawn the gold ring larger than the square around it.
+
+"If I take the crossing, I miss the season," Iria said.
+
+"You miss most of it. The assessor's first trials begin before the spring market." Sevi looked at her, waiting. She did not say which choice a bearer ought to make.
+
+Iria turned the letter over. There was room at the bottom for a reply. She imagined arriving at the city with no promise beyond the desire itself. Nine blocks was still a number on a poster. She had six. A season could end with nothing more than stronger hands and the knowledge that she had tried. The crossing, at least, would stand.
+
+"I want to see what I can do when the whole square is watching," she said. "I don't want to be carried there by the crew. I want the lift to be mine."
+
+Sevi folded the letter along its old crease. "Then don't go to the crossing."
+
+Iria searched her face for disappointment. Sevi gave her no easy sign to read.
+
+"You'll take it?" Iria asked.
+
+"If the terms are right. They need a bearer who can set the work and leave the crew able to repeat it. I want the coast contract again. This is a different job, and it's worth doing on its own terms." Sevi tapped the drawing. "They have a real problem with the east bank."
+
+The messenger shifted his weight. "They said your name was the one they trusted."
+
+"Then they'll have to trust my answer too." Sevi drew a clean sheet toward her. She wrote that she would come to inspect the bank before accepting the full placement, and that Iria would not be part of the crew. No apology followed it.
+
+Iria looked at the empty anchor points again. The work would be real without her. That was the part she had not wanted to picture. She had thought that choosing the exhibition meant giving something up in theory: wages, practice, a line on her record. Instead the crossing would acquire Sevi's measurements, Sevi's decisions, and a crew that would learn a way of working Iria would not have taught them.
+
+"I can still help you pack," she said.
+
+"You can help me check the line list before I leave." Sevi sanded the ink. "And you can tell the apprentices what the first training failure felt like. Don't make the mistake sound clever after the fact."
+
+Iria smiled. "I won't."
+
+The messenger accepted Sevi's reply and tucked it into the sailcloth. The letter from the coast remained on the table, its blank anchor marks exposed. Sevi began to draw the first pair of lines. Iria took the exhibition notice from beneath the corner stone and carried it to the kitchen wall.
+
+The pavilion in the picture shone against a sky no one had lifted it into yet.
+
+**Developmental consequence:** Iria's aspiration costs her an immediate crossing commission and a learning season; the work goes forward through Sevi's own professional choice. Sevi's decision grows from her standards and interest in renewing coastal work, while the east-bank problem gives this particular commission its own attraction. She is not a consolation prize for Iria's choice. Iria's family and vocational relationships remain available without every character's purpose being subordinated to the exhibition.
+
+### Working scene: A week of other measures
+
+**Status:** provisional working prose for movement 2, not accepted fiction or established Series history. It develops the exhibition as an attractive public culture in its own right and lets Nemi's excellence be seen outside the shared event. The demonstration and exchange are new working interpretations.
+
+The exhibition square had been built for more than the pavilion.
+
+On the first morning Iria entered, a girl in a blue apron was winding a model bridge across a painted river. The bridge was no longer than Iria's hand. Its tiny counterweight turned a wheel, and four little figures rolled a cart over the span. The children around the table applauded when the cart reached the other bank. The girl rewound the cord and let the oldest child try.
+
+Beyond her, a school had set out three frames with different anchor arrangements. An instructor sold ten-minute lessons in how to read their angles before anyone put a hand to a line. A pair of sculptors argued over a model balcony while a bearer listened, then shifted one small hook so the carved stone birds would not tilt the same way when lifted. Near the entrance, a brass band was trying to teach a crowd the rhythm used to call an inspection.
+
+Iria had thought the exhibition would be a hall of names and results. Instead people were buying, teaching, arguing, and making little things work. She wanted to stay at every table. She wanted to take the nine-block notice from the post and put it where she could see it.
+
+The demonstration platform opened at noon. It was an ordinary practice bed with a catch beneath it, not the pavilion rig. When the attendants placed the nine-block frame on its marks, the crowd recognized Nemi before anyone called her name.
+
+Nemi stepped beneath the lines. She had grown taller since the quarry; or perhaps Iria had simply remembered her at the height of the old argument. She checked the line's single anchor point, tested the hanging, and set her feet. The frame rose in one clean pull. It did not drift. Nemi held it steady, then brought it down exactly where it had begun.
+
+The applause reached the market tables. A child on the low rail shouted Nemi's name as if she had just won something.
+
+Nemi bowed once, laughing at the shout. Then she showed the child where the catch would take the frame if the line slipped. She explained the load card and let the child touch the smooth edge of the practice bed. The next person in line was already asking what it cost to book a lesson.
+
+Iria watched from the rope boundary. Nemi had made the lift look almost easy. The frame rose as if the line had been waiting for her hand. It was beautiful, and Iria wanted to be able to do it. She also wanted Nemi to have to meet her at the pavilion.
+
+When Nemi finished, she came to the boundary with chalk across one palm.
+
+"You saw it," she said.
+
+"I saw you hold nine." Iria looked toward the main square. "The pavilion has two ends."
+
+"I know. I've been practicing them." Nemi glanced at the model bridge and the busy tables. "Not all week needs to be about that ring."
+
+She went to the little balcony model, where the sculptor had moved the hook. The children leaned in to see whether the birds would hang level now. Nemi bent to their height and waited while they made a guess.
+
+Iria looked again at the pavilion notice. She wanted to win. The city had offered her more than one reason to stay, and she had not known she needed them until she saw them: a child learning to turn a wheel, a maker defending the shape of a bird, Nemi making a hard lift look like her own idea.
+
+She went to the assessor's desk and put her name beside the trial date.
+
+**Developmental consequence:** the exhibition has pleasures, trades, and acts of learning independent of the contest. Nemi's high-output style earns attention on its own terms and she chooses to share her knowledge; Iria can admire that accomplishment while keeping her wish to defeat Nemi in the pavilion. The official event remains distinct: its shared fixture, two-end control, published conditions, and result are not implied by this demonstration.
+
+### Working scene: After the board
+
+**Status:** provisional working prose for movement 5, not accepted fiction or established Series history. It follows the existing Pavilion scene and develops Nemi's real disappointment, Dessa's specific invitation, and Iria's continuing desire without turning the win into a judgment on either woman. The exchange and the invitation are new working interpretations.
+
+The judges checked the sockets before the board went up. Iria stood where the crowd could see her and tried not to watch Nemi watch the number.
+
+The time was clear. Iria had finished first.
+
+For an instant the square became the sound she had wanted: people calling her name, the bright slap of palms, someone laughing in disbelief. She raised both hands. The sun-ring rested in its sockets behind her, no longer in motion, and the crowd's noise seemed to hold it there.
+
+Then the sound separated into people again. A child called for another demonstration. Someone near the rail argued over whether the descent had been too fast. A vendor rang a small brass bell. The exhibition went on around the result.
+
+Nemi stayed beside the timing post. Her jaw was set; the chalk on her palm had gathered into a gray streak. When Iria came to her, she did not smile.
+
+"You were better on the two-end work," Nemi said.
+
+"Today."
+
+"Today counts."
+
+Iria wanted to say that Nemi had made the ring beautiful. It was true, but it was not what Nemi had asked for. She wanted to win. The wish had been plain in her practice, in the way she had studied each end, in her steady look at the time board.
+
+"I wanted you to miss," Iria said.
+
+Nemi looked at her then. "I know."
+
+"And I wanted you to make it hard."
+
+"I did that too."
+
+Iria laughed, a little too loudly. Nemi's mouth twitched but did not become a smile. The loss had not been improved by Iria's admiration. It was still Nemi's loss.
+
+"I saw the practice bed this morning," Iria said. "The nine-block hold. You made it look like the lines wanted to rise."
+
+"They did not." Nemi rubbed the heel of her hand. "They wanted to drag me sideways."
+
+"I couldn't see that."
+
+"That is part of doing it well." Nemi glanced back toward the pavilion. "The other part is learning which things you want them to see."
+
+She looked toward the little bridge model where the girl in the blue apron had gathered a new ring of children. Nemi had promised to help demonstrate the practice bed again before closing. The promise had been hers before the event, not a consolation arranged after the board.
+
+"Are you going back to the children?" Iria asked.
+
+Nemi looked toward the bridge model. "I still want to. Give me a minute."
+
+Iria nodded. She wanted to offer a hand on Nemi's shoulder. She did not know whether Nemi wanted that from her, and she did not want the gesture to make a claim the result had not earned.
+
+"I will be at the practice rail later," Nemi said. "If you want to talk about the fixture."
+
+"I do."
+
+"Then ask me when I am done teaching."
+
+"I will."
+
+Nemi stepped away. She did not look back at the board, but she did not hurry toward the children either. Iria let her have the minute.
+
+Dessa had been standing near the outer rope. She was not looking at the time board. Her attention stayed on the ring's right socket, where the line had tightened during Iria's descent.
+
+"You changed the pull before the ring tilted," she said.
+
+Iria followed her gaze. "I felt it begin."
+
+"Most people wait to see it." Dessa's tone carried neither praise nor test. "Your school taught you to listen."
+
+"Sevi taught me to stop a moving frame. The assessor taught me what I was hearing too late." Iria flexed her fingers. The lines had left faint grooves in her palms. "I am still learning the difference."
+
+"Good." Dessa finally looked at her. "Come to my school after the market month. Not to lift eighteen. To see what we work on when no one is waiting for a board."
+
+The invitation arrived without a promise of what she would become there. Iria wanted to say yes before she could discover what the visit would ask. She wanted the school, the older bearers, the possibility that there was more to learn than the feat she had spent a season pursuing.
+
+"I would like that," she said.
+
+"Then write before you travel. We will choose a day that leaves room for work." Dessa glanced toward the pavilion. "Nine is nine. Eighteen is another history. Do not bring me a number as if it were a claim. Bring the way you found it."
+
+Iria looked again at the ring. She had won, and she wanted to keep that fact. She also wanted the school, the lessons she could not yet name, and another chance to stand before a crowd. None of those wishes canceled the others.
+
+"I will," she said.
+
+Dessa left to speak with one of the judges. Iria remained beside the rope, listening as the square filled its spaces with other demonstrations. The board held her time. It did not say what the next season would be for.
+
+**Artistic consequence:** the win brings recognition and a credible invitation, not mastery or automatic approval. Nemi's disappointment remains real; her teaching promise and wish to discuss the fixture remain independently hers. Iria's desire expands toward Dessa's school without replacing her public-excellence ambition. The eighteen-block benchmark is not compared as though it were the same accomplishment.
+
+### Working scene: The northern line
+
+**Status:** provisional working prose for movement 6, not accepted fiction or established Series history. It develops Tovan's independent commission and Iria's emerging desire to travel north. The commission terms and exchange are interpretations of the existing movement.
+
+Tovan found Iria at a table of wooden models after the pavilion crowd thinned. He had spread a survey sheet between two cups. A gray-coated surveyor held one corner down while Tovan set a brass weight on another.
+
+"You won," Tovan said.
+
+"I did."
+
+He nodded once, then turned the map so she could see it. The northern gorge had been drawn as two long walls of slate with a river breaking through their middle. Three tunnels crossed the higher path. The lower scaffold route had been washed away again.
+
+"They want a survey for a permanent foot-and-pack passage," he said. "Not a bearer to pick a line for them. A route they can inspect, price, and decide whether to build."
+
+The surveyor tapped the map's upper bend. "There are two candidates. This one is shorter, but the anchor rock is broken above the flood cut. The other is a longer walk and easier to reach from the path. We need measurements before anyone chooses."
+
+"You will go?" Iria asked.
+
+"I accepted the survey. I have not accepted either alignment." Tovan traced the three tunnels. "There is work at each end, and a section where we can compare the stone from above. I want to know if the higher path stays dry."
+
+The sheet showed no bridge. It showed distances, contours, and a blank place where the river bent out of view. Iria leaned closer. She could imagine the walk above the water, the mouths of the tunnels opening one after another, the task of measuring a place before anyone asked it to bear weight.
+
+"Would you need another bearer?" she asked.
+
+"Not for the survey. If the route is approved, they will ask for a placement crew. That is later, and it is not mine to promise." Tovan rolled the drawing's edge back into place. "I want the commission because I want to find out what the gorge allows."
+
+He had said it without looking at her result. Iria felt a small embarrassment at having expected his news to turn toward her. She had been on a platform all afternoon; that did not make every path in the square lead to it.
+
+"When do you leave?"
+
+"After the river reading in three weeks." He pointed to a chain of marks along the north route. "These are old flood heights. I will check them against the path before I take measurements."
+
+Iria traced the route with one finger, stopping before the blank bend. "I would like to see it."
+
+"Then come if the survey office approves another pair of eyes. It is not a promise of a placement, and it is not a holiday."
+
+"I know."
+
+"You have Dessa's school first." He said it as a fact, not as a schedule he had made for her. "She asked you to write before you travel."
+
+She looked at the map again. The school had become a possibility only minutes ago. The gorge was a different possibility, not a reward for winning. She could want both before she knew how either would fit.
+
+"I can write to the survey office," she said. "If they say no, I will still want to know what you find."
+
+Tovan smiled. "That part I can tell you."
+
+At the next table, a maker had arranged small wooden pavilions in a row. One was painted gold, its ribs folded inward around a ring. Iria chose it, paid, and wrapped it in the square's paper. It was lighter than she expected.
+
+"For your room?" Tovan asked.
+
+"For the shelf above my practice cards." She tucked the parcel beneath her arm. "It should be beside the six-block mark."
+
+"That seems fair."
+
+They left the table by different paths. Tovan went back to the surveyor and the northern measurements. Iria carried the small pavilion toward the assessor's desk to ask when she could collect the official trial record. Behind her, the model bridge turned its little wheel, and a child started the cart across again.
+
+**Artistic consequence:** Tovan's commission begins with his own professional curiosity and leaves both route and construction undecided. Iria's interest in accompanying him grows from the place itself, while Dessa's invitation remains another live possibility. The miniature lets her keep the exhibition as an accomplishment without making it the last or only thing she wants.
+
 **A moment worth creating:**
 
 The pavilion was made in the shape of a sun. When the spring bed rose beneath it, the gold ribs filled with light.
