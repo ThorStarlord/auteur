@@ -60,5 +60,25 @@
     "request.json",
     "response.json",
     "validation_v3.json"
-  ]
+  ],
+  "projection_after_followup_fix": {
+    "exact_code_head": "a8a4abe5c210c13b09564eaad756b8916b19075a",
+    "surface": "fresh-process GET /api/beginner/chapters/1/review",
+    "review_available": true,
+    "review_stale": false,
+    "source_stale": false,
+    "production_status": "revision_required",
+    "blocking_findings": 1,
+    "warnings": 2,
+    "accepted": false,
+    "finding_display_owner": "post_draft.project_draft_review now projects critic/rule/evidence/requested_change from the actual CriticFinding schema."
+  },
+  "focused_verification": {
+    "exact_head": "a8a4abe5c210c13b09564eaad756b8916b19075a",
+    "command": "python -m pytest tests/test_beginner_post_draft.py tests/test_beginner_drafting_review.py tests/test_beginner_post_draft_server.py -q",
+    "result": "47 passed",
+    "ruff": "passed on the six changed Python files",
+    "git_diff_check": "passed",
+    "environment_note": "Pytest exited 0; Windows emitted an atexit temp-pointer cleanup PermissionError after the passing run."
+  }
 }
