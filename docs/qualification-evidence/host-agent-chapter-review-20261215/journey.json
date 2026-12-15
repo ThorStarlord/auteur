@@ -61,7 +61,7 @@
         "requested_change": "Compress one of the later explanatory summaries so the revised record and the characters' actions carry this distinction."
       }
     ],
-    "acceptance": "Draft_v3 was not accepted and left the original accepted predecessor unchanged. Draft_v7 was later accepted only in the disposable Project copy through the existing owner; see top-level acceptance record."
+    "draft_v3_acceptance_at_that_iteration": "Draft_v3 was not accepted and left the original accepted predecessor unchanged. Draft_v7 was later accepted only in the disposable Project copy through the existing owner; see top-level acceptance record."
   },
   "retained_artifacts": [
     "acceptance-receipt-v7.json",
