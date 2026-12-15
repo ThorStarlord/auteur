@@ -185,7 +185,12 @@ from .persistence import (
     ReceiptAcquisition,
     _FilesystemLock,
 )
-from .literary_formalization import LiterarySourceManifest, load_literary_source, persist_literary_source
+from .literary_formalization import (
+    LiterarySourceManifest,
+    load_literary_source,
+    persist_literary_source,
+    propose_source_organization,
+)
 from .promotion import PromotionPreview, build_promotion_preview
 from ..story_design_packs.models import PackProvenance
 from .projections import (
@@ -894,9 +899,15 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "architecture analysis is stale; reanalyze the premise before continuing"
             )
-        literary_source = load_literary_source(
-            self.session_store.workspace_root, self.workspace_id
-        )
+        literary_source = None
+        try:
+            literary_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
+        except (OSError, ValueError):
+            raise BeginnerWorkspaceError(
+                "the saved literary source could not be verified; restore a valid source snapshot before continuing"
+            )
         source_digest = literary_source.manifest_sha256 if literary_source else None
         basis = discovery_basis_fingerprint(
             analysis,
@@ -2814,9 +2825,15 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(
                 "Discovery recommendation does not match the current interpretation"
             )
-        literary_source = load_literary_source(
-            self.session_store.workspace_root, self.workspace_id
-        )
+        literary_source = None
+        try:
+            literary_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
+        except (OSError, ValueError):
+            raise BeginnerWorkspaceError(
+                "the saved literary source could not be verified; restore a valid source snapshot before accepting a direction"
+            )
         source_digest = literary_source.manifest_sha256 if literary_source else None
         current_discovery_basis = discovery_basis_fingerprint(
             analysis,
@@ -4029,6 +4046,17 @@ class BeginnerWorkspaceApplication:
                 continuation = continuation.model_copy(update={"draft_status": "accepted"})
             elif candidate_exists and continuation.draft_status != "drafted":
                 continuation = continuation.model_copy(update={"draft_status": "drafted"})
+        literary_source = None
+        source_organization_notice = None
+        try:
+            literary_source = load_literary_source(
+                self.session_store.workspace_root, self.workspace_id
+            )
+        except (OSError, ValueError):
+            source_organization_notice = (
+                "The saved source snapshot could not be verified. Source-derived organization is unavailable; "
+                "restore a valid source snapshot to use this reference."
+            )
         return build_workspace_projection(
             session=session,
             inventory=inventory,
@@ -4052,6 +4080,12 @@ class BeginnerWorkspaceApplication:
             story_orientation=story_orientation,
             continuation=continuation,
             blueprint_available=(self.session_store.workspace_root / "blueprint.yaml").is_file(),
+            source_organization=(
+                propose_source_organization(literary_source)
+                if literary_source is not None
+                else None
+            ),
+            source_organization_notice=source_organization_notice,
         )
 
     # -- internals ---------------------------------------------------------------

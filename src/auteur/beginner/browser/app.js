@@ -1750,6 +1750,31 @@
     renderIdentitySurface(projection);
     var structural = projection.primary_surface === "structure" || projection.primary_surface === "complete";
     $("decision-card").hidden = !structural;
+    renderSourceOrganization(projection);
+  }
+
+  function renderSourceOrganization(projection) {
+    var panel = $("source-organization-panel");
+    var proposal = projection.source_organization;
+    var notice = projection.source_organization_notice;
+    var visible = Boolean(notice) || (proposal && (projection.primary_surface === "structure" || projection.primary_surface === "complete"));
+    panel.hidden = !visible;
+    if (!visible) return;
+    if (notice) {
+      panel.innerHTML = '<h2>Source reference unavailable</h2><p role="status">' + escapeHtml(notice) + "</p>";
+      return;
+    }
+    panel.innerHTML =
+      '<h2>Source division alignment</h2>' +
+      '<p>' + escapeHtml(proposal.title) + ' already has these five divisions. This is a working one-to-one alignment with Chapter slots; it does not infer chapter purposes, create Scene boundaries, or accept native Structure.</p>' +
+      '<ol>' + (proposal.chapters || []).map(function (chapter) {
+        return '<li><strong>Chapter ' + escapeHtml(String(chapter.chapter_index)) + ':</strong> ' +
+          escapeHtml(chapter.source_heading) + ' <small>Source ' + escapeHtml(chapter.source_item_id) +
+          ' #' + escapeHtml(chapter.source_heading.split(".")[0]) + ' · section ' +
+          escapeHtml(chapter.source_section_sha256.slice(0, 12)) + '</small></li>';
+      }).join("") + '</ol>' +
+      '<p class="hint">Source snapshot ' + escapeHtml(proposal.source_manifest_sha256.slice(0, 12)) +
+      ' · ' + escapeHtml(proposal.authority_status) + ' · No Scenes proposed.</p>';
   }
 
   function renderDecisionCard(projection) {

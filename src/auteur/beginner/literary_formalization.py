@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Literal
 
@@ -56,6 +57,90 @@ class LiterarySourceManifest(BaseModel):
         if digest != self.manifest_sha256:
             raise ValueError("Studio source manifest hash does not match its preserved snapshot")
         return self
+
+
+class SourceChapterAlignment(BaseModel):
+    """A working one-to-one alignment of a source division to a Chapter slot."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    chapter_index: int = Field(ge=1)
+    source_item_id: str = Field(min_length=1)
+    source_heading: str = Field(min_length=1)
+    source_section_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+
+
+class SourceOrganizationProposal(BaseModel):
+    """Review-only organization derived from explicit manuscript divisions."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    authority_status: Literal["WORKING / NOT ACCEPTED"] = "WORKING / NOT ACCEPTED"
+    title: str = Field(min_length=1)
+    source_item_id: str = Field(min_length=1)
+    source_manifest_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    scope: LiteraryScope
+    chapters: tuple[SourceChapterAlignment, ...] = Field(min_length=2)
+    scene_boundaries_proposed: bool = False
+
+
+def source_chapter_sections(
+    manifest: LiterarySourceManifest,
+) -> tuple[tuple[SourceChapterAlignment, str], ...]:
+    """Return exact source divisions for a single selected Book manuscript."""
+    if manifest.scope != "book":
+        return ()
+    roman_headings = re.compile(r"^##\s+([IVX]+)\.\s+(.+?)\s*$", re.MULTILINE)
+    candidates: list[tuple[FormalizationSourceItem, list[re.Match[str]]]] = []
+    for item in manifest.items:
+        headings = list(roman_headings.finditer(item.canvas_item.content))
+        if [match.group(1) for match in headings] == ["I", "II", "III", "IV", "V"]:
+            candidates.append((item, headings))
+    if len(candidates) != 1:
+        return ()
+
+    item, headings = candidates[0]
+    chapters: list[tuple[SourceChapterAlignment, str]] = []
+    all_section_headings = list(re.finditer(r"^##\s+.+$", item.canvas_item.content, re.MULTILINE))
+    for index, heading in enumerate(headings):
+        next_heading = next(
+            (candidate.start() for candidate in all_section_headings if candidate.start() > heading.start()),
+            len(item.canvas_item.content),
+        )
+        section = item.canvas_item.content[heading.start():next_heading].rstrip()
+        chapters.append(
+            (
+                SourceChapterAlignment(
+                chapter_index=index + 1,
+                source_item_id=item.item_id,
+                source_heading=f"{heading.group(1)}. {heading.group(2)}",
+                source_section_sha256=hashlib.sha256(section.encode("utf-8")).hexdigest(),
+                ),
+                section,
+            )
+        )
+    return tuple(chapters)
+
+
+def propose_source_organization(
+    manifest: LiterarySourceManifest,
+) -> SourceOrganizationProposal | None:
+    """Map an explicit I–V source division to working Chapter slots.
+
+    This is a review-only alignment, not chapter-plan interpretation, Scene
+    structure, or accepted native Structure.
+    """
+    chapters = source_chapter_sections(manifest)
+    if not chapters:
+        return None
+    item = next(item for item in manifest.items if item.item_id == chapters[0][0].source_item_id)
+    return SourceOrganizationProposal(
+        title=item.canvas_item.title,
+        source_item_id=item.item_id,
+        source_manifest_sha256=manifest.manifest_sha256,
+        scope=manifest.scope,
+        chapters=tuple(chapter for chapter, _section in chapters),
+    )
 
 
 def canvas_fingerprint(canvas: WorkingCanvas) -> str:

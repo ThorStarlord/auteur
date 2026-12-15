@@ -29,6 +29,7 @@ from .contracts import (
 )
 from .continuation import ContinuationState, accepted_milestone_fingerprint
 from .discovery_models import DiscoveryRecommendationStatus, LiterarySourceReading
+from .literary_formalization import SourceOrganizationProposal
 from .guidance import (
     BeginnerGuidance,
     GuidanceContext,
@@ -393,6 +394,8 @@ class WorkspaceProjection:
     discovery: DiscoveryProjection | None = None
     identity_candidate: IdentityCandidateProjection | None = None
     continuation: ContinuationState | None = None
+    source_organization: SourceOrganizationProposal | None = None
+    source_organization_notice: str | None = None
 
 
 def cards_for_stage(inventory: QualificationInventory, stage: DecisionStage) -> tuple[QualificationCard, ...]:
@@ -569,6 +572,8 @@ def build_workspace_projection(
     story_orientation: StoryOrientationProjection | None = None,
     continuation: ContinuationState | None = None,
     blueprint_available: bool = True,
+    source_organization: SourceOrganizationProposal | None = None,
+    source_organization_notice: str | None = None,
 ) -> WorkspaceProjection:
     """Build every workspace surface from one session/domain snapshot."""
     exploratory = dict(exploratory_answers or {})
@@ -826,6 +831,8 @@ def build_workspace_projection(
         discovery=_discovery_projection(session),
         identity_candidate=_identity_candidate_projection(session),
         continuation=continuation if continuation is not None else session.continuation,
+        source_organization=source_organization,
+        source_organization_notice=source_organization_notice,
     )
 
 
