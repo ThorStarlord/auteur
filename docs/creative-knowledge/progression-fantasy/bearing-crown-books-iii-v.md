@@ -102,6 +102,7 @@ At the mark, Iria stopped. The ring was level. She began the descent. She could 
 She released the lines.
 
 For a breath she heard the little sound of the metal settling. Then she heard the crowd.
+The time board had not yet turned.
 
 The board rose. Her time was faster.
 
@@ -282,6 +283,63 @@ She took the lines again.
 **Independent continuity review:** The counterweighted no-start hold ends before the bell; six remains Iria's rating and seven stays blank. The separate drill claims only a better stop at its recorded load. Peak force, reserve, and nine-block readiness remain unestablished.
 
 **Open mechanical decision:** The proposed seven-block test, exact drill load and movement envelope, and later peak/start-stop reserve checks remain for reconciliation with the Book's technical rules. Nothing in this passage implies readiness for the nine-block exhibition.
+
+
+## Working scene: The part a held load cannot tell you
+
+**Status:** provisional subagent-drafted, primary-revised working fiction, not Auteur runtime output, accepted fiction, or Series history. It bridges the intermediate training movement to the Pavilion scene later in the additional training season. The testing fixtures and procedures remain proposed, not established facts.
+
+Across the season, the seven-block card stayed blank through more than one test. When it finally took her name, the moving rig still sent her past the chalk. She practiced the start and brake until she heard the lines climb before her eyes found the mark; at seven, she kept the frame level through placement. At eight she earned the hold first, but the heavier frame made her wait too long again. She returned to the bed, then began once more. By the time she asked for nine, she had stopped mistaking holding weight for knowing its motion.
+
+The nine-block frame did not look larger than the seven-block one. Its iron was the same dull gray, its lifting eyes clean, its name card square on the crossbar. Iria had learned that size could be a poor witness.
+
+The attendants raised the frame on its counterweight and let it settle at the test height. Iria took the paired lines. At the assessor's signal, the attendants eased the support away until the frame rested still in her hands. No start from rest; this test measured the hold.
+
+The left line tightened; the right answered a breath later. Iria felt the difference before the frame could turn and corrected by less than she wanted to.
+
+The bell sounded. The frame stayed level.
+
+As her arms tired, the lines changed pitch. She let the small tremor pass through her hands without chasing it. When the assessor called the end of the test, the attendants took the frame back on the counterweight and returned it to its bed.
+
+He marked the card. "Nine, sustained."
+
+She could not feel her fingers. The weight had not grown lighter. She had stayed with it until the test ended.
+
+"That's the exhibition?" she asked.
+
+"That's the hold." He set the card aside.
+
+At a separate check under the published conditions, the starting support gave the load its first movement. An instrument registered the peak. The assessor checked it against the event's required margin and marked a pass.
+
+The first controlled movement trial failed. Iria waited for the chalk mark before braking. The frame crossed it; the catch took one edge.
+
+She stood listening to the line settle.
+
+"I heard it earlier," she said.
+
+"What did you wait for?"
+
+"The mark."
+
+She had treated the change in pitch as a warning of what was coming. It had been the beginning of the movement.
+
+Later, they set the trial ring under the exhibition's published conditions: prepared lines and starting support, alignment marks, socket placement, release sequence, and time limit. The timekeeper stood by the board. The assessor read the condition card once; Iria already knew its order.
+
+At the signal, she took the weight. The ring rose level. The lines changed pitch; this time she began the correction before the mark. She carried the ring through the rise, slowed it into the marked alignment, and lowered both feet into their sockets. Only when the ring held there did she release the lines.
+
+The timekeeper checked the board. Her clean placement and release were inside the published time. The assessor marked the movement trial complete. No one called her the winner; the exhibition had not begun.
+
+The assessor returned the marked records. Beyond the doors, the pavilion still waited folded in its plaza. The result before the crowd was unknown, but the ascent she wanted them to see no longer belonged only to her imagination.
+
+She rolled her fingers once and asked the assessor to reset the ring.
+
+**Developmental function:** Iria's desire stays public excellence. She earns seven and eight as sustained holds at different times, while learning that hold and movement skill do not arrive together. The nine-block qualification remains uncertain until the sustained test, peak-reserve check, and full published-condition movement trial are each complete. The Pavilion result is still open here.
+
+**Independent continuity review:** The staged seven/eight progression does not contradict her established six-block rating or the planned additional training season. Nine is a no-start sustained hold; peak margin is checked separately; the later timed trial shows alignment, seating, and release under published event conditions. This supports qualification to enter, not victory.
+
+**Blind four-scene trajectory reception:** Reading the early refusal, intermediate setbacks, qualification, and Pavilion performance in sequence, an independent reader found Iria's public-excellence desire stable and the training-to-performance arc cumulative. Nemi's performance and disappointment remain hers; Tovan's survey thread remains independent and open. The time board is turned away when the crowd responds, separating the performance's public effect from the official result. This is scene-sequence reception, not whole-Book effectiveness evidence.
+
+**Open mechanical decisions:** Exact fixtures, movement loads, assessment instruments, thresholds, and calendar remain proposed details for reconciliation with the complete Book. No numerical peak margin or engineering claim is made.
 
 
 ## Book IV — Where the River Turns
