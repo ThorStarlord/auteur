@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01-P50 integrated; current main `b55a793bb0a307f141bd8516925958ebc8cc91a7`; exact product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01-P50 integrated; current main `3e0886aa423b15cd2ec581245c9e9d76fd51ccff`; exact product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `b55a793bb0a307f141bd8516925958ebc8cc91a7`; product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a` (merged by PR #785; this is a development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `3e0886aa423b15cd2ec581245c9e9d76fd51ccff`; product-code candidate `ce3d3b8387559f02b61cc888810faff01383b53a` (merged by PR #785; this is a development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -20,6 +20,10 @@ PR [#782](https://github.com/ThorStarlord/auteur/pull/782), code candidate `54ce
 PR [#783](https://github.com/ThorStarlord/auteur/pull/783) retains a provisional *The Nine-Block Sun* exhibition scene in the existing Bearing Crown development resource. The scene explores Iria's deliberate, exhilarating public mastery while keeping Nemi's ambition and disappointment real and Tovan's professional future independent. An independent reader saw only the scene and found its win satisfying without making Nemi's loss a consolation; this was not a continuity review. The scene remains working prose: Nemi's specific desire is a new interpretation awaiting author selection, and no accepted Book/Series state was changed. PR #783 merged as canonical main `035d25714e000b5511ca5c4b268920464ad0435f`.
 
 **M6 standing:** remains open. The exact earlier M6 candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` is not an ancestor of this main and its claim is not promoted. PR #782 carries the selected source division into Chapter-N planning and its Scene projection; PR #785 now carries that division and reviewed working Outline into the Scene Realization request after native Chapter acceptance. This is deterministic owner-bound fixture evidence, not actual Observatory Chapter-N writing, a creative-provider response, Book reconciliation, or fresh-process re-entry. The Product Convergence Roadmap records C1-C12 against the exact current main and product-code baseline. The next responsibility is actual source-grounded literary development through supported owners where the undertaking and accepted predecessors permit; it does not require completing the Observatory lifecycle before independent M7 work can proceed.
+
+## 2026-12-15 Bearing Crown Book III working scene
+
+PR [#787](https://github.com/ThorStarlord/auteur/pull/787) merged working prose for *The Early Exhibition* into the existing Bearing Crown Books III-V creative resource. The scene develops Iria's training toward a personally meaningful nine-block performance while preserving Nemi's independent ambition and the existing series plan. The scene is subagent-authored working material, not output from Auteur's creative provider, and changes no accepted Book or Series state. A scene-only blind reader assessed the initial draft; a separate continuity reading of the revised text found no blocker and flagged that later training must distinguish the six-block sustained rating, peak margin, training load, and nine-block target. This is a bounded literary accomplishment, not a completed Book III or C9 evidence.
 
 ## 2026-12-15 Source-grounded formalization checkpoint
 
