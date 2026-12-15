@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01–P50 integrated; source-bound Studio-to-Project work integrated through PRs #773–#776; canonical main `6c11cbbeb63b0410dd9f0c5d99af757a0c8fa137`; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01–P50 and source-grounded Studio-to-Project and Outline work integrated through PRs #773–#777; canonical main `5474ad7278f5659dc166e1636e15b0335d5db65c`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `6c11cbbeb63b0410dd9f0c5d99af757a0c8fa137`; product-code baseline `b1a153de24ac2330b47cd9a1240f89a6fb3069d2` (includes #773–#775; #776 reconciles documentation; this is a development baseline, not release qualification)
+**Main reviewed for this reconciliation:** `5474ad7278f5659dc166e1636e15b0335d5db65c`; product-code baseline `5474ad7278f5659dc166e1636e15b0335d5db65c` (includes #773–#777; this is a development baseline, not release qualification)
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -24,7 +24,7 @@ After the existing whole-story Structure acceptance, the existing Outline owner 
 
 The served disposable Observatory journey exercised source selection, Identity review/acceptance, Structure decisions/review/acceptance, source-grounded Outline formation, author revision and acceptance, Chapter planning, and fresh-process resumption. The retained manuscript and its real narrative state were not changed. On candidate `5fe90b5`, the focused source-grounded Outline, Discovery, continuation/application/contracts, workspace server/browser, and served Observatory tests passed. Changed-file Ruff, JavaScript syntax, and diff checks passed. Windows emitted a pytest temporary-directory cleanup `PermissionError` after its successful exit; this is not reported as a test failure.
 
-This advances exercised evidence for C1–C5, C8, and C10–C12; C6 literary realization/revision, C7 Book reconciliation, and C9 connected Series development did not advance in this journey. No single candidate establishes all C1–C12 or M6. Human usability, full L3 regression, hosted CI, and release qualification remain unclaimed. Candidate PR/integration status must be checked before treating this work as canonical.
+PR [#777](https://github.com/ThorStarlord/auteur/pull/777) integrated the implementation as `5474ad7278f5659dc166e1636e15b0335d5db65c`. Its merge tree exactly matches reviewed PR head `f614409a4f945f128fcd8955944f29c021f24da9` (tree `957bdd8300ddd83fbcbab1ba36c2942e3824c5ef`). Follow-up focused coverage for the real five-division source-reader prompt and exact per-section quote verification passed on code/test candidate `1104f657142a91a061e094de33cde0283d23a786` (8 tests); Ruff and diff checks passed. This follow-up adds verification only, not new product behavior.
 
 ## 2026-12-15 Observatory lifecycle boundary and artistic review
 
