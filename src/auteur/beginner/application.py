@@ -122,7 +122,7 @@ from .architecture_models import (
 )
 from .architecture_projection import build_story_orientation
 from .composition import compose_mappings, reconcile_review_state
-from .continuation import OutlineChapter, accepted_milestone_fingerprint
+from .continuation import OutlineChapter, ScenePlan, accepted_milestone_fingerprint
 from .continuation_workflow import (
     ContinuationTransitionError,
     accept_chapter_plan as accept_chapter_plan_transition,
@@ -132,6 +132,7 @@ from .continuation_workflow import (
     propose_chapter_plan as propose_chapter_plan_transition,
     propose_outline as propose_outline_transition,
     propose_scene_plans as propose_scene_plans_transition,
+    revise_scene_plans as revise_scene_plans_transition,
     revise_outline as revise_outline_transition,
     reject_outline as reject_outline_transition,
     reopen_outline as reopen_outline_transition,
@@ -1200,6 +1201,27 @@ class BeginnerWorkspaceApplication:
             command_id=command_id,
             kind="accept_scene_plans",
             transition=lambda session: accept_scene_plans_transition(session.continuation),
+        )
+
+    def revise_scene_plans(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        scene_plans: list[dict[str, Any]],
+    ) -> WorkspaceProjection:
+        try:
+            proposals = tuple(ScenePlan.model_validate(scene) for scene in scene_plans)
+        except (TypeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(f"invalid Scene proposal: {exc}") from exc
+        return self._run_continuation_transition(
+            expected_session_version=expected_session_version,
+            command_id=command_id,
+            kind="revise_scene_plans",
+            transition=lambda session: revise_scene_plans_transition(
+                session.continuation,
+                scene_plans=proposals,
+            ),
         )
 
     def prepare_draft_handoff(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:

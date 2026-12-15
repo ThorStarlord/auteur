@@ -403,6 +403,27 @@ def accept_scene_plans(current: ContinuationState | None) -> ContinuationState:
     return current.model_copy(update={"scene_plans_accepted": True})
 
 
+def revise_scene_plans(
+    current: ContinuationState | None,
+    *,
+    scene_plans: tuple[ScenePlan, ...],
+) -> ContinuationState:
+    """Revise the working Scene proposal without crossing its acceptance boundary."""
+    if current is None or not current.chapter_plan_accepted or not current.scene_plans:
+        raise ContinuationTransitionError("propose Scene plans after accepting the Chapter plan")
+    if current.scene_plans_accepted:
+        raise ContinuationTransitionError("accepted Scene plans cannot be revised as a working proposal")
+    if not scene_plans:
+        raise ContinuationTransitionError("a Scene proposal must contain at least one Scene")
+    scene_ids = [scene.scene_id for scene in scene_plans]
+    if len(set(scene_ids)) != len(scene_ids):
+        raise ContinuationTransitionError("Scene IDs must be unique")
+    return current.model_copy(update={
+        "scene_plans": scene_plans,
+        "scene_plan_history": (*current.scene_plan_history, current.scene_plans),
+    })
+
+
 def prepare_draft_handoff(current: ContinuationState | None) -> ContinuationState:
     if current is None or not current.scene_plans_accepted:
         raise ContinuationTransitionError(

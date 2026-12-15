@@ -1143,6 +1143,50 @@
     );
   }
 
+  function scenePlanEditorHtml(scene, index) {
+    var fields = [
+      ["scene_id", "Scene reference", scene.scene_id],
+      ["pov", "Point of view", scene.pov],
+      ["location", "Location", scene.location || ""],
+      ["purpose", "What happens in this Scene?", scene.purpose],
+      ["key_events", "Important events (one per line)", (scene.key_events || []).join("\n")],
+      ["entry_state", "What is true when it begins?", scene.entry_state],
+      ["immediate_goal", "Immediate desire", scene.immediate_goal],
+      ["conflict", "Pressure or obstacle", scene.conflict],
+      ["important_change", "What changes by its end?", scene.important_change],
+      ["ending_state", "What is true when it ends?", scene.ending_state],
+      ["continuity_constraints", "Continuity to preserve (one per line)", (scene.continuity_constraints || []).join("\n")]
+    ];
+    return '<fieldset class="source-scene-plan" data-scene-plan-index="' + index + '">' +
+      '<legend>Working Scene ' + (index + 1) + '</legend>' +
+      fields.map(function (field) {
+        var input = field[0] === "scene_id" || field[0] === "pov" || field[0] === "location"
+          ? '<input data-scene-field="' + field[0] + '" value="' + escapeHtml(field[2] || "") + '">'
+          : '<textarea data-scene-field="' + field[0] + '">' + escapeHtml(field[2] || "") + '</textarea>';
+        return '<label>' + escapeHtml(field[1]) + input + '</label>';
+      }).join("") +
+      '<textarea hidden data-scene-source>' + escapeHtml(JSON.stringify(scene.source_cartographer_scene || null)) + '</textarea>' +
+      '<button type="button" data-remove-scene-plan>Remove this Scene</button>' +
+      '</fieldset>';
+  }
+
+  function emptyScenePlan(sceneNumber, outline) {
+    return {
+      scene_id: "scene-01-" + String(sceneNumber).padStart(2, "0"),
+      purpose: "",
+      pov: "",
+      location: null,
+      key_events: [],
+      entry_state: "",
+      immediate_goal: "",
+      conflict: "",
+      important_change: "",
+      ending_state: "",
+      continuity_constraints: (outline.structure_constraints || []).slice(),
+      source_cartographer_scene: null
+    };
+  }
+
   function storyLensLayoutKey() {
     return "auteur.beginner.story-lenses.v1:" + (state.workspaceId || "unknown");
   }
@@ -2323,9 +2367,15 @@
           html.push("<h3>Chapter 1 plan</h3><p>" + escapeHtml(continuation.chapter_plan.what_changes) + "</p>");
         }
         if (continuation && continuation.scene_plans && continuation.scene_plans.length) {
-          html.push("<h3>Scene plan</h3>" + listHtml(continuation.scene_plans.map(function (scene) {
-            return scene.scene_id + ": " + scene.purpose;
-          })));
+          if (continuation.scene_plans_accepted) {
+            html.push("<h3>Accepted Scene plans</h3>" + listHtml(continuation.scene_plans.map(function (scene) {
+              return scene.scene_id + ": " + scene.purpose;
+            })));
+          } else {
+            html.push('<h3>Working Scene proposal</h3><p>Refine these boundaries and purposes for this Chapter. They remain a proposal until you continue with them.</p>');
+            html.push('<div aria-label="Review and revise working Scene proposal">' + continuation.scene_plans.map(scenePlanEditorHtml).join("") + '</div>');
+            html.push('<div class="surface-actions"><button type="button" data-add-scene-plan>Add Scene</button><button type="button" data-save-scene-plans>Save Scene revisions</button></div>');
+          }
         }
         var stepAction = projectedPrimary && stepByStepLabels[projectedPrimary.action_id]
           ? projectedPrimary.action_id
@@ -2478,6 +2528,34 @@
         return revised;
       });
       sendAction("revise-outline", { chapters: chapters }, "Saving Outline revisions");
+    });
+    var addScenePlan = body.querySelector("[data-add-scene-plan]");
+    var scenePlanHolder = body.querySelector('[aria-label="Review and revise working Scene proposal"]');
+    if (scenePlanHolder) scenePlanHolder.addEventListener("click", function (event) {
+      var removeButton = event.target.closest("[data-remove-scene-plan]");
+      if (removeButton) removeButton.closest(".source-scene-plan").remove();
+    });
+    if (addScenePlan) addScenePlan.addEventListener("click", function () {
+      var sceneNumber = scenePlanHolder.querySelectorAll(".source-scene-plan").length + 1;
+      var outline = continuation.outline_proposal || {};
+      scenePlanHolder.insertAdjacentHTML("beforeend", scenePlanEditorHtml(emptyScenePlan(sceneNumber, outline), sceneNumber - 1));
+    });
+    var saveScenePlans = body.querySelector("[data-save-scene-plans]");
+    if (saveScenePlans) saveScenePlans.addEventListener("click", function () {
+      var scenePlans = Array.from(scenePlanHolder.querySelectorAll(".source-scene-plan")).map(function (fieldset) {
+        var scene = {};
+        fieldset.querySelectorAll("[data-scene-field]").forEach(function (input) {
+          var field = input.getAttribute("data-scene-field");
+          var value = input.value.trim();
+          scene[field] = ["key_events", "continuity_constraints"].indexOf(field) >= 0
+            ? input.value.split("\n").map(function (item) { return item.trim(); }).filter(Boolean)
+            : (field === "location" && !value ? null : value);
+        });
+        scene.key_events_overridden = true;
+        scene.source_cartographer_scene = JSON.parse(fieldset.querySelector("[data-scene-source]").value);
+        return scene;
+      });
+      sendAction("revise-scene-plans", { scene_plans: scenePlans }, "Saving Scene revisions");
     });
     var rejectSourceOutline = body.querySelector("[data-reject-source-outline]");
     if (rejectSourceOutline) rejectSourceOutline.addEventListener("click", function () {
