@@ -217,9 +217,12 @@ def _read_literary_source(
     premise: str,
     source: LiterarySourceManifest,
 ) -> LiterarySourceReading:
+    from .literary_formalization import source_chapter_sections
+
     source_text = {
         item.item_id: item.canvas_item.content for item in source.items
     }
+    chapter_sections = source_chapter_sections(source)
     request = LLMRequest(
         system=(
             "You are a literary reader preparing a working interpretation for an author. "
@@ -230,7 +233,19 @@ def _read_literary_source(
             "a defensible reading, not a fact. Uncertain inference must say what remains unknown. "
             "Proposed development is new and must not be attributed to the manuscript or author. "
             "Preserve distinct character purposes and open questions. Do not summarize, extract a "
-            "cast list, resolve ambiguity, or prescribe a plot. Empty arrays are acceptable."
+            "cast list, resolve ambiguity, or prescribe a plot. Empty arrays are acceptable. "
+            + (
+                "Also return chapter_readings in source order, one for each supplied division. "
+                "Each object has chapter_index, source_item_id, source_heading, "
+                "source_section_sha256, literary_function, advancing_threads, character_pressure, "
+                "setups, payoffs, reader_after, interpretation, uncertainty, proposed_developments, "
+                "and evidence. Explain cumulative function and distinct character purposes, not a "
+                "plot summary. Keep interpretation, uncertainty, and new proposals distinct; cite "
+                "an exact quotation from that division in evidence. These are working outline "
+                "readings, not accepted Structure or Scene boundaries."
+                if chapter_sections
+                else ""
+            )
         ),
         user=json.dumps(
             {
@@ -240,10 +255,20 @@ def _read_literary_source(
                     {"item_id": item.item_id, "title": item.canvas_item.title, "content": item.canvas_item.content}
                     for item in source.items
                 ],
+                "source_divisions": [
+                    {
+                        "chapter_index": alignment.chapter_index,
+                        "source_item_id": alignment.source_item_id,
+                        "source_heading": alignment.source_heading,
+                        "source_section_sha256": alignment.source_section_sha256,
+                        "content": section,
+                    }
+                    for alignment, section in chapter_sections
+                ],
             },
             ensure_ascii=False,
         ),
-        max_tokens=2500,
+        max_tokens=5500 if chapter_sections else 2500,
         temperature=0.2,
     )
     raw = client.complete(request).text.strip()
@@ -252,7 +277,7 @@ def _read_literary_source(
     reading = LiterarySourceReading.model_validate_json(raw)
     if reading.source_manifest_sha256 != source.manifest_sha256:
         raise ValueError("literary reading refers to a different source snapshot")
-    reading.validate_against_sources(source_text)
+    reading.validate_against_sources(source_text, chapter_sections)
     return reading
 
 

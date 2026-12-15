@@ -2199,6 +2199,7 @@
     var stepByStepLabels = {
       "seed-blueprint": "Create Blueprint from accepted Identity",
       "propose-outline": "Create outline proposal",
+      "reopen-outline": "Prepare a new Outline proposal",
       "accept-outline": "Continue with this outline",
       "propose-chapter-plan": "Plan Chapter 1",
       "accept-chapter-plan": "Continue with this chapter plan",
@@ -2250,6 +2251,12 @@
 
     var planningReady = continuation && continuation.draft_handoff &&
       continuation.draft_handoff.status === "ready";
+    var hasSelectedLiterarySource = Boolean(
+      projection.workspace && projection.workspace.literary_source
+    );
+    if (hasSelectedLiterarySource && continuation) {
+      state.continuationCustomize = true;
+    }
     var drafted = continuation && continuation.draft_status === "drafted";
     var accepted = continuation && continuation.draft_status === "accepted";
 
@@ -2266,9 +2273,48 @@
       if (state.continuationCustomize) {
         if (continuation && continuation.outline_proposal) {
           html.push("<h3>Whole-story outline</h3><p>" + escapeHtml(continuation.outline_proposal.title) + "</p>");
-          html.push(listHtml((continuation.outline_proposal.chapters || []).map(function (chapter) {
-            return "Chapter " + chapter.chapter_index + ": " + chapter.purpose;
-          })));
+          if (continuation.outline_proposal.source_manifest_sha256) {
+            html.push('<p class="muted">Source divisions remain distinct. Outline review is separate from accepted native Structure; no Scene boundaries are inferred from these Chapters.</p>');
+            if (continuation.outline_accepted) {
+              html.push('<ol class="source-outline-reading">');
+              (continuation.outline_proposal.chapters || []).forEach(function (chapter) {
+                html.push('<li><h4>' + escapeHtml(chapter.source_heading || ("Chapter " + chapter.chapter_index)) + '</h4>' +
+                  '<p><strong>Function:</strong> ' + escapeHtml(chapter.role) + '</p>' +
+                  '<p><strong>Purpose:</strong> ' + escapeHtml(chapter.purpose) + '</p>' +
+                  '<p><strong>Reader after:</strong> ' + escapeHtml(chapter.reader_after) + '</p></li>');
+              });
+              html.push('</ol>');
+              if (available.indexOf("reopen-outline") >= 0) {
+                html.push('<button type="button" data-reopen-source-outline>Reopen Outline to revise</button>');
+              }
+            } else {
+              html.push('<div class="source-outline-editor" aria-label="Review and revise source-grounded Outline">');
+              (continuation.outline_proposal.chapters || []).forEach(function (chapter) {
+                html.push('<fieldset class="source-outline-chapter"><legend>Chapter ' + chapter.chapter_index + ': ' + escapeHtml(chapter.source_heading || "Source division") + '</legend>');
+                if (chapter.source_evidence) html.push('<blockquote><strong>Source evidence:</strong> ' + escapeHtml(chapter.source_evidence) + '</blockquote>');
+                if (chapter.source_interpretation) html.push('<p><strong>Initial interpretation:</strong> ' + escapeHtml(chapter.source_interpretation) + '</p>');
+                [
+                  ["role", "Literary function", chapter.role],
+                  ["purpose", "Chapter purpose", chapter.purpose],
+                  ["advancing_threads", "Advancing threads (one per line)", (chapter.advancing_threads || []).join("\n")],
+                  ["character_pressure", "Character pressure", chapter.character_pressure],
+                  ["setup", "Setups (one per line)", (chapter.setup || []).join("\n")],
+                  ["payoff", "Payoffs (one per line)", (chapter.payoff || []).join("\n")],
+                  ["reader_after", "What the reader understands or experiences afterward", chapter.reader_after],
+                  ["source_uncertainties", "Uncertainties (one per line)", (chapter.source_uncertainties || []).join("\n")],
+                  ["proposed_developments", "Possible developments (one per line)", (chapter.proposed_developments || []).join("\n")]
+                ].forEach(function (field) {
+                  html.push('<label>' + escapeHtml(field[1]) + '<textarea data-outline-chapter="' + chapter.chapter_index + '" data-outline-field="' + field[0] + '">' + escapeHtml(field[2] || "") + '</textarea></label>');
+                });
+                html.push('</fieldset>');
+              });
+              html.push('</div><div class="surface-actions"><button type="button" data-save-source-outline>Save Outline revisions</button><button type="button" data-reject-source-outline>Reject this Outline proposal</button></div>');
+            }
+          } else {
+            html.push(listHtml((continuation.outline_proposal.chapters || []).map(function (chapter) {
+              return "Chapter " + chapter.chapter_index + ": " + chapter.purpose;
+            })));
+          }
           if (continuation.outline_proposal.structure_constraints && continuation.outline_proposal.structure_constraints.length) {
             html.push("<h4>Accepted Structure choices</h4>" + listHtml(continuation.outline_proposal.structure_constraints));
           }
@@ -2290,7 +2336,7 @@
             escapeHtml(stepAction) + '">' + escapeHtml(stepByStepLabels[stepAction]) + " →</button>"
           );
         }
-        html.push('<button type="button" data-streamlined-planning>Use streamlined planning</button>');
+        if (!hasSelectedLiterarySource) html.push('<button type="button" data-streamlined-planning>Use streamlined planning</button>');
       } else {
         html.push(
           '<div class="surface-actions">' +
@@ -2416,6 +2462,30 @@
     if (streamline) streamline.addEventListener("click", function () {
       state.continuationCustomize = false;
       renderContinuation(projection);
+    });
+
+    var saveSourceOutline = body.querySelector("[data-save-source-outline]");
+    if (saveSourceOutline) saveSourceOutline.addEventListener("click", function () {
+      var chapters = (continuation.outline_proposal.chapters || []).map(function (chapter) {
+        var revised = Object.assign({}, chapter);
+        body.querySelectorAll('[data-outline-chapter="' + chapter.chapter_index + '"]').forEach(function (input) {
+          var field = input.getAttribute("data-outline-field");
+          var value = input.value;
+          revised[field] = ["advancing_threads", "setup", "payoff", "source_uncertainties", "proposed_developments"].indexOf(field) >= 0
+            ? value.split("\n").map(function (item) { return item.trim(); }).filter(Boolean)
+            : value;
+        });
+        return revised;
+      });
+      sendAction("revise-outline", { chapters: chapters }, "Saving Outline revisions");
+    });
+    var rejectSourceOutline = body.querySelector("[data-reject-source-outline]");
+    if (rejectSourceOutline) rejectSourceOutline.addEventListener("click", function () {
+      sendAction("reject-outline", {}, "Rejecting this Outline proposal");
+    });
+    var reopenSourceOutline = body.querySelector("[data-reopen-source-outline]");
+    if (reopenSourceOutline) reopenSourceOutline.addEventListener("click", function () {
+      sendAction("reopen-outline", {}, "Reopening the Outline for revision");
     });
 
     var stepButton = body.querySelector("[data-continuation-action]");

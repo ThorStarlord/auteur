@@ -122,7 +122,7 @@ from .architecture_models import (
 )
 from .architecture_projection import build_story_orientation
 from .composition import compose_mappings, reconcile_review_state
-from .continuation import accepted_milestone_fingerprint
+from .continuation import OutlineChapter, accepted_milestone_fingerprint
 from .continuation_workflow import (
     ContinuationTransitionError,
     accept_chapter_plan as accept_chapter_plan_transition,
@@ -132,6 +132,9 @@ from .continuation_workflow import (
     propose_chapter_plan as propose_chapter_plan_transition,
     propose_outline as propose_outline_transition,
     propose_scene_plans as propose_scene_plans_transition,
+    revise_outline as revise_outline_transition,
+    reject_outline as reject_outline_transition,
+    reopen_outline as reopen_outline_transition,
 )
 from .contracts import (
     AcceptedMilestoneReference,
@@ -190,6 +193,7 @@ from .literary_formalization import (
     load_literary_source,
     persist_literary_source,
     propose_source_organization,
+    source_chapter_sections,
 )
 from .promotion import PromotionPreview, build_promotion_preview
 from ..story_design_packs.models import PackProvenance
@@ -1036,9 +1040,49 @@ class BeginnerWorkspaceApplication:
             return self.projection()
         session = self.session_store.load()
         self._check_version(session, expected_session_version)
+        if kind == "reopen_outline":
+            chapter_dir = self.session_store.workspace_root / "chapters" / "01"
+            if (chapter_dir / "final.md").is_file() or (
+                chapter_dir.is_dir() and any(chapter_dir.glob("draft_v*.md"))
+            ):
+                raise BeginnerWorkspaceError(
+                    "resolve the current Chapter 1 draft before reopening the accepted Outline"
+                )
+        current_outline = (
+            session.continuation.outline_proposal
+            if session.continuation is not None else None
+        )
+        if current_outline is not None and kind not in {"propose_outline", "reject_outline"}:
+            try:
+                source = load_literary_source(
+                    self.session_store.workspace_root, self.workspace_id
+                )
+            except (OSError, ValueError) as exc:
+                raise BeginnerWorkspaceError(
+                    "the selected literary source snapshot could not be verified"
+                ) from exc
+            accepted_source_inputs = current_outline.accepted_inputs_fingerprint or (
+                current_outline.source_fingerprint
+                if current_outline.source_manifest_sha256 is None
+                else ""
+            )
+            if (
+                accepted_source_inputs
+                != accepted_milestone_fingerprint(session.accepted_milestones)
+                or (
+                    current_outline.source_manifest_sha256 is not None
+                    and (
+                        source is None
+                        or current_outline.source_manifest_sha256 != source.manifest_sha256
+                    )
+                )
+            ):
+                raise BeginnerWorkspaceError(
+                    "the working Outline is stale; review a fresh proposal before continuing"
+                )
         try:
             updated = transition(session)
-        except ContinuationTransitionError as exc:
+        except (ContinuationTransitionError, OSError, ValueError) as exc:
             raise BeginnerWorkspaceError(str(exc)) from exc
         if updated != session.continuation:
             self.session_store.update(
@@ -1059,6 +1103,13 @@ class BeginnerWorkspaceApplication:
                 workspace_id=self.workspace_id,
                 identity_title=self._canonical_identity().title,
                 project_root=self.session_store.workspace_root,
+                source_manifest=load_literary_source(
+                    self.session_store.workspace_root, self.workspace_id
+                ),
+                source_reading=(
+                    session.discovery_recommendation.literary_source_reading
+                    if session.discovery_recommendation is not None else None
+                ),
             ),
         )
 
@@ -1067,7 +1118,56 @@ class BeginnerWorkspaceApplication:
             expected_session_version=expected_session_version,
             command_id=command_id,
             kind="accept_outline",
-            transition=lambda session: accept_outline_transition(session.continuation),
+            transition=lambda session: accept_outline_transition(
+                session.continuation,
+                accepted_inputs_fingerprint=accepted_milestone_fingerprint(session.accepted_milestones),
+                source_manifest=load_literary_source(
+                    self.session_store.workspace_root, self.workspace_id
+                ),
+            ),
+        )
+
+    def revise_outline(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        chapters: list[dict[str, Any]],
+    ) -> WorkspaceProjection:
+        try:
+            validated = tuple(OutlineChapter.model_validate(item) for item in chapters)
+        except (TypeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(f"invalid Outline chapter edits: {exc}") from exc
+        return self._run_continuation_transition(
+            expected_session_version=expected_session_version,
+            command_id=command_id,
+            kind="revise_outline",
+            transition=lambda session: revise_outline_transition(
+                session.continuation,
+                chapters=validated,
+                source_manifest=load_literary_source(
+                    self.session_store.workspace_root, self.workspace_id
+                ),
+                accepted_inputs_fingerprint=accepted_milestone_fingerprint(
+                    session.accepted_milestones
+                ),
+            ),
+        )
+
+    def reject_outline(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
+        return self._run_continuation_transition(
+            expected_session_version=expected_session_version,
+            command_id=command_id,
+            kind="reject_outline",
+            transition=lambda session: reject_outline_transition(session.continuation),
+        )
+
+    def reopen_outline(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
+        return self._run_continuation_transition(
+            expected_session_version=expected_session_version,
+            command_id=command_id,
+            kind="reopen_outline",
+            transition=lambda session: reopen_outline_transition(session.continuation),
         )
 
     def propose_chapter_plan(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
@@ -1142,10 +1242,20 @@ class BeginnerWorkspaceApplication:
             or continuation.outline_proposal.chapters[0].chapter_index != handoff.chapter_index
         ):
             raise BeginnerWorkspaceError("accepted Chapter planning does not match the draft handoff")
-        if handoff.source_fingerprint != accepted_milestone_fingerprint(session.accepted_milestones):
+        handoff_inputs = handoff.accepted_inputs_fingerprint or (
+            handoff.source_fingerprint if handoff.source_manifest_sha256 is None else ""
+        )
+        if handoff_inputs != accepted_milestone_fingerprint(session.accepted_milestones):
             raise BeginnerWorkspaceError(
                 "Accepted upstream inputs changed after the drafting handoff; review continuation before drafting."
             )
+        if handoff.source_manifest_sha256 is not None:
+            try:
+                source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+            except (OSError, ValueError) as exc:
+                raise BeginnerWorkspaceError("The selected literary source could not be verified.") from exc
+            if source is None or source.manifest_sha256 != handoff.source_manifest_sha256:
+                raise BeginnerWorkspaceError("The selected literary source changed after the drafting handoff.")
         required_inputs = {
             "story_identity",
             "whole_story_structure",
@@ -1439,10 +1549,21 @@ class BeginnerWorkspaceApplication:
         continuation = session.continuation
         if continuation is not None and continuation.draft_handoff is not None:
             current_fingerprint = accepted_milestone_fingerprint(session.accepted_milestones)
-            if continuation.draft_handoff.source_fingerprint != current_fingerprint:
+            handoff = continuation.draft_handoff
+            handoff_inputs = handoff.accepted_inputs_fingerprint or (
+                handoff.source_fingerprint if handoff.source_manifest_sha256 is None else ""
+            )
+            if handoff_inputs != current_fingerprint:
                 raise BeginnerWorkspaceError(
                     "Accepted upstream inputs changed after the drafting handoff; review continuation before drafting."
                 )
+            if continuation.draft_handoff.source_manifest_sha256 is not None:
+                try:
+                    source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+                except (OSError, ValueError) as exc:
+                    raise BeginnerWorkspaceError("The selected literary source could not be verified.") from exc
+                if source is None or source.manifest_sha256 != continuation.draft_handoff.source_manifest_sha256:
+                    raise BeginnerWorkspaceError("The selected literary source changed after the drafting handoff.")
         try:
             draft_candidate_chapter(
                 self.session_store.workspace_root,
@@ -4086,6 +4207,9 @@ class BeginnerWorkspaceApplication:
                 else None
             ),
             source_organization_notice=source_organization_notice,
+            source_manifest_sha256=(
+                literary_source.manifest_sha256 if literary_source is not None else None
+            ),
         )
 
     # -- internals ---------------------------------------------------------------
@@ -4293,7 +4417,8 @@ class BeginnerWorkspaceApplication:
             )
         try:
             reading.validate_against_sources(
-                {item.item_id: item.canvas_item.content for item in source.items}
+                {item.item_id: item.canvas_item.content for item in source.items},
+                source_chapter_sections(source),
             )
         except ValueError as exc:
             raise BeginnerWorkspaceError(f"invalid source-grounded Discovery: {exc}") from exc
