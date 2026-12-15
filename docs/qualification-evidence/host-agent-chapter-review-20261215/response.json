@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:3:b7742647d87172073cecbe7898b1d99da21bb497db18890e8ec7613729137bc3:7f29358872f36ef19a29a6039a39ef9ac861b5d3fe22e1af42d9ec1a2889335b:c6effd26e61caf3d",
+  "candidate_id": "chapter-review:1:3:b7742647d87172073cecbe7898b1d99da21bb497db18890e8ec7613729137bc3:7f29358872f36ef19a29a6039a39ef9ac861b5d3fe22e1af42d9ec1a2889335b",
+  "request_sha256": "c6effd26e61caf3d2038ff572cd7ee60b7dea2aac054adda8622bfd3e993d2d7",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: warning\\n    rule: pacing:word_count_drift\\n    evidence: The outline target is 5,000 words; the reviewed draft is 3,757 words, about 24.9% short.\\n    requested_change: If 5,000 words remains the intended target, add substantive scene material; otherwise revise the target to fit the chapter's intended scope without padding.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings:\\n  - severity: error\\n    rule: tension:drift\\n    evidence: The chapter delivers a quiet, reflective dispute about how to read dated entries and protect a resident's privacy; the outline targets climactic tension at 9.\\n    requested_change: Lower the declared tension target to match this restrained evidential conflict unless an existing, supported immediate consequence warrants greater stakes; do not add danger merely to meet the number.\"}, {\"critic\": \"slop\", \"text\": \"findings:\\n  - severity: warning\\n    rule: slop:repeated_explanation\\n    evidence: After the neighbor reads the separated entries, several later paragraphs restate that the uncovered interval and later invitation have distinct dates and meanings.\\n    requested_change: Compress one of the later explanatory summaries so the revised record and the characters' actions carry this distinction.\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-15T16:35:33.570497+00:00",
+  "elapsed_seconds": null
+}

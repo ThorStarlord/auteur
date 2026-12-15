@@ -1,0 +1,28 @@
+{
+  "chapter_index": 1,
+  "iteration": 3,
+  "findings": [
+    {
+      "critic": "contract",
+      "severity": "warning",
+      "rule": "pacing:word_count_drift",
+      "evidence": "The outline target is 5,000 words; the reviewed draft is 3,757 words, about 24.9% short.",
+      "requested_change": "If 5,000 words remains the intended target, add substantive scene material; otherwise revise the target to fit the chapter's intended scope without padding."
+    },
+    {
+      "critic": "tension",
+      "severity": "error",
+      "rule": "tension:drift",
+      "evidence": "The chapter delivers a quiet, reflective dispute about how to read dated entries and protect a resident's privacy; the outline targets climactic tension at 9.",
+      "requested_change": "Lower the declared tension target to match this restrained evidential conflict unless an existing, supported immediate consequence warrants greater stakes; do not add danger merely to meet the number."
+    },
+    {
+      "critic": "slop",
+      "severity": "warning",
+      "rule": "slop:repeated_explanation",
+      "evidence": "After the neighbor reads the separated entries, several later paragraphs restate that the uncovered interval and later invitation have distinct dates and meanings.",
+      "requested_change": "Compress one of the later explanatory summaries so the revised record and the characters' actions carry this distinction."
+    }
+  ],
+  "passed": false
+}
