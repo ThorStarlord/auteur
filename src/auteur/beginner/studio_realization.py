@@ -6,6 +6,7 @@ No Scene/Identity/Structure/Bible data is created or accepted here.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -432,13 +433,37 @@ def literary_source_fingerprints(context: dict) -> dict:
     }
 
 
-def historical_literary_sources(root: Path, recorded: dict) -> list[str]:
+def historical_literary_sources(
+    root: Path,
+    recorded: dict,
+    *,
+    candidate_session_id: str | None = None,
+    candidate_text: str | None = None,
+) -> list[str]:
     """Compare only material used by the draft. Linking itself advances the canvas revision."""
     store = CanvasStore(root, recorded["canvas_id"])
     current = literary_context(store, recorded["item_id"], store.load().revision)
     live = literary_source_fingerprints(current)
-    return [label for key, label in (("prose", "saved prose"), ("intentions", "creative intentions"))
-            if live[key] != recorded[key]]
+    changed = []
+    if live["prose"] != recorded["prose"]:
+        canvas = store.load()
+        item = next((row for row in canvas.items if row.id == recorded["item_id"]), None)
+        copied_candidate = bool(
+            item
+            and candidate_session_id
+            and candidate_text is not None
+            and item.quick_draft_session_id == candidate_session_id
+            and hashlib.sha256(item.content.encode("utf-8")).hexdigest()
+            == hashlib.sha256(candidate_text.encode("utf-8")).hexdigest()
+        )
+        # Copying this exact linked response into its scene is not a change to
+        # the response's source. An edit after that copy remains a stale-source
+        # warning because the saved bytes no longer match the candidate SHA.
+        if not copied_candidate:
+            changed.append("saved prose")
+    if live["intentions"] != recorded["intentions"]:
+        changed.append("creative intentions")
+    return changed
 
 
 def literary_context(store: CanvasStore, item_id: str, revision: int) -> dict:
