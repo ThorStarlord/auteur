@@ -402,6 +402,12 @@ def projection_to_dict(
             if projection.identity_candidate is None
             else projection.identity_candidate.model_dump(mode="json")
         ),
+        "source_organization": (
+            None
+            if projection.source_organization is None
+            else projection.source_organization.model_dump(mode="json")
+        ),
+        "source_organization_notice": projection.source_organization_notice,
         "continuation": (
             None
             if projection.continuation is None

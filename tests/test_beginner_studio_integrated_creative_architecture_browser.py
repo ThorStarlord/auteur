@@ -586,6 +586,28 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert identity_review["identity_candidate"]["literary_source_reading"]["source_manifest_sha256"] == manifest["manifest_sha256"]
         assert not (tmp_path / "story_identity.yaml").exists()
 
+        # This isolated browser Project makes an explicit simulated-author
+        # Identity acceptance through the existing owner, then reviews the
+        # source-derived five-Chapter alignment without accepting Structure.
+        page.locator("#accept-story-identity").click()
+        expect(page.locator("#source-organization-panel")).to_be_visible()
+        expect(page.locator("#source-organization-panel")).to_contain_text("WORKING / NOT ACCEPTED")
+        expect(page.locator("#source-organization-panel")).to_contain_text("Chapter 5: V. The returning door")
+        organization = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        source_organization = organization["source_organization"]
+        assert source_organization["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert [entry["source_heading"] for entry in source_organization["chapters"]] == [
+            "I. A holiday that counts as school",
+            "II. The white country",
+            "III. The wrong blue city",
+            "IV. The room above the water",
+            "V. The returning door",
+        ]
+        assert source_organization["scene_boundaries_proposed"] is False
+        assert "whole_story_structure" not in [ref["milestone_id"] for ref in organization["canonical_refs"]]
+
         server.stop()
         thread.join(timeout=5)
         assert not thread.is_alive()
@@ -600,8 +622,17 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert resumed["workspace"]["literary_source"]["items"][1]["canvas_item"]["content"] == manuscript
         resumed_milestones = [ref["milestone_id"] for ref in resumed["canonical_refs"]]
         assert "story_direction" in resumed_milestones
-        assert "story_identity" not in resumed_milestones
+        assert "story_identity" in resumed_milestones
         assert resumed["identity_candidate"]["literary_source_reading"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert resumed["source_organization"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert [entry["source_heading"] for entry in resumed["source_organization"]["chapters"]] == [
+            "I. A holiday that counts as school",
+            "II. The white country",
+            "III. The wrong blue city",
+            "IV. The room above the water",
+            "V. The returning door",
+        ]
+        assert "whole_story_structure" not in resumed_milestones
         assert resumed["discovery"]["status"] == "needs_author_choice"
         assert not errors
     finally:

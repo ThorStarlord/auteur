@@ -8,6 +8,7 @@ from auteur.beginner.literary_formalization import (
     build_literary_source_manifest,
     load_literary_source,
     persist_literary_source,
+    propose_source_organization,
 )
 from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
 
@@ -37,6 +38,133 @@ def test_formalization_manifest_preserves_selected_working_sources_and_scope():
     assert manifest.items[1].canvas_item.content == "Sorrel finds a blue thread."
     assert manifest.items[1].canvas_item.scene_intent == "Preserve wonder and uncertainty."
     assert manifest.manifest_sha256
+
+
+def test_observatory_source_divisions_align_to_working_chapters_without_inventing_scenes():
+    content = "\n\n".join(
+        [
+            "## I. A holiday that counts as school\nOpening evidence.",
+            "## II. The white country\nThe station is reached.",
+            "## III. The wrong blue city\nEvidence remains uncertain.",
+            "## IV. The room above the water\nA supervised test occurs.",
+            "## V. The returning door\nThey return with an open question.",
+            "## Standing and continuity\nThis is a five-chapter undertaking.",
+        ]
+    )
+    canvas = WorkingCanvas(
+        canvas_id="observatory",
+        revision=1,
+        items=[CanvasItem(id="manuscript", kind="note", title="Observatory", content=content)],
+        positions={"manuscript": CanvasPosition(x=0, y=0)},
+    )
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["manuscript"], scope="book"
+    )
+
+    proposal = propose_source_organization(manifest)
+
+    assert proposal is not None
+    assert proposal.authority_status == "WORKING / NOT ACCEPTED"
+    assert proposal.source_manifest_sha256 == manifest.manifest_sha256
+    assert [chapter.chapter_index for chapter in proposal.chapters] == [1, 2, 3, 4, 5]
+    assert [chapter.source_heading for chapter in proposal.chapters] == [
+        "I. A holiday that counts as school",
+        "II. The white country",
+        "III. The wrong blue city",
+        "IV. The room above the water",
+        "V. The returning door",
+    ]
+    assert all(chapter.source_item_id == "manuscript" for chapter in proposal.chapters)
+    assert proposal.scene_boundaries_proposed is False
+    assert proposal.model_dump_json() == propose_source_organization(manifest).model_dump_json()
+
+
+def test_source_organization_requires_one_exact_five_division_manuscript():
+    canvas = _canvas()
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=4, item_ids=["story-vision", "chapter-one"], scope="book"
+    )
+    assert propose_source_organization(manifest) is None
+
+    manuscript = "\n\n".join(
+        f"## {roman}. Part {roman}" for roman in ("I", "II", "III", "IV", "V")
+    )
+    canvas = WorkingCanvas(
+        canvas_id="series-source",
+        revision=1,
+        items=[CanvasItem(id="series", kind="note", title="Series source", content=manuscript)],
+        positions={"series": CanvasPosition(x=0, y=0)},
+    )
+    series_manifest = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["series"], scope="series"
+    )
+    assert propose_source_organization(series_manifest) is None
+
+
+def test_working_source_organization_resumes_without_accepting_identity_or_structure(tmp_path):
+    content = "\n\n".join(
+        f"## {roman}. Part {roman}\nA retained section."
+        for roman in ("I", "II", "III", "IV", "V")
+    )
+    canvas = WorkingCanvas(
+        canvas_id="observatory-resume",
+        revision=1,
+        items=[CanvasItem(id="manuscript", kind="note", title="Observatory", content=content)],
+        positions={"manuscript": CanvasPosition(x=0, y=0)},
+    )
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["manuscript"], scope="book"
+    )
+    app = BeginnerWorkspaceApplication(tmp_path, "observatory-resume")
+    app.create_workspace(
+        command_id="create-observatory",
+        project_id="observatory-resume",
+        premise="A short scholarly expedition discovers an incomplete lead.",
+        guidance_genre="generic",
+        literary_source=manifest.model_dump(mode="json"),
+    )
+
+    resumed = BeginnerWorkspaceApplication(tmp_path, "observatory-resume").projection()
+
+    assert resumed.source_organization is not None
+    assert resumed.source_organization.source_manifest_sha256 == manifest.manifest_sha256
+    assert [chapter.source_heading for chapter in resumed.source_organization.chapters] == [
+        "I. Part I", "II. Part II", "III. Part III", "IV. Part IV", "V. Part V"
+    ]
+    assert not {ref.milestone_id for ref in resumed.canonical_refs} & {
+        "story_identity", "whole_story_structure"
+    }
+
+
+def test_unreadable_source_sidecar_does_not_break_workspace_recovery(tmp_path):
+    content = "\n\n".join(
+        f"## {roman}. Part {roman}" for roman in ("I", "II", "III", "IV", "V")
+    )
+    canvas = WorkingCanvas(
+        canvas_id="damaged-source",
+        revision=1,
+        items=[CanvasItem(id="manuscript", kind="note", title="Source", content=content)],
+        positions={"manuscript": CanvasPosition(x=0, y=0)},
+    )
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=1, item_ids=["manuscript"], scope="book"
+    )
+    app = BeginnerWorkspaceApplication(tmp_path, "damaged-source")
+    app.create_workspace(
+        command_id="create-damaged-source",
+        project_id="damaged-source",
+        premise="A bounded undertaking.",
+        guidance_genre="generic",
+        literary_source=manifest.model_dump(mode="json"),
+    )
+    source_path = tmp_path / ".auteur" / "beginner" / "workspaces" / "damaged-source" / "literary-source.json"
+    source_path.write_text("{not valid JSON", encoding="utf-8")
+
+    projection = BeginnerWorkspaceApplication(tmp_path, "damaged-source").projection()
+
+    assert projection.source_organization is None
+    assert projection.source_organization_notice is not None
+    assert "could not be verified" in projection.source_organization_notice
 
 
 def test_formalization_refuses_a_canvas_changed_after_source_inspection():
