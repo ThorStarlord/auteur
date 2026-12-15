@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 1,
+      "latest_draft_name": "draft_v7.md",
+      "summary": "Inez and Nessa trace a confusing rota entry through its dated sequence; one requested date check confirms the record's limits, and Nessa separates the uncovered interval from a distinct later invitation without exposing the resident.",
+      "tension": 4
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v7.md",
+  "candidate_sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc",
+  "chapter_index": 1,
+  "command_id": "sim-author-open-interval-v7-acceptance",
+  "status": "complete"
+}

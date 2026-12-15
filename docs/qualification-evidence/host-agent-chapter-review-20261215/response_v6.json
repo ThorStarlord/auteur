@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:6:e0ccb02763418277868c370972424be0fc65c003ca94a38bc4b6baa8b3de0bf9:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8:5ad0b8bd1f76f09f",
+  "candidate_id": "chapter-review:1:6:e0ccb02763418277868c370972424be0fc65c003ca94a38bc4b6baa8b3de0bf9:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "request_sha256": "5ad0b8bd1f76f09fe0ff98d8d4486d746d2a70f6cbb08d09cd3e39da8c5fe822",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: warning\\n    rule: pacing:word_count_drift\\n    evidence: The draft is 3,111 words against the 5,000-word target, about 37.8% short.\\n    requested_change: Reconcile the remaining scope with the author through the owning planning decision, or add substantive material if the target remains intended; do not pad.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings:\\n  - severity: warning\\n    rule: slop:repeated_explanation\\n    evidence: After Ren confirms the end date, several consecutive paragraphs repeat that he cannot infer the invitation’s meaning or what the resident may choose.\\n    requested_change: Compress the repeated explanation so Ren’s bounded answer and Inez’s choice to stop asking carry the beat.\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-15T17:23:16.794529+00:00",
+  "elapsed_seconds": null
+}

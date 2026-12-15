@@ -1,11 +1,13 @@
 {
   "title": "Open Interval source-bound Chapter review via host agent",
-  "status": "completed_review_not_accepted",
+  "status": "completed_disposable_chapter_revision_and_acceptance",
   "product_candidate_sha": "3843adfad0ef417d07b03322a5e1267ac1407160",
   "source": {
     "path": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/book-project/chapters/01/final.md",
     "accepted_sha256": "e31ffc1dd7384ff93547356a3a92fcc85cc4edfca2e4a63107c04ca6c22c2a9f",
-    "project_snapshot": "P6 Book 6 accepted native project"
+    "project_snapshot": "P6 Book 6 accepted native project",
+    "canonical_source_unchanged": true,
+    "disposable_copy_root": "a disposable copy of the retained P6 Book 6 Project; schema-v0 compatibility warning preserved"
   },
   "candidate": {
     "path": "draft_v3.md",
@@ -25,7 +27,13 @@
     "request_sha256": "c6effd26e61caf3d2038ff572cd7ee60b7dea2aac054adda8622bfd3e993d2d7",
     "request_file_sha256": "ae19e5ac3d482d0ee7bc25b9ae1d8d0e2585192552f34b9440297cdca8e9a89c",
     "response_file_sha256": "c851e918437ac34ff049ec30c528b41725d0c6da31bee6207ea361c89ed0cf48",
-    "project_schema_version_warning": "The retained historical Project snapshot loads as schema version 0 and emits the existing compatibility warning; no migration or accepted source mutation was performed."
+    "project_schema_version_warning": "The retained historical project snapshot and disposable copy emitted the existing schema-v0 compatibility warning; no migration or mutation of the retained source Project occurred. Only the disposable copy received the simulated-author acceptance.",
+    "product_code_checkout_sha": "ed4fe072e8d092053255de5c492aacdfddc3dcc2",
+    "served_v5_v7_review_response": "Actual Codex host-agent responses posted through the existing Chapter review endpoint; no provider credentials or fixture critic results used.",
+    "acceptance_endpoint": "POST /api/beginner/chapters/1/accept-latest-draft",
+    "acceptance_command_id": "sim-author-open-interval-v7-acceptance",
+    "fresh_process_projection": "pre-accept and post-accept GET /api/beginner/chapters/1/review; latest request remained available, non-stale, accepted=true after reload",
+    "product_code_equivalent_current_main": "c6ffa7b1f8be7731d88cb3c803f82dfd6ea8e032; src/, tests/, and pyproject.toml trees matched the exercised checkout."
   },
   "review": {
     "validation_file": "validation_v3.json",
@@ -53,13 +61,39 @@
         "requested_change": "Compress one of the later explanatory summaries so the revised record and the characters' actions carry this distinction."
       }
     ],
-    "acceptance": "No narrative acceptance was performed; final.md remains the accepted predecessor."
+    "draft_v3_acceptance_at_that_iteration": "Draft_v3 was not accepted and left the original accepted predecessor unchanged. Draft_v7 was later accepted only in the disposable Project copy through the existing owner; see top-level acceptance record."
   },
   "retained_artifacts": [
+    "acceptance-receipt-v7.json",
+    "accepted-final-v7-disposable.md",
+    "author-acceptance-decision-v7.json",
+    "author-deliberation-v5.json",
+    "author-deliberation-v6.json",
+    "author-deliberation-v7.json",
+    "bible-after-disposable-acceptance.json",
     "draft_v3.md",
+    "draft_v5.md",
+    "draft_v5.meta.json",
+    "draft_v6.md",
+    "draft_v6.meta.json",
+    "draft_v7.md",
+    "draft_v7.meta.json",
+    "outline-v7-working.yaml",
     "request.json",
+    "request_v5.json",
+    "request_v6.json",
+    "request_v7.json",
     "response.json",
-    "validation_v3.json"
+    "response_v5.json",
+    "response_v6.json",
+    "response_v7.json",
+    "review-projection-v7-postaccept-fresh-process.json",
+    "review-projection-v7-preaccept-fresh-process.json",
+    "validation_v3.json",
+    "validation_v5.json",
+    "validation_v6.json",
+    "validation_v7.json",
+    "revision-artifact-sha256.json"
   ],
   "projection_after_followup_fix": {
     "exact_code_head": "a8a4abe5c210c13b09564eaad756b8916b19075a",
@@ -80,5 +114,51 @@
     "ruff": "passed on the six changed Python files",
     "git_diff_check": "passed",
     "environment_note": "Pytest exited 0; Windows emitted an atexit temp-pointer cleanup PermissionError after the passing run."
+  },
+  "product_code_baseline": "c6ffa7b1f8be7731d88cb3c803f82dfd6ea8e032",
+  "latest_candidate": {
+    "path": "draft_v7.md",
+    "sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc",
+    "words": 2861,
+    "upstream_fingerprint": "bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+    "accepted_in_disposable_copy": true,
+    "working_outline_tension": 4,
+    "accepted_final_sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc"
+  },
+  "iterations": [
+    {
+      "draft": "draft_v3.md",
+      "sha256": "b7742647d87172073cecbe7898b1d99da21bb497db18890e8ec7613729137bc3",
+      "status": "historical_review_revision_required",
+      "review": "three findings including a tension error; accepted predecessor unchanged; see original top-level fields"
+    },
+    {
+      "draft": "draft_v5.md",
+      "sha256": "026b8e4a96d64f0f04a979234f99883ca4975f772e25a830b5db9be42d07496f",
+      "request_sha256": "61c2aed74bd7a8f1e4f9c14b044620200fb420530886dfe1d589afea47f6bea8",
+      "passed": true,
+      "findings": "contract and slop warnings; independent review found duplicate read/no-arrow beat; superseded before acceptance"
+    },
+    {
+      "draft": "draft_v6.md",
+      "sha256": "e0ccb02763418277868c370972424be0fc65c003ca94a38bc4b6baa8b3de0bf9",
+      "request_sha256": "5ad0b8bd1f76f09fe0ff98d8d4486d746d2a70f6cbb08d09cd3e39da8c5fe822",
+      "passed": true,
+      "findings": "contract and slop warnings after Ren; independent review found second no-arrow restatement; superseded before acceptance"
+    },
+    {
+      "draft": "draft_v7.md",
+      "sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc",
+      "request_sha256": "f639f353a77c65c77b7facb47712411bdb83be99421d8f81bf08af58e21427a8",
+      "passed": true,
+      "findings": "two warnings remain: 42.8% below inherited 5,000-word estimate; recurring interval/invitation distinction. No blocking findings. Independent literary reader found no consequential issue."
+    }
+  ],
+  "acceptance": {
+    "status": "accepted in disposable Project copy through existing Chapter owner",
+    "command_id": "sim-author-open-interval-v7-acceptance",
+    "candidate_sha256": "ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc",
+    "canonical_source_mutated": false,
+    "simulated_author_decision": "Retain concise short-story revision and bounded tension. Do not pad solely to meet inherited estimate; keep both nonblocking warnings visible."
   }
 }

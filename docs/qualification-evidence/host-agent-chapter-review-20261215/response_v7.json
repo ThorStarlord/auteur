@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:7:ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8:f639f353a77c65c7",
+  "candidate_id": "chapter-review:1:7:ecca9190f55e3261d627e79a384903e03093ac066149c152947e37b6431e04fc:bc0cfde5ddffc7ad4f0c878f10efb68ed070e0fd564e7ee2f6b70908f603c5f8",
+  "request_sha256": "f639f353a77c65c77b7facb47712411bdb83be99421d8f81bf08af58e21427a8",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: warning\\n    rule: pacing:word_count_drift\\n    evidence: The draft is 2,861 words against the 5,000-word target, about 42.8% short.\\n    requested_change: Reconcile the chapter scope with the author through the owning planning decision, or add substantive material if the target remains intended; do not pad.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings:\\n  - severity: warning\\n    rule: slop:repeated_explanation\\n    evidence: The distinction between the uncovered interval and later invitation is restated at the initial misreading, Ren's date check, the copy-sheet reading, and the closing exchange.\\n    requested_change: Compress one repeated explanation so the dated entries and the neighbor's correct reading carry the distinction.\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-15T17:24:57.784007+00:00",
+  "elapsed_seconds": null
+}
