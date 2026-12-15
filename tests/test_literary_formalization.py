@@ -119,3 +119,29 @@ def test_interrupted_project_creation_recovers_the_exact_source_intent(tmp_path)
             guidance_genre="generic",
             literary_source=changed.model_dump(mode="json"),
         )
+
+
+def test_source_creation_collision_does_not_attach_material_to_an_existing_project(tmp_path):
+    app = BeginnerWorkspaceApplication(tmp_path, "observatory-working")
+    original = app.create_workspace(
+        command_id="create-original-project",
+        project_id="existing-project",
+        premise="The existing project has no Studio source.",
+        guidance_genre="generic",
+    )
+    manifest = build_literary_source_manifest(
+        _canvas(), expected_revision=4, item_ids=["story-vision", "chapter-one"], scope="book",
+    )
+
+    with pytest.raises(BeginnerPersistenceError, match="session already exists"):
+        app.create_workspace(
+            command_id="create-source-project-collision",
+            project_id="new-project",
+            premise="A separate source-led Project.",
+            guidance_genre="generic",
+            literary_source=manifest.model_dump(mode="json"),
+        )
+
+    assert app.session_store.load() == original
+    assert load_literary_source(tmp_path, "observatory-working") is None
+    assert not app.receipt_store.receipt_path("create-source-project-collision").exists()

@@ -742,6 +742,11 @@ class BeginnerWorkspaceApplication:
         )
         creation_lock = self.session_store.session_path.parent / ".create-workspace.lock"
         with _FilesystemLock(creation_lock):
+            receipt_path = self.receipt_store.receipt_path(command_id)
+            if self.session_store.session_path.exists() and not receipt_path.exists():
+                raise BeginnerPersistenceError(
+                    f"session already exists at {self.session_store.session_path}"
+                )
             acquisition = self.receipt_store.begin(
                 command_id,
                 command_type="create_workspace",
