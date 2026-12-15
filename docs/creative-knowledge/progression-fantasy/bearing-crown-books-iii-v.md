@@ -229,6 +229,8 @@ She wanted it badly enough to practice again.
 
 **Open continuity point for later training:** This scene leaves the practice load unstated. Later movement must distinguish Iria's established six-block sustained rating, the load used in each training attempt, the separate peak margin needed for controlled movement, and the nine-block exhibition target. The scene does not claim those are interchangeable.
 
+**Independent scene-only reception of the revised passage:** A reader given only this scene found the uneven lift and Iria's correction legible. The assessor's open offer makes her refusal meaningful: she chooses to wait for the feat she wants remembered rather than take the crowd's attention for a smaller, still-real success. The ending provides modest satisfaction through renewed practice while leaving the exhibition outcome open. No material confusion was reported. This is reception of the revised scene alone, not continuity review or evidence of reader response to the complete Book.
+
 ## Book IV — Where the River Turns
 
 **Artistic center:** expeditionary discovery and a different type of mastery. The gorge is worth visiting in its own right.
