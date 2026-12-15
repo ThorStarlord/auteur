@@ -117,6 +117,46 @@ def test_review_marks_blocking_findings_as_revision_required(tmp_path: Path) -> 
     assert review.blocking_findings == ["continuity break"]
 
 
+def test_review_projects_the_actual_critic_finding_schema(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path)
+    (chapter / "draft_v1.md").write_text("revised candidate", encoding="utf-8")
+    (chapter / "validation_v1.json").write_text(
+        json.dumps({
+            "passed": False,
+            "findings": [
+                {
+                    "critic": "tension",
+                    "severity": "error",
+                    "rule": "tension:drift",
+                    "evidence": "The outline targets climactic tension at 9.",
+                    "requested_change": "Lower the target or support it with established stakes.",
+                },
+                {
+                    "critic": "slop",
+                    "severity": "warning",
+                    "rule": "slop:repeated_explanation",
+                    "evidence": "Several paragraphs restate the same distinction.",
+                    "requested_change": "Compress one later summary.",
+                },
+            ],
+        }),
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 1)
+
+    assert review.review_available is True
+    assert review.production_status is ChapterProductionStatus.REVISION_REQUIRED
+    assert review.blocking_findings == [
+        "tension (tension:drift): The outline targets climactic tension at 9. "
+        "Requested change: Lower the target or support it with established stakes."
+    ]
+    assert review.warnings == [
+        "slop (slop:repeated_explanation): Several paragraphs restate the same distinction. "
+        "Requested change: Compress one later summary."
+    ]
+
+
 def test_acceptance_delegates_once_and_reconciles_replay(tmp_path: Path) -> None:
     chapter = _chapter(tmp_path)
     (chapter / "draft_v1.md").write_text("candidate", encoding="utf-8")
