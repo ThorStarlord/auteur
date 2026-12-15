@@ -1,0 +1,179 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261215T193828696092Z-e78b56f6
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: A few days later, Tomas returns to the common room with folded paper birds
+    and tests one against the painted screen. He wants to make a bird seem to bank
+    in shadow while the cutout itself moves very little. A crisp beam gives the shadow
+    a readable edge; the screen?s angle lets him shape that light. The work matters
+    to him even if no one watches. It has its own difficulty and satisfaction, separate
+    from Mara?s repair and from Inez?s question.
+  first_scene_intent: Write one quiet scene in close third person from Tomas?s point
+    of view. Show him testing a sequence of simple folds or cut edges, discovering
+    that one paper bird produces a momentary turn in shadow when the screen is angled
+    a particular way. Make the physical relation legible without turning it into a
+    clue about who moved the screen or why. His pleasure should be in the making and
+    recognition of motion, not preparing a performance. Let him change one thing at
+    a time, notice one failure, and choose what to keep for his next practice. Do
+    not bring Mara or Inez on stage, require collaboration, settle the screen?s future,
+    or explain his whole biography. Keep the shared room ordinary and preserve its
+    other possible uses.
+  reader_experience: Focused curiosity and delight in a small act of visual craft,
+    with the knowledge that someone else may need another arrangement.
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: A few days later, Tomas returns to the common room with folded paper bir
+    core_answer: A few days later, Tomas returns to the common room with folded paper
+      birds and tests one against the painted screen. He wants to make a bird seem
+      to bank in shadow while the cutout itself moves very little. A crisp beam gives
+      the shadow a readable edge; the screen?s angle lets him shape that light. The
+      work matters to him even if no one watches. It has its own difficulty and satisfaction,
+      separate from Mara?s repair and from Inez?s question.
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: Focused curiosity and delight in a small act of visual craft, with
+          the knowledge that someone else may need another arrangement.
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: Focused curiosity and delight in a small act of
+          visual craft, with the knowledge that someone else may need another arrangement.
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: author_stated
+      author_input: Focused curiosity and delight in a small act of visual craft,
+        with the knowledge that someone else may need another arrangement.
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: Write one quiet scene in close third person from Tomas?s point of view.
+          Show him testing a sequence of simple folds or cut edges, discovering that
+          one paper bird produces a momentary turn in shadow when the screen is angled
+          a particular way. Make the physical relation legible without turning it
+          into a clue about who moved the screen or why. His pleasure should be in
+          the making and recognition of motion, not preparing a performance. Let him
+          change one thing at a time, notice one failure, and choose what to keep
+          for his next practice. Do not bring Mara or Inez on stage, require collaboration,
+          settle the screen?s future, or explain his whole biography. Keep the shared
+          room ordinary and preserve its other possible uses.
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: Write one quiet scene in close third person from Tomas?s point of view.
+      Show him testing a sequence of simple folds or cut edges, discovering that one
+      paper bird produces a momentary turn in shadow when the screen is angled a particular
+      way. Make the physical relation legible without turning it into a clue about
+      who moved the screen or why. His pleasure should be in the making and recognition
+      of motion, not preparing a performance. Let him change one thing at a time,
+      notice one failure, and choose what to keep for his next practice. Do not bring
+      Mara or Inez on stage, require collaboration, settle the screen?s future, or
+      explain his whole biography. Keep the shared room ordinary and preserve its
+      other possible uses.
+    key_events:
+    - Write one quiet scene in close third person from Tomas?s point of view. Show
+      him testing a sequence of simple folds or cut edges, discovering that one paper
+      bird produces a momentary turn in shadow when the screen is angled a particular
+      way. Make the physical relation legible without turning it into a clue about
+      who moved the screen or why. His pleasure should be in the making and recognition
+      of motion, not preparing a performance. Let him change one thing at a time,
+      notice one failure, and choose what to keep for his next practice. Do not bring
+      Mara or Inez on stage, require collaboration, settle the screen?s future, or
+      explain his whole biography. Keep the shared room ordinary and preserve its
+      other possible uses.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: Focused curiosity and delight in a small act of visual craft,
+      with the knowledge that someone else may need another arrangement.
+    entry_state: A few days later, Tomas returns to the common room with folded paper
+      birds and tests one against the painted screen. He wants to make a bird seem
+      to bank in shadow while the cutout itself moves very little. A crisp beam gives
+      the shadow a readable edge; the screen?s angle lets him shape that light. The
+      work matters to him even if no one watches. It has its own difficulty and satisfaction,
+      separate from Mara?s repair and from Inez?s question.
+    immediate_goal: Write one quiet scene in close third person from Tomas?s point
+      of view. Show him testing a sequence of simple folds or cut edges, discovering
+      that one paper bird produces a momentary turn in shadow when the screen is angled
+      a particular way. Make the physical relation legible without turning it into
+      a clue about who moved the screen or why. His pleasure should be in the making
+      and recognition of motion, not preparing a performance. Let him change one thing
+      at a time, notice one failure, and choose what to keep for his next practice.
+      Do not bring Mara or Inez on stage, require collaboration, settle the screen?s
+      future, or explain his whole biography. Keep the shared room ordinary and preserve
+      its other possible uses.
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: A few days later, Tomas returns to the common room with folded paper
+      birds and tests one against the painted screen. He wants to make a bird seem
+      to bank in shadow while the cutout itself moves very little. A crisp beam gives
+      the shadow a readable edge; the screen?s angle lets him shape that light. The
+      work matters to him even if no one watches. It has its own difficulty and satisfaction,
+      separate from Mara?s repair and from Inez?s question.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: awaiting_host_agent
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/awaiting-response
+  current_file: scene_draft.md
+  edit_count: 0
+  backend_request:
+    file: host_agent_request.json
+    literary_source:
+      canvas_id: the-light-fold
+      item_id: tomas-sharp-flight
+      prose: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+      intentions: a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d
+    request_id: quick-20261215T193828696092Z-e78b56f6:b6c3498defb63b09
+    request_sha256: b6c3498defb63b090cf60146d7857d73f6643a9cdc17c55b81f6879b899979cc
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.

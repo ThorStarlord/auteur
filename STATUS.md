@@ -1,12 +1,20 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01-P50 integrated; reviewed main baseline `c6ffa7b1f8be7731d88cb3c803f82dfd6ea8e032`; host-agent Chapter review and provisional Book III development integrated; M6 remains open)
+**Last reconciled:** 2026-12-15 (P01-P50 integrated; canonical main `6e049f9eb4e59baa0c9430d17592efd173efae4a`; PRs #799 and #800 merged; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `c6ffa7b1f8be7731d88cb3c803f82dfd6ea8e032`; PR #792 runtime/evidence tree `d816c4678d05bdbed4021a46a02845197dc6ddff`; PRs #794 and #796 provisional literary material is included in main.
+**Main reviewed for this reconciliation:** `6e049f9eb4e59baa0c9430d17592efd173efae4a`; PR #792 runtime/evidence, PR #798 revision journey, PR #799 Quick Draft freshness, and PR #800 Story Realization handoff identity are included in main.
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
+
+## Current handoff - 2026-12-15
+
+Canonical main is `6e049f9eb4e59baa0c9430d17592efd173efae4a`. PR #799 merged the Quick Draft exact-candidate freshness correction; PR #800 merged the Story Realization full-envelope identity correction. Their focused evidence is recorded in the product roadmap. No hosted CI or release qualification was manually initiated for these increments.
+
+The disposable *The Light Behind the Fold* Project retains three Studio working scenes, an owner-accepted disposable Story Identity, the corrected working Architecture and Tomas Realization, and a real Quick Draft host-agent response. Its Canvas punctuation was repaired through the owner at revision 20 after artifact review. Its Blueprint remains a generic scaffold, its Chapter directory is empty, and it has no accepted native Structure, Chapter, or Book. The scenes and accepted Identity are not Series canon. Details and exact request identities are in [the Book 7 authoring record](docs/qualification-evidence/m7-book7-authoring-journey-20261215/README.md).
+
+**M6 remains open.** The exact prior `58f76b1e` candidate is not an ancestor of current main; do not transfer its completion claim. Continue the bounded M6 reconciliation through complementary actual authoring journeys, while advancing Book 7 only through faithful existing Structure/Outline and Chapter owners. The immediate Book 7 decision is whether its present three-scene source supports a source-grounded organization; do not treat the generic scaffold as author intent or manufacture predecessors.
 
 ## 2026-12-15 Chapter freshness, source continuity, and artistic development
 

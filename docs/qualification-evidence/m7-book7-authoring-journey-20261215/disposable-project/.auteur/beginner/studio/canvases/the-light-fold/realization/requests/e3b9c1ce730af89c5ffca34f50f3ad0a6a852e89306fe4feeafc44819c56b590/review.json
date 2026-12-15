@@ -1,0 +1,130 @@
+{
+  "request_sha256": "e3b9c1ce730af89c5ffca34f50f3ad0a6a852e89306fe4feeafc44819c56b590",
+  "prior_request_sha256": "de20aed84f8a1d1bec81818cd5e21663e0d8555c5631b5c2980820bb6b9dc95a",
+  "source_sha256": "79c8f4c883a68fe3620e67ea96422b2be50061485cc8a3cc0e96b8766df17637",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "A source-bound set of provisional movements keeps the two uses independent and lets Inez's investigation remain trace-led. The selected Mystery lenses change the drafting choice concretely: disclose a discriminating physical mark before inference, give the reader a testable rival account, and distinguish the solved question from private motives and future arrangement. The generic crime, suspect-pool and high-stakes defaults are declined. The new physical trace remains a proposal, not established story fact.",
+    "elements": [
+      {
+        "id": "mara-in-diffused-light",
+        "kind": "scene",
+        "title": "The pale seam",
+        "description": "Working scene possibility: in a quiet interval Mara returns to the chipped saucer, turning it until the filled seam stops disappearing in direct glare. She shifts the screen to soften the west-window light, not to show anyone her craft but to return a useful dish to ordinary use. The screen's angle costs her table space and leaves the room darker elsewhere. Let her choose that cost for her own reason; do not make her explain it to Inez or agree to a shared arrangement.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "mara-purpose",
+          "screen-engine",
+          "open-futures"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "tomas-tests-the-bird",
+        "kind": "scene",
+        "title": "A wing that will not turn",
+        "description": "Working scene possibility: later, Tomas practices a paper bird against a crisp strip of light, trying folds that make its shadow appear to bank without the paper body changing. When the screen is angled for Mara's softened light, the shadow blurs; he moves a panel back for a few minutes and gets the distinction he wanted. His pleasure is the private craft of making motion legible, not a planned performance. The episode shows an incompatible use without making either person's preference wrong.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "tomas-purpose",
+          "screen-engine",
+          "open-futures"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "inez-reads-the-hinge",
+        "kind": "scene",
+        "title": "A mark with limits",
+        "description": "Provisional trace-led scene: without asking either neighbor to demonstrate or disclose a motive, Inez examines an already visible hinge and a pigment rub on the panel's back. She compares which orientation could leave that mark with the zigzag she saw at four. Give the reader the observation first and one plausible rival explanation; let a later ordinary angle or shadow discriminate between them. The mark may establish that panels were folded and used in more than one configuration, but should not identify the person, exact time, or private reason. Treat the specific pigment rub as proposed material to verify in later prose, not existing source fact.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "inez-thread",
+          "screen-engine",
+          "mystery",
+          "open-futures"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "separate-past-and-future",
+        "kind": "plot_arc",
+        "title": "Solve the change; leave the choice",
+        "description": "The bounded inquiry concludes when visible physical traces make the changed configuration intelligible. Only afterward does the story face whether and how any arrangement should continue. The future question can remain unresolved or produce a provisional arrangement with room to change; no joint display, vote, apology, or permanent consensus is required.",
+        "scope": "whole_story",
+        "architecture_refs": [
+          "screen-engine",
+          "separate-questions",
+          "recognition",
+          "mara-purpose",
+          "tomas-purpose"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [
+      {
+        "id": "different-light-cost",
+        "source": "mara-in-diffused-light",
+        "target": "tomas-tests-the-bird",
+        "function": "Softened work light blurs the sharper shadow Tomas is testing."
+      },
+      {
+        "id": "uses-do-not-prove-history",
+        "source": "inez-reads-the-hinge",
+        "target": "mara-in-diffused-light",
+        "function": "The mark offers a physical test without turning Mara's motive into evidence."
+      },
+      {
+        "id": "answer-before-stewardship",
+        "source": "inez-reads-the-hinge",
+        "target": "separate-past-and-future",
+        "function": "The physical answer precedes and does not settle the future arrangement."
+      },
+      {
+        "id": "independent-work-persists",
+        "source": "tomas-tests-the-bird",
+        "target": "separate-past-and-future",
+        "function": "Tomas's private craft remains meaningful regardless of the shared decision."
+      }
+    ],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Does Mara's repair value come from continued daily use, the visible evidence of mending, or another author-selected satisfaction?",
+      "What physical trace can be fairly shown in the existing source without overclaiming a mover or chronology?",
+      "Does the novella need a shared open-evening culmination, or can the different uses remain separately experienced?",
+      "Would adding this second-movement material strengthen the tactile mystery, or make the screen's symbolism too explicit?"
+    ]
+  },
+  "changes": {
+    "elements": {
+      "added": [
+        "inez-reads-the-hinge",
+        "mara-in-diffused-light",
+        "separate-past-and-future",
+        "tomas-tests-the-bird"
+      ],
+      "removed": [
+        "the-room-at-four"
+      ],
+      "changed": []
+    },
+    "links": {
+      "added": [
+        "answer-before-stewardship",
+        "different-light-cost",
+        "independent-work-persists",
+        "uses-do-not-prove-history"
+      ],
+      "removed": [],
+      "changed": []
+    },
+    "architecture_feedback": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "summary_changed": true
+  },
+  "creative_goal": "Develop a concrete but provisional sequence of authoring possibilities that makes the distinct light needs of ceramic repair and paper-bird shadow practice emotionally engaging while preserving the fairness and privacy of the shared-object mystery."
+}
