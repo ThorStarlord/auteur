@@ -68,9 +68,9 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
         source_scene = scene.source_cartographer_scene or {}
         source_events = source_scene.get("key_events", [])
         key_events = list(scene.key_events)
-        if not key_events and isinstance(source_events, list):
+        if not key_events and isinstance(source_events, list) and not scene.key_events_overridden:
             key_events = [event for event in source_events if isinstance(event, str)]
-        if not key_events:
+        if not key_events and not scene.key_events_overridden:
             key_events = [scene.important_change]
         scenes.append(
             {

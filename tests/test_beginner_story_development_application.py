@@ -1,7 +1,16 @@
-from auteur.beginner.application import BeginnerWorkspaceApplication
+import pytest
+
+from auteur.beginner.application import BeginnerWorkspaceApplication, BeginnerWorkspaceError
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef, SessionEnvelope
 from auteur.beginner.drafting import outline_from_accepted_continuation
 from auteur.beginner.drafting import accept_beginner_chapter
+from auteur.beginner.continuation import (
+    ChapterPlan,
+    ContinuationState,
+    OutlineChapter,
+    OutlineProposal,
+    ScenePlan,
+)
 from auteur.beginner.post_draft import accept_latest_chapter
 from auteur.llm import LLMResponse
 from auteur.llm.fake import FakeClient
@@ -71,6 +80,124 @@ def test_draft_handoff_records_accepted_inputs_without_writing_canon(tmp_path) -
     assert projection.continuation.draft_handoff.command == "auteur draft <project> 1"
     assert not (tmp_path / "story_identity.yaml").exists()
     assert not (tmp_path / "blueprint.yaml").exists()
+
+
+def test_working_scene_proposal_can_be_revised_before_explicit_acceptance(tmp_path) -> None:
+    app = _foundation_app(tmp_path)
+    app.propose_outline(expected_session_version=app.projection().session_version, command_id="outline")
+    app.accept_outline(expected_session_version=app.projection().session_version, command_id="accept-outline")
+    app.propose_chapter_plan(expected_session_version=app.projection().session_version, command_id="chapter")
+    app.accept_chapter_plan(expected_session_version=app.projection().session_version, command_id="accept-chapter")
+    proposed = app.propose_scene_plans(
+        expected_session_version=app.projection().session_version,
+        command_id="scenes",
+    )
+    original = proposed.continuation.scene_plans
+    assert len(original) == 1
+    assert not proposed.continuation.scene_plans_accepted
+
+    revised = app.revise_scene_plans(
+        expected_session_version=proposed.session_version,
+        command_id="revise-scenes",
+        scene_plans=[
+            ScenePlan(
+                scene_id="market-letter",
+                purpose="Sorrel receives Ren's discovery and invites Kio, whose independent commitment keeps him at the market.",
+                pov="Sorrel",
+                location="Noon Market",
+                key_events=("Ren brings the archive letter", "Kio chooses the exchange ribbon"),
+                entry_state="Sorrel is drawing a city she has never seen.",
+                immediate_goal="Learn whether the observatory index can help her search.",
+                conflict="The evidence offers a real lead without confirming the blue capital.",
+                important_change="The expedition becomes a shared, bounded undertaking.",
+                ending_state="Sorrel has an invitation and knows Kio has chosen his own event.",
+                continuity_constraints=("Keep the capital and route unknown.",),
+            ),
+            ScenePlan(
+                scene_id="evening-preparations",
+                purpose="Jessa prepares for the expedition from her practical station-building ambition while the companions gather.",
+                pov="Sorrel",
+                location="Academy rooms",
+                key_events=("Jessa checks the return allocations", "Ren and Sorrel carry the atlas together"),
+                entry_state="The expedition has been agreed but not yet begun.",
+                immediate_goal="Prepare for a week away.",
+                conflict="Sorrel wants the lost city while Jessa attends to durable, ordinary travel needs.",
+                important_change="The journey acquires practical companionship without resolving its mystery.",
+                ending_state="The three friends go downstairs for supper.",
+                continuity_constraints=("Do not turn Jessa's practical interest into a promise to find the city.",),
+            ),
+        ],
+    )
+
+    assert [scene.scene_id for scene in revised.continuation.scene_plans] == [
+        "market-letter",
+        "evening-preparations",
+    ]
+    assert revised.continuation.scene_plan_history == (original,)
+    assert not revised.continuation.scene_plans_accepted
+
+    accepted = app.accept_scene_plans(
+        expected_session_version=revised.session_version,
+        command_id="accept-revised-scenes",
+    )
+    assert accepted.continuation.scene_plans_accepted
+    with pytest.raises(BeginnerWorkspaceError, match="accepted Scene plans cannot be revised"):
+        app.revise_scene_plans(
+            expected_session_version=accepted.session_version,
+            command_id="revise-after-acceptance",
+            scene_plans=[scene.model_dump(mode="json") for scene in revised.continuation.scene_plans],
+        )
+
+
+def test_explicitly_empty_scene_events_stay_empty_without_breaking_legacy_cartographer_fallback() -> None:
+    source_scene = {"scene_id": "source-scene", "key_events": ["Cartographer event"]}
+    outline = OutlineProposal(
+        proposal_id="outline:scene-test:1",
+        title="Scene test",
+        source_refs=("story_identity",),
+        chapters=(OutlineChapter(
+            chapter_index=1,
+            role="Begin the work",
+            purpose="Open the story through one bounded event.",
+            character_pressure="The protagonist wants to understand a clue.",
+            reader_after="The clue has a possible meaning.",
+        ),),
+    )
+    chapter = ChapterPlan(
+        chapter_index=1,
+        role="Begin the work",
+        what_changes="The clue becomes a question.",
+        character_pressure="The protagonist wants to understand a clue.",
+        reader_knows="The clue exists.",
+        reader_feels="Curiosity.",
+        recommended_shape="Encounter and consider the clue.",
+    )
+
+    def drafted_events(overridden: bool) -> list[str]:
+        continuation = ContinuationState(
+            outline_proposal=outline,
+            outline_accepted=True,
+            chapter_plan=chapter,
+            chapter_plan_accepted=True,
+            scene_plans=(ScenePlan(
+                scene_id="source-scene",
+                purpose="A scene with a deliberate event list.",
+                pov="protagonist",
+                key_events=(),
+                key_events_overridden=overridden,
+                entry_state="Before the scene.",
+                immediate_goal="Notice the clue.",
+                conflict="Its meaning is unknown.",
+                important_change="The clue raises a question.",
+                ending_state="The question remains open.",
+                source_cartographer_scene=source_scene,
+            ),),
+            scene_plans_accepted=True,
+        )
+        return outline_from_accepted_continuation(continuation)["scenes"][0]["key_events"]
+
+    assert drafted_events(overridden=True) == []
+    assert drafted_events(overridden=False) == ["Cartographer event"]
 
 
 def test_cartographer_scenes_survive_the_accepted_chapter_handoff(tmp_path) -> None:

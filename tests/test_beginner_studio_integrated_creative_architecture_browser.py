@@ -406,7 +406,7 @@ def test_studio_material_forms_a_source_bound_working_project_and_resumes(tmp_pa
         thread.join(timeout=5)
 
 
-def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp_path, browser):
+def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp_path, browser, capsys):
     from pathlib import Path
 
     from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
@@ -702,6 +702,10 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         )
         revised = current_projection()
         assert revised["continuation"]["outline_proposal"]["chapters"][2]["purpose"].startswith("Ren's independent")
+        assert (
+            revised["continuation"]["outline_proposal"]["chapters"][0]["source_section_sha256"]
+            == source_organization["chapters"][0]["source_section_sha256"]
+        )
         assert len(revised["continuation"]["outline_history"]) == 1
         assert revised["continuation"]["outline_history"][0]["chapters"][2]["purpose"] != revised["continuation"]["outline_proposal"]["chapters"][2]["purpose"]
         version_before_acceptance = current_projection()["session_version"]
@@ -725,6 +729,130 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert chapter_plan["continuation"]["chapter_plan"]["chapter_index"] == 1
         assert "Distinct purposes" in chapter_plan["continuation"]["chapter_plan"]["what_changes"]
 
+        command("accept-chapter-plan")
+        scene_proposal = command("propose-scene-plans")
+        assert len(scene_proposal["continuation"]["scene_plans"]) == 1
+        assert not scene_proposal["continuation"]["scene_plans_accepted"]
+        page.reload()
+        scene_editor = page.locator('[aria-label="Review and revise working Scene proposal"]')
+        expect(scene_editor).to_be_visible()
+        scene_editor.locator("[data-remove-scene-plan]").click()
+        scene_composition = [
+            {
+                "scene_id": "market-letter",
+                "pov": "Sorrel",
+                "location": "Noon Market",
+                "purpose": "Sorrel receives Ren's archive news and invites Kio, whose own ribbon event gives him a different priority.",
+                "key_events": "Ren brings the index letter\nKio chooses his exchange demonstration",
+                "entry_state": "Sorrel is drawing a city she has never seen.",
+                "immediate_goal": "Learn whether the old observatory offers a real lead.",
+                "conflict": "The index opens a bounded inquiry without confirming the city or route.",
+                "important_change": "The expedition gains companions with independent purposes.",
+                "ending_state": "Sorrel has an invitation; Kio has chosen to stay for his own event.",
+                "continuity_constraints": "Keep the blue capital and route unknown.",
+            },
+            {
+                "scene_id": "evening-preparations",
+                "pov": "Sorrel",
+                "location": "Sorrel's room",
+                "purpose": "Jessa prepares for the trip from her practical station-building ambitions while Sorrel confronts what the tile can and cannot prove.",
+                "key_events": "Jessa checks return allocations and supplies\nSorrel distinguishes the tile from a destination",
+                "entry_state": "The expedition is agreed but has not begun.",
+                "immediate_goal": "Prepare for a week away.",
+                "conflict": "Sorrel hopes for a lost capital while Jessa attends to durable, ordinary needs.",
+                "important_change": "Jessa's independent practical desire becomes part of the journey's texture.",
+                "ending_state": "The bags and responsibilities are ready without resolving the mystery.",
+                "continuity_constraints": "Jessa's station ambition is not a promise to find the capital.",
+            },
+            {
+                "scene_id": "atlas-in-the-corridor",
+                "pov": "Sorrel",
+                "location": "Academy corridor",
+                "purpose": "The companions gather their things and leave for supper together.",
+                "key_events": "Ren struggles with the atlas\nJessa takes it and Sorrel takes Ren's arm",
+                "entry_state": "The expedition remains prospective.",
+                "immediate_goal": "Get downstairs together.",
+                "conflict": "Travel preparation brings their distinct habits into contact without requiring agreement about Kio's choice.",
+                "important_change": "Their companionship is shown through small acts of help.",
+                "ending_state": "They go downstairs to supper.",
+                "continuity_constraints": "Preserve Kio's independent decision to stay for the ribbon event.",
+            },
+        ]
+        for index, scene in enumerate(scene_composition):
+            page.locator("[data-add-scene-plan]").click()
+            fieldset = scene_editor.locator(".source-scene-plan").nth(index)
+            for field, value in scene.items():
+                fieldset.locator(f'[data-scene-field="{field}"]').fill(value)
+        version_before_scene_revision = current_projection()["session_version"]
+        page.locator("[data-save-scene-plans]").click()
+        page.wait_for_function(
+            "version => document.querySelector('#workspace-meta').textContent.includes('version ' + version)",
+            arg=version_before_scene_revision + 1,
+        )
+        revised_scenes = current_projection()["continuation"]
+        assert [scene["scene_id"] for scene in revised_scenes["scene_plans"]] == [
+            "market-letter",
+            "evening-preparations",
+            "atlas-in-the-corridor",
+        ]
+        assert len(revised_scenes["scene_plan_history"]) == 1
+        assert not revised_scenes["scene_plans_accepted"]
+        command("accept-scene-plans")
+        handoff = command("prepare-draft-handoff")
+        assert handoff["continuation"]["draft_handoff"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+
+        page.reload()
+        with page.expect_response(
+            lambda response: response.request.method == "POST"
+            and response.url.endswith("/chapter-generation/prepare")
+        ) as prepared_response:
+            page.locator('[data-chapter-launch="host-agent"]').click()
+        assert prepared_response.value.status == 202
+        prepared = prepared_response.value.json()
+        expect(page.locator('[data-testid="chapter-agent-handoff"]')).to_be_visible()
+        from auteur.host_agent import build_host_agent_response, load_host_agent_request, write_host_agent_response
+        from auteur.beginner.chapter_generation import main as chapter_generation_main
+
+        host_request = load_host_agent_request(tmp_path / prepared["request_path"])
+        assert manifest["manifest_sha256"] in host_request.user
+        assert "working source material; not accepted narrative fact" in host_request.user
+        assert "scene_id: market-letter" in host_request.user
+        assert "Kio chooses his exchange demonstration" in host_request.user
+        first_division = manuscript.split("## I. A holiday that counts as school", 1)[1].split("\n## II.", 1)[0].strip()
+        response_path = tmp_path / prepared["response_path"]
+        write_host_agent_response(
+            response_path,
+            build_host_agent_response(host_request, first_division),
+        )
+        assert chapter_generation_main([
+            "--project", str(tmp_path),
+            "--chapter", "1",
+            "--workspace-id", store.canvas_id,
+            "--expected-session-version", str(current_projection()["session_version"]),
+            "complete",
+            "--command-id", prepared["command_id"],
+            "--response-file", str(response_path),
+        ]) == 0
+        capsys.readouterr()
+        page.locator("[data-chapter-agent-check]").click()
+        expect(page.locator("#post-draft-review")).to_be_visible()
+        expect(page.locator('[aria-label="Chapter draft prose"]')).to_contain_text(
+            "Sorrel had a theory that all the most important things"
+        )
+        drafted = current_projection()
+        assert drafted["continuation"]["draft_status"] == "drafted"
+        assert drafted["continuation"]["scene_plans_accepted"]
+        working_draft = tmp_path / "chapters" / "01" / "draft_v1.md"
+        assert working_draft.read_text(encoding="utf-8").rstrip() == first_division
+        candidate_meta = json.loads(
+            (tmp_path / "chapters" / "01" / "draft_v1.meta.json").read_text(encoding="utf-8")
+        )
+        assert candidate_meta["candidate_sha256"]
+        assert candidate_meta["generation_request_sha256"] == prepared["request_sha256"]
+        assert candidate_meta["generation_source_fingerprint"]
+        assert candidate_meta["generation_response_sha256"]
+        assert not (tmp_path / "chapters" / "01" / "final.md").exists()
+
         server.stop()
         thread.join(timeout=5)
         assert not thread.is_alive()
@@ -745,7 +873,16 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         assert len(resumed["continuation"]["outline_proposal"]["chapters"]) == 5
         assert len(resumed["continuation"]["outline_history"]) == 1
         assert resumed["continuation"]["outline_proposal"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert [scene["scene_id"] for scene in resumed["continuation"]["scene_plans"]] == [
+            "market-letter",
+            "evening-preparations",
+            "atlas-in-the-corridor",
+        ]
+        assert len(resumed["continuation"]["scene_plan_history"]) == 1
         assert resumed["continuation"]["chapter_plan"]["chapter_index"] == 1
+        assert resumed["continuation"]["draft_status"] == "drafted"
+        assert resumed["continuation"]["scene_plans_accepted"]
+        assert (tmp_path / "chapters" / "01" / "draft_v1.md").read_text(encoding="utf-8").rstrip() == first_division
         assert [entry["source_heading"] for entry in resumed["source_organization"]["chapters"]] == [
             "I. A holiday that counts as school",
             "II. The white country",
@@ -755,6 +892,7 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         ]
         assert "whole_story_structure" in resumed_milestones
         assert resumed["discovery"]["status"] == "needs_author_choice"
+        assert not (tmp_path / "chapters" / "01" / "final.md").exists()
         assert not errors
     finally:
         page.close()

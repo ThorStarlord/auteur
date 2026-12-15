@@ -69,6 +69,7 @@ class ScenePlan(BaseModel):
     pov: str = Field(min_length=1)
     location: str | None = None
     key_events: tuple[str, ...] = ()
+    key_events_overridden: bool = False
     entry_state: str = Field(min_length=1)
     immediate_goal: str = Field(min_length=1)
     conflict: str = Field(min_length=1)
@@ -100,6 +101,7 @@ class ContinuationState(BaseModel):
     chapter_plan: ChapterPlan | None = None
     chapter_plan_accepted: bool = False
     scene_plans: tuple[ScenePlan, ...] = ()
+    scene_plan_history: tuple[tuple[ScenePlan, ...], ...] = ()
     scene_plans_accepted: bool = False
     draft_handoff: DraftHandoff | None = None
     draft_status: str = "not_started"
