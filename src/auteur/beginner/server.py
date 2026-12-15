@@ -45,7 +45,12 @@ from .architecture_analysis import (
     ResilientArchitectureAnalyzer,
 )
 from .architecture_models import ArchitectureFacet, ArchitectureRole
-from .drafting import accept_beginner_chapter, review_candidate_chapter
+from .drafting import (
+    accept_beginner_chapter,
+    complete_candidate_chapter_review_host_agent,
+    prepare_candidate_chapter_review_host_agent,
+    review_candidate_chapter,
+)
 from .discovery import (
     DeterministicDiscoveryRecommender,
     DiscoveryRecommender,
@@ -1680,6 +1685,36 @@ class _RequestHandler(BaseHTTPRequestHandler):
                                 "reused": result.reused,
                             },
                         )
+                        return
+                    if action == "review-host-agent-prepare":
+                        draft_version = payload.get("draft_version")
+                        candidate_sha256 = payload.get("candidate_sha256")
+                        if type(draft_version) is not int:
+                            raise BeginnerRequestError(400, "draft_version must be an integer")
+                        if not isinstance(candidate_sha256, str):
+                            raise BeginnerRequestError(400, "candidate_sha256 must be a string")
+                        self._send_json(200, prepare_candidate_chapter_review_host_agent(
+                            self.project_root,
+                            chapter_index,
+                            draft_version=draft_version,
+                            candidate_sha256=candidate_sha256,
+                        ))
+                        return
+                    if action == "review-host-agent-response":
+                        response = payload.get("response")
+                        if not isinstance(response, dict):
+                            raise BeginnerRequestError(400, "response must be a host-agent response object")
+                        result = complete_candidate_chapter_review_host_agent(self.project_root, response)
+                        self._send_json(200, {
+                            "chapter_index": result.chapter_index,
+                            "draft_version": result.draft_version,
+                            "candidate_sha256": result.candidate_sha256,
+                            "validation_artifact": result.validation_path.relative_to(
+                                self.project_root.resolve()
+                            ).as_posix(),
+                            "passed": result.report.passed,
+                            "reused": result.reused,
+                        })
                         return
                     if action == "accept-latest-draft":
                         command_id = payload.get("command_id")

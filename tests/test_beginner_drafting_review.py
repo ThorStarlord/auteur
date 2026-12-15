@@ -11,6 +11,11 @@ from auteur.blueprint import StoryBlueprint
 from auteur.llm import LLMResponse
 from auteur.llm.fake import FakeClient
 from auteur.project import Project
+from auteur.host_agent import build_host_agent_response
+from auteur.beginner.drafting import (
+    complete_candidate_chapter_review_host_agent,
+    prepare_candidate_chapter_review_host_agent,
+)
 
 
 _BLUEPRINT = Path(__file__).parent.parent / "examples" / "sample_blueprint.yaml"
@@ -320,3 +325,96 @@ def test_duplicate_review_waits_without_blocking_project_writes(tmp_path: Path, 
     assert calls == 1
     assert len(results) == 2
     assert sorted(result.reused for result in results) == [False, True]
+
+
+def test_host_agent_review_reuses_five_critic_prompts_and_persists_fixture_response(tmp_path: Path) -> None:
+    project, draft = _candidate_project(tmp_path)
+    candidate_sha = hashlib.sha256(draft.read_bytes()).hexdigest()
+    handoff = prepare_candidate_chapter_review_host_agent(
+        project.path, 1, draft_version=1, candidate_sha256=candidate_sha
+    )
+    request = handoff["request"]
+    assert handoff["status"] == "awaiting_host_agent"
+    assert request["role"] == "chapter-critic-review"
+    critic_inputs = json.loads(request["user"])["critics"]
+    assert [item["critic"] for item in critic_inputs] == ["contract", "arc", "tension", "slop", "theme"]
+    assert all(item["system"] and item["user"] for item in critic_inputs)
+
+    # This response is deliberately a fixture for the owner contract test; it does not
+    # establish actual creative-agent execution.
+    response_text = json.dumps({"responses": [
+        {"critic": name, "text": "findings: []"}
+        for name in ("contract", "arc", "tension", "slop", "theme")
+    ]})
+    from auteur.host_agent import HostAgentRequest
+
+    response = build_host_agent_response(
+        HostAgentRequest(**request), response_text, runtime="Codex", model="GPT-6"
+    )
+    result = complete_candidate_chapter_review_host_agent(project.path, response.model_dump())
+
+    assert result.reused is False
+    assert result.report.passed is True
+    assert result.report.findings == []
+    assert not (project.chapter_dir(1) / "final.md").exists()
+    metadata = json.loads((project.chapter_dir(1) / "draft_v1.meta.json").read_text(encoding="utf-8"))
+    assert metadata["reviewed_candidate_sha256"] == candidate_sha
+    assert metadata["review_executor"] == {
+        "backend": "host-agent",
+        "runtime": "Codex",
+        "model": "GPT-6",
+        "request_sha256": request["request_sha256"],
+    }
+    replay = complete_candidate_chapter_review_host_agent(project.path, response.model_dump())
+    assert replay.reused is True
+
+
+@pytest.mark.parametrize("mutation", ["source", "newer", "acceptance"])
+def test_host_agent_review_refuses_changed_inputs_after_request_preparation(
+    tmp_path: Path, mutation: str
+) -> None:
+    project, draft = _candidate_project(tmp_path)
+    handoff = prepare_candidate_chapter_review_host_agent(
+        project.path, 1, draft_version=1,
+        candidate_sha256=hashlib.sha256(draft.read_bytes()).hexdigest(),
+    )
+    request = handoff["request"]
+    from auteur.host_agent import HostAgentRequest
+
+    response = build_host_agent_response(
+        HostAgentRequest(**request),
+        json.dumps({"responses": [
+            {"critic": name, "text": "findings: []"}
+            for name in ("contract", "arc", "tension", "slop", "theme")
+        ]}),
+    )
+    if mutation == "source":
+        outline_path = project.chapter_dir(1) / "outline.yaml"
+        outline_path.write_text(outline_path.read_text(encoding="utf-8") + "\n# changed\n", encoding="utf-8")
+    elif mutation == "newer":
+        project.write_draft(1, 2, "A newer Chapter candidate.")
+    else:
+        (project.chapter_dir(1) / "final.md").write_text("A different accepted revision.", encoding="utf-8")
+
+    with pytest.raises(RuntimeError, match="changed while its review was running"):
+        complete_candidate_chapter_review_host_agent(project.path, response.model_dump())
+    assert not (project.chapter_dir(1) / "validation_v1.json").exists()
+    assert not (project.path / ".auteur" / "beginner" / "chapter-reviews"
+                / request["request_sha256"] / "response.json").exists()
+
+
+def test_host_agent_review_requires_exactly_one_response_per_critic(tmp_path: Path) -> None:
+    project, draft = _candidate_project(tmp_path)
+    handoff = prepare_candidate_chapter_review_host_agent(
+        project.path, 1, draft_version=1,
+        candidate_sha256=hashlib.sha256(draft.read_bytes()).hexdigest(),
+    )
+    request = handoff["request"]
+    from auteur.host_agent import HostAgentRequest
+
+    response = build_host_agent_response(
+        HostAgentRequest(**request),
+        json.dumps({"responses": [{"critic": "contract", "text": "findings: []"}]}),
+    )
+    with pytest.raises(ValueError, match="Chapter critic contract"):
+        complete_candidate_chapter_review_host_agent(project.path, response.model_dump())

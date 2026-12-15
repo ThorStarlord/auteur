@@ -158,6 +158,18 @@ def _findings(report: Any) -> tuple[list[str], list[str]]:
             raise ValueError("review finding is not an object")
         message = finding.get("message") or finding.get("explanation") or finding.get("detail")
         if not isinstance(message, str) or not message.strip():
+            critic = finding.get("critic")
+            rule = finding.get("rule")
+            evidence = finding.get("evidence")
+            requested_change = finding.get("requested_change")
+            if any(value is not None for value in (critic, rule, evidence, requested_change)):
+                label = str(critic) if critic else "critic"
+                if rule:
+                    label = f"{label} ({rule})"
+                message = f"{label}: {evidence}" if evidence else label
+                if requested_change:
+                    message = f"{message} Requested change: {requested_change}"
+        if not isinstance(message, str) or not message.strip():
             raise ValueError("review finding has no message")
         severity = str(finding.get("severity", "WARNING")).upper()
         (blocking if severity in {"ERROR", "FATAL", "BLOCKER"} else warnings).append(message)

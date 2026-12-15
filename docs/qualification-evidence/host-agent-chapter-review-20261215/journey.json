@@ -1,0 +1,84 @@
+{
+  "title": "Open Interval source-bound Chapter review via host agent",
+  "status": "completed_review_not_accepted",
+  "product_candidate_sha": "3843adfad0ef417d07b03322a5e1267ac1407160",
+  "source": {
+    "path": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/book-project/chapters/01/final.md",
+    "accepted_sha256": "e31ffc1dd7384ff93547356a3a92fcc85cc4edfca2e4a63107c04ca6c22c2a9f",
+    "project_snapshot": "P6 Book 6 accepted native project"
+  },
+  "candidate": {
+    "path": "draft_v3.md",
+    "sha256": "b7742647d87172073cecbe7898b1d99da21bb497db18890e8ec7613729137bc3",
+    "words": 3757,
+    "revision_intention": "Compress repetitive ending while preserving its accepted decisions and final image.",
+    "upstream_fingerprint": "7f29358872f36ef19a29a6039a39ef9ac861b5d3fe22e1af42d9ec1a2889335b",
+    "accepted_final_unchanged": true
+  },
+  "execution": {
+    "surface": "BeginnerWorkspaceServer HTTP API",
+    "prepare_endpoint": "POST /api/beginner/chapters/1/review-host-agent-prepare",
+    "response_endpoint": "POST /api/beginner/chapters/1/review-host-agent-response",
+    "backend": "host-agent",
+    "runtime": "Codex",
+    "model": "GPT-6",
+    "request_sha256": "c6effd26e61caf3d2038ff572cd7ee60b7dea2aac054adda8622bfd3e993d2d7",
+    "request_file_sha256": "ae19e5ac3d482d0ee7bc25b9ae1d8d0e2585192552f34b9440297cdca8e9a89c",
+    "response_file_sha256": "c851e918437ac34ff049ec30c528b41725d0c6da31bee6207ea361c89ed0cf48",
+    "project_schema_version_warning": "The retained historical Project snapshot loads as schema version 0 and emits the existing compatibility warning; no migration or accepted source mutation was performed."
+  },
+  "review": {
+    "validation_file": "validation_v3.json",
+    "passed": false,
+    "findings": [
+      {
+        "critic": "contract",
+        "severity": "warning",
+        "rule": "pacing:word_count_drift",
+        "evidence": "The outline target is 5,000 words; the reviewed draft is 3,757 words, about 24.9% short.",
+        "requested_change": "If 5,000 words remains the intended target, add substantive scene material; otherwise revise the target to fit the chapter's intended scope without padding."
+      },
+      {
+        "critic": "tension",
+        "severity": "error",
+        "rule": "tension:drift",
+        "evidence": "The chapter delivers a quiet, reflective dispute about how to read dated entries and protect a resident's privacy; the outline targets climactic tension at 9.",
+        "requested_change": "Lower the declared tension target to match this restrained evidential conflict unless an existing, supported immediate consequence warrants greater stakes; do not add danger merely to meet the number."
+      },
+      {
+        "critic": "slop",
+        "severity": "warning",
+        "rule": "slop:repeated_explanation",
+        "evidence": "After the neighbor reads the separated entries, several later paragraphs restate that the uncovered interval and later invitation have distinct dates and meanings.",
+        "requested_change": "Compress one of the later explanatory summaries so the revised record and the characters' actions carry this distinction."
+      }
+    ],
+    "acceptance": "No narrative acceptance was performed; final.md remains the accepted predecessor."
+  },
+  "retained_artifacts": [
+    "draft_v3.md",
+    "request.json",
+    "response.json",
+    "validation_v3.json"
+  ],
+  "projection_after_followup_fix": {
+    "exact_code_head": "a8a4abe5c210c13b09564eaad756b8916b19075a",
+    "surface": "fresh-process GET /api/beginner/chapters/1/review",
+    "review_available": true,
+    "review_stale": false,
+    "source_stale": false,
+    "production_status": "revision_required",
+    "blocking_findings": 1,
+    "warnings": 2,
+    "accepted": false,
+    "finding_display_owner": "post_draft.project_draft_review now projects critic/rule/evidence/requested_change from the actual CriticFinding schema."
+  },
+  "focused_verification": {
+    "exact_head": "a8a4abe5c210c13b09564eaad756b8916b19075a",
+    "command": "python -m pytest tests/test_beginner_post_draft.py tests/test_beginner_drafting_review.py tests/test_beginner_post_draft_server.py -q",
+    "result": "47 passed",
+    "ruff": "passed on the six changed Python files",
+    "git_diff_check": "passed",
+    "environment_note": "Pytest exited 0; Windows emitted an atexit temp-pointer cleanup PermissionError after the passing run."
+  }
+}
