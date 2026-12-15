@@ -7,7 +7,9 @@ import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
+
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 import yaml
 
@@ -19,6 +21,16 @@ from auteur.identity import StoryIdentity, compile_to_blueprint
 from auteur.llm import LLMClient
 from auteur.pipeline.runner import _run_critics_via_runtime
 from auteur.project import Project
+from auteur.critic.base import parse_findings_yaml
+from auteur.host_agent import (
+    UNAVAILABLE,
+    build_host_agent_request,
+    load_host_agent_request,
+    model_output_contract,
+    validate_host_agent_response,
+    write_host_agent_request,
+    write_host_agent_response,
+)
 
 from .continuation import ContinuationState
 from .persistence import _FilesystemLock
@@ -41,6 +53,26 @@ class CandidateReviewResult:
     candidate_sha256: str
     report: ValidationReport
     reused: bool
+
+
+class _ChapterCriticResponseItem(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+    critic: Literal["contract", "arc", "tension", "slop", "theme"]
+    text: str
+
+
+class _ChapterCriticResponse(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+
+    responses: list[_ChapterCriticResponseItem] = Field(min_length=5, max_length=5)
+
+    @model_validator(mode="after")
+    def require_each_critic_once(self) -> "_ChapterCriticResponse":
+        names = [row.critic for row in self.responses]
+        if len(set(names)) != 5:
+            raise ValueError("response must contain each requested critic exactly once")
+        return self
 
 
 def _draft_version(path: Path) -> int:
@@ -407,6 +439,231 @@ def review_candidate_chapter(project_root, chapter_index, *, draft_version, cand
             root, chapter_index, draft_version=draft_version,
             candidate_sha256=candidate_sha256, llm=llm,
         )
+
+
+def prepare_candidate_chapter_review_host_agent(
+    project_root, chapter_index, *, draft_version, candidate_sha256
+) -> dict[str, Any]:
+    """Prepare the existing five Chapter critics for an active host agent."""
+    root = Path(project_root).resolve()
+    if type(chapter_index) is not int or chapter_index < 1:
+        raise ValueError("chapter_index must be positive")
+    if type(draft_version) is not int or draft_version < 1:
+        raise ValueError("draft_version must be positive")
+    if not isinstance(candidate_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", candidate_sha256):
+        raise ValueError("candidate_sha256 must be a lowercase SHA-256 digest")
+
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    review_lock = root / ".auteur" / "beginner" / f"chapter-review-{chapter_index}-{draft_version}.lock"
+    with (
+        _FilesystemLock(review_lock),
+        _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"),
+    ):
+        project = Project.load(root)
+        chapter_dir = project.chapter_dir(chapter_index)
+        draft_path = chapter_dir / f"draft_v{draft_version}.md"
+        if not draft_path.is_file():
+            raise FileNotFoundError(f"Chapter draft does not exist: {draft_path.name}")
+        drafts = sorted(chapter_dir.glob("draft_v*.md"), key=_draft_version)
+        if not drafts or drafts[-1] != draft_path:
+            raise ValueError("only the latest Working Chapter draft can be reviewed")
+        draft_bytes = draft_path.read_bytes()
+        current_candidate_sha = hashlib.sha256(draft_bytes).hexdigest()
+        if current_candidate_sha != candidate_sha256:
+            raise ValueError("Chapter draft candidate changed; reload its current review before retrying")
+        final_path = chapter_dir / "final.md"
+        final_bytes = final_path.read_bytes() if final_path.is_file() else None
+        if final_bytes == draft_bytes:
+            raise ValueError("the latest Chapter draft is already accepted")
+        metadata_path = draft_path.with_suffix(".meta.json")
+        if not metadata_path.is_file():
+            raise ValueError("Chapter draft has no source freshness metadata; prepare a fresh draft before review")
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        if (not isinstance(metadata, dict) or metadata.get("status") == "validation_pending"
+                or metadata.get("candidate_sha256") != current_candidate_sha):
+            raise ValueError("Chapter draft metadata is invalid or its checks are still running")
+        upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
+        if metadata.get("upstream_fingerprint") != upstream_fingerprint:
+            raise ValueError("Chapter draft is stale against the current story context")
+        if metadata.get("reviewed_candidate_sha256") or metadata.get("reviewed_upstream_fingerprint"):
+            raise ValueError("a review already exists for this draft version")
+
+        outline_path = chapter_dir / "outline.yaml"
+        if not outline_path.is_file():
+            raise FileNotFoundError(f"Chapter outline does not exist: {outline_path}")
+        outline = yaml.safe_load(outline_path.read_text(encoding="utf-8"))
+        if not isinstance(outline, dict):
+            raise ValueError("Chapter outline is invalid")
+
+        from auteur.critic import arc, contract, slop, tension, theme
+
+        kwargs = {
+            "draft": draft_bytes.decode("utf-8"),
+            "outline": outline,
+            "blueprint": project.blueprint,
+            "bible": project.bible,
+            "chapter_index": chapter_index,
+        }
+        critics = []
+        for name, module in (
+            ("contract", contract), ("arc", arc), ("tension", tension),
+            ("slop", slop), ("theme", theme),
+        ):
+            system, user = module.render(**kwargs)
+            critics.append({
+                "critic": name,
+                "system": system,
+                "user": user,
+                "temperature": module.TEMPERATURE,
+                "max_tokens": module.MAX_TOKENS,
+            })
+
+        request_payload = {
+            "chapter_index": chapter_index,
+            "draft_version": draft_version,
+            "candidate_sha256": current_candidate_sha,
+            "upstream_fingerprint": upstream_fingerprint,
+            "accepted_final_sha256": hashlib.sha256(final_bytes).hexdigest() if final_bytes is not None else None,
+            "critics": critics,
+        }
+        request = build_host_agent_request(
+            candidate_id=f"chapter-review:{chapter_index}:{draft_version}:{current_candidate_sha}:{upstream_fingerprint}",
+            role="chapter-critic-review",
+            system=(
+                "Run each named Chapter critic independently using its supplied system and user prompt. "
+                "Return one JSON object with a responses array containing exactly one object per critic, "
+                "each with critic and text fields. Each text must be that critic's raw YAML output, "
+                "including its top-level findings field. Do not combine or omit critics."
+            ),
+            user=json.dumps(request_payload, ensure_ascii=False),
+            settings={"temperature": 0, "response_format": "json_object"},
+            output_contract=model_output_contract(
+                _ChapterCriticResponse, title="Auteur Chapter Critic Bundle"
+            ),
+        )
+        folder = root / ".auteur" / "beginner" / "chapter-reviews" / request.request_sha256
+        request_path = folder / "request.json"
+        if not request_path.exists():
+            write_host_agent_request(request_path, request)
+        return {
+            "status": "awaiting_host_agent",
+            "request": load_host_agent_request(request_path).model_dump(),
+            "candidate_sha256": current_candidate_sha,
+            "upstream_fingerprint": upstream_fingerprint,
+        }
+
+
+def complete_candidate_chapter_review_host_agent(project_root, response_payload) -> CandidateReviewResult:
+    """Validate an actual host-agent critic response and persist through Chapter review ownership."""
+    root = Path(project_root).resolve()
+    if not isinstance(response_payload, dict):
+        raise ValueError("response must be a host-agent response object")
+    request_sha = response_payload.get("request_sha256")
+    if not isinstance(request_sha, str) or not re.fullmatch(r"[0-9a-f]{64}", request_sha):
+        raise ValueError("host-agent response has no valid request fingerprint")
+    folder = root / ".auteur" / "beginner" / "chapter-reviews" / request_sha
+    request_path = folder / "request.json"
+    if not request_path.is_file():
+        raise FileNotFoundError("Chapter critic request was not prepared for this Project")
+    request = load_host_agent_request(request_path)
+    response = validate_host_agent_response(request, response_payload)
+    try:
+        request_data = json.loads(request.user)
+        chapter_index = request_data["chapter_index"]
+        draft_version = request_data["draft_version"]
+        candidate_sha256 = request_data["candidate_sha256"]
+        upstream_fingerprint = request_data["upstream_fingerprint"]
+        accepted_final_sha256 = request_data["accepted_final_sha256"]
+    except (KeyError, TypeError, json.JSONDecodeError) as exc:
+        raise ValueError("Chapter critic request contents are invalid") from exc
+    try:
+        answer = _ChapterCriticResponse.model_validate_json(response.text, strict=True)
+    except ValueError as exc:
+        raise ValueError("host-agent critic response does not satisfy the Chapter critic contract") from exc
+
+    review_lock = root / ".auteur" / "beginner" / f"chapter-review-{chapter_index}-{draft_version}.lock"
+    with (
+        _FilesystemLock(review_lock),
+        _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"),
+    ):
+        from .post_draft import chapter_review_upstream_fingerprint
+
+        project = Project.load(root)
+        chapter_dir = project.chapter_dir(chapter_index)
+        draft_path = chapter_dir / f"draft_v{draft_version}.md"
+        metadata_path = draft_path.with_suffix(".meta.json")
+        validation_path = chapter_dir / f"validation_v{draft_version}.json"
+        if not draft_path.is_file() or not metadata_path.is_file():
+            raise RuntimeError("Chapter or story context changed while its review was running")
+        draft_bytes = draft_path.read_bytes()
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+        latest_drafts = sorted(chapter_dir.glob("draft_v*.md"), key=_draft_version)
+        final_path = chapter_dir / "final.md"
+        final_bytes = final_path.read_bytes() if final_path.is_file() else None
+        current_final_sha256 = hashlib.sha256(final_bytes).hexdigest() if final_bytes is not None else None
+        current_upstream = chapter_review_upstream_fingerprint(root, chapter_index)
+        if (not latest_drafts or latest_drafts[-1] != draft_path
+                or hashlib.sha256(draft_bytes).hexdigest() != candidate_sha256
+                or current_upstream != upstream_fingerprint
+                or not isinstance(metadata, dict)
+                or metadata.get("candidate_sha256") != candidate_sha256
+                or metadata.get("upstream_fingerprint") != upstream_fingerprint
+                or current_final_sha256 != accepted_final_sha256
+                or final_bytes == draft_bytes):
+            raise RuntimeError("Chapter or story context changed while its review was running")
+
+        if (validation_path.is_file()
+                and metadata.get("reviewed_candidate_sha256") == candidate_sha256
+                and metadata.get("reviewed_upstream_fingerprint") == upstream_fingerprint):
+            report = ValidationReport.model_validate_json(validation_path.read_text(encoding="utf-8"))
+            return CandidateReviewResult(
+                chapter_index, draft_version, draft_path, validation_path,
+                candidate_sha256, report, True,
+            )
+
+        response_path = folder / "response.json"
+        if response_path.exists():
+            saved = json.loads(response_path.read_text(encoding="utf-8"))
+            if saved != response.model_dump():
+                raise ValueError("a different host-agent response is already recorded for this request")
+        else:
+            write_host_agent_response(response_path, response)
+
+        findings = []
+        for row in answer.responses:
+            findings.extend(parse_findings_yaml(row.text, critic_name=row.critic))
+        report = ValidationReport(
+            chapter_index=chapter_index,
+            iteration=draft_version,
+            findings=findings,
+            passed=not any(finding.severity == "error" for finding in findings),
+        )
+        _write_json_atomic(validation_path, report.model_dump(mode="json"))
+        _write_json_atomic(
+            metadata_path,
+            {
+                **metadata,
+                "candidate_sha256": candidate_sha256,
+                "upstream_fingerprint": upstream_fingerprint,
+                "validation_artifact": validation_path.name,
+                "reviewed_candidate_sha256": candidate_sha256,
+                "reviewed_upstream_fingerprint": upstream_fingerprint,
+                "review_executor": {
+                    "backend": response.backend,
+                    "runtime": response.runtime or UNAVAILABLE,
+                    "model": response.model or UNAVAILABLE,
+                    "request_sha256": request.request_sha256,
+                },
+                "status": "validated",
+            },
+        )
+        if chapter_review_upstream_fingerprint(root, chapter_index) != upstream_fingerprint:
+            raise RuntimeError("Chapter or story context changed while its review was being saved")
+    return CandidateReviewResult(
+        chapter_index, draft_version, draft_path, validation_path,
+        candidate_sha256, report, False,
+    )
 
 
 def draft_candidate_chapter(project_root, continuation, *, llm, command_id):

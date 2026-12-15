@@ -12,6 +12,7 @@ from auteur.beginner.server import (
     default_runtime_dependencies,
 )
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.host_agent import HostAgentRequest
 from auteur.llm import LLMResponse
 from auteur.llm.fake import FakeClient
 from auteur.beginner.post_draft import chapter_review_upstream_fingerprint
@@ -138,6 +139,42 @@ def test_server_requires_configured_provider_before_running_chapter_critics(tmp_
         with pytest.raises(HTTPError) as error:
             urlopen(request, timeout=5)
         assert error.value.code == 503
+    finally:
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_server_exposes_host_agent_chapter_critic_handoff_without_provider(tmp_path: Path) -> None:
+    project, draft = _review_project(tmp_path)
+    server = BeginnerWorkspaceServer(project.path, port=0)
+    thread = server.start_in_thread()
+    try:
+        base = f"http://127.0.0.1:{server.port}/api/beginner/chapters/1"
+        handoff = _json(
+            f"{base}/review-host-agent-prepare",
+            method="POST",
+            payload={
+                "draft_version": 1,
+                "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            },
+        )
+        assert handoff["status"] == "awaiting_host_agent"
+        request = HostAgentRequest(**handoff["request"])
+        response = build_host_agent_response(
+            request,
+            json.dumps({"responses": [
+                {"critic": name, "text": "findings: []"}
+                for name in ("contract", "arc", "tension", "slop", "theme")
+            ]}),
+        )
+        result = _json(
+            f"{base}/review-host-agent-response",
+            method="POST",
+            payload={"response": response.model_dump()},
+        )
+        assert result["validation_artifact"] == "chapters/01/validation_v1.json"
+        assert result["passed"] is True
+        assert not (project.chapter_dir(1) / "final.md").exists()
     finally:
         server.stop()
         thread.join(timeout=5)
