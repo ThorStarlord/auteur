@@ -28,7 +28,7 @@ from .contracts import (
     WorkingComposition,
 )
 from .continuation import ContinuationState, accepted_milestone_fingerprint
-from .discovery_models import DiscoveryRecommendationStatus
+from .discovery_models import DiscoveryRecommendationStatus, LiterarySourceReading
 from .guidance import (
     BeginnerGuidance,
     GuidanceContext,
@@ -257,6 +257,8 @@ class DiscoveryProjection(BaseModel):
     directions: tuple[DiscoveryDirectionProjection, ...]
     blockers: tuple[str, ...] = ()
     supersedes_recommendation_id: str | None = None
+    literary_source_manifest_sha256: str | None = None
+    literary_source_reading: LiterarySourceReading | None = None
     authority_status: str = "DERIVED / NOT CANON"
 
 
@@ -270,6 +272,7 @@ class IdentityCandidateProjection(BaseModel):
     target_experience: dict[str, object]
     central_engine: dict[str, object]
     source_component_ids: tuple[str, ...]
+    literary_source_reading: LiterarySourceReading | None = None
     authority_status: str = "PROPOSED / NOT CANON"
 
 
@@ -323,6 +326,8 @@ def _discovery_projection(session: SessionEnvelope) -> DiscoveryProjection | Non
         ),
         blockers=blockers,
         supersedes_recommendation_id=recommendation.supersedes_recommendation_id,
+        literary_source_manifest_sha256=recommendation.literary_source_manifest_sha256,
+        literary_source_reading=recommendation.literary_source_reading,
         authority_status=recommendation.authority_status,
     )
 
@@ -346,6 +351,7 @@ def _identity_candidate_projection(session: SessionEnvelope) -> IdentityCandidat
         target_experience=identity.target_experience.model_dump(mode="json"),
         central_engine=identity.central_engine.model_dump(mode="json"),
         source_component_ids=direction.source_component_ids,
+        literary_source_reading=recommendation.literary_source_reading,
     )
 
 

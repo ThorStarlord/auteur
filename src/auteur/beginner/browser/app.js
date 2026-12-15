@@ -1657,6 +1657,26 @@
     renderStoryLensCards(projection);
   }
 
+  function literarySourceReadingHtml(sourceReading) {
+    if (!sourceReading) return "";
+    var groups = [
+      ["Explicitly established", sourceReading.explicit_meanings || []],
+      ["Supported interpretation", sourceReading.supported_interpretations || []],
+      ["Uncertain inference", sourceReading.uncertain_inferences || []],
+      ["Possible new development", sourceReading.proposed_developments || []]
+    ];
+    return '<section class="literary-source-reading"><h3>Reading the selected manuscript</h3>' +
+      '<p>Working interpretation from source snapshot ' + escapeHtml(sourceReading.source_manifest_sha256.slice(0, 12)) +
+      '. Review these readings before choosing an Identity direction; none are accepted story facts.</p>' +
+      groups.map(function (group) {
+        if (!group[1].length) return "";
+        return '<h4>' + escapeHtml(group[0]) + '</h4><ul>' + group[1].map(function (claim) {
+          return '<li>' + escapeHtml(claim.statement) + '<blockquote>' + escapeHtml(claim.evidence) +
+            '</blockquote><small>Source: ' + escapeHtml((claim.source_item_ids || []).join(", ")) + '</small></li>';
+        }).join("") + '</ul>';
+      }).join("") + '</section>';
+  }
+
   function renderDiscoverySurface(projection) {
     var surface = $("discovery-surface");
     var discovery = projection.discovery;
@@ -1670,10 +1690,14 @@
     $("discovery-rationale").textContent = discovery.rationale || "";
     if (discovery.status === "unavailable") {
       $("discovery-directions").innerHTML =
-        '<p class="blocking-inline">Rich direction search is unavailable. The simpler curated choices are still available below.</p>';
+        (discovery.literary_source_manifest_sha256
+          ? '<p class="blocking-inline">A source-grounded Identity proposal is unavailable for this manuscript snapshot. Its source remains preserved; no unrelated directions were substituted.</p>' +
+            literarySourceReadingHtml(discovery.literary_source_reading)
+          : '<p class="blocking-inline">Rich direction search is unavailable. The simpler curated choices are still available below.</p>');
       return;
     }
-    $("discovery-directions").innerHTML = (discovery.directions || []).map(function (direction) {
+    var readingHtml = literarySourceReadingHtml(discovery.literary_source_reading);
+    $("discovery-directions").innerHTML = readingHtml + (discovery.directions || []).map(function (direction) {
       var badge = direction.recommended ? "<strong>Recommended</strong> · " : "";
       return '<article class="direction-card"><h3>' + badge + escapeHtml(direction.title) +
         "</h3><p>" + escapeHtml(direction.summary) + "</p>" +
@@ -1707,6 +1731,7 @@
     $("identity-candidate").innerHTML =
       "<h3>" + escapeHtml(candidate.title) + "</h3>" +
       '<p class="story-core-answer">' + escapeHtml(candidate.core_answer) + "</p>" +
+      literarySourceReadingHtml(candidate.literary_source_reading) +
       detailsRow(
         "Advanced: what Auteur records",
         advanced.map(function (group) {

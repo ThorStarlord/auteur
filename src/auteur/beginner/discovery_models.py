@@ -10,6 +10,42 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from auteur.identity import StoryIdentity
 
 
+class LiterarySourceClaim(BaseModel):
+    """A working reading tied to exact selected manuscript passages."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
+
+    statement: str = Field(min_length=1)
+    evidence: str = Field(min_length=1)
+    source_item_ids: tuple[str, ...] = Field(min_length=1, max_length=1)
+
+
+class LiterarySourceReading(BaseModel):
+    """Interpretation categories remain visible and never imply accepted canon."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
+
+    source_manifest_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    explicit_meanings: tuple[LiterarySourceClaim, ...] = ()
+    supported_interpretations: tuple[LiterarySourceClaim, ...] = ()
+    uncertain_inferences: tuple[LiterarySourceClaim, ...] = ()
+    proposed_developments: tuple[LiterarySourceClaim, ...] = ()
+
+    def validate_against_sources(self, sources: dict[str, str]) -> None:
+        """Refuse claims with invented source IDs or nonverbatim evidence."""
+        for claims in (
+            self.explicit_meanings,
+            self.supported_interpretations,
+            self.uncertain_inferences,
+            self.proposed_developments,
+        ):
+            for claim in claims:
+                if any(source_id not in sources for source_id in claim.source_item_ids):
+                    raise ValueError("literary reading cites a source item outside the selected snapshot")
+                if not any(claim.evidence in sources[source_id] for source_id in claim.source_item_ids):
+                    raise ValueError("literary reading evidence must quote a selected source verbatim")
+
+
 class DiscoveryRecommendationStatus(str, Enum):
     READY = "ready"
     NEEDS_AUTHOR_CHOICE = "needs_author_choice"
@@ -43,6 +79,10 @@ class DiscoveryRecommendation(BaseModel):
     directions: tuple[DiscoveryDirection, ...]
     selected_direction_id: str | None = None
     supersedes_recommendation_id: str | None = None
+    literary_source_manifest_sha256: str | None = Field(
+        default=None, pattern=r"^[a-f0-9]{64}$"
+    )
+    literary_source_reading: LiterarySourceReading | None = None
     authority_status: Literal["DERIVED / NOT CANON"] = "DERIVED / NOT CANON"
 
     @model_validator(mode="after")
@@ -62,6 +102,11 @@ class DiscoveryRecommendation(BaseModel):
             raise ValueError("selected_direction_id must name a direction")
         if any(direction.source_analysis_id != self.source_analysis_id for direction in self.directions):
             raise ValueError("every discovery direction must reference the recommendation analysis")
+        if self.literary_source_reading is not None and (
+            self.literary_source_manifest_sha256
+            != self.literary_source_reading.source_manifest_sha256
+        ):
+            raise ValueError("literary reading must match the recommendation source snapshot")
         return self
 
     def direction(self, direction_id: str) -> DiscoveryDirection:

@@ -145,3 +145,121 @@ def test_source_creation_collision_does_not_attach_material_to_an_existing_proje
     assert app.session_store.load() == original
     assert load_literary_source(tmp_path, "observatory-working") is None
     assert not app.receipt_store.receipt_path("create-source-project-collision").exists()
+
+
+def test_source_grounded_direction_resumes_and_refuses_changed_snapshot(tmp_path):
+    from auteur.beginner.application import BeginnerWorkspaceError
+    from auteur.beginner.discovery_models import (
+        DiscoveryDirection,
+        DiscoveryRecommendation,
+        DiscoveryRecommendationStatus,
+        LiterarySourceClaim,
+        LiterarySourceReading,
+    )
+    from tests.fixtures.beginner_hybrid_mystery import HYBRID_SELECTED_IDENTITY
+
+    manifest = build_literary_source_manifest(
+        _canvas(), expected_revision=4, item_ids=["story-vision", "chapter-one"], scope="book",
+    )
+    quote = "Sorrel finds a blue thread."
+    reading = LiterarySourceReading(
+        source_manifest_sha256=manifest.manifest_sha256,
+        explicit_meanings=(LiterarySourceClaim(
+            statement="The working source places Sorrel at the start of a discovery.",
+            evidence=quote,
+            source_item_ids=("chapter-one",),
+        ),),
+    )
+
+    class SourceRecommender:
+        def recommend(self, **kwargs):
+            raise AssertionError("source material must not fall through to generic Discovery")
+
+        def recommend_from_literary_source(self, *, premise, analysis, source, composition, guidance_genre):
+            assert premise == "A finite story about a crossing."
+            assert source.manifest_sha256 == manifest.manifest_sha256
+            return DiscoveryRecommendation(
+                recommendation_id="source-discovery-1",
+                source_analysis_id=analysis.analysis_id,
+                source_basis_fingerprint="0" * 64,
+                status=DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE,
+                recommended_direction_id=None,
+                rationale="Review the source-grounded working Identity.",
+                directions=(DiscoveryDirection(
+                    direction_id="source-direction-1",
+                    title=HYBRID_SELECTED_IDENTITY.title,
+                    summary=HYBRID_SELECTED_IDENTITY.core_answer,
+                    identity_candidate=HYBRID_SELECTED_IDENTITY,
+                    architecture_summary="Bounded discovery from selected prose.",
+                    source_analysis_id=analysis.analysis_id,
+                    source_component_ids=(),
+                ),),
+                literary_source_manifest_sha256=source.manifest_sha256,
+                literary_source_reading=reading,
+            )
+
+    app = BeginnerWorkspaceApplication(
+        tmp_path, "observatory-working", discovery_recommender=SourceRecommender()
+    )
+    app.create_workspace(
+        command_id="source-project",
+        project_id="observatory-working",
+        premise="A finite story about a crossing.",
+        guidance_genre="generic",
+        literary_source=manifest.model_dump(mode="json"),
+    )
+    projection = app.continue_from_architecture(
+        expected_session_version=app.projection().session_version,
+        command_id="source-discovery",
+    )
+    assert projection.discovery.literary_source_manifest_sha256 == manifest.manifest_sha256
+    assert projection.discovery.literary_source_reading.explicit_meanings[0].evidence == quote
+    projection = app.select_story_direction(
+        direction_id="source-direction-1",
+        expected_session_version=projection.session_version,
+        command_id="select-source-direction",
+    )
+    app.accept_story_direction(
+        expected_session_version=projection.session_version,
+        command_id="accept-working-source-direction",
+    )
+
+    restarted = BeginnerWorkspaceApplication(
+        tmp_path, "observatory-working", discovery_recommender=SourceRecommender()
+    )
+    resumed = restarted.projection()
+    assert resumed.discovery.literary_source_reading == reading
+    assert resumed.identity_candidate.literary_source_reading == reading
+    assert not (tmp_path / "story_identity.yaml").exists()
+
+    from auteur.beginner.promotion import PromotionPreview
+
+    source_path = (
+        tmp_path / ".auteur" / "beginner" / "workspaces" / "observatory-working"
+        / "literary-source.json"
+    )
+    original_source_payload = source_path.read_text(encoding="utf-8")
+    source_path.unlink()
+    with pytest.raises(BeginnerWorkspaceError, match="source snapshot is unavailable"):
+        restarted.accept_composed_identity(
+            preview=PromotionPreview(
+                current_identity=HYBRID_SELECTED_IDENTITY,
+                candidate_identity=HYBRID_SELECTED_IDENTITY,
+                ready_to_accept=True,
+            ),
+            expected_session_version=resumed.session_version,
+            command_id="accept-identity-with-missing-source",
+        )
+    assert not (tmp_path / "story_identity.yaml").exists()
+    source_path.write_text(original_source_payload, encoding="utf-8")
+
+    changed = build_literary_source_manifest(
+        _canvas(revision=5), expected_revision=5,
+        item_ids=["story-vision", "chapter-one"], scope="book",
+    )
+    source_path.write_text(changed.model_dump_json(indent=2), encoding="utf-8")
+    with pytest.raises(BeginnerWorkspaceError, match="recommendation is stale"):
+        restarted.accept_story_direction(
+            expected_session_version=resumed.session_version,
+            command_id="accept-stale-source-direction",
+        )

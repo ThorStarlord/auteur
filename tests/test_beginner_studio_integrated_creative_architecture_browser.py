@@ -409,7 +409,17 @@ def test_studio_material_forms_a_source_bound_working_project_and_resumes(tmp_pa
 def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp_path, browser):
     from pathlib import Path
 
+    from auteur.beginner.architecture_analysis import DeterministicArchitectureAnalyzer
+    from auteur.beginner.discovery_models import (
+        DiscoveryDirection,
+        DiscoveryRecommendation,
+        DiscoveryRecommendationStatus,
+        LiterarySourceClaim,
+        LiterarySourceReading,
+    )
+    from auteur.beginner.server import BeginnerRuntimeDependencies
     from auteur.beginner.studio_store import CanvasItem, CanvasPosition
+    from auteur.identity import StoryIdentity
 
     manuscript_path = (
         Path(__file__).parents[1]
@@ -439,7 +449,84 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
             "position": CanvasPosition(x=180, y=120).model_dump(mode="json"),
         },
     )
-    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    class SourceGroundedObservatoryReader:
+        def recommend(self, **kwargs):
+            raise AssertionError("the manuscript journey must use source-grounded Discovery")
+
+        def recommend_from_literary_source(
+            self, *, premise, analysis, source, composition, guidance_genre
+        ):
+            manuscript = next(item.canvas_item.content for item in source.items if item.item_id == "observatory-manuscript")
+            assert len(manuscript) < 20_000
+            assert "This five-chapter undertaking" in manuscript
+            reading = LiterarySourceReading(
+                source_manifest_sha256=source.manifest_sha256,
+                explicit_meanings=(LiterarySourceClaim(
+                    statement="The undertaking is five chapters and limited to the Term 3 discovery.",
+                    evidence="This five-chapter undertaking realizes the Term 3 salt observatory discovery and actual limited gate practice.",
+                    source_item_ids=("observatory-manuscript",),
+                ),),
+                supported_interpretations=(LiterarySourceClaim(
+                    statement="The discovery changes Sorrel's experience from imagined possibility toward historical evidence.",
+                    evidence="It was more extraordinary than an illustration.",
+                    source_item_ids=("observatory-manuscript",),
+                ),),
+                uncertain_inferences=(LiterarySourceClaim(
+                    statement="The capital, route and later milestones remain open.",
+                    evidence="The exact blue-capital location, long-distance frame recovery, moving-anchor milestone and eventual first entry remain prospective.",
+                    source_item_ids=("observatory-manuscript",),
+                ),),
+            )
+            identity = StoryIdentity.model_validate({
+                "title": "The Observatory of Salt and Bells",
+                "core_answer": "Sorrel and her companions turn a limited observatory expedition into a more specific historical lead while leaving the blue capital's location and route unknown.",
+                "story_type": {
+                    "medium": "short_story", "mode": "adventure", "genre": "other",
+                    "subgenres": [], "length_class": "short_story",
+                },
+                "target_experience": {
+                    "primary": "wonder", "progression": "expectation to uncertainty to wonder", "avoid": [],
+                },
+                "central_engine": {
+                    "want": "Sorrel wants to find the blue capital.",
+                    "resistance": "Fragmentary archival evidence cannot prove a destination or working route.",
+                    "conflict": "The longing for a place meets the limits of careful historical evidence.",
+                    "stakes": "Whether Sorrel can make the capital more imaginable without claiming more than the records establish.",
+                    "change": "Sorrel carries a richer, better-grounded question while the search continues.",
+                },
+                "open_questions": [
+                    "Where was the Gate of Blue Rain?",
+                    "Does a usable long-distance route remain?",
+                    "What future will Sorrel and Ren choose?",
+                ],
+                "recommendation_mode": "open_ended",
+                "best_basis": "faithful_to_input",
+            })
+            return DiscoveryRecommendation(
+                recommendation_id="observatory-source-reading",
+                source_analysis_id=analysis.analysis_id,
+                source_basis_fingerprint="0" * 64,
+                status=DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE,
+                recommended_direction_id=None,
+                rationale="Review the source-grounded reading and working Identity proposal.",
+                directions=(DiscoveryDirection(
+                    direction_id="observatory-working-identity",
+                    title=identity.title,
+                    summary=identity.core_answer,
+                    identity_candidate=identity,
+                    architecture_summary="A bounded archival expedition yielding a partial discovery.",
+                    source_analysis_id=analysis.analysis_id,
+                    source_component_ids=tuple(item.component_id for item in analysis.components),
+                ),),
+                literary_source_manifest_sha256=source.manifest_sha256,
+                literary_source_reading=reading,
+            )
+
+    dependencies = BeginnerRuntimeDependencies(
+        architecture_analyzer=DeterministicArchitectureAnalyzer(),
+        discovery_recommender=SourceGroundedObservatoryReader(),
+    )
+    server = BeginnerWorkspaceServer(tmp_path, port=0, dependencies=dependencies)
     thread = server.start_in_thread()
     page = browser.new_page(viewport={"width": 1440, "height": 900})
     errors = []
@@ -474,14 +561,30 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
 
         page.locator("#continue-architecture").click()
         expect(page.locator("#discovery-surface")).to_be_visible()
-        expect(page.locator("#discovery-directions")).to_contain_text("The inward cost")
-        expect(page.locator("#discovery-directions")).to_contain_text("The outward reckoning")
+        expect(page.locator("#discovery-directions")).to_contain_text("Reading the selected manuscript")
+        expect(page.locator("#discovery-directions")).to_contain_text("Explicitly established")
+        expect(page.locator("#discovery-directions")).to_contain_text("Supported interpretation")
+        expect(page.locator("#discovery-directions")).to_contain_text("Uncertain inference")
+        expect(page.locator("#discovery-directions")).to_contain_text("none are accepted story facts")
+        expect(page.locator("#discovery-directions")).to_contain_text("leaving the blue capital's location and route unknown")
         discovery = page.request.get(
             f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
         ).json()
         assert discovery["discovery"]["status"] == "needs_author_choice"
         assert discovery["canonical_refs"] == []
         assert discovery["workspace"]["literary_source"]["manifest_sha256"] == manifest["manifest_sha256"]
+
+        page.locator("#discovery-directions").get_by_role("button", name="Use this direction").click()
+        expect(page.locator("#identity-surface")).to_be_visible()
+        expect(page.locator("#identity-candidate")).to_contain_text("The Observatory of Salt and Bells")
+        expect(page.locator("#identity-candidate")).to_contain_text("This five-chapter undertaking realizes")
+        identity_review = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        assert "story_direction" in [ref["milestone_id"] for ref in identity_review["canonical_refs"]]
+        assert "story_identity" not in [ref["milestone_id"] for ref in identity_review["canonical_refs"]]
+        assert identity_review["identity_candidate"]["literary_source_reading"]["source_manifest_sha256"] == manifest["manifest_sha256"]
+        assert not (tmp_path / "story_identity.yaml").exists()
 
         server.stop()
         thread.join(timeout=5)
@@ -495,7 +598,10 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
         ).json()
         assert resumed["workspace"]["literary_source"]["manifest_sha256"] == manifest["manifest_sha256"]
         assert resumed["workspace"]["literary_source"]["items"][1]["canvas_item"]["content"] == manuscript
-        assert resumed["canonical_refs"] == []
+        resumed_milestones = [ref["milestone_id"] for ref in resumed["canonical_refs"]]
+        assert "story_direction" in resumed_milestones
+        assert "story_identity" not in resumed_milestones
+        assert resumed["identity_candidate"]["literary_source_reading"]["source_manifest_sha256"] == manifest["manifest_sha256"]
         assert resumed["discovery"]["status"] == "needs_author_choice"
         assert not errors
     finally:
