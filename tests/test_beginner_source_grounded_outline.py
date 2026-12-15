@@ -12,6 +12,7 @@ from auteur.beginner.continuation_workflow import (
     revise_outline,
 )
 from auteur.beginner.contracts import AcceptedMilestoneReference, RevisionRef, SessionEnvelope
+from auteur.beginner.discovery import _read_literary_source
 from auteur.beginner.discovery_models import (
     DiscoveryRecommendation,
     DiscoveryRecommendationStatus,
@@ -23,6 +24,8 @@ from auteur.beginner.literary_formalization import (
     source_chapter_sections,
 )
 from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
+from auteur.llm import LLMResponse
+import json
 
 
 def _source():
@@ -87,6 +90,66 @@ def _session():
             ),
         ]
     })
+
+
+def test_existing_source_reader_produces_section_bound_readings_for_supported_book():
+    source, _ = _source()
+    source_sections = source_chapter_sections(source)
+    payload = {
+        "source_manifest_sha256": source.manifest_sha256,
+        "explicit_meanings": [],
+        "supported_interpretations": [],
+        "uncertain_inferences": [],
+        "proposed_developments": [],
+        "chapter_readings": [
+            {
+                "chapter_index": alignment.chapter_index,
+                "source_item_id": alignment.source_item_id,
+                "source_heading": alignment.source_heading,
+                "source_section_sha256": alignment.source_section_sha256,
+                "literary_function": f"Function {alignment.chapter_index}",
+                "advancing_threads": ["Sorrel's search", "Jessa's independent ambition"],
+                "character_pressure": "Distinct aims meet the limits of the evidence.",
+                "setups": [],
+                "payoffs": [],
+                "reader_after": "Wonder remains joined to uncertainty.",
+                "interpretation": f"Interpretation {alignment.chapter_index}",
+                "uncertainty": ["The route is not established."],
+                "proposed_developments": [],
+                "evidence": section.splitlines()[2],
+            }
+            for alignment, section in source_sections
+        ],
+    }
+
+    class Reader:
+        request = None
+
+        def complete(self, request):
+            self.request = request
+            return LLMResponse(text=json.dumps(payload), input_tokens=10, output_tokens=10)
+
+    reader = Reader()
+    result = _read_literary_source(
+        reader, premise="Preserve the open blue-capital search.", source=source
+    )
+
+    assert len(result.chapter_readings) == 5
+    assert [item.source_heading for item in result.chapter_readings] == [
+        alignment.source_heading for alignment, _ in source_sections
+    ]
+    assert result.chapter_readings[2].evidence in source_sections[2][1]
+    assert "source_divisions" in reader.request.user
+    assert reader.request.max_tokens > 2500
+
+    payload["chapter_readings"][2]["evidence"] = "A fabricated Chapter 3 quotation."
+    reader.complete = lambda request: LLMResponse(
+        text=json.dumps(payload), input_tokens=10, output_tokens=10
+    )
+    with pytest.raises(ValueError, match="exact source division"):
+        _read_literary_source(
+            reader, premise="Preserve the open blue-capital search.", source=source
+        )
 
 
 def test_outline_uses_all_source_divisions_and_keeps_acceptance_author_controlled(tmp_path):
