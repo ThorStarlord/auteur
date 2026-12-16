@@ -6,8 +6,8 @@
       "path": "README.md",
       "source_bytes": 2254,
       "source_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df",
-      "archive_bytes": 2254,
-      "archive_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df"
+      "archive_bytes": 3426,
+      "archive_sha256": "f261b23a65b5c081b6d27a4a616ae655fae9398c32a532428360a45c1fae0d05"
     },
     {
       "path": "book/expression/book_v001.md",
@@ -27,15 +27,15 @@
       "path": "book/expression/reconciliation/inspections/inspection_20261216180240957291.yaml",
       "source_bytes": 2086,
       "source_sha256": "01fcd81ec29b736f5e1dab74821c7aa0bb87104030118b30cdfef4031f229541",
-      "archive_bytes": 2031,
-      "archive_sha256": "c3002c7f741a186fdec4862b11e4261606b2ae8104a51b4c7365dd79c902b1ef"
+      "archive_bytes": 1972,
+      "archive_sha256": "0ea82db48a2b4354ff60372e6eb1b539f816581c8fb1fb55f792305981732e01"
     },
     {
       "path": "book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
       "source_bytes": 13033,
       "source_sha256": "6b7b45d1caec3f6508744a71cf3947561ea5e500332f0fca190e7cc2b1b2b2ef",
-      "archive_bytes": 12853,
-      "archive_sha256": "d2ae214906b65091b16f7d82821ae144739bb8a0a50f98b2833c6572346cdf01"
+      "archive_bytes": 12792,
+      "archive_sha256": "389713259070457246c8240e6a3324e188d56bed66fef4dd15803b6086dca587"
     },
     {
       "path": "book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
@@ -76,8 +76,8 @@
       "path": "chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
       "source_bytes": 1770,
       "source_sha256": "f498afa5e85ea9bb9e79150412f3b39abc4cb3eee531926821c29c548858f60c",
-      "archive_bytes": 1722,
-      "archive_sha256": "cc3ba2269a3b366378afaa3ae6a234cf5029cbb7c99c7c2e4cbdb2a5ca302858"
+      "archive_bytes": 1587,
+      "archive_sha256": "bca81fe5d1dbb2a9aca4f959121a17d107f8ab81538aa5c62f4139f12575867e"
     },
     {
       "path": "chapters/02/expression/accepted.yaml",
@@ -160,8 +160,213 @@
       "path": "run-report.json",
       "source_bytes": 10509,
       "source_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56",
-      "archive_bytes": 10509,
-      "archive_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56"
+      "archive_bytes": 11268,
+      "archive_sha256": "6f9238e1815607a3090668443847e5e6d104107982faafb65844930f99e76396"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/acceptance/1-sim-author-book7-punctuation-revision-20261216.json",
+      "bytes": 569,
+      "sha256": "44431f5f7ab8ee4865beda24e6b75ac26de971f5e3b9e3f055bfa93f74152934"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/request.json",
+      "bytes": 87854,
+      "sha256": "6d51ceb835d50ca6e8afac289d2812d8b5f2b55a4db3b28abd7ed57cfb3af0c8"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/response.json",
+      "bytes": 928,
+      "sha256": "4b9b3f6958ef2bd35aa0a61bb04725a753a47d8facb3562607c735cb3559749a"
+    },
+    {
+      "path": "source-grounded-import-revision/MANIFEST.json",
+      "bytes": 7180,
+      "sha256": "8a8d77aceab2fc47aad6d402510770c5dd9f959eae3308467f1332ec5bcb9a8d"
+    },
+    {
+      "path": "source-grounded-import-revision/README.md",
+      "bytes": 2784,
+      "sha256": "0cf9638c2767fc92906a2a3629e5512e99804a5a3bc0efc886c2aaaabaa2214f"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v001-to-v002.diff",
+      "bytes": 14663,
+      "sha256": "7c7fa16d1c3b124437dd13a6472a49e499fc8ef09ebeccd368710c6a785503de"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v002.md",
+      "bytes": 26797,
+      "sha256": "6ea20f373ecb496cfdb6dab9ffbed56f289f029afe299e9583487e6827254625"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v002.yaml",
+      "bytes": 1155,
+      "sha256": "6c15b55934ec79ba3244bfffa911679b33ce54c205043918e8046d8d84cf624d"
+    },
+    {
+      "path": "source-grounded-import-revision/book-structure.yaml",
+      "bytes": 79,
+      "sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/book_v002.md",
+      "bytes": 26797,
+      "sha256": "6ea20f373ecb496cfdb6dab9ffbed56f289f029afe299e9583487e6827254625"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/book_v002.yaml",
+      "bytes": 1155,
+      "sha256": "6c15b55934ec79ba3244bfffa911679b33ce54c205043918e8046d8d84cf624d"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
+      "bytes": 12792,
+      "sha256": "389713259070457246c8240e6a3324e188d56bed66fef4dd15803b6086dca587"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
+      "bytes": 507,
+      "sha256": "dee38a1ed469de2f5e111e4ad8db7668dc4aba52f076b4768f05c6aef03c63de"
+    },
+    {
+      "path": "source-grounded-import-revision/book/structure.yaml",
+      "bytes": 79,
+      "sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-accepted-v2.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-candidate.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-import-manifest-redacted.json",
+      "bytes": 706,
+      "sha256": "2a9a06528cdc83ffdff3bb91515c7d76c1613877c78cbf437eba5488ad4b2797"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-imported-candidate.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-punctuation-candidate.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-source-snapshot.bin",
+      "bytes": 8925,
+      "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-acceptance-receipt.json",
+      "bytes": 569,
+      "sha256": "44431f5f7ab8ee4865beda24e6b75ac26de971f5e3b9e3f055bfa93f74152934"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-candidate-metadata.json",
+      "bytes": 1000,
+      "sha256": "58e7ab296252ee4b5a73716105acf53ef402cce2da89a2002316c7438b233d15"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-accepted.yaml",
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-v002.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-v002.yaml",
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-review-request.json",
+      "bytes": 87854,
+      "sha256": "6d51ceb835d50ca6e8afac289d2812d8b5f2b55a4db3b28abd7ed57cfb3af0c8"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-review-response.json",
+      "bytes": 928,
+      "sha256": "4b9b3f6958ef2bd35aa0a61bb04725a753a47d8facb3562607c735cb3559749a"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-validation.json",
+      "bytes": 78,
+      "sha256": "c44ce5e57c125cecd4a01b6cb06bbc3fe68e43101282f9e9ec1b99ae868d96bf"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/draft_v3.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/draft_v3.meta.json",
+      "bytes": 1000,
+      "sha256": "58e7ab296252ee4b5a73716105acf53ef402cce2da89a2002316c7438b233d15"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/accepted.yaml",
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/chapter_v002.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/chapter_v002.yaml",
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
+      "bytes": 1587,
+      "sha256": "bca81fe5d1dbb2a9aca4f959121a17d107f8ab81538aa5c62f4139f12575867e"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/final.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/outline.yaml",
+      "bytes": 12274,
+      "sha256": "9ca18fa521a74ef3804bf4179a1abed4f518a6fb575bb6dfdcf09e3dfae1f48a"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/validation_v3.json",
+      "bytes": 78,
+      "sha256": "c44ce5e57c125cecd4a01b6cb06bbc3fe68e43101282f9e9ec1b99ae868d96bf"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/import_manifest.json",
+      "bytes": 683,
+      "sha256": "b032ca5854b1e16e2203b46353832af8e8e8c379d31fe0057f918d71617de09d"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/imported_draft.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/source_snapshot.bin",
+      "bytes": 8925,
+      "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "source-grounded-import-revision/run-report.json",
+      "bytes": 3859,
+      "sha256": "8a035933702f34d8672bc9c71fa42005f0e193192bc1694b733ca3708e7823bb"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 1,
+      "latest_draft_name": "draft_v3.md",
+      "summary": "Inez notices the screen in an unfamiliar arrangement and asks to inspect its hinge without naming who moved it.",
+      "tension": null
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v3.md",
+  "candidate_sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b",
+  "chapter_index": 1,
+  "command_id": "sim-author-book7-punctuation-revision-20261216",
+  "status": "complete"
+}

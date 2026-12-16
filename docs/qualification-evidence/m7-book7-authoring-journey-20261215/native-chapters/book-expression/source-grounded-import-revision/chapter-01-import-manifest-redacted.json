@@ -1,0 +1,17 @@
+{
+  "run_id": "20261216_161540_748337",
+  "chapter": 1,
+  "source_draft": "final.md",
+  "source_ref": "chapters/01/final.md",
+  "source_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+  "imported_content_sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b",
+  "imported_file": "retained punctuation-revision.md, Chapter 1 division (source-local path omitted)",
+  "artifacts": {
+    "imported_draft": "imported_draft.md",
+    "source_snapshot": "source_snapshot.bin",
+    "diff_report": "diff_report.json",
+    "drift_report": "drift_report.json",
+    "canon_update_proposals": "canon_update_proposals.yaml"
+  },
+  "timestamp": "20261216_161540_748337"
+}
