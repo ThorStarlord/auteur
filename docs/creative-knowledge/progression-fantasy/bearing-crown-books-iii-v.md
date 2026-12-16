@@ -617,3 +617,14 @@ They ordered another pot of tea.
 | Oran's professional artistry | Alternative mode of excellence in route and building design | That non-bearing design is inherently morally superior |
 
 These prospective Books extend the architecture without collapsing each undertaking into a single recurring plot loop. Book III's individual win, Book IV's travel and public work, and Book V's legitimate loss and new creation should each have independent value. Books VI–XII remain open to further actual development. No proposed scene here updates accepted story state.
+
+
+### Independent whole-trajectory reception - The Nine-Block Sun
+
+**Reviewed source:** this file at SHA-256 `016beae58702db3b6fa0c8931103a370c86eedb4d50edcdc2587c207d920410f`. The blind reader received the eight current prose scenes only, with status and review notes removed; the retained alternative ending and prospective Books IV-V were excluded. The reading copy was 5,193 words, SHA-256 `596f1b37f7fc2a71538e821449257928a38a126f155506b2840b54d4ed12aada`. No prose was changed for this review.
+
+**Reception:** Iria's desire for public excellence remains legible through the choice to postpone the crossing, the training, and the Pavilion. The final performance feels earned; the distinction among sustained rating, movement control, qualification, and event success is understandable. Nemi's desire to demonstrate her own lift and keep teaching remains independent, and her disappointment is not erased by Iria's win. Sevi's professional opportunity and Tovan's survey interest retain their own standards and direction. Their contact with Iria enriches the movement without making every trajectory serve one mechanism. The compressed training progression remained understandable to this reader. No material continuity or technical confusion was identified.
+
+**Ending and limits:** the close leaves Dessa's school, Tovan's gorge survey, and further competition as live but undecided futures. The reader considered this a fitting open boundary for this Book III undertaking, not a missing resolution to fill. This is independent reception of the current eight-scene trajectory; it does not establish a completed or accepted Book, human-usability evidence, or broader audience effectiveness.
+
+A terminal display initially appeared to show damaged punctuation. UTF-8 source inspection confirmed the stored prose contains the intended Unicode characters; this was a display-code-page artifact. No encoding repair or literary revision was warranted.
