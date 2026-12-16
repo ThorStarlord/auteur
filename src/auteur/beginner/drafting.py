@@ -340,6 +340,11 @@ def _review_candidate_chapter_locked(
         raise ValueError("Chapter draft review is unavailable while its draft checks are running")
     if metadata.get("candidate_sha256") != current_candidate_sha:
         raise ValueError("Chapter draft metadata does not match its current bytes")
+    import_source = metadata.get("import_source")
+    if import_source is not None:
+        from .chapter_generation import assert_import_source_current
+
+        assert_import_source_current(root, import_source, current_candidate_sha)
     upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
     if metadata.get("upstream_fingerprint") != upstream_fingerprint:
         raise ValueError("Chapter draft is stale against the current story context")
@@ -391,8 +396,11 @@ def _review_candidate_chapter_locked(
             or not isinstance(latest_metadata, dict)
             or latest_metadata.get("candidate_sha256") != current_candidate_sha
             or latest_metadata.get("upstream_fingerprint") != upstream_fingerprint
+            or latest_metadata.get("import_source") != import_source
         ):
             raise RuntimeError("Chapter or story context changed while its review was running")
+        if import_source is not None:
+            assert_import_source_current(root, import_source, current_candidate_sha)
 
         if (
             latest_metadata.get("reviewed_candidate_sha256") == current_candidate_sha
@@ -483,6 +491,11 @@ def prepare_candidate_chapter_review_host_agent(
         if (not isinstance(metadata, dict) or metadata.get("status") == "validation_pending"
                 or metadata.get("candidate_sha256") != current_candidate_sha):
             raise ValueError("Chapter draft metadata is invalid or its checks are still running")
+        import_source = metadata.get("import_source")
+        if import_source is not None:
+            from .chapter_generation import assert_import_source_current
+
+            assert_import_source_current(root, import_source, current_candidate_sha)
         upstream_fingerprint = chapter_review_upstream_fingerprint(root, chapter_index)
         if metadata.get("upstream_fingerprint") != upstream_fingerprint:
             raise ValueError("Chapter draft is stale against the current story context")
@@ -525,6 +538,10 @@ def prepare_candidate_chapter_review_host_agent(
             "candidate_sha256": current_candidate_sha,
             "upstream_fingerprint": upstream_fingerprint,
             "accepted_final_sha256": hashlib.sha256(final_bytes).hexdigest() if final_bytes is not None else None,
+            **({
+                "import_source": import_source,
+                "import_source_sha256": import_source["source_sha256"],
+            } if import_source is not None else {}),
             "critics": critics,
         }
         request = build_host_agent_request(
@@ -575,6 +592,7 @@ def complete_candidate_chapter_review_host_agent(project_root, response_payload)
         candidate_sha256 = request_data["candidate_sha256"]
         upstream_fingerprint = request_data["upstream_fingerprint"]
         accepted_final_sha256 = request_data["accepted_final_sha256"]
+        import_source = request_data.get("import_source")
     except (KeyError, TypeError, json.JSONDecodeError) as exc:
         raise ValueError("Chapter critic request contents are invalid") from exc
     try:
@@ -610,8 +628,13 @@ def complete_candidate_chapter_review_host_agent(project_root, response_payload)
                 or metadata.get("candidate_sha256") != candidate_sha256
                 or metadata.get("upstream_fingerprint") != upstream_fingerprint
                 or current_final_sha256 != accepted_final_sha256
+                or metadata.get("import_source") != import_source
                 or final_bytes == draft_bytes):
             raise RuntimeError("Chapter or story context changed while its review was running")
+        if import_source is not None:
+            from .chapter_generation import assert_import_source_current
+
+            assert_import_source_current(root, import_source, candidate_sha256)
 
         if (validation_path.is_file()
                 and metadata.get("reviewed_candidate_sha256") == candidate_sha256
@@ -633,6 +656,8 @@ def complete_candidate_chapter_review_host_agent(project_root, response_payload)
         findings = []
         for row in answer.responses:
             findings.extend(parse_findings_yaml(row.text, critic_name=row.critic))
+        if import_source is not None:
+            assert_import_source_current(root, import_source, candidate_sha256)
         report = ValidationReport(
             chapter_index=chapter_index,
             iteration=draft_version,

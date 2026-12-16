@@ -1,0 +1,167 @@
+{
+  "artifact_type": "disposable_book_expression_evidence",
+  "archive_line_endings": "LF",
+  "files": [
+    {
+      "path": "README.md",
+      "source_bytes": 2254,
+      "source_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df",
+      "archive_bytes": 2254,
+      "archive_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df"
+    },
+    {
+      "path": "book/expression/book_v001.md",
+      "source_bytes": 26875,
+      "source_sha256": "f74f47b89ba72457239c46b4e0250973aa7d5ca03c1c03b6b76e24c31f6261aa",
+      "archive_bytes": 26492,
+      "archive_sha256": "e81577894e0b6135722c92cd044545820f1ad9b17cc4d469143b84bdfe0f47c1"
+    },
+    {
+      "path": "book/expression/book_v001.yaml",
+      "source_bytes": 1190,
+      "source_sha256": "7c259c1bf8846cd5e6f6171c9e989c8b5985968384d07eeb37ba02a06d9c5e03",
+      "archive_bytes": 1155,
+      "archive_sha256": "ae4928e560f112296d349c01b13d42f017e1a46327db0954b8721267e0720465"
+    },
+    {
+      "path": "book/expression/reconciliation/inspections/inspection_20261216180240957291.yaml",
+      "source_bytes": 2086,
+      "source_sha256": "01fcd81ec29b736f5e1dab74821c7aa0bb87104030118b30cdfef4031f229541",
+      "archive_bytes": 2031,
+      "archive_sha256": "c3002c7f741a186fdec4862b11e4261606b2ae8104a51b4c7365dd79c902b1ef"
+    },
+    {
+      "path": "book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
+      "source_bytes": 13033,
+      "source_sha256": "6b7b45d1caec3f6508744a71cf3947561ea5e500332f0fca190e7cc2b1b2b2ef",
+      "archive_bytes": 12853,
+      "archive_sha256": "d2ae214906b65091b16f7d82821ae144739bb8a0a50f98b2833c6572346cdf01"
+    },
+    {
+      "path": "book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
+      "source_bytes": 519,
+      "source_sha256": "33e414d3fe6760a31db68884970daffbb54a61072965caf25c3baf19dbe68f31",
+      "archive_bytes": 507,
+      "archive_sha256": "dee38a1ed469de2f5e111e4ad8db7668dc4aba52f076b4768f05c6aef03c63de"
+    },
+    {
+      "path": "book/structure.yaml",
+      "source_bytes": 85,
+      "source_sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7",
+      "archive_bytes": 79,
+      "archive_sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
+    },
+    {
+      "path": "chapters/01/expression/accepted.yaml",
+      "source_bytes": 1079,
+      "source_sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1",
+      "archive_bytes": 1047,
+      "archive_sha256": "f95c56761f5c3d460a30eb1de1a8dbfb2c9610c6ba3d858e5f2c4fc3e45666b3"
+    },
+    {
+      "path": "chapters/01/expression/chapter_v001.md",
+      "source_bytes": 8925,
+      "source_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+      "archive_bytes": 8925,
+      "archive_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "chapters/01/expression/chapter_v001.yaml",
+      "source_bytes": 1079,
+      "source_sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1",
+      "archive_bytes": 1047,
+      "archive_sha256": "f95c56761f5c3d460a30eb1de1a8dbfb2c9610c6ba3d858e5f2c4fc3e45666b3"
+    },
+    {
+      "path": "chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
+      "source_bytes": 1770,
+      "source_sha256": "f498afa5e85ea9bb9e79150412f3b39abc4cb3eee531926821c29c548858f60c",
+      "archive_bytes": 1722,
+      "archive_sha256": "cc3ba2269a3b366378afaa3ae6a234cf5029cbb7c99c7c2e4cbdb2a5ca302858"
+    },
+    {
+      "path": "chapters/02/expression/accepted.yaml",
+      "source_bytes": 1079,
+      "source_sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08",
+      "archive_bytes": 1047,
+      "archive_sha256": "7d9d948b0973d3cf499bad6aba19e20246112dbaac789df8ab5be00eed87917d"
+    },
+    {
+      "path": "chapters/02/expression/chapter_v001.md",
+      "source_bytes": 7171,
+      "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+      "archive_bytes": 7171,
+      "archive_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "path": "chapters/02/expression/chapter_v001.yaml",
+      "source_bytes": 1079,
+      "source_sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08",
+      "archive_bytes": 1047,
+      "archive_sha256": "7d9d948b0973d3cf499bad6aba19e20246112dbaac789df8ab5be00eed87917d"
+    },
+    {
+      "path": "chapters/03/expression/accepted.yaml",
+      "source_bytes": 1070,
+      "source_sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c",
+      "archive_bytes": 1038,
+      "archive_sha256": "99b19b5a5b5df63fb551c462ac7bcf2128c578ac7466b3bda349b752925d411d"
+    },
+    {
+      "path": "chapters/03/expression/chapter_v001.md",
+      "source_bytes": 4913,
+      "source_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
+      "archive_bytes": 4913,
+      "archive_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+    },
+    {
+      "path": "chapters/03/expression/chapter_v001.yaml",
+      "source_bytes": 1070,
+      "source_sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c",
+      "archive_bytes": 1038,
+      "archive_sha256": "99b19b5a5b5df63fb551c462ac7bcf2128c578ac7466b3bda349b752925d411d"
+    },
+    {
+      "path": "chapters/04/expression/accepted.yaml",
+      "source_bytes": 1077,
+      "source_sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05",
+      "archive_bytes": 1045,
+      "archive_sha256": "73d4a893e0231b30088f355f98a0ffe331d1535bac25f9434e1abd46c76607e5"
+    },
+    {
+      "path": "chapters/04/expression/chapter_v001.md",
+      "source_bytes": 4730,
+      "source_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+      "archive_bytes": 4730,
+      "archive_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+    },
+    {
+      "path": "chapters/04/expression/chapter_v001.yaml",
+      "source_bytes": 1077,
+      "source_sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05",
+      "archive_bytes": 1045,
+      "archive_sha256": "73d4a893e0231b30088f355f98a0ffe331d1535bac25f9434e1abd46c76607e5"
+    },
+    {
+      "path": "punctuation-chapter-01.md",
+      "source_bytes": 26792,
+      "source_sha256": "542ec07ec0d813dc29b7ec1c21c9f4f07d1975283ca7183ab269209ade939a81",
+      "archive_bytes": 26792,
+      "archive_sha256": "542ec07ec0d813dc29b7ec1c21c9f4f07d1975283ca7183ab269209ade939a81"
+    },
+    {
+      "path": "punctuation-revision.md",
+      "source_bytes": 26970,
+      "source_sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362",
+      "archive_bytes": 26970,
+      "archive_sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362"
+    },
+    {
+      "path": "run-report.json",
+      "source_bytes": 10509,
+      "source_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56",
+      "archive_bytes": 10509,
+      "archive_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56"
+    }
+  ]
+}

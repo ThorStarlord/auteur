@@ -109,6 +109,114 @@ def _write_json(path: Path, payload: dict[str, Any]) -> None:
     os.replace(temporary, path)
 
 
+def assert_import_source_current(
+    project_root: Path,
+    import_source: dict[str, Any],
+    candidate_sha256: str,
+) -> None:
+    """Reject imported Chapter candidates whose exact source or content identity changed."""
+    root = Path(project_root).resolve()
+    source_ref = import_source.get("source_ref")
+    source_sha256 = import_source.get("source_sha256")
+    imported_sha256 = import_source.get("imported_content_sha256")
+    if (not isinstance(source_ref, str)
+            or not isinstance(source_sha256, str)
+            or not isinstance(imported_sha256, str)
+            or imported_sha256 != candidate_sha256
+            or not re.fullmatch(r"[0-9a-f]{64}", source_sha256)):
+        raise ValueError("import source identity metadata is invalid")
+    source_path = Path(source_ref)
+    if source_path.is_absolute():
+        resolved_source = source_path.resolve()
+    else:
+        resolved_source = (root / source_path).resolve()
+        if not resolved_source.is_relative_to(root):
+            raise ValueError("import source reference escapes its Project")
+    if (not resolved_source.is_file()
+            or hashlib.sha256(resolved_source.read_bytes()).hexdigest() != source_sha256):
+        raise ValueError("import source changed after the import was prepared")
+
+
+def stage_imported_chapter_revision(
+    project_root: Path,
+    chapter_index: int,
+    prose: str,
+    *,
+    import_run_id: str,
+    source_ref: str,
+    source_sha256: str,
+    imported_content_sha256: str,
+) -> Path:
+    """Stage a source-bound import as a Working Chapter candidate for existing review."""
+    root = Path(project_root).resolve()
+    if type(chapter_index) is not int or chapter_index < 1:
+        raise ValueError("chapter_index must be positive")
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", import_run_id):
+        raise ValueError("import run ID is invalid")
+    for name, value in (("source", source_sha256), ("candidate", imported_content_sha256)):
+        if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
+            raise ValueError(f"{name} must have a valid SHA-256 digest")
+    candidate_bytes = prose.encode("utf-8")
+    if hashlib.sha256(candidate_bytes).hexdigest() != imported_content_sha256:
+        raise ValueError("imported candidate identity does not match its content")
+
+    from .post_draft import chapter_review_upstream_fingerprint
+
+    import_lock = root / ".auteur" / "beginner" / f"chapter-import-{hashlib.sha256(import_run_id.encode()).hexdigest()}.lock"
+    with _FilesystemLock(import_lock), _FilesystemLock(
+        root / ".auteur" / "beginner" / "chapter-review.lock"
+    ):
+        assert_import_source_current(
+            root,
+            {
+                "source_ref": source_ref,
+                "source_sha256": source_sha256,
+                "imported_content_sha256": imported_content_sha256,
+            },
+            imported_content_sha256,
+        )
+
+        project = Project.load(root)
+        chapter_dir = project.chapter_dir(chapter_index)
+        import_source = {
+            "run_id": import_run_id,
+            "source_ref": source_ref,
+            "source_sha256": source_sha256,
+            "imported_content_sha256": imported_content_sha256,
+        }
+        for metadata_path in chapter_dir.glob("draft_v*.meta.json"):
+            try:
+                metadata = _read_json(metadata_path)
+            except ValueError:
+                continue
+            if metadata.get("import_source") != import_source:
+                continue
+            existing = metadata_path.with_name(metadata_path.name.removesuffix(".meta.json") + ".md")
+            if not existing.is_file() or hashlib.sha256(existing.read_bytes()).hexdigest() != imported_content_sha256:
+                raise RuntimeError("previously promoted import no longer matches its recorded candidate")
+            latest = max(
+                chapter_dir.glob("draft_v*.md"),
+                key=lambda path: int(path.stem.removeprefix("draft_v")),
+                default=None,
+            )
+            if latest != existing:
+                raise ValueError("previously promoted import was superseded by a newer Chapter draft")
+            return existing
+
+        version = project.next_draft_version(chapter_index)
+        draft_path = project.write_draft(chapter_index, version, prose)
+        metadata = {
+            "chapter_index": chapter_index,
+            "draft_version": version,
+            "status": "working",
+            "candidate_sha256": imported_content_sha256,
+            "upstream_fingerprint": chapter_review_upstream_fingerprint(root, chapter_index),
+            "import_source": import_source,
+        }
+        _write_json(draft_path.with_suffix(".meta.json"), metadata)
+        return draft_path
+
+
 def _load_outline(root: Path, chapter_index: int) -> dict[str, Any]:
     path = _chapter_dir(root, chapter_index) / "outline.yaml"
     if not path.is_file():

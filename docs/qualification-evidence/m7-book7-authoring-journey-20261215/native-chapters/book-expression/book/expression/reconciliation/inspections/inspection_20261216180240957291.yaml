@@ -1,0 +1,55 @@
+inspection_id: inspection_20261216180240957291
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v001
+book_revision: 1
+book_content_hash: sha256:e81577894e0b6135722c92cd044545820f1ad9b17cc4d469143b84bdfe0f47c1
+external_manuscript:
+  path: C:\Users\Admin\AppData\Local\Temp\auteur-book7-book-reconciliation-20261216\punctuation-revision.md
+  content_hash: sha256:3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362
+marker_contract:
+  version: 1
+status: unresolved
+chapter_findings: []
+book_findings: []
+unresolved_findings:
+- finding_id: unresolved:cross_boundary_move
+  classification: cross_boundary_move
+  evidence: Multiple chapters have text changes; text appears to have moved across
+    chapter boundaries
+  recommended_action: Manually map the text movements or retain the divergence
+  affected_chapters:
+  - chapter_01
+  - chapter_02
+  severity: unresolved
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v001
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+    position: 1
+  - chapter_id: chapter_02
+    chapter_expression_id: chapter_02:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c
+    position: 2
+  - chapter_id: chapter_03
+    chapter_expression_id: chapter_03:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+    position: 3
+  - chapter_id: chapter_04
+    chapter_expression_id: chapter_04:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+    position: 4
+  created_at: '2026-12-16T18:02:40.957474+00:00'
+freshness:
+  status: fresh
+  reasons: []
