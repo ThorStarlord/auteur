@@ -250,6 +250,106 @@ def _source_bound_workspace(root: Path) -> str:
     return workspace_id
 
 
+def _source_derived_workspace(root: Path) -> str:
+    workspace_id = "light-behind-fold"
+    canvas = WorkingCanvas(
+        canvas_id=workspace_id,
+        revision=20,
+        items=[
+            CanvasItem(
+                id="story-vision",
+                title="Story Vision",
+                content="A fair tactile mystery follows hinge wear, pigment, light, and shadow; preserve each resident's independent future.",
+            ),
+            CanvasItem(
+                id="room-at-four",
+                title="The Room at Four",
+                content="Inez sees the screen's changed arrangement and asks, 'May I look at the hinge?'",
+            ),
+            CanvasItem(
+                id="mara-pale-seam",
+                title="A Softer Light",
+                content="Mara tests her repair in afternoon light; the seam holds for now, while future use remains open.",
+            ),
+            CanvasItem(
+                id="tomas-sharp-flight",
+                title="The Branch in Shadow",
+                content="Tomas practices making a paper bird's shadow meet the painted branch for his own pleasure.",
+            ),
+        ],
+        positions={
+            "story-vision": CanvasPosition(x=0, y=0),
+            "room-at-four": CanvasPosition(x=1, y=0),
+            "mara-pale-seam": CanvasPosition(x=2, y=0),
+            "tomas-sharp-flight": CanvasPosition(x=3, y=0),
+        },
+    )
+    manifest = build_literary_source_manifest(
+        canvas,
+        expected_revision=20,
+        item_ids=[item.id for item in canvas.items],
+        scope="book",
+    )
+    persist_literary_source(root, workspace_id, manifest)
+    accepted = [
+        AcceptedMilestoneReference(
+            milestone_id="story_identity",
+            revision=RevisionRef(artifact_id="identity", revision=1),
+            fingerprint="identity-v1",
+        ),
+        AcceptedMilestoneReference(
+            milestone_id="whole_story_structure",
+            revision=RevisionRef(artifact_id="structure", revision=1),
+            fingerprint="structure-v1",
+        ),
+    ]
+    evidence = {
+        "room-at-four": "May I look at the hinge?",
+        "mara-pale-seam": "Mara tests her repair in afternoon light; the seam holds for now, while future use remains open.",
+        "tomas-sharp-flight": "Tomas practices making a paper bird's shadow meet the painted branch for his own pleasure.",
+        "story-vision": "preserve each resident's independent future.",
+    }
+    chapters = tuple(
+        OutlineChapter(
+            chapter_index=index,
+            role=role,
+            purpose=purpose,
+            character_pressure=pressure,
+            reader_after=reader_after,
+            source_item_id=item_id,
+            source_evidence=evidence[item_id],
+            source_interpretation=interpretation,
+            proposed_developments=(development,),
+        )
+        for index, role, purpose, pressure, reader_after, item_id, interpretation, development in (
+            (1, "A changed view becomes a question", "Inez notices the changed screen and asks to inspect its hinge.", "Inez asks without accusation.", "The trace establishes movement, not a hand.", "room-at-four", "The request begins inquiry without naming a responsible person.", "Inez can compare what visible wear supports."),
+            (2, "A seam passes its test", "Mara tests the repair in afternoon light on her own terms.", "Mara decides what counts as a sufficient repair.", "Her repair succeeds locally while future use remains open.", "mara-pale-seam", "The source presents a complete repair accomplishment apart from Inez's inquiry.", "The repair may encounter later use without becoming a clue service."),
+            (3, "The shadow finds its branch", "Tomas refines a paper bird's shadow for the pleasure of exact visual craft.", "Tomas chooses whether to alter the paper or wait for the light.", "The image depends on conditions without proving who moved the screen.", "tomas-sharp-flight", "Tomas's experiment is a distinct artistic purpose.", "His craft may continue independently of the investigation."),
+            (4, "Recognition leaves futures open", "Inez develops an account that preserves the residents' separate uses and the unresolved arrangement.", "Inez distinguishes explanation from accusation.", "The screen has several worthwhile possible arrangements.", "story-vision", "The author asks to preserve independent futures and leave the final arrangement open.", "Recognition can clarify use without fixing one permanent arrangement."),
+        )
+    )
+    proposal = OutlineProposal(
+        proposal_id="outline:light-behind-fold:1",
+        title="The Light Behind the Fold",
+        source_refs=("story_identity", "whole_story_structure", "studio-source:story-vision"),
+        chapters=chapters,
+        source_manifest_sha256=manifest.manifest_sha256,
+        accepted_inputs_fingerprint=accepted_milestone_fingerprint(accepted),
+    )
+    session = SessionEnvelope.new(
+        workspace_id,
+        "mystery",
+        "A fair tactile mystery where hinge wear, light, and shadow clarify use without accusation.",
+    ).model_copy(
+        update={
+            "accepted_milestones": accepted,
+            "continuation": ContinuationState(outline_proposal=proposal, outline_accepted=True),
+        }
+    )
+    BeginnerSessionStore(root, workspace_id).create(session)
+    return workspace_id
+
+
 def test_chapter_n_plan_uses_only_its_accepted_studio_source_division(tmp_path: Path) -> None:
     root = tmp_path / "project"
     _project(root)
@@ -320,6 +420,63 @@ def test_chapter_n_plan_uses_only_its_accepted_studio_source_division(tmp_path: 
     assert '"purpose": "Purpose 2"' in scene_request.user
     assert '"purpose": "Purpose 1"' not in scene_request.user
     assert "not accepted native Chapter content" in scene_request.user
+
+
+def test_chapter_n_plan_uses_its_source_derived_outline_entry_and_exact_item(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    workspace_id = _source_derived_workspace(root)
+
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="chapter-two-source-derived-plan", workspace_id=workspace_id
+    )
+    request = load_host_agent_request(prepared.request_path)
+    assert "A Softer Light" in request.user
+    assert "Mara tests her repair in afternoon light" in request.user
+    assert "A seam passes its test" in request.user
+    assert "A changed view becomes a question" not in request.user
+    assert "Tomas practices making a paper bird" not in request.user
+    assert "source_kind: source_derived_outline" in request.user
+    assert "not accepted native Chapter events or facts" in request.system
+
+    completed = complete_chapter_plan(
+        root,
+        2,
+        command_id=prepared.command_id,
+        response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+    )
+    accepted = accept_chapter_plan(
+        root,
+        2,
+        candidate_id=completed.candidate_id,
+        command_id="accept-chapter-two-source-derived-plan",
+    )
+    provenance = yaml.safe_load(accepted.canonical_outline_path.read_text(encoding="utf-8"))["source_provenance"]
+    assert provenance["studio_source_context"]["source_kind"] == "source_derived_outline"
+    assert provenance["studio_source_context"]["source_item_id"] == "mara-pale-seam"
+
+
+def test_chapter_n_source_derived_plan_refuses_changed_source_evidence(tmp_path: Path) -> None:
+    root = tmp_path / "project"
+    _project(root)
+    workspace_id = _source_derived_workspace(root)
+    prepared = prepare_chapter_plan(
+        root, 2, command_id="chapter-two-source-derived-stale", workspace_id=workspace_id
+    )
+    request = load_host_agent_request(prepared.request_path)
+
+    source_path = root / ".auteur" / "beginner" / "workspaces" / workspace_id / "literary-source.json"
+    source = json.loads(source_path.read_text(encoding="utf-8"))
+    source["items"][2]["canvas_item"]["content"] += " Mara changes her mind about the repair."
+    source_path.write_text(json.dumps(source, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="source changed"):
+        complete_chapter_plan(
+            root,
+            2,
+            command_id=prepared.command_id,
+            response_payload=build_host_agent_response(request, _chapter_two_plan()).model_dump(),
+        )
 
 
 def test_source_free_chapter_n_planning_ignores_optional_workspace_identity(tmp_path: Path) -> None:
