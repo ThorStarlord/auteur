@@ -1,0 +1,35 @@
+book_expression_id: book_01:expression_v001
+book_id: book_01
+revision: 1
+authority: derived
+lifecycle: proposed
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+  position: 4
+book_owned_content:
+  title: The Light Behind the Fold
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 2
+dependencies: *id001
+created_at: '2026-12-16T18:01:51.730422+00:00'

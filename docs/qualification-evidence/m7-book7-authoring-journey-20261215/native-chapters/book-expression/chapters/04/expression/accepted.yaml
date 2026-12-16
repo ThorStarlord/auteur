@@ -1,0 +1,32 @@
+artifact_id: chapter_04:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_04
+  revision: 1
+  content_hash: sha256:88db22c79345fb2e646807c60bdadea3693bf42f0964fbfa6b5d7c0bcedaa4ae
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/04/final.md
+  exists: true
+  content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+  sha256: b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+  title: '# What the Mark Could Say'
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_04
+  kind: accepted_chapter_prose
+content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-16T18:01:50.439618+00:00'
+accepted_by: simulated-author-disposable-book7

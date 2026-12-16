@@ -37,7 +37,7 @@ This is a separate disposable Project exercise of the Book 7 source. It preserve
 
 The exact disposable Project owner records are preserved in [project-state](project-state/), including its selected literary-source manifest, Beginner workspace session and command receipts, source-derived Outline request/response, Chapter plans, generation requests and responses, Chapter critic requests/responses, acceptance journal, native Chapter files, and retained Blueprint/Identity artifacts. `MANIFEST.json` records SHA-256 and byte length for every copied file. Lock files were omitted. This is a copy of the temporary Project state; it does not promote any decision into canonical narrative history.
 
-The source-derived Outline belongs to the Beginner workspace. The Project Blueprint remains a separate artifact with its original 25-Chapter estimate; it was not silently rewritten to match the Outline. No native Book Expression or Book reconciliation was created.
+The source-derived Outline belongs to the Beginner workspace. The Project Blueprint remains a separate artifact with its original 25-Chapter estimate; it was not silently rewritten to match the Outline. After this original Chapter archive was prepared, a separate disposable Project copy composed a fresh, proposed four-Chapter Book Expression and exercised the existing Book inspection and Chapter-routing owners. The exact derived Book, its four accepted Chapter Expressions and the unresolved punctuation-review outcomes are preserved in [the Book Expression record](book-expression/README.md). The Book remains proposed and unaccepted; this does not complete the Book or establish canonical narrative state.
 
 ## Artistic development and evidence limits
 
@@ -47,4 +47,4 @@ Chapter 4 compares Inez's recorded views and hinge observations. It distinguishe
 
 A fresh Python process reopened the Project at session version 22, reloaded the exact source manifest, and found all four accepted final Chapters. The SHA-256 values above match the copied prose.
 
-This exercise did not assemble or accept Book Expression, reconcile an edited Book manuscript, qualify the whole product, or establish canonical narrative state.
+The later exercise assembled, but did not accept, Book Expression. Its Chapter 1 punctuation-only external edit routed to Chapter reconciliation and remained unresolved because the accepted-prose-derived expression had no Scene markers. No Book or Chapter candidate was published. The whole product was not qualified, and no canonical narrative state was established.
