@@ -9,137 +9,206 @@
     {
       "path": "chapter-01/candidate.md",
       "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
-      "bytes": 9195
+      "bytes": 9195,
+      "source_run_sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "source_run_bytes": 9195
     },
     {
       "path": "chapter-01/candidate-metadata.json",
-      "sha256": "2329b2e64fb35846a7cc5961834ef73d413e34702cf4d9825a88c1196c935db8",
-      "bytes": 1039
+      "sha256": "8822f1f947baa4125eeb084f973d0611aa1876468b8070e8bab5167e49fba860",
+      "bytes": 1018,
+      "source_run_sha256": "2329b2e64fb35846a7cc5961834ef73d413e34702cf4d9825a88c1196c935db8",
+      "source_run_bytes": 1039
     },
     {
       "path": "chapter-01/validation.json",
-      "sha256": "d1bccacbc16b7213014dde770d54b1dfe4f286c4d213abbd97519437b7155329",
-      "bytes": 83
+      "sha256": "b930e5e610da03dcf4e105961994e4f2b023f24647536cbdcb395f08911307d2",
+      "bytes": 78,
+      "source_run_sha256": "d1bccacbc16b7213014dde770d54b1dfe4f286c4d213abbd97519437b7155329",
+      "source_run_bytes": 83
     },
     {
       "path": "chapter-01/accepted-prose.md",
       "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
-      "bytes": 9195
+      "bytes": 9195,
+      "source_run_sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "source_run_bytes": 9195
     },
     {
       "path": "chapter-01/accepted-expression.md",
       "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
-      "bytes": 9195
+      "bytes": 9195,
+      "source_run_sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "source_run_bytes": 9195
     },
     {
       "path": "chapter-01/accepted-expression.yaml",
-      "sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
-      "bytes": 1054
+      "sha256": "b41a1ba472f0a3b2fd2fdf64132a058a527aa3cf7056427b3e69a2e4a15612b6",
+      "bytes": 1022,
+      "source_run_sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
+      "source_run_bytes": 1054
     },
     {
       "path": "chapter-01/expression-pointer.yaml",
-      "sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
-      "bytes": 1054
+      "sha256": "b41a1ba472f0a3b2fd2fdf64132a058a527aa3cf7056427b3e69a2e4a15612b6",
+      "bytes": 1022,
+      "source_run_sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
+      "source_run_bytes": 1054
     },
     {
       "path": "chapter-01/review-request.json",
-      "sha256": "f40180c85adac47db65e4963b9b9fedd298d20de9bcaa9a88ae18b284ed7f452",
-      "bytes": 87714
+      "sha256": "c665360829d73a5aca70828ab604f9ca05fe0c911489dbae8f5a7ace7f2bd2b1",
+      "bytes": 87647,
+      "source_run_sha256": "f40180c85adac47db65e4963b9b9fedd298d20de9bcaa9a88ae18b284ed7f452",
+      "source_run_bytes": 87714
     },
     {
       "path": "chapter-01/review-response.json",
-      "sha256": "62db4912cbba9d63445e53d4e3de5aa135db7950342b4942e62e44327b36b9a1",
-      "bytes": 960
+      "sha256": "03e0b4ab242355b14bc4feaed43a45b1320bd75dd03cef5d3fc78b9b612ef49a",
+      "bytes": 948,
+      "source_run_sha256": "62db4912cbba9d63445e53d4e3de5aa135db7950342b4942e62e44327b36b9a1",
+      "source_run_bytes": 960
     },
     {
       "path": "chapter-02/candidate.md",
       "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
-      "bytes": 7348
+      "bytes": 7348,
+      "source_run_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "source_run_bytes": 7348
     },
     {
       "path": "chapter-02/candidate-metadata.json",
-      "sha256": "d5e85ef721cff52524c6c0eef3dfefcf7b00a89fbc943964383b9c7df90cb919",
-      "bytes": 1039
+      "sha256": "e1b2464b0746acacdffb3160a5514702e0128eba93a470fe5a952cb5f0fbb329",
+      "bytes": 1018,
+      "source_run_sha256": "d5e85ef721cff52524c6c0eef3dfefcf7b00a89fbc943964383b9c7df90cb919",
+      "source_run_bytes": 1039
     },
     {
       "path": "chapter-02/validation.json",
-      "sha256": "7d129ad85b3e9b2d1ccd9f757626abac84ae9312f6c1a70d6b48490b15ab75ab",
-      "bytes": 83
+      "sha256": "a919475dd7b71e7ff0820078edbf30f6a250113cf6cda56f0a2f827cf2a37665",
+      "bytes": 78,
+      "source_run_sha256": "7d129ad85b3e9b2d1ccd9f757626abac84ae9312f6c1a70d6b48490b15ab75ab",
+      "source_run_bytes": 83
     },
     {
       "path": "chapter-02/accepted-prose.md",
       "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
-      "bytes": 7348
+      "bytes": 7348,
+      "source_run_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "source_run_bytes": 7348
     },
     {
       "path": "chapter-02/accepted-expression.md",
       "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
-      "bytes": 7348
+      "bytes": 7348,
+      "source_run_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "source_run_bytes": 7348
     },
     {
       "path": "chapter-02/accepted-expression.yaml",
-      "sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
-      "bytes": 1079
+      "sha256": "62ba76b620da4ebb9899a7379f564d9452fc6b76915355d85511cf01263e5bc2",
+      "bytes": 1047,
+      "source_run_sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
+      "source_run_bytes": 1079
     },
     {
       "path": "chapter-02/expression-pointer.yaml",
-      "sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
-      "bytes": 1079
+      "sha256": "62ba76b620da4ebb9899a7379f564d9452fc6b76915355d85511cf01263e5bc2",
+      "bytes": 1047,
+      "source_run_sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
+      "source_run_bytes": 1079
     },
     {
       "path": "chapter-02/review-request.json",
-      "sha256": "aa139f918028c42492704d10244c97beb2629b8e56cd0ae072d6bd5597ff24a2",
-      "bytes": 73525
+      "sha256": "9dde5c1ba6a9ba33de964e32c342a178aba1fd3dbaec35b370e6fa0ac5995d4f",
+      "bytes": 73458,
+      "source_run_sha256": "aa139f918028c42492704d10244c97beb2629b8e56cd0ae072d6bd5597ff24a2",
+      "source_run_bytes": 73525
     },
     {
       "path": "chapter-02/review-response.json",
-      "sha256": "72715cc616adf37ce94f21976d2369118b63560bec7fd026fb2d278dfea07174",
-      "bytes": 960
+      "sha256": "492ce4d83cdc00fa0be5e1eed6cdc37ff4bdc0f4ceaf027bfa0a6256bc977af3",
+      "bytes": 948,
+      "source_run_sha256": "72715cc616adf37ce94f21976d2369118b63560bec7fd026fb2d278dfea07174",
+      "source_run_bytes": 960
     },
     {
       "path": "book/book_v003.md",
-      "sha256": "c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb",
-      "bytes": 27353
+      "sha256": "fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b",
+      "bytes": 26970,
+      "source_run_sha256": "c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb",
+      "source_run_bytes": 27353
     },
     {
       "path": "book/book_v003.yaml",
-      "sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
-      "bytes": 1287
+      "sha256": "43747e502b04da0dc014fcdd5c1bc132d3a72210586f6cc9e3d4996fad565c65",
+      "bytes": 1250,
+      "source_run_sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
+      "source_run_bytes": 1287
     },
     {
       "path": "book/accepted.yaml",
-      "sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
-      "bytes": 1287
+      "sha256": "43747e502b04da0dc014fcdd5c1bc132d3a72210586f6cc9e3d4996fad565c65",
+      "bytes": 1250,
+      "source_run_sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
+      "source_run_bytes": 1287
     },
     {
       "path": "book/structure.yaml",
-      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7",
-      "bytes": 85
+      "sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503",
+      "bytes": 79,
+      "source_run_sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7",
+      "source_run_bytes": 85
     },
     {
       "path": "book/reconciliation-inspection.yaml",
-      "sha256": "1b799a0a68bd795b5b43beae056289f1395d5d6701732c45bb14dc0d69b88268",
-      "bytes": 22126
+      "sha256": "09fa182f09334300dd803626a9cdd904a33deb947b07c94c424e813b7bb7ea3c",
+      "bytes": 21838,
+      "source_run_sha256": "1b799a0a68bd795b5b43beae056289f1395d5d6701732c45bb14dc0d69b88268",
+      "source_run_bytes": 22126
     },
     {
       "path": "book/reconciliation-routing.yaml",
-      "sha256": "f1a00b92a8d4eb7ce6d4fb37b1e396a505c470ef2dc1881a709327855542c738",
-      "bytes": 665
+      "sha256": "8780291cca06663e40fd5f40e8dc6aaddce910df890b328c3000228ffd34b453",
+      "bytes": 650,
+      "source_run_sha256": "f1a00b92a8d4eb7ce6d4fb37b1e396a505c470ef2dc1881a709327855542c738",
+      "source_run_bytes": 665
     },
     {
       "path": "chapter-acceptance-history/bible.json",
-      "sha256": "4f8df62caa045c98ce149f7f90884e8438d779bd7134a6000929ff42b371c664",
-      "bytes": 2831
+      "sha256": "7fbbc617bf4f81b7472f920ec597e78c665765d64866e44b8702ed2cdc587c4e",
+      "bytes": 2762,
+      "source_run_sha256": "4f8df62caa045c98ce149f7f90884e8438d779bd7134a6000929ff42b371c664",
+      "source_run_bytes": 2831
     },
     {
       "path": "README.md",
-      "sha256": "bf43fe9a9e3cfda361d18ee656f755d6aff14b4624b5fdc2f803267cbad0a536",
-      "bytes": 3104
+      "sha256": "aff137b34d116bd5b18af782f1e615523c6709428f6c8264fac0ae0f8156ca06",
+      "bytes": 4192,
+      "source_run_sha256": "0c174d38de755f31f08dcfa4040893b4ccb90b0dd62eb34ad8c2b65e9b61c52f",
+      "source_run_bytes": 3751
     },
     {
       "path": "run-report.json",
-      "sha256": "789302cf9a6737af4ec5a2158c69b4ed533c3d77b524ffb81d831f52b69be9db",
-      "bytes": 5418
+      "sha256": "e5859ba14b56a3551226e5a6cad3717455b64a847dce12e1daf15ba70a686782",
+      "bytes": 6803,
+      "source_run_sha256": "e5859ba14b56a3551226e5a6cad3717455b64a847dce12e1daf15ba70a686782",
+      "source_run_bytes": 6803
+    },
+    {
+      "path": "exports/book.html",
+      "sha256": "2cb5ee5e32fba81076ac4cba259457f62830f3e2f397316fde8005e2b11ddd8a",
+      "bytes": 29626,
+      "source_run_sha256": "2cb5ee5e32fba81076ac4cba259457f62830f3e2f397316fde8005e2b11ddd8a",
+      "source_run_bytes": 29626
+    },
+    {
+      "path": "exports/book.epub",
+      "sha256": "4c07d64e46741593cbed4a60f9a6216bb91e3c08a75c9115bf1ca2e82e43f7eb",
+      "bytes": 32947,
+      "source_run_sha256": "4c07d64e46741593cbed4a60f9a6216bb91e3c08a75c9115bf1ca2e82e43f7eb",
+      "source_run_bytes": 32947
     }
-  ]
+  ],
+  "hash_scope": "sha256 and bytes describe retained repository files after text newline normalization. source_run_sha256 and source_run_bytes retain the original disposable-run artifact measurements."
 }
