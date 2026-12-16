@@ -1,0 +1,867 @@
+{
+  "source_snapshot": "disposable Auteur Project used for the-light-fold",
+  "line_endings": "Text artifact CRLF normalized to LF in archive; source hashes are retained for exact comparison.",
+  "files": [
+    {
+      "path": ".auteur/acceptance/journal.json",
+      "source_bytes": 2142,
+      "source_sha256": "843aef06b21bc5deaadd0bb13709d8e2db1889cea0539f00e9791824a9ef8ffb",
+      "archive_bytes": 2088,
+      "archive_sha256": "dec0a5365809063e4b454fd3ab09a11a273c4b765e8c2b5415e7426aa7204326"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/7e710694ceb8a561779095b74f8e35973fc1d88709be14e0f8fad2a53218a012/request.json",
+      "source_bytes": 54317,
+      "source_sha256": "a2b71ddea2714a4ab80f08f37f5a0b32378c40af9b50e08f4359b395caf68eb6",
+      "archive_bytes": 54250,
+      "archive_sha256": "961425586025678182402bfe073d8d56250145cafda485b48862dadbb44e9b04"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/7e710694ceb8a561779095b74f8e35973fc1d88709be14e0f8fad2a53218a012/response.json",
+      "source_bytes": 1287,
+      "source_sha256": "f3b4f75dfc1e78f8a18d753d5acb54697b194901530a0666cd0af4cb35d8b30d",
+      "archive_bytes": 1275,
+      "archive_sha256": "d342228c12a59da4b7194908c9447c86e97c2c13fda3009b54f379c6ad780855"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/c8ae280573c0c9e9fbad53c729c5dfed5963eae0ef1dc725a22b628ed3afe2d4/request.json",
+      "source_bytes": 72181,
+      "source_sha256": "75243da281effd3b8fccaa660031676ddd32940d0e240e69a930e43a9841b8ff",
+      "archive_bytes": 72114,
+      "archive_sha256": "97d66ae19bf2f6acf5e5c01a84fa476f6e5ea2028d7a331bd560258332b66728"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/c8ae280573c0c9e9fbad53c729c5dfed5963eae0ef1dc725a22b628ed3afe2d4/response.json",
+      "source_bytes": 1345,
+      "source_sha256": "7b79306dcd20c2e5197a040e16e6ee6a8dce3e65ae18cfdb42525f69425f855b",
+      "archive_bytes": 1333,
+      "archive_sha256": "aee36af1ffaf4e79763e44e72307e9b901a0656e2d35ff9fdaafa5552677d405"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/ca6ac6b0a6f175b5ccf13a2f46a97517b5fe24cf0410a4b7d7f3043541f3a7f8/request.json",
+      "source_bytes": 85925,
+      "source_sha256": "0fc22c4fe58528adac1ad8e784b3a4dcc04d8fa7b4d26251ecbfc3d5bad08ce1",
+      "archive_bytes": 85858,
+      "archive_sha256": "45229389b3e7ec72d44cc5e5f58f3c48ec7a2e68a0aedf0e97951b3d76a8b784"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/ca6ac6b0a6f175b5ccf13a2f46a97517b5fe24cf0410a4b7d7f3043541f3a7f8/response.json",
+      "source_bytes": 1338,
+      "source_sha256": "196895271ad2df153f005fb2d22142493c45f7ab31cc4cefe8efcdc64d3b3501",
+      "archive_bytes": 1326,
+      "archive_sha256": "f170c914637667d2c5595f1fbaf520b77245f66efad14de4eebd30b728c790be"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/cce1f278a24951bb58c92c511bdba25c097b0ed2d5f9b714256c3447faa4a444/request.json",
+      "source_bytes": 56052,
+      "source_sha256": "eba1b44d306687f8c39071c3d2f79260eaa545090b7c14752e0530fbfa93b229",
+      "archive_bytes": 55985,
+      "archive_sha256": "6ad1bb182e9617af0a38301e62b4ff8521ca3b6a9e00ed9f5bf54a1bca9bae0f"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/eb7976101f34a1eb1a6117850f5d467efb0b6739a91e81101692f78ba4000011/request.json",
+      "source_bytes": 55832,
+      "source_sha256": "b7befbda8ee7994790db742f2f5d7076e09cc32fb804c26a4b0f116684f27145",
+      "archive_bytes": 55765,
+      "archive_sha256": "8a63473c2ed9e8dfe0877b5603df912d06abd0be847cc35db667123beb9f9541"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/eb7976101f34a1eb1a6117850f5d467efb0b6739a91e81101692f78ba4000011/response.json",
+      "source_bytes": 1287,
+      "source_sha256": "aad5398bf7b65b370af6e112692042c17c7fcd5c70f5eac68f71575e47011aee",
+      "archive_bytes": 1275,
+      "archive_sha256": "9349dece1f9eb6cfaa59230c474347014ce7a9d3dd18b51196c4d954225bc0f0"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/f647db75a29a4df447b0de21c32f38a4e3ef839ac322f494614414d90a259da0/request.json",
+      "source_bytes": 86160,
+      "source_sha256": "ba833521c98d5d3d40b78db6c155197fd3333859302ee89764c6d5e9574a4581",
+      "archive_bytes": 86093,
+      "archive_sha256": "cf25aa5115a6cdc2e9db223cf8501209288b4385e6e5dfd923a128517b8a5d79"
+    },
+    {
+      "path": ".auteur/beginner/chapter-reviews/f647db75a29a4df447b0de21c32f38a4e3ef839ac322f494614414d90a259da0/response.json",
+      "source_bytes": 1802,
+      "source_sha256": "3ae816eade0fb29fb5bbca704b406e122245fe9d65a9ba2a361d931519921348",
+      "archive_bytes": 1790,
+      "archive_sha256": "9b6a49d36a3989feaf6c56066b46be125b9e8053570f9d347a5d974161b5b440"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-draft.receipt.json",
+      "source_bytes": 13523,
+      "source_sha256": "163ec4f4063bb6e2264318826b9c95bc3b6fcec785d775b2db9586bcc5a1c35c",
+      "archive_bytes": 13426,
+      "archive_sha256": "0e5c4580e285a3eb60eadadb18e5892885375197d0df55b45151d15eba0f4604"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-draft.request.json",
+      "source_bytes": 23092,
+      "source_sha256": "4ed5efb72f5fcc97bb4e53a08f184c40c45c24704251d1ddabfc4de180fa0712",
+      "archive_bytes": 23078,
+      "archive_sha256": "8f262ceb678088618bc655409f0f68412d806a9323863c3962a695196abbacf4"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-draft.response.json",
+      "source_bytes": 9590,
+      "source_sha256": "99b6ad603f68aa525c7e73675b739cf936b575a78bac5d62459ac367d7c2e794",
+      "archive_bytes": 9578,
+      "archive_sha256": "15f9909a141f6e2f9ea23cbdadc0e6ecf2c6d4875564d19dafd1dde793ca4381"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-focused-revision.receipt.json",
+      "source_bytes": 1385,
+      "source_sha256": "cf9f2ab1bd557307a770e4439ea47d31cfc0aec80fce133dcb7950c6e286db4e",
+      "archive_bytes": 1368,
+      "archive_sha256": "9709ca5943c2272252bd8a05be8d449338cc458a3775eba13785b75877fccd9d"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-focused-revision.request.json",
+      "source_bytes": 45145,
+      "source_sha256": "f9485d58d0551967709466a990e1403daf5bed6c3f64ed6460051bf4dd851268",
+      "archive_bytes": 45131,
+      "archive_sha256": "0b2ea7c593947738079de206728be411fd955024fe009f1196ad7a71f5fa2df7"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-01/book7-chapter-1-focused-revision.response.json",
+      "source_bytes": 9567,
+      "source_sha256": "5a4e4b561afc5254cf21203dda905054c0083f6793dcc3d97267f3dd40e4c5fb",
+      "archive_bytes": 9555,
+      "archive_sha256": "beba9ecf0e8c91755d3e0b9c4ef14788adf7432cd39d5d31037e14cd4da7a7ae"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-02/book7-chapter-2-draft.receipt.json",
+      "source_bytes": 762,
+      "source_sha256": "4b084fa834bcc0a4d6bde045c56aebf1828e052aff1f5d2df64b6979a58a1eb9",
+      "archive_bytes": 747,
+      "archive_sha256": "1509b37f137976e0b84f283f19c209e6e0eee6b09cb99eaa3c2b38e43ec0d2fa"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-02/book7-chapter-2-draft.request.json",
+      "source_bytes": 43711,
+      "source_sha256": "4698cdac234fb106d04b691032b71f7bc938b28a9843e3f986afd8bb626b81e9",
+      "archive_bytes": 43697,
+      "archive_sha256": "1aa75ff5d74941d63d48611e2461be1c11cccfc8eae2f75f3cd6a5c6e109d5f9"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-02/book7-chapter-2-draft.response.json",
+      "source_bytes": 7725,
+      "source_sha256": "d1e6a3881f114797ded4463bd08cf0326435a157f5f6af97b04a9d463cc85d3d",
+      "archive_bytes": 7713,
+      "archive_sha256": "cd8af0bbf5943cf5f1f2d71812574df4e75853f96b71d63c163859b9a359355f"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-ch3-tomas-revision-v2-agent.receipt.json",
+      "source_bytes": 1988,
+      "source_sha256": "927d7dcfab66ab783f16b34783230d0ecc2689f3cb75975d78c654dc7ac682e4",
+      "archive_bytes": 1971,
+      "archive_sha256": "fc44d4f0db4ba9a5616e2fe02da3eaeffdb5b0ba395ed90d5b1e34e67aa567f7"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-ch3-tomas-revision-v2-agent.request.json",
+      "source_bytes": 38343,
+      "source_sha256": "b152813954cb79ca583b4303483d3fb0ea4410938ac5bf460fcee3c8f82645e3",
+      "archive_bytes": 38329,
+      "archive_sha256": "b7968054631a016fd79c7ef3bb8a9515a1b6ecbc80c40ae35496c28100eb224e"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-ch3-tomas-revision-v2-agent.response.json",
+      "source_bytes": 5419,
+      "source_sha256": "75545fdf1483d456bcb84f81d64e67997aa38e7c4edb62bcf0dc66763deec9eb",
+      "archive_bytes": 5407,
+      "archive_sha256": "e218a7e9552c42c7db97e249e8100312fe40f774419cb9c50b68baa3c5864972"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-chapter-3-draft.receipt.json",
+      "source_bytes": 762,
+      "source_sha256": "00d13cbfe20a4977597599b6fc5f5627370565af52462bb0b41d6cda22acc206",
+      "archive_bytes": 747,
+      "archive_sha256": "73e6b8c40bac9fe2bb53baa8395d0a1ef27ddad90dd6956b72a71de4f9eeca4f"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-chapter-3-draft.request.json",
+      "source_bytes": 49713,
+      "source_sha256": "2feb117df36955df0d018a13fa8069a549533ebf5bcb4f0734f3eec37b7ae480",
+      "archive_bytes": 49699,
+      "archive_sha256": "620a023a1d36dda98cf9231641935f559c465529eba9cc2987e5007b91bea4f7"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-chapter-3-draft.response.json",
+      "source_bytes": 5465,
+      "source_sha256": "2bb720d41e695db64091869355ef1a1aa626ef7442c03466effa1c87836cb036",
+      "archive_bytes": 5453,
+      "archive_sha256": "d10ec6d5d1d73048f262490f28c53a701790bcfd77130d11f53705ee72ee212c"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-chapter-3-tomas-realization-revision-v2.receipt.json",
+      "source_bytes": 1714,
+      "source_sha256": "9378c211a3bb5c7d921513bb7e3cafd5a1aa3c976105c8acf89f50d430d7b7fd",
+      "archive_bytes": 1703,
+      "archive_sha256": "29a82fb3f73cdb56e7606500e1577017f12a90ad5f7543dc67e993a144591919"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-03/book7-chapter-3-tomas-realization-revision-v2.request.json",
+      "source_bytes": 38390,
+      "source_sha256": "99cfcab846d895547eb35b7935ae7dd4ca0682c51ec31260fc34312404bd1c71",
+      "archive_bytes": 38376,
+      "archive_sha256": "369a5d0123e80426be7857e65c71b91fd8f1914ca677c57b6f1d07f24647dde5"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-04/book7-ch4-open-futures-draft.receipt.json",
+      "source_bytes": 1564,
+      "source_sha256": "daf84e263e3f64aaec20b2080ff0626c3053b5752b552fe8ded73b59c4bef5a0",
+      "archive_bytes": 1548,
+      "archive_sha256": "b46dd208d01d0f15a547ae8e6b4143022fe76d51eb10fa07abab0513214ff29b"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-04/book7-ch4-open-futures-draft.request.json",
+      "source_bytes": 37957,
+      "source_sha256": "9056ea82520eec685ad9fa0d2d82934caaa322a9ae4c96fa5e11fbb81fa55967",
+      "archive_bytes": 37943,
+      "archive_sha256": "2a4d50151ab6bf9df68b2e745c0fec382b9210385c4f06d4241c97e753157745"
+    },
+    {
+      "path": ".auteur/beginner/chapter_generation/chapter-04/book7-ch4-open-futures-draft.response.json",
+      "source_bytes": 5238,
+      "source_sha256": "169f8d93538071bd320497090381b6c838e9cd42b9eaa5945550e67af0287eea",
+      "archive_bytes": 5226,
+      "archive_sha256": "3c82017159d065943e749e7cc9e998c3d89a4c20f30898b60b341f5dcb23b43c"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-02/book7-chapter-2-plan.candidate.yaml",
+      "source_bytes": 11426,
+      "source_sha256": "260da327c716da5ef28887c6034028abd35a072e57b64afe974ce25f5288d795",
+      "archive_bytes": 11426,
+      "archive_sha256": "260da327c716da5ef28887c6034028abd35a072e57b64afe974ce25f5288d795"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-02/book7-chapter-2-plan.receipt.json",
+      "source_bytes": 1406,
+      "source_sha256": "f1e2b22365f59ca194760ece4ba8795ada41115c324042dbf6dae878b2f19bea",
+      "archive_bytes": 1380,
+      "archive_sha256": "d34e3c8e9e974f1d126de259723f704f81defaca2c8274cd2d7624ad9411d0d8"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-02/book7-chapter-2-plan.request.json",
+      "source_bytes": 27685,
+      "source_sha256": "22a551a57a723cd9ab7961a90d2ac04dac2cc56077f1255e2cd04aa91bb1337d",
+      "archive_bytes": 27665,
+      "archive_sha256": "b0520915f1a92807d7ff7d599cba0f2b889c2fc12fc9483a7d3be06e7c3f4662"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-02/book7-chapter-2-plan.response.json",
+      "source_bytes": 3941,
+      "source_sha256": "cf5015c673de459995d5de9da52c7f374f24474854f0123abc57a431904fbc2f",
+      "archive_bytes": 3929,
+      "archive_sha256": "9e23b24eb1c7bfbefe6693d867f10e539b74fa570eabdbe2062b258731db773d"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.candidate.yaml",
+      "source_bytes": 9197,
+      "source_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c",
+      "archive_bytes": 9197,
+      "archive_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.receipt.json",
+      "source_bytes": 1464,
+      "source_sha256": "f59c6d9ce4efafa86f344810f93a7cde9f3fc170fc6299b3059d47407109f880",
+      "archive_bytes": 1436,
+      "archive_sha256": "015e56b42be3f49191ba53329e53ca16af5fd22e7c09958a13aeb972003ece37"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.request.json",
+      "source_bytes": 34182,
+      "source_sha256": "f70bfe6938acd02961165d7e3f8901937aada03ea21235025a909c56da58372c",
+      "archive_bytes": 34162,
+      "archive_sha256": "7300376ec7c1f63ec9b9e1f57d56f9e03ff836c98b7196c965d883d79ebfeda0"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.response.json",
+      "source_bytes": 3627,
+      "source_sha256": "5270aa240136ea76227441171383dbaf53516f66b89736da597da5a14fc15c9d",
+      "archive_bytes": 3615,
+      "archive_sha256": "d35e595ef4048c2dd4871c296aef84c371188e36348bf2ce6177a810ff0f3f7d"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.candidate.yaml",
+      "source_bytes": 8596,
+      "source_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661",
+      "archive_bytes": 8596,
+      "archive_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.receipt.json",
+      "source_bytes": 1553,
+      "source_sha256": "34ae3151414b07d6bc482681be5bcf56ec391de6cf6df2f76c2c21455ed6baf0",
+      "archive_bytes": 1523,
+      "archive_sha256": "dcc2a5788f64283148cf6bf49a5c6b0a444058a4e4cc133b120b5b235e55afad"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.request.json",
+      "source_bytes": 26781,
+      "source_sha256": "077bfaa6204290edf9b27b8191478e1015aa688460e48d8d795b6003119c8456",
+      "archive_bytes": 26761,
+      "archive_sha256": "860205974688eda95477ce85b452f8c766cf55ce8e0c38809a6175ad19d5a2f0"
+    },
+    {
+      "path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.response.json",
+      "source_bytes": 5033,
+      "source_sha256": "457c956202a7ad7e8192bc1afe9b3e5f523f9316cdaeb6366607ba7c05f8cf33",
+      "archive_bytes": 5021,
+      "archive_sha256": "8657fb48c1fd5b19d76586a926594e6af98a600eab199a6db33faa2ccbb3e49c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/book7-source-outline-live-complete.json",
+      "source_bytes": 839,
+      "source_sha256": "572e2fdf8e84905e3797a4dd21ac1a401029ad5b32244bae6f75b2b25ec17685",
+      "archive_bytes": 839,
+      "archive_sha256": "572e2fdf8e84905e3797a4dd21ac1a401029ad5b32244bae6f75b2b25ec17685"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/complete-source-reading.json",
+      "source_bytes": 888,
+      "source_sha256": "62f8439fcfc451b07dbbd6d075a0a116590578cbea1166b19435544c63a1c04c",
+      "archive_bytes": 888,
+      "archive_sha256": "62f8439fcfc451b07dbbd6d075a0a116590578cbea1166b19435544c63a1c04c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/create-book7.json",
+      "source_bytes": 611,
+      "source_sha256": "9914e3c1446261182f9bc21cc9321e57d3a87e6287041126bee7e376793a7959",
+      "archive_bytes": 611,
+      "archive_sha256": "9914e3c1446261182f9bc21cc9321e57d3a87e6287041126bee7e376793a7959"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-accept-structure.json",
+      "source_bytes": 1165,
+      "source_sha256": "58e9146916d5273dbb382ddec5ead2af198c6ac39654dc129d9e73bdc1bd561f",
+      "archive_bytes": 1165,
+      "archive_sha256": "58e9146916d5273dbb382ddec5ead2af198c6ac39654dc129d9e73bdc1bd561f"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-choice-0.json",
+      "source_bytes": 494,
+      "source_sha256": "82a237c2a06c2c5fd1dee434c67d76c61608c015d81b87ff46d252267692b2d6",
+      "archive_bytes": 494,
+      "archive_sha256": "82a237c2a06c2c5fd1dee434c67d76c61608c015d81b87ff46d252267692b2d6"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-choice-1.json",
+      "source_bytes": 483,
+      "source_sha256": "ef5f6b4e5def67fc757a2ab74249c79ceb597eeb2f452eb0eb3a4fa88d051ede",
+      "archive_bytes": 483,
+      "archive_sha256": "ef5f6b4e5def67fc757a2ab74249c79ceb597eeb2f452eb0eb3a4fa88d051ede"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-choice-2.json",
+      "source_bytes": 507,
+      "source_sha256": "2eb0c6299f15ba11c2f77a3e49a13a85bf17b318ac299ad2784fe175c5eb65e9",
+      "archive_bytes": 507,
+      "archive_sha256": "2eb0c6299f15ba11c2f77a3e49a13a85bf17b318ac299ad2784fe175c5eb65e9"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-continue-0.json",
+      "source_bytes": 435,
+      "source_sha256": "c722ed343f8084e63cce702882ec8772d401fb03e12962ff10e2a8893025664e",
+      "archive_bytes": 435,
+      "archive_sha256": "c722ed343f8084e63cce702882ec8772d401fb03e12962ff10e2a8893025664e"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-continue-1.json",
+      "source_bytes": 435,
+      "source_sha256": "f7fc63578f79faf9399e5e02a0d86acc934902c13eaa593d9079c069ad7e5674",
+      "archive_bytes": 435,
+      "archive_sha256": "f7fc63578f79faf9399e5e02a0d86acc934902c13eaa593d9079c069ad7e5674"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-continue-2.json",
+      "source_bytes": 435,
+      "source_sha256": "21e545f1a82180c04caf6a17af45bc69829e89773beee49fdbf6319c988e8d5c",
+      "archive_bytes": 435,
+      "archive_sha256": "21e545f1a82180c04caf6a17af45bc69829e89773beee49fdbf6319c988e8d5c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-draft-handoff-book7.json",
+      "source_bytes": 353,
+      "source_sha256": "c398df6f6d1c7b81c4627ab9ce205762b72ef55297c04d559180b934c9301733",
+      "archive_bytes": 353,
+      "archive_sha256": "c398df6f6d1c7b81c4627ab9ce205762b72ef55297c04d559180b934c9301733"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-proposes-book7-outline.json",
+      "source_bytes": 321,
+      "source_sha256": "2b13ddd88d9479ba84a9ed1e9b949e3a1a840ea0154afd12b9f616cd63acc360",
+      "archive_bytes": 321,
+      "archive_sha256": "2b13ddd88d9479ba84a9ed1e9b949e3a1a840ea0154afd12b9f616cd63acc360"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/sim-author-review-structure.json",
+      "source_bytes": 1781,
+      "source_sha256": "df858a5c7c2fa733aec9dbf6f223e4b25cb75dd674615b98b4ac52a08595c94b",
+      "archive_bytes": 1781,
+      "archive_sha256": "df858a5c7c2fa733aec9dbf6f223e4b25cb75dd674615b98b4ac52a08595c94b"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-accepts-book7-chapter-1-plan.json",
+      "source_bytes": 366,
+      "source_sha256": "a7153d86b48500ea6064e257debd561a5b44ddc170ae8525614ea7f1309a0f7d",
+      "archive_bytes": 366,
+      "archive_sha256": "a7153d86b48500ea6064e257debd561a5b44ddc170ae8525614ea7f1309a0f7d"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-accepts-book7-direction.json",
+      "source_bytes": 1014,
+      "source_sha256": "4d409e7d6f916ba13beaa82d01748ca4f09794b4caae7f4cdfe3ddf1cfd9d850",
+      "archive_bytes": 1014,
+      "archive_sha256": "4d409e7d6f916ba13beaa82d01748ca4f09794b4caae7f4cdfe3ddf1cfd9d850"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-accepts-book7-identity.json",
+      "source_bytes": 19551,
+      "source_sha256": "63d7dfdfdba8a1543965ffcb198779a09cef6052f09203773701bb3d543ac330",
+      "archive_bytes": 19551,
+      "archive_sha256": "63d7dfdfdba8a1543965ffcb198779a09cef6052f09203773701bb3d543ac330"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-accepts-book7-outline.json",
+      "source_bytes": 354,
+      "source_sha256": "9a4440e59a23b909292a5cc31bcf090d4748e11785f4ab43e21c4a456de28dcf",
+      "archive_bytes": 354,
+      "archive_sha256": "9a4440e59a23b909292a5cc31bcf090d4748e11785f4ab43e21c4a456de28dcf"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-accepts-book7-scenes.json",
+      "source_bytes": 357,
+      "source_sha256": "f67c2f68bf0120db1148f87aefc6d9d7f93ea2867ed82dcde3929d47a92ba8b8",
+      "archive_bytes": 357,
+      "archive_sha256": "f67c2f68bf0120db1148f87aefc6d9d7f93ea2867ed82dcde3929d47a92ba8b8"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-plans-book7-chapter-1.json",
+      "source_bytes": 360,
+      "source_sha256": "022d3fafbfd517faf46f3e306dff6154755b083d9b4cbd434a7dda1a6022c3a2",
+      "archive_bytes": 360,
+      "archive_sha256": "022d3fafbfd517faf46f3e306dff6154755b083d9b4cbd434a7dda1a6022c3a2"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-proposes-book7-scenes.json",
+      "source_bytes": 359,
+      "source_sha256": "767638958d9d795e6d3bed1e90f716b776d94b0508ea5cdbaeae554a8de50b65",
+      "archive_bytes": 359,
+      "archive_sha256": "767638958d9d795e6d3bed1e90f716b776d94b0508ea5cdbaeae554a8de50b65"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-refines-book7-outline.json",
+      "source_bytes": 354,
+      "source_sha256": "e189d82b97f56852bcc53f329887f1d1ed54d3f507facbc34c11b6581147bf59",
+      "archive_bytes": 354,
+      "archive_sha256": "e189d82b97f56852bcc53f329887f1d1ed54d3f507facbc34c11b6581147bf59"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-seeds-book7-blueprint.json",
+      "source_bytes": 524,
+      "source_sha256": "4c9e69e1648c118717319ea0ace6c5f9e76c371187af6f4c0d957077bd82465d",
+      "archive_bytes": 524,
+      "archive_sha256": "4c9e69e1648c118717319ea0ace6c5f9e76c371187af6f4c0d957077bd82465d"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/simulated-author-selects-book7-direction.json",
+      "source_bytes": 411,
+      "source_sha256": "faf1b952ba1dace371981825992889b0a6b1c0f633a6b59be43aac087c66f062",
+      "archive_bytes": 411,
+      "archive_sha256": "faf1b952ba1dace371981825992889b0a6b1c0f633a6b59be43aac087c66f062"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/commands/source-discovery.json",
+      "source_bytes": 993,
+      "source_sha256": "a8a62c975c78c3f98955cf95cde39d598433106e2a4d4628ef342b9971b20c03",
+      "archive_bytes": 993,
+      "archive_sha256": "a8a62c975c78c3f98955cf95cde39d598433106e2a4d4628ef342b9971b20c03"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/discovery/host_agent/latest_request.json",
+      "source_bytes": 94,
+      "source_sha256": "62d51966054e4c5bf4972bc3113ea1e87d96d9fca2f6ec9cb16b12b906003985",
+      "archive_bytes": 91,
+      "archive_sha256": "f7751c39b6a70a843477d75fa7b2bfb4b70088c0a74a9944c04286993aecb78c"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/discovery/host_agent/requests/62394b9926f38973ed491d3857913814fbe67cbaaa34f39c0c8258c98098d1d8/request.json",
+      "source_bytes": 60160,
+      "source_sha256": "71dd63136332069c750ca1d555917182495c383b6a8b04dc407ee1f4e3829674",
+      "archive_bytes": 58789,
+      "archive_sha256": "dfab5ccec7fc15af72db2226562e0a4acbb5a6c09b9712f94502e92215863780"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/discovery/host_agent/requests/62394b9926f38973ed491d3857913814fbe67cbaaa34f39c0c8258c98098d1d8/response.json",
+      "source_bytes": 10187,
+      "source_sha256": "fa5222482c848666ae93bddab2257146e2034ac0fcda60afbfee0603ce030a31",
+      "archive_bytes": 10175,
+      "archive_sha256": "131259fcb9fc3d79a87d8d7a5ff83da63a09ba7619d7c426b45dfe4e5863dc69"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/discovery/host_agent/requests/62394b9926f38973ed491d3857913814fbe67cbaaa34f39c0c8258c98098d1d8/result.json",
+      "source_bytes": 13442,
+      "source_sha256": "adbbdea6bed2144a9169599b76aa8a4e1b5711a193e901ae68a7590eaf3851d0",
+      "archive_bytes": 13168,
+      "archive_sha256": "da8a69f424b88c4b55264202ca761cb253445a186497afa746e4c7d7a4d5defd"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/journey.json",
+      "source_bytes": 1378,
+      "source_sha256": "b8343176250eaa20b9fc7f3e1906f5657771a123663eecb850284ccfc51d0369",
+      "archive_bytes": 1378,
+      "archive_sha256": "b8343176250eaa20b9fc7f3e1906f5657771a123663eecb850284ccfc51d0369"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/literary-source.json",
+      "source_bytes": 17709,
+      "source_sha256": "0a664c58df3c640d06e96b5b01c1ab09ab8f04b7791eeadfa20a98460767eaad",
+      "archive_bytes": 17594,
+      "archive_sha256": "32430d1abe495de30f64b454e04f6de329653c07a6b44870c6846a433468ed5e"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/outline/host_agent/latest_request.json",
+      "source_bytes": 94,
+      "source_sha256": "5bf67a2e587ca2b1004f2ac305a8a6084894f71112603f5b36389fb863920f7f",
+      "archive_bytes": 91,
+      "archive_sha256": "6aa573198bd0f61f44f23535d5c60ba3fcb79881aa9149d0741946bd26fcb607"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/outline/host_agent/requests/5cac66d3ae4bd4296585d8697ef8c38ccc78c1bf203298825b1540d432851e1f/request.json",
+      "source_bytes": 28768,
+      "source_sha256": "7c7d8a85606b96484fc90917dbde2156db1be952429c59e07d58a8162042b08d",
+      "archive_bytes": 28541,
+      "archive_sha256": "3bcd4f37c18dff2b9f6eebc19404284b40904347545c6b38f2ad9059d5de8524"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/outline/host_agent/requests/5cac66d3ae4bd4296585d8697ef8c38ccc78c1bf203298825b1540d432851e1f/response.json",
+      "source_bytes": 6523,
+      "source_sha256": "576954aa24f01d0eebffb6ec1541a2727c3354975ad94b865e1ac9bb14c9db13",
+      "archive_bytes": 6511,
+      "archive_sha256": "606a68d34d9b27d3d431b7780d3696ef867333783ce571b736e8f2a78935e6dd"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/outline/host_agent/requests/5cac66d3ae4bd4296585d8697ef8c38ccc78c1bf203298825b1540d432851e1f/result.json",
+      "source_bytes": 7665,
+      "source_sha256": "a7ada14bdc4df4ad16bdeb3ec3cbe1ccda368e137b51d6fb8be8d82a8113eac2",
+      "archive_bytes": 7520,
+      "archive_sha256": "1af3831f8c7fa18571da70be322bc94ed48eec60a605907ed2fac4532ff3c2f2"
+    },
+    {
+      "path": ".auteur/beginner/workspaces/the-light-fold/session.json",
+      "source_bytes": 40980,
+      "source_sha256": "4634c1ca35b333d822908bc29b65ce810fb54b3bdd04e6b92459c4eb60a3427c",
+      "archive_bytes": 40980,
+      "archive_sha256": "4634c1ca35b333d822908bc29b65ce810fb54b3bdd04e6b92459c4eb60a3427c"
+    },
+    {
+      "path": ".auteur/state/artifacts/chapter_02.yaml",
+      "source_bytes": 2028,
+      "source_sha256": "3530e604b6939ecefa4e6f259b129f7dbb3900e3cc1334e6f8127f6db081235c",
+      "archive_bytes": 1954,
+      "archive_sha256": "3d9b19b34b86375669f5128d853f3e67e56188e8ca0067d08ef44388ccf05f64"
+    },
+    {
+      "path": ".auteur/state/artifacts/chapter_03.yaml",
+      "source_bytes": 2028,
+      "source_sha256": "f6ecb01eeffe99f433d368854816bd4d262ce9e4dfa43cd02af5596469c88be2",
+      "archive_bytes": 1954,
+      "archive_sha256": "494ba9cf64504a37b337f71ba320fafe15e100423df732d93a857fcf7a7753df"
+    },
+    {
+      "path": ".auteur/state/artifacts/chapter_04.yaml",
+      "source_bytes": 2024,
+      "source_sha256": "cdab0b36d2a4701152a74ac930b82ff6d0773bf9c3ab9d0f84fe64d7d4196c04",
+      "archive_bytes": 1950,
+      "archive_sha256": "388a4db3de043bcdc3e0dd72ae8feba8376385b64f8a561949a8c204e71bc10a"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/chapter_02/000001.yaml",
+      "source_bytes": 2028,
+      "source_sha256": "3530e604b6939ecefa4e6f259b129f7dbb3900e3cc1334e6f8127f6db081235c",
+      "archive_bytes": 1954,
+      "archive_sha256": "3d9b19b34b86375669f5128d853f3e67e56188e8ca0067d08ef44388ccf05f64"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/chapter_03/000001.yaml",
+      "source_bytes": 2028,
+      "source_sha256": "f6ecb01eeffe99f433d368854816bd4d262ce9e4dfa43cd02af5596469c88be2",
+      "archive_bytes": 1954,
+      "archive_sha256": "494ba9cf64504a37b337f71ba320fafe15e100423df732d93a857fcf7a7753df"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/chapter_04/000001.yaml",
+      "source_bytes": 2024,
+      "source_sha256": "cdab0b36d2a4701152a74ac930b82ff6d0773bf9c3ab9d0f84fe64d7d4196c04",
+      "archive_bytes": 1950,
+      "archive_sha256": "388a4db3de043bcdc3e0dd72ae8feba8376385b64f8a561949a8c204e71bc10a"
+    },
+    {
+      "path": ".auteur/state/artifacts/revisions/story_identity/000001.yaml",
+      "source_bytes": 472,
+      "source_sha256": "ca4ad809646f74655dbf51d8620fc84b36df3ff9cc7e5e86abaad9ffd7f20869",
+      "archive_bytes": 457,
+      "archive_sha256": "31fd3dcd1d37425e6596490f67421241096e6bac22cbf50364bc6bb6e9278c02"
+    },
+    {
+      "path": ".auteur/state/artifacts/story_identity.yaml",
+      "source_bytes": 472,
+      "source_sha256": "ca4ad809646f74655dbf51d8620fc84b36df3ff9cc7e5e86abaad9ffd7f20869",
+      "archive_bytes": 457,
+      "archive_sha256": "31fd3dcd1d37425e6596490f67421241096e6bac22cbf50364bc6bb6e9278c02"
+    },
+    {
+      "path": "bible.json",
+      "source_bytes": 1747,
+      "source_sha256": "91c272624328546b266cba5f3ce5e0607842c404fa5a877a14a9493261c3c611",
+      "archive_bytes": 1702,
+      "archive_sha256": "59bd0fd25ba2ad1d03f28ef085ebc47d5d045fef6b249b97feba93ab6b4e7fb4"
+    },
+    {
+      "path": "blueprint.yaml",
+      "source_bytes": 11474,
+      "source_sha256": "ab73eb84ec144e772b164a67b2af40a638e250372c25f4d1b6514c6176b3b30c",
+      "archive_bytes": 11166,
+      "archive_sha256": "f4a393265ec452c4012e267f2a25aabd6f39c7dbb68c00f0e642067e6fc25e35"
+    },
+    {
+      "path": "chapters/01/draft_v1.md",
+      "source_bytes": 8972,
+      "source_sha256": "23b6f75fddda1417e5864be079bdf10d1386351a5cc98995ae977ea1bb678d99",
+      "archive_bytes": 8972,
+      "archive_sha256": "23b6f75fddda1417e5864be079bdf10d1386351a5cc98995ae977ea1bb678d99"
+    },
+    {
+      "path": "chapters/01/draft_v1.meta.json",
+      "source_bytes": 1258,
+      "source_sha256": "127bcfbccd2d371e34f91c84c243c4f5f561078b8743455eb706eb079671b0a7",
+      "archive_bytes": 1236,
+      "archive_sha256": "6d50c71c303a73459b37594fe0c99c937d0d3dc25e414eb530920620ba5c16a0"
+    },
+    {
+      "path": "chapters/01/draft_v2.md",
+      "source_bytes": 8925,
+      "source_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+      "archive_bytes": 8925,
+      "archive_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "chapters/01/draft_v2.meta.json",
+      "source_bytes": 1312,
+      "source_sha256": "c9613e946d7de3a26659eeae0b46a742fb79ee68735597a4a178cb7f9bb88915",
+      "archive_bytes": 1289,
+      "archive_sha256": "dbb31def219a6a038dd6bffcb40ec7098fa7f92cb8ece90302754db5c653371d"
+    },
+    {
+      "path": "chapters/01/final.md",
+      "source_bytes": 8925,
+      "source_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+      "archive_bytes": 8925,
+      "archive_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "chapters/01/outline.yaml",
+      "source_bytes": 12274,
+      "source_sha256": "9ca18fa521a74ef3804bf4179a1abed4f518a6fb575bb6dfdcf09e3dfae1f48a",
+      "archive_bytes": 12274,
+      "archive_sha256": "9ca18fa521a74ef3804bf4179a1abed4f518a6fb575bb6dfdcf09e3dfae1f48a"
+    },
+    {
+      "path": "chapters/01/scenes/scene_01_01.yaml",
+      "source_bytes": 2180,
+      "source_sha256": "099827b47fdc316c841b91ff9179eb141497fee43dee9b3a9a62d009eedca1dd",
+      "archive_bytes": 2180,
+      "archive_sha256": "099827b47fdc316c841b91ff9179eb141497fee43dee9b3a9a62d009eedca1dd"
+    },
+    {
+      "path": "chapters/01/validation_v1.json",
+      "source_bytes": 1046,
+      "source_sha256": "f9128a703c06249b9051fdc22d5fbd3b38ccdfc46663827df066d2b4197a7420",
+      "archive_bytes": 1026,
+      "archive_sha256": "2b458e705dc13046a560a6fe336cde4b735ee4376db04db287bf3b0be7d1aec2"
+    },
+    {
+      "path": "chapters/01/validation_v2.json",
+      "source_bytes": 516,
+      "source_sha256": "43729815ae7e6c5f613edfe3b8ec7bf6872c4e7549b3ef264a533cb9a4fdd655",
+      "archive_bytes": 503,
+      "archive_sha256": "00bc1dbabe3e70cb4f993d5d759aff3e8ae99a88d1b0cd1ba2d3a1a7101b1d81"
+    },
+    {
+      "path": "chapters/02/draft_v1.md",
+      "source_bytes": 7171,
+      "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+      "archive_bytes": 7171,
+      "archive_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "path": "chapters/02/draft_v1.meta.json",
+      "source_bytes": 1258,
+      "source_sha256": "e4f31da182a14f241a14bd74b433d07db43f07d14837e910782770a2613bf579",
+      "archive_bytes": 1236,
+      "archive_sha256": "fa4baeffa59fc663ef055a83d397ff675ced2a3bb8a2ab089ccfe17f6740939a"
+    },
+    {
+      "path": "chapters/02/final.md",
+      "source_bytes": 7171,
+      "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+      "archive_bytes": 7171,
+      "archive_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "path": "chapters/02/outline.yaml",
+      "source_bytes": 11426,
+      "source_sha256": "260da327c716da5ef28887c6034028abd35a072e57b64afe974ce25f5288d795",
+      "archive_bytes": 11426,
+      "archive_sha256": "260da327c716da5ef28887c6034028abd35a072e57b64afe974ce25f5288d795"
+    },
+    {
+      "path": "chapters/02/scenes/scene_02_01.yaml",
+      "source_bytes": 11244,
+      "source_sha256": "269230351f816fbeeab45308a352cf174154ba9e14415a34e4210bd3b342c587",
+      "archive_bytes": 11244,
+      "archive_sha256": "269230351f816fbeeab45308a352cf174154ba9e14415a34e4210bd3b342c587"
+    },
+    {
+      "path": "chapters/02/scenes/scene_02_02.yaml",
+      "source_bytes": 11370,
+      "source_sha256": "88cc8a75ccaf75ff209c61b2c39bf35c182c7dc6814f850bdffdb10dd0e3ad54",
+      "archive_bytes": 11370,
+      "archive_sha256": "88cc8a75ccaf75ff209c61b2c39bf35c182c7dc6814f850bdffdb10dd0e3ad54"
+    },
+    {
+      "path": "chapters/02/validation_v1.json",
+      "source_bytes": 523,
+      "source_sha256": "f7c46ea42ef4339cb488034a7ede631eb7fda25c931318b7fcb3c32e765dbdbd",
+      "archive_bytes": 510,
+      "archive_sha256": "87af48f35a1f163817a35664c6c47a52993f77b2c26ed5792280c15875ebd7d6"
+    },
+    {
+      "path": "chapters/03/draft_v1.md",
+      "source_bytes": 4953,
+      "source_sha256": "25c95baeef0c651bede59230f2a7dcdcf0f3a8a627f32d4cad12db6cd1e19bf1",
+      "archive_bytes": 4953,
+      "archive_sha256": "25c95baeef0c651bede59230f2a7dcdcf0f3a8a627f32d4cad12db6cd1e19bf1"
+    },
+    {
+      "path": "chapters/03/draft_v1.meta.json",
+      "source_bytes": 780,
+      "source_sha256": "2191a80c18f0be3f5ff1a13f308a60232d23137d07da78ebdb6dedd0b5d8805a",
+      "archive_bytes": 766,
+      "archive_sha256": "2b9135b3aed1537a5e13cfc7f36a664131fad5039f50adc250c7aa3a2d35ac18"
+    },
+    {
+      "path": "chapters/03/draft_v2.md",
+      "source_bytes": 4913,
+      "source_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
+      "archive_bytes": 4913,
+      "archive_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+    },
+    {
+      "path": "chapters/03/draft_v2.meta.json",
+      "source_bytes": 1257,
+      "source_sha256": "489aef74433898e3951093114cb8cce7a3ba80ca3b2be82c1238d880a8e6fb97",
+      "archive_bytes": 1234,
+      "archive_sha256": "b479c259f192c9fd220bb06646c7794eb03d974c14fb667538aebe75ffd241be"
+    },
+    {
+      "path": "chapters/03/final.md",
+      "source_bytes": 4913,
+      "source_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
+      "archive_bytes": 4913,
+      "archive_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+    },
+    {
+      "path": "chapters/03/outline.yaml",
+      "source_bytes": 9197,
+      "source_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c",
+      "archive_bytes": 9197,
+      "archive_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c"
+    },
+    {
+      "path": "chapters/03/scenes/scene_03_01.yaml",
+      "source_bytes": 9017,
+      "source_sha256": "06566101706a29bb452c888375b951e33bb1d573cc8f4421906bf4eedbabf83c",
+      "archive_bytes": 9017,
+      "archive_sha256": "06566101706a29bb452c888375b951e33bb1d573cc8f4421906bf4eedbabf83c"
+    },
+    {
+      "path": "chapters/03/scenes/scene_03_02.yaml",
+      "source_bytes": 9130,
+      "source_sha256": "e1c9e4f35c798d4ffa8c5084e8462d518d5acc3cba114acf9f4b8926e36e7831",
+      "archive_bytes": 9130,
+      "archive_sha256": "e1c9e4f35c798d4ffa8c5084e8462d518d5acc3cba114acf9f4b8926e36e7831"
+    },
+    {
+      "path": "chapters/03/validation_v2.json",
+      "source_bytes": 513,
+      "source_sha256": "4002a66f3650324fc37ecf2e1f60f45b36a3540077b7f4d7547b6f18905df249",
+      "archive_bytes": 500,
+      "archive_sha256": "6dbfaf5bd5f7d97ad910d470673a0298ce7c076c055c538473606289e2601831"
+    },
+    {
+      "path": "chapters/04/draft_v1.md",
+      "source_bytes": 4730,
+      "source_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+      "archive_bytes": 4730,
+      "archive_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+    },
+    {
+      "path": "chapters/04/draft_v1.meta.json",
+      "source_bytes": 1209,
+      "source_sha256": "ddca849c3b33b4248bdd7a78e7834c6f4da261d75ee46a55c1e16bb670dc9c45",
+      "archive_bytes": 1187,
+      "archive_sha256": "476ac6207e8639e3d1b7daee19477d7781655c19340ed8127bfdef61a4397e81"
+    },
+    {
+      "path": "chapters/04/final.md",
+      "source_bytes": 4730,
+      "source_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+      "archive_bytes": 4730,
+      "archive_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+    },
+    {
+      "path": "chapters/04/outline.yaml",
+      "source_bytes": 8596,
+      "source_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661",
+      "archive_bytes": 8596,
+      "archive_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661"
+    },
+    {
+      "path": "chapters/04/scenes/compare-the-records.yaml",
+      "source_bytes": 6011,
+      "source_sha256": "105dd667472eb20bc812e9ff700fcbd360561d5f1bddcab4f1175db1b844e23c",
+      "archive_bytes": 6011,
+      "archive_sha256": "105dd667472eb20bc812e9ff700fcbd360561d5f1bddcab4f1175db1b844e23c"
+    },
+    {
+      "path": "chapters/04/scenes/leave-the-arrangement-open.yaml",
+      "source_bytes": 6054,
+      "source_sha256": "94eb36211f4055c3953f72e4279787ab604068dcb17ce611d0e2d173dd20db34",
+      "archive_bytes": 6054,
+      "archive_sha256": "94eb36211f4055c3953f72e4279787ab604068dcb17ce611d0e2d173dd20db34"
+    },
+    {
+      "path": "chapters/04/scenes/trace-and-use.yaml",
+      "source_bytes": 6083,
+      "source_sha256": "7def1e11b67bb916e4349486ec1cfa0f178cc80b109192092ff385c1237f42ca",
+      "archive_bytes": 6083,
+      "archive_sha256": "7def1e11b67bb916e4349486ec1cfa0f178cc80b109192092ff385c1237f42ca"
+    },
+    {
+      "path": "chapters/04/validation_v1.json",
+      "source_bytes": 513,
+      "source_sha256": "97403efcbdaffbeb6dc7c4f7df90c39777a5dab300a9edd3b68b7c3dcd09881a",
+      "archive_bytes": 500,
+      "archive_sha256": "001ebfae15ffea88d8972eec6eda88b95856ce53c38a05a8840cf559d8b8b49d"
+    },
+    {
+      "path": "story_identity.yaml",
+      "source_bytes": 6682,
+      "source_sha256": "531b479a53328e04624f80c82d70024603982c0675e4e3c923b32bf713329728",
+      "archive_bytes": 6521,
+      "archive_sha256": "b63e6aedd0a289a1ce4ba7a570a1509a5e2edec04baff7e12789a981690724b8"
+    }
+  ]
+}

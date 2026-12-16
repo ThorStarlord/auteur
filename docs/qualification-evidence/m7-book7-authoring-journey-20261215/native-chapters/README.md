@@ -33,6 +33,12 @@ This is a separate disposable Project exercise of the Book 7 source. It preserve
 - Chapter 4 draft: request ID chapter-04-book7-ch4-open-futures-draft:71585f3be03ca6cf; request SHA-256 71585f3be03ca6cfc3e37b7aa3225ab3639c3763ab08d71db5d97f97aa0dc130.
 - Chapter 4 critic: request SHA-256 7e710694ceb8a561779095b74f8e35973fc1d88709be14e0f8fad2a53218a012.
 
+## Retained native Project state
+
+The exact disposable Project owner records are preserved in [project-state](project-state/), including its selected literary-source manifest, Beginner workspace session and command receipts, source-derived Outline request/response, Chapter plans, generation requests and responses, Chapter critic requests/responses, acceptance journal, native Chapter files, and retained Blueprint/Identity artifacts. `MANIFEST.json` records SHA-256 and byte length for every copied file. Lock files were omitted. This is a copy of the temporary Project state; it does not promote any decision into canonical narrative history.
+
+The source-derived Outline belongs to the Beginner workspace. The Project Blueprint remains a separate artifact with its original 25-Chapter estimate; it was not silently rewritten to match the Outline. No native Book Expression or Book reconciliation was created.
+
 ## Artistic development and evidence limits
 
 Chapter 3 develops Tomas's paper-bird craft as an independent visual pursuit. A focused revision clarifies that it occurs the following afternoon, removes Inez's note about Tomas's private experiment, and makes the shadow briefly bank across the painted river into the fork. An independent reader found the continuity and privacy corrections sound.
