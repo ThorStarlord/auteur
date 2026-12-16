@@ -2000,10 +2000,10 @@
     if (freshRecommendedShape) {
       state.currentCardId = null;
       question.textContent = "Recommended story shape";
-      $("card-position").textContent = "Auteur can choose sensible mystery defaults for you";
+      $("card-position").textContent = "Auteur can offer a recommended story shape";
       optionsBox.innerHTML =
         '<div class="recommended-shape">' +
-        '<p><strong>Start with Auteur\'s recommended pacing, clue distribution, and revelation style.</strong></p>' +
+        '<p><strong>Start with Auteur\'s recommended pacing, reversal, and resolution.</strong></p>' +
         '<p>You can customize each craft decision instead if you already know what you want.</p>' +
         '<div class="surface-actions">' +
         '<button id="use-recommended-story-shape" type="button" class="continue-button">Use recommended story shape</button>' +

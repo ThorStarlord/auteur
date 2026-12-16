@@ -464,6 +464,10 @@ def test_browser_defaults_structure_to_one_recommended_story_shape_action():
     assert "Use recommended story shape" in js
     assert "Customize story shape" in js
     assert 'entry.stage === "story_structure"' in js
+    assert "Auteur can offer a recommended story shape" in js
+    assert "recommended pacing, reversal, and resolution" in js
+    assert "mystery defaults" not in js
+    assert "clue distribution" not in js
     # The full card-by-card path remains present after customization.
     assert 'input[name="decision-option"]' in js
     assert "sendSelect(input.value)" in js
