@@ -1,0 +1,28 @@
+{
+  "status": "accepted",
+  "chapter_index": 3,
+  "command_id": "book7-chapter-3-plan",
+  "workspace_id": "the-light-fold",
+  "candidate_id": "book7-chapter-3-plan",
+  "request_id": "chapter-03-plan-book7-chapter-3-plan:60ff62d55d550849",
+  "request_sha256": "60ff62d55d5508490a3e9fe6867ef8707bb6bad2f1f115e9ee4742341c25d192",
+  "source_fingerprint": "41a39cb095523b4e8480526991047f6cbefe206548e650507f9e6e8a9115d3b5",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-03/book7-chapter-3-plan.candidate.yaml",
+  "candidate_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c",
+  "response_sha256": "cd413ba9c8390c5e17c256442e94bbd0abbc8aabaf61ca073a2c93dde6005aca",
+  "acceptance_command_id": "simulated-author-accepts-book7-chapter-3-plan",
+  "accepted_artifact_id": "chapter_03",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:7d812eb75c053062d2c0d4c744f732dab0a937bb195a7dc3bef910706715200d",
+  "accepted_content_sha256": "087b3f16f63d6e8829fe43d30da5300474debd3c740a80302976da156cb3b13c"
+}

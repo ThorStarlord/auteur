@@ -1,0 +1,321 @@
+{
+  "request_sha256": "f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226",
+  "source_sha256": "2f89ff936b4c92d6b7111397836ac8c7aa3f8d5048bf9e6acd516fb6a9e4e7eb",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "The painted folding screen serves as both an ordinary light filter and Tomas's shadow surface. Mara's ceramic repair and Tomas's private paper-bird craft are separate, worthwhile uses; the opening shows them briefly coexisting. Inez's physical inquiry remains distinct. Let the material show if later arrangements conflict, and leave the object's future open.",
+    "nodes": [
+      {
+        "id": "curiosity",
+        "title": "Tactile curiosity",
+        "category": "reader_experience",
+        "summary": "A familiar object becomes investigable through hinge, paint, reflected light and displaced shadow, with enough access for the reader to revise an ordinary first explanation.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "mystery",
+        "title": "Fair-play community mystery",
+        "category": "genre",
+        "summary": "Apply Mystery's fair-access, reader-participation and question-separation lenses; decline suspect-pool, crime and high-stakes defaults that contradict this no-culprit intimate direction.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "mystery",
+            "section": "audience_promises",
+            "item_id": "participation",
+            "role": "adapt",
+            "application": "Show each relevant trace before Inez infers from it so readers can test a plausible account alongside her.",
+            "tradeoff": "Full access limits last-minute surprise; interest must come from how familiar details acquire a new relation."
+          },
+          {
+            "pack_id": "mystery",
+            "section": "core_conventions",
+            "item_id": "fair_access",
+            "role": "adapt",
+            "application": "Make the decisive hinge or pigment observation visible during ordinary use before reconstruction depends on it.",
+            "tradeoff": "The clue must be legible without making neighbors perform evidence or turning Inez into a forensic authority."
+          }
+        ]
+      },
+      {
+        "id": "screen-engine",
+        "title": "The screen as a record of use",
+        "category": "engine",
+        "summary": "Inez follows hinge wear, pigment, light and panel position to infer only what the visible material supports about changed use. The source currently shows a smooth pale crescent at one hinge and an unexpected zigzag arrangement; any additional trace must be developed and shown before it bears inference. No mark alone assigns a hand, date, exact sequence or private reason. Separately, the painted surface receives Tomas's shadow practice; it is not evidence of who moved the screen.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "inez-thread",
+        "title": "Inez tests her reading",
+        "category": "thread",
+        "summary": "Inez continues her attention to evidence. She can make a bounded account of how the screen's use changed while distinguishing that from an unsupported claim about who moved it, when, or for what private reason. Her inquiry need not decide the screen's future arrangement.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "mara-purpose",
+        "title": "Mara's independent purpose",
+        "category": "thread",
+        "summary": "Mara repairs chipped ceramics so useful objects can return to daily use. The screen softens west-window glare for close work. Her purpose is worthwhile without an audience and remains a working author decision in the disposable Book.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "tomas-purpose",
+        "title": "Tomas's independent purpose",
+        "category": "thread",
+        "summary": "Tomas privately explores paper-bird shadows across the screen's painted reeds, enjoying the exact moment a shadow's beak meets a painted branch. He tests cut, distance and angle as visual craft, not for a public performance. His purpose remains distinct from Mara's repair and Inez's inquiry.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "separate-questions",
+        "title": "History before future arrangement",
+        "category": "structure",
+        "summary": "Resolve what the visible traces support about changed configuration and use, while leaving exact private motives and a long-term arrangement unsettled. The answer to the past must not settle the future or force consensus.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "mystery",
+            "section": "core_conventions",
+            "item_id": "questions_plural",
+            "role": "adapt",
+            "application": "Separate the central physical question from intentionally open private motives and long-term stewardship.",
+            "tradeoff": "The bounded answer still needs to feel complete."
+          }
+        ]
+      },
+      {
+        "id": "recognition",
+        "title": "Recognition without accusation",
+        "category": "trope",
+        "summary": "A relation among established and, where later authored, clearly shown physical traces can make changed use intelligible to Inez and the reader. It may establish that panels were used in more than one configuration, but does not by itself establish actor, date or complete sequence. Keep the recognition vivid through visible material relations rather than technical explanation or an accusation.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "mystery",
+            "section": "scene_functions",
+            "item_id": "recognition_scene",
+            "role": "adapt",
+            "application": "Let the reader understand the changed arrangement with Inez from evidence already shown.",
+            "tradeoff": "Avoid explanatory dialogue that repeats what the visual recognition already accomplished."
+          }
+        ]
+      },
+      {
+        "id": "open-futures",
+        "title": "More than one useful arrangement",
+        "category": "theme",
+        "summary": "The screen's painted river can remain meaningful while its light-filtering and shadow-making uses continue. Any future arrangement should be discovered through the characters' real activities, not assumed to force a contest or consensus.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "trace-to-answer",
+        "source": "screen-engine",
+        "target": "recognition",
+        "function": "Visible material traces enable a bounded inference."
+      },
+      {
+        "id": "answer-opens-future",
+        "source": "recognition",
+        "target": "separate-questions",
+        "function": "Physical understanding separates stewardship from blame."
+      },
+      {
+        "id": "mara-complicates-restoration",
+        "source": "mara-purpose",
+        "target": "open-futures",
+        "function": "An independent useful configuration complicates restoration to one former display."
+      },
+      {
+        "id": "tomas-remains-independent",
+        "source": "tomas-purpose",
+        "target": "open-futures",
+        "function": "A different purpose prevents one use from becoming the obvious solution."
+      },
+      {
+        "id": "reader-tests",
+        "source": "curiosity",
+        "target": "screen-engine",
+        "function": "Readers see traces before inference rather than only at the reveal."
+      }
+    ],
+    "phases": [
+      {
+        "id": "familiar-absence",
+        "title": "The familiar image is absent",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "curiosity",
+        "aesthetic": "Late light makes surfaces and gaps perceptible without making light a magical clue.",
+        "narrative_function": "The existing opening remains a quiet, ordinary moment: Mara repairs a saucer and Tomas tests a paper-bird shadow while the screen stands unexpectedly in a zigzag.",
+        "transition": "Do not rewrite the scene or infer their whole ambitions from it; a physical discrepancy, not an accusation, opens Inez's question.",
+        "parallel_with": []
+      },
+      {
+        "id": "independent-purposes",
+        "title": "Two needs remain distinct",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "supporting"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "interest, then recognition of a real tradeoff",
+        "aesthetic": "The same painted screen filters the western light for one task and receives the other task's shadow; allow the image and changing light to connect the activities without making them a joint performance.",
+        "narrative_function": "Show Mara's repair and Tomas's paper-shadow practice as distinct ordinary activities; the opening already allows them to coexist briefly. Do not imply their needs are categorically incompatible. Let later material reveal any actual cost in a specific light or arrangement without making either person's use wrong.",
+        "transition": "Each activity gives the screen a different practical and visual use; Inez's bounded inquiry proceeds separately.",
+        "parallel_with": []
+      },
+      {
+        "id": "rival-accounts",
+        "title": "The surfaces discriminate",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "participatory uncertainty",
+        "aesthetic": "Return to a visible hinge, pigment or shadow mark from another angle; do not introduce decisive evidence at explanation.",
+        "narrative_function": "Inez reads physical hinge, pigment and position traces, keeping her inquiry separate from the paper-bird image. Put each relevant trace before inference; test plausible configurations without treating Tomas's art practice as a clue or naming a mover.",
+        "transition": "The trace chain can bound the physical answer without taking testimony or solving the later stewardship choice.",
+        "parallel_with": []
+      },
+      {
+        "id": "open-future",
+        "title": "The arrangement stays revisable",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "mystery",
+            "role": "supporting"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "tenderness and renewed possibility",
+        "aesthetic": "Hold former image and changed use in one view, with a seam or gap rather than a forced restoration.",
+        "narrative_function": "Let the image remain recognizable from an angle while the screen's useful configurations persist as possibilities; keep any final placement provisional.",
+        "transition": "Close the physical mystery's experiential promise without an agreed permanent arrangement or a contrived public demonstration.",
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "Which additional hinge, pigment or light traces, if any, can be shown before recognition so the evidence supports changed use while leaving hand and chronology unresolved?",
+      "How does Inez's changed way of reading the screen carry Book 6's learning forward without repeating its rota question?",
+      "How do Mara's continued-use repair and Tomas's private shadow practice remain attractive in their own right, and what actual material tradeoffs arise if any?",
+      "What should remain visibly intact from the painted image, and what may remain open about the screen's future form?",
+      "Does the open evening bring the uses together, or are separate experiences truer to the residents' purposes?",
+      "Should recognition come through an ordinary voluntary use or Inez's reading of existing traces followed by separate demonstrations, given their different effects on privacy and reader participation?"
+    ],
+    "open_question_ids": [
+      "q-fair-traces",
+      "q-book6-transformation",
+      "q-independent-attractions",
+      "q-visible-remnant",
+      "q-event-convergence",
+      "q-reconstruction-route"
+    ],
+    "opportunities": [
+      {
+        "id": "voluntary-use-test",
+        "title": "Let ordinary use test the arrangement",
+        "why_it_matters": "A resident could voluntarily demonstrate a configuration so readers compare use with traces. This increases participation but may make a private purpose perform for Inez.",
+        "scope": "book",
+        "relationship": "deepens",
+        "artistic_potential": "Use it only if the activity would happen anyway; Inez can notice without asking for testimony.",
+        "intention_fidelity": "Fits tactile fair play while leaving motives private.",
+        "requires_author_decision": true,
+        "provisional_primary": false
+      },
+      {
+        "id": "trace-led-recognition",
+        "title": "Let Inez solve without recruiting the neighbors",
+        "why_it_matters": "Inez could establish physical history from existing marks and leave each neighbor's future separate. This protects privacy but may underuse the opening activities.",
+        "scope": "book",
+        "relationship": "deepens",
+        "artistic_potential": "Later moments can develop each purpose on its own terms rather than making both residents witnesses.",
+        "intention_fidelity": "Fits the no-culprit direction and avoids turning the mystery into a group puzzle.",
+        "requires_author_decision": true,
+        "provisional_primary": false
+      }
+    ],
+    "interpretations": [
+      {
+        "id": "history-not-motive",
+        "interpretation": "The mystery can resolve changed configuration and use without identifying who moved each panel or why. Treat a stronger chronology as a proposal until fair evidence supports it.",
+        "affects": [
+          "screen-engine",
+          "separate-questions",
+          "recognition"
+        ],
+        "consequences": "A bounded answer provides recognition while privacy and open futures remain intact.",
+        "alternative": "If the author wants exact sequence, each step needs earlier visible evidence; otherwise the solution overclaims.",
+        "author_decision_required": false
+      },
+      {
+        "id": "activity-not-desire",
+        "interpretation": "Saucer repair and paper-bird shadows establish opening uses, not enduring ambitions.",
+        "affects": [
+          "mara-purpose",
+          "tomas-purpose"
+        ],
+        "consequences": "Discover their purposes through independent choices rather than reverse-engineering desire from a prop or forcing interaction.",
+        "alternative": "The author may keep these as local pleasures and give each character lighter development.",
+        "author_decision_required": true
+      },
+      {
+        "id": "trace-led-author-choice",
+        "interpretation": "The simulated author selected the trace-led route: Inez may read existing physical marks without asking Mara or Tomas to demonstrate or explain their use.",
+        "affects": [
+          "screen-engine",
+          "mara-purpose",
+          "tomas-purpose",
+          "recognition"
+        ],
+        "consequences": "The mystery can be solved without converting the neighbors into witnesses, while their independently attractive purposes remain in the story through ordinary activity.",
+        "alternative": "A voluntary use could still provide a fair physical test if it happens naturally and the author later prefers greater reader participation.",
+        "author_decision_required": false
+      },
+      {
+        "id": "screen-is-shadow-surface",
+        "interpretation": "The existing opening explicitly places Tomas?s changing paper-bird shadow on the screen?s painted reeds and has its beak meet a painted branch. The screen itself, not an opposite wall, is the established receiving surface.",
+        "affects": [
+          "screen-engine",
+          "tomas-purpose",
+          "open-futures"
+        ],
+        "consequences": "Keeping the shadow on the painted surface preserves source continuity and gives Tomas?s private visual practice a concrete relationship to the existing image without making it part of Inez?s clue chain.",
+        "alternative": "A later scene could move the practice elsewhere only as a new author-directed transformation, with a reason grounded in the story.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [],
+    "complex_emotions": [],
+    "genre_contracts": [],
+    "genre_interactions": []
+  },
+  "design_guidance_sha256": "17fff8b1990dadf794488c84a16244d3cfed8b176b59d58a24cf88104a57b543"
+}

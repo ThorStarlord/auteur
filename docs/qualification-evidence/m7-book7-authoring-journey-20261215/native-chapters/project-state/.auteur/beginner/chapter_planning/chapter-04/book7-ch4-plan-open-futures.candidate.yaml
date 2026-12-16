@@ -1,0 +1,178 @@
+scope: chapter
+chapter_index: 4
+chapter_summary: Inez compares her recorded views and the screen’s physical traces,
+  distinguishing what they show about movement and use from what they cannot establish
+  about cause. She leaves the screen’s future arrangement open.
+scenes:
+- scene_id: compare-the-records
+  pov_character: Inez
+  location: Common room, north wall
+  summary: Inez reviews her earlier sketches beside the current view and notices how
+    angle and light alter the apparent continuity of the painted image. She separates
+    those changes in appearance from evidence that the panels moved.
+  key_events:
+  - Inez places her earlier sketches beside her current notes.
+  - She checks the recorded viewing positions and times.
+  - She marks which apparent joins changed with her position or the light.
+  - She keeps visual changes distinct from the hinge observations.
+  character_state_changes:
+  - character: Inez
+    field: emotional
+    before: determined
+    after: more cautious about what each observation can establish
+  arc_advancements:
+  - character: Inez
+    milestone_touched: Commitment to search
+    delta_pct: 10
+  estimated_tension: 3
+  emotional_tone: patient, reflective curiosity
+- scene_id: trace-and-use
+  pov_character: Inez
+  location: Common room, screen and repair table
+  summary: Inez compares the hinge mark and pigment wear with her notes about how
+    the screen shaped light at Mara’s repair table. The observations support movement
+    and ordinary use but do not identify a person or establish a single sequence.
+  key_events:
+  - Inez observes the hinge mark without touching the screen.
+  - She compares its position with the recorded panel angles.
+  - She recalls the screen’s observed effect on light at the repair table.
+  - She notes that use and movement may be described without assigning a hand.
+  character_state_changes:
+  - character: Inez
+    field: emotional
+    before: more cautious about what each observation can establish
+    after: settled in an incomplete but fair account
+  arc_advancements:
+  - character: Inez
+    milestone_touched: Commitment to search
+    delta_pct: 10
+  estimated_tension: 3
+  emotional_tone: careful, provisional understanding
+- scene_id: leave-the-arrangement-open
+  pov_character: Inez
+  location: Common room doorway
+  summary: Inez records what the evidence supports and leaves cause, chronology, and
+    the screen’s final placement unresolved. The familiar painted whole remains available
+    from some views, while the room’s distinct uses remain possible.
+  key_events:
+  - Inez writes that the hinge mark establishes movement but not its cause.
+  - She records that angle and light change how the painting appears.
+  - She leaves the final arrangement and sequence undetermined.
+  - She closes her notebook without naming a culprit.
+  character_state_changes:
+  - character: Inez
+    field: emotional
+    before: settled in an incomplete but fair account
+    after: willing to continue without forcing a conclusion
+  arc_advancements:
+  - character: Inez
+    milestone_touched: Commitment to search
+    delta_pct: 10
+  estimated_tension: 2
+  emotional_tone: quiet, open-ended reflection
+arc_pushes:
+- Inez advances her commitment to a fair search by distinguishing observed traces
+  from unsupported conclusions.
+contract_compliance:
+- rule: Preserve the bounded source interpretation and accepted predecessor context.
+  how_honored: The chapter carries forward Inez’s evidence-led attention and the accepted
+    observations from Chapters 2 and 3 without promoting working source interpretation
+    into accepted events.
+- rule: Do not identify a culprit or fix the screen’s final arrangement.
+  how_honored: The evidence clarifies movement, changing views, and ordinary use while
+    leaving cause, chronology, and future configuration open.
+- rule: Keep Tomas’s craft independent from Inez’s inquiry.
+  how_honored: His accepted shadow experiment remains his own artistic work and is
+    not used as evidence or explanation for the screen’s movement.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 3
+thematic_reinforcement: Careful attention can clarify how an arrangement changed without
+  requiring one person’s intention or one permanent use to explain it.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book7-ch4-plan-open-futures
+  request_id: chapter-04-plan-book7-ch4-plan-open-futures:8edf152596769dce
+  request_sha256: 8edf152596769dceb8b1277fdcec1f3199752abcd7a36398e1ba2a3c4d0234f5
+  source_fingerprint: e1e134c99c064cd1a5ea811b8b29cdec27a39719c534afbcfe679b4be3b36a22
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  studio_workspace_id: the-light-fold
+  studio_source_context:
+    authority: selected working source and accepted working Outline interpretation;
+      not accepted native Chapter content
+    source_kind: source_derived_outline
+    workspace_id: the-light-fold
+    source_manifest_sha256: 19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62
+    source_item_id: story-vision
+    source_title: Story Vision
+    source_item_sha256: 30300ceca758097d3053f26ea271b38f35aea5d4109d9403681f6d36be1b107d
+    source_item:
+      id: story-vision
+      kind: note
+      title: Story Vision
+      content: 'A fair, tactile mystery in the shared building after Book 6. Two neighbors
+        independently need the painted folding screen for different worthwhile purposes;
+        its familiar whole seems to have disappeared, but physical traces can reveal
+        how the hinged panels changed use. I want the pleasure of following hinge
+        wear, pigment, light and shadow into recognition, without accusing either
+        neighbor or returning to a rota/date/permission puzzle. Let Inez carry forward
+        her attention to evidence while discovering that a shared object need not
+        have only one valuable arrangement. Preserve the screen''s former image and
+        the residents'' distinct futures; leave exact sequence and the final arrangement
+        open to discovery.
+
+
+        Genre packs: mystery'
+      scene_premise: ''
+      scene_intent: ''
+      quick_draft_session_id: ''
+      group: Story Vision
+      architecture_role: null
+      proposal_origin: null
+      intention_status: null
+    source_evidence: leave exact sequence and the final arrangement open to discovery.
+    source_interpretation: The author leaves sequence and final configuration open;
+      the Outline preserves that freedom.
+    source_uncertainties:
+    - Cause, chronology, and ultimate use remain unresolved.
+    proposed_developments:
+    - An ending may offer recognition without naming a culprit or fixing one permanent
+      use.
+    outline_chapter:
+      chapter_index: 4
+      role: Distinct uses share an unfinished arrangement
+      purpose: Inez compares hinge wear, pigment, light, and shadow, recognizing that
+        the screen can support several valuable arrangements without one explanation
+        accounting for every use.
+      advancing_threads:
+      - Inez?s evidence-based understanding
+      - Mara?s repair and Tomas?s craft remain independent futures
+      character_pressure: Inez distinguishes a useful account of movement from an
+        unsupported claim about who moved the screen or how it must finally stand.
+      setup:
+      - Bring forward physical observations without claiming they identify an agent.
+      payoff:
+      - Revisit the familiar whole as a view that depends on panel angle and light.
+      reader_after: The reader can understand how changed use and changing views complicate
+        the painting while remaining uncertain about cause and future configuration.
+      source_cartographer_outline: null
+      source_heading: null
+      source_item_id: story-vision
+      source_section_sha256: null
+      source_evidence: leave exact sequence and the final arrangement open to discovery.
+      source_interpretation: The author leaves sequence and final configuration open;
+        the Outline preserves that freedom.
+      source_uncertainties:
+      - Cause, chronology, and ultimate use remain unresolved.
+      proposed_developments:
+      - An ending may offer recognition without naming a culprit or fixing one permanent
+        use.
+    accepted_inputs_fingerprint: c15ee5e065c05b1c83e7baf84a327934b69e911a073ab3576513a0f635cf2f76

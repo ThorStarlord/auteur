@@ -1,0 +1,190 @@
+{
+  "session_id": "quick-20261215T231850169776Z-f3d3a42a",
+  "status": "inferred_provisional",
+  "draft_text": "At four, Inez returned to the common room.\n\nFrom the doorway, the screen’s shallow zigzag looked less like a break than a bend in a river. The west light ran along the painted blue, crossed the narrow seams, and joined the pale strokes on the next panel. For a moment the river went on without interruption, slipping between reeds toward a bank she could not see.\n\nShe stayed where she was. The light held the picture together.\n\nMara sat at the repair table with the saucer turned on its green-edged cloth. A thin line of paste shone along the crack. She worked beneath the lamp, lifting her brush before the paste could gather at the rim.\n\n“I’m here,” Inez said.\n\nMara glanced up. “I thought you might be.”\n\nInez came no farther yet. “The light’s different from here.”\n\n“It is.”\n\n“May I look from the other side?”\n\n“Of course. Mind the cloth, if you come near the table.”\n\nInez stepped to her left. The river broke at the hinge. One blue stroke ended; its continuation began a finger’s width away. The white moon above it split too, its lower edge no longer meeting itself across the seam.\n\nNothing had moved. The screen held its angle. Only Inez had changed where she stood.\n\nShe returned to the doorway. The river joined. She stepped aside again, and it parted.\n\nThe picture was not one thing or the other. She had remembered a river that ran uninterrupted from one edge to the next. Now she could see how that memory had depended on a place to stand. From here the painted lines found each other; from there they did not. Neither view erased the paint.\n\nMara turned the saucer a quarter turn, then held it still. The repaired line caught the lamp in a narrow gleam.\n\n“Does it look different from your chair?” Inez asked.\n\nMara leaned back without rising. “The crack does. I can see where the paste has taken. I can’t tell if it’s holding all the way around yet.”\n\nInez looked again at the screen. “I was thinking the same thing about what a mark can tell me.”\n\nMara set the brush down. “You don’t have to decide today.”\n\n“I know.” Inez said it with more ease than she felt. The answer did not close anything. It gave her permission to keep looking without making the look into a verdict.\n\nAt the doorway, the last bar of sunlight lay across the floorboards. She could not bring the joined river and the broken river into view at once. She tried to hold one in memory while seeing the other. The two impressions stayed separate, each clear enough to return to.\n\n“Would you mind if I came back another afternoon?” she asked.\n\n“Not at all,” Mara said. “I’ll probably still be here.”\n\n“I don’t want you to move the screen for me.”\n\n“I wasn’t going to.”\n\nMara picked up the brush again. The saucer turned beneath her hand, following the crack by degrees. Inez watched until the brush touched glaze.\n\nWhen she left, she carried no new account of who had turned a panel or when. She carried two views of the same painted river, and the knowledge that the place from which she looked belonged to the observation too.\n",
+  "draft": {
+    "status": "draft_ready",
+    "review_status": "not_reviewed",
+    "accepted": false,
+    "provider": "host-agent/codex-subagent/GPT-6",
+    "current_file": "scene_draft.md",
+    "edit_count": 0,
+    "backend_request": {
+      "file": "host_agent_request.json",
+      "literary_source": {
+        "canvas_id": "the-light-fold",
+        "item_id": "inez-hinge-range",
+        "prose": "22f454e1a7c131d2d4179940ed16b00f4a9909be96956ead37f87363a464279a",
+        "intentions": "a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d"
+      },
+      "request_id": "quick-20261215T231850169776Z-f3d3a42a:fe018f43a741334a",
+      "request_sha256": "fe018f43a741334a7026101874951c63a2b107d1c996fe0040e1c1cd8432b9c1"
+    },
+    "candidate_sha256": "63122da9fa90c5e4f8adef028840832ba36995f310fcff3f107e430ce3c376eb",
+    "backend_response": {
+      "file": "host_agent_response.json",
+      "runtime": "codex-subagent",
+      "model": "GPT-6"
+    }
+  },
+  "discoveries": [
+    {
+      "kind": "character_or_named_element",
+      "classification": "additive_discovery",
+      "label": "Possible new character or named element",
+      "value": "Only Inez",
+      "confidence": "heuristic"
+    },
+    {
+      "kind": "place",
+      "classification": "additive_discovery",
+      "label": "Possible new place",
+      "value": "a river",
+      "confidence": "heuristic"
+    },
+    {
+      "kind": "place",
+      "classification": "additive_discovery",
+      "label": "Possible new place",
+      "value": "common room",
+      "confidence": "heuristic"
+    }
+  ],
+  "scaffold": {
+    "schema": "quick_draft_spike_v1",
+    "session_id": "quick-20261215T231850169776Z-f3d3a42a",
+    "status": "inferred_provisional",
+    "authority": {
+      "story_setup": "not_accepted",
+      "structure": "not_accepted",
+      "scene_draft": "working_only",
+      "canon_acceptance": "deferred_until_after_draft",
+      "structural_reconciliation": "deferred_until_after_draft"
+    },
+    "inputs": {
+      "premise": "A fair, tactile mystery in the shared building after Book 6. Inez follows hinge wear, pigment, light and shadow to understand how the painted folding screen has changed use, without accusing either neighbor or forcing a single final arrangement. Mara independently repairs ceramics in patient light. Tomas's fold-only paper-bird craft remains a separate accomplishment, not evidence. Preserve the painted river and the unresolved limits of who moved the panels and when.",
+      "first_scene_intent": "At four, Inez returns as agreed. From the doorway, west light crosses the screen's shallow zigzag and the painted river seems to run continuously from panel to panel. When she steps sideways, the river separates again. No one moves the screen; the change is viewpoint and light, not a clue about who moved it or when. Let Inez compare the remembered whole with the view she has now and register the difference without turning it into a verdict. Mara continues her ceramic work without staging it for Inez. Tomas need not appear; his fold-only shadow accomplishment remains an independent earlier scene. Inez can record only what she actually sees and leave the screen's future arrangement open. Keep the scene tactile, quiet, and distinct from the opening hinge question.",
+      "reader_experience": "Let a familiar image become newly legible through a changed viewpoint, while the reader shares Inez's recognition without receiving false certainty about the screen's history."
+    },
+    "inferred_scaffolding": {
+      "status": "inferred_provisional",
+      "lenses": [
+        {
+          "name": "Main Story Engine",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Emotional & Aesthetic Framing",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Common Tropes",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Structural Shape",
+          "status": "inferred_provisional"
+        },
+        {
+          "name": "Reader Experience",
+          "status": "inferred_provisional"
+        }
+      ],
+      "identity_container": {
+        "status": "inferred_provisional",
+        "title": "A fair, tactile mystery in the shared building after Book 6. Inez follow",
+        "core_answer": "A fair, tactile mystery in the shared building after Book 6. Inez follows hinge wear, pigment, light and shadow to understand how the painted folding screen has changed use, without accusing either neighbor or forcing a single final arrangement. Mara independently repairs ceramics in patient light. Tomas's fold-only paper-bird craft remains a separate accomplishment, not evidence. Preserve the painted river and the unresolved limits of who moved the panels and when.",
+        "target_experience": {
+          "status": "inferred_provisional",
+          "value": {
+            "primary": "Let a familiar image become newly legible through a changed viewpoint, while the reader shares Inez's recognition without receiving false certainty about the screen's history.",
+            "progression": "static",
+            "secondary": [],
+            "avoid": [],
+            "primary_emotional_promise": "Let a familiar image become newly legible through a changed viewpoint, while the reader shares Inez's recognition without receiving false certainty about the screen's history.",
+            "secondary_palette": [],
+            "avoided_experiences": [],
+            "emotional_trajectory": null,
+            "genre_emotion_stack": null,
+            "pov_experience_contracts": null
+          },
+          "author_input_status": "author_stated",
+          "author_input": "Let a familiar image become newly legible through a changed viewpoint, while the reader shares Inez's recognition without receiving false certainty about the screen's history.",
+          "progression_status": "not_author_specified",
+          "note": "Any schema-default progression is provisional scaffolding, not an author-selected emotional trajectory."
+        },
+        "story_type": {
+          "status": "inferred_provisional",
+          "value": {
+            "medium": "short_story",
+            "mode": "other",
+            "genre": "other",
+            "subgenres": [],
+            "target_audience": "adult",
+            "length_class": "short_story"
+          }
+        },
+        "central_engine": {
+          "status": "inferred_provisional",
+          "value": {
+            "want": "At four, Inez returns as agreed. From the doorway, west light crosses the screen's shallow zigzag and the painted river seems to run continuously from panel to panel. When she steps sideways, the river separates again. No one moves the screen; the change is viewpoint and light, not a clue about who moved it or when. Let Inez compare the remembered whole with the view she has now and register the difference without turning it into a verdict. Mara continues her ceramic work without staging it for Inez. Tomas need not appear; his fold-only shadow accomplishment remains an independent earlier scene. Inez can record only what she actually sees and leave the screen's future arrangement open. Keep the scene tactile, quiet, and distinct from the opening hinge question.",
+            "resistance": "An immediate obstacle, uncertainty, or opposing desire prevents the opening intention from resolving cleanly.",
+            "conflict": "The first-scene intention meets resistance and forces a concrete choice or discovery.",
+            "stakes": "The opening must create a meaningful reason for the reader and the viewpoint character to continue.",
+            "change": "By the end of the first scene, the situation is meaningfully different from how it began."
+          }
+        },
+        "confidence": 0.25
+      },
+      "scene_plan": {
+        "status": "inferred_provisional",
+        "scene_id": "quick_scene_01",
+        "pov_character": "",
+        "location": "",
+        "summary": "At four, Inez returns as agreed. From the doorway, west light crosses the screen's shallow zigzag and the painted river seems to run continuously from panel to panel. When she steps sideways, the river separates again. No one moves the screen; the change is viewpoint and light, not a clue about who moved it or when. Let Inez compare the remembered whole with the view she has now and register the difference without turning it into a verdict. Mara continues her ceramic work without staging it for Inez. Tomas need not appear; his fold-only shadow accomplishment remains an independent earlier scene. Inez can record only what she actually sees and leave the screen's future arrangement open. Keep the scene tactile, quiet, and distinct from the opening hinge question.",
+        "key_events": [
+          "At four, Inez returns as agreed. From the doorway, west light crosses the screen's shallow zigzag and the painted river seems to run continuously from panel to panel. When she steps sideways, the river separates again. No one moves the screen; the change is viewpoint and light, not a clue about who moved it or when. Let Inez compare the remembered whole with the view she has now and register the difference without turning it into a verdict. Mara continues her ceramic work without staging it for Inez. Tomas need not appear; his fold-only shadow accomplishment remains an independent earlier scene. Inez can record only what she actually sees and leave the screen's future arrangement open. Keep the scene tactile, quiet, and distinct from the opening hinge question."
+        ],
+        "character_state_changes": [],
+        "arc_advancements": [],
+        "estimated_tension": 5,
+        "emotional_tone": "Let a familiar image become newly legible through a changed viewpoint, while the reader shares Inez's recognition without receiving false certainty about the screen's history.",
+        "entry_state": "A fair, tactile mystery in the shared building after Book 6. Inez follows hinge wear, pigment, light and shadow to understand how the painted folding screen has changed use, without accusing either neighbor or forcing a single final arrangement. Mara independently repairs ceramics in patient light. Tomas's fold-only paper-bird craft remains a separate accomplishment, not evidence. Preserve the painted river and the unresolved limits of who moved the panels and when.",
+        "immediate_goal": "At four, Inez returns as agreed. From the doorway, west light crosses the screen's shallow zigzag and the painted river seems to run continuously from panel to panel. When she steps sideways, the river separates again. No one moves the screen; the change is viewpoint and light, not a clue about who moved it or when. Let Inez compare the remembered whole with the view she has now and register the difference without turning it into a verdict. Mara continues her ceramic work without staging it for Inez. Tomas need not appear; his fold-only shadow accomplishment remains an independent earlier scene. Inez can record only what she actually sees and leave the screen's future arrangement open. Keep the scene tactile, quiet, and distinct from the opening hinge question.",
+        "conflict": "Introduce a plausible immediate obstacle or uncertainty that arises naturally from the premise.",
+        "continuity_constraints": [
+          "Premise: A fair, tactile mystery in the shared building after Book 6. Inez follows hinge wear, pigment, light and shadow to understand how the painted folding screen has changed use, without accusing either neighbor or forcing a single final arrangement. Mara independently repairs ceramics in patient light. Tomas's fold-only paper-bird craft remains a separate accomplishment, not evidence. Preserve the painted river and the unresolved limits of who moved the panels and when.",
+          "Do not invent a whole-story ending or lock future structure.",
+          "If viewpoint or location is ambiguous, keep it flexible rather than treating an inference as established fact."
+        ]
+      }
+    },
+    "draft": {
+      "status": "draft_ready",
+      "review_status": "not_reviewed",
+      "accepted": false,
+      "provider": "host-agent/codex-subagent/GPT-6",
+      "current_file": "scene_draft.md",
+      "edit_count": 0,
+      "backend_request": {
+        "file": "host_agent_request.json",
+        "literary_source": {
+          "canvas_id": "the-light-fold",
+          "item_id": "inez-hinge-range",
+          "prose": "22f454e1a7c131d2d4179940ed16b00f4a9909be96956ead37f87363a464279a",
+          "intentions": "a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d"
+        },
+        "request_id": "quick-20261215T231850169776Z-f3d3a42a:fe018f43a741334a",
+        "request_sha256": "fe018f43a741334a7026101874951c63a2b107d1c996fe0040e1c1cd8432b9c1"
+      },
+      "candidate_sha256": "63122da9fa90c5e4f8adef028840832ba36995f310fcff3f107e430ce3c376eb",
+      "backend_response": {
+        "file": "host_agent_response.json",
+        "runtime": "codex-subagent",
+        "model": "GPT-6"
+      }
+    },
+    "next_author_decision": "Read or edit the draft first. Story setup decisions and story updates remain intentionally deferred."
+  },
+  "historical_sources": []
+}

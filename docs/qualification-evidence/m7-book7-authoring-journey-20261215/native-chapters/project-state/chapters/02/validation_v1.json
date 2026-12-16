@@ -1,0 +1,14 @@
+{
+  "chapter_index": 2,
+  "iteration": 1,
+  "findings": [
+    {
+      "critic": "contract",
+      "severity": "error",
+      "rule": "pacing:word_count_drift_severe",
+      "evidence": "The working draft is 1,304 words against the seeded Chapter target of about 3,600 words (63.8% below target).",
+      "requested_change": "Reconsider whether the seeded Chapter target fits the accepted two-scene purpose; develop further material only if the author-approved scope warrants it."
+    }
+  ],
+  "passed": false
+}

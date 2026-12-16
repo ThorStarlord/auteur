@@ -1,0 +1,189 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261215T224406704480Z-ddc04521
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: 'A fair, tactile mystery in the shared building after Book 6: Inez follows
+    hinge wear, pigment, light and shadow to understand how the painted folding screen
+    has changed use, without accusing either neighbor or forcing a single final arrangement.
+    Tomas has now privately achieved a no-cut folded-paper bird that banks in shadow;
+    Mara independently values the screen for its patient light while she repairs ceramics.
+    The screen''s former image remains, though no longer visible as one uninterrupted
+    whole.'
+  first_scene_intent: 'Continue from Inez asking whether she may look at the screen
+    hinge. In the next scene, let the residents respond according to their own purposes
+    and boundaries. Inez studies the crescent of exposed wood and the wear around
+    the hinge. Develop a fair, source-grounded inquiry: a physical mark can establish
+    that the panel has moved through a range, but should not establish who moved it
+    or when. If Mara or Tomas continues their work, preserve its intrinsic attraction
+    and do not make either person a clue-machine. Let Inez choose one modest next
+    observation or question. Keep the scene tactile and conversational, with a consequential
+    but open ending; do not solve the mystery or assign a culprit.'
+  reader_experience: 'Share the quiet pleasure of a fair inquiry: close physical observation
+    clarifies what can be known while preserving the neighbors'' independent lives
+    and the screen''s unresolved history.'
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: 'A fair, tactile mystery in the shared building after Book 6: Inez follow'
+    core_answer: 'A fair, tactile mystery in the shared building after Book 6: Inez
+      follows hinge wear, pigment, light and shadow to understand how the painted
+      folding screen has changed use, without accusing either neighbor or forcing
+      a single final arrangement. Tomas has now privately achieved a no-cut folded-paper
+      bird that banks in shadow; Mara independently values the screen for its patient
+      light while she repairs ceramics. The screen''s former image remains, though
+      no longer visible as one uninterrupted whole.'
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: 'Share the quiet pleasure of a fair inquiry: close physical observation
+          clarifies what can be known while preserving the neighbors'' independent
+          lives and the screen''s unresolved history.'
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: 'Share the quiet pleasure of a fair inquiry: close
+          physical observation clarifies what can be known while preserving the neighbors''
+          independent lives and the screen''s unresolved history.'
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: author_stated
+      author_input: 'Share the quiet pleasure of a fair inquiry: close physical observation
+        clarifies what can be known while preserving the neighbors'' independent lives
+        and the screen''s unresolved history.'
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: 'Continue from Inez asking whether she may look at the screen hinge.
+          In the next scene, let the residents respond according to their own purposes
+          and boundaries. Inez studies the crescent of exposed wood and the wear around
+          the hinge. Develop a fair, source-grounded inquiry: a physical mark can
+          establish that the panel has moved through a range, but should not establish
+          who moved it or when. If Mara or Tomas continues their work, preserve its
+          intrinsic attraction and do not make either person a clue-machine. Let Inez
+          choose one modest next observation or question. Keep the scene tactile and
+          conversational, with a consequential but open ending; do not solve the mystery
+          or assign a culprit.'
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: 'Continue from Inez asking whether she may look at the screen hinge.
+      In the next scene, let the residents respond according to their own purposes
+      and boundaries. Inez studies the crescent of exposed wood and the wear around
+      the hinge. Develop a fair, source-grounded inquiry: a physical mark can establish
+      that the panel has moved through a range, but should not establish who moved
+      it or when. If Mara or Tomas continues their work, preserve its intrinsic attraction
+      and do not make either person a clue-machine. Let Inez choose one modest next
+      observation or question. Keep the scene tactile and conversational, with a consequential
+      but open ending; do not solve the mystery or assign a culprit.'
+    key_events:
+    - 'Continue from Inez asking whether she may look at the screen hinge. In the
+      next scene, let the residents respond according to their own purposes and boundaries.
+      Inez studies the crescent of exposed wood and the wear around the hinge. Develop
+      a fair, source-grounded inquiry: a physical mark can establish that the panel
+      has moved through a range, but should not establish who moved it or when. If
+      Mara or Tomas continues their work, preserve its intrinsic attraction and do
+      not make either person a clue-machine. Let Inez choose one modest next observation
+      or question. Keep the scene tactile and conversational, with a consequential
+      but open ending; do not solve the mystery or assign a culprit.'
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: 'Share the quiet pleasure of a fair inquiry: close physical observation
+      clarifies what can be known while preserving the neighbors'' independent lives
+      and the screen''s unresolved history.'
+    entry_state: 'A fair, tactile mystery in the shared building after Book 6: Inez
+      follows hinge wear, pigment, light and shadow to understand how the painted
+      folding screen has changed use, without accusing either neighbor or forcing
+      a single final arrangement. Tomas has now privately achieved a no-cut folded-paper
+      bird that banks in shadow; Mara independently values the screen for its patient
+      light while she repairs ceramics. The screen''s former image remains, though
+      no longer visible as one uninterrupted whole.'
+    immediate_goal: 'Continue from Inez asking whether she may look at the screen
+      hinge. In the next scene, let the residents respond according to their own purposes
+      and boundaries. Inez studies the crescent of exposed wood and the wear around
+      the hinge. Develop a fair, source-grounded inquiry: a physical mark can establish
+      that the panel has moved through a range, but should not establish who moved
+      it or when. If Mara or Tomas continues their work, preserve its intrinsic attraction
+      and do not make either person a clue-machine. Let Inez choose one modest next
+      observation or question. Keep the scene tactile and conversational, with a consequential
+      but open ending; do not solve the mystery or assign a culprit.'
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: A fair, tactile mystery in the shared building after Book 6: Inez
+      follows hinge wear, pigment, light and shadow to understand how the painted
+      folding screen has changed use, without accusing either neighbor or forcing
+      a single final arrangement. Tomas has now privately achieved a no-cut folded-paper
+      bird that banks in shadow; Mara independently values the screen for its patient
+      light while she repairs ceramics. The screen''s former image remains, though
+      no longer visible as one uninterrupted whole.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: draft_ready
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/codex-subagent/GPT-6
+  current_file: scene_draft.md
+  edit_count: 2
+  backend_request:
+    file: host_agent_request.json
+    literary_source:
+      canvas_id: the-light-fold
+      item_id: room-at-four
+      prose: 01c0ce63ef982d7efdf39409dd2d780c860523ae01234fb99ba2b36aefc5dd8c
+      intentions: a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d
+    request_id: quick-20261215T224406704480Z-ddc04521:c4d5580f502fcb39
+    request_sha256: c4d5580f502fcb3901fce15d4e1dd12e14272f6354feb0b8a5af533697992ee7
+  candidate_sha256: 16333be79c78b3352f221fa1068f514fc1a0bc3647b5d1781ee3177807daad28
+  backend_response:
+    file: host_agent_response.json
+    runtime: codex-subagent
+    model: GPT-6
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.

@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "command_id": "book7-chapter-2-draft",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-book7-chapter-2-draft",
+  "source_fingerprint": "64f4408307fd2153df44bf757baa3aea79298bdc88cfa8c2c64945a40d697f04",
+  "request_id": "chapter-02-book7-chapter-2-draft:036b31699659c44f",
+  "request_sha256": "036b31699659c44fc97ee76f6ab8745da48164745379a316e22f13eb6f856319",
+  "draft_version": 1,
+  "candidate_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+  "response_sha256": "6b387e66177824df16f672047b10a522d452872208e99a1e352bdd8c7f25e7af",
+  "response_file": "book7-chapter-2-draft.response.json",
+  "provider": "host-agent/OpenAI coding-agent runtime/UNAVAILABLE",
+  "elapsed_seconds": null
+}

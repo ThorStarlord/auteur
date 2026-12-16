@@ -1,0 +1,165 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261215T220919534316Z-b9eb602f
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: Tomas wants to make a still paper bird seem to bank across the painted
+    screen, a small visual accomplishment pursued for its own pleasure.
+  first_scene_intent: Write one complete short scene centered on Tomas alone with
+    the paper cutout and the screen. Begin from his desire to make the shadow turn
+    rather than repeat the earlier beak-and-branch alignment. Let a failed adjustment
+    reveal a concrete craft problem, then give him one modest, earned success. Keep
+    the action physically plausible with window light, a hinged panel, and paper.
+    Do not make his work a clue for Inez, a demonstration for the neighbors, or an
+    answer about who moved the screen. The scene should have its own quiet beginning,
+    development, and ending, while leaving Tomas future open.
+  reader_experience: 'Invite the reader to share the pleasure of exact visual craft:
+    attention, small failure, adjustment, and a fleeting image that feels alive without
+    becoming spectacle.'
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: Tomas wants to make a still paper bird seem to bank across the painted
+      s
+    core_answer: Tomas wants to make a still paper bird seem to bank across the painted
+      screen, a small visual accomplishment pursued for its own pleasure.
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: 'Invite the reader to share the pleasure of exact visual craft: attention,
+          small failure, adjustment, and a fleeting image that feels alive without
+          becoming spectacle.'
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: 'Invite the reader to share the pleasure of exact
+          visual craft: attention, small failure, adjustment, and a fleeting image
+          that feels alive without becoming spectacle.'
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: author_stated
+      author_input: 'Invite the reader to share the pleasure of exact visual craft:
+        attention, small failure, adjustment, and a fleeting image that feels alive
+        without becoming spectacle.'
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: Write one complete short scene centered on Tomas alone with the paper
+          cutout and the screen. Begin from his desire to make the shadow turn rather
+          than repeat the earlier beak-and-branch alignment. Let a failed adjustment
+          reveal a concrete craft problem, then give him one modest, earned success.
+          Keep the action physically plausible with window light, a hinged panel,
+          and paper. Do not make his work a clue for Inez, a demonstration for the
+          neighbors, or an answer about who moved the screen. The scene should have
+          its own quiet beginning, development, and ending, while leaving Tomas future
+          open.
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: Write one complete short scene centered on Tomas alone with the paper
+      cutout and the screen. Begin from his desire to make the shadow turn rather
+      than repeat the earlier beak-and-branch alignment. Let a failed adjustment reveal
+      a concrete craft problem, then give him one modest, earned success. Keep the
+      action physically plausible with window light, a hinged panel, and paper. Do
+      not make his work a clue for Inez, a demonstration for the neighbors, or an
+      answer about who moved the screen. The scene should have its own quiet beginning,
+      development, and ending, while leaving Tomas future open.
+    key_events:
+    - Write one complete short scene centered on Tomas alone with the paper cutout
+      and the screen. Begin from his desire to make the shadow turn rather than repeat
+      the earlier beak-and-branch alignment. Let a failed adjustment reveal a concrete
+      craft problem, then give him one modest, earned success. Keep the action physically
+      plausible with window light, a hinged panel, and paper. Do not make his work
+      a clue for Inez, a demonstration for the neighbors, or an answer about who moved
+      the screen. The scene should have its own quiet beginning, development, and
+      ending, while leaving Tomas future open.
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: 'Invite the reader to share the pleasure of exact visual craft:
+      attention, small failure, adjustment, and a fleeting image that feels alive
+      without becoming spectacle.'
+    entry_state: Tomas wants to make a still paper bird seem to bank across the painted
+      screen, a small visual accomplishment pursued for its own pleasure.
+    immediate_goal: Write one complete short scene centered on Tomas alone with the
+      paper cutout and the screen. Begin from his desire to make the shadow turn rather
+      than repeat the earlier beak-and-branch alignment. Let a failed adjustment reveal
+      a concrete craft problem, then give him one modest, earned success. Keep the
+      action physically plausible with window light, a hinged panel, and paper. Do
+      not make his work a clue for Inez, a demonstration for the neighbors, or an
+      answer about who moved the screen. The scene should have its own quiet beginning,
+      development, and ending, while leaving Tomas future open.
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: Tomas wants to make a still paper bird seem to bank across the painted
+      screen, a small visual accomplishment pursued for its own pleasure.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: draft_ready
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/Codex/GPT-6
+  current_file: scene_draft.md
+  edit_count: 1
+  backend_request:
+    file: host_agent_request.json
+    literary_source:
+      canvas_id: the-light-fold
+      item_id: tomas-turn-in-shadow
+      prose: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+      intentions: a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d
+    request_id: quick-20261215T220919534316Z-b9eb602f:97aef3dacb75c7a3
+    request_sha256: 97aef3dacb75c7a3f4f8a42a632c25ef99dcaadf33119a48a743e68a3b9006b8
+  candidate_sha256: f43398492c9a097db022d821807b1227ccbc1a328e90272a5f0fc16af4a359a3
+  backend_response:
+    file: host_agent_response.json
+    runtime: Codex
+    model: GPT-6
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.

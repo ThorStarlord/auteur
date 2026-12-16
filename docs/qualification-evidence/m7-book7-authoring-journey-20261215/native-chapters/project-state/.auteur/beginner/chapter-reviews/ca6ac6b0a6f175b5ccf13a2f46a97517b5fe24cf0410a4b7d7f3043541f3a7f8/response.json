@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:2:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64:5c75c036586a648708809af4e4796c385c91e825ff75cd6977f217f4b8bf7757:ca6ac6b0a6f175b5",
+  "candidate_id": "chapter-review:1:2:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64:5c75c036586a648708809af4e4796c385c91e825ff75cd6977f217f4b8bf7757",
+  "request_sha256": "ca6ac6b0a6f175b5ccf13a2f46a97517b5fe24cf0410a4b7d7f3043541f3a7f8",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: error\\n    rule: pacing:word_count_drift_severe\\n    evidence: The focused revision remains about 1,638 words against the seeded Chapter target of about 3,600 words.\\n    requested_change: Reconcile the generated Chapter target with the accepted literary scope, or expand only if the author-approved Chapter purpose warrants further material.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings: []\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "OpenAI coding-agent runtime",
+  "model": "UNAVAILABLE",
+  "completed_at": "2026-12-16T15:17:21.036333+00:00",
+  "elapsed_seconds": null
+}
