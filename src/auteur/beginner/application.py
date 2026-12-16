@@ -132,6 +132,8 @@ from .continuation_workflow import (
     prepare_draft_handoff as prepare_draft_handoff_transition,
     propose_chapter_plan as propose_chapter_plan_transition,
     propose_outline as propose_outline_transition,
+    prepare_source_derived_outline_request,
+    propose_source_derived_outline,
     propose_scene_plans as propose_scene_plans_transition,
     revise_scene_plans as revise_scene_plans_transition,
     revise_outline as revise_outline_transition,
@@ -1361,6 +1363,239 @@ class BeginnerWorkspaceApplication:
                 ),
             ),
         )
+
+    def prepare_host_agent_source_outline(
+        self, *, expected_session_version: int, command_id: str
+    ) -> dict[str, Any]:
+        """Prepare an optional Outline request for selected Book sources without Chapter divisions."""
+        from auteur.host_agent import load_host_agent_request, write_host_agent_request
+
+        if not isinstance(command_id, str) or not re.fullmatch(r"[A-Za-z0-9._-]+", command_id):
+            raise BeginnerWorkspaceError("command_id must be a non-empty path-safe identifier")
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        accepted_ids = {item.milestone_id for item in session.accepted_milestones}
+        if not {"story_identity", "whole_story_structure"}.issubset(accepted_ids):
+            raise BeginnerWorkspaceError("accept Story Identity and whole-story Structure before developing an Outline")
+        if session.continuation is not None and session.continuation.outline_accepted:
+            raise BeginnerWorkspaceError("reopen the accepted Outline before preparing a new proposal")
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerWorkspaceError("the saved literary source could not be verified") from exc
+        if source is None:
+            raise BeginnerWorkspaceError("a selected literary source is required for this Outline handoff")
+        if source.scope != "book":
+            raise BeginnerWorkspaceError("source-derived Chapter organization requires a selected Book")
+        if source_chapter_sections(source):
+            raise BeginnerWorkspaceError(
+                "use the existing source-division Outline path when the manuscript already has Chapter divisions"
+            )
+        recommendation = session.discovery_recommendation
+        source_reading = recommendation.literary_source_reading if recommendation is not None else None
+        if source_reading is not None and recommendation.literary_source_manifest_sha256 != source.manifest_sha256:
+            raise BeginnerConcurrencyError("the source reading changed after the selected manuscript was saved")
+        from .continuation_workflow import _accepted_structure_constraints
+
+        request = prepare_source_derived_outline_request(
+            workspace_id=self.workspace_id,
+            command_id=command_id,
+            expected_session_version=expected_session_version,
+            author_intention=session.premise,
+            identity=self._canonical_identity(),
+            structure_constraints=_accepted_structure_constraints(session),
+            accepted_inputs_fingerprint=accepted_milestone_fingerprint(session.accepted_milestones),
+            source_manifest=source,
+            source_reading=source_reading,
+        )
+        base = self.session_store.session_path.parent / "outline" / "host_agent"
+        request_folder = base / "requests" / request.request_sha256
+        with _FilesystemLock(base / ".latest_request.lock"):
+            request_path = request_folder / "request.json"
+            if request_path.exists():
+                existing = load_host_agent_request(request_path)
+                existing_identity = dict(existing.__dict__)
+                proposed_identity = dict(request.__dict__)
+                # Request timestamps are descriptive metadata, not identity. Reuse
+                # the exact persisted packet when a browser/process retries the
+                # same command after losing its local handoff state.
+                existing_identity.pop("created_at", None)
+                proposed_identity.pop("created_at", None)
+                if existing_identity != proposed_identity:
+                    raise BeginnerPersistenceError("source Outline request identity conflicts with its persisted packet")
+                request = existing
+            else:
+                write_host_agent_request(request_path, request)
+            _atomic_write(
+                base / "latest_request.json",
+                json.dumps({"request_sha256": request.request_sha256}, indent=2) + "\n",
+            )
+        project_root = self.session_store.workspace_root.resolve()
+        return {
+            "workspace_id": self.workspace_id,
+            "command_id": command_id,
+            "expected_session_version": expected_session_version,
+            "request_id": request.request_id,
+            "candidate_id": request.candidate_id,
+            "request_sha256": request.request_sha256,
+            "request_path": request_path.resolve().relative_to(project_root).as_posix(),
+            "response_path": (request_folder / "response.json").resolve().relative_to(project_root).as_posix(),
+        }
+
+    def complete_host_agent_source_outline(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> WorkspaceProjection:
+        """Validate a staged source Outline and persist it through the existing Outline state owner."""
+        base = self.session_store.session_path.parent / "outline" / "host_agent"
+        with _FilesystemLock(base / ".latest_request.lock"):
+            return self._complete_host_agent_source_outline_locked(
+                expected_session_version=expected_session_version,
+                command_id=command_id,
+                response_payload=response_payload,
+            )
+
+    def _complete_host_agent_source_outline_locked(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> WorkspaceProjection:
+        from auteur.host_agent import (
+            load_host_agent_request,
+            validate_host_agent_response,
+            write_host_agent_response,
+        )
+        from .continuation import HostAgentOutlineOutput
+
+        if not isinstance(command_id, str) or not re.fullmatch(r"[A-Za-z0-9._-]+", command_id):
+            raise BeginnerWorkspaceError("command_id must be a non-empty path-safe identifier")
+        if not isinstance(response_payload, dict):
+            raise BeginnerWorkspaceError("host-agent response must be an object")
+        base = self.session_store.session_path.parent / "outline" / "host_agent"
+        try:
+            pointer = json.loads((base / "latest_request.json").read_text(encoding="utf-8"))
+            request_sha = pointer["request_sha256"]
+            if not isinstance(request_sha, str) or not re.fullmatch(r"[a-f0-9]{64}", request_sha):
+                raise ValueError("invalid latest Outline request pointer")
+            request_folder = base / "requests" / request_sha
+            request = load_host_agent_request(request_folder / "request.json")
+            response = validate_host_agent_response(request, response_payload)
+        except (OSError, KeyError, TypeError, ValueError) as exc:
+            supplied_sha = response_payload.get("request_sha256")
+            target = (
+                base / "requests" / supplied_sha
+                if isinstance(supplied_sha, str) and re.fullmatch(r"[a-f0-9]{64}", supplied_sha)
+                else base
+            )
+            _atomic_write(
+                target / "rejected_response.json",
+                json.dumps({"response": response_payload, "rejection": str(exc)}, ensure_ascii=False, indent=2) + "\n",
+            )
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        settings = request.settings
+        if request.role != "beginner_source_derived_outline" or (
+            settings.get("workspace_id") != self.workspace_id
+            or settings.get("expected_session_version") != expected_session_version
+        ):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("host-agent response belongs to a superseded Outline request")
+        session = self.session_store.load()
+        if session.session_version not in {expected_session_version, expected_session_version + 1}:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("Project changed after source Outline was prepared")
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerConcurrencyError("saved literary source changed after Outline preparation") from exc
+        if source is None or source.manifest_sha256 != settings.get("source_manifest_sha256"):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("saved literary source changed after Outline preparation")
+        accepted_fingerprint = accepted_milestone_fingerprint(session.accepted_milestones)
+        if accepted_fingerprint != settings.get("accepted_inputs_fingerprint"):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("accepted Identity or Structure changed after Outline preparation")
+        try:
+            output = HostAgentOutlineOutput.model_validate_json(response.text)
+            source_reading = (
+                session.discovery_recommendation.literary_source_reading
+                if session.discovery_recommendation is not None else None
+            )
+            next_continuation = propose_source_derived_outline(
+                session,
+                workspace_id=self.workspace_id,
+                identity_title=self._canonical_identity().title,
+                source_manifest=source,
+                source_reading=source_reading,
+                output=output,
+            )
+        except (ContinuationTransitionError, TypeError, ValueError) as exc:
+            _atomic_write(
+                request_folder / "rejected_response.json",
+                json.dumps({"response": response.model_dump(), "rejection": str(exc)}, ensure_ascii=False, indent=2) + "\n",
+            )
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        proposal = next_continuation.outline_proposal
+        assert proposal is not None
+        response_digest = hashlib.sha256(
+            json.dumps(response.model_dump(), sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        ).hexdigest()
+        operation_intent: JsonObject = {
+            "operation": "complete_host_agent_source_outline",
+            "request_sha256": request.request_sha256,
+            "response_sha256": response_digest,
+            "source_manifest_sha256": source.manifest_sha256,
+            "accepted_inputs_fingerprint": accepted_fingerprint,
+            "expected_session_version": expected_session_version,
+        }
+        acquisition = self.receipt_store.begin(
+            command_id, command_type="create_workspace", operation_intent=operation_intent
+        )
+        if acquisition.outcome == "completed_replay":
+            return self.projection()
+        if acquisition.outcome == "existing_in_progress":
+            current = session.continuation.outline_proposal if session.continuation else None
+            if (
+                current is not None
+                and current.source_manifest_sha256 == source.manifest_sha256
+                and current.accepted_inputs_fingerprint == accepted_fingerprint
+                and current.chapters == output.chapters
+                and current.proposal_rationale == output.proposal_rationale
+                and session.session_version == expected_session_version + 1
+            ):
+                self.receipt_store.recover_complete(
+                    command_id,
+                    command_type="create_workspace",
+                    operation_intent=operation_intent,
+                    result=cast(JsonValue, {"kind": "host_agent_source_outline", "data": {"proposal_id": current.proposal_id}}),
+                )
+                return self.projection()
+            raise BeginnerWorkspaceError(f"source Outline command is already in progress: {command_id}")
+        if session.session_version != expected_session_version:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("Project changed after source Outline was prepared")
+        write_host_agent_response(request_folder / "response.json", response)
+        _atomic_write(
+            request_folder / "result.json",
+            json.dumps(proposal.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
+        )
+        try:
+            self.session_store.update(
+                expected_session_version,
+                lambda current_session: current_session.model_copy(update={"continuation": next_continuation}),
+            )
+        except BeginnerConcurrencyError:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise
+        self.receipt_store.complete(
+            acquisition,
+            cast(JsonValue, {"kind": "host_agent_source_outline", "data": {"proposal_id": proposal.proposal_id}}),
+        )
+        return self.projection()
 
     def accept_outline(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:
         return self._run_continuation_transition(

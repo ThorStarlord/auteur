@@ -10,12 +10,17 @@ receipts.
 from __future__ import annotations
 
 import json
+import hashlib
 from pathlib import Path
+
+from auteur.identity import StoryIdentity
+from auteur.host_agent import HostAgentRequest, build_host_agent_request, model_output_contract
 
 from .continuation import (
     ChapterPlan,
     ContinuationState,
     DraftHandoff,
+    HostAgentOutlineOutput,
     OutlineChapter,
     OutlineProposal,
     ScenePlan,
@@ -179,6 +184,174 @@ def propose_outline(
     return ContinuationState(outline_proposal=proposal, outline_history=history)
 
 
+def propose_source_derived_outline(
+    session: SessionEnvelope,
+    *,
+    workspace_id: str,
+    identity_title: str,
+    source_manifest: LiterarySourceManifest,
+    output: HostAgentOutlineOutput,
+    source_reading: LiterarySourceReading | None = None,
+) -> ContinuationState:
+    """Build a working Outline from exploratory sources with no existing divisions."""
+    accepted_ids = {item.milestone_id for item in session.accepted_milestones}
+    if not {"story_identity", "whole_story_structure"}.issubset(accepted_ids):
+        raise ContinuationTransitionError(
+            "accept Story Identity and whole-story Structure before developing a source-derived Outline"
+        )
+    if source_manifest.scope != "book":
+        raise ContinuationTransitionError("source-derived Chapter organization requires a selected Book")
+    if source_chapter_sections(source_manifest):
+        raise ContinuationTransitionError(
+            "use the existing source-division path when the manuscript already has Chapter divisions"
+        )
+    sources = {item.item_id: item.canvas_item.content for item in source_manifest.items}
+    if source_reading is not None:
+        if source_reading.source_manifest_sha256 != source_manifest.manifest_sha256:
+            raise ContinuationTransitionError("source reading belongs to a different manuscript snapshot")
+        try:
+            source_reading.validate_against_sources(sources)
+        except ValueError as exc:
+            raise ContinuationTransitionError(str(exc)) from exc
+    if not output.chapters:
+        raise ContinuationTransitionError("a source-derived Outline needs at least one working Chapter")
+    for index, chapter in enumerate(output.chapters, start=1):
+        if chapter.chapter_index != index:
+            raise ContinuationTransitionError("working Outline Chapters must be ordered consecutively from 1")
+        if chapter.source_heading is not None or chapter.source_section_sha256 is not None:
+            raise ContinuationTransitionError(
+                "new Chapter proposals cannot be presented as pre-existing source divisions"
+            )
+        if chapter.source_item_id not in sources:
+            raise ContinuationTransitionError("each proposed Chapter must cite a selected source item")
+        if not chapter.source_evidence or chapter.source_evidence not in sources[chapter.source_item_id]:
+            raise ContinuationTransitionError("each proposed Chapter needs verbatim source evidence")
+        if not chapter.source_interpretation:
+            raise ContinuationTransitionError("each proposed Chapter needs a source interpretation")
+
+    current = session.continuation or ContinuationState()
+    if current.outline_accepted:
+        raise ContinuationTransitionError("reopen the accepted Outline before proposing a new one")
+    accepted_fingerprint = accepted_milestone_fingerprint(session.accepted_milestones)
+    source_fingerprint = accepted_milestone_fingerprint(
+        [accepted_fingerprint, source_manifest.manifest_sha256]
+    )
+    proposal_number = len(current.outline_history) + 1
+    history = current.outline_history
+    if current.outline_proposal is not None:
+        history = (*history, current.outline_proposal)
+        try:
+            proposal_number = int(current.outline_proposal.proposal_id.rsplit(":", 1)[1]) + 1
+        except (IndexError, ValueError):
+            proposal_number += 1
+    proposal = OutlineProposal(
+        proposal_id=f"outline:{workspace_id}:{proposal_number}",
+        title=identity_title,
+        source_refs=(
+            "story_identity",
+            "whole_story_structure",
+            *(f"studio-source:{item.item_id}" for item in source_manifest.items),
+        ),
+        source_fingerprint=source_fingerprint,
+        structure_constraints=_accepted_structure_constraints(session),
+        chapters=output.chapters,
+        source_manifest_sha256=source_manifest.manifest_sha256,
+        accepted_inputs_fingerprint=accepted_fingerprint,
+        proposal_rationale=output.proposal_rationale,
+        alternative_readings=output.alternative_readings,
+        tradeoffs=output.tradeoffs,
+        risks=output.risks,
+    )
+    return current.model_copy(
+        update={
+            "outline_proposal": proposal,
+            "outline_history": history,
+            "outline_rejected": False,
+            "chapter_plan": None,
+            "chapter_plan_accepted": False,
+            "scene_plans": (),
+            "scene_plans_accepted": False,
+            "draft_handoff": None,
+            "draft_status": "not_started",
+            "stale": False,
+            "stale_reason": None,
+        }
+    )
+
+
+def prepare_source_derived_outline_request(
+    *,
+    workspace_id: str,
+    command_id: str,
+    expected_session_version: int,
+    author_intention: str,
+    identity: StoryIdentity,
+    structure_constraints: tuple[str, ...],
+    accepted_inputs_fingerprint: str,
+    source_manifest: LiterarySourceManifest,
+    source_reading: LiterarySourceReading | None,
+) -> HostAgentRequest:
+    """Stage an exact host-agent request for newly proposed Chapter organization."""
+    from .literary_formalization import source_chapter_sections
+
+    if source_chapter_sections(source_manifest):
+        raise ContinuationTransitionError(
+            "use the existing source-division Outline path for a manuscript with established Chapters"
+        )
+    user = {
+        "operation": "source_derived_whole_book_outline",
+        "workspace_id": workspace_id,
+        "expected_session_version": expected_session_version,
+        "author_intention": author_intention,
+        "accepted_story_identity": identity.model_dump(mode="json"),
+        "accepted_structure_constraints": structure_constraints,
+        "accepted_inputs_fingerprint": accepted_inputs_fingerprint,
+        "source_manifest_sha256": source_manifest.manifest_sha256,
+        "source_reading": (
+            source_reading.model_dump(mode="json") if source_reading is not None else None
+        ),
+        "selected_source_items": [
+            {
+                "item_id": item.item_id,
+                "title": item.canvas_item.title,
+                "content_sha256": item.content_sha256,
+                "content": item.canvas_item.content,
+            }
+            for item in source_manifest.items
+        ],
+        "scope": source_manifest.scope,
+    }
+    system = (
+        "You are Auteur's literary Outline collaborator. Construct a reviewable working Chapter organization "
+        "from the exact selected source, author intention, accepted Story Identity and accepted whole-story Structure. "
+        "Do not recast exploratory source items as pre-existing Chapters. Every proposed Chapter must cite a selected "
+        "source item with an exact contiguous evidence quote and a distinct source interpretation; describe new events "
+        "as proposed development. Preserve established meanings, uncertainty, independent character purposes and open "
+        "futures. Return a materially different alternative reading and consequential tradeoffs when useful. The author "
+        "will review, revise, reject or accept this working Outline explicitly; do not accept Structure, any Chapter, or canon."
+    )
+    user_text = json.dumps(user, ensure_ascii=False, sort_keys=True)
+    settings = {
+        "operation": "source_derived_whole_book_outline",
+        "workspace_id": workspace_id,
+        "command_id": command_id,
+        "expected_session_version": expected_session_version,
+        "source_manifest_sha256": source_manifest.manifest_sha256,
+        "accepted_inputs_fingerprint": accepted_inputs_fingerprint,
+    }
+    candidate_id = "beginner-source-outline-" + hashlib.sha256(
+        json.dumps(settings, sort_keys=True).encode("utf-8") + user_text.encode("utf-8")
+    ).hexdigest()[:24]
+    return build_host_agent_request(
+        candidate_id=candidate_id,
+        role="beginner_source_derived_outline",
+        system=system,
+        user=user_text,
+        settings=settings,
+        output_contract=model_output_contract(HostAgentOutlineOutput),
+    )
+
+
 def accept_outline(
     current: ContinuationState | None,
     *,
@@ -223,22 +396,31 @@ def revise_outline(
     if proposal.source_manifest_sha256 is not None:
         if source_manifest is None or source_manifest.manifest_sha256 != proposal.source_manifest_sha256:
             raise ContinuationTransitionError("the Outline source changed; prepare a fresh proposal")
-        expected = tuple(alignment for alignment, _ in source_chapter_sections(source_manifest))
-        if len(chapters) != len(expected):
-            raise ContinuationTransitionError("preserve every source division when revising this Outline")
-        for chapter, alignment in zip(chapters, expected, strict=True):
-            if (
-                chapter.chapter_index != alignment.chapter_index
-                or chapter.source_item_id != alignment.source_item_id
-                or chapter.source_heading != alignment.source_heading
-                or chapter.source_section_sha256 != alignment.source_section_sha256
-            ):
-                raise ContinuationTransitionError("source division identity cannot be changed by Outline revision")
-            if not chapter.source_evidence or chapter.source_evidence not in next(
-                section for item_alignment, section in source_chapter_sections(source_manifest)
-                if item_alignment.chapter_index == alignment.chapter_index
-            ):
-                raise ContinuationTransitionError("preserve exact literary evidence when revising this Outline")
+        expected = tuple(source_chapter_sections(source_manifest))
+        if expected:
+            if len(chapters) != len(expected):
+                raise ContinuationTransitionError("preserve every source division when revising this Outline")
+            for chapter, (alignment, section) in zip(chapters, expected, strict=True):
+                if (
+                    chapter.chapter_index != alignment.chapter_index
+                    or chapter.source_item_id != alignment.source_item_id
+                    or chapter.source_heading != alignment.source_heading
+                    or chapter.source_section_sha256 != alignment.source_section_sha256
+                ):
+                    raise ContinuationTransitionError("source division identity cannot be changed by Outline revision")
+                if not chapter.source_evidence or chapter.source_evidence not in section:
+                    raise ContinuationTransitionError("preserve exact literary evidence when revising this Outline")
+        else:
+            sources = {item.item_id: item.canvas_item.content for item in source_manifest.items}
+            for index, chapter in enumerate(chapters, start=1):
+                if chapter.chapter_index != index:
+                    raise ContinuationTransitionError("proposed Chapter order must remain consecutive")
+                if chapter.source_heading is not None or chapter.source_section_sha256 is not None:
+                    raise ContinuationTransitionError("new proposed Chapters cannot claim existing source divisions")
+                if chapter.source_item_id not in sources or not chapter.source_evidence:
+                    raise ContinuationTransitionError("preserve a source citation for every proposed Chapter")
+                if chapter.source_evidence not in sources[chapter.source_item_id]:
+                    raise ContinuationTransitionError("preserve exact literary evidence when revising this Outline")
     revised = proposal.model_copy(update={"chapters": chapters})
     return current.model_copy(update={
         "outline_proposal": revised,

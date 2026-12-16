@@ -2,11 +2,18 @@ from __future__ import annotations
 
 import pytest
 
-from auteur.beginner.continuation import ContinuationState, OutlineProposal, accepted_milestone_fingerprint
+from auteur.beginner.continuation import (
+    ContinuationState,
+    HostAgentOutlineOutput,
+    OutlineChapter,
+    OutlineProposal,
+    accepted_milestone_fingerprint,
+)
 from auteur.beginner.continuation_workflow import (
     ContinuationTransitionError,
     accept_outline,
     propose_outline,
+    propose_source_derived_outline,
     reopen_outline,
     reject_outline,
     revise_outline,
@@ -90,6 +97,30 @@ def _session():
             ),
         ]
     })
+
+
+def _exploratory_source():
+    canvas = WorkingCanvas(
+        canvas_id="book7-outline",
+        revision=20,
+        items=[
+            CanvasItem(id="story-vision", kind="note", title="Vision", content="A fair mystery follows the screen's physical evidence."),
+            CanvasItem(id="room-at-four", kind="scene", title="The Room at Four", content="Inez asks to inspect the hinge."),
+            CanvasItem(id="mara", kind="scene", title="A Softer Light", content="Mara tests the repair in changing light."),
+        ],
+        positions={
+            "story-vision": CanvasPosition(x=0, y=0),
+            "room-at-four": CanvasPosition(x=1, y=0),
+            "mara": CanvasPosition(x=2, y=0),
+        },
+    )
+    source = build_literary_source_manifest(
+        canvas,
+        expected_revision=20,
+        item_ids=["story-vision", "room-at-four", "mara"],
+        scope="book",
+    )
+    return source
 
 
 def test_existing_source_reader_produces_section_bound_readings_for_supported_book():
@@ -301,6 +332,105 @@ def test_source_free_outline_keeps_existing_generic_path(tmp_path):
     assert state.outline_proposal is not None
     assert len(state.outline_proposal.chapters) == 1
     assert state.outline_proposal.source_manifest_sha256 is None
+
+
+def test_source_derived_outline_proposal_is_bound_and_keeps_alternatives(tmp_path):
+    source = _exploratory_source()
+    output = HostAgentOutlineOutput(
+        proposal_rationale="Each resident keeps an independent purpose while Inez tests what the screen's marks can establish.",
+        alternative_readings=(
+            "Treat the changed view as a mystery of physical arrangement.",
+            "Treat the changed view as a story of several valuable uses that never need a single cause.",
+        ),
+        tradeoffs=("A measured inquiry preserves room for craft but needs cumulative evidence.",),
+        risks=("Do not turn Mara or Tomas into Inez's assistants.",),
+        chapters=(
+            OutlineChapter(
+                chapter_index=1,
+                role="A changed view becomes a question",
+                purpose="Inez notices the mismatch and asks to examine the hinge.",
+                advancing_threads=("Inez's evidence-led inquiry", "Tomas's shadow craft"),
+                character_pressure="Inez must ask without accusing; Tomas protects the private pleasure of his experiment.",
+                reader_after="The screen is changed, but no hand is identified.",
+                source_item_id="room-at-four",
+                source_evidence="Inez asks to inspect the hinge.",
+                source_interpretation="The request opens inquiry while keeping cause unresolved.",
+            ),
+            OutlineChapter(
+                chapter_index=2,
+                role="A repair is tested in use",
+                purpose="Mara checks whether the repair holds as the light changes.",
+                advancing_threads=("Mara's repair practice",),
+                character_pressure="Mara accepts an honest seam without requiring the room to hold one perfect light.",
+                reader_after="The screen's changing angle serves work beyond the mystery.",
+                source_item_id="mara",
+                source_evidence="Mara tests the repair in changing light.",
+                source_interpretation="Mara's test is an accomplishment in its own right.",
+                proposed_developments=("Inez may test the hinge later, if the author chooses.",),
+            ),
+        ),
+    )
+    proposal_state = propose_source_derived_outline(
+        _session(),
+        workspace_id="book7-outline",
+        identity_title="The Light Behind the Fold",
+        source_manifest=source,
+        output=output,
+    )
+    proposal = proposal_state.outline_proposal
+    assert proposal is not None
+    assert proposal.source_manifest_sha256 == source.manifest_sha256
+    assert proposal.chapters[0].source_section_sha256 is None
+    assert proposal.chapters[0].source_evidence == "Inez asks to inspect the hinge."
+    assert proposal.proposal_rationale == output.proposal_rationale
+    assert proposal.alternative_readings == output.alternative_readings
+    assert not proposal_state.outline_accepted
+    edited = proposal.chapters[1].model_copy(update={"purpose": "Mara tests the seam and keeps her repair practice her own."})
+    revised = revise_outline(
+        proposal_state,
+        chapters=(proposal.chapters[0], edited),
+        source_manifest=source,
+        accepted_inputs_fingerprint=accepted_milestone_fingerprint(_session().accepted_milestones),
+    )
+    assert revised.outline_proposal.chapters[1].purpose.startswith("Mara tests the seam")
+    assert revised.outline_history == (proposal,)
+    accepted = accept_outline(
+        revised,
+        accepted_inputs_fingerprint=accepted_milestone_fingerprint(_session().accepted_milestones),
+        source_manifest=source,
+    )
+    assert accepted.outline_accepted
+
+
+def test_source_derived_outline_refuses_unverified_evidence_or_existing_divisions(tmp_path):
+    source = _exploratory_source()
+    output = HostAgentOutlineOutput(
+        proposal_rationale="A grounded proposal.",
+        chapters=(OutlineChapter(
+            chapter_index=1,
+            role="Function",
+            purpose="Purpose",
+            character_pressure="Pressure",
+            reader_after="Effect",
+            source_item_id="room-at-four",
+            source_evidence="An invented clue.",
+            source_interpretation="Interpretation",
+        ),),
+    )
+    with pytest.raises(ContinuationTransitionError, match="verbatim source evidence"):
+        propose_source_derived_outline(
+            _session(), workspace_id="book7-outline", identity_title="Book 7",
+            source_manifest=source, output=output,
+        )
+    supported_source, reading = _source()
+    with pytest.raises(ContinuationTransitionError, match="existing source-division path"):
+        propose_source_derived_outline(
+            _session(), workspace_id="observatory", identity_title="The Observatory",
+            source_manifest=supported_source, source_reading=reading,
+            output=output.model_copy(update={"chapters": (
+                output.chapters[0].model_copy(update={"source_item_id":"manuscript", "source_evidence":"Sorrel receives the archive letter."}),
+            )}),
+        )
 
 
 def test_legacy_source_free_outline_keeps_its_original_freshness_contract():

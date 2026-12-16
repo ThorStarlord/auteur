@@ -44,6 +44,22 @@ class OutlineProposal(BaseModel):
     chapters: tuple[OutlineChapter, ...]
     source_manifest_sha256: str | None = None
     accepted_inputs_fingerprint: str = ""
+    proposal_rationale: str | None = None
+    alternative_readings: tuple[str, ...] = ()
+    tradeoffs: tuple[str, ...] = ()
+    risks: tuple[str, ...] = ()
+
+
+class HostAgentOutlineOutput(BaseModel):
+    """Source-grounded creative output for the existing working Outline owner."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
+
+    proposal_rationale: str = Field(min_length=1)
+    chapters: tuple[OutlineChapter, ...] = Field(min_length=1)
+    alternative_readings: tuple[str, ...] = ()
+    tradeoffs: tuple[str, ...] = ()
+    risks: tuple[str, ...] = ()
 
 
 class ChapterPlan(BaseModel):
