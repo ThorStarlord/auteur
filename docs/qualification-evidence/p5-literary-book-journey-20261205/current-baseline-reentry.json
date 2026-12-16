@@ -1,0 +1,50 @@
+{
+  "record_type": "current_product_baseline_reentry_and_local_export",
+  "recorded_at": "2026-12-16",
+  "workspace_head": "f08e164e34a8bddf91996aee4124326d4c690b47",
+  "canonical_main": "3ddd1c27efb1c9982a2273944b9e0779abdf28a5",
+  "product_source_baseline": "a38a8a229c361942f8253185b9ddee0bb3cd3f7a",
+  "source_identity_check": "src/auteur, tests, and pyproject.toml are unchanged between the exercised workspace and product source baseline",
+  "retained_source_journey": "docs/qualification-evidence/p5-literary-book-journey-20261205/journey.json",
+  "project_copy": ".tmp/p5-current-source-retained",
+  "fresh_process_status": {
+    "accepted_book_expression": "accepted (rev 4)",
+    "book_reconciliation": "completed",
+    "completion_id": "book_completion_579da08860b26132",
+    "stale_artifacts": [],
+    "retained_evidence_limit": {
+      "identity": "missing",
+      "blueprint": "missing",
+      "blocks": [
+        {
+          "artifact": "identity",
+          "severity": "blocking",
+          "message": "no accepted story identity found"
+        },
+        {
+          "artifact": "blueprint",
+          "severity": "blocking",
+          "message": "no blueprint.yaml found"
+        }
+      ],
+      "detail": "The retained evidence copy omits the original project Identity and Blueprint files; no canon was reconstructed."
+    }
+  },
+  "current_local_publication": {
+    "command": "python -m auteur.cli publish --project <disposable-copy> --format html,epub --output-dir <disposable-copy>/exports-current",
+    "result": "Published The Bowl Under the Lamp; snapshot pub_54ef3831baf4b178",
+    "outputs": {
+      "book.html": {
+        "path": ".tmp/p5-current-source-retained/exports-current/book.html",
+        "sha256": "46dfe3055f346a85602e35e54474bbbf90f08580abcb7b78b30e88ed65682379",
+        "bytes": 9823
+      },
+      "book.epub": {
+        "path": ".tmp/p5-current-source-retained/exports-current/book.epub",
+        "sha256": "99fbab03ae2a552ee9350a3389d944b962d44f5bb3c62c2db311712918bf99fe",
+        "bytes": 12074
+      }
+    }
+  },
+  "claim_ceiling": "The current product source reopened the retained accepted Book and completion record and exported current HTML/EPUB from a disposable copy. This does not demonstrate a new editorial change, restore omitted Identity/Blueprint state, establish served-browser usability, or close C7/M6."
+}
