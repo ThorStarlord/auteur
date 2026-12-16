@@ -42,6 +42,7 @@
     quickDraftPollGeneration: 0,
     chapterAgentHandoff: null,
     sourceDiscoveryHandoff: null,
+    sourceOutlineHandoff: null,
     sceneRealization: null,
     sceneRealizationRequest: null,
   };
@@ -175,6 +176,7 @@
     state.workspaceId = workspaceId;
     state.chapterAgentHandoff = null;
     state.sourceDiscoveryHandoff = null;
+    state.sourceOutlineHandoff = null;
     state.sceneRealization = null;
     state.sceneRealizationRequest = null;
     state.activeLensId = null;
@@ -1177,6 +1179,65 @@
       return projection;
     }).catch(function (error) {
       setStatus("Source reading was not applied: " + error.message + ". The response remains available for review.");
+      return null;
+    });
+  }
+
+  function sourceOutlineInstructions(handoff) {
+    if (!handoff || !state.workspaceId) return "";
+    return "Read the exact source-derived Outline request in the currently open Auteur project.\n" +
+      "Request file: " + handoff.request_path + "\n" +
+      "Expected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+      "Use auteur.host_agent.load_host_agent_request and verify request_sha256. Develop a working whole-Book Chapter organization from the exact selected source, accepted Story Identity and Structure, and author intention. Treat these as newly proposed Chapters, not divisions already present in the source. Cite exact selected-source evidence for each Chapter, explain interpretation separately from new development, preserve independent character purposes, and include alternatives or tradeoffs when useful. Return output matching HostAgentOutlineOutput, then build the full envelope with auteur.host_agent.build_host_agent_response(request, output_json). Do not accept Structure, Chapters, or canon. Paste the complete response envelope below.";
+  }
+
+  function prepareSourceOutline() {
+    if (!state.workspaceId || state.sourceOutlineHandoff) return Promise.resolve(null);
+    var workspaceId = state.workspaceId;
+    var expectedSessionVersion = state.sessionVersion;
+    setStatus("Preparing a source-grounded Outline request for your coding agent…");
+    return fetch("/api/beginner/workspaces/" + encodeURIComponent(workspaceId) + "/outline/host-agent/prepare", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        expected_session_version: expectedSessionVersion,
+        command_id: nextCommandId("source-outline"),
+      }),
+    }).then(readJson).then(function (handoff) {
+      if (state.workspaceId !== workspaceId) return null;
+      state.sourceOutlineHandoff = Object.assign({}, handoff, { workspace_id: workspaceId });
+      render(state.currentProjection);
+      setStatus("");
+      return handoff;
+    }).catch(function (error) {
+      setStatus("Could not prepare the source-derived Outline: " + error.message);
+      return null;
+    });
+  }
+
+  function completeSourceOutline() {
+    var handoff = state.sourceOutlineHandoff;
+    var input = $("source-outline-response");
+    if (!handoff || !input || !state.workspaceId) return Promise.resolve(null);
+    var response;
+    try { response = JSON.parse(input.value); }
+    catch (error) { setStatus("Paste the complete JSON response envelope from your coding agent."); return Promise.resolve(null); }
+    setStatus("Checking source evidence and saving the Outline for your review…");
+    return fetch("/api/beginner/workspaces/" + encodeURIComponent(state.workspaceId) + "/outline/host-agent/complete", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        expected_session_version: handoff.expected_session_version,
+        command_id: nextCommandId("complete-source-outline"),
+        response: response,
+      }),
+    }).then(readJson).then(function (projection) {
+      state.sourceOutlineHandoff = null;
+      render(projection);
+      setStatus("Working Outline saved. Review its source interpretation, alternatives, and proposed Chapter roles before continuing.");
+      return projection;
+    }).catch(function (error) {
+      setStatus("The Outline was not applied: " + error.message + ". The response remains available for review.");
       return null;
     });
   }
@@ -2393,11 +2454,20 @@
         if (continuation && continuation.outline_proposal) {
           html.push("<h3>Whole-story outline</h3><p>" + escapeHtml(continuation.outline_proposal.title) + "</p>");
           if (continuation.outline_proposal.source_manifest_sha256) {
-            html.push('<p class="muted">Source divisions remain distinct. Outline review is separate from accepted native Structure; no Scene boundaries are inferred from these Chapters.</p>');
+            var sourceDerivedChapters = (continuation.outline_proposal.chapters || []).every(function (chapter) {
+              return !chapter.source_section_sha256;
+            });
+            html.push(sourceDerivedChapters
+              ? '<p class="muted">These Chapter roles are a new working organization developed from selected source material. The source itself remains unchanged; no Scene boundaries are inferred.</p>'
+              : '<p class="muted">The existing source divisions remain distinct. Outline review is separate from accepted native Structure; no Scene boundaries are inferred from these Chapters.</p>');
+            if (continuation.outline_proposal.proposal_rationale) html.push('<p><strong>Why this organization:</strong> ' + escapeHtml(continuation.outline_proposal.proposal_rationale) + '</p>');
+            if (continuation.outline_proposal.alternative_readings && continuation.outline_proposal.alternative_readings.length) html.push('<h4>Alternative readings</h4>' + listHtml(continuation.outline_proposal.alternative_readings));
+            if (continuation.outline_proposal.tradeoffs && continuation.outline_proposal.tradeoffs.length) html.push('<h4>Tradeoffs</h4>' + listHtml(continuation.outline_proposal.tradeoffs));
+            if (continuation.outline_proposal.risks && continuation.outline_proposal.risks.length) html.push('<h4>Risks to keep in view</h4>' + listHtml(continuation.outline_proposal.risks));
             if (continuation.outline_accepted) {
               html.push('<ol class="source-outline-reading">');
               (continuation.outline_proposal.chapters || []).forEach(function (chapter) {
-                html.push('<li><h4>' + escapeHtml(chapter.source_heading || ("Chapter " + chapter.chapter_index)) + '</h4>' +
+                html.push('<li><h4>' + escapeHtml(chapter.source_heading || ("Chapter " + chapter.chapter_index + (chapter.role ? ": " + chapter.role : ""))) + '</h4>' +
                   '<p><strong>Function:</strong> ' + escapeHtml(chapter.role) + '</p>' +
                   '<p><strong>Purpose:</strong> ' + escapeHtml(chapter.purpose) + '</p>' +
                   '<p><strong>Reader after:</strong> ' + escapeHtml(chapter.reader_after) + '</p></li>');
@@ -2409,7 +2479,7 @@
             } else {
               html.push('<div class="source-outline-editor" aria-label="Review and revise source-grounded Outline">');
               (continuation.outline_proposal.chapters || []).forEach(function (chapter) {
-                html.push('<fieldset class="source-outline-chapter"><legend>Chapter ' + chapter.chapter_index + ': ' + escapeHtml(chapter.source_heading || "Source division") + '</legend>');
+                html.push('<fieldset class="source-outline-chapter"><legend>Chapter ' + chapter.chapter_index + ': ' + escapeHtml(chapter.source_heading || chapter.role || "Proposed literary role") + '</legend>');
                 if (chapter.source_evidence) html.push('<blockquote><strong>Source evidence:</strong> ' + escapeHtml(chapter.source_evidence) + '</blockquote>');
                 if (chapter.source_interpretation) html.push('<p><strong>Initial interpretation:</strong> ' + escapeHtml(chapter.source_interpretation) + '</p>');
                 [
@@ -2438,6 +2508,26 @@
             html.push("<h4>Accepted Structure choices</h4>" + listHtml(continuation.outline_proposal.structure_constraints));
           }
         }
+        var sourceOrganization = projection.source_organization;
+        var needsSourceDerivedOutline = hasSelectedLiterarySource && !sourceOrganization &&
+          !(continuation && continuation.outline_proposal) && available.indexOf("propose-outline") >= 0;
+        if (needsSourceDerivedOutline) {
+          html.push('<section class="phase-transition source-derived-outline" aria-label="Develop a working Outline from exploratory literary material">' +
+            '<h3>Develop the literary organization</h3>' +
+            '<p>The selected source has no explicit Chapter divisions. Ask your coding agent to propose a source-grounded working Outline, preserving what is established while marking interpretation and new development.</p>' +
+            '<button type="button" class="continue-button primary-next-action" data-source-outline-prepare>Prepare source-grounded Outline request</button></section>');
+        }
+        if (state.sourceOutlineHandoff) {
+          var outlineHandoff = state.sourceOutlineHandoff;
+          html.push('<section class="quick-draft-host-controls source-outline-handoff" aria-label="Pending source-grounded Outline request">' +
+            '<p class="hint">Auteur prepared this exact request. Have your coding agent read it and return the complete response envelope.</p>' +
+            '<p>Request file: <code>' + escapeHtml(outlineHandoff.request_path) + '</code></p>' +
+            '<p>Request SHA-256: <code>' + escapeHtml(outlineHandoff.request_sha256) + '</code></p>' +
+            '<pre aria-label="Instructions for your coding agent">' + escapeHtml(sourceOutlineInstructions(outlineHandoff)) + '</pre>' +
+            '<label for="source-outline-response">Paste the complete JSON response envelope</label>' +
+            '<textarea id="source-outline-response" rows="8" spellcheck="false"></textarea>' +
+            '<div class="surface-actions"><button type="button" data-source-outline-complete>Review working Outline</button></div></section>');
+        }
         if (continuation && continuation.chapter_plan) {
           html.push("<h3>Chapter 1 plan</h3><p>" + escapeHtml(continuation.chapter_plan.what_changes) + "</p>");
         }
@@ -2452,7 +2542,7 @@
             html.push('<div class="surface-actions"><button type="button" data-add-scene-plan>Add Scene</button><button type="button" data-save-scene-plans>Save Scene revisions</button></div>');
           }
         }
-        var stepAction = projectedPrimary && stepByStepLabels[projectedPrimary.action_id]
+        var stepAction = needsSourceDerivedOutline ? null : projectedPrimary && stepByStepLabels[projectedPrimary.action_id]
           ? projectedPrimary.action_id
           : available.filter(function (action) { return stepByStepLabels[action]; })[0];
         if (stepAction) {
@@ -2564,6 +2654,10 @@
       state.continuationCustomize = true;
       sendAction("propose-outline", {}, refreshOutlineButton.textContent.trim());
     });
+    var sourceOutlinePrepareButton = body.querySelector("[data-source-outline-prepare]");
+    if (sourceOutlinePrepareButton) sourceOutlinePrepareButton.addEventListener("click", prepareSourceOutline);
+    var sourceOutlineCompleteButton = body.querySelector("[data-source-outline-complete]");
+    if (sourceOutlineCompleteButton) sourceOutlineCompleteButton.addEventListener("click", completeSourceOutline);
 
     var planButton = body.querySelector('[data-chapter-launch="prepare"]');
     if (planButton) planButton.addEventListener("click", prepareChapterLaunch);
