@@ -87,6 +87,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -156,6 +157,8 @@ from .discovery import (
     DiscoveryRecommender,
     UnavailableDiscoveryRecommender,
     discovery_basis_fingerprint,
+    host_agent_source_discovery_recommendation,
+    prepare_host_agent_source_discovery_request,
 )
 from .discovery_models import DiscoveryRecommendationStatus
 from .drafting import draft_candidate_chapter, outline_from_accepted_continuation
@@ -188,6 +191,7 @@ from .persistence import (
     JsonValue,
     ReceiptAcquisition,
     _FilesystemLock,
+    _atomic_write,
 )
 from .literary_formalization import (
     LiterarySourceManifest,
@@ -1011,6 +1015,250 @@ class BeginnerWorkspaceApplication:
                     },
                 },
             ),
+        )
+        return self.projection()
+
+    def prepare_host_agent_source_discovery(
+        self, *, expected_session_version: int, command_id: str
+    ) -> dict[str, Any]:
+        """Prepare an exact host-agent request when source Discovery has no configured executor."""
+        from auteur.host_agent import write_host_agent_request
+
+        if not isinstance(command_id, str) or not re.fullmatch(r"[A-Za-z0-9._-]+", command_id):
+            raise BeginnerWorkspaceError("command_id must be a non-empty path-safe identifier")
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        if (
+            session.discovery_recommendation is None
+            or session.discovery_recommendation.status is not DiscoveryRecommendationStatus.UNAVAILABLE
+        ):
+            raise BeginnerWorkspaceError(
+                "host-agent source Discovery is available only while the current source recommendation is unavailable"
+            )
+        analysis = session.architecture_analysis
+        if analysis is None or analysis.stale or not self._analysis_is_current(session):
+            raise BeginnerWorkspaceError(
+                "architecture analysis is stale; reanalyze before preparing source Discovery"
+            )
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerWorkspaceError("the saved literary source could not be verified") from exc
+        if source is None:
+            raise BeginnerWorkspaceError("a selected literary source is required for this Discovery handoff")
+
+        request = prepare_host_agent_source_discovery_request(
+            workspace_id=self.workspace_id,
+            command_id=command_id,
+            expected_session_version=expected_session_version,
+            premise=session.premise,
+            analysis=analysis,
+            source=source,
+            composition=session.working_composition,
+            guidance_genre=session.guidance_genre,
+        )
+        base = self.session_store.session_path.parent / "discovery" / "host_agent"
+        request_folder = base / "requests" / request.request_sha256
+        with _FilesystemLock(base / ".latest_request.lock"):
+            request_path = request_folder / "request.json"
+            if request_path.exists():
+                from auteur.host_agent import load_host_agent_request
+
+                existing = load_host_agent_request(request_path)
+                if existing != request:
+                    raise BeginnerPersistenceError(
+                        "host-agent Discovery request identity conflicts with its persisted packet"
+                    )
+            else:
+                write_host_agent_request(request_path, request)
+            _atomic_write(
+                base / "latest_request.json",
+                json.dumps({"request_sha256": request.request_sha256}, indent=2) + "\n",
+            )
+        project_root = self.session_store.workspace_root.resolve()
+        response_path = request_folder / "response.json"
+        return {
+            "workspace_id": self.workspace_id,
+            "command_id": command_id,
+            "expected_session_version": expected_session_version,
+            "request_id": request.request_id,
+            "candidate_id": request.candidate_id,
+            "request_sha256": request.request_sha256,
+            "request_path": request_path.resolve().relative_to(project_root).as_posix(),
+            "response_path": response_path.resolve().relative_to(project_root).as_posix(),
+        }
+
+    def complete_host_agent_source_discovery(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> WorkspaceProjection:
+        """Serialize latest-request validation with competing host-agent Discovery requests."""
+        base = self.session_store.session_path.parent / "discovery" / "host_agent"
+        with _FilesystemLock(base / ".latest_request.lock"):
+            return self._complete_host_agent_source_discovery_locked(
+                expected_session_version=expected_session_version,
+                command_id=command_id,
+                response_payload=response_payload,
+            )
+
+    def _complete_host_agent_source_discovery_locked(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        response_payload: dict[str, Any],
+    ) -> WorkspaceProjection:
+        """Validate and persist a host-agent reading through the existing Discovery owner state."""
+        from auteur.host_agent import (
+            load_host_agent_request,
+            validate_host_agent_response,
+            write_host_agent_response,
+        )
+
+        if not isinstance(command_id, str) or not re.fullmatch(r"[A-Za-z0-9._-]+", command_id):
+            raise BeginnerWorkspaceError("command_id must be a non-empty path-safe identifier")
+        if not isinstance(response_payload, dict):
+            raise BeginnerWorkspaceError("host-agent response must be an object")
+        base = self.session_store.session_path.parent / "discovery" / "host_agent"
+        pointer_path = base / "latest_request.json"
+        try:
+            pointer = json.loads(pointer_path.read_text(encoding="utf-8"))
+            request_sha256 = pointer["request_sha256"]
+            if not isinstance(request_sha256, str) or not re.fullmatch(r"[a-f0-9]{64}", request_sha256):
+                raise ValueError("invalid latest request pointer")
+            request_folder = base / "requests" / request_sha256
+            request = load_host_agent_request(request_folder / "request.json")
+            response = validate_host_agent_response(request, response_payload)
+        except (OSError, KeyError, TypeError, ValueError) as exc:
+            supplied_sha = response_payload.get("request_sha256")
+            target = (
+                base / "requests" / supplied_sha
+                if isinstance(supplied_sha, str) and re.fullmatch(r"[a-f0-9]{64}", supplied_sha)
+                else base
+            )
+            _atomic_write(
+                target / "rejected_response.json",
+                json.dumps({"response": response_payload, "rejection": str(exc)}, ensure_ascii=False, indent=2) + "\n",
+            )
+            raise BeginnerWorkspaceError(str(exc)) from exc
+
+        if request.role != "beginner_source_grounded_discovery":
+            raise BeginnerWorkspaceError("the latest request is not a source-grounded Discovery request")
+        settings = request.settings
+        if (
+            settings.get("workspace_id") != self.workspace_id
+            or settings.get("expected_session_version") != expected_session_version
+        ):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("host-agent response belongs to a superseded Discovery request")
+
+        session = self.session_store.load()
+        if session.session_version not in {
+            expected_session_version,
+            expected_session_version + 1,
+        }:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("Project changed after source Discovery was prepared")
+        analysis = session.architecture_analysis
+        if analysis is None or analysis.stale or not self._analysis_is_current(session):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("architecture analysis changed after source Discovery was prepared")
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("saved literary source changed after source Discovery was prepared") from exc
+        if source is None:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("saved literary source is no longer available")
+        basis = discovery_basis_fingerprint(
+            analysis, session.working_composition, session.guidance_genre, source.manifest_sha256
+        )
+        if (
+            source.manifest_sha256 != settings.get("source_manifest_sha256")
+            or analysis.analysis_id != settings.get("source_analysis_id")
+            or analysis_basis_fingerprint(analysis) != settings.get("analysis_basis_fingerprint")
+            or basis != settings.get("discovery_basis_fingerprint")
+        ):
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("source or Discovery basis changed after the request was prepared")
+        try:
+            recommendation = host_agent_source_discovery_recommendation(
+                response_text=response.text,
+                analysis=analysis,
+                source=source,
+                composition=session.working_composition,
+                guidance_genre=session.guidance_genre,
+            )
+        except (TypeError, ValueError) as exc:
+            _atomic_write(
+                request_folder / "rejected_response.json",
+                json.dumps({"response": response.model_dump(), "rejection": str(exc)}, ensure_ascii=False, indent=2) + "\n",
+            )
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        prior = session.discovery_recommendation
+        if prior is not None and prior.status is DiscoveryRecommendationStatus.UNAVAILABLE:
+            recommendation = recommendation.model_copy(
+                update={"supersedes_recommendation_id": prior.recommendation_id}
+            )
+        operation_intent: JsonObject = {
+            "operation": "complete_host_agent_source_discovery",
+            "request_sha256": request.request_sha256,
+            "source_manifest_sha256": source.manifest_sha256,
+            "discovery_basis_fingerprint": basis,
+            "recommendation_id": recommendation.recommendation_id,
+            "expected_session_version": expected_session_version,
+        }
+        response_digest = hashlib.sha256(
+            json.dumps(response.model_dump(), sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        ).hexdigest()
+        operation_intent["response_sha256"] = response_digest
+        acquisition = self.receipt_store.begin(
+            command_id,
+            command_type="create_workspace",
+            operation_intent=operation_intent,
+        )
+        if acquisition.outcome == "completed_replay":
+            return self.projection()
+        if acquisition.outcome == "existing_in_progress":
+            if (
+                session.discovery_recommendation is not None
+                and session.discovery_recommendation.recommendation_id == recommendation.recommendation_id
+                and session.session_version == expected_session_version + 1
+            ):
+                self.receipt_store.recover_complete(
+                    command_id,
+                    command_type="create_workspace",
+                    operation_intent=operation_intent,
+                    result=cast(JsonValue, {"kind": "host_agent_source_discovery", "data": {"recommendation_id": recommendation.recommendation_id}}),
+                )
+                return self.projection()
+            raise BeginnerWorkspaceError(f"source Discovery command is already in progress: {command_id}")
+        if session.session_version != expected_session_version:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("Project changed after source Discovery was prepared")
+        if prior is None or prior.status is not DiscoveryRecommendationStatus.UNAVAILABLE:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise BeginnerConcurrencyError("another Discovery result superseded this request")
+        try:
+            self.session_store.update(
+                expected_session_version,
+                lambda current: current.model_copy(update={"discovery_recommendation": recommendation}),
+            )
+        except BeginnerConcurrencyError:
+            _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+            raise
+        write_host_agent_response(request_folder / "response.json", response)
+        _atomic_write(
+            request_folder / "result.json",
+            json.dumps(recommendation.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
+        )
+        self.receipt_store.complete(
+            acquisition,
+            cast(JsonValue, {"kind": "host_agent_source_discovery", "data": {"recommendation_id": recommendation.recommendation_id}}),
         )
         return self.projection()
 

@@ -6,6 +6,10 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 from auteur.beginner.server import BeginnerWorkspaceServer
+from auteur.beginner.discovery_models import LiterarySourceClaim, LiterarySourceReading
+from auteur.beginner.studio_store import CanvasItem, CanvasPosition, CanvasStore
+from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.identity import HighLevelCentralEngine, StoryIdentity
 
 
 @contextmanager
@@ -106,3 +110,98 @@ def test_recent_story_index_skips_damaged_workspace_without_blocking_home(tmp_pa
 
         recent = _get_json(server, "/api/beginner/workspaces")["workspaces"]
         assert [item["workspace_id"] for item in recent] == [healthy_id]
+
+
+def test_source_discovery_host_agent_route_prepares_bound_request(tmp_path: Path) -> None:
+    with running_server(tmp_path) as server:
+        store = CanvasStore(tmp_path, "source-project")
+        store.create()
+        canvas = store.apply(
+            "create-item",
+            expected_revision=0,
+            command_id="seed-source",
+            payload={
+                "item": CanvasItem(
+                    id="vision", kind="note", title="Vision", content="A fair mystery about the folding screen."
+                ).model_dump(mode="json"),
+                "position": CanvasPosition(x=0, y=0).model_dump(mode="json"),
+            },
+        )
+        status, created = _post_json(
+            server,
+            "/api/beginner/workspaces",
+            {
+                "command_id": "create-source-workspace",
+                "workspace_id": "source-project",
+                "project_id": "source-project",
+                "premise": "A fair mystery about the folding screen.",
+                "studio_source": {
+                    "canvas_id": "source-project",
+                    "expected_revision": canvas.revision,
+                    "item_ids": ["vision"],
+                    "scope": "book",
+                },
+            },
+        )
+        assert status == 201
+        _, continued = _post_json(
+            server,
+            "/api/beginner/workspaces/source-project/commands/continue-architecture",
+            {
+                "workspace_id": "source-project",
+                "expected_session_version": created["session_version"],
+                "command_id": "continue-source-architecture",
+                "payload": {},
+            },
+        )
+        status, handoff = _post_json(
+            server,
+            "/api/beginner/workspaces/source-project/discovery/host-agent/prepare",
+            {
+                "expected_session_version": continued["session_version"],
+                "command_id": "prepare-source-discovery",
+            },
+        )
+        assert status == 202
+        assert handoff["workspace_id"] == "source-project"
+        assert handoff["request_id"].startswith(handoff["candidate_id"] + ":")
+        assert (tmp_path / handoff["request_path"]).is_file()
+        request = load_host_agent_request(tmp_path / handoff["request_path"])
+        output = {
+            "source_manifest_sha256": request.settings["source_manifest_sha256"],
+            "literary_source_reading": LiterarySourceReading(
+                source_manifest_sha256=request.settings["source_manifest_sha256"],
+                explicit_meanings=(
+                    LiterarySourceClaim(
+                        statement="The selected source establishes a folding-screen mystery.",
+                        evidence="A fair mystery about the folding screen.",
+                        source_item_ids=("vision",),
+                    ),
+                ),
+            ).model_dump(mode="json"),
+            "identity_candidate": StoryIdentity(
+                title="A Fair Screen Mystery",
+                core_answer="A fair mystery follows the folding screen's physical evidence.",
+                central_engine=HighLevelCentralEngine(
+                    want="Understand the screen's changed arrangement.",
+                    resistance="Its traces are incomplete.",
+                    conflict="Inquiry must not outrun evidence.",
+                    stakes="A fair account depends on what the evidence can establish.",
+                    change="The investigator learns to distinguish observation from inference.",
+                ),
+            ).model_dump(mode="json"),
+        }
+        response = build_host_agent_response(request, json.dumps(output)).model_dump()
+        status, completed = _post_json(
+            server,
+            "/api/beginner/workspaces/source-project/discovery/host-agent/complete",
+            {
+                "expected_session_version": handoff["expected_session_version"],
+                "command_id": "complete-source-discovery",
+                "response": response,
+            },
+        )
+        assert status == 200
+        assert completed["discovery"]["status"] == "needs_author_choice"
+        assert completed["discovery"]["selected_direction_id"] is None
+        assert completed["identity_candidate"] is None
