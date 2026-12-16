@@ -22,3 +22,9 @@ The only literary-material changes were removing the duplicated Book divider fro
 - Movement detection currently recognizes unchanged paragraphs of 60 or more normalized characters. A paragraph substantially changed during movement may not trigger the unresolved warning; marker-based Chapter candidates still require Chapter review and explicit author acceptance.
 
 See [run-report.json](run-report.json) and [MANIFEST.json](MANIFEST.json) for exact identities and retained owner artifacts.
+
+## Local publication
+
+The supported `auteur publish` owner exported the accepted `book_01:expression_v003` to [HTML](exports/book.html) and [EPUB](exports/book.epub) in the disposable Project. Snapshot `pub_9b78c4c239bd807f` records all four Chapters. The publisher run, source identity and exact artifact hashes are retained in `run-report.json` and `MANIFEST.json`. The Windows Project's source Markdown used CRLF; its tracked copy is normalized to LF. Both byte hashes and the relationship are recorded so the source is not misrepresented as byte-identical. This local export does not create Book reconciliation completion or canonical narrative state.
+
+The manifest records retained repository SHA-256/byte counts alongside the original disposable-run artifact measurements, because Git normalizes text line endings. For Book v003, the original Windows Project file hash remains `c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb`; the LF-normalized retained manuscript and publisher source hash are `fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b`.

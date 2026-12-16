@@ -75,7 +75,13 @@
     "chapter_findings": 0,
     "book_findings": 0,
     "unresolved_findings": 0,
-    "fresh_process_status": "fresh"
+    "fresh_process_status": "fresh",
+    "retained_git_artifact": {
+      "path": "book/book_v003.md",
+      "sha256": "fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b",
+      "bytes": 26970,
+      "line_endings": "LF"
+    }
   },
   "validation": {
     "pytest_command": "python -m pytest tests/test_book_reconciliation.py tests/test_book_external_routing_dogfood.py -q",
@@ -97,5 +103,29 @@
     "The acceptances and Book are disposable simulated-author state, not canonical narrative history.",
     "No human usability or independent full-Book artistic-effectiveness claim is made."
   ],
-  "claim_ceiling": "Focused Book reconciliation correction and disposable integrated Book exercise; not M6 completion or release qualification."
+  "claim_ceiling": "Focused Book reconciliation correction and disposable integrated Book exercise; not M6 completion or release qualification.",
+  "publication": {
+    "command": "auteur publish --project <disposable-project> --format html,epub --output-dir <evidence>/exports",
+    "entrypoint": "auteur.cli.main, with PYTHONPATH set to this isolated worktree src",
+    "snapshot_id": "pub_9b78c4c239bd807f",
+    "source_book_expression_id": "book_01:expression_v003",
+    "source_revision": 3,
+    "source_content_hash": "sha256:fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b",
+    "outputs": [
+      {
+        "path": "exports/book.html",
+        "sha256": "2cb5ee5e32fba81076ac4cba259457f62830f3e2f397316fde8005e2b11ddd8a",
+        "bytes": 29626,
+        "format": "html"
+      },
+      {
+        "path": "exports/book.epub",
+        "sha256": "4c07d64e46741593cbed4a60f9a6216bb91e3c08a75c9115bf1ca2e82e43f7eb",
+        "bytes": 32947,
+        "format": "epub",
+        "chapter_count": 4
+      }
+    ],
+    "source_line_ending_note": "The disposable Windows Project book_v003.md was 27353 bytes with SHA-256 c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb (CRLF). The retained Git manuscript normalizes the same prose to 26970 LF bytes with SHA-256 fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b; the publication snapshot records that normalized content hash."
+  }
 }
