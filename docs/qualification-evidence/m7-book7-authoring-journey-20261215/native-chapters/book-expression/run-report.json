@@ -48,11 +48,13 @@
     "single_chapter_punctuation_inspection": "inspection_20261216180313883021 routed Chapter 1 to inspection_20261216180323299713.",
     "chapter_result": "unresolved markerless; stable Scene ownership unavailable for this accepted-prose-derived Chapter Expression.",
     "candidate_or_acceptance_created": false,
-    "historical_accepted_content_mutated": false
+    "historical_accepted_content_mutated": false,
+    "single_chapter_artifact_correction": "The prior file named punctuation-chapter-01.md contains the complete four-Chapter Book with generated wrapper markers, so the prior single-Chapter routing result is not valid single-Chapter evidence. It is superseded by native-chapters/book-expression/source-grounded-import-revision/run-report.json, which records extraction, source-bound import, exact host-agent critic execution, attributed disposable acceptance, Chapter Expression v002, proposed Book Expression v002, and fresh-process resumption."
   },
   "limitations": [
-    "The Book source contains literal question-mark substitutions in accepted Chapter 1 and 2 prose; the punctuation-restored external copy remains unaccepted.",
-    "The later Tomas Quick Draft is preserved as a separate working Studio candidate and is not included in this four-Chapter Book Expression."
+    "The Book source contains literal question-mark substitutions in accepted Chapter 1 and 2 prose; the corrected Chapter 1 punctuation revision was exercised separately and accepted only in a disposable Project.",
+    "The later Tomas Quick Draft remains separate working Studio material; an independent reader advised against appending it as a fifth Chapter without an explicit author decision about a continuing Tomas arc.",
+    "Book Expression v002 from the corrected exercise remains proposed and unaccepted."
   ],
   "archived_files": [
     {

@@ -4,7 +4,7 @@ source_assembly:
   revision: 1
   content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
 external_manuscript:
-  path: C:\Users\Admin\AppData\Local\Temp\auteur-book7-book-reconciliation-20261216\book\expression\reconciliation\delegated_manuscripts\inspection_20261216180313883021\chapter_001.md
+  path: "[disposable local source path omitted]"
   content_hash: sha256:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99
   marker_state: unresolved_divergence
 recognized_chapter_title:

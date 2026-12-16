@@ -3,165 +3,324 @@
   "archive_line_endings": "LF",
   "files": [
     {
-      "path": "README.md",
-      "source_bytes": 2254,
-      "source_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df",
-      "archive_bytes": 2254,
-      "archive_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df"
-    },
-    {
       "path": "book/expression/book_v001.md",
-      "source_bytes": 26875,
-      "source_sha256": "f74f47b89ba72457239c46b4e0250973aa7d5ca03c1c03b6b76e24c31f6261aa",
-      "archive_bytes": 26492,
-      "archive_sha256": "e81577894e0b6135722c92cd044545820f1ad9b17cc4d469143b84bdfe0f47c1"
+      "bytes": 26875,
+      "sha256": "f74f47b89ba72457239c46b4e0250973aa7d5ca03c1c03b6b76e24c31f6261aa"
     },
     {
       "path": "book/expression/book_v001.yaml",
-      "source_bytes": 1190,
-      "source_sha256": "7c259c1bf8846cd5e6f6171c9e989c8b5985968384d07eeb37ba02a06d9c5e03",
-      "archive_bytes": 1155,
-      "archive_sha256": "ae4928e560f112296d349c01b13d42f017e1a46327db0954b8721267e0720465"
+      "bytes": 1190,
+      "sha256": "7c259c1bf8846cd5e6f6171c9e989c8b5985968384d07eeb37ba02a06d9c5e03"
     },
     {
       "path": "book/expression/reconciliation/inspections/inspection_20261216180240957291.yaml",
-      "source_bytes": 2086,
-      "source_sha256": "01fcd81ec29b736f5e1dab74821c7aa0bb87104030118b30cdfef4031f229541",
-      "archive_bytes": 2031,
-      "archive_sha256": "c3002c7f741a186fdec4862b11e4261606b2ae8104a51b4c7365dd79c902b1ef"
+      "bytes": 1972,
+      "sha256": "0ea82db48a2b4354ff60372e6eb1b539f816581c8fb1fb55f792305981732e01"
     },
     {
       "path": "book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
-      "source_bytes": 13033,
-      "source_sha256": "6b7b45d1caec3f6508744a71cf3947561ea5e500332f0fca190e7cc2b1b2b2ef",
-      "archive_bytes": 12853,
-      "archive_sha256": "d2ae214906b65091b16f7d82821ae144739bb8a0a50f98b2833c6572346cdf01"
+      "bytes": 12792,
+      "sha256": "389713259070457246c8240e6a3324e188d56bed66fef4dd15803b6086dca587"
     },
     {
       "path": "book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
-      "source_bytes": 519,
-      "source_sha256": "33e414d3fe6760a31db68884970daffbb54a61072965caf25c3baf19dbe68f31",
-      "archive_bytes": 507,
-      "archive_sha256": "dee38a1ed469de2f5e111e4ad8db7668dc4aba52f076b4768f05c6aef03c63de"
+      "bytes": 519,
+      "sha256": "33e414d3fe6760a31db68884970daffbb54a61072965caf25c3baf19dbe68f31"
     },
     {
       "path": "book/structure.yaml",
-      "source_bytes": 85,
-      "source_sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7",
-      "archive_bytes": 79,
-      "archive_sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
+      "bytes": 85,
+      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7"
     },
     {
       "path": "chapters/01/expression/accepted.yaml",
-      "source_bytes": 1079,
-      "source_sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1",
-      "archive_bytes": 1047,
-      "archive_sha256": "f95c56761f5c3d460a30eb1de1a8dbfb2c9610c6ba3d858e5f2c4fc3e45666b3"
+      "bytes": 1079,
+      "sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1"
     },
     {
       "path": "chapters/01/expression/chapter_v001.md",
-      "source_bytes": 8925,
-      "source_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
-      "archive_bytes": 8925,
-      "archive_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+      "bytes": 8925,
+      "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
     },
     {
       "path": "chapters/01/expression/chapter_v001.yaml",
-      "source_bytes": 1079,
-      "source_sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1",
-      "archive_bytes": 1047,
-      "archive_sha256": "f95c56761f5c3d460a30eb1de1a8dbfb2c9610c6ba3d858e5f2c4fc3e45666b3"
+      "bytes": 1079,
+      "sha256": "7dea34f180ed7ce38a5ea763373c4743d53cbde4fd728b34398dec88a92aead1"
     },
     {
       "path": "chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
-      "source_bytes": 1770,
-      "source_sha256": "f498afa5e85ea9bb9e79150412f3b39abc4cb3eee531926821c29c548858f60c",
-      "archive_bytes": 1722,
-      "archive_sha256": "cc3ba2269a3b366378afaa3ae6a234cf5029cbb7c99c7c2e4cbdb2a5ca302858"
+      "bytes": 1587,
+      "sha256": "bca81fe5d1dbb2a9aca4f959121a17d107f8ab81538aa5c62f4139f12575867e"
     },
     {
       "path": "chapters/02/expression/accepted.yaml",
-      "source_bytes": 1079,
-      "source_sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08",
-      "archive_bytes": 1047,
-      "archive_sha256": "7d9d948b0973d3cf499bad6aba19e20246112dbaac789df8ab5be00eed87917d"
+      "bytes": 1079,
+      "sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08"
     },
     {
       "path": "chapters/02/expression/chapter_v001.md",
-      "source_bytes": 7171,
-      "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
-      "archive_bytes": 7171,
-      "archive_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+      "bytes": 7171,
+      "sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
     },
     {
       "path": "chapters/02/expression/chapter_v001.yaml",
-      "source_bytes": 1079,
-      "source_sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08",
-      "archive_bytes": 1047,
-      "archive_sha256": "7d9d948b0973d3cf499bad6aba19e20246112dbaac789df8ab5be00eed87917d"
+      "bytes": 1079,
+      "sha256": "832b5f5a3c152ef3d799ed42c36ca33fb83a96f12d428c487acde10777110a08"
     },
     {
       "path": "chapters/03/expression/accepted.yaml",
-      "source_bytes": 1070,
-      "source_sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c",
-      "archive_bytes": 1038,
-      "archive_sha256": "99b19b5a5b5df63fb551c462ac7bcf2128c578ac7466b3bda349b752925d411d"
+      "bytes": 1070,
+      "sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c"
     },
     {
       "path": "chapters/03/expression/chapter_v001.md",
-      "source_bytes": 4913,
-      "source_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
-      "archive_bytes": 4913,
-      "archive_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+      "bytes": 4913,
+      "sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
     },
     {
       "path": "chapters/03/expression/chapter_v001.yaml",
-      "source_bytes": 1070,
-      "source_sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c",
-      "archive_bytes": 1038,
-      "archive_sha256": "99b19b5a5b5df63fb551c462ac7bcf2128c578ac7466b3bda349b752925d411d"
+      "bytes": 1070,
+      "sha256": "57c04c01609a9d485555498e8426e96895a448790e6efb70a6a1ac01349c6c6c"
     },
     {
       "path": "chapters/04/expression/accepted.yaml",
-      "source_bytes": 1077,
-      "source_sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05",
-      "archive_bytes": 1045,
-      "archive_sha256": "73d4a893e0231b30088f355f98a0ffe331d1535bac25f9434e1abd46c76607e5"
+      "bytes": 1077,
+      "sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05"
     },
     {
       "path": "chapters/04/expression/chapter_v001.md",
-      "source_bytes": 4730,
-      "source_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
-      "archive_bytes": 4730,
-      "archive_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+      "bytes": 4730,
+      "sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
     },
     {
       "path": "chapters/04/expression/chapter_v001.yaml",
-      "source_bytes": 1077,
-      "source_sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05",
-      "archive_bytes": 1045,
-      "archive_sha256": "73d4a893e0231b30088f355f98a0ffe331d1535bac25f9434e1abd46c76607e5"
+      "bytes": 1077,
+      "sha256": "80c1c018934ee8030c68d9cd6e7721da85c58ef5022e406466eb3bf6ea4d3d05"
     },
     {
       "path": "punctuation-chapter-01.md",
-      "source_bytes": 26792,
-      "source_sha256": "542ec07ec0d813dc29b7ec1c21c9f4f07d1975283ca7183ab269209ade939a81",
-      "archive_bytes": 26792,
-      "archive_sha256": "542ec07ec0d813dc29b7ec1c21c9f4f07d1975283ca7183ab269209ade939a81"
+      "bytes": 26792,
+      "sha256": "542ec07ec0d813dc29b7ec1c21c9f4f07d1975283ca7183ab269209ade939a81"
     },
     {
       "path": "punctuation-revision.md",
-      "source_bytes": 26970,
-      "source_sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362",
-      "archive_bytes": 26970,
-      "archive_sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362"
+      "bytes": 26970,
+      "sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3426,
+      "sha256": "f261b23a65b5c081b6d27a4a616ae655fae9398c32a532428360a45c1fae0d05"
     },
     {
       "path": "run-report.json",
-      "source_bytes": 10509,
-      "source_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56",
-      "archive_bytes": 10509,
-      "archive_sha256": "4d66ed1a38887295b31e257bf9bdfd90173d2018a6d9ffa0470f9e761c8bfe56"
+      "bytes": 11268,
+      "sha256": "6f9238e1815607a3090668443847e5e6d104107982faafb65844930f99e76396"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/acceptance/1-sim-author-book7-punctuation-revision-20261216.json",
+      "bytes": 587,
+      "sha256": "d21f55d805212247921020efb6afa36c651f672fc12ddef15367c0ea8f5e0c64"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/request.json",
+      "bytes": 87921,
+      "sha256": "1109059fbc4880c2d60926888a6d4fda218263efd9abac4116f297fade7da43b"
+    },
+    {
+      "path": "source-grounded-import-revision/.auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/response.json",
+      "bytes": 940,
+      "sha256": "0d94f497e2ba5dd717771a9454ecaa59c25cde25d109bd166e60d001c39e8e2f"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/book_v002.md",
+      "bytes": 27182,
+      "sha256": "0d2cbde2e4c3c3355d55081e739baf3b00e82a992cf26304cbd602bb215c482a"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/book_v002.yaml",
+      "bytes": 1190,
+      "sha256": "a4578841777568ac903268e40fcaf72e72b8486d05e2f6026c644565dcf91ac7"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
+      "bytes": 12792,
+      "sha256": "389713259070457246c8240e6a3324e188d56bed66fef4dd15803b6086dca587"
+    },
+    {
+      "path": "source-grounded-import-revision/book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
+      "bytes": 519,
+      "sha256": "33e414d3fe6760a31db68884970daffbb54a61072965caf25c3baf19dbe68f31"
+    },
+    {
+      "path": "source-grounded-import-revision/book/structure.yaml",
+      "bytes": 85,
+      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v001-to-v002.diff",
+      "bytes": 14663,
+      "sha256": "7c7fa16d1c3b124437dd13a6472a49e499fc8ef09ebeccd368710c6a785503de"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v002.md",
+      "bytes": 27182,
+      "sha256": "0d2cbde2e4c3c3355d55081e739baf3b00e82a992cf26304cbd602bb215c482a"
+    },
+    {
+      "path": "source-grounded-import-revision/book-expression-v002.yaml",
+      "bytes": 1190,
+      "sha256": "a4578841777568ac903268e40fcaf72e72b8486d05e2f6026c644565dcf91ac7"
+    },
+    {
+      "path": "source-grounded-import-revision/book-structure.yaml",
+      "bytes": 85,
+      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-accepted-v2.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-candidate.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-import-manifest-redacted.json",
+      "bytes": 723,
+      "sha256": "8308b22434b9ad4fbaaab4bd5db51407ff00fed04672c2dea58282f0c083b748"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-imported-candidate.md",
+      "bytes": 9389,
+      "sha256": "cc44a9af11d187facace5583f14f34dfbcf537661316e1daa75ec37bdbb35eaa"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-punctuation-candidate.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-01-source-snapshot.bin",
+      "bytes": 8925,
+      "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-acceptance-receipt.json",
+      "bytes": 587,
+      "sha256": "d21f55d805212247921020efb6afa36c651f672fc12ddef15367c0ea8f5e0c64"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-candidate-metadata.json",
+      "bytes": 1021,
+      "sha256": "4d380c9a383e011a8a18becbedbe8242ea82a92175fac8aba908dba6f481e43f"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-accepted.yaml",
+      "bytes": 1079,
+      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-v002.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-expression-v002.yaml",
+      "bytes": 1079,
+      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-review-request.json",
+      "bytes": 87921,
+      "sha256": "1109059fbc4880c2d60926888a6d4fda218263efd9abac4116f297fade7da43b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-review-response.json",
+      "bytes": 940,
+      "sha256": "0d94f497e2ba5dd717771a9454ecaa59c25cde25d109bd166e60d001c39e8e2f"
+    },
+    {
+      "path": "source-grounded-import-revision/chapter-validation.json",
+      "bytes": 83,
+      "sha256": "3ed65341a1e9edd9c48992aae2e95eb3a6be1bfc97f01c6918c65826d91e127c"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/draft_v3.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/draft_v3.meta.json",
+      "bytes": 1021,
+      "sha256": "4d380c9a383e011a8a18becbedbe8242ea82a92175fac8aba908dba6f481e43f"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/accepted.yaml",
+      "bytes": 1079,
+      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/chapter_v002.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/chapter_v002.yaml",
+      "bytes": 1079,
+      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
+      "bytes": 1587,
+      "sha256": "bca81fe5d1dbb2a9aca4f959121a17d107f8ab81538aa5c62f4139f12575867e"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/final.md",
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/outline.yaml",
+      "bytes": 12274,
+      "sha256": "9ca18fa521a74ef3804bf4179a1abed4f518a6fb575bb6dfdcf09e3dfae1f48a"
+    },
+    {
+      "path": "source-grounded-import-revision/chapters/01/validation_v3.json",
+      "bytes": 83,
+      "sha256": "3ed65341a1e9edd9c48992aae2e95eb3a6be1bfc97f01c6918c65826d91e127c"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/import_manifest.json",
+      "bytes": 700,
+      "sha256": "fda51f9281120e44e5b0b225e4a2e2df738353ee9cde13cda1bab6efa22ad9e9"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/imported_draft.md",
+      "bytes": 9389,
+      "sha256": "cc44a9af11d187facace5583f14f34dfbcf537661316e1daa75ec37bdbb35eaa"
+    },
+    {
+      "path": "source-grounded-import-revision/imports/chapter_01/20261216_161540_748337/source_snapshot.bin",
+      "bytes": 8925,
+      "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "path": "source-grounded-import-revision/MANIFEST.json",
+      "bytes": 7180,
+      "sha256": "8a8d77aceab2fc47aad6d402510770c5dd9f959eae3308467f1332ec5bcb9a8d"
+    },
+    {
+      "path": "source-grounded-import-revision/README.md",
+      "bytes": 2784,
+      "sha256": "0cf9638c2767fc92906a2a3629e5512e99804a5a3bc0efc886c2aaaabaa2214f"
+    },
+    {
+      "path": "source-grounded-import-revision/run-report.json",
+      "bytes": 3951,
+      "sha256": "d31a0ed4d17b773f17b79f6601b651c7378024010fd0a9c393a5b45c1b13ccd1"
     }
   ]
 }

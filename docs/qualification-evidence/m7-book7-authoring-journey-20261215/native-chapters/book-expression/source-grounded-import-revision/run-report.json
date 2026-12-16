@@ -1,0 +1,92 @@
+{
+  "product_code_baseline": "34760cd8b315974a53ef27c4e2cf1097ef998f73",
+  "source_project_archive_manifest_sha256": "bd03c50f0695ebbd566262979c0dafd74c7b7f6a387e38924dfa335275efa4a8",
+  "source_manifest_sha256": "19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62",
+  "source_chapter1_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+  "chapter1_candidate_sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b",
+  "source_candidate_lexical_tokens_equal": {
+    "base": 1668,
+    "candidate": 1668,
+    "equal_after_normalizing_question_marked_apostrophes": true
+  },
+  "import_run_id": "20261216_161540_748337",
+  "import_manifest_sha256_original_redacted_for_local_path": "a3b8e2e804fdea10fdef3888a4c992e53ac111f9634baf30bbbb076a51adc28a",
+  "critic_request": {
+    "request_id": "chapter-review:1:3:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950:73ccd08b9b2f3b50",
+    "candidate_id": "chapter-review:1:3:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950",
+    "request_sha256": "73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220"
+  },
+  "critic_response": {
+    "backend": "host-agent",
+    "runtime": "codex-subagent",
+    "model": "GPT-6",
+    "request_sha256": "73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220",
+    "outcome": "5 critics returned findings: []; Chapter validation passed."
+  },
+  "chapter_structure_acceptance": {
+    "accepted_by": "simulated-author-disposable-book7",
+    "lifecycle": "accepted",
+    "health": "valid",
+    "freshness": "fresh",
+    "rationale": "Retain the source-grounded Chapter 1 role and single-scene organization: Inez observes and asks without naming who moved the screen; Tomas remains independently focused on the shadow image."
+  },
+  "chapter_acceptance": {
+    "command_id": "sim-author-book7-punctuation-revision-20261216",
+    "candidate_sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+  },
+  "chapter_expression_v002": {
+    "lifecycle": "accepted",
+    "freshness": "fresh",
+    "content_hash": "sha256:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+  },
+  "book_expression_v001_to_v002": {
+    "prior": "stale after Chapter 1 acceptance",
+    "new_id": "book_01:expression_v002",
+    "lifecycle": "proposed",
+    "freshness": "fresh",
+    "word_count": 4751,
+    "sha256": "0d2cbde2e4c3c3355d55081e739baf3b00e82a992cf26304cbd602bb215c482a",
+    "added_chapters": [],
+    "removed_chapters": [],
+    "order_changed": false,
+    "changed_chapters": [
+      "chapter_01"
+    ],
+    "separator_changed": false
+  },
+  "fresh_process_resumption": {
+    "book_expression_v002": "fresh",
+    "chapter_expressions": [
+      {
+        "artifact_id": "chapter_01:expression_v002",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid"
+      },
+      {
+        "artifact_id": "chapter_02:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid"
+      },
+      {
+        "artifact_id": "chapter_03:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid"
+      },
+      {
+        "artifact_id": "chapter_04:expression_v001",
+        "lifecycle": "accepted",
+        "freshness": "fresh",
+        "health": "valid"
+      }
+    ],
+    "book_accepted": false
+  },
+  "limitations": [
+    "The source Project archive schema version was 0; Project.load completed with a warning that it is older than schema v1.",
+    "Book Expression v002 remains proposed and is not accepted.",
+    "The disposable Project was not copied back into author-owned/canonical narrative state."
+  ]
+}

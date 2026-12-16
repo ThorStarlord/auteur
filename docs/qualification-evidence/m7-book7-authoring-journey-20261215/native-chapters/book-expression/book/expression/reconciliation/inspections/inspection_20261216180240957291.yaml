@@ -6,7 +6,7 @@ book_expression_id: book_01:expression_v001
 book_revision: 1
 book_content_hash: sha256:e81577894e0b6135722c92cd044545820f1ad9b17cc4d469143b84bdfe0f47c1
 external_manuscript:
-  path: C:\Users\Admin\AppData\Local\Temp\auteur-book7-book-reconciliation-20261216\punctuation-revision.md
+  path: "[disposable local source path omitted]"
   content_hash: sha256:3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362
 marker_contract:
   version: 1
