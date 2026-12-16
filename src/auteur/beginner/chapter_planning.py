@@ -130,7 +130,10 @@ def _studio_chapter_context(
     """Return the selected working Studio division for this Chapter, if present."""
     if workspace_id is None:
         return None
-    source = load_literary_source(root, workspace_id)
+    try:
+        source = load_literary_source(root, workspace_id)
+    except (OSError, ValueError) as exc:
+        raise ValueError("the selected Studio literary source changed or could not be verified") from exc
     if source is None:
         return None
     store = BeginnerSessionStore(root, workspace_id)
@@ -152,27 +155,57 @@ def _studio_chapter_context(
         (alignment.chapter_index, (alignment, section))
         for alignment, section in source_chapter_sections(source)
     )
-    selected = sections.get(chapter_index)
     outline_chapter = next(
         (chapter for chapter in proposal.chapters if chapter.chapter_index == chapter_index), None
     )
-    if selected is None or outline_chapter is None:
-        raise ValueError(f"the accepted Studio Outline has no source division for Chapter {chapter_index}")
-    alignment, section = selected
-    if (
-        outline_chapter.source_item_id != alignment.source_item_id
-        or outline_chapter.source_heading != alignment.source_heading
-        or outline_chapter.source_section_sha256 != alignment.source_section_sha256
-    ):
-        raise ValueError(f"the accepted Studio Outline no longer matches the source division for Chapter {chapter_index}")
+    if outline_chapter is None:
+        raise ValueError(f"the accepted Studio Outline has no source-grounded proposal for Chapter {chapter_index}")
+    selected = sections.get(chapter_index)
+    if selected is not None:
+        alignment, section = selected
+        if (
+            outline_chapter.source_item_id != alignment.source_item_id
+            or outline_chapter.source_heading != alignment.source_heading
+            or outline_chapter.source_section_sha256 != alignment.source_section_sha256
+        ):
+            raise ValueError(f"the accepted Studio Outline no longer matches the source division for Chapter {chapter_index}")
+        return {
+            "authority": "working_source_and_accepted_working_outline; not accepted native Chapter content",
+            "source_kind": "explicit_source_division",
+            "workspace_id": workspace_id,
+            "source_manifest_sha256": source.manifest_sha256,
+            "source_item_id": alignment.source_item_id,
+            "source_heading": alignment.source_heading,
+            "source_section_sha256": alignment.source_section_sha256,
+            "source_section": section,
+            "outline_chapter": outline_chapter.model_dump(mode="json"),
+            "accepted_inputs_fingerprint": accepted_inputs,
+        }
+
+    # Exploratory scenes and fragments have no existing Chapter divisions.
+    # Carry forward only the exact source item selected by this Chapter's
+    # accepted working Outline, while preserving that interpretation's
+    # source citation and the distinction between evidence and development.
+    if outline_chapter.source_heading is not None or outline_chapter.source_section_sha256 is not None:
+        raise ValueError("a source-derived Chapter proposal cannot claim an existing source division")
+    item = next((item for item in source.items if item.item_id == outline_chapter.source_item_id), None)
+    if item is None or not outline_chapter.source_evidence or outline_chapter.source_evidence not in item.canvas_item.content:
+        raise ValueError(f"the accepted Studio Outline has no current source evidence for Chapter {chapter_index}")
+    if not outline_chapter.source_interpretation:
+        raise ValueError(f"the accepted Studio Outline has no source interpretation for Chapter {chapter_index}")
     return {
-        "authority": "working_source_and_accepted_working_outline; not accepted native Chapter content",
+        "authority": "selected working source and accepted working Outline interpretation; not accepted native Chapter content",
+        "source_kind": "source_derived_outline",
         "workspace_id": workspace_id,
         "source_manifest_sha256": source.manifest_sha256,
-        "source_item_id": alignment.source_item_id,
-        "source_heading": alignment.source_heading,
-        "source_section_sha256": alignment.source_section_sha256,
-        "source_section": section,
+        "source_item_id": item.item_id,
+        "source_title": item.canvas_item.title,
+        "source_item_sha256": item.content_sha256,
+        "source_item": item.canvas_item.model_dump(mode="json"),
+        "source_evidence": outline_chapter.source_evidence,
+        "source_interpretation": outline_chapter.source_interpretation,
+        "source_uncertainties": outline_chapter.source_uncertainties,
+        "proposed_developments": outline_chapter.proposed_developments,
         "outline_chapter": outline_chapter.model_dump(mode="json"),
         "accepted_inputs_fingerprint": accepted_inputs,
     }
@@ -546,15 +579,15 @@ def _current_plan(
     studio_context = _studio_chapter_context(root, chapter_index, workspace_id)
     if studio_context is not None:
         system += (
-            "\n\n# Selected Studio source division\n"
-            "The supplied literary division and its accepted working Outline entry are source material and "
-            "author-reviewed working interpretation. They are not accepted native Chapter events or facts. "
-            "Use this division only as the source for the matching Chapter; preserve uncertainty and do not "
-            "silently promote proposed developments into canon."
+            "\n\n# Selected Studio source material\n"
+            "The supplied source division or selected source item and its accepted working Outline entry are "
+            "source material and author-reviewed working interpretation. They are not accepted native Chapter "
+            "events or facts. Use only the supplied material for this matching Chapter; preserve uncertainty and "
+            "do not silently promote proposed developments into canon."
         )
         studio_yaml = yaml.safe_dump(studio_context, sort_keys=False, allow_unicode=True).rstrip()
-        user += "\n\n# SELECTED STUDIO SOURCE DIVISION AND WORKING OUTLINE\n" + studio_yaml
-        source_user += "\n\n# SELECTED STUDIO SOURCE DIVISION AND WORKING OUTLINE\n" + studio_yaml
+        user += "\n\n# SELECTED STUDIO SOURCE MATERIAL AND WORKING OUTLINE\n" + studio_yaml
+        source_user += "\n\n# SELECTED STUDIO SOURCE MATERIAL AND WORKING OUTLINE\n" + studio_yaml
     result = system, user, _fingerprint(system, source_user), context
     _plan_cache[chapter_index] = result
     return result

@@ -146,13 +146,13 @@ def prepare_scene_realization_handoff(
         )
         if isinstance(studio_source_context, dict):
             system += (
-                " The source-bound Studio division and its reviewed working Outline, when supplied, "
+                " The source-bound Studio material and its reviewed working Outline, when supplied, "
                 "are interpretive source material rather than accepted Chapter events or facts. "
                 "Use them to preserve relevant literary organization and intent, while the accepted "
                 "native Scene Plan and prose remain authoritative for this Scene."
             )
             user_parts.append(
-                "Selected source division and reviewed working Outline "
+                "Selected source material and reviewed working Outline "
                 "(not accepted native Chapter content):\n"
                 + json.dumps(studio_source_context, ensure_ascii=False, indent=2)
             )
