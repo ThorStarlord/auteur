@@ -1059,6 +1059,44 @@ class _RequestHandler(BaseHTTPRequestHandler):
                     raise BeginnerRequestError(422, str(exc)) from exc
                 return
             if (
+                len(parts) == 7
+                and parts[:3] == ["api", "beginner", "workspaces"]
+                and parts[4:6] == ["discovery", "host-agent"]
+                and parts[6] in {"prepare", "complete"}
+            ):
+                payload = self._read_json()
+                expected_session_version = payload.get("expected_session_version")
+                command_id = payload.get("command_id")
+                if type(expected_session_version) is not int:
+                    raise BeginnerRequestError(400, "expected_session_version must be an integer")
+                if not isinstance(command_id, str):
+                    raise BeginnerRequestError(400, "command_id must be a string")
+                app = self._app_for(parts[3])
+                try:
+                    if parts[6] == "prepare":
+                        handoff = app.prepare_host_agent_source_discovery(
+                            expected_session_version=expected_session_version,
+                            command_id=command_id,
+                        )
+                        self._send_json(202, handoff)
+                    else:
+                        response_payload = payload.get("response")
+                        if not isinstance(response_payload, dict):
+                            raise BeginnerRequestError(400, "response must be a host-agent response object")
+                        projection = app.complete_host_agent_source_discovery(
+                            expected_session_version=expected_session_version,
+                            command_id=command_id,
+                            response_payload=response_payload,
+                        )
+                        self._send_json(200, projection_to_dict(
+                            projection, workspace_id=parts[3], project_root=self.project_root
+                        ))
+                except BeginnerRequestError:
+                    raise
+                except (BeginnerPersistenceError, FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+                    raise BeginnerRequestError(422, str(exc)) from exc
+                return
+            if (
                 len(parts) == 6
                 and parts[:3] == ["api", "beginner", "workspaces"]
                 and parts[4:] == ["chapter-generation", "prepare"]

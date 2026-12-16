@@ -41,6 +41,7 @@
     quickDraftPollAttempts: 0,
     quickDraftPollGeneration: 0,
     chapterAgentHandoff: null,
+    sourceDiscoveryHandoff: null,
     sceneRealization: null,
     sceneRealizationRequest: null,
   };
@@ -173,6 +174,7 @@
     }
     state.workspaceId = workspaceId;
     state.chapterAgentHandoff = null;
+    state.sourceDiscoveryHandoff = null;
     state.sceneRealization = null;
     state.sceneRealizationRequest = null;
     state.activeLensId = null;
@@ -1122,6 +1124,63 @@
     });
   }
 
+  function sourceDiscoveryInstructions(handoff) {
+    if (!handoff || !state.workspaceId) return "";
+    return "Read the exact source-grounded Story Discovery request in the currently open Auteur project.\n" +
+      "Request file: " + handoff.request_path + "\n" +
+      "Expected request SHA-256: " + handoff.request_sha256 + "\n\n" +
+      "Use auteur.host_agent.load_host_agent_request and verify request_sha256. Interpret the selected manuscript and author intention as directed, preserving the distinction between established meaning, supported interpretation, uncertainty, and proposed development. Return exactly one response made with auteur.host_agent.build_host_agent_response(request, output_json). Do not select or accept Story Identity. Save the complete response envelope as JSON and paste it into Auteur below.";
+  }
+
+  function prepareSourceDiscovery() {
+    if (!state.workspaceId || state.sourceDiscoveryHandoff) return Promise.resolve(null);
+    var workspaceId = state.workspaceId;
+    var expectedSessionVersion = state.sessionVersion;
+    var commandId = nextCommandId("source-discovery");
+    setStatus("Preparing a source-reading request for your coding agent…");
+    return fetch("/api/beginner/workspaces/" + encodeURIComponent(workspaceId) + "/discovery/host-agent/prepare", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ expected_session_version: expectedSessionVersion, command_id: commandId }),
+    }).then(readJson).then(function (handoff) {
+      if (state.workspaceId !== workspaceId) return null;
+      state.sourceDiscoveryHandoff = Object.assign({}, handoff, { workspace_id: workspaceId });
+      render(state.currentProjection);
+      setStatus("");
+      return handoff;
+    }).catch(function (error) {
+      setStatus("Could not prepare source Discovery: " + error.message);
+      return null;
+    });
+  }
+
+  function completeSourceDiscovery() {
+    var handoff = state.sourceDiscoveryHandoff;
+    var input = $("source-discovery-response");
+    if (!handoff || !input || !state.workspaceId) return Promise.resolve(null);
+    var response;
+    try { response = JSON.parse(input.value); }
+    catch (error) { setStatus("Paste the complete JSON response envelope from your coding agent."); return Promise.resolve(null); }
+    setStatus("Checking the exact source reading and saving it for your review…");
+    return fetch("/api/beginner/workspaces/" + encodeURIComponent(state.workspaceId) + "/discovery/host-agent/complete", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        expected_session_version: handoff.expected_session_version,
+        command_id: nextCommandId("complete-source-discovery"),
+        response: response,
+      }),
+    }).then(readJson).then(function (projection) {
+      state.sourceDiscoveryHandoff = null;
+      render(projection);
+      setStatus("Source reading saved as a working proposal. Review it before choosing an Identity direction.");
+      return projection;
+    }).catch(function (error) {
+      setStatus("Source reading was not applied: " + error.message + ". The response remains available for review.");
+      return null;
+    });
+  }
+
   function detailsRow(summary, bodyHtml) {
     return (
       "<details><summary>" +
@@ -1736,8 +1795,24 @@
       $("discovery-directions").innerHTML =
         (discovery.literary_source_manifest_sha256
           ? '<p class="blocking-inline">A source-grounded Identity proposal is unavailable for this manuscript snapshot. Its source remains preserved; no unrelated directions were substituted.</p>' +
-            literarySourceReadingHtml(discovery.literary_source_reading)
+            literarySourceReadingHtml(discovery.literary_source_reading) +
+            '<button type="button" class="continue-button" id="prepare-source-discovery">Ask your coding agent to read this source</button>'
           : '<p class="blocking-inline">Rich direction search is unavailable. The simpler curated choices are still available below.</p>');
+      if (discovery.literary_source_manifest_sha256 && state.sourceDiscoveryHandoff) {
+        var handoff = state.sourceDiscoveryHandoff;
+        $("discovery-directions").innerHTML +=
+          '<section class="source-discovery-handoff" aria-label="Pending source-reading request">' +
+          '<p>Request file: <code>' + escapeHtml(handoff.request_path) + '</code></p>' +
+          '<p>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256) + '</code></p>' +
+          '<pre>' + escapeHtml(sourceDiscoveryInstructions(handoff)) + '</pre>' +
+          '<label for="source-discovery-response">Paste the complete JSON response envelope</label>' +
+          '<textarea id="source-discovery-response" rows="8" spellcheck="false"></textarea>' +
+          '<button type="button" class="continue-button" id="complete-source-discovery">Review source reading</button>' +
+          '</section>';
+        $("complete-source-discovery").addEventListener("click", completeSourceDiscovery);
+      }
+      var prepareButton = $("prepare-source-discovery");
+      if (prepareButton) prepareButton.addEventListener("click", prepareSourceDiscovery);
       return;
     }
     var readingHtml = literarySourceReadingHtml(discovery.literary_source_reading);

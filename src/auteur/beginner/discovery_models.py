@@ -90,6 +90,18 @@ class LiterarySourceReading(BaseModel):
                 raise ValueError("chapter reading evidence must quote its exact source division")
 
 
+class HostAgentSourceDiscoveryOutput(BaseModel):
+    """Host-agent content for a derived, author-selectable source Discovery proposal."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True, strict=True)
+
+    source_manifest_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    literary_source_reading: LiterarySourceReading
+    identity_candidate: StoryIdentity
+    tradeoffs: tuple[str, ...] = ()
+    risks: tuple[str, ...] = ()
+
+
 class DiscoveryRecommendationStatus(str, Enum):
     READY = "ready"
     NEEDS_AUTHOR_CHOICE = "needs_author_choice"

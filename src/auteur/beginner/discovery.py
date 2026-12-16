@@ -18,6 +18,11 @@ from auteur.identity import (
 from auteur.llm import LLMClient, RetriableError
 from auteur.llm import LLMRequest
 from auteur.story_discovery_recommend import recommend_candidate_outputs
+from auteur.host_agent import (
+    HostAgentRequest,
+    build_host_agent_request,
+    model_output_contract,
+)
 
 from .architecture_analysis import analysis_basis_fingerprint
 from .architecture_models import (
@@ -32,6 +37,7 @@ from .discovery_models import (
     DiscoveryDirection,
     DiscoveryRecommendation,
     DiscoveryRecommendationStatus,
+    HostAgentSourceDiscoveryOutput,
     LiterarySourceReading,
 )
 from .literary_formalization import LiterarySourceManifest
@@ -209,6 +215,155 @@ def _recommendation_id(
     )
     digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
     return f"discovery:{digest}"
+
+
+def prepare_host_agent_source_discovery_request(
+    *,
+    workspace_id: str,
+    command_id: str,
+    expected_session_version: int,
+    premise: str,
+    analysis: NarrativeArchitectureAnalysis,
+    source: LiterarySourceManifest,
+    composition: WorkingComposition | None = None,
+    guidance_genre: str | None = None,
+) -> HostAgentRequest:
+    """Prepare an exact host-agent packet for the existing source-aware Discovery contract."""
+    from .literary_formalization import source_chapter_sections
+
+    basis = discovery_basis_fingerprint(
+        analysis, composition, guidance_genre, source.manifest_sha256
+    )
+    sections = source_chapter_sections(source)
+    user = {
+        "operation": "source_grounded_story_discovery",
+        "workspace_id": workspace_id,
+        "expected_session_version": expected_session_version,
+        "author_intention": premise,
+        "guidance_genre": guidance_genre,
+        "source_manifest_sha256": source.manifest_sha256,
+        "discovery_basis_fingerprint": basis,
+        "architecture_analysis": analysis.model_dump(mode="json"),
+        "working_composition": (
+            composition.model_dump(mode="json") if composition is not None else None
+        ),
+        "selected_source_items": [
+            {
+                "item_id": item.item_id,
+                "title": item.canvas_item.title,
+                "content_sha256": item.content_sha256,
+                "content": item.canvas_item.content,
+            }
+            for item in source.items
+        ],
+        "source_divisions": [
+            {
+                "chapter_index": alignment.chapter_index,
+                "source_item_id": alignment.source_item_id,
+                "source_heading": alignment.source_heading,
+                "source_section_sha256": alignment.source_section_sha256,
+                "content": text,
+            }
+            for alignment, text in sections
+        ],
+        "design_context": _design_context(analysis, guidance_genre),
+    }
+    system = (
+        "You are Auteur's literary source reader and Story Identity collaborator. "
+        "Return exactly one JSON object matching the supplied output contract. First interpret the selected source "
+        "in four distinct categories: explicit meanings, supported interpretations, uncertain inferences, and "
+        "proposed developments. Every claim must cite one selected source item and quote an exact contiguous passage "
+        "from that item. For each supplied source division, return one chapter_reading in order, preserving its exact "
+        "heading, item id, and section digest; distinguish literary function, advancing threads, character pressure, "
+        "setups/payoffs, intended reader transformation, interpretation, uncertainty, and proposed development. "
+        "Then propose one faithful working Identity direction from the author's intention and this reading. Do not "
+        "summarize the manuscript in place of interpretation, turn an inference or proposal into established fact, "
+        "resolve stated uncertainty, invent an ending, enlarge the selected scope, or overwrite independent character "
+        "purposes. Preserve source-established meanings and make consequential tradeoffs and risks legible. The result "
+        "is for author review only: do not select or accept the Identity."
+    )
+    settings = {
+        "operation": "source_grounded_story_discovery",
+        "workspace_id": workspace_id,
+        "command_id": command_id,
+        "expected_session_version": expected_session_version,
+        "source_manifest_sha256": source.manifest_sha256,
+        "source_analysis_id": analysis.analysis_id,
+        "analysis_basis_fingerprint": analysis_basis_fingerprint(analysis),
+        "discovery_basis_fingerprint": basis,
+    }
+    user_text = json.dumps(user, ensure_ascii=False, sort_keys=True)
+    output_contract = model_output_contract(HostAgentSourceDiscoveryOutput)
+    return build_host_agent_request(
+        candidate_id="beginner-source-discovery-" + hashlib.sha256(
+            json.dumps(settings, sort_keys=True).encode("utf-8")
+            + user_text.encode("utf-8")
+        ).hexdigest()[:24],
+        role="beginner_source_grounded_discovery",
+        system=system,
+        user=user_text,
+        settings=settings,
+        output_contract=output_contract,
+    )
+
+
+def host_agent_source_discovery_recommendation(
+    *,
+    response_text: str,
+    analysis: NarrativeArchitectureAnalysis,
+    source: LiterarySourceManifest,
+    composition: WorkingComposition | None = None,
+    guidance_genre: str | None = None,
+) -> DiscoveryRecommendation:
+    """Validate an agent's reading and turn it into a derived, unselected Discovery direction."""
+    from .literary_formalization import source_chapter_sections
+
+    output = HostAgentSourceDiscoveryOutput.model_validate_json(response_text)
+    if output.source_manifest_sha256 != source.manifest_sha256:
+        raise ValueError("host-agent Discovery refers to a different literary source snapshot")
+    sources = {item.item_id: item.canvas_item.content for item in source.items}
+    output.literary_source_reading.validate_against_sources(
+        sources, source_chapter_sections(source)
+    )
+    basis = discovery_basis_fingerprint(
+        analysis, composition, guidance_genre, source.manifest_sha256
+    )
+    direction = DiscoveryDirection(
+        direction_id="direction:" + hashlib.sha256(
+            json.dumps(
+                {
+                    "basis": basis,
+                    "identity": output.identity_candidate.model_dump(mode="json"),
+                },
+                sort_keys=True,
+                ensure_ascii=False,
+                separators=(",", ":"),
+            ).encode("utf-8")
+        ).hexdigest()[:16],
+        title=output.identity_candidate.title,
+        summary=output.identity_candidate.core_answer,
+        identity_candidate=output.identity_candidate,
+        architecture_summary=_architecture_summary(analysis),
+        tradeoffs=output.tradeoffs,
+        risks=output.risks,
+        source_analysis_id=analysis.analysis_id,
+        source_component_ids=tuple(component.component_id for component in analysis.components),
+    )
+    return DiscoveryRecommendation(
+        recommendation_id=_recommendation_id(basis, (direction,), None),
+        source_analysis_id=analysis.analysis_id,
+        source_basis_fingerprint=basis,
+        status=DiscoveryRecommendationStatus.NEEDS_AUTHOR_CHOICE,
+        recommended_direction_id=None,
+        rationale=(
+            "A source-grounded Story Identity proposal is ready for author review. "
+            "The reading separates established meaning, interpretation, uncertainty, and proposed development. "
+            "Nothing has been selected or accepted."
+        ),
+        directions=(direction,),
+        literary_source_manifest_sha256=source.manifest_sha256,
+        literary_source_reading=output.literary_source_reading,
+    )
 
 
 def _read_literary_source(
