@@ -1,0 +1,32 @@
+artifact_id: chapter_02:expression_v002
+artifact_type: expression_chapter
+revision: 2
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_02
+  revision: 1
+  content_hash: sha256:0f5e6f1c4fbf5359a51ef47c4caa737fb96187e4c3d85022b50119a738d5a6c7
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/02/final.md
+  exists: true
+  content_hash: sha256:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6
+  sha256: a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6
+  title: '# A Seam in Afternoon Light'
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_02
+  kind: accepted_chapter_prose
+content_hash: sha256:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-16T20:11:11.400881+00:00'
+accepted_by: simulated-author-disposable-book7

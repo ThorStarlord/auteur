@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:1:4:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950:302070997827d203",
+  "candidate_id": "chapter-review:1:4:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950",
+  "request_sha256": "302070997827d203af2803702dee92273e1ee6335b8bc82d69ec96235c829279",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings: []\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings: []\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "codex-subagent",
+  "model": "GPT-6",
+  "completed_at": "2026-12-16T20:07:17.849423+00:00",
+  "elapsed_seconds": null
+}

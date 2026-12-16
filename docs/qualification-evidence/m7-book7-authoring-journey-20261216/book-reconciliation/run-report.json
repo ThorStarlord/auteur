@@ -1,0 +1,101 @@
+{
+  "product_code_baseline": "f65b0a14a1a8ff0e79c15d78b3f8e248beb583b5",
+  "implementation_commit": "e3d3f707e7718a8ebdb6c2479cdedc0435a691f1",
+  "worktree_branch": "fix/book-reconciliation-independent-chapter-edits-20261216",
+  "source_project_baseline": "docs/qualification-evidence/m7-book7-authoring-journey-20261215/native-chapters/book-expression/source-grounded-import-revision",
+  "retained_source": {
+    "path": "docs/qualification-evidence/m7-book7-authoring-journey-20261215/native-chapters/book-expression/punctuation-revision.md",
+    "sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362"
+  },
+  "reconciliation": {
+    "against": "book_01:expression_v002",
+    "inspection_id": "inspection_20261216200147222043",
+    "source_sha256": "sha256:3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362",
+    "status": "changed",
+    "chapter_findings": [
+      "chapter_01",
+      "chapter_02"
+    ],
+    "unresolved_findings": [],
+    "routing_id": "routing_inspection_20261216200147222043",
+    "routing_status": "routed"
+  },
+  "chapter_reviews": [
+    {
+      "chapter_id": "chapter_01",
+      "draft_version": 4,
+      "candidate_sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "request_id": "chapter-review:1:4:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950:302070997827d203",
+      "candidate_id": "chapter-review:1:4:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99:75603d08a29b8d8fd3de7c88b7ec30e3c4256c4df2efc868a7bb682409eb9950",
+      "request_sha256": "302070997827d203af2803702dee92273e1ee6335b8bc82d69ec96235c829279",
+      "critic_backend": "host-agent",
+      "critic_runtime": "codex-subagent",
+      "critic_model": "GPT-6",
+      "critics": [
+        "contract",
+        "arc",
+        "tension",
+        "slop",
+        "theme"
+      ],
+      "outcome": "passed; findings=[]",
+      "accepted_expression": "chapter_01:expression_v003",
+      "acceptance_action": "accept_beginner_chapter in disposable Project; expression accepted_by simulated-author-disposable-book7"
+    },
+    {
+      "chapter_id": "chapter_02",
+      "superseded_request_sha256": "fb9347797e6d394fa528f3f751b38ee6c32590406e3730f71da05e435b573ef5",
+      "superseded_review_reason": "Chapter 1 acceptance changed Chapter 2 upstream fingerprint from c5ce9d418e104ae723822571850719d9ca8c20176b4b1db2a1163da57b6c2a6f to ef3c7b69869b65056e7cf547f737bd1b992825719d0d953df78186660b4375d1; stale response was not reused.",
+      "draft_version": 3,
+      "candidate_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "request_id": "chapter-review:2:3:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6:ef3c7b69869b65056e7cf547f737bd1b992825719d0d953df78186660b4375d1:609d60e81d377556",
+      "candidate_id": "chapter-review:2:3:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6:ef3c7b69869b65056e7cf547f737bd1b992825719d0d953df78186660b4375d1",
+      "request_sha256": "609d60e81d37755678513052d88041c29248d91e538dbd544dc2a9118cc0b702",
+      "critic_backend": "host-agent",
+      "critic_runtime": "codex-subagent",
+      "critic_model": "GPT-6",
+      "critics": [
+        "contract",
+        "arc",
+        "tension",
+        "slop",
+        "theme"
+      ],
+      "outcome": "passed; findings=[]",
+      "accepted_expression": "chapter_02:expression_v002",
+      "acceptance_action": "accept_beginner_chapter in disposable Project; expression accepted_by simulated-author-disposable-book7"
+    }
+  ],
+  "book": {
+    "expression_id": "book_01:expression_v003",
+    "sha256": "c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb",
+    "lifecycle": "accepted",
+    "accepted_by": "simulated-author-disposable-book7",
+    "reconciliation_status": "no_changes",
+    "chapter_findings": 0,
+    "book_findings": 0,
+    "unresolved_findings": 0,
+    "fresh_process_status": "fresh"
+  },
+  "validation": {
+    "pytest_command": "python -m pytest tests/test_book_reconciliation.py tests/test_book_external_routing_dogfood.py -q",
+    "pytest_exit_code": 0,
+    "pytest_collected": 33,
+    "pytest_passed": 33,
+    "pytest_failed": 0,
+    "pytest_errors": 0,
+    "pytest_skipped": 0,
+    "pytest_note": "The process printed a Windows pytest temporary-link cleanup PermissionError from an atexit callback after pytest completed; process exit code remained 0.",
+    "ruff_command": "ruff check src/auteur/expression/book_reconciliation.py tests/test_book_reconciliation.py",
+    "ruff_result": "passed",
+    "git_diff_check": "passed",
+    "independent_review": "No blocking issue reported; reviewer noted changed/rephrased moved passages may not match the exact-paragraph heuristic.",
+    "hosted_ci": "not run"
+  },
+  "environment_limitations": [
+    "Disposable source Project schema v0 emitted the existing schema-v1 compatibility warning.",
+    "The acceptances and Book are disposable simulated-author state, not canonical narrative history.",
+    "No human usability or independent full-Book artistic-effectiveness claim is made."
+  ],
+  "claim_ceiling": "Focused Book reconciliation correction and disposable integrated Book exercise; not M6 completion or release qualification."
+}

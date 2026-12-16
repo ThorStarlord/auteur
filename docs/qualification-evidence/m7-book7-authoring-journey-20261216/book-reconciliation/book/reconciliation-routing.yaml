@@ -1,0 +1,15 @@
+routing_id: routing_inspection_20261216200147222043
+source_inspection_id: inspection_20261216200147222043
+source_book_expression: book_01:expression_v002
+external_manuscript_hash: sha256:3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362
+chapter_routes:
+- chapter_id: chapter_01
+  chapter_inspection_id: inspection_20261216200148659443
+  parent_book_inspection_id: inspection_20261216200147222043
+- chapter_id: chapter_02
+  chapter_inspection_id: inspection_20261216200148693663
+  parent_book_inspection_id: inspection_20261216200147222043
+book_proposals: []
+unresolved: []
+status: routed
+created_at: '2026-12-16T20:01:48.712828+00:00'

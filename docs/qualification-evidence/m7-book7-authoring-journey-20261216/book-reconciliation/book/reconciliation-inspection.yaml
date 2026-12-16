@@ -1,0 +1,288 @@
+inspection_id: inspection_20261216200147222043
+artifact_type: book_edit_inspection
+authority: derived
+lifecycle: generated
+book_expression_id: book_01:expression_v002
+book_revision: 2
+book_content_hash: sha256:6ea20f373ecb496cfdb6dab9ffbed56f289f029afe299e9583487e6827254625
+external_manuscript:
+  path: H:\GithubRepositories\auteur\.worktrees\book7-continuity-20261216\docs\qualification-evidence\m7-book7-authoring-journey-20261215\native-chapters\book-expression\punctuation-revision.md
+  content_hash: sha256:3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362
+marker_contract:
+  version: 1
+status: changed
+chapter_findings:
+- finding_id: chapter:chapter_01
+  chapter_id: chapter_01
+  source_chapter_expression: chapter_01:expression_v002
+  source_revision: 2
+  source_hash: sha256:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b
+  classification: modified
+  change_summary: Chapter wording changed
+  original_text_hash: sha256:445725851deb5bed6fe0f5ce20cb3fdc9ee3d84d165337dc256419143058961e
+  edited_text_hash: sha256:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99
+  route: chapter_reconciliation
+  edited_text: "Inez did not touch the hinge.\n\nThe pale crescent in the blue paint\
+    \ was no larger than a fingernail clipping. It curved around the pin, smooth on\
+    \ one edge, blurred on the other where the old color had been rubbed thin. If\
+    \ she pressed a thumb against it, she might learn whether the wood rose above\
+    \ the paint. She might also leave a new mark and have to remember, later, that\
+    \ it was hers.\n\n\u201CMay I look?\u201D she asked again.\n\nMara set the repaired\
+    \ saucer on its green-edged cloth. \u201CYou can look.\u201D She nudged the lamp\
+    \ farther from the paste dish. \u201CJust not while I\u2019m holding the brush\
+    \ over this.\u201D\n\n\u201CI won\u2019t touch it.\u201D\n\n\u201CI didn\u2019\
+    t think you would.\u201D\n\nThe answer gave Inez no permission to forget her hands.\
+    \ She hooked them loosely behind her back and bent toward the hinge. The room\
+    \ smelled of warm dust, damp paste, and the bitter tea someone had left in the\
+    \ hall. On the screen, the blue river vanished at one seam and returned at the\
+    \ next. From where she stood, the painted branch seemed to cross the gap. The\
+    \ nearer she leaned, the more the panels separated.\n\nBehind her, paper made\
+    \ a dry whisper.\n\nTomas had raised the bird again. Its beak, cut from the folded\
+    \ notice, passed over the painted reeds. He moved it closer. The shadow shortened,\
+    \ then slid away from the branch.\n\n\u201CDoes it do that every time?\u201D Inez\
+    \ asked.\n\n\u201CIf the light does.\u201D He lowered the paper. \u201CI\u2019\
+    m trying to make it meet the branch without making the bird look like it\u2019\
+    s falling.\u201D\n\n\u201CCan you keep the panel still?\u201D\n\n\u201CI can.\
+    \ The sun can\u2019t.\u201D\n\nHe said it without complaint. His eyes were on\
+    \ the little notch he had cut in one wing. Inez returned to the hinge. It would\
+    \ be easy to ask him when he had moved the screen. The question sat ready in her\
+    \ mouth, almost as easy as pointing.\n\nShe held it back.\n\nThe pale wood curved\
+    \ with the pin. The paint just below it had lost its shine. Was that wear from\
+    \ turning? Or had the paint always been thin there, laid over a rough place in\
+    \ the grain? The crescent established less than it seemed to. She could see movement\
+    \ in the hinge\u2019s life; she could not see a hand inside the mark.\n\nMara\
+    \ rinsed the brush in a jar. \u201CYou\u2019re looking at the part that catches.\u201D\
+    \n\n\u201CIs that where it caught before?\u201D\n\n\u201CI don\u2019t know. I\u2019\
+    ve used the screen for the light. I haven\u2019t kept a record of where it stood.\u201D\
+    \n\n\u201CWould you know if someone had moved it?\u201D\n\nMara closed the jar.\
+    \ \u201CI would know if it were in my way. That isn\u2019t the same thing.\u201D\
+    \ She turned the saucer under the lamp. A white line appeared, then sank into\
+    \ the glaze. \u201CThis is the first time I\u2019ve put my hand on that panel.\u201D\
+    \n\nInez looked at the saucer. \u201CToday?\u201D\n\n\u201CToday.\u201D\n\nThe\
+    \ qualification mattered. It did not tell her what she wanted, but it kept two\
+    \ different things from becoming one. The screen had moved at some point. Mara\
+    \ had moved it today. Neither fact placed Mara\u2019s hand at the earlier moment.\n\
+    \nInez took a narrow pencil from her pocket. \u201CWould it bother you if I made\
+    \ a small sketch of the position?\u201D\n\n\u201COf the screen?\u201D\n\n\u201C\
+    And that hinge. No measurements against your work.\u201D\n\nMara watched the pencil,\
+    \ not Inez. \u201CYou can draw what you see.\u201D\n\nInez opened her pocket notebook\
+    \ to a blank page. At the top she wrote the date and the time. Beneath it, she\
+    \ drew two lines for the panels nearest the window, then a small angle between\
+    \ them. The drawing was poor. It made the screen look like a pair of open scissors.\
+    \ She marked the table, the west window, the saucer, and the place where the pale\
+    \ crescent appeared. She did not draw an arrow toward anyone.\n\n\u201CWhat are\
+    \ you trying to find?\u201D Tomas asked.\n\n\u201CThe order.\u201D\n\n\u201COf\
+    \ what?\u201D\n\n\u201CI don\u2019t know yet.\u201D\n\nHe lowered the bird. \u201C\
+    That\u2019s a wide order.\u201D\n\n\u201CIt may be smaller than it looks.\u201D\
+    \n\n\u201COr the screen has more than one.\u201D\n\nHis attention had gone back\
+    \ to the paper. He bent one wing along its spine, not enough to crease it fully,\
+    \ and held the bird up beside the dark painted branch. The wing\u2019s shadow\
+    \ shifted across the reeds. Inez watched the beak meet the branch, separate, and\
+    \ meet it again as a cloud thinned beyond the glass.\n\nFor an instant the branch\
+    \ seemed to hold the bird in place. Then a strip of sun crossed the paper and\
+    \ the shadow softened. The image had not changed. The meeting had.\n\n\u201CCould\
+    \ I see that from the other side?\u201D she asked.\n\nTomas considered her, then\
+    \ turned the bird so she could stand without blocking the light. \u201CIf you\
+    \ stay beside the table.\u201D\n\nShe moved by the width of a chair. The screen\
+    \ became a narrow stack of painted surfaces. The river\u2019s broken blue joined\
+    \ at one angle and split at another. The bird\u2019s shadow landed first on the\
+    \ reeds, then on the pale strip where two panels almost met.\n\n\u201CDoes that\
+    \ help?\u201D he asked.\n\n\u201CIt tells me the view depends on where I stand.\u201D\
+    \n\n\u201CIt tells you that about most pictures.\u201D\n\n\u201CI suppose so.\u201D\
+    \n\n\u201CIt\u2019s why I\u2019m trying it here.\u201D His mouth lifted, not quite\
+    \ a smile. \u201CA wall would only give me the bird.\u201D\n\nInez wrote: *At\
+    \ west side, branch appears to meet; view changes by one step.* She did not add\
+    \ *Tomas moved the panel.* He had not. The image had changed because she had.\n\
+    \nMara carried the saucer a little farther from the lamp and tested the seam with\
+    \ the pad of one finger. The repaired line held. \u201CThe screen takes the hard\
+    \ edge off the window,\u201D she said. \u201CThat\u2019s all I needed it to do.\u201D\
+    \n\n\u201CDoes the angle matter?\u201D\n\n\u201CFor the glare, yes. For the repair,\
+    \ the light matters more than the angle. It shows where the paste is.\u201D\n\n\
+    \u201CWould you want it to stay there?\u201D\n\n\u201CI want to finish the saucer.\u201D\
+    \ Mara folded the cloth over its rim. \u201CTomorrow I may want the table clear.\
+    \ Ask me tomorrow.\u201D\n\nInez wrote that down too, then stopped. It was not\
+    \ evidence about the screen\u2019s past. It was a statement about its future,\
+    \ and only for one person, one day. She drew a small box around the note so she\
+    \ would not mistake it for a clue.\n\n\u201CIs that how you do it?\u201D Tomas\
+    \ asked.\n\n\u201CHow I do what?\u201D\n\n\u201CKeep things from turning into\
+    \ clues.\u201D\n\n\u201CUsually I try not to call them clues until they can answer\
+    \ a question.\u201D\n\nHe looked at the hinge, then at his bird. \u201CAnd what\
+    \ question is this one answering?\u201D\n\nInez read the line she had written.\
+    \ *Pale wood, smooth crescent around the pin; paint worn dull below.*\n\n\u201C\
+    It answers where the paint is worn,\u201D she said.\n\n\u201CThat\u2019s not much\
+    \ of an answer.\u201D\n\n\u201CIt\u2019s more than I knew before I looked.\u201D\
+    \n\nHe raised the bird again. This time he shifted the cutout rather than the\
+    \ panel. The shadow\u2019s beak rested in the fork of the painted branch for a\
+    \ breath, perhaps two. His shoulders loosened. He watched until the light weakened,\
+    \ then lowered his hand before anyone could mistake the moment for a performance.\n\
+    \nInez turned back to the screen. There were other hinges. She could inspect each\
+    \ one, but not all at once, and not without asking. The upper pin carried a dark\
+    \ line. The lower one disappeared behind the table. If the screen had been turned\
+    \ often, there might be matching wear elsewhere. If it had been turned only once,\
+    \ the smooth crescent might still say nothing about when.\n\nShe did not test\
+    \ the panels. Not yet.\n\nThe screen\u2019s old picture had been a river under\
+    \ a moon, the whole visible from the doorway. Now each panel held a fragment:\
+    \ reeds, water, one branch reaching toward a white shape. Perhaps the picture\
+    \ had always required the right place and the right light. She remembered seeing\
+    \ it as a child from the hall, when the panels stood nearly straight. Memory could\
+    \ preserve an arrangement while quietly throwing away the conditions that made\
+    \ it seem certain.\n\nShe added: *Former whole may depend on viewing angle. Need\
+    \ compare without moving panels.* Then she put the pencil away.\n\n\u201CWill\
+    \ you come back?\u201D Mara asked.\n\n\u201CTo look at the other hinges, if that\u2019\
+    s all right.\u201D\n\n\u201CAsk first.\u201D\n\n\u201CI will.\u201D\n\nTomas folded\
+    \ the paper bird along its existing crease and slipped it into his pocket. \u201C\
+    I\u2019ll be here tomorrow, if the light is.\u201D\n\n\u201CIs that part of the\
+    \ experiment?\u201D\n\n\u201CIt\u2019s part of the room.\u201D He glanced at the\
+    \ window. \u201CThe rest is whether I can make the bird meet the branch again.\u201D\
+    \n\nMara lifted the saucer with both hands. She did not put it away. She carried\
+    \ it to the shelf nearest the window and left the green cloth beneath it, where\
+    \ the pale seam faced the room.\n\nInez looked once more at the screen. It stood\
+    \ between the window and the table, neither a straight wall nor a closed picture.\
+    \ The pale crescent told her that one panel had turned. The shifting shadow told\
+    \ her that the same panel could make different images without moving at all. Mara\
+    \ had needed one quality of light; Tomas had wanted another kind of meeting. The\
+    \ screen served both without making their purposes one.\n\nIn her notebook, Inez\
+    \ left the last line blank.\n\nShe could come back with a ruler. She could ask\
+    \ whether anyone remembered the older position. She could wait for the next afternoon\
+    \ and see where the light fell. None of those choices yet belonged to the screen.\
+    \ She closed the book. The blank remained a place for the next observation."
+- finding_id: chapter:chapter_02
+  chapter_id: chapter_02
+  source_chapter_expression: chapter_02:expression_v001
+  source_revision: 1
+  source_hash: sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c
+  classification: modified
+  change_summary: Chapter wording changed
+  original_text_hash: sha256:6be81549d0e2901b72868fe3176161dfc7066dabd57596d2d6e0feb2a1adb443
+  edited_text_hash: sha256:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6
+  route: chapter_reconciliation
+  edited_text: "# A Seam in Afternoon Light\n\nThe next afternoon, Inez returned with\
+    \ her notebook and a strip of stiff paper folded twice into a narrow angle.\n\n\
+    She stopped in the hall before entering. The common room smelled of wet stone\
+    \ from the open courtyard and the faint mineral warmth of the radiator below the\
+    \ west windows. The folding screen stood where it had stood the evening before,\
+    \ its panels in a shallow zigzag. Sunlight reached the floor in a pale bar, but\
+    \ the painted river did not look the same from the doorway. One reed lay dark\
+    \ against the fold; the branch above it seemed to continue across the seam.\n\n\
+    Mara was at the repair table with the saucer on its green-edged cloth. A small\
+    \ lamp stood near her elbow. She had tied her hair back, and a brush rested across\
+    \ two fingers while she turned the dish toward the window.\n\n\u201CYou said I\
+    \ could look at the hinge today,\u201D Inez said.\n\n\u201CI did.\u201D Mara set\
+    \ the brush down. \u201CYou can look. The saucer needs the lamp for another minute.\u201D\
+    \n\n\u201CI\u2019ll stay clear.\u201D\n\n\u201CThank you.\u201D\n\nThe ordinary\
+    \ exchange eased something in Inez\u2019s shoulders. She had brought the folded\
+    \ paper because a ruler would tempt her to touch the screen, and because the paper\
+    \ could hold the angle she saw without making a claim about how the panel had\
+    \ arrived there. She opened her notebook to yesterday\u2019s sketch. The lines\
+    \ were too straight. She had drawn the room as if the screen\u2019s place could\
+    \ be read from above, but she had never seen it from above.\n\nShe wrote the time\
+    \ and the weather: thin cloud, late afternoon. Then she stood at the same place\
+    \ she had marked in the margin and held the paper\u2019s folded edge toward the\
+    \ nearer panel. The fold made a small, blunt V. She did not bring it close enough\
+    \ to touch.\n\nFrom the doorway, the screen\u2019s two painted reeds met at the\
+    \ seam. From the paper\u2019s edge, they did not. She moved one step to the left.\
+    \ The blue line separated. The white moon appeared less like a circle and more\
+    \ like a worn patch where the color had thinned.\n\nInez wrote: *At the marked\
+    \ place, branch nearly joins. One step left, it separates. Same panel position.*\n\
+    \nShe read the sentence twice to make certain the last words described what she\
+    \ had seen. The screen had not turned. Her view had.\n\nAt the hinge, the pale\
+    \ crescent was still visible. In the more direct light it seemed brighter than\
+    \ it had yesterday, though the brightness might belong to the sun and not the\
+    \ wood. Inez kept the paper in one hand and the notebook in the other. She compared\
+    \ the crescent\u2019s curve with the narrow edge of the pin. It followed the metal\
+    \ closely, then disappeared beneath a darker stroke of blue.\n\n\u201CWhat are\
+    \ you trying to measure?\u201D Mara asked.\n\n\u201CNot the screen itself. The\
+    \ place where the image joins.\u201D\n\nMara looked toward the painted river.\
+    \ \u201CIt never joins from everywhere.\u201D\n\n\u201CDid you know that before\
+    \ yesterday?\u201D\n\n\u201CI knew the panels had seams.\u201D Mara dipped the\
+    \ brush in the jar and tested its point against the saucer\u2019s rim. \u201C\
+    I hadn\u2019t looked at the picture as a picture.\u201D\n\nInez wrote that down\
+    \ only after asking whether Mara minded. Mara shrugged, then returned to the saucer.\
+    \ The line between what a person noticed and what she meant by it seemed to Inez\
+    \ narrower than the paper in her hand. She left room beside the note for a correction.\n\
+    \n\u201CDoes the screen usually stand here?\u201D\n\n\u201CI\u2019ve seen it here.\u201D\
+    \n\n\u201CThat isn\u2019t the same as knowing it always stands here.\u201D\n\n\
+    \u201CNo.\u201D Mara smiled faintly. \u201CIt\u2019s a room. Things move.\u201D\
+    \n\nThe phrase might have been an answer, but it was also just a fact about rooms.\
+    \ Inez did not write it under the hinge. She drew a line across her page and made\
+    \ a second heading: *Use observed today.* Under it she wrote: *Screen softens\
+    \ west light on repair table.*\n\nMara lifted the saucer and turned its blue surface\
+    \ toward the window. The repair line showed as a fine white thread. She lowered\
+    \ the dish, and the thread sank into the glaze. The screen cut the glare. Without\
+    \ it, the sun struck the table hard enough to turn the pale paste nearly invisible\
+    \ against the saucer.\n\n\u201CWould you mind if I stand by the wall?\u201D Inez\
+    \ asked.\n\n\u201CGo ahead.\u201D\n\nShe took the longer path around the table\
+    \ and stopped near the far end of the room. From there the screen had a different\
+    \ outline. The shallow zigzag made one panel catch the window and another face\
+    \ the table. Mara\u2019s lamp sat in a small circle of amber. The repair line\
+    \ appeared, vanished, and appeared again as Mara shifted the saucer through the\
+    \ light.\n\nNothing about the hinge changed. The room offered the same object\
+    \ a second arrangement of brightness and shadow.\n\nMara turned the saucer once\
+    \ more, then set it on the cloth. \u201CThe fill is level,\u201D she said. She\
+    \ ran one finger beside the seam, not over it. \u201CNo powder.\u201D\n\n\u201C\
+    Is that enough?\u201D Inez asked.\n\n\u201CFor today.\u201D Mara folded the cloth\
+    \ under one edge. \u201CI\u2019ll see what it does after it\u2019s been used.\u201D\
+    \n\nInez looked at the saucer. It was not hidden in a cupboard or held up for\
+    \ inspection. It sat where Mara could reach it, its pale seam facing the room.\
+    \ The repair had passed one test; what it would mean in a week belonged to another\
+    \ day.\n\n\u201CDoes the angle help you see the seam?\u201D\n\n\u201CIt helps\
+    \ me see whether the fill sits proud.\u201D Mara moved the lamp a little farther\
+    \ away. \u201CThe window gives me a broad light. The lamp gives me a small one.\
+    \ They tell me different things.\u201D\n\nInez glanced at the screen. \u201CAnd\
+    \ the screen changes what reaches the table.\u201D\n\n\u201CIt changes what reaches\
+    \ the table.\u201D Mara\u2019s answer held no invitation to turn it into more.\
+    \ \u201CThat\u2019s why I put it there.\u201D\n\nInez added the words to her page,\
+    \ then separated them from the hinge notes with another line. She had come hoping\
+    \ that each mark might fit into one sequence: panel turned, paint worn, light\
+    \ altered, picture broken. The two records did not yet form a sequence. One described\
+    \ how the image changed as she moved. The other described how Mara used the screen\
+    \ to make a repair visible.\n\nFor a moment, the river joined across the fold\
+    \ again. The sun had slipped behind a cloud, and the shadow at the hinge softened.\
+    \ Inez could not tell whether the picture looked more whole because the light\
+    \ had changed or because she had begun to know where to stand. She recorded the\
+    \ cloud, the position, and the time. She left the margin empty.\n\nMara wrapped\
+    \ the brush in a piece of cloth and placed it beside the lamp. \u201CThat will\
+    \ be all for today.\u201D\n\n\u201CYour repair?\u201D\n\n\u201CMy repair. The\
+    \ seam holds. I\u2019ll use the saucer and find out what happens.\u201D She lifted\
+    \ the dish by its foot and moved it from the table to the shelf beside the window.\
+    \ The green cloth stayed beneath it.\n\nInez closed her notebook. \u201CThank\
+    \ you for letting me look.\u201D\n\n\u201CYou asked first.\u201D\n\nOutside, the\
+    \ cloud thinned. The stripe of sun returned to the floor but did not reach the\
+    \ table. The screen\u2019s shadow sharpened along one wall and faded at the other.\
+    \ Nothing in its hinges announced a direction. It had made room for the afternoon\u2019\
+    s work; yesterday it had made room for something else.\n\nInez had a better account\
+    \ of the view, and no better account of the hand. She put the folded paper away\
+    \ without unfolding it. On the walk home she would keep the two notes separate:\
+    \ what the hinge showed, and what the room had needed today."
+book_findings: []
+unresolved_findings: []
+provenance:
+  transformation:
+    id: expression.inspect_book_manuscript
+    version: 1
+  accepted_book: book_01:expression_v002
+  accepted_chapters:
+  - chapter_id: chapter_01
+    chapter_expression_id: chapter_01:expression_v002
+    accepted_revision: 2
+    content_hash: sha256:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b
+    position: 1
+  - chapter_id: chapter_02
+    chapter_expression_id: chapter_02:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c
+    position: 2
+  - chapter_id: chapter_03
+    chapter_expression_id: chapter_03:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+    position: 3
+  - chapter_id: chapter_04
+    chapter_expression_id: chapter_04:expression_v001
+    accepted_revision: 1
+    content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+    position: 4
+  created_at: '2026-12-16T20:01:47.222259+00:00'
+freshness:
+  status: fresh
+  reasons: []

@@ -1,0 +1,70 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez notices the screen in an unfamiliar arrangement and asks to inspect its hinge without naming who moved it.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Inez returns by permission while Mara tests whether the pale seam holds in a different light; the hinge mark still establishes movement but not its cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Tomas pursues an exact shadow meeting on his own terms; Inez shares the room without turning the experiment into evidence or recruiting him into her inquiry.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+    },
+    {
+      "chapter_index": 4,
+      "summary": "Inez compares her recorded views and the screen’s physical traces, distinguishing what they show about movement and use from what they cannot establish about cause. She leaves the screen’s future arrangement open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Inez notices the screen in an unfamiliar arrangement and asks to inspect its hinge without naming who moved it.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
+    },
+    {
+      "chapter_index": 1,
+      "summary": "Inez notices the screen in an unfamiliar arrangement and asks to inspect its hinge without naming who moved it.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Inez returns by permission while Mara tests whether the pale seam holds in a different light; the hinge mark still establishes movement but not its cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6"
+    }
+  ],
+  "realized_tension": [
+    null,
+    3,
+    2,
+    3
+  ]
+}

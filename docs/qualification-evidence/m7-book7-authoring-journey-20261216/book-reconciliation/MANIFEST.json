@@ -1,0 +1,145 @@
+{
+  "baseline_commit": "f65b0a14a1a8ff0e79c15d78b3f8e248beb583b5",
+  "implementation_commit": "e3d3f707e7718a8ebdb6c2479cdedc0435a691f1",
+  "source_manuscript": {
+    "path": "docs/qualification-evidence/m7-book7-authoring-journey-20261215/native-chapters/book-expression/punctuation-revision.md",
+    "sha256": "3198f4bc3ff338c359b2aa46e549ab2708f61b8d5adf6a8c5a0813bc5ee8b362"
+  },
+  "artifacts": [
+    {
+      "path": "chapter-01/candidate.md",
+      "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "bytes": 9195
+    },
+    {
+      "path": "chapter-01/candidate-metadata.json",
+      "sha256": "2329b2e64fb35846a7cc5961834ef73d413e34702cf4d9825a88c1196c935db8",
+      "bytes": 1039
+    },
+    {
+      "path": "chapter-01/validation.json",
+      "sha256": "d1bccacbc16b7213014dde770d54b1dfe4f286c4d213abbd97519437b7155329",
+      "bytes": 83
+    },
+    {
+      "path": "chapter-01/accepted-prose.md",
+      "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "bytes": 9195
+    },
+    {
+      "path": "chapter-01/accepted-expression.md",
+      "sha256": "a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99",
+      "bytes": 9195
+    },
+    {
+      "path": "chapter-01/accepted-expression.yaml",
+      "sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
+      "bytes": 1054
+    },
+    {
+      "path": "chapter-01/expression-pointer.yaml",
+      "sha256": "d86522411fa3fa0fbf6fe6a537be74990d0739786db845fcee20502fd653a633",
+      "bytes": 1054
+    },
+    {
+      "path": "chapter-01/review-request.json",
+      "sha256": "f40180c85adac47db65e4963b9b9fedd298d20de9bcaa9a88ae18b284ed7f452",
+      "bytes": 87714
+    },
+    {
+      "path": "chapter-01/review-response.json",
+      "sha256": "62db4912cbba9d63445e53d4e3de5aa135db7950342b4942e62e44327b36b9a1",
+      "bytes": 960
+    },
+    {
+      "path": "chapter-02/candidate.md",
+      "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "bytes": 7348
+    },
+    {
+      "path": "chapter-02/candidate-metadata.json",
+      "sha256": "d5e85ef721cff52524c6c0eef3dfefcf7b00a89fbc943964383b9c7df90cb919",
+      "bytes": 1039
+    },
+    {
+      "path": "chapter-02/validation.json",
+      "sha256": "7d129ad85b3e9b2d1ccd9f757626abac84ae9312f6c1a70d6b48490b15ab75ab",
+      "bytes": 83
+    },
+    {
+      "path": "chapter-02/accepted-prose.md",
+      "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "bytes": 7348
+    },
+    {
+      "path": "chapter-02/accepted-expression.md",
+      "sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+      "bytes": 7348
+    },
+    {
+      "path": "chapter-02/accepted-expression.yaml",
+      "sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
+      "bytes": 1079
+    },
+    {
+      "path": "chapter-02/expression-pointer.yaml",
+      "sha256": "1d413c631056fd6a725a75605d0aec678df34b361efd5f7ec4f03092706bbe12",
+      "bytes": 1079
+    },
+    {
+      "path": "chapter-02/review-request.json",
+      "sha256": "aa139f918028c42492704d10244c97beb2629b8e56cd0ae072d6bd5597ff24a2",
+      "bytes": 73525
+    },
+    {
+      "path": "chapter-02/review-response.json",
+      "sha256": "72715cc616adf37ce94f21976d2369118b63560bec7fd026fb2d278dfea07174",
+      "bytes": 960
+    },
+    {
+      "path": "book/book_v003.md",
+      "sha256": "c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb",
+      "bytes": 27353
+    },
+    {
+      "path": "book/book_v003.yaml",
+      "sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
+      "bytes": 1287
+    },
+    {
+      "path": "book/accepted.yaml",
+      "sha256": "bbdc18b085fa6e8655ac4f42c0a43a3bc27d0929073ef0fefed1146f14f37469",
+      "bytes": 1287
+    },
+    {
+      "path": "book/structure.yaml",
+      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7",
+      "bytes": 85
+    },
+    {
+      "path": "book/reconciliation-inspection.yaml",
+      "sha256": "1b799a0a68bd795b5b43beae056289f1395d5d6701732c45bb14dc0d69b88268",
+      "bytes": 22126
+    },
+    {
+      "path": "book/reconciliation-routing.yaml",
+      "sha256": "f1a00b92a8d4eb7ce6d4fb37b1e396a505c470ef2dc1881a709327855542c738",
+      "bytes": 665
+    },
+    {
+      "path": "chapter-acceptance-history/bible.json",
+      "sha256": "4f8df62caa045c98ce149f7f90884e8438d779bd7134a6000929ff42b371c664",
+      "bytes": 2831
+    },
+    {
+      "path": "README.md",
+      "sha256": "bf43fe9a9e3cfda361d18ee656f755d6aff14b4624b5fdc2f803267cbad0a536",
+      "bytes": 3104
+    },
+    {
+      "path": "run-report.json",
+      "sha256": "789302cf9a6737af4ec5a2158c69b4ed533c3d77b524ffb81d831f52b69be9db",
+      "bytes": 5418
+    }
+  ]
+}
