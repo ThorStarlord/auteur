@@ -83,6 +83,25 @@ The composer preserves Chapter order, Scene IDs, selected Expression and
 Realization revisions, Scene prose, and transition ownership. It creates only
 markers, separators, manifest metadata, and derived assembly output.
 
+When an existing Chapter has accepted whole-Chapter prose but no faithful
+Scene Expression mapping, the author may explicitly select the source-bound
+route:
+
+```bash
+auteur expression compose-chapter chapter_07 --project PROJECT --accepted-prose
+```
+
+This route requires accepted, valid Chapter Structure and the exact prose
+accepted by the existing Chapter owner. It copies that prose unchanged into a
+derived Chapter Expression, records its path and SHA-256, and creates no Scene
+markers. It does not run implicitly when Scene composition is unavailable.
+Source edits or loss of matching Chapter acceptance make the derived candidate
+stale. The normal `accept-chapter` owner action is still required before Book
+Expression composition can use it. Book assembly and inspection recheck
+accepted Chapter Expression freshness, so later source changes cannot silently
+enter a new Book or leave an existing Book looking current. The existing Scene
+assembly route is unchanged.
+
 ## Storage
 
 ```text
