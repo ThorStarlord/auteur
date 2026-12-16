@@ -1,20 +1,22 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-15 (P01-P50 integrated; canonical main `6e049f9eb4e59baa0c9430d17592efd173efae4a`; PRs #799 and #800 merged; M6 remains open)
+**Last reconciled:** 2026-12-16 (P01-P50 integrated; canonical main `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`; PR #809 merged; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `6e049f9eb4e59baa0c9430d17592efd173efae4a`; PR #792 runtime/evidence, PR #798 revision journey, PR #799 Quick Draft freshness, and PR #800 Story Realization handoff identity are included in main.
+**Main reviewed for this reconciliation:** `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`; PR #809's Book reconciliation correction and retained Book 7 exercise are included. The main tree matches the verified local candidate tree.
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
-## Current handoff - 2026-12-15
+## Current handoff - 2026-12-16
 
-Canonical main is `6e049f9eb4e59baa0c9430d17592efd173efae4a`. PR #799 merged the Quick Draft exact-candidate freshness correction; PR #800 merged the Story Realization full-envelope identity correction. Their focused evidence is recorded in the product roadmap. No hosted CI or release qualification was manually initiated for these increments.
+Canonical main is `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`. PR #809 corrects Book reconciliation so independent edits in multiple Chapters route through their Chapter owners while a detected moved paragraph remains unresolved. The exact merged tree matches its tested candidate. Its focused tests passed 33/33; Ruff and diff checks passed, and independent review found no blocker. No hosted CI or release qualification was initiated.
 
-The disposable *The Light Behind the Fold* Project retains three Studio working scenes, an owner-accepted disposable Story Identity, the corrected working Architecture and Tomas Realization, and a real Quick Draft host-agent response. Its Canvas punctuation was repaired through the owner at revision 20 after artifact review. Its Blueprint remains a generic scaffold, its Chapter directory is empty, and it has no accepted native Structure, Chapter, or Book. The scenes and accepted Identity are not Series canon. Details and exact request identities are in [the Book 7 authoring record](docs/qualification-evidence/m7-book7-authoring-journey-20261215/README.md).
+The retained Book 7 Tomas request identity was reconciled: request `1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160`, candidate `realization-96fe1025d2f70f1d2be3ff82`, and response envelope match the persisted latest request. The earlier mismatched response remains refused; no identity was rewritten. The actual Quick Draft host-agent response and the independent recommendation to keep Tomas's scene as separate working Studio material remain in the [Book 7 record](docs/qualification-evidence/m7-book7-authoring-journey-20261215/README.md).
 
-**M6 remains open.** The exact prior `58f76b1e` candidate is not an ancestor of current main; do not transfer its completion claim. Continue the bounded M6 reconciliation through complementary actual authoring journeys, while advancing Book 7 only through faithful existing Structure/Outline and Chapter owners. The immediate Book 7 decision is whether its present three-scene source supports a source-grounded organization; do not treat the generic scaffold as author intent or manufacture predecessors.
+The disposable four-Chapter Book 7 reconciliation journey is now recorded in [its evidence package](docs/qualification-evidence/m7-book7-authoring-journey-20261216/book-reconciliation/README.md). Exact retained source prose was routed through existing Chapter owners; the duplicate Book divider was removed from Chapter 1, punctuation restored in Chapter 2, both Chapter candidates were reviewed by all five critics and explicitly accepted in the disposable Project, and the Book owner composed and the simulated author accepted Book Expression v003. A fresh process reopened it as fresh. The source manuscript and canonical narrative state were not changed.
+
+**M6 remains open.** The historical `58f76b1e` candidate is not an ancestor of current main; its completion claim is not transferred. The Book 7 exercise advances native multi-Chapter construction, review, acceptance, reconciliation, and re-entry, but did not record Book completion or regenerate HTML/EPUB. It was a local owner-mediated journey, not a served browser walkthrough, human usability study, release qualification, or proof of M6. The prior C1-C12 evidence remains bounded to its recorded baseline; see the updated reconciliation in the product roadmap.
 
 ## 2026-12-15 Chapter freshness, source continuity, and artistic development
 
@@ -29,7 +31,9 @@ PR [#783](https://github.com/ThorStarlord/auteur/pull/783) retains a provisional
 
 **M6 standing:** remains open. The earlier M6 candidate `58f76b1eee1c8fe7a68cf97e339f249c45520120` is not an ancestor of the reviewed main baseline `c6ffa7b1f8be7731d88cb3c803f82dfd6ea8e032`; its claim is not transferred. PR #792 supplies an agent-first host route when configured-provider credentials are absent. In a disposable copy of the retained *Open Interval* Project, an actual Codex host agent reviewed successive source-bound candidates through the served prepare/response owner. After two iterations, the delegated simulated author accepted draft_v7 through the existing Chapter acceptance endpoint. The persisted v7 review has no blocking findings and two visible warnings; its accepted final hash matches the exact candidate. Fresh-process GETs before and after acceptance preserve the non-stale review and accepted state. The historical source snapshot still emits its schema-v0 compatibility warning. The copied project's original accepted final and all canonical source material remain unchanged. This advances C5, C6, C8, C10 and C11 through a bounded disposable authoring journey; it does not establish a current-author browser walkthrough, a multi-Chapter Book, human usability, or M6. Exact successive drafts, requests, actual host responses, validation reports, author decisions, acceptance receipt and fresh-process projections are retained in [the host-agent Chapter review record](docs/qualification-evidence/host-agent-chapter-review-20261215/). PR #794 adds provisional Book III working scenes; PR #796 clarifies their reading order and provisional first-exhibition/training-season/next-year Pavilion chronology after independent whole-trajectory review. These remain working literature, not a completed Book or accepted Series history.
 
-### Current C1-C12 reconciliation on canonical main
+### C1-C12 standing in the 2026-12-15 evidence snapshot
+
+The table below records the earlier snapshot at main `6e049f9eb4e59baa0c9430d17592efd173efae4a`; its C7 and C12 statements are superseded by the 2026-12-16 reconciliation in the product roadmap.
 
 | Obligation | Current standing and evidence limit |
 | --- | --- |
