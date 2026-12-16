@@ -33,7 +33,7 @@ The existing Story Identity review and acceptance owners then accepted the sourc
 
 ## Limitation and claim ceiling
 
-The retained Vision calls the work fantasy, but the current native `StoryType.genre` enum has no general fantasy value. The simulated author accepted the disposable Identity with schema value `other`, while preserving the author-stated fantasy as a hard constraint and keeping the representational limitation in open questions and tradeoffs. This was an explicit, reviewable compromise in a disposable Project, not a changed genre choice. It identifies a concrete C3/Identity-context limitation; it does not authorize a schema or compatibility change.
+The retained Vision calls the work fantasy, but the current native `StoryType.genre` enum has no general fantasy value. The simulated author accepted the disposable Identity with schema value `other`, while preserving the author-stated fantasy as a hard constraint and keeping the representational limitation in open questions and tradeoffs. This was an explicit, reviewable compromise in a disposable Project, not a changed genre choice. It identifies a source-to-Identity context-continuity limitation for the author experience; it does not authorize a schema or compatibility change. Separate P4 and Studio Realization evidence demonstrates the bounded C3 knowledge-composition, no-fit, and selected-knowledge use observations.
 
 A fresh Python process reopened the source manifest, accepted Story Direction and Story Identity at session version 7. The project did not produce accepted Structure, Outline, Chapters or a Book. No code changed; this was local product exercise, not served-browser or human-usability evidence, release qualification, or M6 completion.
 

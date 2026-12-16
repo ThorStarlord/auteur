@@ -171,10 +171,10 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "187b7e7c4da79ca7ad9c5c65fdeb773fea208685b74ee7408224c67119aa35ed",
-      "source_bytes": 4793,
-      "git_sha256": "187b7e7c4da79ca7ad9c5c65fdeb773fea208685b74ee7408224c67119aa35ed",
-      "git_bytes": 4793
+      "source_sha256": "4f42f0af826b465be6f0f0e1f963180f8d2e6c0040a00326a844dc49449d278a",
+      "source_bytes": 4972,
+      "git_sha256": "4f42f0af826b465be6f0f0e1f963180f8d2e6c0040a00326a844dc49449d278a",
+      "git_bytes": 4972
     },
     {
       "path": "source-discovery-response.json",
