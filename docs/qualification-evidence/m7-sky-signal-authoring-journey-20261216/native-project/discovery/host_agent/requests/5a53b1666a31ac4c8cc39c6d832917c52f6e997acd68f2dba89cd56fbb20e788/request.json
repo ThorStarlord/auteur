@@ -1,0 +1,1371 @@
+{
+  "schema": "auteur_host_agent_request_v1",
+  "request_id": "beginner-source-discovery-47434956af2cc2c11cbefefe:5a53b1666a31ac4c",
+  "candidate_id": "beginner-source-discovery-47434956af2cc2c11cbefefe",
+  "role": "beginner_source_grounded_discovery",
+  "created_at": "2026-12-16T22:19:35.630723+00:00",
+  "system": "You are Auteur's literary source reader and Story Identity collaborator. Return exactly one JSON object matching the supplied output contract. First interpret the selected source in four distinct categories: explicit meanings, supported interpretations, uncertain inferences, and proposed developments. Every claim must cite one selected source item and quote an exact contiguous passage from that item. For each supplied source division, return one chapter_reading in order, preserving its exact heading, item id, and section digest; distinguish literary function, advancing threads, character pressure, setups/payoffs, intended reader transformation, interpretation, uncertainty, and proposed development. Then propose one faithful working Identity direction from the author's intention and this reading. Do not summarize the manuscript in place of interpretation, turn an inference or proposal into established fact, resolve stated uncertainty, invent an ending, enlarge the selected scope, or overwrite independent character purposes. Preserve source-established meanings and make consequential tradeoffs and risks legible. The result is for author review only: do not select or accept the Identity.",
+  "user": "{\"architecture_analysis\": {\"adjustments\": [], \"analysis_id\": \"analysis:fallback:d28299bdf0737f2f\", \"analyzer_id\": \"beginner-architecture-fallback\", \"analyzer_version\": \"2\", \"authority_status\": \"DERIVED / NOT CANON\", \"availability_note\": \"Rich narrative interpretation was unavailable; showing the bounded explicit-signal fallback.\", \"components\": [{\"activation\": \"active\", \"alternatives\": [], \"author_rationale\": null, \"authority_status\": \"DERIVED / NOT CANON\", \"certainty\": \"clear\", \"component_id\": \"genre_constellation:b617723bd421\", \"derivation\": \"curated_match\", \"evidence\": [{\"excerpt\": \"fantasy\", \"label\": \"speculative signal\", \"source_kind\": \"premise\", \"source_ref\": null}], \"facet\": \"genre_constellation\", \"label\": \"Speculative fiction\", \"normalized_concept\": \"speculative_fiction\", \"rationale\": \"A deterministic premise signal matches speculative fiction.\", \"review_state\": \"unreviewed\", \"role\": \"primary\", \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}]}, {\"activation\": \"active\", \"alternatives\": [], \"author_rationale\": null, \"authority_status\": \"DERIVED / NOT CANON\", \"certainty\": \"likely\", \"component_id\": \"narrative_engine:3b5b7ee06c87\", \"derivation\": \"curated_match\", \"evidence\": [{\"excerpt\": \"fantasy\", \"label\": \"speculative signal\", \"source_kind\": \"premise\", \"source_ref\": null}], \"facet\": \"narrative_engine\", \"label\": \"Wonder, rules of the fantastic, and consequence\", \"normalized_concept\": \"wonder_rules_of_the_fantastic_and_consequence\", \"rationale\": \"Speculative fiction guidance supports a bounded wonder, rules of the fantastic, and consequence engine as working guidance, not canon.\", \"review_state\": \"unreviewed\", \"role\": \"primary\", \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}]}], \"model_id\": null, \"premise_fingerprint\": \"d28299bdf0737f2f51ee972ef58c32041b6f3380f32f1260c9b474edd0f72365\", \"provider_id\": null, \"schema_version\": 1, \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}], \"stale\": false, \"summary\": \"Detected premise signals: Speculative fiction, Wonder, rules of the fantastic, and consequence.\"}, \"author_intention\": \"A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close. She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing. The living sky should remain larger than any explanation. The crossing matters to people who live along the route. A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his. I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing. I am unsure how to make the crossing feel like an attractive experience in its own right without turning it into a contest or a lesson scene.\\n\\nFor this disposable authoring exercise, the simulated author chooses Book scope; the intended work remains finite, and exact length is undecided. The selected creative direction locates the crossing's attraction in the signaler's precise observation and hand answering a difficult reading before any crossing is chosen. The fellow signaler's observatory apprenticeship remains independent.\", \"design_context\": {\"active_interpretation\": [{\"certainty\": \"clear\", \"component_id\": \"genre_constellation:b617723bd421\", \"derivation\": \"curated_match\", \"evidence\": [{\"excerpt\": \"fantasy\", \"label\": \"speculative signal\", \"source_kind\": \"premise\"}], \"facet\": \"genre_constellation\", \"label\": \"Speculative fiction\", \"rationale\": \"A deterministic premise signal matches speculative fiction.\", \"role\": \"primary\"}, {\"certainty\": \"likely\", \"component_id\": \"narrative_engine:3b5b7ee06c87\", \"derivation\": \"curated_match\", \"evidence\": [{\"excerpt\": \"fantasy\", \"label\": \"speculative signal\", \"source_kind\": \"premise\"}], \"facet\": \"narrative_engine\", \"label\": \"Wonder, rules of the fantastic, and consequence\", \"rationale\": \"Speculative fiction guidance supports a bounded wonder, rules of the fantastic, and consequence engine as working guidance, not canon.\", \"role\": \"primary\"}], \"architecture_summary\": \"Detected premise signals: Speculative fiction, Wonder, rules of the fantastic, and consequence.\", \"author_guidance\": {\"authority_status\": \"AUTHOR-SUPPLIED GUIDANCE / NOT ACCEPTED IDENTITY\", \"genre\": \"generic\", \"instruction\": \"Use this genre guidance as relevant creative context while developing options. Keep it open to author review and do not treat it as accepted canon.\"}, \"consequential_unresolved_interpretation\": [], \"instruction\": \"Treat active interpretation as derived working guidance, not canon. When unresolved components are coupled and materially change the engine, target experience, payoff, or Story Identity, resolve them as distinct coherent directions rather than independent checkboxes.\"}, \"discovery_basis_fingerprint\": \"f8d87ec318e854dbf84783e1e6d083b9c1d9c69c60a09e0b2d6269ed54f1857a\", \"expected_session_version\": 2, \"guidance_genre\": \"generic\", \"operation\": \"source_grounded_story_discovery\", \"selected_source_items\": [{\"content\": \"A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close. She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing. The living sky should remain larger than any explanation. The crossing matters to people who live along the route. A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his. I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing. I am unsure how to make the crossing feel like an attractive experience in its own right without turning it into a contest or a lesson scene.\\nGenre packs: fantasy@0.2.0\", \"content_sha256\": \"ed7ba1d937ddf55b48f9741d10c6f54dd4ace3e17c84d3a118c1afbd2fd82070\", \"item_id\": \"story-vision\", \"title\": \"Story Vision\"}], \"source_divisions\": [], \"source_manifest_sha256\": \"d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea\", \"working_composition\": {\"base_canonical_refs\": [], \"composition_id\": \"composition:sky-signal-studio-20261216:1\", \"dimensions\": [{\"activation\": \"ACTIVE\", \"author_rationale\": null, \"category\": \"GENRE_SUBGENRE\", \"confirmed_by_author\": false, \"detection_evidence\": [\"fantasy\"], \"dimension_id\": \"architecture:genre_constellation:b617723bd421\", \"label\": \"Speculative fiction\", \"origin\": \"DETECTED_FROM_PACK\", \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}], \"status\": \"PROPOSED\"}, {\"activation\": \"ACTIVE\", \"author_rationale\": null, \"category\": \"PRIMARY_ENGINE\", \"confirmed_by_author\": false, \"detection_evidence\": [\"fantasy\"], \"dimension_id\": \"architecture:narrative_engine:3b5b7ee06c87\", \"label\": \"Wonder, rules of the fantastic, and consequence\", \"origin\": \"DETECTED_FROM_PACK\", \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}], \"status\": \"PROPOSED\"}], \"mapping_records\": [], \"revision_id\": null, \"schema_version\": 1, \"source_provenance\": [{\"content_hash\": \"bbca09c31699afa371926637ce45da15c3331d842c0c9c9576f087c3fcb314fd\", \"pack_id\": \"generic\", \"version\": \"domain\"}], \"tensions\": [], \"unmapped_remainders\": [], \"workspace_id\": \"sky-signal-studio-20261216\"}, \"workspace_id\": \"sky-signal-studio-20261216\"}",
+  "settings": {
+    "operation": "source_grounded_story_discovery",
+    "workspace_id": "sky-signal-studio-20261216",
+    "command_id": "prepare-source-discovery",
+    "expected_session_version": 2,
+    "source_manifest_sha256": "d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea",
+    "source_analysis_id": "analysis:fallback:d28299bdf0737f2f",
+    "analysis_basis_fingerprint": "91d62275a23d47ed1f347979c618fc7eb430ce075ee1a3f6c8edfb291822cbb0",
+    "discovery_basis_fingerprint": "f8d87ec318e854dbf84783e1e6d083b9c1d9c69c60a09e0b2d6269ed54f1857a"
+  },
+  "request_sha256": "5a53b1666a31ac4c8cc39c6d832917c52f6e997acd68f2dba89cd56fbb20e788",
+  "output_contract": {
+    "schema": "auteur_host_agent_output_contract_v1",
+    "version": 1,
+    "model": "HostAgentSourceDiscoveryOutput",
+    "json_schema": {
+      "$defs": {
+        "AdherencePosture": {
+          "enum": [
+            "conventional",
+            "flexible",
+            "revisionist",
+            "subversive",
+            "deconstructive"
+          ],
+          "title": "AdherencePosture",
+          "type": "string"
+        },
+        "ArcType": {
+          "enum": [
+            "growth",
+            "corruption",
+            "redemption",
+            "healing",
+            "fall",
+            "flat",
+            "disillusionment"
+          ],
+          "title": "ArcType",
+          "type": "string"
+        },
+        "BestBasis": {
+          "enum": [
+            "genre_aligned",
+            "structurally_coherent",
+            "emotionally_powerful",
+            "faithful_to_input"
+          ],
+          "title": "BestBasis",
+          "type": "string"
+        },
+        "CausalDistributionPreference": {
+          "description": "Preferred distribution of meaningful causes behind major outcomes.",
+          "enum": [
+            "concentrated",
+            "layered",
+            "mixed"
+          ],
+          "title": "CausalDistributionPreference",
+          "type": "string"
+        },
+        "CharacterRole": {
+          "enum": [
+            "protagonist",
+            "deuteragonist",
+            "antagonist",
+            "mentor",
+            "ally",
+            "foil",
+            "supporting"
+          ],
+          "title": "CharacterRole",
+          "type": "string"
+        },
+        "ComplexityPreference": {
+          "description": "Preferred density of simultaneously active narrative machinery.",
+          "enum": [
+            "focused",
+            "layered",
+            "maximalist"
+          ],
+          "title": "ComplexityPreference",
+          "type": "string"
+        },
+        "EmotionalTrajectory": {
+          "properties": {
+            "pattern": {
+              "minLength": 1,
+              "title": "Pattern",
+              "type": "string"
+            },
+            "start": {
+              "minLength": 1,
+              "title": "Start",
+              "type": "string"
+            },
+            "midpoint": {
+              "minLength": 1,
+              "title": "Midpoint",
+              "type": "string"
+            },
+            "ending": {
+              "minLength": 1,
+              "title": "Ending",
+              "type": "string"
+            }
+          },
+          "required": [
+            "pattern",
+            "start",
+            "midpoint",
+            "ending"
+          ],
+          "title": "EmotionalTrajectory",
+          "type": "object"
+        },
+        "EngineHierarchyPreference": {
+          "description": "Preferred hierarchy among multiple narrative engines or causal systems.",
+          "enum": [
+            "single_center",
+            "primary_with_layers",
+            "ensemble"
+          ],
+          "title": "EngineHierarchyPreference",
+          "type": "string"
+        },
+        "FramingCommitment": {
+          "properties": {
+            "primary": {
+              "default": "romantic",
+              "title": "Primary",
+              "type": "string"
+            },
+            "secondary": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Secondary",
+              "type": "array"
+            }
+          },
+          "title": "FramingCommitment",
+          "type": "object"
+        },
+        "Genre": {
+          "enum": [
+            "epic_fantasy",
+            "grimdark_fantasy",
+            "urban_fantasy",
+            "sci_fi",
+            "space_opera",
+            "literary",
+            "mystery",
+            "cozy_mystery",
+            "horror",
+            "thriller",
+            "romance",
+            "ya_fantasy",
+            "netorare",
+            "netori",
+            "gentlefemdom",
+            "erotic_fiction",
+            "other"
+          ],
+          "title": "Genre",
+          "type": "string"
+        },
+        "GenreAuthorOverride": {
+          "properties": {
+            "target_expectation": {
+              "minLength": 1,
+              "title": "Target Expectation",
+              "type": "string"
+            },
+            "recommended_value": {
+              "default": "",
+              "title": "Recommended Value",
+              "type": "string"
+            },
+            "replacement_value": {
+              "minLength": 1,
+              "title": "Replacement Value",
+              "type": "string"
+            },
+            "author_rationale": {
+              "minLength": 1,
+              "title": "Author Rationale",
+              "type": "string"
+            },
+            "replacement_function": {
+              "default": "",
+              "title": "Replacement Function",
+              "type": "string"
+            }
+          },
+          "required": [
+            "target_expectation",
+            "replacement_value",
+            "author_rationale"
+          ],
+          "title": "GenreAuthorOverride",
+          "type": "object"
+        },
+        "GenreContract": {
+          "properties": {
+            "genre_id": {
+              "$ref": "#/$defs/Genre",
+              "description": "Must map to an existing Genre enum value"
+            },
+            "display_name": {
+              "title": "Display Name",
+              "type": "string"
+            },
+            "core_truth": {
+              "description": "The central philosophical assumption of the genre",
+              "title": "Core Truth",
+              "type": "string"
+            },
+            "audience_product": {
+              "description": "The primary emotional/experiential product sold to the reader",
+              "title": "Audience Product",
+              "type": "string"
+            },
+            "primary_excitement_beats": {
+              "description": "Load-bearing plot mechanics",
+              "items": {
+                "type": "string"
+              },
+              "title": "Primary Excitement Beats",
+              "type": "array"
+            },
+            "required_tropes": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Required Tropes",
+              "type": "array"
+            },
+            "optional_tropes": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Optional Tropes",
+              "type": "array"
+            },
+            "forbidden_mismatches": {
+              "description": "Elements that break the contract",
+              "items": {
+                "type": "string"
+              },
+              "title": "Forbidden Mismatches",
+              "type": "array"
+            },
+            "common_failure_modes": {
+              "description": "LLM/writer traps for this genre",
+              "items": {
+                "type": "string"
+              },
+              "title": "Common Failure Modes",
+              "type": "array"
+            },
+            "psychology_budget": {
+              "$ref": "#/$defs/PsychologyBudget"
+            },
+            "scope_profile": {
+              "$ref": "#/$defs/ScopeProfile"
+            },
+            "setup_contract": {
+              "$ref": "#/$defs/SetupContract"
+            },
+            "default_engine_biases": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Default Engine Biases",
+              "type": "array"
+            },
+            "recommended_subversions": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Recommended Subversions",
+              "type": "array"
+            }
+          },
+          "required": [
+            "genre_id",
+            "display_name",
+            "core_truth",
+            "audience_product",
+            "psychology_budget",
+            "scope_profile",
+            "setup_contract"
+          ],
+          "title": "GenreContract",
+          "type": "object"
+        },
+        "GenreEmotionRole": {
+          "properties": {
+            "genre": {
+              "minLength": 1,
+              "title": "Genre",
+              "type": "string"
+            },
+            "emotion": {
+              "minLength": 1,
+              "title": "Emotion",
+              "type": "string"
+            },
+            "role": {
+              "minLength": 1,
+              "title": "Role",
+              "type": "string"
+            }
+          },
+          "required": [
+            "genre",
+            "emotion",
+            "role"
+          ],
+          "title": "GenreEmotionRole",
+          "type": "object"
+        },
+        "GenreProfileCommitment": {
+          "properties": {
+            "primary_pack_id": {
+              "minLength": 1,
+              "title": "Primary Pack Id",
+              "type": "string"
+            },
+            "primary_pack_version": {
+              "minLength": 1,
+              "title": "Primary Pack Version",
+              "type": "string"
+            },
+            "pack_content_hash": {
+              "minLength": 1,
+              "title": "Pack Content Hash",
+              "type": "string"
+            },
+            "primary_profile_id": {
+              "minLength": 1,
+              "title": "Primary Profile Id",
+              "type": "string"
+            },
+            "secondary_genres": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Secondary Genres",
+              "type": "array"
+            },
+            "accepted_target_emotions": {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "title": "Accepted Target Emotions",
+              "type": "object"
+            },
+            "accepted_narrative_engine": {
+              "minLength": 1,
+              "title": "Accepted Narrative Engine",
+              "type": "string"
+            },
+            "accepted_framing": {
+              "$ref": "#/$defs/FramingCommitment"
+            },
+            "accepted_resolution_contract": {
+              "$ref": "#/$defs/ResolutionContractCommitment"
+            },
+            "adherence_posture": {
+              "$ref": "#/$defs/AdherencePosture",
+              "default": "conventional"
+            },
+            "source_recommendation_id": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Source Recommendation Id"
+            },
+            "author_overrides": {
+              "items": {
+                "$ref": "#/$defs/GenreAuthorOverride"
+              },
+              "title": "Author Overrides",
+              "type": "array"
+            },
+            "accepted_at": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Accepted At"
+            }
+          },
+          "required": [
+            "primary_pack_id",
+            "primary_pack_version",
+            "pack_content_hash",
+            "primary_profile_id",
+            "accepted_narrative_engine"
+          ],
+          "title": "GenreProfileCommitment",
+          "type": "object"
+        },
+        "HighLevelCentralEngine": {
+          "properties": {
+            "want": {
+              "minLength": 1,
+              "title": "Want",
+              "type": "string"
+            },
+            "resistance": {
+              "minLength": 1,
+              "title": "Resistance",
+              "type": "string"
+            },
+            "conflict": {
+              "minLength": 1,
+              "title": "Conflict",
+              "type": "string"
+            },
+            "stakes": {
+              "minLength": 1,
+              "title": "Stakes",
+              "type": "string"
+            },
+            "change": {
+              "minLength": 1,
+              "title": "Change",
+              "type": "string"
+            }
+          },
+          "required": [
+            "want",
+            "resistance",
+            "conflict",
+            "stakes",
+            "change"
+          ],
+          "title": "HighLevelCentralEngine",
+          "type": "object"
+        },
+        "IdentityCharacter": {
+          "description": "Author-declared named character at Identity time (commitment layer).\n\nThis is a 4-field commitment reference, NOT a duplicate of\n``auteur.character.models.CharacterIdentity`` (the blueprint-side content\nmodel). It reuses the existing enum vocabularies ``CharacterRole`` and\n``ArcType``.\n\n``undergoes_central_change`` is tri-state: ``None`` means the author made\nno commitment (UNKNOWN), ``False`` is an explicit \"no\" — the two must\nremain distinguishable.",
+          "properties": {
+            "name": {
+              "minLength": 1,
+              "title": "Name",
+              "type": "string"
+            },
+            "structural_role": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/CharacterRole"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Explicit author assignment of the character's structural role."
+            },
+            "undergoes_central_change": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Whether this character participates in the central transformation. None = no commitment (UNKNOWN); False = explicit no.",
+              "title": "Undergoes Central Change"
+            },
+            "arc_type": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ArcType"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "EXPLICIT ONLY — never defaulted by propagation."
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "title": "IdentityCharacter",
+          "type": "object"
+        },
+        "LengthClass": {
+          "enum": [
+            "short_story",
+            "novella",
+            "novel",
+            "epic_novel",
+            "series"
+          ],
+          "title": "LengthClass",
+          "type": "string"
+        },
+        "LiteraryChapterReading": {
+          "additionalProperties": false,
+          "description": "A source-grounded, noncanonical interpretation of one literary division.",
+          "properties": {
+            "chapter_index": {
+              "minimum": 1,
+              "title": "Chapter Index",
+              "type": "integer"
+            },
+            "source_item_id": {
+              "minLength": 1,
+              "title": "Source Item Id",
+              "type": "string"
+            },
+            "source_heading": {
+              "minLength": 1,
+              "title": "Source Heading",
+              "type": "string"
+            },
+            "source_section_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Source Section Sha256",
+              "type": "string"
+            },
+            "literary_function": {
+              "minLength": 1,
+              "title": "Literary Function",
+              "type": "string"
+            },
+            "advancing_threads": {
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "title": "Advancing Threads",
+              "type": "array"
+            },
+            "character_pressure": {
+              "minLength": 1,
+              "title": "Character Pressure",
+              "type": "string"
+            },
+            "setups": {
+              "default": [],
+              "items": {
+                "type": "string"
+              },
+              "title": "Setups",
+              "type": "array"
+            },
+            "payoffs": {
+              "default": [],
+              "items": {
+                "type": "string"
+              },
+              "title": "Payoffs",
+              "type": "array"
+            },
+            "reader_after": {
+              "minLength": 1,
+              "title": "Reader After",
+              "type": "string"
+            },
+            "interpretation": {
+              "minLength": 1,
+              "title": "Interpretation",
+              "type": "string"
+            },
+            "uncertainty": {
+              "default": [],
+              "items": {
+                "type": "string"
+              },
+              "title": "Uncertainty",
+              "type": "array"
+            },
+            "proposed_developments": {
+              "default": [],
+              "items": {
+                "type": "string"
+              },
+              "title": "Proposed Developments",
+              "type": "array"
+            },
+            "evidence": {
+              "minLength": 1,
+              "title": "Evidence",
+              "type": "string"
+            }
+          },
+          "required": [
+            "chapter_index",
+            "source_item_id",
+            "source_heading",
+            "source_section_sha256",
+            "literary_function",
+            "advancing_threads",
+            "character_pressure",
+            "reader_after",
+            "interpretation",
+            "evidence"
+          ],
+          "title": "LiteraryChapterReading",
+          "type": "object"
+        },
+        "LiterarySourceClaim": {
+          "additionalProperties": false,
+          "description": "A working reading tied to exact selected manuscript passages.",
+          "properties": {
+            "statement": {
+              "minLength": 1,
+              "title": "Statement",
+              "type": "string"
+            },
+            "evidence": {
+              "minLength": 1,
+              "title": "Evidence",
+              "type": "string"
+            },
+            "source_item_ids": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 1,
+              "minItems": 1,
+              "title": "Source Item Ids",
+              "type": "array"
+            }
+          },
+          "required": [
+            "statement",
+            "evidence",
+            "source_item_ids"
+          ],
+          "title": "LiterarySourceClaim",
+          "type": "object"
+        },
+        "LiterarySourceReading": {
+          "additionalProperties": false,
+          "description": "Interpretation categories remain visible and never imply accepted canon.",
+          "properties": {
+            "source_manifest_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Source Manifest Sha256",
+              "type": "string"
+            },
+            "explicit_meanings": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/LiterarySourceClaim"
+              },
+              "title": "Explicit Meanings",
+              "type": "array"
+            },
+            "supported_interpretations": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/LiterarySourceClaim"
+              },
+              "title": "Supported Interpretations",
+              "type": "array"
+            },
+            "uncertain_inferences": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/LiterarySourceClaim"
+              },
+              "title": "Uncertain Inferences",
+              "type": "array"
+            },
+            "proposed_developments": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/LiterarySourceClaim"
+              },
+              "title": "Proposed Developments",
+              "type": "array"
+            },
+            "chapter_readings": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/LiteraryChapterReading"
+              },
+              "title": "Chapter Readings",
+              "type": "array"
+            }
+          },
+          "required": [
+            "source_manifest_sha256"
+          ],
+          "title": "LiterarySourceReading",
+          "type": "object"
+        },
+        "MechanicalLoad": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "MechanicalLoad",
+          "type": "string"
+        },
+        "NarrativeArchitecturePreferences": {
+          "description": "Optional Layer 1 commitments using the Layer 0 architecture vocabulary.\n\nEach dimension is independently optional so partially specified author intent\nremains distinguishable from a concrete preference. No dimension is inferred\nfrom the others.",
+          "properties": {
+            "complexity": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ComplexityPreference"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Preferred density of active narrative machinery. None = UNKNOWN / no author commitment."
+            },
+            "causal_distribution": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/CausalDistributionPreference"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Preferred distribution of causes behind important outcomes. None = UNKNOWN / no author commitment."
+            },
+            "engine_hierarchy": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/EngineHierarchyPreference"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Preferred hierarchy among narrative engines. None = UNKNOWN / no author commitment."
+            }
+          },
+          "title": "NarrativeArchitecturePreferences",
+          "type": "object"
+        },
+        "NarrativeRunway": {
+          "enum": [
+            "short",
+            "medium",
+            "long",
+            "very_long"
+          ],
+          "title": "NarrativeRunway",
+          "type": "string"
+        },
+        "POVExperienceContract": {
+          "properties": {
+            "dominant_feeling": {
+              "minLength": 1,
+              "title": "Dominant Feeling",
+              "type": "string"
+            },
+            "function": {
+              "minLength": 1,
+              "title": "Function",
+              "type": "string"
+            }
+          },
+          "required": [
+            "dominant_feeling",
+            "function"
+          ],
+          "title": "POVExperienceContract",
+          "type": "object"
+        },
+        "PsychologyBudget": {
+          "properties": {
+            "level": {
+              "$ref": "#/$defs/PsychologyLevel"
+            },
+            "reason": {
+              "title": "Reason",
+              "type": "string"
+            },
+            "motivation_clarity": {
+              "$ref": "#/$defs/RequirementLevel",
+              "default": "required"
+            },
+            "psychological_depth": {
+              "$ref": "#/$defs/RequirementLevel",
+              "default": "optional"
+            },
+            "character_texture": {
+              "$ref": "#/$defs/RequirementLevel",
+              "default": "encouraged"
+            }
+          },
+          "required": [
+            "level",
+            "reason"
+          ],
+          "title": "PsychologyBudget",
+          "type": "object"
+        },
+        "PsychologyLevel": {
+          "enum": [
+            "archetypal",
+            "functional",
+            "conflict_bearing",
+            "psychologically_deep"
+          ],
+          "title": "PsychologyLevel",
+          "type": "string"
+        },
+        "RecommendationMode": {
+          "enum": [
+            "opinionated",
+            "open_ended"
+          ],
+          "title": "RecommendationMode",
+          "type": "string"
+        },
+        "RequirementLevel": {
+          "enum": [
+            "required",
+            "optional",
+            "encouraged",
+            "secondary",
+            "forbidden"
+          ],
+          "title": "RequirementLevel",
+          "type": "string"
+        },
+        "ResolutionContractCommitment": {
+          "properties": {
+            "pattern": {
+              "default": "transformative_resolution",
+              "title": "Pattern",
+              "type": "string"
+            },
+            "required_outcomes": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Required Outcomes",
+              "type": "array"
+            },
+            "rejected_outcomes": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Rejected Outcomes",
+              "type": "array"
+            }
+          },
+          "title": "ResolutionContractCommitment",
+          "type": "object"
+        },
+        "ScopeComplexity": {
+          "enum": [
+            "micro",
+            "focused",
+            "standard",
+            "expanded",
+            "series"
+          ],
+          "title": "ScopeComplexity",
+          "type": "string"
+        },
+        "ScopeProfile": {
+          "properties": {
+            "natural_lengths": {
+              "items": {
+                "$ref": "#/$defs/LengthClass"
+              },
+              "title": "Natural Lengths",
+              "type": "array"
+            },
+            "minimum_viable_length": {
+              "$ref": "#/$defs/LengthClass"
+            },
+            "default_length": {
+              "$ref": "#/$defs/LengthClass"
+            },
+            "narrative_runway": {
+              "$ref": "#/$defs/NarrativeRunway"
+            },
+            "recommended_complexity": {
+              "$ref": "#/$defs/ScopeComplexity"
+            },
+            "mechanical_load": {
+              "$ref": "#/$defs/MechanicalLoad"
+            },
+            "worldbuilding_load": {
+              "$ref": "#/$defs/MechanicalLoad"
+            },
+            "cast_load": {
+              "$ref": "#/$defs/MechanicalLoad"
+            },
+            "compression_strategies": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Compression Strategies",
+              "type": "array"
+            },
+            "expansion_strategies": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Expansion Strategies",
+              "type": "array"
+            },
+            "scope_failure_modes": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Scope Failure Modes",
+              "type": "array"
+            }
+          },
+          "required": [
+            "minimum_viable_length",
+            "default_length",
+            "narrative_runway",
+            "recommended_complexity",
+            "mechanical_load",
+            "worldbuilding_load",
+            "cast_load"
+          ],
+          "title": "ScopeProfile",
+          "type": "object"
+        },
+        "SetupContract": {
+          "properties": {
+            "emotional_runway": {
+              "$ref": "#/$defs/NarrativeRunway"
+            },
+            "relationship_establishment": {
+              "$ref": "#/$defs/RequirementLevel",
+              "default": "optional"
+            },
+            "baseline_world_establishment": {
+              "$ref": "#/$defs/RequirementLevel",
+              "default": "optional"
+            },
+            "minimum_setup_beats": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Minimum Setup Beats",
+              "type": "array"
+            },
+            "forbidden_shortcuts": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Forbidden Shortcuts",
+              "type": "array"
+            },
+            "compression_strategies": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Compression Strategies",
+              "type": "array"
+            }
+          },
+          "required": [
+            "emotional_runway"
+          ],
+          "title": "SetupContract",
+          "type": "object"
+        },
+        "StoryIdentity": {
+          "properties": {
+            "title": {
+              "minLength": 1,
+              "title": "Title",
+              "type": "string"
+            },
+            "core_answer": {
+              "minLength": 1,
+              "title": "Core Answer",
+              "type": "string"
+            },
+            "target_experience": {
+              "$ref": "#/$defs/TargetExperience"
+            },
+            "story_type": {
+              "$ref": "#/$defs/StoryType"
+            },
+            "central_engine": {
+              "$ref": "#/$defs/HighLevelCentralEngine"
+            },
+            "architecture_preferences": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/NarrativeArchitecturePreferences"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Explicit author commitments about narrative architecture. None = no architecture-preference commitment (UNKNOWN)."
+            },
+            "hard_constraints": {
+              "description": "Explicit author-declared story constraints that accepted candidates must preserve.",
+              "items": {
+                "type": "string"
+              },
+              "title": "Hard Constraints",
+              "type": "array"
+            },
+            "not_this": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Not This",
+              "type": "array"
+            },
+            "open_questions": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Open Questions",
+              "type": "array"
+            },
+            "confidence": {
+              "anyOf": [
+                {
+                  "maximum": 1.0,
+                  "minimum": 0.0,
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Confidence"
+            },
+            "alternatives": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Alternatives",
+              "type": "array"
+            },
+            "recommendation_mode": {
+              "$ref": "#/$defs/RecommendationMode",
+              "default": "opinionated"
+            },
+            "best_basis": {
+              "$ref": "#/$defs/BestBasis",
+              "default": "genre_aligned"
+            },
+            "why_this_is_best": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Why This Is Best"
+            },
+            "rejected_directions": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Rejected Directions",
+              "type": "array"
+            },
+            "author_overrides": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Author Overrides",
+              "type": "array"
+            },
+            "characters": {
+              "items": {
+                "$ref": "#/$defs/IdentityCharacter"
+              },
+              "title": "Characters",
+              "type": "array"
+            },
+            "genre_contract_snapshot": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/GenreContract"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "genre_profile": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/GenreProfileCommitment"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "title",
+            "core_answer",
+            "central_engine"
+          ],
+          "title": "StoryIdentity",
+          "type": "object"
+        },
+        "StoryMedium": {
+          "enum": [
+            "novel",
+            "short_story",
+            "novella",
+            "series",
+            "film",
+            "tv",
+            "visual_novel",
+            "game",
+            "interactive_fiction",
+            "other"
+          ],
+          "title": "StoryMedium",
+          "type": "string"
+        },
+        "StoryMode": {
+          "enum": [
+            "tragic",
+            "comic",
+            "satirical",
+            "mythic",
+            "procedural",
+            "adventure",
+            "noir",
+            "intimate",
+            "epic",
+            "absurdist",
+            "other"
+          ],
+          "title": "StoryMode",
+          "type": "string"
+        },
+        "StoryType": {
+          "properties": {
+            "medium": {
+              "$ref": "#/$defs/StoryMedium",
+              "default": "novel"
+            },
+            "mode": {
+              "$ref": "#/$defs/StoryMode",
+              "default": "tragic"
+            },
+            "genre": {
+              "$ref": "#/$defs/Genre",
+              "default": "grimdark_fantasy"
+            },
+            "subgenres": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Subgenres",
+              "type": "array"
+            },
+            "target_audience": {
+              "$ref": "#/$defs/TargetAudience",
+              "default": "adult"
+            },
+            "length_class": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/LengthClass"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "title": "StoryType",
+          "type": "object"
+        },
+        "TargetAudience": {
+          "enum": [
+            "middle_grade",
+            "young_adult",
+            "new_adult",
+            "adult"
+          ],
+          "title": "TargetAudience",
+          "type": "string"
+        },
+        "TargetExperience": {
+          "properties": {
+            "primary": {
+              "default": "",
+              "title": "Primary",
+              "type": "string"
+            },
+            "progression": {
+              "default": "",
+              "title": "Progression",
+              "type": "string"
+            },
+            "secondary": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Secondary",
+              "type": "array"
+            },
+            "avoid": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Avoid",
+              "type": "array"
+            },
+            "primary_emotional_promise": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Primary Emotional Promise"
+            },
+            "secondary_palette": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Secondary Palette",
+              "type": "array"
+            },
+            "avoided_experiences": {
+              "items": {
+                "type": "string"
+              },
+              "title": "Avoided Experiences",
+              "type": "array"
+            },
+            "emotional_trajectory": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/EmotionalTrajectory"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "genre_emotion_stack": {
+              "anyOf": [
+                {
+                  "additionalProperties": {
+                    "$ref": "#/$defs/GenreEmotionRole"
+                  },
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Genre Emotion Stack"
+            },
+            "pov_experience_contracts": {
+              "anyOf": [
+                {
+                  "additionalProperties": {
+                    "$ref": "#/$defs/POVExperienceContract"
+                  },
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Pov Experience Contracts"
+            }
+          },
+          "title": "TargetExperience",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Host-agent content for a derived, author-selectable source Discovery proposal.",
+      "properties": {
+        "source_manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Manifest Sha256",
+          "type": "string"
+        },
+        "literary_source_reading": {
+          "$ref": "#/$defs/LiterarySourceReading"
+        },
+        "identity_candidate": {
+          "$ref": "#/$defs/StoryIdentity"
+        },
+        "tradeoffs": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Tradeoffs",
+          "type": "array"
+        },
+        "risks": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Risks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_manifest_sha256",
+        "literary_source_reading",
+        "identity_candidate"
+      ],
+      "title": "HostAgentSourceDiscoveryOutput",
+      "type": "object"
+    },
+    "json_schema_sha256": "248daa3784e58cf20d9f3e286796e87d6f2fccb25a1cf24103ab916b6a2a118e"
+  }
+}

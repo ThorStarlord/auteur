@@ -1,0 +1,78 @@
+{
+  "source_manifest_sha256": "d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea",
+  "literary_source_reading": {
+    "source_manifest_sha256": "d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea",
+    "explicit_meanings": [
+      {"statement": "The harbor signaler wants to reopen one night ferry route before seasonal winds close it.", "source_item_ids": ["story-vision"], "evidence": "A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close."},
+      {"statement": "The signaler can read one moving sky-current and may learn to distinguish overlapping currents well enough for one crossing.", "source_item_ids": ["story-vision"], "evidence": "She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing."},
+      {"statement": "The living sky should remain larger than any explanation.", "source_item_ids": ["story-vision"], "evidence": "The living sky should remain larger than any explanation."},
+      {"statement": "The fellow signaler wants an observatory apprenticeship for his own reasons.", "source_item_ids": ["story-vision"], "evidence": "A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his."},
+      {"statement": "The author wants craft to be pleasurable in its own right and wants to avoid turning the crossing into a contest or lesson.", "source_item_ids": ["story-vision"], "evidence": "I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing. I am unsure how to make the crossing feel like an attractive experience in its own right without turning it into a contest or a lesson scene."}
+    ],
+    "supported_interpretations": [
+      {"statement": "The artistic problem is to make attention and practiced perception rewarding before they produce practical utility.", "source_item_ids": ["story-vision"], "evidence": "I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing."},
+      {"statement": "The fellow signaler's apprenticeship should remain self-directed unless later author deliberation establishes a meaningful relationship to the signaler's work.", "source_item_ids": ["story-vision"], "evidence": "A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his."}
+    ],
+    "uncertain_inferences": [
+      {"statement": "Whether the learned distinction will make the crossing safe, and under which conditions it could do so, remains unresolved.", "source_item_ids": ["story-vision"], "evidence": "She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing."},
+      {"statement": "The work's exact length and the observatory apprenticeship's relationship to the signaler's work remain open.", "source_item_ids": ["story-vision"], "evidence": "A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close."}
+    ],
+    "proposed_developments": [
+      {"statement": "Let the reader experience the pleasure of a precise observation and bodily response before deciding whether the ferry crosses.", "source_item_ids": ["story-vision"], "evidence": "I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing."}
+    ],
+    "chapter_readings": []
+  },
+  "identity_candidate": {
+    "title": "The Night Route",
+    "core_answer": "A harbor signaler tries to reopen one night ferry route before seasonal winds close it, developing a more discriminating reading of overlapping sky-currents while the living sky remains beyond complete explanation.",
+    "story_type": {"medium": "novella", "mode": "adventure", "genre": "other", "subgenres": [], "target_audience": "adult", "length_class": null},
+    "central_engine": {
+      "want": "Reopen one night ferry route before the seasonal winds close it.",
+      "resistance": "The signaler can read one moving sky-current but cannot yet distinguish overlapping currents reliably enough for the intended crossing.",
+      "conflict": "Develop and use a bounded reading of the currents without mistaking partial perception for mastery of the living sky.",
+      "stakes": "Whether the route can be reopened for the people who depend on it before the seasonal opportunity closes.",
+      "change": "The signaler may gain a more discriminating practice while the sky and its larger nature remain unexplained."
+    },
+    "target_experience": {
+      "primary": "Enjoy the beauty and satisfaction of craft alongside anticipation for a difficult crossing.",
+      "progression": "From attentive practice, through a more precise reading, toward a consequential but bounded route decision.",
+      "secondary": ["Wonder at a living sky that is partly legible but never mastered."],
+      "avoid": ["A contest structure.", "A lesson scene that explains craft instead of making its pleasure experiential.", "Treating one successful reading as universal mastery or proof of safety."],
+      "primary_emotional_promise": "The pleasure of exact attention can be valuable before it solves the practical problem.",
+      "secondary_palette": ["wonder", "anticipation", "quiet satisfaction"],
+      "avoided_experiences": ["complete explanation of the living sky", "automatic assurance that a crossing is safe"]
+    },
+    "characters": [],
+    "hard_constraints": [
+      "The source Vision identifies the work as fantasy; preserve that author-stated genre even though this Identity schema has no general fantasy value.",
+      "Keep the observatory apprenticeship as the fellow signaler's own goal.",
+      "Do not make the sky fully explainable.",
+      "Do not present a partial reading as a universal predictor."
+    ],
+    "not_this": ["A contest about who reads the sky best.", "A lesson scene whose purpose is instruction alone."],
+    "open_questions": [
+      "The available Identity genre enum has no general fantasy option; 'other' is a schema-compatible placeholder, not a change to the author's stated genre.",
+      "What conditions, if any, would make a particular crossing safe enough to attempt?",
+      "How, if at all, should the fellow signaler's independent apprenticeship intersect with the harbor route?",
+      "What length best serves this finite undertaking? The disposable Project records Book scope, while exact length remains undecided."
+    ],
+    "alternatives": [],
+    "recommendation_mode": "open_ended",
+    "best_basis": "genre_aligned",
+    "why_this_is_best": null,
+    "rejected_directions": [],
+    "author_overrides": [],
+    "genre_contract_snapshot": null,
+    "genre_profile": null
+  },
+  "tradeoffs": [
+    "The novella medium is a working proposal with room for practiced craft and community stakes, not a settled length commitment.",
+    "The Identity genre must use schema value 'other' because the current enum lacks general fantasy; this loses genre specificity in native Identity and should remain visible for author review.",
+    "Keeping the route decision consequential while placing pleasure in observation before action preserves anticipation without making utility craft's only value."
+  ],
+  "risks": [
+    "The central engine could imply the signaler alone controls a crossing's safety; establish conditions and limits before making that claim.",
+    "Connecting the apprenticeship to the route without author-grounded motivation could subordinate the fellow signaler's independent purpose.",
+    "The schema-compatible 'other' genre may weaken downstream fantasy-specific context selection; do not treat it as evidence that the author changed genre."
+  ]
+}

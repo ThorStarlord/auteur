@@ -1,0 +1,400 @@
+{
+  "request_sha256": "24f7388e0b4e2fffd9c43a8133bc1c190d55a517a4cf324c3779be0f91fe3261",
+  "source_sha256": "44c2d7bf5ffcfcf0047505fd80b7418efa08e7ee90542de3d58c1d50c3fc6582",
+  "candidate": {
+    "schema_version": 2,
+    "summary": "A finite craft-progression fantasy about making one night crossing possible by learning to read a living sky. The crossing gives the craft a human purpose, but it should also be worth experiencing in its own right; the sky remains larger than any explanation. The fellow signaler’s observatory apprenticeship remains independent.",
+    "nodes": [
+      {
+        "id": "fantasy_genre",
+        "title": "Fantasy",
+        "category": "genre",
+        "summary": "A living sky can be partly read through craft without being fully explained.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "wonder",
+        "title": "Intelligible wonder",
+        "category": "reader_experience",
+        "summary": "Observation reveals useful distinctions while the sky remains unpredictable.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "fantasy",
+            "section": "core_conventions",
+            "item_id": "world_integrity",
+            "role": "adapt",
+            "application": "Let contextual observation establish what a reading can support while leaving the wider sky unexplained.",
+            "tradeoff": "The bounded crossing must not imply a complete rule for the world."
+          }
+        ]
+      },
+      {
+        "id": "craft",
+        "title": "Reading and coordinating currents",
+        "category": "engine",
+        "summary": "The signaler wants to reopen one route before seasonal winds close. Observation and practice may let her distinguish overlapping currents well enough for one crossing.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "fantasy",
+            "section": "narrative_engines",
+            "item_id": "capability_frontier",
+            "role": "adapt",
+            "application": "Practice may make one previously unavailable crossing possible; using the skill reveals its limits.",
+            "tradeoff": "Do not turn one achievement into unrestricted mastery or an endless progression ladder."
+          }
+        ],
+        "engine_design": {
+          "role": "governing",
+          "purpose": "Develop practical judgment for one meaningful crossing.",
+          "activation": "The signaler wants to reopen the route before seasonal winds close.",
+          "state_change": "Observation and practice may let her distinguish overlapping currents well enough for one crossing.",
+          "continuation": "The living sky remains larger than any reading, leaving further craft and uncertainty open.",
+          "exhaustion_or_cost": "The achievement is bounded to one crossing under particular conditions; it does not grant mastery."
+        }
+      },
+      {
+        "id": "route",
+        "title": "A lived connection",
+        "category": "thread",
+        "summary": "The route matters to people who use it; their lives give the crossing value beyond displaying skill.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "apprenticeship",
+        "title": "Independent study",
+        "category": "thread",
+        "summary": "The fellow signaler’s observatory apprenticeship has value whether or not the crossing succeeds.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "living_sky",
+        "title": "A sky larger than its readings",
+        "category": "aesthetic",
+        "summary": "Sensuous, changing conditions make observation rewarding and resist a final explanation.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "crossing_experience",
+        "title": "The crossing as an attraction",
+        "category": "structure",
+        "summary": "The crossing should offer an immediate experience beyond utility, skill display, or proof of loyalty.",
+        "scope": "whole_story",
+        "parent_id": null,
+        "genre_contributions": [
+          {
+            "pack_id": "fantasy",
+            "section": "scene_functions",
+            "item_id": "ordinary_pleasure",
+            "role": "adapt",
+            "application": "Consider a locally worthwhile pleasure in the crossing whose value survives removal of plot payoff.",
+            "tradeoff": "The specific pleasure remains undecided and should not be prescribed by the pack."
+          },
+          {
+            "pack_id": "fantasy",
+            "section": "revision_strategies",
+            "item_id": "separate_utility",
+            "role": "adapt",
+            "application": "Assess whether the crossing remains attractive if its practical payoff is removed.",
+            "tradeoff": "Its practical purpose still matters; independence does not require severing it from the route."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "id": "craft_enables_route",
+        "source": "craft",
+        "target": "route",
+        "function": "Developed readings may reopen one useful passage."
+      },
+      {
+        "id": "sky_complicates_craft",
+        "source": "living_sky",
+        "target": "craft",
+        "function": "Overlapping currents make practiced judgment necessary."
+      },
+      {
+        "id": "sky_sustains_wonder",
+        "source": "living_sky",
+        "target": "wonder",
+        "function": "Partial legibility invites attention while preserving mystery."
+      },
+      {
+        "id": "route_gives_craft_purpose",
+        "source": "route",
+        "target": "craft",
+        "function": "People who use the route give craft human consequence."
+      },
+      {
+        "id": "crossing_has_own_value",
+        "source": "crossing_experience",
+        "target": "route",
+        "function": "Its attraction can exceed the route’s practical utility."
+      },
+      {
+        "id": "apprenticeship_remains_independent",
+        "source": "apprenticeship",
+        "target": "craft",
+        "function": "The fellow signaler’s study may touch shared work without depending on crossing success."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first_reading",
+        "title": "One current, many conditions",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Curiosity and wonder through sensory observation.",
+        "aesthetic": "Concrete changes invite attention without exposition resolving them.",
+        "narrative_function": "Establish the living sky’s attraction and the limits of reading one current.",
+        "transition": null,
+        "parallel_with": [],
+        "development": [
+          {
+            "dimension": "experiential",
+            "engine_ids": [
+              "craft"
+            ],
+            "movement": "Attention to one current becomes pleasurable before it becomes useful.",
+            "condition_or_cost": "The whole sky remains beyond the reading."
+          }
+        ]
+      },
+      {
+        "id": "overlap",
+        "title": "Practice under overlap",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Satisfaction in noticing a partial pattern become usable.",
+        "aesthetic": "Varied attempts show craft without becoming a lesson.",
+        "narrative_function": "Overlapping currents complicate the reading; practice refines judgment without guaranteeing control.",
+        "transition": null,
+        "parallel_with": [],
+        "development": [
+          {
+            "dimension": "causal",
+            "engine_ids": [
+              "craft"
+            ],
+            "movement": "Practice may distinguish overlapping currents.",
+            "condition_or_cost": "The reading remains conditional."
+          }
+        ]
+      },
+      {
+        "id": "bounded_crossing",
+        "title": "A crossing worth making",
+        "order": 3,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "fantasy",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [],
+        "reader_experience": "Anticipation and release from a particular act of coordination, with a locally attractive crossing experience.",
+        "aesthetic": "Give the crossing sensory and lived value beyond its payoff.",
+        "narrative_function": "Bring route need and practiced judgment together in one safe crossing under established conditions; leave the sky’s larger nature open.",
+        "transition": null,
+        "parallel_with": [],
+        "development": [
+          {
+            "dimension": "experiential",
+            "engine_ids": [
+              "craft"
+            ],
+            "movement": "A finite achievement enables one passage while preserving open possibility.",
+            "condition_or_cost": "No universal predictor or mastery follows."
+          }
+        ]
+      }
+    ],
+    "open_questions": [
+      "What makes the crossing pleasurable and particular in itself, beyond its utility and difficulty?",
+      "How should the fellow signaler’s independent apprenticeship touch the shared work, if at all, without becoming subordinate to it?"
+    ],
+    "open_question_ids": [
+      "q-crossing-pleasure",
+      "q-apprenticeship-relationship"
+    ],
+    "opportunities": [],
+    "interpretations": [
+      {
+        "id": "limited_reading",
+        "interpretation": "Provisionally, readings are conditional: observation may distinguish enough about overlapping currents to support one crossing under particular locally observable conditions, without yielding a universal predictor.",
+        "affects": [
+          "craft",
+          "wonder"
+        ],
+        "consequences": "This makes craft progress usable while preserving the sky’s larger mystery. The work must establish the relevant conditions before calling the crossing safe.",
+        "alternative": "Safety may depend on a locally observable condition not yet represented in the conception; crossing feasibility would then depend on developing that condition as well as reading currents.",
+        "author_decision_required": false
+      }
+    ],
+    "emotion_targets": [
+      {
+        "id": "wonder_at_partial_reading",
+        "emotion": "surprise",
+        "role": "primary",
+        "intended_effect": "A living sky becomes partly intelligible without becoming mastered.",
+        "eliciting_condition": "A practiced reading reveals a useful distinction while other changes remain unexplained.",
+        "aesthetic_strategy": "Return to concrete sky details with altered attention.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "pleasure_of_practice",
+        "emotion": "joy",
+        "role": "supporting",
+        "intended_effect": "The reader enjoys the signaler’s growing craft in its own right.",
+        "eliciting_condition": "Observation and adjustment make a difficult reading more usable.",
+        "aesthetic_strategy": "Vary precise attempts and discoveries rather than repeat instruction.",
+        "provenance": "agent_proposed"
+      },
+      {
+        "id": "crossing_anticipation",
+        "emotion": "fear",
+        "role": "local",
+        "intended_effect": "The reader senses the limits of judgment when the crossing depends on conditions.",
+        "eliciting_condition": "Seasonal closure approaches and no reading guarantees the whole sky.",
+        "aesthetic_strategy": "Attach uncertainty to observable conditions and a bounded decision.",
+        "provenance": "agent_proposed"
+      }
+    ],
+    "complex_emotions": [],
+    "genre_contracts": [
+      {
+        "genre_node_id": "fantasy_genre",
+        "role": "governing",
+        "emotion_target_ids": [
+          "wonder_at_partial_reading",
+          "pleasure_of_practice",
+          "crossing_anticipation"
+        ],
+        "complex_emotion_ids": [],
+        "trope_functions": [
+          "A changing natural order is partly readable through learned craft but not fully explained.",
+          "Growing capability enables one particular opportunity, not unlimited mastery."
+        ],
+        "narrative_engine": "Observation develops judgment for one meaningful crossing while the living sky exceeds what the signalers know.",
+        "structural_pattern": "Partial reading, complicating overlap and practice, then one consequential use under established conditions.",
+        "aesthetic_strategies": [
+          "Sensory variation in light, motion, and sky-current.",
+          "Repeated observation whose meaning changes with practice.",
+          "A crossing experienced as a practical passage and encounter with a living sky."
+        ],
+        "payoff_expectations": [
+          "A developed reading contributes to one crossing without proving a universal rule.",
+          "The fellow signaler’s apprenticeship remains valuable beyond the crossing’s outcome."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "governing_objective": {
+    "authority": "author_expressed",
+    "story_vision": "A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close. She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing. The living sky should remain larger than any explanation. The crossing matters to people who live along the route. A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his. I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing. I am unsure how to make the crossing feel like an attractive experience in its own right without turning it into a contest or a lesson scene.\nGenre packs: fantasy@0.2.0",
+    "instruction": null,
+    "note": "The author's expressed creative objective for this working proposal. It is not accepted Story Identity, and the candidate summary is an interpretation of it rather than the objective itself."
+  },
+  "premise_status": {
+    "authority": "working_architecture_not_canon",
+    "author_expressed": {
+      "source": "story_vision_and_author_named_emotion_targets",
+      "emotion_targets": [],
+      "note": "A source-origin claim only: the author's own text names this emotion. It is not acceptance of the agent's elaboration."
+    },
+    "accepted": {
+      "source": null,
+      "commitments": {}
+    },
+    "provisional_agent_interpretation": {
+      "summary": true,
+      "nodes": [
+        "apprenticeship",
+        "craft",
+        "crossing_experience",
+        "fantasy_genre",
+        "living_sky",
+        "route",
+        "wonder"
+      ],
+      "links": [
+        "apprenticeship_remains_independent",
+        "craft_enables_route",
+        "crossing_has_own_value",
+        "route_gives_craft_purpose",
+        "sky_complicates_craft",
+        "sky_sustains_wonder"
+      ],
+      "note": "Every node, link and the summary are noncanonical working material proposed by the agent."
+    },
+    "unresolved": {
+      "open_questions": [
+        "What makes the crossing pleasurable and particular in itself, beyond its utility and difficulty?",
+        "How should the fellow signaler’s independent apprenticeship touch the shared work, if at all, without becoming subordinate to it?"
+      ]
+    }
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 1,
+    "items": [
+      {
+        "id": "limited_reading",
+        "interpretation": "Provisionally, readings are conditional: observation may distinguish enough about overlapping currents to support one crossing under particular locally observable conditions, without yielding a universal predictor.",
+        "affects": [
+          "craft",
+          "wonder"
+        ],
+        "consequences": "This makes craft progress usable while preserving the sky’s larger mystery. The work must establish the relevant conditions before calling the crossing safe.",
+        "alternative": "Safety may depend on a locally observable condition not yet represented in the conception; crossing feasibility would then depend on developing that condition as well as reading currents.",
+        "author_decision_required": false
+      }
+    ],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": [],
+  "question_changes": {
+    "identity_introduced": true,
+    "questions": [
+      {
+        "id": "q-crossing-pleasure",
+        "index": 0,
+        "text": "What makes the crossing pleasurable and particular in itself, beyond its utility and difficulty?",
+        "status": "introduced"
+      },
+      {
+        "id": "q-apprenticeship-relationship",
+        "index": 1,
+        "text": "How should the fellow signaler’s independent apprenticeship touch the shared work, if at all, without becoming subordinate to it?",
+        "status": "introduced"
+      }
+    ],
+    "removed": []
+  },
+  "design_guidance_sha256": "a11898f1cb65870ef07588c9869605fe099fcb2ad673a38b3135935b9faf495b"
+}
