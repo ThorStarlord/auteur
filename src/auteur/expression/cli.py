@@ -114,10 +114,11 @@ def register_expression_subcommands(sub):
     p.add_argument("--project", type=Path, required=True)
     p.add_argument("--by", default="author")
     p.add_argument("--allow-divergence", action="store_true")
-    p = expression_sub.add_parser("compose-chapter", help="Compose accepted Scene Expressions into a derived Chapter Expression.")
+    p = expression_sub.add_parser("compose-chapter", help="Compose a derived Chapter Expression from accepted Scenes or explicitly selected accepted Chapter prose.")
     p.add_argument("chapter")
     p.add_argument("--project", type=Path, required=True)
     p.add_argument("--scene", action="append", default=[], help="Override selected Scene as scene_id=prose_vNNN.")
+    p.add_argument("--accepted-prose", action="store_true", help="Use the exact prose accepted by the Chapter owner; do not infer Scene boundaries.")
     p = expression_sub.add_parser("inspect-chapter", help="Inspect a Chapter Expression assembly.")
     p.add_argument("chapter_expression")
     p.add_argument("--project", type=Path, required=True)
@@ -449,7 +450,12 @@ def dispatch_expression(args) -> int:
             if args.scene:
                 _err("scene selection overrides are not supported in the deterministic pilot")
                 return 2
-            metadata = ChapterExpressionStore(args.project).compose(args.chapter)
+            store = ChapterExpressionStore(args.project)
+            metadata = (
+                store.compose_from_accepted_prose(args.chapter)
+                if args.accepted_prose
+                else store.compose(args.chapter)
+            )
             print(format_compose_chapter(metadata.artifact_id))
             return 0
         if args.expression_command == "inspect-chapter":

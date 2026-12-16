@@ -63,6 +63,9 @@ class BookExpressionStore:
         chapter = matches[-1]
         if chapter.get("lifecycle") != Lifecycle.ACCEPTED.value:
             raise ValueError(f"Chapter Expression is not accepted: {chapter_id}")
+        status = ChapterExpressionStore(self.project).status(chapter["artifact_id"])
+        if status["freshness"] != "fresh":
+            raise ValueError(f"stale Chapter Expression: {chapter_id}")
         return chapter
 
     def _chapter_text(self, chapter: dict[str, Any], *, book_title: str = "") -> str:

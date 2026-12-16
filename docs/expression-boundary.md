@@ -203,6 +203,16 @@ Marked manuscript inspection is read-only; malformed or markerless external
 prose becomes actionable Chapter divergence and never silently rewrites Scene
 Expression.
 
+An accepted whole-Chapter prose candidate may also be adopted as a derived
+Chapter Expression when its exact text is verified through the existing
+Beginner Chapter acceptance owner. This route records the source path and hash,
+does not invent Scene boundaries, and remains stale if the accepted prose or
+accepted Chapter Structure changes. It does not silently fall back from Scene
+assembly: the author selects this source mode explicitly. The derived
+Chapter Expression remains a working candidate until explicitly accepted by
+the Chapter Expression owner; only then can Book Expression assembly consume
+it. Existing accepted Scene Expression assembly is unchanged.
+
 This pilot does not provide a generic transformation runtime, chapter-wide
 drafting overhaul, complete Expression system, automatic Bible mutation,
 automatic repair, publishing, collaboration, or repository-wide provenance

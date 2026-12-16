@@ -29,6 +29,7 @@ class ChapterExpression(BaseModel):
     authority: str = "derived"
     review_state: ReviewState = ReviewState.NONE
     source_chapter: dict[str, Any]
+    source_mode: str = "scene_expressions"
     source_chapter_prose: dict[str, Any] | None = None
     source_scenes: list[dict[str, Any]]
     transitions: list[dict[str, Any]] = Field(default_factory=list)
@@ -184,13 +185,39 @@ class ChapterExpressionStore:
             stale_reasons.append({"code": "chapter_structure_changed", "previous_order": metadata.source_order, "current_order": current_order, "message": "Chapter Structure or Scene order changed"})
         chapter_prose_source = metadata.source_chapter_prose
         if chapter_prose_source is not None:
-            chapter_prose_path = self._chapter_prose(metadata.source_chapter["artifact_id"])
-            chapter_prose_exists = chapter_prose_path.is_file()
-            if chapter_prose_exists != chapter_prose_source.get("exists") or (
-                chapter_prose_exists
-                and _hash_text(chapter_prose_path.read_text(encoding="utf-8"))
-                != chapter_prose_source.get("content_hash")
-            ):
+            chapter_prose_path = self.project / chapter_prose_source["path"]
+            try:
+                resolved_project = self.project.resolve()
+                if chapter_prose_path.is_symlink() or not chapter_prose_path.resolve().is_relative_to(resolved_project):
+                    raise ValueError("Chapter prose source must remain within the Project")
+                source_exists = chapter_prose_path.is_file()
+                source_current = source_exists == chapter_prose_source.get("exists")
+                source_bytes = chapter_prose_path.read_bytes() if source_exists else b""
+                if source_exists:
+                    current_hash = (
+                        hashlib.sha256(source_bytes).hexdigest()
+                        if metadata.source_mode == "accepted_chapter_prose"
+                        else _hash_text(chapter_prose_path.read_text(encoding="utf-8"))
+                    )
+                    expected_hash = (
+                        chapter_prose_source.get("sha256")
+                        if metadata.source_mode == "accepted_chapter_prose"
+                        else chapter_prose_source.get("content_hash")
+                    )
+                    source_current = source_current and current_hash == expected_hash
+                if metadata.source_mode == "accepted_chapter_prose":
+                    from auteur.beginner.scene_realization_context import _accepted_prose
+
+                    chapter_number = int(metadata.source_chapter["artifact_id"].removeprefix("chapter_"))
+                    accepted_path, accepted_bytes, accepted_hash = _accepted_prose(self.project, chapter_number)
+                    source_current = source_current and (
+                        accepted_path.resolve() == chapter_prose_path.resolve()
+                        and accepted_hash == chapter_prose_source.get("sha256")
+                        and accepted_bytes == source_bytes
+                    )
+            except (FileNotFoundError, ValueError, OSError):
+                source_current = False
+            if not source_current:
                 stale_reasons.append({"code": "chapter_prose_changed", "message": "Accepted Chapter prose changed"})
         transition_path = self._transition_manifest_path(metadata.source_chapter["artifact_id"])
         if metadata.transition_source_hash and transition_path.exists() and _hash_text(transition_path.read_text(encoding="utf-8")) != metadata.transition_source_hash:
@@ -212,6 +239,66 @@ class ChapterExpressionStore:
                 stale_reasons.append({"code": "scene_dependency_unavailable", "scene_id": item["scene_id"], "message": str(exc)})
         invalid_transition = any(item.get("lifecycle") in {"rejected", "archived"} for item in metadata.transitions)
         return {"freshness": "stale" if stale_reasons else "fresh", "review_state": metadata.review_state.value, "lifecycle": metadata.lifecycle.value, "stale_reasons": stale_reasons, "health": "invalid" if metadata.validation_findings or invalid_transition else "valid"}
+
+    def compose_from_accepted_prose(
+        self,
+        chapter: str | int,
+        *,
+        lifecycle: Lifecycle = Lifecycle.DRAFT,
+        authority: str = "derived",
+    ) -> ChapterExpression:
+        """Create a Chapter Expression candidate from exact Chapter-owner prose."""
+        from auteur.beginner.scene_realization_context import _accepted_prose
+
+        identifier = self.chapter_id(chapter)
+        chapter_number = int(identifier.removeprefix("chapter_"))
+        outline_path = self._chapter_outline(identifier)
+        chapter_store = ArtifactStore(self.project)
+        outline_status = chapter_store.status(outline_path, "chapter_outline")
+        if outline_status.lifecycle is not Lifecycle.ACCEPTED or outline_status.health != "valid":
+            raise ValueError("Chapter Structure must be accepted and valid")
+        prose_path, prose_bytes, prose_sha256 = _accepted_prose(self.project, chapter_number)
+        prose = prose_bytes.decode("utf-8")
+        title = self._first_level_heading(prose)
+        revision = self._next_revision(identifier)
+        artifact_id = f"{identifier}:expression_v{revision:03d}"
+        rendered_bytes = prose_bytes
+        rendered = rendered_bytes.decode("utf-8")
+        metadata = ChapterExpression(
+            artifact_id=artifact_id,
+            revision=revision,
+            lifecycle=lifecycle,
+            authority=authority,
+            source_chapter={
+                "artifact_id": identifier,
+                "revision": outline_status.revision,
+                "content_hash": chapter_store.content_hash(outline_path),
+            },
+            source_mode="accepted_chapter_prose",
+            source_chapter_prose={
+                "path": prose_path.relative_to(self.project).as_posix(),
+                "exists": True,
+                "content_hash": _hash_text(prose),
+                "sha256": prose_sha256,
+                "title": title,
+            },
+            source_scenes=[],
+            section_map=[{"section_id": identifier, "kind": "accepted_chapter_prose"}],
+            source_order=[],
+            content_hash=_hash_text(rendered),
+            transformation={
+                "id": "expression.adopt_accepted_chapter_prose",
+                "version": 1,
+                "executor": "deterministic",
+            },
+        )
+        directory = self.chapter_dir(identifier)
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / f"chapter_v{revision:03d}.md").write_bytes(rendered_bytes)
+        (directory / f"chapter_v{revision:03d}.yaml").write_text(
+            yaml.safe_dump(metadata.model_dump(mode="json"), sort_keys=False), encoding="utf-8"
+        )
+        return metadata
 
     def status(self, expression_id: str) -> dict[str, Any]:
         return self.status_many([expression_id])[expression_id]
@@ -391,9 +478,11 @@ class ChapterExpressionStore:
         return metadata
 
     def clean_export(self, expression_id: str) -> str:
-        self.inspect(expression_id)
+        metadata = self.inspect(expression_id)
         path = self._metadata_path(expression_id).with_suffix(".md")
-        text = path.read_text(encoding="utf-8")
+        text = path.read_bytes().decode("utf-8") if metadata.source_mode == "accepted_chapter_prose" else path.read_text(encoding="utf-8")
+        if metadata.source_mode == "accepted_chapter_prose":
+            return text
         lines = [line for line in text.splitlines() if not any(pattern.match(line) for pattern in (MARKER_RE, END_MARKER_RE, TRANSITION_MARKER_RE, END_TRANSITION_MARKER_RE, CHAPTER_TITLE_MARKER_RE, END_CHAPTER_TITLE_MARKER_RE))]
         return "\n".join(lines).rstrip() + "\n"
 

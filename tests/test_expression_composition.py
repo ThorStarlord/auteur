@@ -6,6 +6,7 @@ import yaml
 from auteur.expression import ChapterExpressionStore, ExpressionStore
 from auteur.expression.book import BookExpressionStore
 from auteur.expression.reconciliation import ReconciliationStore
+from auteur.cli import main
 from auteur.provenance import ArtifactStore, Lifecycle
 
 
@@ -108,6 +109,7 @@ def test_accepted_chapter_title_is_a_fresh_chapter_section_and_survives_book_exp
     assert clean.startswith("# The Column\n")
     assert "Accepted Chapter prose stays outside Scene inputs." not in clean
     assert "auteur:chapter-title" not in clean
+    assert store.status(assembly.artifact_id)["stale_reasons"] == []
 
     store.accept(assembly.artifact_id)
     book = BookExpressionStore(project).compose(["chapter_07"])
@@ -119,6 +121,68 @@ def test_accepted_chapter_title_is_a_fresh_chapter_section_and_survives_book_exp
     status = store.status(assembly.artifact_id)
     assert status["freshness"] == "stale"
     assert any(item["code"] == "chapter_prose_changed" for item in status["stale_reasons"])
+
+
+def test_accepted_chapter_prose_can_be_explicitly_carried_into_book_expression(tmp_path: Path, capsys) -> None:
+    import hashlib
+    import json
+
+    project, _, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    source = "# The Column\n\nAccepted whole-Chapter prose remains intact.\n"
+    final.write_text(source, encoding="utf-8")
+    digest = hashlib.sha256(final.read_bytes()).hexdigest()
+    receipt = project / ".auteur" / "beginner" / "acceptance" / "7-simulated.json"
+    receipt.parent.mkdir(parents=True, exist_ok=True)
+    receipt.write_text(json.dumps({
+        "status": "complete",
+        "chapter_index": 7,
+        "candidate_sha256": digest,
+    }), encoding="utf-8")
+
+    chapters = ChapterExpressionStore(project)
+    assert main([
+        "expression", "compose-chapter", "07", "--project", str(project), "--accepted-prose"
+    ]) == 0
+    candidate_id = capsys.readouterr().out.strip().splitlines()[-1]
+    candidate = chapters.inspect(candidate_id)
+
+    assert candidate.lifecycle is Lifecycle.DRAFT
+    assert candidate.source_mode == "accepted_chapter_prose"
+    assert candidate.source_scenes == []
+    assert candidate.source_chapter_prose["sha256"] == digest
+    assert chapters.clean_export(candidate.artifact_id).encode("utf-8") == final.read_bytes()
+    assert chapters.status(candidate.artifact_id)["freshness"] == "fresh"
+    with pytest.raises(ValueError, match="Chapter Expression"):
+        BookExpressionStore(project).compose(["chapter_07"])
+
+    chapters.accept(candidate.artifact_id, accepted_by="simulated-author")
+    books = BookExpressionStore(project)
+    book = books.compose(["chapter_07"])
+    assert "Accepted whole-Chapter prose remains intact." in books.export(
+        book["book_expression_id"], tmp_path / "book.md"
+    ).read_text(encoding="utf-8")
+
+    final.write_text(source + "A changed source.\n", encoding="utf-8")
+    status = chapters.status(candidate.artifact_id)
+    assert status["freshness"] == "stale"
+    assert any(item["code"] == "chapter_prose_changed" for item in status["stale_reasons"])
+    book_status = books.inspect(book["book_expression_id"])
+    assert book_status["freshness"] == "stale"
+    assert any("stale Chapter Expression" in item["reason"] for item in book_status["stale_sources"])
+    with pytest.raises(ValueError, match="stale Chapter Expression"):
+        books.compose(["chapter_07"])
+
+
+def test_accepted_prose_composition_requires_current_chapter_owner_acceptance(tmp_path: Path) -> None:
+    project, _, _ = make_project(tmp_path)
+    final = project / "chapters" / "07" / "final.md"
+    final.parent.mkdir(parents=True, exist_ok=True)
+    final.write_text("# Unaccepted\n\nWorking prose.\n", encoding="utf-8")
+
+    with pytest.raises(ValueError, match="no matching acceptance record"):
+        ChapterExpressionStore(project).compose_from_accepted_prose("07")
 
 
 def test_book_title_matching_first_chapter_title_is_rendered_once(tmp_path: Path) -> None:
