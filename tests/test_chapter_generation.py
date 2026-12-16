@@ -9,6 +9,7 @@ import pytest
 import yaml
 
 import auteur.beginner.chapter_generation as generation
+import auteur.beginner.drafting as drafting
 from auteur.cli_handlers import handle_accept
 from auteur.beginner.post_draft import (
     accept_latest_chapter,
@@ -18,11 +19,13 @@ from auteur.beginner.post_draft import (
 from auteur.blueprint import StoryBlueprint
 from auteur.beginner.book_orientation import project_book_orientation
 from auteur.expression import ChapterExpressionStore, ExpressionStore
-from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.host_agent import HostAgentRequest, build_host_agent_response, load_host_agent_request
 from auteur.project import Project
 from auteur.provenance import ArtifactStore
 from auteur.pipeline import PipelineRunner
 from auteur.llm import LLMResponse
+from auteur.roundtrip.handlers import handle_import_chapter, promote_imported_draft
+from auteur.roundtrip.serializers import write_import_artifacts
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -719,6 +722,181 @@ def test_artistic_revision_rejects_accepted_current_and_historical_drafts(tmp_pa
     )
     assert working in request_for(prepared).user
     assert (chapter / "final.md").read_bytes() == final_before
+
+
+def test_imported_accepted_chapter_edit_enters_existing_review_owner(tmp_path):
+    root = project(tmp_path)
+    original = "An accepted passage with its original punctuation?\n"
+    Project.load(root).write_draft(6, 1, original)
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    final = root / "chapters" / "06" / "final.md"
+    final_before = final.read_bytes()
+    edited = tmp_path / "edited.md"
+    edited.write_text("An accepted passage, corrected for punctuation.\n", encoding="utf-8")
+
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    assert imported.is_success
+    write_import_artifacts(imported.data)
+    promoted = promote_imported_draft(root, 6, imported.data.run_id)
+
+    assert promoted.is_success
+    draft_path = promoted.data["output"]
+    metadata = json.loads(draft_path.with_suffix(".meta.json").read_text(encoding="utf-8"))
+    candidate_sha = hashlib.sha256(draft_path.read_bytes()).hexdigest()
+    assert draft_path.read_text(encoding="utf-8") == edited.read_text(encoding="utf-8")
+    assert metadata["candidate_sha256"] == candidate_sha
+    assert metadata["import_source"]["source_ref"] == "chapters/06/final.md"
+    assert metadata["import_source"]["source_sha256"] == hashlib.sha256(final_before).hexdigest()
+    assert final.read_bytes() == final_before
+
+    prepared = drafting.prepare_candidate_chapter_review_host_agent(
+        root, 6, draft_version=2, candidate_sha256=candidate_sha,
+    )
+    payload = json.loads(prepared["request"]["user"])
+    assert payload["candidate_sha256"] == candidate_sha
+    assert payload["import_source_sha256"] == hashlib.sha256(final_before).hexdigest()
+    assert final.read_bytes() == final_before
+
+
+def test_imported_candidate_refuses_changed_source_and_reuses_exact_promotion(tmp_path):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Accepted source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    final = root / "chapters" / "06" / "final.md"
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    assert imported.is_success
+    write_import_artifacts(imported.data)
+
+    first = promote_imported_draft(root, 6, imported.data.run_id)
+    second = promote_imported_draft(root, 6, imported.data.run_id)
+    assert first.is_success and second.is_success
+    assert first.data["output"] == second.data["output"]
+    assert len(list((root / "chapters" / "06").glob("draft_v*.md"))) == 2
+
+    final.write_text("A newer accepted source.\n", encoding="utf-8")
+    candidate_sha = hashlib.sha256(first.data["output"].read_bytes()).hexdigest()
+    with pytest.raises(ValueError, match="import source changed"):
+        drafting.review_candidate_chapter(
+            root, 6, draft_version=2, candidate_sha256=candidate_sha, llm=None,
+        )
+    with pytest.raises(ValueError, match="import source changed"):
+        drafting.prepare_candidate_chapter_review_host_agent(
+            root, 6, draft_version=2,
+            candidate_sha256=candidate_sha,
+        )
+
+
+def test_imported_candidate_refuses_source_changed_before_promotion(tmp_path):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Original source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    final = root / "chapters" / "06" / "final.md"
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    assert imported.is_success
+    write_import_artifacts(imported.data)
+
+    final.write_text("Changed source before promotion.\n", encoding="utf-8")
+    promoted = promote_imported_draft(root, 6, imported.data.run_id)
+    assert not promoted.is_success
+    assert "import source changed" in promoted.error
+    assert not (root / "chapters" / "06" / "draft_v2.md").exists()
+
+
+def test_imported_candidate_refuses_tampered_import_artifact(tmp_path):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Original source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    write_import_artifacts(imported.data)
+    (imported.data.artifact_dir / "imported_draft.md").write_text("Tampered candidate.\n", encoding="utf-8")
+
+    promoted = promote_imported_draft(root, 6, imported.data.run_id)
+    assert not promoted.is_success
+    assert "imported candidate changed" in promoted.error
+
+
+def test_imported_promotion_retry_reports_superseded_candidate(tmp_path):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Original source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    write_import_artifacts(imported.data)
+    first = promote_imported_draft(root, 6, imported.data.run_id)
+    assert first.is_success
+
+    Project.load(root).write_draft(6, 3, "A newer draft supersedes the import.\n")
+    retry = promote_imported_draft(root, 6, imported.data.run_id)
+    assert not retry.is_success
+    assert "superseded" in retry.error
+
+
+def test_imported_review_rechecks_source_after_critic_response_before_persistence(tmp_path, monkeypatch):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Original source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    final = root / "chapters" / "06" / "final.md"
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft="final.md")
+    write_import_artifacts(imported.data)
+    promoted = promote_imported_draft(root, 6, imported.data.run_id)
+    candidate = promoted.data["output"]
+    candidate_sha = hashlib.sha256(candidate.read_bytes()).hexdigest()
+    prepared = drafting.prepare_candidate_chapter_review_host_agent(
+        root, 6, draft_version=2, candidate_sha256=candidate_sha,
+    )
+    request = HostAgentRequest(**prepared["request"])
+    response = build_host_agent_response(
+        request,
+        json.dumps({"responses": [
+            {"critic": name, "text": "findings: []\n"}
+            for name in ("contract", "arc", "tension", "slop", "theme")
+        ]}),
+        backend="host-agent",
+    )
+
+    def mutate_source(_text, *, critic_name):
+        final.write_text("Source changed during critic parsing.\n", encoding="utf-8")
+        return []
+
+    monkeypatch.setattr(drafting, "parse_findings_yaml", mutate_source)
+    with pytest.raises(ValueError, match="import source changed"):
+        drafting.complete_candidate_chapter_review_host_agent(root, response.model_dump())
+    assert not (candidate.parent / "validation_v2.json").exists()
+
+
+def test_imported_local_critic_rechecks_source_before_persisting_validation(tmp_path, monkeypatch):
+    root = project(tmp_path)
+    Project.load(root).write_draft(6, 1, "Original source.\n")
+    accept_latest_chapter(root, 6, command_id="accept-import-source")
+    external_source = tmp_path / "source.md"
+    external_source.write_text("External source.\n", encoding="utf-8")
+    edited = tmp_path / "edited.md"
+    edited.write_text("Edited candidate.\n", encoding="utf-8")
+    imported = handle_import_chapter(root, 6, edited, draft=str(external_source))
+    write_import_artifacts(imported.data)
+    promoted = promote_imported_draft(root, 6, imported.data.run_id)
+    candidate = promoted.data["output"]
+    candidate_sha = hashlib.sha256(candidate.read_bytes()).hexdigest()
+
+    def mutate_source_during_critics(**_kwargs):
+        external_source.write_text("Source changed during local critic execution.\n", encoding="utf-8")
+        return drafting.ValidationReport(chapter_index=6, iteration=2, findings=[], passed=True)
+
+    monkeypatch.setattr(drafting, "_run_critics_via_runtime", mutate_source_during_critics)
+    with pytest.raises(ValueError, match="import source changed"):
+        drafting.review_candidate_chapter(
+            root, 6, draft_version=2, candidate_sha256=candidate_sha, llm=None,
+        )
+    assert not (candidate.parent / "validation_v2.json").exists()
 
 
 def test_artistic_revision_rejects_historical_cli_accepted_crlf_draft(tmp_path):

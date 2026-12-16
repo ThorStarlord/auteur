@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import difflib
+import hashlib
+import json
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
@@ -32,6 +34,7 @@ class ImportData:
     run_id: str
     imported_file: Path
     imported_text: str
+    source_snapshot: bytes
     diff_report: dict
     drift_report: dict
     proposals: dict
@@ -70,8 +73,15 @@ def handle_export_chapter(project: Path, chapter: int, fmt: str, draft: str | No
 def handle_import_chapter(project: Path, chapter: int, edited_markdown: Path, draft: str | None = None) -> RoundTripResult:
     try:
         source = resolve_draft_path(project, chapter, draft)
-        old_text = read_text_normalized(source)
+        source_snapshot = source.read_bytes()
+        old_text = source_snapshot.decode("utf-8").lstrip("\ufeff")
         imported_text = read_text_normalized(edited_markdown)
+        root = project.resolve()
+        resolved_source = source.resolve()
+        try:
+            source_ref = resolved_source.relative_to(root).as_posix()
+        except ValueError:
+            source_ref = str(resolved_source)
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
         run_id = timestamp
         artifact_dir = project / "imports" / f"chapter_{chapter:02d}" / run_id
@@ -81,9 +91,13 @@ def handle_import_chapter(project: Path, chapter: int, edited_markdown: Path, dr
             "run_id": run_id,
             "chapter": chapter,
             "source_draft": source.name,
+            "source_ref": source_ref,
+            "source_sha256": hashlib.sha256(source_snapshot).hexdigest(),
+            "imported_content_sha256": hashlib.sha256(imported_text.encode("utf-8")).hexdigest(),
             "imported_file": str(edited_markdown),
             "artifacts": {
                 "imported_draft": "imported_draft.md",
+                "source_snapshot": "source_snapshot.bin",
                 "diff_report": "diff_report.json",
                 "drift_report": "drift_report.json",
                 "canon_update_proposals": "canon_update_proposals.yaml",
@@ -98,6 +112,7 @@ def handle_import_chapter(project: Path, chapter: int, edited_markdown: Path, dr
                 run_id=run_id,
                 imported_file=edited_markdown,
                 imported_text=imported_text,
+                source_snapshot=source_snapshot,
                 diff_report=diff_report,
                 drift_report=drift_report,
                 proposals=proposals,
@@ -179,11 +194,38 @@ def promote_imported_draft(project: Path, chapter: int, run_id: str) -> RoundTri
     try:
         artifact_dir = resolve_import_run_dir(project, chapter, run_id)
         imported = artifact_dir / "imported_draft.md"
-        text = imported.read_text(encoding="utf-8")
-        chapter_dir = project / "chapters" / f"{chapter:02d}"
-        versions = [_draft_version(path) for path in chapter_dir.glob("draft_v*.md")]
-        next_version = max(versions, default=0) + 1
-        output = chapter_dir / f"draft_v{next_version}.md"
+        manifest = json.loads((artifact_dir / "import_manifest.json").read_text(encoding="utf-8"))
+        if manifest.get("chapter") != chapter or manifest.get("run_id") != run_id:
+            raise ValueError("import manifest does not match the selected Chapter and run")
+        text = imported.read_text(encoding="utf-8").lstrip("\ufeff")
+        imported_sha256 = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        if imported_sha256 != manifest.get("imported_content_sha256"):
+            raise ValueError("imported candidate changed after the import was prepared")
+        source_ref = manifest.get("source_ref")
+        source_sha256 = manifest.get("source_sha256")
+        if not isinstance(source_ref, str) or not isinstance(source_sha256, str):
+            raise ValueError("import manifest has no exact source identity")
+        source = Path(source_ref)
+        if not source.is_absolute():
+            source = project / source
+        source_snapshot = artifact_dir / "source_snapshot.bin"
+        if (not source_snapshot.is_file()
+                or hashlib.sha256(source_snapshot.read_bytes()).hexdigest() != source_sha256):
+            raise ValueError("retained import source snapshot does not match its manifest")
+        if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != source_sha256:
+            raise ValueError("import source changed after the import was prepared")
+
+        from auteur.beginner.chapter_generation import stage_imported_chapter_revision
+
+        output = stage_imported_chapter_revision(
+            project,
+            chapter,
+            text,
+            import_run_id=run_id,
+            source_ref=source_ref,
+            source_sha256=source_sha256,
+            imported_content_sha256=imported_sha256,
+        )
         return RoundTripResult(is_success=True, data={"output": output, "text": text})
     except Exception as exc:
         return RoundTripResult(is_success=False, exit_code=1, error=str(exc))

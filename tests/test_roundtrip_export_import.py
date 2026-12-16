@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import yaml
 
 from auteur.cli import main
+from auteur.blueprint import StoryBlueprint
+from auteur.project import Project
 
 
 def _project(tmp_path):
@@ -58,6 +61,8 @@ def test_import_chapter_markdown_writes_artifacts_and_does_not_mutate_canon(tmp_
     assert manifest["run_id"] == artifact_dir.name
     assert manifest["chapter"] == 3
     assert manifest["source_draft"] == "draft_v2.md"
+    assert manifest["source_sha256"] == hashlib.sha256(original_draft.read_bytes()).hexdigest()
+    assert (artifact_dir / "source_snapshot.bin").read_bytes() == original_draft.read_bytes()
     assert (artifact_dir / "imported_draft.md").read_text(encoding="utf-8") == "Line one changed.\nLine two.\n"
     diff = json.loads((artifact_dir / "diff_report.json").read_text(encoding="utf-8"))
     assert diff["source_draft"] == "draft_v2.md"
@@ -187,7 +192,14 @@ def test_import_confirm_wrong_run_fails(tmp_path) -> None:
 
 
 def test_import_promote_draft_writes_next_draft_without_mutating_canon(tmp_path) -> None:
-    project = _project(tmp_path)
+    project = tmp_path / "native-project"
+    Project.init(project, StoryBlueprint.from_yaml("examples/sample_blueprint.yaml"))
+    chapter = project / "chapters" / "03"
+    chapter.mkdir(parents=True)
+    (chapter / "draft_v1.md").write_text("Older prose.\n", encoding="utf-8")
+    (chapter / "draft_v2.md").write_text("Line one.\nLine two.\n", encoding="utf-8")
+    (chapter / "final.md").write_text("final text\n", encoding="utf-8")
+    (project / "relations.yaml").write_text("relations: []\n", encoding="utf-8")
     edited = tmp_path / "edited.md"
     edited.write_text("Promoted imported text.\n", encoding="utf-8")
     original_final = (project / "chapters" / "03" / "final.md").read_text(encoding="utf-8")

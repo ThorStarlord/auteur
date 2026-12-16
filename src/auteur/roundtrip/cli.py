@@ -13,7 +13,6 @@ from auteur.roundtrip.serializers import (
     mark_proposal_accepted,
     write_export,
     write_import_artifacts,
-    write_promoted_draft,
 )
 import yaml
 
@@ -90,7 +89,7 @@ def handle_import_command(args) -> int:
         if not result.is_success:
             print(f"Error: {result.error}")
             return result.exit_code
-        path = write_promoted_draft(result.data["output"], result.data["text"])
+        path = result.data["output"]
         print(f"Promoted imported draft to {path}")
         return result.exit_code
 
