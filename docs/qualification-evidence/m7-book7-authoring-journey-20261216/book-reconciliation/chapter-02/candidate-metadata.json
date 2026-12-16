@@ -1,0 +1,22 @@
+{
+  "chapter_index": 2,
+  "draft_version": 3,
+  "status": "validated",
+  "candidate_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+  "upstream_fingerprint": "ef3c7b69869b65056e7cf547f737bd1b992825719d0d953df78186660b4375d1",
+  "import_source": {
+    "run_id": "20261216_170924_612220",
+    "source_ref": "chapters/02/expression/chapter_v001.md",
+    "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+    "imported_content_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6"
+  },
+  "validation_artifact": "validation_v3.json",
+  "reviewed_candidate_sha256": "a1f9c76b3eb6fb11a8071835a4425e9ed3246e568f1f0b8e6dd1edac4b8defc6",
+  "reviewed_upstream_fingerprint": "ef3c7b69869b65056e7cf547f737bd1b992825719d0d953df78186660b4375d1",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "codex-subagent",
+    "model": "GPT-6",
+    "request_sha256": "609d60e81d37755678513052d88041c29248d91e538dbd544dc2a9118cc0b702"
+  }
+}

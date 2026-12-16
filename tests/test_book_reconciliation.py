@@ -48,6 +48,39 @@ def test_marked_unchanged_book_has_no_findings_and_markerless_is_unresolved(tmp_
     assert [item["classification"] for item in result["unresolved_findings"]] == ["markerless"]
 
 
+def test_independent_edits_in_multiple_chapters_route_to_their_owners(tmp_path: Path) -> None:
+    project, book_id = make_book(tmp_path)
+    store = BookReconciliationStore(project)
+    source = project / "book" / "expression" / "book_v001.md"
+    manuscript = source.read_text(encoding="utf-8")
+    for chapter_id, revision in (
+        ("chapter_01", "A distinct Chapter One working addition."),
+        ("chapter_02", "A distinct Chapter Two working addition."),
+    ):
+        closing_marker = f"<!-- auteur:end-chapter id={chapter_id} -->"
+        assert closing_marker in manuscript
+        manuscript = manuscript.replace(
+            closing_marker, f"{revision}\n\n{closing_marker}", 1
+        )
+    candidate = project / "independent-chapter-edits.md"
+    candidate.write_text(manuscript, encoding="utf-8")
+
+    inspection = store.inspect(candidate, book_id)
+
+    assert inspection["status"] == "changed"
+    assert {item["chapter_id"] for item in inspection["chapter_findings"]} == {
+        "chapter_01",
+        "chapter_02",
+    }
+    assert inspection["unresolved_findings"] == []
+    routed = store.route(inspection["inspection_id"])
+    assert routed["status"] == "routed"
+    assert {item["chapter_id"] for item in routed["chapter_routes"]} == {
+        "chapter_01",
+        "chapter_02",
+    }
+
+
 def test_recomposition_uses_the_book_title_once_when_first_chapter_matches(tmp_path: Path) -> None:
     project, _ = make_book(tmp_path)
     books = BookExpressionStore(project)

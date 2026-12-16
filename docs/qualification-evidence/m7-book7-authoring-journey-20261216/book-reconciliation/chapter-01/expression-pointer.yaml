@@ -1,0 +1,32 @@
+artifact_id: chapter_01:expression_v003
+artifact_type: expression_chapter
+revision: 3
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:260ecb02b8352d77fbc979c5bfb26984834c1acf11aa9fffd2d6788aeead7e7a
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/01/final.md
+  exists: true
+  content_hash: sha256:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99
+  sha256: a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99
+  title: null
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_01
+  kind: accepted_chapter_prose
+content_hash: sha256:a9ff4df6bd2179e50d6bde33812c0e529d3f875728c1010514945c9f617e9e99
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-16T20:09:00.148628+00:00'
+accepted_by: simulated-author-disposable-book7

@@ -443,6 +443,8 @@ class BookReconciliationStore:
         parsed = BookManuscriptParser().parse(external)
         expected = {item["chapter_id"]: item for item in metadata["chapters"]}
         chapter_findings, book_findings, unresolved = [], [], []
+        original_chapter_text: dict[str, str] = {}
+        edited_chapter_text: dict[str, str] = {}
         for finding in parsed["findings"]:
             (unresolved if finding["classification"] in {"markerless", "malformed_marker"} else book_findings).append(finding)
         if any(item["classification"] == "markerless" for item in parsed["findings"]):
@@ -463,6 +465,8 @@ class BookReconciliationStore:
             original = book._chapter_text(
                 book._accepted_chapter(chapter_id), book_title=book_title
             )
+            original_chapter_text[chapter_id] = original
+            edited_chapter_text[chapter_id] = item["text"]
             if item["text"] != original:
                 chapter_findings.append({"finding_id": f"chapter:{chapter_id}", "chapter_id": chapter_id, "source_chapter_expression": expected[chapter_id]["chapter_expression_id"], "source_revision": expected[chapter_id]["accepted_revision"], "source_hash": expected[chapter_id]["content_hash"], "classification": "modified", "change_summary": "Chapter wording changed", "original_text_hash": _hash(original), "edited_text_hash": _hash(item["text"]), "route": "chapter_reconciliation", "edited_text": item["text"]})
         if not any(item["classification"] == "markerless" for item in parsed["findings"]):
@@ -472,11 +476,35 @@ class BookReconciliationStore:
                 book_findings.append({"finding_id": "book:title", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "title_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": original_title, "edited_text": edited_title, "recommended_proposal": "book_title_change_proposal"})
         if seen != [item["chapter_id"] for item in metadata["chapters"]] and seen:
             book_findings.append({"finding_id": "book:order", "owner": "book_expression", "target_id": metadata["book_id"], "classification": "order_changed", "source_revision": metadata["revision"], "source_hash": _hash(source_text), "original_text": ", ".join(item["chapter_id"] for item in metadata["chapters"]), "edited_text": ", ".join(seen), "recommended_proposal": "book_order_change_proposal"})
-        # Detect cross-chapter text movement: multiple chapters modified, order unchanged
+        # Detect cross-chapter text movement from a distinctive paragraph that
+        # disappeared from its source Chapter and now belongs to another. Multiple
+        # independent Chapter edits alone do not establish that text moved.
         modified_chapters = [f["chapter_id"] for f in chapter_findings if f["classification"] == "modified"]
         order_changed = any(f["classification"] == "order_changed" for f in book_findings)
-        if len(modified_chapters) > 1 and not order_changed:
-            unresolved.append({"finding_id": "unresolved:cross_boundary_move", "classification": "cross_boundary_move", "evidence": "Multiple chapters have text changes; text appears to have moved across chapter boundaries", "recommended_action": "Manually map the text movements or retain the divergence", "affected_chapters": modified_chapters, "severity": "unresolved"})
+        moved_from: set[str] = set()
+        moved_to: set[str] = set()
+        for source_id in modified_chapters:
+            edited_source_paragraphs = {
+                " ".join(paragraph.split()).casefold()
+                for paragraph in edited_chapter_text[source_id].split("\n\n")
+            }
+            for paragraph in original_chapter_text[source_id].split("\n\n"):
+                normalized = " ".join(paragraph.split()).casefold()
+                if len(normalized) < 60 or normalized in edited_source_paragraphs:
+                    continue
+                for target_id in modified_chapters:
+                    if target_id == source_id:
+                        continue
+                    target_paragraphs = {
+                        " ".join(candidate.split()).casefold()
+                        for candidate in edited_chapter_text[target_id].split("\n\n")
+                    }
+                    if normalized in target_paragraphs:
+                        moved_from.add(source_id)
+                        moved_to.add(target_id)
+        if moved_from and not order_changed:
+            affected_chapters = sorted(moved_from | moved_to)
+            unresolved.append({"finding_id": "unresolved:cross_boundary_move", "classification": "cross_boundary_move", "evidence": "A distinctive paragraph disappeared from its source Chapter and appears in another Chapter", "recommended_action": "Manually map the text movements or retain the divergence", "affected_chapters": affected_chapters, "severity": "unresolved"})
             # Suppress the per-chapter "modified" findings: when text has moved
             # across chapter boundaries we cannot cleanly attribute edits to
             # individual chapters, and routing each chapter to independent
