@@ -615,8 +615,9 @@
       "path": "bible.json",
       "source_bytes": 1747,
       "source_sha256": "91c272624328546b266cba5f3ce5e0607842c404fa5a877a14a9493261c3c611",
-      "archive_bytes": 1702,
-      "archive_sha256": "59bd0fd25ba2ad1d03f28ef085ebc47d5d045fef6b249b97feba93ab6b4e7fb4"
+      "archive_bytes": 2807,
+      "archive_sha256": "bce9c4c43079e0da0ade5c3ee4b04a0a58b757c9a9fd439d93d0d601fedcf310",
+      "archive_note": "The retained source_* fingerprint is the earlier Book 7 source snapshot. The archived bible.json includes the later Chapter 5 working revision, so archive_* fingerprints the current retained file."
     },
     {
       "path": "blueprint.yaml",
@@ -862,13 +863,6 @@
       "source_sha256": "f88a779ca8d90c71266267c4f8077d487160b97b63c9238d4c40bea9958466a3",
       "archive_bytes": 3246,
       "archive_sha256": "f88a779ca8d90c71266267c4f8077d487160b97b63c9238d4c40bea9958466a3"
-    },
-    {
-      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/.canvas.lock",
-      "source_bytes": 1,
-      "source_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
-      "archive_bytes": 1,
-      "archive_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
     },
     {
       "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/current.json",
