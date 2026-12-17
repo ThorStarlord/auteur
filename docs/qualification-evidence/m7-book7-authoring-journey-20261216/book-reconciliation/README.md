@@ -27,6 +27,12 @@ See [run-report.json](run-report.json) and [MANIFEST.json](MANIFEST.json) for ex
 
 The supported `auteur publish` owner exported the accepted `book_01:expression_v003` to [HTML](exports/book.html) and [EPUB](exports/book.epub) in the disposable Project. Snapshot `pub_9b78c4c239bd807f` records all four Chapters. The publisher run, source identity and exact artifact hashes are retained in `run-report.json` and `MANIFEST.json`. The Windows Project's source Markdown used CRLF; its tracked copy is normalized to LF. Both byte hashes and the relationship are recorded so the source is not misrepresented as byte-identical. This local export does not create Book reconciliation completion or canonical narrative state.
 
+## Served Studio re-entry
+
+On canonical main `660e3fb03670d2b8f9a9814a45bc608ae49598dc`, a fresh headless Chromium session opened the disposable reconciliation Project in the served `studio.html` workspace. The saved canvas list was empty; Studio created a new blank working canvas, then restored read-only Book orientation from the Project's existing narrative state. The visible orientation was `Chapter 5 · Working`, with “Next: Write Chapter 5”; the Book progress API reported four accepted Chapters, 25 planned Chapters, accepted Book Expression revision 3, and local publication readiness. There were no page errors. No Chapter, Book, or Expression content was written or accepted by this interaction.
+
+This verifies served re-entry into the existing Book orientation, not human usability or a decision to continue with Chapter 5. The 25-Chapter estimate remains working Project structure; no fifth-Chapter placement or intention was selected, and this exercise does not establish M6 completion.
+
 The manifest records retained repository SHA-256/byte counts alongside the original disposable-run artifact measurements, because Git normalizes text line endings. For Book v003, the original Windows Project file hash remains `c4ffcab1198a253915856f403aa0fc6a1d38f8c555aa0f3f52a2153cbfc8b8cb`; the LF-normalized retained manuscript and publisher source hash are `fde6b703431ea25b089b3032c4eb91151985598e97586dd2dff1837c2f05156b`.
 
 
