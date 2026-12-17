@@ -4,28 +4,28 @@
   "files": [
     {
       "path": ".auteur/beginner/acceptance/1-sim-author-book7-punctuation-revision-20261216.json",
-      "bytes": 587,
-      "sha256": "d21f55d805212247921020efb6afa36c651f672fc12ddef15367c0ea8f5e0c64"
+      "bytes": 569,
+      "sha256": "44431f5f7ab8ee4865beda24e6b75ac26de971f5e3b9e3f055bfa93f74152934"
     },
     {
       "path": ".auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/request.json",
-      "bytes": 87921,
-      "sha256": "1109059fbc4880c2d60926888a6d4fda218263efd9abac4116f297fade7da43b"
+      "bytes": 87854,
+      "sha256": "6d51ceb835d50ca6e8afac289d2812d8b5f2b55a4db3b28abd7ed57cfb3af0c8"
     },
     {
       "path": ".auteur/beginner/chapter-reviews/73ccd08b9b2f3b500ee6866505cf0a052591705d9c0a1eae251fc0c0f8e9a220/response.json",
-      "bytes": 940,
-      "sha256": "0d94f497e2ba5dd717771a9454ecaa59c25cde25d109bd166e60d001c39e8e2f"
+      "bytes": 928,
+      "sha256": "4b9b3f6958ef2bd35aa0a61bb04725a753a47d8facb3562607c735cb3559749a"
     },
     {
       "path": "book/expression/book_v002.md",
-      "bytes": 27182,
-      "sha256": "0d2cbde2e4c3c3355d55081e739baf3b00e82a992cf26304cbd602bb215c482a"
+      "bytes": 26797,
+      "sha256": "6ea20f373ecb496cfdb6dab9ffbed56f289f029afe299e9583487e6827254625"
     },
     {
       "path": "book/expression/book_v002.yaml",
-      "bytes": 1190,
-      "sha256": "a4578841777568ac903268e40fcaf72e72b8486d05e2f6026c644565dcf91ac7"
+      "bytes": 1155,
+      "sha256": "6c15b55934ec79ba3244bfffa911679b33ce54c205043918e8046d8d84cf624d"
     },
     {
       "path": "book/expression/reconciliation/inspections/inspection_20261216180313883021.yaml",
@@ -34,13 +34,13 @@
     },
     {
       "path": "book/expression/reconciliation/routing/routing_inspection_20261216180313883021.yaml",
-      "bytes": 519,
-      "sha256": "33e414d3fe6760a31db68884970daffbb54a61072965caf25c3baf19dbe68f31"
+      "bytes": 507,
+      "sha256": "dee38a1ed469de2f5e111e4ad8db7668dc4aba52f076b4768f05c6aef03c63de"
     },
     {
       "path": "book/structure.yaml",
-      "bytes": 85,
-      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7"
+      "bytes": 79,
+      "sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
     },
     {
       "path": "book-expression-v001-to-v002.diff",
@@ -49,18 +49,18 @@
     },
     {
       "path": "book-expression-v002.md",
-      "bytes": 27182,
-      "sha256": "0d2cbde2e4c3c3355d55081e739baf3b00e82a992cf26304cbd602bb215c482a"
+      "bytes": 26797,
+      "sha256": "6ea20f373ecb496cfdb6dab9ffbed56f289f029afe299e9583487e6827254625"
     },
     {
       "path": "book-expression-v002.yaml",
-      "bytes": 1190,
-      "sha256": "a4578841777568ac903268e40fcaf72e72b8486d05e2f6026c644565dcf91ac7"
+      "bytes": 1155,
+      "sha256": "6c15b55934ec79ba3244bfffa911679b33ce54c205043918e8046d8d84cf624d"
     },
     {
       "path": "book-structure.yaml",
-      "bytes": 85,
-      "sha256": "6f38156cb9ca5ee4925316aeb69e966ed5b0e50e2667dc248a47b2e4b9b0d3e7"
+      "bytes": 79,
+      "sha256": "b006781fc55f6e2dd85a52ecf232ec67bab25c1056f4fc960835538aa9392503"
     },
     {
       "path": "chapter-01-accepted-v2.md",
@@ -74,13 +74,13 @@
     },
     {
       "path": "chapter-01-import-manifest-redacted.json",
-      "bytes": 723,
-      "sha256": "8308b22434b9ad4fbaaab4bd5db51407ff00fed04672c2dea58282f0c083b748"
+      "bytes": 706,
+      "sha256": "2a9a06528cdc83ffdff3bb91515c7d76c1613877c78cbf437eba5488ad4b2797"
     },
     {
       "path": "chapter-01-imported-candidate.md",
-      "bytes": 9389,
-      "sha256": "cc44a9af11d187facace5583f14f34dfbcf537661316e1daa75ec37bdbb35eaa"
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
     },
     {
       "path": "chapter-01-punctuation-candidate.md",
@@ -93,19 +93,89 @@
       "sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
     },
     {
+      "path": "chapter-02-punctuation-revision/acceptance-receipt.json",
+      "bytes": 622,
+      "sha256": "dbf278e0eb122bed10ac9fe3666ebc04ba18670228f30f32b2259be52217b4a1"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/accepted-final.md",
+      "bytes": 7349,
+      "sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/candidate.md",
+      "bytes": 7442,
+      "sha256": "e293b71ac9ae93d5db8231133c5600ae67b20c79b277fda48c9d8b957f467ea5"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/chapter-expression-accepted.yaml",
+      "bytes": 1118,
+      "sha256": "c072713eeefd63ec382ec2038129f61d3748684c07415321428289ff037bee30"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/chapter-expression-v002.md",
+      "bytes": 7349,
+      "sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/chapter-expression-v002.yaml",
+      "bytes": 1118,
+      "sha256": "c072713eeefd63ec382ec2038129f61d3748684c07415321428289ff037bee30"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/draft-v2-metadata.json",
+      "bytes": 1012,
+      "sha256": "48a927820b1b8584e1fd9d95c0cc3c629550c04cbf8d80e2bff5983639c908b9"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/fresh-process-inspection.json",
+      "bytes": 237,
+      "sha256": "ac4e3099707738b35f4d056128498afdee655dc97087164be4e07574334a7f70"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/import-manifest.json",
+      "bytes": 693,
+      "sha256": "a65296b1a60aa5472ad79fc9b830ea2f96efcd3911ba592c8b5ef1c67a94f15c"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/review-request.json",
+      "bytes": 73522,
+      "sha256": "66dac14803a5f2a87b358d4574d0aa03a5e32a6feb3054196e4bd1f421e4dbb6"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/review-response.json",
+      "bytes": 946,
+      "sha256": "bd1e9e5adf7a42967b845be4fabb99e022dcc0cdbe3143c98680e49ffce423b2"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/reviewed-draft-v2.md",
+      "bytes": 7349,
+      "sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/source-snapshot.bin",
+      "bytes": 7171,
+      "sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "path": "chapter-02-punctuation-revision/validation-v2.json",
+      "bytes": 83,
+      "sha256": "1468afb9cc242321e997fa2606874faab6bc7b910100c28272c27a6b1d714909"
+    },
+    {
       "path": "chapter-acceptance-receipt.json",
-      "bytes": 587,
-      "sha256": "d21f55d805212247921020efb6afa36c651f672fc12ddef15367c0ea8f5e0c64"
+      "bytes": 569,
+      "sha256": "44431f5f7ab8ee4865beda24e6b75ac26de971f5e3b9e3f055bfa93f74152934"
     },
     {
       "path": "chapter-candidate-metadata.json",
-      "bytes": 1021,
-      "sha256": "4d380c9a383e011a8a18becbedbe8242ea82a92175fac8aba908dba6f481e43f"
+      "bytes": 1000,
+      "sha256": "58e7ab296252ee4b5a73716105acf53ef402cce2da89a2002316c7438b233d15"
     },
     {
       "path": "chapter-expression-accepted.yaml",
-      "bytes": 1079,
-      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
     },
     {
       "path": "chapter-expression-v002.md",
@@ -114,23 +184,23 @@
     },
     {
       "path": "chapter-expression-v002.yaml",
-      "bytes": 1079,
-      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
     },
     {
       "path": "chapter-review-request.json",
-      "bytes": 87921,
-      "sha256": "1109059fbc4880c2d60926888a6d4fda218263efd9abac4116f297fade7da43b"
+      "bytes": 87854,
+      "sha256": "6d51ceb835d50ca6e8afac289d2812d8b5f2b55a4db3b28abd7ed57cfb3af0c8"
     },
     {
       "path": "chapter-review-response.json",
-      "bytes": 940,
-      "sha256": "0d94f497e2ba5dd717771a9454ecaa59c25cde25d109bd166e60d001c39e8e2f"
+      "bytes": 928,
+      "sha256": "4b9b3f6958ef2bd35aa0a61bb04725a753a47d8facb3562607c735cb3559749a"
     },
     {
       "path": "chapter-validation.json",
-      "bytes": 83,
-      "sha256": "3ed65341a1e9edd9c48992aae2e95eb3a6be1bfc97f01c6918c65826d91e127c"
+      "bytes": 78,
+      "sha256": "c44ce5e57c125cecd4a01b6cb06bbc3fe68e43101282f9e9ec1b99ae868d96bf"
     },
     {
       "path": "chapters/01/draft_v3.md",
@@ -139,13 +209,13 @@
     },
     {
       "path": "chapters/01/draft_v3.meta.json",
-      "bytes": 1021,
-      "sha256": "4d380c9a383e011a8a18becbedbe8242ea82a92175fac8aba908dba6f481e43f"
+      "bytes": 1000,
+      "sha256": "58e7ab296252ee4b5a73716105acf53ef402cce2da89a2002316c7438b233d15"
     },
     {
       "path": "chapters/01/expression/accepted.yaml",
-      "bytes": 1079,
-      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
     },
     {
       "path": "chapters/01/expression/chapter_v002.md",
@@ -154,8 +224,8 @@
     },
     {
       "path": "chapters/01/expression/chapter_v002.yaml",
-      "bytes": 1079,
-      "sha256": "c7b48fdf21d214ff46c3021537b77969f2557608f24b1cd4799385840311de18"
+      "bytes": 1047,
+      "sha256": "46696ba6e4cf63c901e5eaad2452cc5adc613be2d0204c773aa269f85168bd36"
     },
     {
       "path": "chapters/01/expression/reconciliation/inspections/inspection_20261216180323299713.yaml",
@@ -174,18 +244,18 @@
     },
     {
       "path": "chapters/01/validation_v3.json",
-      "bytes": 83,
-      "sha256": "3ed65341a1e9edd9c48992aae2e95eb3a6be1bfc97f01c6918c65826d91e127c"
+      "bytes": 78,
+      "sha256": "c44ce5e57c125cecd4a01b6cb06bbc3fe68e43101282f9e9ec1b99ae868d96bf"
     },
     {
       "path": "imports/chapter_01/20261216_161540_748337/import_manifest.json",
-      "bytes": 700,
-      "sha256": "fda51f9281120e44e5b0b225e4a2e2df738353ee9cde13cda1bab6efa22ad9e9"
+      "bytes": 683,
+      "sha256": "b032ca5854b1e16e2203b46353832af8e8e8c379d31fe0057f918d71617de09d"
     },
     {
       "path": "imports/chapter_01/20261216_161540_748337/imported_draft.md",
-      "bytes": 9389,
-      "sha256": "cc44a9af11d187facace5583f14f34dfbcf537661316e1daa75ec37bdbb35eaa"
+      "bytes": 9230,
+      "sha256": "f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b"
     },
     {
       "path": "imports/chapter_01/20261216_161540_748337/source_snapshot.bin",
@@ -194,13 +264,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 2784,
-      "sha256": "0cf9638c2767fc92906a2a3629e5512e99804a5a3bc0efc886c2aaaabaa2214f"
+      "bytes": 3421,
+      "sha256": "5aa959b092b87ee140065e8a88b9ca7b43bf649ca982569f1fb7979343b8115d"
     },
     {
       "path": "run-report.json",
-      "bytes": 3951,
-      "sha256": "d31a0ed4d17b773f17b79f6601b651c7378024010fd0a9c393a5b45c1b13ccd1"
+      "bytes": 6743,
+      "sha256": "3eee3f97e5617d4470a3087cb1e446897b9457bd834ebba51f7a6585cc1cdbb1"
     }
-  ]
+  ],
+  "current_product_code_baseline": "981d7485932cc62162dc87507dbf91a7bfa5b10e"
 }
