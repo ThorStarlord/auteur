@@ -1,0 +1,38 @@
+book_expression_id: book_01:expression_v003
+book_id: book_01
+revision: 3
+authority: derived
+lifecycle: accepted
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:f01fda61e165a9db8f0c880bc7713b24ecbbe44bc5aa8588eea507ddd2c06d2b
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+  position: 4
+book_owned_content:
+  title: The Light Behind the Fold
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 2
+dependencies: *id001
+created_at: '2026-12-17T00:25:29.790661+00:00'
+accepted_by: 'simulated-author: reviewed four-Chapter punctuation restoration in disposable
+  Project'
+accepted_at: '2026-12-17T00:27:20.372292+00:00'

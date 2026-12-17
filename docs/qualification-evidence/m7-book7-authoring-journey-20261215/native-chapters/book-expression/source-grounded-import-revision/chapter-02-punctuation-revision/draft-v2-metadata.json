@@ -1,0 +1,22 @@
+{
+  "chapter_index": 2,
+  "draft_version": 2,
+  "status": "validated",
+  "candidate_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7",
+  "upstream_fingerprint": "d2aa3d80564cb4d43f0973e5d32218a7ad68ba62e9727e51075fec7e2959e19b",
+  "import_source": {
+    "run_id": "20261216_212226_885445",
+    "source_ref": "chapters/02/final.md",
+    "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+    "imported_content_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7"
+  },
+  "validation_artifact": "validation_v2.json",
+  "reviewed_candidate_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7",
+  "reviewed_upstream_fingerprint": "d2aa3d80564cb4d43f0973e5d32218a7ad68ba62e9727e51075fec7e2959e19b",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "Codex",
+    "model": "GPT-6",
+    "request_sha256": "a97680057fbea03dc6b3e226ab71062255501681ac9ccb0dc95a0afa91346390"
+  }
+}

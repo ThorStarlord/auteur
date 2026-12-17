@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 2,
+      "latest_draft_name": "draft_v2.md",
+      "summary": "Inez returns by permission while Mara tests whether the pale seam holds in a different light; the hinge mark still establishes movement but not its cause.",
+      "tension": 3
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v2.md",
+  "candidate_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7",
+  "chapter_index": 2,
+  "command_id": "sim-author-book7-ch2-punctuation-20261217",
+  "status": "complete"
+}

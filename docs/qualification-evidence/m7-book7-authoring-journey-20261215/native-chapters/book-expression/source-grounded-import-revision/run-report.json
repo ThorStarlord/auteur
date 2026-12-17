@@ -86,7 +86,55 @@
   },
   "limitations": [
     "The source Project archive schema version was 0; Project.load completed with a warning that it is older than schema v1.",
-    "Book Expression v002 remains proposed and is not accepted.",
-    "The disposable Project was not copied back into author-owned/canonical narrative state."
-  ]
+    "The disposable Project was not copied back into author-owned/canonical narrative state.",
+    "The simulated accepted Book belongs only to a disposable Project; it is not canonical narrative history or human-usability evidence.",
+    "The separate Tomas Quick Draft remains working Studio material and is not appended as a fifth Chapter."
+  ],
+  "current_product_code_baseline": "981d7485932cc62162dc87507dbf91a7bfa5b10e",
+  "chapter2_revision": {
+    "source_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+    "candidate_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7",
+    "source_and_candidate_lexical_tokens": 1304,
+    "lexical_tokens_equal_after_punctuation_normalization": true,
+    "import_run_id": "20261216_212226_885445",
+    "critic_request": {
+      "request_id": "chapter-review:2:2:6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7:d2aa3d80564cb4d43f0973e5d32218a7ad68ba62e9727e51075fec7e2959e19b:a97680057fbea03d",
+      "candidate_id": "chapter-review:2:2:6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7:d2aa3d80564cb4d43f0973e5d32218a7ad68ba62e9727e51075fec7e2959e19b",
+      "request_sha256": "a97680057fbea03dc6b3e226ab71062255501681ac9ccb0dc95a0afa91346390"
+    },
+    "critic_response": {
+      "backend": "host-agent",
+      "runtime": "Codex",
+      "model": "GPT-6",
+      "request_sha256": "a97680057fbea03dc6b3e226ab71062255501681ac9ccb0dc95a0afa91346390",
+      "outcome": "Five supplied Chapter critics returned findings: []; Chapter review owner persisted a passing validation."
+    },
+    "chapter_acceptance": {
+      "command_id": "sim-author-book7-ch2-punctuation-20261217",
+      "candidate_sha256": "6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7",
+      "accepted_by": "simulated author in disposable Project"
+    },
+    "chapter_expression_v002": {
+      "lifecycle": "accepted",
+      "freshness": "fresh",
+      "content_hash": "sha256:6a176666e41f2aac1b38491711aae8844c362ec8a4e02176e613ff1f435fdca7"
+    },
+    "extracted_candidate_file_sha256": "e293b71ac9ae93d5db8231133c5600ae67b20c79b277fda48c9d8b957f467ea5"
+  },
+  "book_expression_v002_to_v003": {
+    "new_id": "book_01:expression_v003",
+    "lifecycle": "accepted in disposable Project",
+    "accepted_by": "simulated author after candidate comparison and independent reading",
+    "freshness": "fresh after fresh-process reopen",
+    "sha256": "83eafb6a860c5656dbe91752cc35c8918ab6547c7171841660958e4066bb9cec",
+    "added_chapters": [],
+    "removed_chapters": [],
+    "chapter_order_changed": false,
+    "changed_chapters": [
+      "chapter_02"
+    ],
+    "separator_changed": false,
+    "independent_reading": "punctuation faithful; four-Chapter sequence coherent; existing ending preserved",
+    "clean_export_sha256": "a9c6f8e0bb050c7465d538cf2c6823c87c17691f523c10da8f8774f0fc680c5d"
+  }
 }

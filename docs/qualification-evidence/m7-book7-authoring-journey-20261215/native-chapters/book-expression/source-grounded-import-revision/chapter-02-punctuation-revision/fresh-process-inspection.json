@@ -1,0 +1,12 @@
+{
+  "book_expression_id": "book_01:expression_v003",
+  "freshness": "fresh",
+  "stale_sources": [],
+  "lifecycle": "accepted",
+  "chapter_order": [
+    "chapter_01",
+    "chapter_02",
+    "chapter_03",
+    "chapter_04"
+  ]
+}
