@@ -220,6 +220,7 @@ def test_the_author_investigates_a_question_and_applies_a_reviewed_rewording(bro
         revised = copy.deepcopy(_candidate(store)["candidate"])
         revised["open_questions"][GATE] = revised["open_questions"][GATE] + REWORDED
         page.evaluate("() => { const d = document.getElementById('architecture-handoff'); d.open = true; }")
+        page.locator("#architecture-handoff summary").filter(has_text="Paste the coding agent's response yourself").click()
         page.locator("#architecture-response").fill(replay(waiting, revised))
         page.locator("#architecture-complete").click()
         page.wait_for_selector("#architecture-review:not([hidden])", timeout=15000)
