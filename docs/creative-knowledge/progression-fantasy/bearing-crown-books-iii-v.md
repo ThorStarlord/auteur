@@ -601,6 +601,58 @@ She went after Tovan and Oran. Behind her, the next pair of porters had reached 
 
 **Cold excerpt reading:** An independent reader experienced the span as useful and attractive in its ordinary use, with the pause over the river carrying the scene's appeal. The reader found no consequential confusion after an earlier, unclear exchange about the west post was removed. They noted minor uncertainty about the bend and path positions; the current revision clarifies those movements. This is reception of one working excerpt, not an assessment of the whole Book.
 
+### Working scene: Two lines in the rock
+
+**Status:** provisional working prose, not accepted fiction or established Series history. Set after the early market span opens, it develops the planned comparison between Tovan's shorter line and Oran's longer alignment on reliable anchors. Tovan's working survey recommendation follows Oran's route; formal approval and exact route remain unestablished. Iria is an invited bearer, not the project owner.
+
+Tovan laid his survey sheet across the table, weighting one corner with a brass compass.
+
+The shorter line crossed the difficult span directly. Oran's line took a longer curve toward rock he judged able to hold prepared anchors.
+
+"This one is longer," Tovan said, touching Oran's curve. "The pack road takes longer before it reaches the third tunnel."
+
+"And this one asks for a support where the rock gives us nothing to hold," Oran said. He rested a finger beside the shorter line, not on it. "There is a place for a temporary scaffold. There is no place to leave one after the water rises."
+
+Iria leaned over the map. The longer route crossed more ground, but its turns had room around them. She could see why Oran had drawn it: each exposed ledge ended near a face of stone broad enough to take a prepared anchor. The shorter line was cleaner on paper. Its final bend narrowed against the gorge wall.
+
+"Can the short line be carried with the supports we have?" she asked.
+
+Tovan looked up. "That's why you're here."
+
+Oran unfolded a second sheet. It showed the short span already opened to the market path, then the larger passage beyond it in pieces. Several lines ended where the support for one section could be set down before the next was prepared.
+
+Iria traced the route in the air above the paper. One anchor pair would take the first lift. At the rock shelf, the section could rest while the lines were released and checked. The next pair would begin farther along. The method asked for more placements and more pauses. It did not ask a single pair of lines to reach farther than it could.
+
+"The long way takes longer to walk," she said. "It gives us somewhere to put the work down."
+
+"Somewhere known," Oran said. "Not merely somewhere that looks level from here."
+
+Tovan turned the sheet to face the window. The map's shorter line now crossed the shadow of the compass. "The people carrying baskets will use the high path even after this opens. They'll still have the three tunnels. A permanent passage must give them a choice in flood season, but I don't want to draw a route that makes the ordinary walk worse all year."
+
+"The first short span has already changed the approach," Oran said. "The turn here stays open. No one has to leave the old path to use it."
+
+Tovan studied the new mark. He had drawn it twice, once in charcoal and once in ink. "I can put both alignments in the survey. The short one as the comparison. The longer one as the buildable line." He looked to Iria. "If the rests are sound, can you work that sequence?"
+
+The question pleased her more than it should have. She could already imagine the first lift, the lowering, the careful release, the next anchors waiting beyond it. It would not be one grand reach. The gorge would make her stop, look, and begin again. She wanted to try the work. She wanted to see where the route went after it left the map.
+
+"I can test the placements when the anchor points are set," she said. "I can't tell you which walk the town ought to choose."
+
+"No," Tovan said. "That's the part the survey has to make clear."
+
+Oran took the charcoal and added a small line across the long curve. "A rest here. Another above the shelf. If either one fails the inspection, we move the anchor before we place anything."
+
+Tovan wrote the distance beside each mark. He did not erase the shorter route. It remained visible under the longer stroke, a comparison rather than a discarded mistake.
+
+Iria stepped back from the table. Through the window, a porter crossed the short span with an empty basket, walking at the same pace as on the old path. Beyond him, the river narrowed around a tooth of stone and disappeared from view.
+
+The route on the paper was longer. The way it promised was not yet real. Still, the two lines had become different kinds of knowledge: one measured the distance, the other showed where a person could stop and begin again.
+
+Tovan wrote *longer walk* in the margin beside Oran's line. Oran moved to the smaller drawing and marked the first place where a section could rest. Iria watched the interval between it and the next anchor. She would test that distance under a load once they had prepared it.
+
+The longer curve was now their working recommendation. Tovan would explain its cost, Oran would lay out its anchor points, and Iria would carry the sections within the limits they established. Formal approval remained with the people who had commissioned the passage.
+
+She wanted to walk that line. She wanted to know how the first rest would feel under a load, and how the next anchor would look from the place where she stopped. For now, the work was a chosen plan, not a completed route.
+
 ### Working scene: The high way through
 
 **Status:** provisional working prose, not accepted fiction or established Series history. This realizes the planned first walk through the three tunnels and the completed passage. It provisionally places the new passage beyond the third, upper tunnel; that geographic relationship remains a working Structure proposal, not an accepted decision. The plateau remains an open destination, not a discovered settlement or promised reward.
