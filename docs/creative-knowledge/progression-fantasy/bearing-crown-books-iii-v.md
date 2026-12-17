@@ -653,6 +653,33 @@ The longer curve was now their working recommendation. Tovan would explain its c
 
 She wanted to walk that line. She wanted to know how the first rest would feel under a load, and how the next anchor would look from the place where she stopped. For now, the work was a chosen plan, not a completed route.
 
+### Working scene: The first rest
+
+**Status:** provisional working prose for the first bounded placement test, not approval of the full route or accepted Series history. It realizes the prepared rest and repeated placement proposed in the existing plan; later construction and formal route approval remain open.
+
+The first section was short enough that Iria could see both prepared anchor pairs from the shelf.
+
+Oran walked the marks before they lifted anything. He checked the nearer pair, then the place where the section would rest, then the next pair beyond it. Tovan followed with his survey sheet, confirming each position against the line they had discussed. Neither man hurried to the far side.
+
+"This is the test," Oran said. "If the rest is sound, we can release the first lines and take the next pair. If it isn't, we stop here."
+
+Iria set her hands to the section. The first lift was familiar: weight answering effort, the piece rising clear of the ground. She carried it only as far as the prepared support. When Oran called, she lowered it until the support took the weight.
+
+For a moment she kept her hands where they were. The section held without them.
+
+"It's seated," Oran said. He checked both ends before nodding. "Now release."
+
+The lines went slack. They drew them free, looked over the anchors and the section, then carried them to the next prepared pair. Tovan marked the pause on his survey sheet. He measured the distance from the rest to the new lift, not the whole span.
+
+Iria looked along the route. The next anchor was not the destination. It was simply where the work could begin again.
+
+She took the second lift. The section rose from its rest and moved forward under a shorter reach. At the next mark she lowered it, and the support accepted it. Oran checked the seat once more. No one called it a passage yet.
+
+Tovan had turned his sheet toward the gorge. He was comparing the two placements with the line toward the tunnels, making a note about where the survey would need another reading. Oran stayed by the joint, tracing its edge with his eyes. Iria's attention went past both of them, to the next pair of anchors waiting above the shelf.
+
+The route did not cross the gorge in one motion. It offered a place to stop, inspect the work, and choose the next lift. Iria had wanted to know how the first rest would feel under a load. Now she wanted to learn what the next one would let her see.
+
+The section remained on its supports while they checked the placements. Beyond it, the gorge kept its own shape.
 ### Working scene: The high way through
 
 **Status:** provisional working prose, not accepted fiction or established Series history. This realizes the planned first walk through the three tunnels and the completed passage. It provisionally places the new passage beyond the third, upper tunnel; that geographic relationship remains a working Structure proposal, not an accepted decision. The plateau remains an open destination, not a discovered settlement or promised reward.
