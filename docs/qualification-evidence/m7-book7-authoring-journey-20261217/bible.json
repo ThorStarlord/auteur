@@ -1,0 +1,63 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Inez notices the screen in an unfamiliar arrangement and asks to inspect its hinge without naming who moved it.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64"
+    },
+    {
+      "chapter_index": 2,
+      "summary": "Inez returns by permission while Mara tests whether the pale seam holds in a different light; the hinge mark still establishes movement but not its cause.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c"
+    },
+    {
+      "chapter_index": 3,
+      "summary": "Tomas pursues an exact shadow meeting on his own terms; Inez shares the room without turning the experiment into evidence or recruiting him into her inquiry.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60"
+    },
+    {
+      "chapter_index": 4,
+      "summary": "Inez compares her recorded views and the screen’s physical traces, distinguishing what they show about movement and use from what they cannot establish about cause. She leaves the screen’s future arrangement open.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c"
+    },
+    {
+      "chapter_index": 5,
+      "summary": "In a later common-room afternoon, Tomas explores whether the uncut folded bird's wing can spring back to an open position after being pressed closed. A first crease collapses; a small adjustment lets the paper recover partway and hold an imperfect shape. Inez shares the room without turning his craft into evidence or reopening the completed screen inquiry.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:609c89906e3ffed87b75c1a91578e44a1dbca613aa23c1abc9d53dd89f5c441d"
+    },
+    {
+      "chapter_index": 5,
+      "summary": "In a later common-room afternoon, Tomas explores whether the uncut folded bird's wing can reopen after being pressed closed. A first crease keeps it shut; easing the fold lets it spring partway open, though unevenly. Inez shares the room without resuming her completed screen inquiry.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6"
+    }
+  ],
+  "realized_tension": [
+    null,
+    3,
+    2,
+    3,
+    2
+  ]
+}

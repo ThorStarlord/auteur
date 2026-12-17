@@ -1,0 +1,24 @@
+{
+  "chapter_index": 5,
+  "draft_version": 3,
+  "status": "validated",
+  "candidate_sha256": "e7ee1f7a3d31b5fcbb82bd922ac7f3cff962e636e2a4396013154693ee019f23",
+  "generation_request_id": "chapter-05-tomas-fold-spring-revision-v3:109b7f3e4a17ddaa",
+  "generation_request_sha256": "109b7f3e4a17ddaa50f6dc8a656fbf2d6ada1f36e64ec977553457305e40ee04",
+  "generation_response_sha256": "4b4a94ce7e6151be6eda24e7a8be1854b445df392d83ac1115cca20d9267822a",
+  "generation_source_fingerprint": "c512f0cd0e6f0718e9fd1a02b97e78c9331dc59b3030a3eb00a4653988a3e898",
+  "upstream_fingerprint": "025e672a95dbf022a64b7c2ad48cb56aaf9e5fd089a86f69536d0bd3d39209f1",
+  "generation_backend": "host-agent",
+  "generation_runtime": "collaboration",
+  "generation_model": "GPT-6 subagent",
+  "generation_revision_draft_version": 2,
+  "validation_artifact": "validation_v3.json",
+  "reviewed_candidate_sha256": "e7ee1f7a3d31b5fcbb82bd922ac7f3cff962e636e2a4396013154693ee019f23",
+  "reviewed_upstream_fingerprint": "025e672a95dbf022a64b7c2ad48cb56aaf9e5fd089a86f69536d0bd3d39209f1",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "collaboration",
+    "model": "GPT-6 subagent",
+    "request_sha256": "22abdbab3ae8e845ff16f515fdb240d70528d62731dc070a45621b3f77358aa5"
+  }
+}

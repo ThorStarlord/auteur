@@ -1,0 +1,76 @@
+{
+  "request_sha256": "c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb",
+  "source_sha256": "9b1466add24ac631f5c4692563c834f3869de8a3d09257280834b862753e495f",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "The existing Tomas proposal remains unchanged. Three additional provisional scenes offer distinct possibilities for Inez’s agreed four o’clock return: a viewpoint shift alone, the existing hinge crescent shown before a limited inference, or accepting that the screen’s history can remain bounded. Each preserves the neighbors’ separate artistic purposes, fair uncertainty about who moved the panels and when, and an open final arrangement.",
+    "elements": [
+      {
+        "id": "tomas-banking-shadow",
+        "kind": "scene",
+        "title": "The Turn in the Shadow",
+        "description": "Working possibility for a later, self-contained Tomas scene, grounded in the visible opening and the existing realization of his paper-bird craft. He returns to the screen with the specific desire to make a still paper shape seem to turn rather than simply meet the painted branch. He tests the bird at a different distance and angle against the reeds; a narrow fold in one wing lets its shadow seem to bank for a brief instant before the changing window light flattens it again. He adjusts the fold rather than the screen, and catches the turn once more. The small success is the change in perceived motion, not a clue, a performance for the others, or a solution to Inez’s question. His attention stays with the cut and the angle; the scene leaves open whether this is a finished image or the beginning of a more ambitious private practice. This is proposed development, not established source history, and it does not assert unseen events from the excerpted manuscript.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "tomas-purpose",
+          "screen-engine"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "viewpoint-river",
+        "kind": "scene",
+        "title": "The River at Another Angle",
+        "description": "At four, Inez returns as agreed. West light crosses the screen’s shallow zigzag, making its painted river appear to join across panel seams from the doorway. When she steps sideways, the river breaks apart again. No panel needs to move: the changed view lets her recognize how position and light alter what the existing image seems to say, while offering no evidence about who moved the screen or when. This advances Inez’s attention through perception alone. Mara continues her ceramic work at the repair table. Tomas’s separate fold-only shadow craft remains on the painted reeds, pursued for its own visual pleasure rather than as evidence. Reader experience: a familiar image becomes newly legible through a shift in viewpoint. Artistic cost: the scene deepens perception without adding evidence about changed use.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "inez-thread",
+          "screen-engine",
+          "curiosity",
+          "recognition",
+          "mara-purpose"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "hinge-trace",
+        "kind": "scene",
+        "title": "The Crescent in West Light",
+        "description": "At four, Inez returns as agreed. Before she draws any inference, the west light catches the existing smooth pale crescent at a hinge. From one angle it nearly disappears; from another its edge becomes distinct. Readers see the mark and its changing visibility before Inez considers what it might support. It could be consistent with hinge use, but cannot establish a hand, date, sequence, or motive. Inez’s inquiry therefore makes changed use somewhat more intelligible while keeping authorship and chronology uncertain. Mara continues her ceramic repair without explaining or demonstrating it; Tomas’s fold-only shadow practice remains on the painted surface and outside the clue chain. Reader experience: fair access to an existing physical trace lets readers weigh a limited inference with Inez. Artistic cost: highlighting the mark can make the return feel more investigative, so its limits must remain clear.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "inez-thread",
+          "screen-engine",
+          "curiosity",
+          "recognition",
+          "separate-questions",
+          "mara-purpose"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "bounded-uncertainty",
+        "kind": "scene",
+        "title": "A History with an Edge",
+        "description": "At four, Inez returns as agreed. The west light shifts the painted river across the screen, but she does not make the altered view bear more weight than it can. She recognizes that the marks and positions may support a bounded understanding of changed use without settling who moved the panels or when. Her inquiry reaches a provisional boundary rather than a culprit or complete chronology. The screen remains available for its present uses: Mara continues her ceramic work, and Tomas privately pursues his fold-only shadow craft on the painted reeds. Neither activity explains the screen’s history or performs for Inez. The final arrangement remains open. Reader experience: recognition and continued uncertainty coexist, preserving room for future uses and discoveries. Artistic cost: readers seeking a fully settled mystery may find the answer deliberately incomplete.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "inez-thread",
+          "open-futures",
+          "recognition",
+          "separate-questions",
+          "mara-purpose",
+          "tomas-purpose"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Which Inez route best serves the return scene: a viewpoint change alone, the existing hinge crescent shown before inference, or accepting bounded uncertainty?",
+      "Should Tomas’s existing shadow scene remain separate from Inez’s return, or should the return briefly show his independent craft continuing without connecting it to her inquiry?",
+      "If the crescent route is chosen, should it support only a limited inference in this scene or remain a perceptual detail for later consideration?"
+    ]
+  }
+}

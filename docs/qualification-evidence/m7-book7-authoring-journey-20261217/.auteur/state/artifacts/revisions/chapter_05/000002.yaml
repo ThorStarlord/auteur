@@ -1,0 +1,74 @@
+artifact_id: chapter_05
+artifact_type: chapter_outline
+schema_version: 1
+revision: 2
+authority: canonical
+lifecycle: accepted
+review_state: none
+content_hash: sha256:e11ec85ed2d2b9215029feef54462f977076cefc4a9f4e72f5153875df2e2377
+dependencies:
+- artifact_id: story_identity
+  artifact_type: story_identity
+  path: story_identity.yaml
+  kind: semantic
+  source: inferred
+  projection:
+    id: story_identity.structural
+    version: 1
+    fields:
+    - genre
+    - emotional_core
+    - target_experience
+    - story_type
+    - central_engine
+    - core_answer
+    - not_this
+    - open_questions
+    - recommendation_mode
+    - best_basis
+    - why_this_is_best
+    - rejected_directions
+    - author_overrides
+    - characters
+    - genre_contract_snapshot
+  projected_hash: sha256:bb5a0082bb18756028582874695d27be100ad3626c336be4caacc4c925b8434d
+  full_content_hash: sha256:b181e7266120b4fe283c1f3e41dd46560cde3c6c3add25fdf2bfd07aa2979c9f
+  fields:
+  - genre
+  - emotional_core
+  - target_experience
+  - story_type
+  - central_engine
+  - core_answer
+  - not_this
+  - open_questions
+  - recommendation_mode
+  - best_basis
+  - why_this_is_best
+  - rejected_directions
+  - author_overrides
+  - characters
+  - genre_contract_snapshot
+  revision: 1
+- artifact_id: blueprint
+  artifact_type: blueprint
+  path: blueprint.yaml
+  kind: structural
+  source: inferred
+  projection:
+    id: blueprint.chapter
+    version: 1
+    fields:
+    - chapters.chapter_05
+  projected_hash: sha256:ae8a6610e65f152bc622f8923e5104d5355851669791f7497dd4ae0261748146
+  full_content_hash: sha256:03fcdf142aef173b67ce78ac9b2352985d7850a7d41c2fdf01240d4283568876
+  fields:
+  - chapters.chapter_05
+  revision: null
+stale_reasons: []
+invalid_reasons: []
+provenance_state: tracked
+accepted_at: '2026-12-17T14:13:56.678590+00:00'
+accepted_by: author
+rationale: Explicitly accepted Chapter planning proposal tomas-fold-spring-replan-v2
+  (command sim-author-accept-tomas-fold-spring-replan-v2).

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command_id": "book7-ch4-open-futures-draft",
+  "chapter_index": 4,
+  "candidate_id": "chapter-04-book7-ch4-open-futures-draft",
+  "source_fingerprint": "8296dec9cd570bc533bb519a42d940043952c37a9fe3764181682318ac2ae176",
+  "request_id": "chapter-04-book7-ch4-open-futures-draft:71585f3be03ca6cf",
+  "request_sha256": "71585f3be03ca6cf17090abe0f465fbec9fe3fb0ccc1775343c3861245ea1383",
+  "artistic_goal": "Realize the accepted source-grounded Chapter 4 Outline as a concluding movement for this bounded working book. Let Inez compare recorded views, hinge wear and ordinary uses so the screen is understood as having served distinct worthwhile purposes, while evidence still cannot establish who moved it, exact chronology, or its future arrangement. Carry Mara and Tomas forward only through their independent accomplishments; do not make them explain or solve Inez investigation. Avoid repeating the same observation as filler or inventing a culprit, confrontation, forced consensus, or final fixed arrangement. Keep the prose proportionate to the reflective scenes; do not pad solely to meet the default word-count estimate. Preserve accepted Chapters 1–3 as predecessor context.",
+  "draft_version": 1,
+  "candidate_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+  "response_sha256": "06c849c928fb4983da2482fb2ae4c33688793ee73a337bfc5deb203e4f165129",
+  "response_file": "book7-ch4-open-futures-draft.response.json",
+  "provider": "host-agent/Codex/GPT-6",
+  "elapsed_seconds": null
+}

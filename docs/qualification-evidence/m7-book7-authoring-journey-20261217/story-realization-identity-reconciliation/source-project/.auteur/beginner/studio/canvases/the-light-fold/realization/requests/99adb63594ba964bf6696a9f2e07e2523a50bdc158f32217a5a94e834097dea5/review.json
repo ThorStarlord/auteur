@@ -1,0 +1,60 @@
+{
+  "request_sha256": "99adb63594ba964bf6696a9f2e07e2523a50bdc158f32217a5a94e834097dea5",
+  "prior_request_sha256": "e3b9c1ce730af89c5ffca34f50f3ad0a6a852e89306fe4feeafc44819c56b590",
+  "source_sha256": "d7fbae88586b167c1d73dae432ed362e2496706c62049023c25d5a1f021f80bd",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "Tomas keeps testing a private image on the screen itself: the folded paper bird shifts over its painted reeds until the shadow beak meets a painted branch. This remains his craft, not Inez's evidence or an answer to the screen's future.",
+    "elements": [
+      {
+        "id": "tomas-painted-reeds",
+        "kind": "scene",
+        "title": "The Branch in Shadow",
+        "description": "On the following afternoon, Tomas returns to the common room with the paper bird. He holds it before the folding screen rather than asking anyone to watch. The bird's shadow travels across the painted reeds; when he turns one panel a little, the shadow beak slips from the painted branch, then meets it again after he changes the bird's distance and angle. He tries a narrower cut, loses the shape, and unfolds the paper to study where its crease bent the wing. His pleasure is not that the screen has explained itself, but that a small change in paper and light can make the bird seem to turn while remaining still. He leaves the paper bird on the sill when the late light fades. The scene establishes neither a permanent arrangement nor evidence about who moved the panels.",
+        "scope": "chapter",
+        "architecture_refs": [
+          "tomas-purpose",
+          "screen-engine",
+          "open-futures"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Can a later scene let Inez notice the screen's physical traces without recasting Tomas's private image as evidence?"
+    ]
+  },
+  "changes": {
+    "elements": {
+      "added": [
+        "tomas-painted-reeds"
+      ],
+      "removed": [
+        "inez-reads-the-hinge",
+        "mara-in-diffused-light",
+        "separate-past-and-future",
+        "tomas-tests-the-bird"
+      ],
+      "changed": []
+    },
+    "links": {
+      "added": [],
+      "removed": [
+        "answer-before-stewardship",
+        "different-light-cost",
+        "independent-work-persists",
+        "uses-do-not-prove-history"
+      ],
+      "changed": []
+    },
+    "architecture_feedback": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "summary_changed": true
+  },
+  "creative_goal": "Develop Tomas's distinct private visual craft through an actual scene while preserving the paper-bird shadow on the screen's painted reeds and keeping it separate from Inez's evidence."
+}

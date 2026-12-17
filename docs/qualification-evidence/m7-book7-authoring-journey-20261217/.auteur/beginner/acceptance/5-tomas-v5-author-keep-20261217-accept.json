@@ -1,0 +1,18 @@
+{
+  "authority_result": {
+    "data": {
+      "chapter_index": 5,
+      "latest_draft_name": "draft_v5.md",
+      "summary": "In a later common-room afternoon, Tomas explores whether the uncut folded bird's wing can reopen after being pressed closed. A first crease keeps it shut; easing the fold lets it spring partway open, though unevenly. Inez shares the room without resuming her completed screen inquiry.",
+      "tension": 2
+    },
+    "error": null,
+    "exit_code": 0,
+    "suggestion": null
+  },
+  "candidate": "draft_v5.md",
+  "candidate_sha256": "b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6",
+  "chapter_index": 5,
+  "command_id": "tomas-v5-author-keep-20261217-accept",
+  "status": "complete"
+}

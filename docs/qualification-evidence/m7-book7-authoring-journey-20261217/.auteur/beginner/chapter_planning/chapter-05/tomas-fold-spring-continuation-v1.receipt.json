@@ -1,0 +1,32 @@
+{
+  "status": "accepted",
+  "chapter_index": 5,
+  "command_id": "tomas-fold-spring-continuation-v1",
+  "workspace_id": null,
+  "candidate_id": "tomas-fold-spring-continuation-v1",
+  "request_id": "chapter-05-plan-tomas-fold-spring-continuation-v1:43f75d5243736023",
+  "request_sha256": "43f75d5243736023392763b30504e1db08c6338eab747f009893fc4af1f944c0",
+  "source_fingerprint": "98267f56449e930aeb17c2f9852a81c9ba8f7c610e5d42bd41af255d606d7bd4",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md",
+    "chapters/04/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-05/tomas-fold-spring-continuation-v1.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-05/tomas-fold-spring-continuation-v1.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-05/tomas-fold-spring-continuation-v1.candidate.yaml",
+  "candidate_sha256": "6aeff42e1a252d606f89a06084360973041606d956fc5be54a1e23ad3c85d194",
+  "response_sha256": "f27aad5869ac69dd916de1cdd5d53a913048f048228097e13b0291ff789298ae",
+  "acceptance_command_id": "simulated-author-accept-tomas-fold-spring-outline-v1",
+  "accepted_artifact_id": "chapter_05",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:7ca544c7600ba3d59a5371b0ae258b86ad7fc5829453d3177cf3aaa096a756c1",
+  "accepted_content_sha256": "6aeff42e1a252d606f89a06084360973041606d956fc5be54a1e23ad3c85d194"
+}

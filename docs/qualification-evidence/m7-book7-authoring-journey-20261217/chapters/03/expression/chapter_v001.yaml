@@ -1,0 +1,32 @@
+artifact_id: chapter_03:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_03
+  revision: 1
+  content_hash: sha256:7d812eb75c053062d2c0d4c744f732dab0a937bb195a7dc3bef910706715200d
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/03/final.md
+  exists: true
+  content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+  sha256: da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+  title: '# The Branch Holds'
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_03
+  kind: accepted_chapter_prose
+content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-17T14:07:37.858452+00:00'
+accepted_by: simulated-author

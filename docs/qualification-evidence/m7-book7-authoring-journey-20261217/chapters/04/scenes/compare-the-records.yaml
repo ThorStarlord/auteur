@@ -1,0 +1,84 @@
+id: scene_04_01
+chapter_id: chapter_04
+status: draft
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: inez
+participants:
+- inez
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nkind:\
+  \ accepted_prior_chapter_plan\nsource_scene_id: compare-the-records\ncanonical_scene_id:\
+  \ scene_04_01\naccepted_plan_path: chapters/04/outline.yaml\naccepted_plan_artifact_id:\
+  \ chapter_04\naccepted_plan_revision: 1\naccepted_plan_content_hash: sha256:88db22c79345fb2e646807c60bdadea3693bf42f0964fbfa6b5d7c0bcedaa4ae\n\
+  plan_request_id: chapter-04-plan-book7-ch4-plan-open-futures:8edf152596769dce\n\
+  plan_request_sha256: 8edf152596769dceb8b1277fdcec1f3199752abcd7a36398e1ba2a3c4d0234f5\n\
+  scene_plan:\n  scene_id: compare-the-records\n  pov_character: Inez\n  location:\
+  \ Common room, north wall\n  summary: Inez reviews her earlier sketches beside the\
+  \ current view and notices how\n    angle and light alter the apparent continuity\
+  \ of the painted image. She separates\n    those changes in appearance from evidence\
+  \ that the panels moved.\n  key_events:\n  - Inez places her earlier sketches beside\
+  \ her current notes.\n  - She checks the recorded viewing positions and times.\n\
+  \  - She marks which apparent joins changed with her position or the light.\n  -\
+  \ She keeps visual changes distinct from the hinge observations.\n  character_state_changes:\n\
+  \  - character: Inez\n    field: emotional\n    before: determined\n    after: more\
+  \ cautious about what each observation can establish\n  arc_advancements:\n  - character:\
+  \ Inez\n    milestone_touched: Commitment to search\n    delta_pct: 10\n  estimated_tension:\
+  \ 3\n  emotional_tone: patient, reflective curiosity\nstudio_source_context:\n \
+  \ authority: selected working source and accepted working Outline interpretation;\n\
+  \    not accepted native Chapter content\n  source_kind: source_derived_outline\n\
+  \  workspace_id: the-light-fold\n  source_manifest_sha256: 19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62\n\
+  \  source_item_id: story-vision\n  source_title: Story Vision\n  source_item_sha256:\
+  \ 30300ceca758097d3053f26ea271b38f35aea5d4109d9403681f6d36be1b107d\n  source_item:\n\
+  \    id: story-vision\n    kind: note\n    title: Story Vision\n    content: 'A\
+  \ fair, tactile mystery in the shared building after Book 6. Two neighbors\n   \
+  \   independently need the painted folding screen for different worthwhile purposes;\n\
+  \      its familiar whole seems to have disappeared, but physical traces can reveal\n\
+  \      how the hinged panels changed use. I want the pleasure of following hinge\
+  \ wear,\n      pigment, light and shadow into recognition, without accusing either\
+  \ neighbor\n      or returning to a rota/date/permission puzzle. Let Inez carry\
+  \ forward her attention\n      to evidence while discovering that a shared object\
+  \ need not have only one valuable\n      arrangement. Preserve the screen''s former\
+  \ image and the residents'' distinct\n      futures; leave exact sequence and the\
+  \ final arrangement open to discovery.\n\n\n      Genre packs: mystery'\n    scene_premise:\
+  \ ''\n    scene_intent: ''\n    quick_draft_session_id: ''\n    group: Story Vision\n\
+  \    architecture_role: null\n    proposal_origin: null\n    intention_status: null\n\
+  \  source_evidence: leave exact sequence and the final arrangement open to discovery.\n\
+  \  source_interpretation: The author leaves sequence and final configuration open;\n\
+  \    the Outline preserves that freedom.\n  source_uncertainties:\n  - Cause, chronology,\
+  \ and ultimate use remain unresolved.\n  proposed_developments:\n  - An ending may\
+  \ offer recognition without naming a culprit or fixing one permanent\n    use.\n\
+  \  outline_chapter:\n    chapter_index: 4\n    role: Distinct uses share an unfinished\
+  \ arrangement\n    purpose: Inez compares hinge wear, pigment, light, and shadow,\
+  \ recognizing that\n      the screen can support several valuable arrangements without\
+  \ one explanation\n      accounting for every use.\n    advancing_threads:\n   \
+  \ - Inez?s evidence-based understanding\n    - Mara?s repair and Tomas?s craft remain\
+  \ independent futures\n    character_pressure: Inez distinguishes a useful account\
+  \ of movement from an unsupported\n      claim about who moved the screen or how\
+  \ it must finally stand.\n    setup:\n    - Bring forward physical observations\
+  \ without claiming they identify an agent.\n    payoff:\n    - Revisit the familiar\
+  \ whole as a view that depends on panel angle and light.\n    reader_after: The\
+  \ reader can understand how changed use and changing views complicate\n      the\
+  \ painting while remaining uncertain about cause and future configuration.\n   \
+  \ source_cartographer_outline: null\n    source_heading: null\n    source_item_id:\
+  \ story-vision\n    source_section_sha256: null\n    source_evidence: leave exact\
+  \ sequence and the final arrangement open to discovery.\n    source_interpretation:\
+  \ The author leaves sequence and final configuration open;\n      the Outline preserves\
+  \ that freedom.\n    source_uncertainties:\n    - Cause, chronology, and ultimate\
+  \ use remain unresolved.\n    proposed_developments:\n    - An ending may offer\
+  \ recognition without naming a culprit or fixing one permanent\n      use.\n  accepted_inputs_fingerprint:\
+  \ c15ee5e065c05b1c83e7baf84a327934b69e911a073ab3576513a0f635cf2f76\nprojection:\n\
+  \  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n  version:\
+  \ 1\n  authority: working_projection\n  unmodeled_fields_remain_open: true"
+tags: []

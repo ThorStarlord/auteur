@@ -1,0 +1,61 @@
+{
+  "finding": "superseded-response-correctly-rejected",
+  "old_request": {
+    "request_id": "realization-acd07a21a7fffc28b3b754d1:e68b822e3800f845",
+    "candidate_id": "realization-acd07a21a7fffc28b3b754d1",
+    "request_sha256": "e68b822e3800f8459f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71",
+    "source_sha256": "a8755bf45fea3de344c9a5044917b75e50ac115c97708dfea39528670a726712",
+    "dependencies": {
+      "architecture": "f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226",
+      "scope": "435902c93ee42961292378e442a7f512207b9004e6a0ece7e224f7795aec7fd4",
+      "story_vision": "5c4688acb1ea1d84d8484ecad2f1c4425d51d21779312210c39279111dc6afa3",
+      "accepted_identity": "3ecc3e5220d55a690bc4d4a6374075ab11434ebbac44dbebd11a125941bf7114",
+      "working_sources": "1d4fd9e5fec9c4905f2d6448552a716f7c31e5943b9a361d6e5297d7e740e2a8",
+      "creative_intentions": "efd634c4007dddb0aca931279a4b36927d6bb3a76b037346acd480b24535d6d5"
+    }
+  },
+  "latest_request": {
+    "request_id": "realization-daad1e537b9b6d621a91ac79:c782f51b0d84e879",
+    "candidate_id": "realization-daad1e537b9b6d621a91ac79",
+    "request_sha256": "c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb",
+    "source_sha256": "9b1466add24ac631f5c4692563c834f3869de8a3d09257280834b862753e495f",
+    "dependencies": {
+      "architecture": "f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226",
+      "scope": "56e30b930b773bff2613cc99296124f109706c828daff2f036a1f36017564490",
+      "story_vision": "5c4688acb1ea1d84d8484ecad2f1c4425d51d21779312210c39279111dc6afa3",
+      "accepted_identity": "3ecc3e5220d55a690bc4d4a6374075ab11434ebbac44dbebd11a125941bf7114",
+      "working_sources": "1d4fd9e5fec9c4905f2d6448552a716f7c31e5943b9a361d6e5297d7e740e2a8",
+      "scene:inez-hinge-range": "2a8fdace1dd177361fb9b74ec39158a804a77eacf42cc23c2153003d759fbc38",
+      "creative_intentions": "efd634c4007dddb0aca931279a4b36927d6bb3a76b037346acd480b24535d6d5"
+    }
+  },
+  "old_response": {
+    "request_id": "realization-acd07a21a7fffc28b3b754d1:e68b822e3800f845",
+    "candidate_id": "realization-acd07a21a7fffc28b3b754d1",
+    "request_sha256": "e68b822e3800f8459f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71",
+    "backend": "host-agent",
+    "runtime": "UNAVAILABLE",
+    "model": "UNAVAILABLE"
+  },
+  "latest_response": {
+    "request_id": "realization-daad1e537b9b6d621a91ac79:c782f51b0d84e879",
+    "candidate_id": "realization-daad1e537b9b6d621a91ac79",
+    "request_sha256": "c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb",
+    "backend": "host-agent",
+    "runtime": "codex-subagent",
+    "model": "GPT-6"
+  },
+  "reproduction": {
+    "type": "ValueError",
+    "message": "host-agent response belongs to a different request"
+  },
+  "after_rejection": {
+    "status": "ready",
+    "candidate_request_sha256": "c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb",
+    "changed_sources": []
+  },
+  "tomas_realization_request": "1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160",
+  "tomas_realized_scene_id": "tomas-turn-in-shadow",
+  "tomas_origin_request_sha256": "1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160",
+  "source_store_canvas_revision": 32
+}

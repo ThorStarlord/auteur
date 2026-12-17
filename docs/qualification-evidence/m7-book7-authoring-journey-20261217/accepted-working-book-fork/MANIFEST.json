@@ -1,0 +1,24 @@
+{
+  "source_project": "m7-book7-authoring-journey-20261217, copied to an isolated temporary directory",
+  "book_expression_id": "book_01:expression_v002",
+  "decision": "accepted as the current working continuation by simulated-author",
+  "fresh_inspection": "accepted and fresh",
+  "line_endings": "CRLF source artifacts are normalized to LF in this repository archive; hashes below refer to archived bytes",
+  "files": [
+    {
+      "path": "book/expression/accepted.yaml",
+      "bytes": 1465,
+      "sha256": "0af81a4925cb3638e8934ce6d9f35b9b5aa2986e32b7b711141ff3620d73463d"
+    },
+    {
+      "path": "book/expression/book_v002.yaml",
+      "bytes": 1465,
+      "sha256": "0af81a4925cb3638e8934ce6d9f35b9b5aa2986e32b7b711141ff3620d73463d"
+    },
+    {
+      "path": "fresh-inspection.json",
+      "bytes": 3396,
+      "sha256": "72809d07969d596ed622b832bc3bf618bb997a99ea88d0ebbc24e390eeae46d3"
+    }
+  ]
+}
