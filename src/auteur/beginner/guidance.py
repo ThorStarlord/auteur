@@ -555,10 +555,22 @@ def _select_recommendation(card: QualificationCard, session: SessionEnvelope) ->
 
 
 def _generic_option_impact(card: QualificationCard, option: str) -> OptionImpact:
-    audience = f"The reader experiences a story governed by {option.lower()}."
-    framing = card.title
-    structure = f"{option} governs how the story unfolds."
-    tradeoff = card.narrative_principle
+    if card.card_id == "structure.reversal-placement" and option == "No single major reversal":
+        audience = (
+            "The reader follows the story's development through its continuing pressures, discoveries, and choices."
+        )
+        framing = "Cumulative development without a single major reversal"
+        structure = (
+            "The story advances through its established causal progression without requiring one major reversal."
+        )
+        tradeoff = (
+            "Without a major reversal, the middle needs continuing movement through changed understanding, choices, or pressure."
+        )
+    else:
+        audience = f"The reader experiences a story governed by {option.lower()}."
+        framing = card.title
+        structure = f"{option} governs how the story unfolds."
+        tradeoff = card.narrative_principle
     return OptionImpact(
         audience_experience=audience,
         aesthetic_framing=framing,
@@ -841,7 +853,7 @@ def _narrative_consequences(
         "structure.clue-distribution": "timing of usable evidence",
         "structure.final-revelation": "causal shape of the final explanation",
         "structure.escalation-pattern": "story's escalation pattern",
-        "structure.reversal-placement": "placement of the major reversal",
+        "structure.reversal-placement": "the story's pivotal changes or continuing pressure",
         "structure.resolution-shape": "shape of the resolution",
     }.get(card_id, "story's structural shape")
     identity_cards = {
@@ -862,14 +874,25 @@ def _narrative_consequences(
             compensating_requirements=(f"Preserve this {focus} when later decisions add pressure.",),
         )
     ] if card_id in identity_cards else []
+    generic_structure = card_id in _GENERIC_STRUCTURE_CARD_IDS
+    causal_progression = (
+        "the story's causal progression"
+        if generic_structure
+        else "the investigation's causal turns"
+    )
+    turning_requirement = (
+        "Make major turns or sustained pressure serve the selected direction."
+        if generic_structure
+        else "Make each reversal or reveal pay off the selected direction."
+    )
     consequences.append(
         NarrativeConsequence(
             semantic_area=SemanticArea.STRUCTURE,
             summary=f"{structure}",
-            implications=(f"Later beats must make {focus} visible through the investigation's causal turns.",),
+            implications=(f"Later beats must make {focus} visible through {causal_progression}.",),
             what_becomes_harder=(f"Changing {option} later without reworking dependent beats",),
             risks=(tradeoff,),
-            compensating_requirements=("Make each reversal or reveal pay off the selected direction.",),
+            compensating_requirements=(turning_requirement,),
         )
     )
     if card_id in {
