@@ -1,0 +1,153 @@
+scope: chapter
+chapter_index: 2
+chapter_summary: The signaler returns to the observation post and takes pleasure in
+  separating two overlapping motions, then discovers that the distinction belongs
+  to this hour and cannot yet answer the route question.
+scenes:
+- scene_id: glass-at-the-window
+  pov_character: harbor signaler
+  location: observation post above the east quay
+  summary: She steadies the glass against the lamp's fixed reflection and finds the
+    familiar current. A second motion crosses it, first seeming like a flaw in the
+    lens and then holding its own direction long enough to be noticed.
+  key_events:
+  - She compares the lamp's reflection through the glass and with her unaided sight.
+  - She shifts her stance and repeats the observation rather than treating one glimpse
+    as proof.
+  - The second motion appears where the familiar current had seemed singular.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 3
+  emotional_tone: Attentive, quietly delighted, still uncertain
+- scene_id: a-distinction-for-this-hour
+  pov_character: harbor signaler
+  location: steps and lee side of the observation post
+  summary: She changes position to see whether the motions hold apart, and the work
+    becomes a tactile sequence of glass, breath, and shifting light rather than an
+    explanation. A gust alters the view; she keeps the distinction in her notes but
+    will not carry it to the route board as an assurance.
+  key_events:
+  - She tests the same distinction from a second position and finds its edges change
+    with the wind.
+  - She records what she saw as a local observation, separate from what it might mean
+    for a crossing.
+  - She chooses to return for another reading, valuing the act of attention without
+    mistaking pleasure for certainty.
+  character_state_changes: []
+  arc_advancements:
+  - character: harbor signaler
+    milestone_touched: Commitment to search
+    delta_pct: 5
+  estimated_tension: 3
+  emotional_tone: Satisfied by a real distinction, cautious about its reach
+arc_pushes:
+- The signaler begins a sustained search into overlapping sky-currents through a more
+  discriminating practice.
+contract_compliance:
+- rule: A contest about who reads the sky best.
+  how_honored: No contest is introduced; observation remains private craft rather
+    than comparative performance.
+- rule: A lesson scene whose purpose is instruction alone.
+  how_honored: The scenes center on sensory attention and the signaler's own pleasure
+    in practice; no character teaches a lesson.
+- rule: Reopen one night ferry route before the seasonal winds close it.
+  how_honored: The route remains the motivating stake, but no crossing is promised
+    or decided by this chapter.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 3
+thematic_reinforcement: The pleasure lies in noticing a distinction precisely, while
+  the route question remains larger than that single reading.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: ch2-native-plan-after-ch1-accept-20261217
+  request_id: chapter-02-plan-ch2-native-plan-after-ch1-accept-20261217:cd292a61dc72a778
+  request_sha256: cd292a61dc72a778ffe9b91ee52e1cdd55c6b45ca2520bd5b6b70a44513c905c
+  source_fingerprint: fdc9e18c72c70af81a384af45667adc89ee6094d17ba893c6063d0ba7bef4978
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  studio_workspace_id: sky-signal-studio-20261216
+  studio_source_context:
+    authority: selected working source and accepted working Outline interpretation;
+      not accepted native Chapter content
+    source_kind: source_derived_outline
+    workspace_id: sky-signal-studio-20261216
+    source_manifest_sha256: d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea
+    source_item_id: story-vision
+    source_title: Story Vision
+    source_item_sha256: ed7ba1d937ddf55b48f9741d10c6f54dd4ace3e17c84d3a118c1afbd2fd82070
+    source_item:
+      id: story-vision
+      kind: note
+      title: Story Vision
+      content: 'A finite fantasy about a harbor signaler who wants to reopen one night
+        ferry route before seasonal winds close. She can read one moving sky-current;
+        through observation and practice she may learn to distinguish overlapping
+        currents well enough for one safe crossing. The living sky should remain larger
+        than any explanation. The crossing matters to people who live along the route.
+        A fellow signaler wants an observatory apprenticeship for his own reasons;
+        that goal remains his. I want the reader to enjoy the beauty and satisfactions
+        of craft as much as the difficult crossing. I am unsure how to make the crossing
+        feel like an attractive experience in its own right without turning it into
+        a contest or a lesson scene.
+
+        Genre packs: fantasy@0.2.0'
+      scene_premise: ''
+      scene_intent: ''
+      quick_draft_session_id: ''
+      group: ''
+      architecture_role: null
+      proposal_origin: null
+      intention_status: null
+    source_evidence: She can read one moving sky-current; through observation and
+      practice she may learn to distinguish overlapping currents well enough for one
+      safe crossing.
+    source_interpretation: The source frames learning as possible and bounded to a
+      particular crossing. It does not establish completed mastery or a universal
+      rule.
+    source_uncertainties:
+    - Whether any distinction can support an attempt under changing conditions.
+    proposed_developments:
+    - Realize observation through embodied craft and sensory pleasure while retaining
+      what the sky refuses to disclose.
+    - If the author chooses to show the fellow signaler?s apprenticeship here or elsewhere,
+      let it advance on his own terms; no such scene is required by this proposal.
+    outline_chapter:
+      chapter_index: 2
+      role: The pleasure of attention
+      purpose: Make practiced observation rewarding in its own right as the signaler
+        begins to distinguish overlapping motions.
+      advancing_threads:
+      - The signaler?s developing craft
+      - The relation between observation and practical action
+      character_pressure: Each distinction is local and provisional; practice deepens
+        attention without turning into instruction, competition, or proof of safety.
+      setup:
+      - The known single-current reading
+      - The overlap that exceeds the signaler?s present skill
+      payoff:
+      - A more discriminating but still limited reading for later deliberation
+      reader_after: A felt pleasure in exact attention and progress, with uncertainty
+        about what the reading can warrant.
+      source_cartographer_outline: null
+      source_heading: null
+      source_item_id: story-vision
+      source_section_sha256: null
+      source_evidence: She can read one moving sky-current; through observation and
+        practice she may learn to distinguish overlapping currents well enough for
+        one safe crossing.
+      source_interpretation: The source frames learning as possible and bounded to
+        a particular crossing. It does not establish completed mastery or a universal
+        rule.
+      source_uncertainties:
+      - Whether any distinction can support an attempt under changing conditions.
+      proposed_developments:
+      - Realize observation through embodied craft and sensory pleasure while retaining
+        what the sky refuses to disclose.
+      - If the author chooses to show the fellow signaler?s apprenticeship here or
+        elsewhere, let it advance on his own terms; no such scene is required by this
+        proposal.
+    accepted_inputs_fingerprint: 682d2a97053fa538cd658a500974b2377238bd47cc1b2bf467c139873e68ca4f

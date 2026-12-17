@@ -1,0 +1,26 @@
+{
+  "status": "accepted",
+  "chapter_index": 2,
+  "command_id": "ch2-native-plan-after-ch1-accept-20261217",
+  "workspace_id": "sky-signal-studio-20261216",
+  "candidate_id": "ch2-native-plan-after-ch1-accept-20261217",
+  "request_id": "chapter-02-plan-ch2-native-plan-after-ch1-accept-20261217:cd292a61dc72a778",
+  "request_sha256": "cd292a61dc72a778ffe9b91ee52e1cdd55c6b45ca2520bd5b6b70a44513c905c",
+  "source_fingerprint": "fdc9e18c72c70af81a384af45667adc89ee6094d17ba893c6063d0ba7bef4978",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-02/ch2-native-plan-after-ch1-accept-20261217.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-02/ch2-native-plan-after-ch1-accept-20261217.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-02/ch2-native-plan-after-ch1-accept-20261217.candidate.yaml",
+  "candidate_sha256": "820500456e70fe01b96a352a140a28bc8986cfa6e01f1d561f0481c8ff170426",
+  "response_sha256": "05e2a18fd8718136607f4e43dfdaa1034c13002c2010c01137501230254307d4",
+  "acceptance_command_id": "sim-author-accept-ch2-plan-20261217",
+  "accepted_artifact_id": "chapter_02",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:97d5e6271a35fc1e3237e730760e7dc9cfb32d855ce358033a686dc1c5d0c73a",
+  "accepted_content_sha256": "820500456e70fe01b96a352a140a28bc8986cfa6e01f1d561f0481c8ff170426"
+}

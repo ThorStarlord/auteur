@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "command_id": "ch2-draft-native-20261217",
+  "chapter_index": 2,
+  "candidate_id": "chapter-02-ch2-draft-native-20261217",
+  "source_fingerprint": "6db4e736ef53d4c880bae976a7e0ed4f5292ba98f01c080d597fd4c063cc6ec4",
+  "request_id": "chapter-02-ch2-draft-native-20261217:acbb7445d5e099c6",
+  "request_sha256": "acbb7445d5e099c60076fbd5426e2beb3c573d1daa20082df69053001fa9c877",
+  "selected_expression_refs": [
+    "chapters/01/final.md"
+  ],
+  "artistic_goal": "Realize the accepted Chapter purpose as a literary experience of pleasurable, embodied observation. Let the signaler make a real but local distinction between overlapping motions; preserve the living sky as larger than her reading. Carry forward the unpromised route and the ordinary people who depend on it without inventing a successful crossing, catastrophe, contest, or lesson. Keep the signaler unnamed as in the source.",
+  "draft_version": 1,
+  "candidate_sha256": "b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536",
+  "response_sha256": "3df1b6bbd97c3d41e7214711c544877f2865335d39e62c440078bcc7d8c32bed",
+  "response_file": "ch2-draft-native-20261217.response.json",
+  "provider": "host-agent/ChatGPT-hosted agent/GPT-6",
+  "elapsed_seconds": 1.0
+}

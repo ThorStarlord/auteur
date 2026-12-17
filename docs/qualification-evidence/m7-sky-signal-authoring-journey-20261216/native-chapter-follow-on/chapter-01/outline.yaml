@@ -1,0 +1,165 @@
+scope: chapter
+chapter_index: 1
+chapter_summary: Establish the harbor signaler?s wish to reopen one night route before
+  the seasonal window closes, and make the route matter to its users before technique
+  appears to solve anything.
+scenes:
+- scene_id: scene_01_01
+  pov_character: harbor signaler
+  location: the harbor route board
+  summary: Make the seasonal route desire public and humanly situated, while the signaler
+    refuses to turn a hoped-for crossing into a promise.
+  key_events:
+  - Residents check the line for the night ferry route they use.
+  - Someone asks whether the route will reopen before the seasonal winds close it.
+  - The signaler leaves the line unmarked as open and chooses to inspect the sky before
+    answering.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: null
+  emotional_tone: The route remains undecided; the signaler carries the question to
+    the observation post.
+  entry_state: The route remains unavailable for this night, and the signaler still
+    wants to reopen it before seasonal winds close the opportunity.
+  immediate_goal: Decide what she can honestly tell the people waiting on the route.
+  conflict: The community needs the route, but she can read only one moving current
+    and cannot yet promise that a crossing is safe.
+  continuity_constraints:
+  - Keep the crossing unpromised until specific conditions are established.
+  - Do not frame this as a contest or lesson.
+  - Do not name the protagonist or fellow signaler; the Vision does not name them.
+  - The residents? practical presence should make the route matter without inventing
+    a catastrophe.
+  - The living sky remains larger than what the signaler can read.
+  id: scene_01_01
+  source_scene_id: scene-01-01
+arc_pushes: []
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: null
+thematic_reinforcement: The story's central pressure is now active.
+conflict_report: null
+id: chapter_01
+chapter_id: chapter_01
+source_provenance:
+  kind: beginner_accepted_continuation
+  workspace_id: sky-signal-studio-20261216
+  continuation_fingerprint: 5e42999fcf92f507cf650ed474220312b17a32cdfa5f3873646f45c1af4b6746
+  handoff_source_fingerprint: 6a620be532cc22fff0d326bea032689681eab41c2f65ed06851d8662779925b9
+  accepted_inputs:
+  - story_identity
+  - whole_story_structure
+  - outline
+  - chapter_plan
+  - scene_plan
+  accepted_milestones:
+  - milestone_id: story_direction
+    revision:
+      artifact_id: beginner:sky-signal-studio-20261216:story_direction
+      revision: 1
+    accepted_content: '{"direction_id":"direction:2c0332b615263728","identity_candidate":{"alternatives":[],"architecture_preferences":null,"author_overrides":[],"best_basis":"genre_aligned","central_engine":{"change":"The
+      signaler may gain a more discriminating practice while the sky and its larger
+      nature remain unexplained.","conflict":"Develop and use a bounded reading of
+      the currents without mistaking partial perception for mastery of the living
+      sky.","resistance":"The signaler can read one moving sky-current but cannot
+      yet distinguish overlapping currents reliably enough for the intended crossing.","stakes":"Whether
+      the route can be reopened for the people who depend on it before the seasonal
+      opportunity closes.","want":"Reopen one night ferry route before the seasonal
+      winds close it."},"characters":[],"confidence":null,"core_answer":"A harbor
+      signaler tries to reopen one night ferry route before seasonal winds close it,
+      developing a more discriminating reading of overlapping sky-currents while the
+      living sky remains beyond complete explanation.","genre_contract_snapshot":{"audience_product":"Engagement
+      and narrative satisfaction.","common_failure_modes":[],"core_truth":"Actions
+      have consequences and characters have clear intent.","default_engine_biases":[],"display_name":"Other","forbidden_mismatches":[],"genre_id":"other","optional_tropes":[],"primary_excitement_beats":["inciting
+      incident","rising action","climax","resolution"],"psychology_budget":{"character_texture":"encouraged","level":"functional","motivation_clarity":"required","psychological_depth":"optional","reason":"Default
+      functional psychology suitable for most genres."},"recommended_subversions":[],"required_tropes":[],"scope_profile":{"cast_load":"medium","compression_strategies":["Prefer
+      one main conflict and collapse optional threads into the main pressure."],"default_length":"novel","expansion_strategies":["Increase
+      length before adding ensemble POVs, factions, or parallel timelines."],"mechanical_load":"medium","minimum_viable_length":"short_story","narrative_runway":"medium","natural_lengths":["novella","novel"],"recommended_complexity":"standard","scope_failure_modes":["The
+      selected container carries more cast, setting, or subplot machinery than it
+      can pay off."],"worldbuilding_load":"medium"},"setup_contract":{"baseline_world_establishment":"optional","compression_strategies":["Compress
+      the setup by introducing the core conflict within the first scene"],"emotional_runway":"medium","forbidden_shortcuts":["Stating
+      the relationships or stakes purely through exposition without scene work"],"minimum_setup_beats":["Establish
+      the protagonist''s ordinary starting status quo","Introduce the initial point
+      of connection or threat trigger"],"relationship_establishment":"optional"}},"genre_profile":null,"hard_constraints":["The
+      source Vision identifies the work as fantasy; preserve that author-stated genre
+      even though this Identity schema has no general fantasy value.","Keep the observatory
+      apprenticeship as the fellow signaler''s own goal.","Do not make the sky fully
+      explainable.","Do not present a partial reading as a universal predictor."],"not_this":["A
+      contest about who reads the sky best.","A lesson scene whose purpose is instruction
+      alone."],"open_questions":["The available Identity genre enum has no general
+      fantasy option; ''other'' is a schema-compatible placeholder, not a change to
+      the author''s stated genre.","What conditions, if any, would make a particular
+      crossing safe enough to attempt?","How, if at all, should the fellow signaler''s
+      independent apprenticeship intersect with the harbor route?","What length best
+      serves this finite undertaking? The disposable Project records Book scope, while
+      exact length remains undecided."],"recommendation_mode":"open_ended","rejected_directions":[],"story_type":{"genre":"other","length_class":null,"medium":"novella","mode":"adventure","subgenres":[],"target_audience":"adult"},"target_experience":{"avoid":["A
+      contest structure.","A lesson scene that explains craft instead of making its
+      pleasure experiential.","Treating one successful reading as universal mastery
+      or proof of safety."],"avoided_experiences":["complete explanation of the living
+      sky","automatic assurance that a crossing is safe"],"emotional_trajectory":null,"genre_emotion_stack":null,"pov_experience_contracts":null,"primary":"Enjoy
+      the beauty and satisfaction of craft alongside anticipation for a difficult
+      crossing.","primary_emotional_promise":"The pleasure of exact attention can
+      be valuable before it solves the practical problem.","progression":"From attentive
+      practice, through a more precise reading, toward a consequential but bounded
+      route decision.","secondary":["Wonder at a living sky that is partly legible
+      but never mastered."],"secondary_palette":["wonder","anticipation","quiet satisfaction"]},"title":"The
+      Night Route","why_this_is_best":null},"literary_source_reading":{"chapter_readings":[],"explicit_meanings":[{"evidence":"A
+      finite fantasy about a harbor signaler who wants to reopen one night ferry route
+      before seasonal winds close.","source_item_ids":["story-vision"],"statement":"The
+      harbor signaler wants to reopen one night ferry route before seasonal winds
+      close it."},{"evidence":"She can read one moving sky-current; through observation
+      and practice she may learn to distinguish overlapping currents well enough for
+      one safe crossing.","source_item_ids":["story-vision"],"statement":"The signaler
+      can read one moving sky-current and may learn to distinguish overlapping currents
+      well enough for one crossing."},{"evidence":"The living sky should remain larger
+      than any explanation.","source_item_ids":["story-vision"],"statement":"The living
+      sky should remain larger than any explanation."},{"evidence":"A fellow signaler
+      wants an observatory apprenticeship for his own reasons; that goal remains his.","source_item_ids":["story-vision"],"statement":"The
+      fellow signaler wants an observatory apprenticeship for his own reasons."},{"evidence":"I
+      want the reader to enjoy the beauty and satisfactions of craft as much as the
+      difficult crossing. I am unsure how to make the crossing feel like an attractive
+      experience in its own right without turning it into a contest or a lesson scene.","source_item_ids":["story-vision"],"statement":"The
+      author wants craft to be pleasurable in its own right and wants to avoid turning
+      the crossing into a contest or lesson."}],"proposed_developments":[{"evidence":"I
+      want the reader to enjoy the beauty and satisfactions of craft as much as the
+      difficult crossing.","source_item_ids":["story-vision"],"statement":"Let the
+      reader experience the pleasure of a precise observation and bodily response
+      before deciding whether the ferry crosses."}],"source_manifest_sha256":"d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea","supported_interpretations":[{"evidence":"I
+      want the reader to enjoy the beauty and satisfactions of craft as much as the
+      difficult crossing.","source_item_ids":["story-vision"],"statement":"The artistic
+      problem is to make attention and practiced perception rewarding before they
+      produce practical utility."},{"evidence":"A fellow signaler wants an observatory
+      apprenticeship for his own reasons; that goal remains his.","source_item_ids":["story-vision"],"statement":"The
+      fellow signaler''s apprenticeship should remain self-directed unless later author
+      deliberation establishes a meaningful relationship to the signaler''s work."}],"uncertain_inferences":[{"evidence":"She
+      can read one moving sky-current; through observation and practice she may learn
+      to distinguish overlapping currents well enough for one safe crossing.","source_item_ids":["story-vision"],"statement":"Whether
+      the learned distinction will make the crossing safe, and under which conditions
+      it could do so, remains unresolved."},{"evidence":"A finite fantasy about a
+      harbor signaler who wants to reopen one night ferry route before seasonal winds
+      close.","source_item_ids":["story-vision"],"statement":"The work''s exact length
+      and the observatory apprenticeship''s relationship to the signaler''s work remain
+      open."}]},"source_analysis_id":"analysis:fallback:d28299bdf0737f2f","source_manifest_sha256":"d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea"}'
+    fingerprint: 4f0a5473f2aa6a438003c9cbcc04011b3db5bba2b0162a49f02e23234619d652
+    selected_option: direction:2c0332b615263728
+  - milestone_id: story_identity
+    revision:
+      artifact_id: beginner:sky-signal-studio-20261216:story_identity
+      revision: 1
+    accepted_content: '{"source":"selected_discovery_candidate"}'
+    fingerprint: 7b59216a99005f6bed1e699100c8af644c254491b447654f45720cff18f5d93e
+    selected_option: null
+  - milestone_id: whole_story_structure
+    revision:
+      artifact_id: beginner:sky-signal-studio-20261216:whole_story_structure
+      revision: 1
+    accepted_content: '{"structure.escalation-pattern":"Steadily rising pressure","structure.resolution-shape":"Ambiguous
+      but earned","structure.reversal-placement":"No single major reversal"}'
+    fingerprint: 4a33948755a69fb9a8fb08c6645c171ab500aedff42e85c4e782bd90ccf9255b
+    selected_option: null
+  scene_id_map:
+    scene-01-01: scene_01_01
+  transformation:
+    id: beginner.project_accepted_continuation_to_chapter_structure
+    version: 1

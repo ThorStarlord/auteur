@@ -1,0 +1,125 @@
+{
+  "product_baseline": "e43550dd487729037269d94467b4690409a5962c",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1444,
+      "sha256": "bbd18a3ffb238ff8bae89cabcbca7cde53918b72dfa250cc57cc05b6ab69ae67"
+    },
+    {
+      "path": "chapter-01/draft_v3.meta.json",
+      "bytes": 1271,
+      "sha256": "4ce8d5997a792a3d0dd9b7c469dc9e34649cc5780cc54807931ea924b9d05691"
+    },
+    {
+      "path": "chapter-01/final.md",
+      "bytes": 12177,
+      "sha256": "1184212d776ddf322f63c507f5b99c8b266f1f8e7706f2292816d09ddc4b1125"
+    },
+    {
+      "path": "chapter-01/outline.yaml",
+      "bytes": 12409,
+      "sha256": "3043d876855a624df5f125e3594594ce939c39404aca221decf88c78f4185b64"
+    },
+    {
+      "path": "chapter-01/validation_v3.json",
+      "bytes": 528,
+      "sha256": "8bb2821920ec0820205d1ede061716518fa1c7248749566c2604a466bea16d69"
+    },
+    {
+      "path": "chapter-02/critics.request.json",
+      "bytes": 68839,
+      "sha256": "12617ddba8648d837c319a47f4e2953550f462d559e3350db845f16c1248728f"
+    },
+    {
+      "path": "chapter-02/critics.response.json",
+      "bytes": 1582,
+      "sha256": "5f6479ae8167321cb7598fc203d946fe0c1e9b08ba7aaea9abbaf8b17b142498"
+    },
+    {
+      "path": "chapter-02/draft_v1.md",
+      "bytes": 8046,
+      "sha256": "b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536"
+    },
+    {
+      "path": "chapter-02/draft_v1.meta.json",
+      "bytes": 1274,
+      "sha256": "a27ceea8717b086d6c6fd3a8451e708b61625a06e3f32ee61ff867c6efa8efa6"
+    },
+    {
+      "path": "chapter-02/generation.receipt.json",
+      "bytes": 1280,
+      "sha256": "571a1db3b31ba561124c1829ffd4f8be7795e8db72384158ee948db4eb3ead59"
+    },
+    {
+      "path": "chapter-02/generation.request.json",
+      "bytes": 25818,
+      "sha256": "aa8542a7264dabc5e03fc417f4e78d5d3a1ad449ad095459ad9ffad07ba54307"
+    },
+    {
+      "path": "chapter-02/generation.response.json",
+      "bytes": 8558,
+      "sha256": "56045e5eef050ef27bb728913d1a9e27e26506b0f1a18619fe09b3a75bb5d7d7"
+    },
+    {
+      "path": "chapter-02/outline.yaml",
+      "bytes": 7852,
+      "sha256": "820500456e70fe01b96a352a140a28bc8986cfa6e01f1d561f0481c8ff170426"
+    },
+    {
+      "path": "chapter-02/plan.candidate.yaml",
+      "bytes": 7852,
+      "sha256": "820500456e70fe01b96a352a140a28bc8986cfa6e01f1d561f0481c8ff170426"
+    },
+    {
+      "path": "chapter-02/plan.receipt.json",
+      "bytes": 1534,
+      "sha256": "8db2ff56e5156374f7d52751fad434c563c8b2da5ef7dadc8a9dabf8f2a34e22"
+    },
+    {
+      "path": "chapter-02/plan.request.json",
+      "bytes": 26590,
+      "sha256": "7f1692fc633ab9793ef9e2144605c9c83f7278af44a6f09d8d97d3b386f44492"
+    },
+    {
+      "path": "chapter-02/plan.response.json",
+      "bytes": 3579,
+      "sha256": "aad128523b146f796041522f16f703e6d1641396b545ab69e955a492d3fb8edf"
+    },
+    {
+      "path": "chapter-02/validation_v1.json",
+      "bytes": 845,
+      "sha256": "03ea583faa038e54bc251674fa466235fb267daf73f69bd03b4af2f5910b487b"
+    },
+    {
+      "path": "project/bible.json",
+      "bytes": 542,
+      "sha256": "7c52a5e03da8800024d83d7b34b96bebc99fe14e7cf03bec89deaab89dc0bce7"
+    },
+    {
+      "path": "project/blueprint.yaml",
+      "bytes": 10212,
+      "sha256": "c0b748e770d446242ce105f94552291ba106fbcf5268686e4228315ada78f0f6"
+    },
+    {
+      "path": "project/story_identity.yaml",
+      "bytes": 4903,
+      "sha256": "5287295f4f72ca3ed05938185d73f609b7a4429cefa56f8b8c65857d4231c490"
+    },
+    {
+      "path": "served-review-screenshot.png",
+      "bytes": 448954,
+      "sha256": "78888b45b804c3e3e15e8aa8c80c6de7054db46e75296019833a18626fdf693f"
+    },
+    {
+      "path": "workspace/literary-source.json",
+      "bytes": 1551,
+      "sha256": "cc64263293efb47c5a1e2e77f7b2fd86a99127907a9bcf33606672e8043ecc89"
+    },
+    {
+      "path": "workspace/session.json",
+      "bytes": 47724,
+      "sha256": "203d0162a70913bd38ffa492541ff23884d0f8237b8f678bb77211d7616f55ae"
+    }
+  ]
+}

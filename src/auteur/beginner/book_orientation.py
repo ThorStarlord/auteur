@@ -258,7 +258,14 @@ def project_book_orientation(project_root: Path, *, planned_chapters: int = 0) -
             current = min(working)
         state, target = "Working", current
         action = f"Continue Chapter {current}" if current in chapters else f"Write Chapter {current}"
-        reason = "Continue the first Chapter without a kept current draft; prior kept versions remain history."
+        if current in accepted:
+            reason = f"Revise Chapter {current} from its accepted version; earlier versions remain history."
+        elif current in working:
+            reason = f"Continue Chapter {current} from its latest working draft; earlier versions remain history."
+        elif current > 1 and accepted:
+            reason = f"Write Chapter {current} after the accepted earlier Chapters."
+        else:
+            reason = "Begin Chapter 1; no accepted Chapter is present."
     return BookOrientation(
         current_chapter=current, current_chapter_state=state,
         recent_changes=tuple(history[:5]), pending_updates=pending,

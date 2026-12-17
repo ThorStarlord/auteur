@@ -1,0 +1,24 @@
+{
+  "chapter_index": 2,
+  "draft_version": 1,
+  "status": "validated",
+  "candidate_sha256": "b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536",
+  "generation_request_id": "chapter-02-ch2-draft-native-20261217:acbb7445d5e099c6",
+  "generation_request_sha256": "acbb7445d5e099c60076fbd5426e2beb3c573d1daa20082df69053001fa9c877",
+  "generation_response_sha256": "3df1b6bbd97c3d41e7214711c544877f2865335d39e62c440078bcc7d8c32bed",
+  "generation_source_fingerprint": "6db4e736ef53d4c880bae976a7e0ed4f5292ba98f01c080d597fd4c063cc6ec4",
+  "upstream_fingerprint": "df5581fb73de077b96606b56c7e25fa8d64e11998cabda3657c620f305e65bcc",
+  "generation_backend": "host-agent",
+  "generation_runtime": "ChatGPT-hosted agent",
+  "generation_model": "GPT-6",
+  "generation_elapsed_seconds": 1.0,
+  "validation_artifact": "validation_v1.json",
+  "reviewed_candidate_sha256": "b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536",
+  "reviewed_upstream_fingerprint": "df5581fb73de077b96606b56c7e25fa8d64e11998cabda3657c620f305e65bcc",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "ChatGPT-hosted agent",
+    "model": "GPT-6",
+    "request_sha256": "504c4b34397b5597150f4ff70dd959e68850bbdc656f4f7da7ac79870020f10b"
+  }
+}
