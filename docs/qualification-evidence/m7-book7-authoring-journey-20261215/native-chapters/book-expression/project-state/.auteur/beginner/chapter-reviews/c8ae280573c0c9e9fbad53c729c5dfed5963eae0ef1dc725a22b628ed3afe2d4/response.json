@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:2:1:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c:8cb8ccd48e199d60e5c57dd4a3707a18ebea748ec9aeaebb92055550fe779b92:c8ae280573c0c9e9",
+  "candidate_id": "chapter-review:2:1:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c:8cb8ccd48e199d60e5c57dd4a3707a18ebea748ec9aeaebb92055550fe779b92",
+  "request_sha256": "c8ae280573c0c9e9fbad53c729c5dfed5963eae0ef1dc725a22b628ed3afe2d4",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings:\\n  - severity: error\\n    rule: pacing:word_count_drift_severe\\n    evidence: The working draft is 1,304 words against the seeded Chapter target of about 3,600 words (63.8% below target).\\n    requested_change: Reconsider whether the seeded Chapter target fits the accepted two-scene purpose; develop further material only if the author-approved scope warrants it.\"}, {\"critic\": \"arc\", \"text\": \"findings: []\"}, {\"critic\": \"tension\", \"text\": \"findings: []\"}, {\"critic\": \"slop\", \"text\": \"findings: []\"}, {\"critic\": \"theme\", \"text\": \"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "OpenAI coding-agent runtime",
+  "model": "UNAVAILABLE",
+  "completed_at": "2026-12-16T15:27:33.920439+00:00",
+  "elapsed_seconds": null
+}

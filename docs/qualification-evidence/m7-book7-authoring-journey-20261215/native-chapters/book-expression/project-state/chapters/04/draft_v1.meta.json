@@ -1,0 +1,23 @@
+{
+  "chapter_index": 4,
+  "draft_version": 1,
+  "status": "validated",
+  "candidate_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+  "generation_request_id": "chapter-04-book7-ch4-open-futures-draft:71585f3be03ca6cf",
+  "generation_request_sha256": "71585f3be03ca6cf17090abe0f465fbec9fe3fb0ccc1775343c3861245ea1383",
+  "generation_response_sha256": "06c849c928fb4983da2482fb2ae4c33688793ee73a337bfc5deb203e4f165129",
+  "generation_source_fingerprint": "8296dec9cd570bc533bb519a42d940043952c37a9fe3764181682318ac2ae176",
+  "upstream_fingerprint": "2195b491d46afb5de1d95e8270ab9c9f89bebeaded7d605294cd2a26154693e6",
+  "generation_backend": "host-agent",
+  "generation_runtime": "Codex",
+  "generation_model": "GPT-6",
+  "validation_artifact": "validation_v1.json",
+  "reviewed_candidate_sha256": "b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c",
+  "reviewed_upstream_fingerprint": "2195b491d46afb5de1d95e8270ab9c9f89bebeaded7d605294cd2a26154693e6",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "Codex",
+    "model": "GPT-6",
+    "request_sha256": "7e710694ceb8a561779095b74f8e35973fc1d88709be14e0f8fad2a53218a012"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "chapter_index": 3,
+  "draft_version": 1,
+  "status": "working",
+  "candidate_sha256": "25c95baeef0c651bede59230f2a7dcdcf0f3a8a627f32d4cad12db6cd1e19bf1",
+  "generation_request_id": "chapter-03-book7-chapter-3-draft:0ad9d10d9151c2d1",
+  "generation_request_sha256": "0ad9d10d9151c2d117dc220559ef2d1dd6bc4c70421c5aaea6fe4a7d373301eb",
+  "generation_response_sha256": "2198879e812edb9ab01e60f6661932fc5c8eceaa91aef7c15ec304e735bfabff",
+  "generation_source_fingerprint": "48d6aebe3e302d0e32b78e70fe11ba486720b9146361183f2665559db6eeedc7",
+  "upstream_fingerprint": "400aadc7ef0253e3e40def16d064017971d3ec83f5b19851ffff6dc8fdeb63db",
+  "generation_backend": "host-agent",
+  "generation_runtime": "OpenAI coding-agent runtime",
+  "generation_model": "UNAVAILABLE"
+}

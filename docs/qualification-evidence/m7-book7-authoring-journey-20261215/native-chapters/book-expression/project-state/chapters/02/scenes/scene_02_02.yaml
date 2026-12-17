@@ -1,0 +1,146 @@
+id: scene_02_02
+chapter_id: chapter_02
+status: draft
+narrative_position: 2
+story_time: null
+temporal_relation: null
+pov_character_id: inez
+participants:
+- inez
+goal: null
+opposition: null
+turn: null
+decision: null
+outcome: null
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Working Scene projection from the accepted Chapter-N plan. Use the accepted\
+  \ plan as bounded context; structure omitted from the plan remains open.\nkind:\
+  \ accepted_prior_chapter_plan\nsource_scene_id: scene_02_02\ncanonical_scene_id:\
+  \ scene_02_02\naccepted_plan_path: chapters/02/outline.yaml\naccepted_plan_artifact_id:\
+  \ chapter_02\naccepted_plan_revision: 1\naccepted_plan_content_hash: sha256:0f5e6f1c4fbf5359a51ef47c4caa737fb96187e4c3d85022b50119a738d5a6c7\n\
+  plan_request_id: chapter-02-plan-book7-chapter-2-plan:2f0c182a36330b99\nplan_request_sha256:\
+  \ 2f0c182a36330b99bbca4dd8d388a5129454fde498ea6c4c20549f5abb524780\nscene_plan:\n\
+  \  scene_id: scene_02_02\n  pov_character: Inez\n  location: repair table, west-window\
+  \ light\n  summary: Mara tests her saucer repair as the afternoon light shifts;\
+  \ Inez notices\n    how the same screen supports a distinct practical use without\
+  \ making Mara?s work\n    serve the inquiry.\n  key_events:\n  - Mara turns the\
+  \ saucer through direct and softened light.\n  - A small panel adjustment changes\
+  \ the seam?s visibility and dims a separate wall.\n  - Mara judges the repair by\
+  \ whether the seam holds, then leaves its long-term use\n    open.\n  - Inez records\
+  \ the light condition separately from the hinge observation.\n  character_state_changes:\
+  \ []\n  arc_advancements: []\n  estimated_tension: null\n  emotional_tone: quiet\
+  \ satisfaction beside unresolved curiosity\nstudio_source_context:\n  authority:\
+  \ selected working source and accepted working Outline interpretation;\n    not\
+  \ accepted native Chapter content\n  source_kind: source_derived_outline\n  workspace_id:\
+  \ the-light-fold\n  source_manifest_sha256: 19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62\n\
+  \  source_item_id: mara-pale-seam\n  source_title: A Softer Light\n  source_item_sha256:\
+  \ bf1a9ab00366b9a92aafdebdbd309a45d366d0e3de43acdf487788d79c9c725e\n  source_item:\n\
+  \    id: mara-pale-seam\n    kind: scene\n    title: A Softer Light\n    content:\
+  \ 'A Softer Light\n\n\n      The next afternoon, Mara came back to the room with\
+  \ the saucer wrapped in the\n      green-edged cloth.\n\n\n      It had dried overnight.\
+  \ The pale line still showed, but it no longer yielded\n      under the brush handle\
+  \ when she touched it. She held the saucer to the window\n      and turned it slowly.\
+  \ In direct sun the repair disappeared, then returned as\n      a white scratch\
+  \ whenever she tilted the blue glaze away. The screen stood between\n      the west\
+  \ windows and the repair table, folded into the same shallow zigzag Inez\n     \
+  \ had seen. Its painted river broke at the seams.\n\n\n      Mara set the saucer\
+  \ down.\n\n\n      She had thought the light would be kinder today. Instead the\
+  \ sun found the open\n      angle and struck the filled crack so cleanly that she\
+  \ could not tell whether\n      the paste sat level with the glaze or just below\
+  \ it. She moved the saucer, then\n      the folded cloth, then the small lamp. Each\
+  \ change made a different part of\n      the line vanish.\n\n\n      The screen\
+  \ was nearer.\n\n\n      She went to it and put one hand on the panel nearest the\
+  \ table. The hinge gave\n      a dry, small click. She moved the panel the width\
+  \ of her palm. The west light\n      lost its hard edge. On the saucer the crack\
+  \ showed as a narrow pale seam, continuous\n      from the rim to the blue beneath.\
+  \ On the far wall, a bar of afternoon light\n      thinned and went gray.\n\n\n\
+  \      Mara looked at the wall. There was nothing on it but the shadow of the screen''s\n\
+  \      upper rail, a dark line softened at one end. She looked back at the saucer.\n\
+  \n\n      The repair had to hold. That was all. She did not need the crack to disappear;\n\
+  \      if it vanished entirely, she would have to turn the dish through three lights\n\
+  \      to prove to herself where it was. The line was honest about what had happened\n\
+  \      and no longer the thing that made the saucer useless.\n\n\n      She took\
+  \ it up by the foot and ran one thumb beside the seam, not over it. No\n      raised\
+  \ edge. No powder. The blue glaze, worn thin at the center from years of\n     \
+  \ spoons or washing, caught the light differently on either side. She set the\n\
+  \      saucer on the cloth and waited while the room warmed around her.\n\n\n  \
+  \    A brush lay across the table. She had put it down yesterday with paste still\n\
+  \      in the bristles, and now the hairs had dried together. She tried to separate\n\
+  \      them with the corner of the cloth. One came free; two did not. The little\
+  \ failure\n      made her smile. A person could mend one thing and lose another\
+  \ to the same afternoon.\n\n\n      She would keep the brush for rough work.\n\n\
+  \n      At the hinge nearest the table, a crescent of pale wood showed through the\
+  \ blue.\n      The edge was smooth. Yesterday, from the other side of the room,\
+  \ Inez had leaned\n      toward it. Mara could not tell what had caught Inez''s\
+  \ attention. Now the mark\n      lay in the softened light, not brighter than the\
+  \ worn paint around it, only\n      easier to notice. She did not touch it. A mark\
+  \ could say where a panel had turned\n      without saying whose hand had turned\
+  \ it. It might say less than that. The screen\n      moved. Its hinges had to move\
+  \ with it.\n\n\n      Mara shifted the panel back a little. The seam on the saucer\
+  \ blurred. The thin\n      bar on the wall sharpened and reached almost to the floor.\n\
+  \n\n      She let the panel stay there for a moment, watching the line grow clear\
+  \ and\n      clear again. There was no way to make the room hold both lights at\
+  \ once. A sharper\n      beam would show one kind of work; the diffused light made\
+  \ another possible.\n      The screen did not know which one deserved the wall.\n\
+  \n\n      She turned the saucer once more. The pale fill held. Then she set it on\
+  \ the\n      table, not in the cupboard, not yet. The repair had passed the test\
+  \ of the afternoon.\n      The rest could wait until it had passed the test of use.\n\
+  \n\n      At the windows, the sun moved by less than the width of a finger. The\
+  \ screen''s\n      shadow shifted with it. Mara folded the cloth around the saucer\
+  \ and left the\n      painted river open at the seam.\n\n      '\n    scene_premise:\
+  \ On the following afternoon, Mara returns to finish a small repair\n      on a\
+  \ chipped saucer, not to prepare it for display. She needs the folding screen\n\
+  \      angled to soften the west-window glare so she can see whether the pale fill\n\
+  \      has closed the seam. The same angle dims the far wall. She chooses the light\n\
+  \      that lets an ordinary useful thing return to use, accepting a temporary cost\n\
+  \      to the room without turning Tomas?s unknown purpose into a complaint or a\
+  \ contest.\n    scene_intent: Write a quiet, concrete scene on the following afternoon,\
+  \ after\n      Inez has left the room. Mara tests the repair by turning the saucer\
+  \ through\n      the softened light, then shifts one panel just enough to make the\
+  \ seam visible;\n      the far wall dims as a material consequence. Let her practical\
+  \ skill and independent\n      satisfaction appear through her handling, not an\
+  \ explanatory speech. Treat her\n      purpose as a working author choice, not accepted\
+  \ canon. Do not bring Tomas in\n      to demonstrate his purpose, do not decide\
+  \ who moved the panels before, and do\n      not force the neighbors to collaborate.\
+  \ The existing opening remains intact.\n      An old hinge or pigment trace may\
+  \ be noticed as an unresolved physical detail\n      only if it arises naturally;\
+  \ do not make it decisive evidence yet. Preserve\n      a spare, intimate register\
+  \ and leave the screen?s future arrangement open.\n    scene_reader_experience:\
+  \ Quiet satisfaction in a practiced repair; a material,\n      non-moral cost as\
+  \ the softened light blurs a different activity across the room.\n    quick_draft_session_id:\
+  \ quick-20261215T192529799957Z-30826aeb\n    group: Story Realization\n    architecture_role:\
+  \ null\n    proposal_origin:\n      request_sha: e3b9c1ce730af89c5ffca34f50f3ad0a6a852e89306fe4feeafc44819c56b590\n\
+  \      source_ref: realization/elements/mara-in-diffused-light\n      source_kind:\
+  \ realization_element\n      focus_id: mara-in-diffused-light\n      architecture_request_sha:\
+  \ 6c431daf4834a2341643a28329e3f4b1d0c61c18013e11dfe4d2bd8bd87ea047\n      architecture_refs:\n\
+  \      - mara-purpose\n      - screen-engine\n      - open-futures\n      stale_at_adoption:\
+  \ false\n    intention_status: null\n  source_evidence: The repair had passed the\
+  \ test of the afternoon. The rest could\n    wait until it had passed the test of\
+  \ use.\n  source_interpretation: The source closes the afternoon test while leaving\
+  \ future\n    use undecided.\n  source_uncertainties:\n  - Long-term durability\
+  \ is not established.\n  proposed_developments:\n  - Later use may test the seam\
+  \ naturally without converting Mara?s work into a clue\n    service.\n  outline_chapter:\n\
+  \    chapter_index: 2\n    role: A seam passes one test\n    purpose: Mara tests\
+  \ her repair in afternoon light and decides that the seam holds\n      for now,\
+  \ while its life in continued use remains open.\n    advancing_threads:\n    - Mara?s\
+  \ repair practice\n    character_pressure: Mara chooses what counts as a successful\
+  \ repair on her own\n      terms, without being recruited into Inez?s investigation.\
+  \ Preserve this character?s\n      work as worthwhile even if the inquiry learns\
+  \ nothing from it.\n    setup:\n    - Preserve Mara?s independent repair purpose.\n\
+  \    payoff: []\n    reader_after: The changed angle has a practical consequence,\
+  \ and Mara?s repair\n      is worthwhile in its own right.\n    source_cartographer_outline:\
+  \ null\n    source_heading: null\n    source_item_id: mara-pale-seam\n    source_section_sha256:\
+  \ null\n    source_evidence: The repair had passed the test of the afternoon. The\
+  \ rest could\n      wait until it had passed the test of use.\n    source_interpretation:\
+  \ The source closes the afternoon test while leaving future\n      use undecided.\n\
+  \    source_uncertainties:\n    - Long-term durability is not established.\n   \
+  \ proposed_developments:\n    - Later use may test the seam naturally without converting\
+  \ Mara?s work into a\n      clue service.\n  accepted_inputs_fingerprint: c15ee5e065c05b1c83e7baf84a327934b69e911a073ab3576513a0f635cf2f76\n\
+  projection:\n  id: beginner.project_accepted_chapter_n_plan_to_scene_realization\n\
+  \  version: 1\n  authority: working_projection\n  unmodeled_fields_remain_open:\
+  \ true"
+tags: []

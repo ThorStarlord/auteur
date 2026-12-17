@@ -1,0 +1,11 @@
+{
+  "status": "awaiting_host_agent",
+  "command_id": "book7-chapter-3-tomas-realization-revision-v2",
+  "chapter_index": 3,
+  "candidate_id": "chapter-03-book7-chapter-3-tomas-realization-revision-v2",
+  "source_fingerprint": "9f766df69e7f400a599574d51c50a1e924a237826133c7f37fadf30b39ac5718",
+  "request_id": "chapter-03-book7-chapter-3-tomas-realization-revision-v2:925a002a78c55e1a",
+  "request_sha256": "925a002a78c55e1adf2f69c742812f3546bd1ee3d2c9eb09916ae06080566e0b",
+  "artistic_goal": "Revise draft v1 against this Chapter’s accepted plan and exact current prose. Develop Tomas’s private paper-bird craft as an intrinsically attractive, modest accomplishment: the perceived shadow briefly banks, rather than merely meeting the painted branch. Keep Inez’s point of view bounded and do not turn Tomas into evidence, a demonstrator, or a collaborator in her inquiry. Resolve the continuity noted by the independent reader with the smallest warranted time/location cue and a clear account of where Mara’s saucer is; do not invent a new consequential event. Resolve the contradiction where Inez decides not to record Tomas’s craft and then records it: preserve her privacy-respecting choice and do not make his practice a clue. Keep satisfactory v1 prose where it serves these aims. Do not expand to the scaffold word target merely to meet it. The selected working Studio Tomas possibility is from realization request realization-96fe1025d2f70f1d2be3ff82:1d755c6238fe214e with request SHA 1d755c6238fe214e9f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71; use it as an author-selected working possibility, not established source history or accepted canon.",
+  "revision_draft_version": 1
+}
