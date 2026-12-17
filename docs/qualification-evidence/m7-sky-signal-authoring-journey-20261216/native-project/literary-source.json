@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "canvas_id": "sky-signal-studio-20261216",
+  "canvas_revision": 6,
+  "canvas_sha256": "ea6789a84730a7873f96f74f4f908f71228839d0a9e9e24b4516a8726333de40",
+  "scope": "book",
+  "items": [
+    {
+      "item_id": "story-vision",
+      "canvas_item": {
+        "id": "story-vision",
+        "kind": "note",
+        "title": "Story Vision",
+        "content": "A finite fantasy about a harbor signaler who wants to reopen one night ferry route before seasonal winds close. She can read one moving sky-current; through observation and practice she may learn to distinguish overlapping currents well enough for one safe crossing. The living sky should remain larger than any explanation. The crossing matters to people who live along the route. A fellow signaler wants an observatory apprenticeship for his own reasons; that goal remains his. I want the reader to enjoy the beauty and satisfactions of craft as much as the difficult crossing. I am unsure how to make the crossing feel like an attractive experience in its own right without turning it into a contest or a lesson scene.\nGenre packs: fantasy@0.2.0",
+        "scene_premise": "",
+        "scene_intent": "",
+        "quick_draft_session_id": "",
+        "group": "",
+        "architecture_role": null,
+        "proposal_origin": null,
+        "intention_status": null
+      },
+      "content_sha256": "ed7ba1d937ddf55b48f9741d10c6f54dd4ace3e17c84d3a118c1afbd2fd82070"
+    }
+  ],
+  "manifest_sha256": "d3b735354e93c88c5874d7aa69a42bbd7488bffc4f40f6e382dfa160690540ea"
+}

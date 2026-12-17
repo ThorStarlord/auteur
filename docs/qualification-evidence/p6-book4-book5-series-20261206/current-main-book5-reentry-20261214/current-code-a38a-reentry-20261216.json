@@ -1,0 +1,80 @@
+{
+  "record_type": "current_product_code_book_reentry_recomposition_and_export",
+  "recorded_at": "2026-12-16",
+  "workspace_head": "245db199e56a99d2a9d3bf76ca6061ed349fbd51",
+  "canonical_main": "3ddd1c27efb1c9982a2273944b9e0779abdf28a5",
+  "product_code_baseline": "a38a8a229c361942f8253185b9ddee0bb3cd3f7a",
+  "product_code_tree_sha1": "12140a602b06b82856c2af27659b1f4608f2bd14",
+  "runtime": {
+    "python": "3.14.3",
+    "import_path": "H:\\GithubRepositories\\auteur\\.worktrees\\m6-evidence-reconcile-20261216\\src\\auteur\\__init__.py",
+    "source_tests_and_packaging_match_product_code_baseline": true
+  },
+  "retained_project": {
+    "path": "docs/qualification-evidence/p6-book4-book5-series-20261206/book5-project",
+    "git_tree_sha1": "99d1a1652d8268debd1465d62423664457210d08",
+    "project_title": "Before the Strip Turns",
+    "identity_sha256": "51385e0edf6c8e3b8fcb2bf311ab55b05bba28a1afa69442b762fa64d9f11e22",
+    "blueprint_sha256": "b35b8023de2154b96c8f6793b123cf4161904f7a408197bfbe7a98ab7fffd9d6",
+    "accepted_chapters": [
+      "chapter_01:expression_v001",
+      "chapter_02:expression_v001",
+      "chapter_03:expression_v001"
+    ],
+    "accepted_scenes": 6,
+    "accepted_book_expression": "book_01:accepted_v002",
+    "book_acceptance_id": "book_acceptance_6e6bc0c68704c178205a694db879224b",
+    "book_completion_id": "book_completion_00c3a8c44c9ba03c31dc2267c8735e65",
+    "editorial_decision": {
+      "candidate_id": "book_candidate_36bb67e50a74a7fe275af226e6b7fef6",
+      "change": "Before the Strip Turns -> A Count for This Week",
+      "reason": "Simulated author selects A Count for This Week because the reveal turns on the count interval; accepted Book Direction and Story Identity stay unchanged.",
+      "accepted_chapter_content_changed": false
+    }
+  },
+  "current_source_exercise": {
+    "project_copies": [
+      ".tmp/book5-current-a38a",
+      ".tmp/book5-compose-a38a"
+    ],
+    "initial_status": {
+      "identity": "present",
+      "blueprint": "present",
+      "planned_chapters": 3,
+      "accepted_chapters": 3,
+      "book_reconciliation": "completed",
+      "book_expression": "accepted (rev 2)",
+      "stale_narrative_artifacts": 0,
+      "workflow_blockers": 0,
+      "publication": "stale: retained HTML only"
+    },
+    "current_book_composition": {
+      "command": "python -m auteur.cli expression compose-book <copy> --chapter chapter_01 --chapter chapter_02 --chapter chapter_03 --title 'A Count for This Week'",
+      "candidate_id": "book_01:expression_v002",
+      "lifecycle": "working candidate; no new acceptance recorded",
+      "candidate_content_sha256": "b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a",
+      "retained_accepted_book_content_sha256": "b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a",
+      "exact_content_match": true
+    },
+    "current_publication": {
+      "command": "python -m auteur.cli publish --project <copy> --format html,epub --output-dir <copy>/exports-current-a38a",
+      "snapshot_id": "pub_167cecc76cc658fb",
+      "html": {
+        "sha256": "5c09915611189954c4c856b519d975cfd4d85a1dad0ef25dcefac8d3340906f0",
+        "bytes": 11615
+      },
+      "epub": {
+        "sha256": "ba79e739c9aff7e44d2ab7545ce851908869452a8f39b7109a7b5071f37a7552",
+        "bytes": 14295
+      },
+      "fresh_process_status": "all workflow stages complete; no stale items or blockers",
+      "fresh_process_workflow_status": "all stages complete; no errors"
+    },
+    "diagnostics": {
+      "structure_errors": 0,
+      "structure_advisory_warnings": 8,
+      "existing_pydantic_schema_warning": true
+    }
+  },
+  "claim_ceiling": "Current product code reopened the complete accepted three-Chapter Project, recognized its Book acceptance and reconciliation completion, recomposed a fresh working candidate exactly matching the accepted Book, and regenerated HTML/EPUB. The earlier explicit Chapter and Book decisions are retained source history; this run did not recreate those decisions or re-run critics, and it did not accept the new working candidate. This is local disposable-project evidence, not served-browser, human-usability, release-qualification, or M6 evidence by itself."
+}

@@ -1,0 +1,45 @@
+{
+  "request_sha256": "763f3cec808613f6a6e3d4ea1526eb38654048b538968b8e6bf54f3203146d51",
+  "source_sha256": "084660c862383f5543ec8b6c7f13072a1476111fcf1996cdbcd1c1d02522547b",
+  "candidate": {
+    "schema_version": 1,
+    "summary": "Two rival ways to make the route attractive: pleasure in reading the currents before committing, or embodied attention while the signaler makes one bounded passage. They differ in where the reader experiences craft and what remains uncertain; neither resolves the apprenticeship question or proves safety.",
+    "elements": [
+      {
+        "id": "interval_crossing",
+        "kind": "scene",
+        "title": "The interval crossing",
+        "description": "Before any vessel moves, the signaler studies the fixed harbor lamp through her signal-glass. A broad pale bend and quick dark pulses briefly separate as she adjusts the glass by small degrees. The pleasure is in noticing a distinction she could not make before and feeling her hand answer precisely. She records only the interval visible under these conditions; the sky remains unexplained, and the route decision remains open. This keeps the crossing?s attraction in observation and craft, but delays its bodily experience.",
+        "scope": "scene",
+        "architecture_refs": [
+          "craft",
+          "crossing_experience",
+          "wonder",
+          "living_sky"
+        ],
+        "anchor_refs": []
+      },
+      {
+        "id": "passage_in_motion",
+        "kind": "scene",
+        "title": "A passage held in motion",
+        "description": "As a working alternative, the signaler makes one particular passage herself. The currents are not a pattern to master: their changing pressure and the boat?s small shifts make her reading provisional at every moment. Her attention to a brief alignment gives the movement its own sensory pleasure, while a change in conditions could still undo it. The scene?s attraction comes from acting within an uncertain interval rather than observing it from shore. It gives the route a lived experience, but risks implying a safety or skill threshold the conception has not established. The fellow signaler?s apprenticeship is not involved.",
+        "scope": "scene",
+        "architecture_refs": [
+          "craft",
+          "crossing_experience",
+          "wonder",
+          "route",
+          "living_sky"
+        ],
+        "anchor_refs": []
+      }
+    ],
+    "links": [],
+    "architecture_feedback": [],
+    "open_questions": [
+      "Does the work want the reader to enjoy the exactness of a reading before action, or the signaler?s embodied attention during a passage? The first protects uncertainty but may defer the crossing?s felt attraction; the second offers movement but risks overstating what the reading can guarantee.",
+      "These are rival working possibilities, not a required sequence. The independent apprenticeship remains valuable without connecting to either scene."
+    ]
+  }
+}

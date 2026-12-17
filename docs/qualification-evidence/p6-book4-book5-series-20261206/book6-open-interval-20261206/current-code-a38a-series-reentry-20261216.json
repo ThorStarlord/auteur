@@ -1,0 +1,55 @@
+{
+  "record_type": "current_product_code_series_book_reentry",
+  "recorded_at": "2026-12-16",
+  "workspace_head": "51e57493385df2e42fb5263f0e8dce91934e2e8c",
+  "canonical_main": "3ddd1c27efb1c9982a2273944b9e0779abdf28a5",
+  "product_code_baseline": "a38a8a229c361942f8253185b9ddee0bb3cd3f7a",
+  "product_code_tree_sha1": "12140a602b06b82856c2af27659b1f4608f2bd14",
+  "retained_series_project": {
+    "path": "docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/series-project",
+    "git_tree_sha1": "b2bb3a7625b3cc3119f9c0873c1d5124f2d5edda",
+    "series_title": "Rooms in Common",
+    "ongoing_series": true,
+    "accepted_books": [3, 4, 5, 6],
+    "source_receipts_current": {
+      "book_3": "sha256:22e3614c9d96b29398bd6e9ccd544067b57842deceef0b80e709034768c82667",
+      "book_4": "sha256:861f894959a59b1610e27c17532c126d442b2f9be4108f9cae33744ef7892441",
+      "book_5": "sha256:b951670c61ef4533bb768d1489774c7b602a272928189ab202fb586275ba9f8a",
+      "book_6": "sha256:032ca6688b103ffc427b3553d8bdcd77bc1508d4f8b830169daf5c8ed8a6f46e"
+    }
+  },
+  "subsequent_book_accomplishment": {
+    "book_number": 6,
+    "title": "The Open Interval",
+    "accepted_book_expression": "book_01:accepted_v002",
+    "book_acceptance_id": "book_acceptance_8dd9571d251fa02f8280435d93ee6234",
+    "accepted_series_direction": true,
+    "accepted_series_outcome": "realization-bundle-rooms-in-common-book-6-open-interval-v3",
+    "distinct_attraction": "A fair, privacy-preserving mystery distinguishes an uncovered interval from a separate later invitation, completing the current rota arc without ending the ongoing Series.",
+    "character_development": {
+      "Inez": "Moves from verifying a time window before seeking identity toward treating the record's limits as sufficient evidence.",
+      "Nessa": "Moves from a provisional uncertain total to a public record separating uncovered intervals from open invitations.",
+      "Ren": "A prior date-checking favor becomes a shared-record practice rather than a recurring personal duty."
+    },
+    "accepted_outcome_transitions": [
+      "The copy distinguishes the ended offer, uncovered interval, and later invitation.",
+      "Ren confirms one posted date when asked; no standing check is established.",
+      "Dates establish coverage without exposing the resident's identity or reason."
+    ]
+  },
+  "current_source_exercise": {
+    "disposable_copy": ".tmp/book6-series-current-a38a",
+    "commands": [
+      "python -m auteur.cli series journey accepted-facts <copy> --book 6 --detail",
+      "python -m auteur.cli series journey map <copy> --book 6 --detail",
+      "python -m auteur.cli series journey accepted-facts <copy> --book 7 --detail"
+    ],
+    "observations": [
+      "Current Book 6 Map identifies accepted Book 5 facts as active constraints and distinguishes older Book 3/4 facts as dormant or superseded.",
+      "Current accepted-facts --book 7 recovers Book 6's accepted source receipt as current, alongside Books 3-5 receipts.",
+      "No Book 7 intent, proposal, or acceptance was created."
+    ],
+    "focus_boundary": "A Book Focus requires an explicit bounded decision seed. No new seed was introduced for this read-only re-entry."
+  },
+  "claim_ceiling": "The retained P6 author-mediated Book 6 development from accepted Books 3-5, together with the current-code re-entry of accepted Books 3-6 and current Book 5-to-6 Map, demonstrates the bounded C9 subsequent-Book observation. Book 6 has an accepted direction and outcome, distinct attraction, independent character trajectories, and a transformed prior relationship; the accepted Series remains ongoing. This does not demonstrate Book 7 planning, browser/human usability, arbitrary Series scale, M5 qualification, M6 completion, or release qualification."
+}

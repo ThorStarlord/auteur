@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "realization-de3e425a679fc58efde0bc0b:f912a0ee006287d6",
+  "candidate_id": "realization-de3e425a679fc58efde0bc0b",
+  "request_sha256": "f912a0ee006287d65c7a1f7b5cd15354d181f431569097a90bc2654de3934272",
+  "text": "{\"schema_version\": 1, \"summary\": \"A provisional craft scene makes the crossing attractive through a brief, exact reading of overlapping currents and the pleasure of acting within what can be read. It does not turn the fellow signaler into a helper or make the crossing proof of mastery.\", \"elements\": [{\"id\": \"interval_crossing\", \"kind\": \"scene\", \"title\": \"The interval crossing\", \"description\": \"At the approach to the harbor route, the signaler watches two moving currents alter the reflection around a fixed harbor light: one passes as a broad pale bend, the other interrupts it in short dark pulses. She adjusts the signal-glass by small degrees, not to name either current completely but to find an interval in which the visible cues agree long enough to guide one crossing. The work is pleasurable in its own right: each adjustment changes what the water and light disclose, and her hand learns a precise response before she can explain the whole sky. She commits the route only for that bounded interval. The crossing remains uncertain beyond the conditions she observed; no general rule or mastery is proved. The scene can remain worthwhile if no resident needs the passage that night. The fellow signaler is absent from this decision; his apprenticeship continues on its own terms.\", \"scope\": \"scene\", \"architecture_refs\": [\"craft\", \"crossing_experience\", \"wonder\", \"living_sky\"], \"anchor_refs\": []}], \"links\": [], \"architecture_feedback\": [], \"open_questions\": [\"Is the pleasure best carried by the signaler making the crossing herself, by watching another vessel follow her reading, or by the act of reading before any vessel moves? Keep these as materially different options for author deliberation; none is established by this proposal.\"]}",
+  "backend": "host-agent",
+  "runtime": "codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-16T21:43:57.656928+00:00",
+  "elapsed_seconds": null
+}
