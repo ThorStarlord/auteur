@@ -1,8 +1,8 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-16 (P01-P50 integrated; canonical main `3ddd1c27efb1c9982a2273944b9e0779abdf28a5`; product-code tree `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`; M6 remains open)
+**Last reconciled:** 2026-12-16 (P01-P50 integrated; canonical main `c59c97853c1f720d0f775a7d38ced954b86858f1`; product-code baseline `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `3ddd1c27efb1c9982a2273944b9e0779abdf28a5`; PR #809's Book reconciliation correction and later evidence records are included. Product-code tree remains `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`.
+**Main reviewed for this reconciliation:** `c59c97853c1f720d0f775a7d38ced954b86858f1`; PRs #809, #816, and #817 and their later evidence records are included. Product-code baseline is `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`.
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
@@ -10,7 +10,7 @@ Short operational handoff only; history belongs in Git, PRs, issues, qualificati
 
 ## Current handoff - 2026-12-16
 
-Canonical main is `3ddd1c27efb1c9982a2273944b9e0779abdf28a5`; the integrated product-code tree is `a38a8a229c361942f8253185b9ddee0bb3cd3f7a`. PR #809 corrects Book reconciliation so independent edits in multiple Chapters route through their Chapter owners while a detected moved paragraph remains unresolved. Its focused tests passed 33/33; Ruff and diff checks passed, and independent review found no blocker. No hosted CI or release qualification was initiated.
+Canonical main is `c59c97853c1f720d0f775a7d38ced954b86858f1`; the integrated product-code baseline is `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`. PR #809 corrects Book reconciliation so independent edits in multiple Chapters route through their Chapter owners while a detected moved paragraph remains unresolved. Its focused tests passed 33/33; Ruff and diff checks passed, and independent review found no blocker. PR #816 preserves the bounded four-Chapter Book 7 punctuation correction and Book Expression v003 export journey. PR #817 reconciles the fresh served-API re-entry evidence and current C1-C12 baseline. These are local evidence and documentation increments; no hosted CI or release qualification was initiated.
 
 The retained Book 7 Tomas request identity was reconciled: request `1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160`, candidate `realization-96fe1025d2f70f1d2be3ff82`, and response envelope match the persisted latest request. The superseded Inez response remains valid only for its own older request and is refused against Tomas's current pointer; no response was relabeled. No separate rejected envelope was retained. The exact dependency comparison and the independent recommendation to keep Tomas's scene as separate working Studio material are in the [Tomas continuation record](docs/qualification-evidence/m7-book7-authoring-journey-20261215/tomas-continuation.md).
 
@@ -22,7 +22,7 @@ C3 contextual knowledge is now demonstrated by complementary retained work: the 
 
 C9 now has a bounded subsequent-Book accomplishment in the retained P6 *Rooms in Common* Series: accepted Book 6, *The Open Interval*, develops from accepted Books 3-5, gives Inez, Nessa, and Ren independent development, and turns Ren's earlier date-checking favor into a shared-record practice. A current product-code replay recovered accepted Books 3-6 and showed Book 5 facts active for Book 6 while older facts were dormant or superseded; querying Book 7 recovered Book 6's current source without creating any Book 7 intention. Exact commands, source receipts, observations, and claim limits are in the [Book 6 current-code re-entry record](docs/qualification-evidence/p6-book4-book5-series-20261206/book6-open-interval-20261206/current-code-a38a-series-reentry-20261216.json). This supports bounded C9; it does not establish served-browser experience, arbitrary Series scale, M5 qualification, or M6 completion.
 
-**M6 remains open.** The historical `58f76b1e` candidate is not an ancestor of current main; its completion claim is not transferred. The Book 7 exercise advances native multi-Chapter construction, review, acceptance, reconciliation, re-entry, and local HTML/EPUB export, but it did not record Book reconciliation completion or contain a consequential artistic revision. It was a local owner-mediated journey, not a served browser walkthrough, human usability study, release qualification, or proof of M6. The prior C1-C12 evidence remains bounded to its recorded baseline; see the updated reconciliation in the product roadmap.
+**M6 remains open.** The historical `58f76b1e` candidate is not an ancestor of current main; its completion claim is not transferred. The Book 7 exercise advances native multi-Chapter construction, review, acceptance, Book Expression, fresh re-entry, and local HTML/EPUB export, but the punctuation changes were not a consequential artistic revision. PR #817's served API re-entry is current-code evidence. The served-browser observation remains on the earlier #769 code tree because later changes touched the browser app and server; no current-code browser or human-usability claim is made. See the [current C1-C12 reconciliation](docs/product/auteur-product-convergence-roadmap.md).
 
 ## 2026-12-15 Chapter freshness, source continuity, and artistic development
 
