@@ -655,7 +655,7 @@ She wanted to walk that line. She wanted to know how the first rest would feel u
 
 ### Working scene: The first rest
 
-**Status:** provisional working prose for the first bounded placement test, not approval of the full route or accepted Series history. It realizes the prepared rest and repeated placement proposed in the existing plan; later construction and formal route approval remain open.
+**Status:** provisional working prose for the first bounded placement test, not approval of the full route or accepted Series history. It realizes the prepared rest and repeated placement proposed in the existing plan; later construction and formal route approval remain open. The Sevi letter and Iria's small lateral correction are new working interpretations, not accepted Series history.
 
 The first section was short enough that Iria could see both prepared anchor pairs from the shelf.
 
@@ -671,15 +671,20 @@ For a moment she kept her hands where they were. The section held without them.
 
 The lines went slack. They drew them free, looked over the anchors and the section, then carried them to the next prepared pair. Tovan marked the pause on his survey sheet. He measured the distance from the rest to the new lift, not the whole span.
 
+The letter from Sevi had come with the week's supplies. The Orchard Bridge had carried its second harvest. Iria read the sentence twice and tucked the note away. She had once needed Sevi's chart to understand what a changing line could do. Now she felt the difference through her hands.
+
 Iria looked along the route. The next anchor was not the destination. It was simply where the work could begin again.
 
-She took the second lift. The section rose from its rest and moved forward under a shorter reach. At the next mark she lowered it, and the support accepted it. Oran checked the seat once more. No one called it a passage yet.
+She took the second lift. The section rose from its rest and moved forward under a shorter reach. The section drifted a finger's width off the mark for the second rest. Iria shifted the balance between the lines, then reversed the difference before it passed the mark. It stopped above the prepared support. She had made the correction before she thought to name the six positions. She lowered the section onto that support, and it accepted the weight. Oran checked the seat once more. No one called it a passage yet.
 
 Tovan had turned his sheet toward the gorge. He was comparing the two placements with the line toward the tunnels, making a note about where the survey would need another reading. Oran stayed by the joint, tracing its edge with his eyes. Iria's attention went past both of them, to the next pair of anchors waiting above the shelf.
 
 The route did not cross the gorge in one motion. It offered a place to stop, inspect the work, and choose the next lift. Iria had wanted to know how the first rest would feel under a load. Now she wanted to learn what the next one would let her see.
 
 The section remained on its supports while they checked the placements. Beyond it, the gorge kept its own shape.
+
+**Developmental consequence:** Sevi's second-harvest note keeps the Orchard Bridge present without drawing her away from her own work. Iria's small correction shows the sideways lesson as practiced repertoire; the prepared rest remains a separate placement method. Both details are provisional and do not establish accepted Book IV history.
+
 ### Working scene: The high way through
 
 **Status:** provisional working prose, not accepted fiction or established Series history. This realizes the planned first walk through the three tunnels and the completed passage. It provisionally places the new passage beyond the third, upper tunnel; that geographic relationship remains a working Structure proposal, not an accepted decision. The plateau remains an open destination, not a discovered settlement or promised reward.
