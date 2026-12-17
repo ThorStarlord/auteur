@@ -440,6 +440,28 @@ details summary {
   padding: 0.75rem;
 }
 
+.identity-mapping-review {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-left: 4px solid #b38234;
+  border-radius: 0 8px 8px 0;
+  background: #fbf7ee;
+}
+
+.identity-mapping-review h3,
+.identity-mapping-difference h4 {
+  margin-top: 0;
+}
+
+.identity-mapping-difference {
+  padding: 0.65rem 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.identity-mapping-difference p {
+  margin: 0.3rem 0;
+}
+
 
 /* Human-walkthrough follow-up: make stage completion and the next safe action
  * visually unmistakable without relying on color alone. */
