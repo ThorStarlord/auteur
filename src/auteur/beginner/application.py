@@ -1030,15 +1030,27 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError("command_id must be a non-empty path-safe identifier")
         session = self.session_store.load()
         self._check_version(session, expected_session_version)
-        if (
-            session.discovery_recommendation is None
-            or session.discovery_recommendation.status is not DiscoveryRecommendationStatus.UNAVAILABLE
+        active = self._journey.get("active_revision")
+        revision_discovery = (
+            isinstance(active, dict)
+            and active.get("target_stage") == DecisionStage.STORY_IDENTITY.value
+        )
+        recommendation = self._active_discovery_recommendation(session)
+        if revision_discovery:
+            if recommendation is not None and recommendation.status is not DiscoveryRecommendationStatus.UNAVAILABLE:
+                raise BeginnerWorkspaceError(
+                    "revision Discovery is available only before a working recommendation is prepared"
+                )
+        elif (
+            recommendation is None
+            or recommendation.status is not DiscoveryRecommendationStatus.UNAVAILABLE
         ):
             raise BeginnerWorkspaceError(
                 "host-agent source Discovery is available only while the current source recommendation is unavailable"
             )
-        analysis = session.architecture_analysis
-        if analysis is None or analysis.stale or not self._analysis_is_current(session):
+        analysis = self._active_architecture_analysis(session)
+        premise = self._active_premise(session)
+        if analysis is None or analysis.stale or not self._analysis_value_is_current(session, analysis, premise):
             raise BeginnerWorkspaceError(
                 "architecture analysis is stale; reanalyze before preparing source Discovery"
             )
@@ -1053,10 +1065,10 @@ class BeginnerWorkspaceApplication:
             workspace_id=self.workspace_id,
             command_id=command_id,
             expected_session_version=expected_session_version,
-            premise=session.premise,
+            premise=premise,
             analysis=analysis,
             source=source,
-            composition=session.working_composition,
+            composition=self._active_working_composition(session),
             guidance_genre=session.guidance_genre,
         )
         base = self.session_store.session_path.parent / "discovery" / "host_agent"
@@ -1147,8 +1159,11 @@ class BeginnerWorkspaceApplication:
             )
             raise BeginnerWorkspaceError(str(exc)) from exc
 
+        stale_response_path = request_folder / "stale_response.json"
         if request.role != "beginner_source_grounded_discovery":
             raise BeginnerWorkspaceError("the latest request is not a source-grounded Discovery request")
+        if stale_response_path.is_file():
+            raise BeginnerConcurrencyError("host-agent response was already refused as stale")
         settings = request.settings
         if (
             settings.get("workspace_id") != self.workspace_id
@@ -1158,14 +1173,21 @@ class BeginnerWorkspaceApplication:
             raise BeginnerConcurrencyError("host-agent response belongs to a superseded Discovery request")
 
         session = self.session_store.load()
+        active = self._journey.get("active_revision")
+        revision_discovery = (
+            isinstance(active, dict)
+            and active.get("target_stage") == DecisionStage.STORY_IDENTITY.value
+        )
         if session.session_version not in {
             expected_session_version,
             expected_session_version + 1,
         }:
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise BeginnerConcurrencyError("Project changed after source Discovery was prepared")
-        analysis = session.architecture_analysis
-        if analysis is None or analysis.stale or not self._analysis_is_current(session):
+        analysis = self._active_architecture_analysis(session)
+        premise = self._active_premise(session)
+        composition = self._active_working_composition(session)
+        if analysis is None or analysis.stale or not self._analysis_value_is_current(session, analysis, premise):
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise BeginnerConcurrencyError("architecture analysis changed after source Discovery was prepared")
         try:
@@ -1177,7 +1199,7 @@ class BeginnerWorkspaceApplication:
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise BeginnerConcurrencyError("saved literary source is no longer available")
         basis = discovery_basis_fingerprint(
-            analysis, session.working_composition, session.guidance_genre, source.manifest_sha256
+            analysis, composition, session.guidance_genre, source.manifest_sha256
         )
         if (
             source.manifest_sha256 != settings.get("source_manifest_sha256")
@@ -1192,7 +1214,7 @@ class BeginnerWorkspaceApplication:
                 response_text=response.text,
                 analysis=analysis,
                 source=source,
-                composition=session.working_composition,
+                composition=composition,
                 guidance_genre=session.guidance_genre,
             )
         except (TypeError, ValueError) as exc:
@@ -1201,7 +1223,7 @@ class BeginnerWorkspaceApplication:
                 json.dumps({"response": response.model_dump(), "rejection": str(exc)}, ensure_ascii=False, indent=2) + "\n",
             )
             raise BeginnerWorkspaceError(str(exc)) from exc
-        prior = session.discovery_recommendation
+        prior = self._active_discovery_recommendation(session)
         if prior is not None and prior.status is DiscoveryRecommendationStatus.UNAVAILABLE:
             recommendation = recommendation.model_copy(
                 update={"supersedes_recommendation_id": prior.recommendation_id}
@@ -1211,13 +1233,20 @@ class BeginnerWorkspaceApplication:
             "request_sha256": request.request_sha256,
             "source_manifest_sha256": source.manifest_sha256,
             "discovery_basis_fingerprint": basis,
-            "recommendation_id": recommendation.recommendation_id,
             "expected_session_version": expected_session_version,
         }
         response_digest = hashlib.sha256(
             json.dumps(response.model_dump(), sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         ).hexdigest()
         operation_intent["response_sha256"] = response_digest
+        try:
+            prior_receipt = self.receipt_store.load(command_id)
+        except BeginnerPersistenceError:
+            prior_receipt = None
+        if prior_receipt is not None and prior_receipt.status == "in_progress" and prior_receipt.operation_intent != operation_intent:
+            raise BeginnerWorkspaceError(
+                f"operation intent conflict for source Discovery command: {command_id}"
+            )
         acquisition = self.receipt_store.begin(
             command_id,
             command_type="create_workspace",
@@ -1226,11 +1255,44 @@ class BeginnerWorkspaceApplication:
         if acquisition.outcome == "completed_replay":
             return self.projection()
         if acquisition.outcome == "existing_in_progress":
+            if acquisition.operation_intent != operation_intent:
+                raise BeginnerWorkspaceError(
+                    f"operation intent conflict for source Discovery command: {command_id}"
+                )
+            active_recommendation = self._active_discovery_recommendation(session)
             if (
-                session.discovery_recommendation is not None
-                and session.discovery_recommendation.recommendation_id == recommendation.recommendation_id
+                active_recommendation is not None
+                and active_recommendation.recommendation_id == recommendation.recommendation_id
+                and session.session_version in {expected_session_version, expected_session_version + 1}
+            ):
+                if session.session_version == expected_session_version:
+                    self.session_store.update(expected_session_version, lambda current: current)
+                write_host_agent_response(request_folder / "response.json", response)
+                _atomic_write(
+                    request_folder / "result.json",
+                    json.dumps(recommendation.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
+                )
+                self.receipt_store.recover_complete(
+                    command_id,
+                    command_type="create_workspace",
+                    operation_intent=operation_intent,
+                    result=cast(JsonValue, {"kind": "host_agent_source_discovery", "data": {"recommendation_id": recommendation.recommendation_id}}),
+                )
+                return self.projection()
+            if (
+                revision_discovery
+                and active_recommendation is None
                 and session.session_version == expected_session_version + 1
             ):
+                assert isinstance(active, dict)
+                active["discovery_recommendation"] = recommendation.model_dump(mode="json")
+                self._journey["active_revision"] = active
+                self._save_journey()
+                write_host_agent_response(request_folder / "response.json", response)
+                _atomic_write(
+                    request_folder / "result.json",
+                    json.dumps(recommendation.model_dump(mode="json"), ensure_ascii=False, indent=2) + "\n",
+                )
                 self.receipt_store.recover_complete(
                     command_id,
                     command_type="create_workspace",
@@ -1242,14 +1304,25 @@ class BeginnerWorkspaceApplication:
         if session.session_version != expected_session_version:
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise BeginnerConcurrencyError("Project changed after source Discovery was prepared")
-        if prior is None or prior.status is not DiscoveryRecommendationStatus.UNAVAILABLE:
+        if revision_discovery:
+            if prior is not None and prior.status is not DiscoveryRecommendationStatus.UNAVAILABLE:
+                _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
+                raise BeginnerConcurrencyError("another Discovery result superseded this request")
+        elif prior is None or prior.status is not DiscoveryRecommendationStatus.UNAVAILABLE:
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise BeginnerConcurrencyError("another Discovery result superseded this request")
         try:
-            self.session_store.update(
-                expected_session_version,
-                lambda current: current.model_copy(update={"discovery_recommendation": recommendation}),
-            )
+            if revision_discovery:
+                assert isinstance(active, dict)
+                self.session_store.update(expected_session_version, lambda current: current)
+                active["discovery_recommendation"] = recommendation.model_dump(mode="json")
+                self._journey["active_revision"] = active
+                self._save_journey()
+            else:
+                self.session_store.update(
+                    expected_session_version,
+                    lambda current: current.model_copy(update={"discovery_recommendation": recommendation}),
+                )
         except BeginnerConcurrencyError:
             _atomic_write(request_folder / "stale_response.json", json.dumps(response.model_dump(), ensure_ascii=False, indent=2) + "\n")
             raise
@@ -2106,17 +2179,42 @@ class BeginnerWorkspaceApplication:
         command_id: str,
     ) -> WorkspaceProjection:
         """Select one current Discovery direction without crossing the Identity boundary."""
-        acquisition = self.receipt_store.begin(command_id, command_type="create_workspace")
-        if acquisition.outcome == "completed_replay":
-            return self.projection()
-        if acquisition.outcome != "owner_claim":
-            raise BeginnerWorkspaceError(f"command already in progress: {command_id}")
-
         session = self.session_store.load()
-        self._check_version(session, expected_session_version)
-        recommendation = session.discovery_recommendation
+        active = self._journey.get("active_revision")
+        revision_discovery = (
+            isinstance(active, dict)
+            and active.get("target_stage") == DecisionStage.STORY_IDENTITY.value
+        )
+        in_progress = None
+        try:
+            in_progress = self.receipt_store.load(command_id)
+        except BeginnerPersistenceError:
+            pass
+        if in_progress is None or in_progress.status != "in_progress":
+            self._check_version(session, expected_session_version)
+        elif not revision_discovery or session.session_version not in {
+            expected_session_version,
+            expected_session_version + 1,
+        }:
+            raise BeginnerConcurrencyError("Project changed during Story Direction selection")
+        recommendation = self._active_discovery_recommendation(session)
         if recommendation is None or recommendation.status is DiscoveryRecommendationStatus.UNAVAILABLE:
             raise BeginnerWorkspaceError("no current rich Discovery direction is available")
+        analysis = self._active_architecture_analysis(session)
+        premise = self._active_premise(session)
+        if (
+            analysis is None
+            or recommendation.source_analysis_id != analysis.analysis_id
+            or not self._analysis_value_is_current(session, analysis, premise)
+        ):
+            raise BeginnerWorkspaceError("cannot select a direction from stale narrative interpretation")
+        if recommendation.source_basis_fingerprint != discovery_basis_fingerprint(
+            analysis,
+            self._active_working_composition(session),
+            session.guidance_genre,
+            self._current_source_digest(),
+        ):
+            raise BeginnerWorkspaceError("Discovery recommendation is stale; regenerate it before selection")
         current_source = load_literary_source(
             self.session_store.workspace_root, self.workspace_id
         )
@@ -2127,13 +2225,58 @@ class BeginnerWorkspaceApplication:
         except KeyError as exc:
             raise BeginnerWorkspaceError(f"unknown Discovery direction: {direction_id}") from exc
 
-        updated = recommendation.model_copy(update={"selected_direction_id": direction_id})
-        self.session_store.update(
-            expected_session_version,
-            lambda current: current.model_copy(
-                update={"discovery_recommendation": updated}
-            ),
+        operation_intent: JsonObject = {
+            "operation": "select_story_direction",
+            "direction_id": direction_id,
+            "recommendation_id": recommendation.recommendation_id,
+            "revision_id": active.get("revision_id") if revision_discovery and isinstance(active, dict) else None,
+            "expected_session_version": expected_session_version,
+        }
+        acquisition = self.receipt_store.begin(
+            command_id,
+            command_type="create_workspace",
+            operation_intent=operation_intent,
         )
+        if acquisition.outcome == "completed_replay":
+            return self.projection()
+        if acquisition.outcome == "existing_in_progress":
+            if acquisition.operation_intent != operation_intent:
+                raise BeginnerWorkspaceError(f"operation intent conflict for selection command: {command_id}")
+            if revision_discovery:
+                if recommendation.selected_direction_id != direction_id:
+                    assert isinstance(active, dict)
+                    active["discovery_recommendation"] = recommendation.model_copy(
+                        update={"selected_direction_id": direction_id}
+                    ).model_dump(mode="json")
+                    self._journey["active_revision"] = active
+                    self._save_journey()
+                if session.session_version == expected_session_version:
+                    session = self.session_store.update(expected_session_version, lambda current: current)
+                self.receipt_store.recover_complete(
+                    command_id,
+                    command_type="create_workspace",
+                    operation_intent=operation_intent,
+                    result=cast(JsonValue, {"kind": "story_direction_selection", "direction_id": direction_id}),
+                )
+                return self.projection()
+            raise BeginnerWorkspaceError(f"command already in progress: {command_id}")
+        if acquisition.outcome != "owner_claim":
+            raise BeginnerWorkspaceError(f"command already in progress: {command_id}")
+
+        updated = recommendation.model_copy(update={"selected_direction_id": direction_id})
+        if revision_discovery:
+            assert isinstance(active, dict)
+            self.session_store.update(expected_session_version, lambda current: current)
+            active["discovery_recommendation"] = updated.model_dump(mode="json")
+            self._journey["active_revision"] = active
+            self._save_journey()
+        else:
+            self.session_store.update(
+                expected_session_version,
+                lambda current: current.model_copy(
+                    update={"discovery_recommendation": updated}
+                ),
+            )
         if (
             recommendation.recommended_direction_id is not None
             and direction_id != recommendation.recommended_direction_id
@@ -3753,19 +3896,272 @@ class BeginnerWorkspaceApplication:
         workspace_id: str | None = None,
         command: MutationCommand | None = None,
     ) -> AcceptResult:
-        """Accept the exploratory direction revision as the new canonical record."""
+        """Accept the selected exploratory direction as a new session milestone."""
         expected, resolved_command_id, payload = self._envelope_args(
             command=command,
             workspace_id=workspace_id,
             expected_session_version=expected_session_version,
             command_id=command_id,
         )
-        return self._accept_milestone(
-            DecisionStage.DISCOVER,
-            revision_id=self._required_revision_id(revision_id, payload),
-            expected_session_version=expected,
-            command_id=resolved_command_id,
+        resolved_revision_id = self._required_revision_id(revision_id, payload)
+        if resolved_command_id is None or not resolved_command_id:
+            raise BeginnerWorkspaceError("command_id is required for revised direction acceptance")
+        replayed = self._replay_accept(resolved_command_id)
+        if replayed is not None:
+            return replayed
+
+        session = self.session_store.load()
+        try:
+            in_progress = self.receipt_store.load(resolved_command_id)
+        except BeginnerPersistenceError:
+            in_progress = None
+        if in_progress is not None and in_progress.status == "in_progress":
+            intent = in_progress.operation_intent or {}
+            committed = next(
+                (
+                    ref for ref in reversed(session.accepted_milestones)
+                    if ref.milestone_id == "story_direction"
+                    and ref.fingerprint == intent.get("fingerprint")
+                    and ref.selected_option == intent.get("direction_id")
+                ),
+                None,
+            )
+            if committed is not None:
+                active = self._journey.get("active_revision")
+                if isinstance(active, dict) and active.get("revision_id") == intent.get("revision_id"):
+                    self._journey["active_revision"] = None
+                    self._journey["cursor_override"] = None
+                    self._journey["reviews_open"] = [
+                        name for name in (self._journey.get("reviews_open") or [])
+                        if name != DecisionStage.DISCOVER.value
+                    ]
+                    log = list(self._journey.get("acceptance_log") or [])
+                    if not any(
+                        isinstance(entry, dict) and entry.get("command_id") == resolved_command_id
+                        for entry in log
+                    ):
+                        log.append({
+                            "milestone": "story_direction",
+                            "revision": committed.revision.revision,
+                            "fingerprint": committed.fingerprint,
+                            "command_id": resolved_command_id,
+                            "direction_id": committed.selected_option,
+                        })
+                        self._journey["acceptance_log"] = log
+                    self._save_journey()
+                accepted_content = json.loads(committed.accepted_content)
+                reference = {
+                    "artifact_id": committed.revision.artifact_id,
+                    "milestone": committed.milestone_id,
+                    "revision": committed.revision.revision,
+                    "fingerprint": committed.fingerprint,
+                    "direction_id": committed.selected_option,
+                    "source_analysis_id": accepted_content.get("source_analysis_id"),
+                }
+                result = AcceptResult(
+                    stage=DecisionStage.DISCOVER,
+                    accepted=True,
+                    revision=committed.revision.revision,
+                    result_reference=reference,
+                    session_version=session.session_version,
+                )
+                self.receipt_store.recover_complete(
+                    resolved_command_id,
+                    command_type="create_workspace",
+                    operation_intent=in_progress.operation_intent,
+                    result=cast(JsonValue, _freeze_accept(result)),
+                    domain_result_reference=cast(JsonObject, reference),
+                )
+                return result
+        self._check_version(session, expected)
+        active = self._journey.get("active_revision")
+        if (
+            not isinstance(active, dict)
+            or active.get("revision_id") != resolved_revision_id
+            or active.get("target_stage") != DecisionStage.STORY_IDENTITY.value
+        ):
+            raise BeginnerWorkspaceError(f"no active Story Direction revision to accept: {resolved_revision_id}")
+        recommendation = self._active_discovery_recommendation(session)
+        if recommendation is None or recommendation.status is DiscoveryRecommendationStatus.UNAVAILABLE:
+            raise BeginnerWorkspaceError("complete revised Story Discovery before accepting its direction")
+        if recommendation.selected_direction_id is None:
+            raise BeginnerWorkspaceError("select a Story Discovery direction before accepting its revision")
+        if DecisionStage.DISCOVER.value not in (self._journey.get("reviews_open") or []):
+            raise BeginnerWorkspaceError("open a Story Direction review before accepting its revision")
+
+        analysis = self._active_architecture_analysis(session)
+        premise = self._active_premise(session)
+        composition = self._active_working_composition(session)
+        if analysis is None or analysis.stale or not self._analysis_value_is_current(session, analysis, premise):
+            raise BeginnerWorkspaceError("cannot accept a direction from stale narrative interpretation")
+        if recommendation.source_analysis_id != analysis.analysis_id:
+            raise BeginnerWorkspaceError("Discovery recommendation does not match the current interpretation")
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerWorkspaceError("the saved literary source could not be verified") from exc
+        source_digest = source.manifest_sha256 if source is not None else None
+        basis = discovery_basis_fingerprint(
+            analysis, composition, session.guidance_genre, source_digest
         )
+        if recommendation.source_basis_fingerprint != basis:
+            raise BeginnerWorkspaceError("Discovery recommendation is stale; regenerate it before acceptance")
+        if source is not None:
+            self._validate_source_reading(recommendation, source)
+        try:
+            direction = recommendation.direction(recommendation.selected_direction_id)
+        except KeyError as exc:
+            raise BeginnerWorkspaceError("selected Story Discovery direction is no longer available") from exc
+
+        content = json.dumps(
+            {
+                "direction_id": direction.direction_id,
+                "source_analysis_id": analysis.analysis_id,
+                "source_manifest_sha256": source_digest,
+                "literary_source_reading": (
+                    recommendation.literary_source_reading.model_dump(mode="json")
+                    if recommendation.literary_source_reading is not None else None
+                ),
+                "identity_candidate": direction.identity_candidate.model_dump(mode="json"),
+            },
+            sort_keys=True,
+            separators=(",", ":"),
+            ensure_ascii=False,
+        )
+        fingerprint = hashlib.sha256(content.encode("utf-8")).hexdigest()
+        prior = next(
+            (ref for ref in reversed(session.accepted_milestones) if ref.milestone_id == "story_direction"),
+            None,
+        )
+        if prior is None:
+            raise BeginnerWorkspaceError("there is no accepted Story Direction to revise")
+        if prior.fingerprint == fingerprint:
+            raise BeginnerWorkspaceError(f"revision {resolved_revision_id} has no Story Direction divergence to accept")
+        revision = sum(
+            1 for ref in session.accepted_milestones if ref.milestone_id == "story_direction"
+        ) + 1
+        target = _milestone_target(self.workspace_id, "story_direction")
+        reference = {
+            "artifact_id": target,
+            "milestone": "story_direction",
+            "revision": revision,
+            "fingerprint": fingerprint,
+            "direction_id": direction.direction_id,
+            "source_analysis_id": analysis.analysis_id,
+        }
+        result = AcceptResult(
+            stage=DecisionStage.DISCOVER,
+            accepted=True,
+            revision=revision,
+            result_reference=reference,
+            session_version=expected + 1,
+        )
+
+        operation_intent: JsonObject = {
+            "operation": "accept_revised_story_direction",
+            "revision_id": resolved_revision_id,
+            "direction_id": direction.direction_id,
+            "fingerprint": fingerprint,
+            "expected_session_version": expected,
+        }
+        acquisition = None
+        if in_progress is not None and in_progress.status == "in_progress":
+            if in_progress.operation_intent != operation_intent:
+                raise BeginnerWorkspaceError(
+                    f"operation intent conflict for revised direction command: {resolved_command_id}"
+                )
+        else:
+            acquisition = self.receipt_store.begin(
+                resolved_command_id,
+                command_type="create_workspace",
+                operation_intent=operation_intent,
+            )
+            if acquisition.outcome == "completed_replay":
+                thawed = self._thaw_accept_record(acquisition.result)
+                if thawed is not None:
+                    return thawed
+                raise BeginnerWorkspaceError(f"command receipt mismatch for accept: {resolved_command_id}")
+            if acquisition.outcome != "owner_claim":
+                raise BeginnerWorkspaceError(f"command already in progress: {resolved_command_id}")
+
+        new_ref = AcceptedMilestoneReference(
+            milestone_id="story_direction",
+            revision=RevisionRef(artifact_id=target, revision=revision),
+            accepted_content=content,
+            fingerprint=fingerprint,
+            selected_option=direction.direction_id,
+        )
+
+        def mutate(current: SessionEnvelope) -> SessionEnvelope:
+            stages = dict(current.stages)
+            stages[DecisionStage.DISCOVER] = stages[DecisionStage.DISCOVER].model_copy(
+                update={"lifecycle": LifecycleStatus.COMPLETE}
+            )
+            if any(ref.milestone_id == "story_identity" for ref in current.accepted_milestones):
+                stages[DecisionStage.STORY_IDENTITY] = stages[DecisionStage.STORY_IDENTITY].model_copy(
+                    update={"lifecycle": LifecycleStatus.WORKING}
+                )
+            if any(ref.milestone_id == "whole_story_structure" for ref in current.accepted_milestones):
+                stages[DecisionStage.STORY_STRUCTURE] = stages[DecisionStage.STORY_STRUCTURE].model_copy(
+                    update={"lifecycle": LifecycleStatus.WORKING}
+                )
+            return current.model_copy(
+                update={
+                    "premise": premise,
+                    "architecture_analysis": analysis,
+                    "working_composition": composition,
+                    "discovery_recommendation": recommendation,
+                    "accepted_milestones": [*current.accepted_milestones, new_ref],
+                    "stages": stages,
+                }
+            )
+
+        saved = self.session_store.update(expected, mutate)
+        acceptance_log = list(self._journey.get("acceptance_log") or [])
+        acceptance_log.append(
+            {
+                "milestone": "story_direction",
+                "revision": revision,
+                "fingerprint": fingerprint,
+                "command_id": resolved_command_id,
+                "direction_id": direction.direction_id,
+            }
+        )
+        self._journey["acceptance_log"] = acceptance_log
+        self._journey["active_revision"] = None
+        self._journey["cursor_override"] = None
+        self._journey["reviews_open"] = [
+            name for name in (self._journey.get("reviews_open") or [])
+            if name != DecisionStage.DISCOVER.value
+        ]
+        self._journey["basis_digest"] = self._acceptance_basis(
+            is_revision=True,
+            milestone_id="story_direction",
+            revision=revision,
+        )
+        self._save_journey()
+        result = AcceptResult(
+            stage=DecisionStage.DISCOVER,
+            accepted=True,
+            revision=revision,
+            result_reference=reference,
+            session_version=saved.session_version,
+        )
+        if acquisition is None:
+            self.receipt_store.recover_complete(
+                resolved_command_id,
+                command_type="create_workspace",
+                operation_intent=operation_intent,
+                result=cast(JsonValue, _freeze_accept(result)),
+                domain_result_reference=cast(JsonObject, reference),
+            )
+        else:
+            self.receipt_store.complete(
+                acquisition,
+                cast(JsonValue, _freeze_accept(result)),
+                domain_result_reference=cast(JsonObject, reference),
+            )
+        return result
 
     def accept_revised_story_identity(
         self,
@@ -4638,9 +5034,33 @@ class BeginnerWorkspaceApplication:
     def projection(self, *, focus_card_id: str | None = None) -> WorkspaceProjection:
         """Render every surface from the same session/domain snapshot."""
         session = self.session_store.load()
+        active = self._journey.get("active_revision") or {}
+        if isinstance(active, dict):
+            revision_updates: dict[str, Any] = {}
+            if isinstance(active.get("premise"), str):
+                revision_updates["premise"] = active["premise"]
+            if active.get("architecture_analysis") is not None:
+                revision_updates["architecture_analysis"] = NarrativeArchitectureAnalysis.model_validate_json(
+                    json.dumps(active["architecture_analysis"])
+                )
+            if active.get("working_composition") is not None:
+                revision_updates["working_composition"] = WorkingComposition.model_validate_json(
+                    json.dumps(active["working_composition"])
+                )
+            if "discovery_recommendation" in active:
+                recommendation = active.get("discovery_recommendation")
+                if recommendation is None:
+                    revision_updates["discovery_recommendation"] = None
+                else:
+                    from .discovery_models import DiscoveryRecommendation
+
+                    revision_updates["discovery_recommendation"] = DiscoveryRecommendation.model_validate_json(
+                        json.dumps(recommendation)
+                    )
+            if revision_updates:
+                session = session.model_copy(update=revision_updates)
         inventory = self._inventory_for(session)
         answers = dict(self._journey.get("answers") or {})
-        active = self._journey.get("active_revision") or {}
         exploratory = dict(active.get("overlay") or {})
         tensions = tuple(self._tension_view(raw) for raw in (dict(self._journey.get("tensions") or {}).values()))
         reviews_open = {self._coerce_stage(name) for name in (self._journey.get("reviews_open") or [])}
@@ -5039,6 +5459,24 @@ class BeginnerWorkspaceApplication:
         if isinstance(active, dict) and isinstance(active.get("premise"), str):
             return str(active["premise"])
         return session.premise
+
+    def _active_discovery_recommendation(self, session: SessionEnvelope):
+        active = self._journey.get("active_revision")
+        if isinstance(active, dict) and "discovery_recommendation" in active:
+            value = active.get("discovery_recommendation")
+            if value is None:
+                return None
+            from .discovery_models import DiscoveryRecommendation
+
+            return DiscoveryRecommendation.model_validate_json(json.dumps(value))
+        return session.discovery_recommendation
+
+    def _current_source_digest(self) -> str | None:
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerWorkspaceError("the saved literary source could not be verified") from exc
+        return source.manifest_sha256 if source is not None else None
 
     def _active_architecture_analysis(
         self,
