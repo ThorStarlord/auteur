@@ -844,7 +844,7 @@ def _render(
     if not isinstance(author_context, dict):
         raise ValueError("Chapter-N contextual plan is missing author_context")
     if literary_source is not None:
-        from .literary_formalization import LiterarySourceManifest
+        from .literary_formalization import LiterarySourceManifest, source_chapter_sections
 
         try:
             manifest = LiterarySourceManifest.model_validate_json(
@@ -852,6 +852,55 @@ def _render(
             )
         except ValueError as exc:
             raise ValueError(f"working Studio source snapshot is invalid: {exc}") from exc
+        source_context = (planning_outline or {}).get("studio_source_context")
+        selected_items = list(manifest.items)
+        if isinstance(source_context, dict):
+            if source_context.get("source_manifest_sha256") != manifest.manifest_sha256:
+                raise ValueError("Chapter source context does not match the selected literary source snapshot")
+            references = source_context.get("selected_sources")
+            if not isinstance(references, list) or not references:
+                raise ValueError("source-bound Chapter planning is missing its selected source references")
+            manifest_items = {item.item_id: item for item in manifest.items}
+            selected_items = []
+            chapter_sections = source_chapter_sections(manifest)
+            for reference in references:
+                if not isinstance(reference, dict):
+                    raise ValueError("Chapter source reference is invalid")
+                item_id = reference.get("source_item_id")
+                item = manifest_items.get(item_id) if isinstance(item_id, str) else None
+                if item is None:
+                    raise ValueError("Chapter source reference is outside the selected source snapshot")
+                evidence = reference.get("source_evidence")
+                if not isinstance(evidence, str) or evidence not in item.canvas_item.content:
+                    raise ValueError("Chapter source evidence is no longer present in the selected source snapshot")
+                section_digest = reference.get("source_section_sha256")
+                if section_digest is not None:
+                    matches = [
+                        section
+                        for alignment, section in chapter_sections
+                        if alignment.source_item_id == item_id
+                        and alignment.source_heading == reference.get("source_heading")
+                        and alignment.source_section_sha256 == section_digest
+                    ]
+                    if len(matches) != 1 or evidence not in matches[0]:
+                        raise ValueError("Chapter source division no longer matches its reviewed Outline")
+                    canvas_item = item.canvas_item.model_dump(mode="json")
+                    canvas_item["content"] = matches[0]
+                    source_item = {
+                        **canvas_item,
+                        "content_sha256": hashlib.sha256(matches[0].encode("utf-8")).hexdigest(),
+                    }
+                else:
+                    source_item = item.canvas_item.model_dump(mode="json")
+                    source_item["content_sha256"] = item.content_sha256
+                selected_items.append((item_id, item.content_sha256, source_item))
+            if not selected_items:
+                raise ValueError("Chapter source references do not identify selected source material")
+        else:
+            selected_items = [
+                (item.item_id, item.content_sha256, {**item.canvas_item.model_dump(mode="json"), "content_sha256": item.content_sha256})
+                for item in manifest.items
+            ]
         author_context = {
             **author_context,
             "working_literary_source": {
@@ -862,12 +911,14 @@ def _render(
                 "manifest_sha256": manifest.manifest_sha256,
                 "selected_items": [
                     {
-                        "item_id": item.item_id,
-                        "content_sha256": item.content_sha256,
-                        "source_item": item.canvas_item.model_dump(mode="json"),
+                        "item_id": item_id,
+                        "content_sha256": content_sha256,
+                        "excerpt_content_sha256": source_item["content_sha256"],
+                        "source_item": source_item,
                     }
-                    for item in manifest.items
+                    for item_id, content_sha256, source_item in selected_items
                 ],
+                **({"chapter_source_context": source_context} if isinstance(source_context, dict) else {}),
             },
         }
     if not (root / "blueprint.yaml").is_file():

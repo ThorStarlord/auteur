@@ -178,6 +178,15 @@ def _outline_output(manifest):
                 source_item_id="room-at-four",
                 source_evidence="May I look at the hinge?",
                 source_interpretation="The request begins an inquiry without naming a responsible person.",
+                source_cartographer_outline={
+                    "scenes": [
+                        {
+                            "scene_id": "scene-01-01",
+                            "summary": "Inez asks to examine the hinge.",
+                            "key_events": ["She asks before touching the screen."],
+                        }
+                    ]
+                },
             ),
             OutlineChapter(
                 chapter_index=2,
@@ -232,6 +241,70 @@ def test_host_agent_source_outline_is_bound_revisable_and_resumable(tmp_path):
     resumed = BeginnerWorkspaceApplication(tmp_path, "book7-outline").projection()
     assert resumed.continuation.outline_proposal == projection.continuation.outline_proposal
     assert not resumed.continuation.outline_accepted
+
+
+def test_source_derived_chapter_plan_and_draft_keep_only_its_exact_source(tmp_path):
+    app, manifest = _ready_app(tmp_path)
+    handoff = app.prepare_host_agent_source_outline(
+        expected_session_version=app.projection().session_version,
+        command_id="prepare-chapter-source-outline",
+    )
+    request = load_host_agent_request(tmp_path / handoff["request_path"])
+    response = build_host_agent_response(request, _outline_output(manifest).model_dump_json()).model_dump()
+    projection = app.complete_host_agent_source_outline(
+        expected_session_version=handoff["expected_session_version"],
+        command_id="complete-chapter-source-outline",
+        response_payload=response,
+    )
+    projection = app.accept_outline(
+        expected_session_version=projection.session_version,
+        command_id="accept-chapter-source-outline",
+    )
+    projection = app.propose_chapter_plan(
+        expected_session_version=projection.session_version,
+        command_id="propose-source-chapter-plan",
+    )
+    projection = app.accept_chapter_plan(
+        expected_session_version=projection.session_version,
+        command_id="accept-source-chapter-plan",
+    )
+    projection = app.propose_scene_plans(
+        expected_session_version=projection.session_version,
+        command_id="propose-source-scene-plan",
+    )
+    scene = projection.continuation.scene_plans[0]
+    assert scene.source_manifest_sha256 == manifest.manifest_sha256
+    assert scene.source_item_id == "room-at-four"
+    assert scene.source_cartographer_scene is not None
+    assert scene.source_cartographer_scene["summary"] == "Inez asks to examine the hinge."
+    assert scene.source_evidence == "May I look at the hinge?"
+    assert scene.source_interpretation == "The request begins an inquiry without naming a responsible person."
+    assert "prior story assumption" not in scene.entry_state
+    assert "The order and cause" not in scene.entry_state
+
+    projection = app.accept_scene_plans(
+        expected_session_version=projection.session_version,
+        command_id="accept-source-scene-plan",
+    )
+    projection = app.prepare_draft_handoff(
+        expected_session_version=projection.session_version,
+        command_id="prepare-source-draft-handoff",
+    )
+    projection = app.seed_blueprint(
+        expected_session_version=projection.session_version,
+        command_id="seed-source-blueprint",
+    )
+    prepared = app.prepare_host_agent_chapter_drafting(
+        expected_session_version=projection.session_version,
+        command_id="prepare-source-chapter-draft",
+    )
+    draft_request = load_host_agent_request(prepared.request_path)
+    assert manifest.manifest_sha256 in draft_request.user
+    assert "room-at-four" in draft_request.user
+    assert "May I look at the hinge?" in draft_request.user
+    assert '"excerpt_content_sha256"' in draft_request.user
+    assert "A Softer Light" not in draft_request.user
+    assert "Mara tests the repair in changing light." not in draft_request.user
 
 
 def test_host_agent_source_outline_prepare_retry_recovers_exact_packet(tmp_path):

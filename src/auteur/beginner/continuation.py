@@ -93,6 +93,14 @@ class ScenePlan(BaseModel):
     ending_state: str = Field(min_length=1)
     continuity_constraints: tuple[str, ...] = ()
     source_cartographer_scene: dict[str, Any] | None = None
+    source_manifest_sha256: str | None = None
+    source_item_id: str | None = None
+    source_section_sha256: str | None = None
+    source_heading: str | None = None
+    source_evidence: str | None = None
+    source_interpretation: str | None = None
+    source_uncertainties: tuple[str, ...] = ()
+    proposed_developments: tuple[str, ...] = ()
 
 
 class DraftHandoff(BaseModel):

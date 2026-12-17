@@ -552,10 +552,53 @@ def propose_scene_plans(current: ContinuationState | None) -> ContinuationState:
                         *current.outline_proposal.structure_constraints,
                     ),
                     source_cartographer_scene=dict(raw_scene),
+                    source_manifest_sha256=current.outline_proposal.source_manifest_sha256,
+                    source_item_id=outline_chapter.source_item_id,
+                    source_section_sha256=outline_chapter.source_section_sha256,
+                    source_heading=outline_chapter.source_heading,
+                    source_evidence=outline_chapter.source_evidence,
+                    source_interpretation=outline_chapter.source_interpretation,
+                    source_uncertainties=outline_chapter.source_uncertainties,
+                    proposed_developments=outline_chapter.proposed_developments,
                 )
             )
         if scene_plans:
             return current.model_copy(update={"scene_plans": tuple(scene_plans)})
+    if (
+        outline_chapter.source_item_id
+        and outline_chapter.source_evidence
+        and outline_chapter.source_interpretation
+        and current.outline_proposal.source_manifest_sha256
+    ):
+        source_context = (
+            f"Selected source {outline_chapter.source_item_id}: "
+            f"{outline_chapter.source_interpretation}"
+        )
+        scene = ScenePlan(
+            scene_id="scene-01-01",
+            purpose=outline_chapter.purpose,
+            pov="protagonist",
+            key_events=tuple(dict.fromkeys((*outline_chapter.setup, *outline_chapter.payoff))),
+            entry_state=source_context,
+            immediate_goal=(outline_chapter.payoff[0] if outline_chapter.payoff else outline_chapter.purpose),
+            conflict=outline_chapter.character_pressure,
+            important_change=outline_chapter.purpose,
+            ending_state=(outline_chapter.payoff[-1] if outline_chapter.payoff else outline_chapter.reader_after),
+            continuity_constraints=(
+                "Preserve accepted Story Identity and Structure commitments.",
+                *current.outline_proposal.structure_constraints,
+                *outline_chapter.source_uncertainties,
+            ),
+            source_manifest_sha256=current.outline_proposal.source_manifest_sha256,
+            source_item_id=outline_chapter.source_item_id,
+            source_section_sha256=outline_chapter.source_section_sha256,
+            source_heading=outline_chapter.source_heading,
+            source_evidence=outline_chapter.source_evidence,
+            source_interpretation=outline_chapter.source_interpretation,
+            source_uncertainties=outline_chapter.source_uncertainties,
+            proposed_developments=outline_chapter.proposed_developments,
+        )
+        return current.model_copy(update={"scene_plans": (scene,)})
     scene = ScenePlan(
         scene_id="scene-01-01",
         purpose=plan.what_changes,
