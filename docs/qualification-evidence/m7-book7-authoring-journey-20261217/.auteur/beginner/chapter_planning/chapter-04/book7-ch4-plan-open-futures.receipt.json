@@ -1,0 +1,30 @@
+{
+  "status": "accepted",
+  "chapter_index": 4,
+  "command_id": "book7-ch4-plan-open-futures",
+  "workspace_id": "the-light-fold",
+  "candidate_id": "book7-ch4-plan-open-futures",
+  "request_id": "chapter-04-plan-book7-ch4-plan-open-futures:8edf152596769dce",
+  "request_sha256": "8edf152596769dceb8b1277fdcec1f3199752abcd7a36398e1ba2a3c4d0234f5",
+  "source_fingerprint": "e1e134c99c064cd1a5ea811b8b29cdec27a39719c534afbcfe679b4be3b36a22",
+  "accepted_chapter_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "accepted_expression_refs": [
+    "chapters/01/final.md",
+    "chapters/02/final.md",
+    "chapters/03/final.md"
+  ],
+  "request_path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.request.json",
+  "response_path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.response.json",
+  "candidate_path": ".auteur/beginner/chapter_planning/chapter-04/book7-ch4-plan-open-futures.candidate.yaml",
+  "candidate_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661",
+  "response_sha256": "460c1d3fcd7e1a1a7f167eb7a6e96ab1274745be4dca6db9afd590ff5bf3d5d1",
+  "acceptance_command_id": "accept-book7-ch4-plan-open-futures",
+  "accepted_artifact_id": "chapter_04",
+  "accepted_revision": 1,
+  "accepted_artifact_content_hash": "sha256:88db22c79345fb2e646807c60bdadea3693bf42f0964fbfa6b5d7c0bcedaa4ae",
+  "accepted_content_sha256": "d371770acfd1c6091713d7524580e6c5bce6c5216f84cbe46f6efd327ec98661"
+}

@@ -1,0 +1,32 @@
+artifact_id: chapter_05:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: replaced
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_05
+  revision: 1
+  content_hash: sha256:7ca544c7600ba3d59a5371b0ae258b86ad7fc5829453d3177cf3aaa096a756c1
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/05/final.md
+  exists: true
+  content_hash: sha256:609c89906e3ffed87b75c1a91578e44a1dbca613aa23c1abc9d53dd89f5c441d
+  sha256: 609c89906e3ffed87b75c1a91578e44a1dbca613aa23c1abc9d53dd89f5c441d
+  title: null
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_05
+  kind: accepted_chapter_prose
+content_hash: sha256:609c89906e3ffed87b75c1a91578e44a1dbca613aa23c1abc9d53dd89f5c441d
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-17T14:07:43.177243+00:00'
+accepted_by: simulated-author

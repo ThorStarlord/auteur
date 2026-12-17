@@ -1,0 +1,24 @@
+{
+  "chapter_index": 3,
+  "draft_version": 2,
+  "status": "validated",
+  "candidate_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
+  "generation_request_id": "chapter-03-book7-ch3-tomas-revision-v2-agent:c1194cff47da8eb5",
+  "generation_request_sha256": "c1194cff47da8eb5418256f3060e2ff3173518463ecb16d2127620efd31f2081",
+  "generation_response_sha256": "a8c37630135add6581800dbd9fa32c17c0965b140fda15e3fa14f3ee545e0dfb",
+  "generation_source_fingerprint": "a1b2acd3e6901c4f0199ae54c798f272609ebdbfc2e030e2ea1ac18f630de182",
+  "upstream_fingerprint": "400aadc7ef0253e3e40def16d064017971d3ec83f5b19851ffff6dc8fdeb63db",
+  "generation_backend": "host-agent",
+  "generation_runtime": "Codex",
+  "generation_model": "GPT-6",
+  "generation_revision_draft_version": 1,
+  "validation_artifact": "validation_v2.json",
+  "reviewed_candidate_sha256": "da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60",
+  "reviewed_upstream_fingerprint": "400aadc7ef0253e3e40def16d064017971d3ec83f5b19851ffff6dc8fdeb63db",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "Codex",
+    "model": "GPT-6",
+    "request_sha256": "eb7976101f34a1eb1a6117850f5d467efb0b6739a91e81101692f78ba4000011"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "chapter_index": 5,
+  "iteration": 3,
+  "findings": [
+    {
+      "critic": "theme",
+      "severity": "warning",
+      "rule": "theme:motif_absent",
+      "evidence": "The prose stays with the paper wing's tactile spring and does not include a listed motif such as a shadow or touch the screen's changed arrangement.",
+      "requested_change": "Add one small, concrete image that echoes a listed motif while keeping Tomas's craft independent of Inez's inquiry."
+    }
+  ],
+  "passed": true
+}

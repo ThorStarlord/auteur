@@ -1,0 +1,32 @@
+artifact_id: chapter_01:expression_v001
+artifact_type: expression_chapter
+revision: 1
+lifecycle: accepted
+authority: derived
+review_state: none
+source_chapter:
+  artifact_id: chapter_01
+  revision: 1
+  content_hash: sha256:260ecb02b8352d77fbc979c5bfb26984834c1acf11aa9fffd2d6788aeead7e7a
+source_mode: accepted_chapter_prose
+source_chapter_prose:
+  path: chapters/01/final.md
+  exists: true
+  content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+  sha256: 7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+  title: '# The Light Behind the Fold'
+source_scenes: []
+transitions: []
+transition_source_hash: null
+source_order: []
+section_map:
+- section_id: chapter_01
+  kind: accepted_chapter_prose
+content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+transformation:
+  id: expression.adopt_accepted_chapter_prose
+  version: 1
+  executor: deterministic
+validation_findings: []
+accepted_at: '2026-12-17T14:07:33.715689+00:00'
+accepted_by: simulated-author

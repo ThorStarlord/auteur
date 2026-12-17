@@ -1,0 +1,14 @@
+{
+  "chapter_index": 5,
+  "iteration": 5,
+  "findings": [
+    {
+      "critic": "theme",
+      "severity": "warning",
+      "rule": "theme:motif_absent",
+      "evidence": "The prose stays with the paper wing's tactile spring and includes no listed motif, such as a shadow.",
+      "requested_change": "Add one small, concrete image of a shadow from the paper wing without reopening Inez's completed inquiry."
+    }
+  ],
+  "passed": true
+}

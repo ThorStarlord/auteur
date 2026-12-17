@@ -1,0 +1,196 @@
+scope: chapter
+chapter_index: 3
+chapter_summary: Tomas pursues an exact shadow meeting on his own terms; Inez shares
+  the room without turning the experiment into evidence or recruiting him into her
+  inquiry.
+scenes:
+- scene_id: scene_03_01
+  pov_character: Inez
+  location: common room, north wall
+  summary: Inez comes to record the screen from a third position and notices Tomas
+    arranging paper and light nearby; she makes space without interrupting his experiment.
+  key_events:
+  - Inez records the north-wall view before writing an interpretation.
+  - Tomas sets a folded paper bird before the screen and adjusts its distance.
+  - Inez puts her notebook aside while his work occupies the light.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: null
+  emotional_tone: quiet attentiveness
+- scene_id: scene_03_02
+  pov_character: Inez
+  location: common room, west window
+  summary: Tomas finds a brief, exact meeting between the bird?s shadow and the painted
+    branch as the cloud thins; the room?s image becomes a small aesthetic event rather
+    than an answer to the mystery.
+  key_events:
+  - The shadow first blurs as the paper nears the panel.
+  - Tomas changes the cutout rather than turning the panel.
+  - For a breath, the beak rests in the fork of the painted branch.
+  - Changing light breaks the meeting; Tomas waits or returns to his work without
+    a public display.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: null
+  emotional_tone: fleeting delight
+arc_pushes: []
+contract_compliance: []
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 2
+thematic_reinforcement: A shared place can hold distinct work without requiring one
+  purpose to explain the other.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: book7-chapter-3-plan
+  request_id: chapter-03-plan-book7-chapter-3-plan:60ff62d55d550849
+  request_sha256: 60ff62d55d5508490a3e9fe6867ef8707bb6bad2f1f115e9ee4742341c25d192
+  source_fingerprint: 41a39cb095523b4e8480526991047f6cbefe206548e650507f9e6e8a9115d3b5
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  studio_workspace_id: the-light-fold
+  studio_source_context:
+    authority: selected working source and accepted working Outline interpretation;
+      not accepted native Chapter content
+    source_kind: source_derived_outline
+    workspace_id: the-light-fold
+    source_manifest_sha256: 19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62
+    source_item_id: tomas-sharp-flight
+    source_title: The Branch in Shadow
+    source_item_sha256: b27732686c9df0159d744261be367a19b633ecae49f8c22ff588da474ac090ce
+    source_item:
+      id: tomas-sharp-flight
+      kind: scene
+      title: The Branch in Shadow
+      content: 'Later that afternoon, Tomas brought the bird back in his coat pocket.
+
+
+        He had cut it from the back of a meeting notice, where the paper was thin
+        enough to hold the fold and stiff enough not to go soft in his fingers. At
+        the west window he raised it by the tail. The screen''s reeds waited on the
+        other side of the light.
+
+
+        The first shadow was only a bird-shaped blot. Tomas moved the paper nearer
+        the screen. Its wings shrank; the beak sharpened, then slid down the painted
+        reed as the sun lowered behind a cloud.
+
+
+        He lowered his hand. Nothing in the room had changed except the light, and
+        that was the trouble with trying to repeat a good thing: a moment could belong
+        to its conditions as much as to the hands that made it.
+
+
+        He turned the nearest panel a few degrees. The painted branch leaned away
+        from the window. When he raised the bird again, its shadow crossed the reeds
+        at a new slant. The beak passed the branch.
+
+
+        Tomas shifted the cutout, not the panel. One wing had been too broad. He folded
+        the paper along its spine and trimmed a shallow notch from the edge. The first
+        try gave the bird a broken tail. He unfolded it, smoothed the crease with
+        his thumbnail, and held it up once more.
+
+
+        This time the beak touched the painted branch and stayed there for the length
+        of a breath.
+
+
+        The paper itself hardly moved. That was what pleased him. A turn seemed to
+        pass through the little shape without his having to make a show of turning
+        it. He let the shadow go on, then brought it back, adjusting the distance
+        by the width of two fingers. The branch caught it again.
+
+
+        From the hall came the soft click of a door. Tomas lowered the bird before
+        anyone entered. The room was not secret, and he did not mind being seen. He
+        simply wanted to know whether he could find the meeting again without an audience
+        making the moment into a trick.
+
+
+        The cloud thinned. The painted branch brightened, and the bird''s beak broke
+        against it. Tomas held still. He could have turned the panel farther, but
+        that would change the line he had been studying. Instead he waited for the
+        sun to clear the window frame.
+
+
+        When it did, the shadow returned, not as sharp as before, but wide enough
+        to rest in the painted fork. Tomas smiled at the paper, which had done nothing
+        new, and put it back in his pocket.
+
+
+        Tomorrow, he thought, he might try a bird with no cut at all, only a crease
+        in one wing.
+
+        '
+      scene_premise: 'A provisional next-afternoon scene: Tomas privately adjusts
+        a folded paper bird before the screen itself until its shadow beak meets a
+        branch among the painted reeds. His scene develops an intrinsic visual pleasure,
+        not a clue or a public demonstration.'
+      scene_intent: Keep Tomas?s artistic purpose independent. The receiving surface
+        is the screen?s painted reeds, as shown in The Room at Four. Let cut, distance,
+        angle and fading light shape the craft. Do not move the shadow to an opposite
+        wall, force interaction with Mara, or make this evidence for Inez. Preserve
+        uncertainty and the open future.
+      scene_reader_experience: Focused delight in a small act of visual invention,
+        with the pleasure belonging to Tomas even when no one watches.
+      quick_draft_session_id: quick-20261215T210953872310Z-c1720f6a
+      group: Story Realization
+      architecture_role: null
+      proposal_origin:
+        request_sha: 99adb63594ba964bf6696a9f2e07e2523a50bdc158f32217a5a94e834097dea5
+        source_ref: realization/elements/tomas-painted-reeds
+        source_kind: realization_element
+        focus_id: tomas-painted-reeds
+        architecture_request_sha: 7a48b2a22b76db1ffdef94c1e5bc28646cf50a6943b036f1dfa0d5f0c4e759de
+        architecture_refs:
+        - tomas-purpose
+        - screen-engine
+        - open-futures
+        stale_at_adoption: false
+      intention_status: null
+    source_evidence: a moment could belong to its conditions as much as to the hands
+      that made it.
+    source_interpretation: Tomas recognizes a visual effect depends on conditions,
+      a resonance with Inez?s inquiry that does not make him her investigator.
+    source_uncertainties:
+    - Whether Tomas shares or keeps the experiment private remains open.
+    proposed_developments:
+    - Inez could learn from changing conditions while Tomas retains control of his
+      experiment.
+    outline_chapter:
+      chapter_index: 3
+      role: The shadow cannot be commanded
+      purpose: Tomas returns to his paper bird and discovers that the meeting depends
+        on light, distance, and panel angle; he keeps refining it for the pleasure
+        of exact craft.
+      advancing_threads:
+      - Tomas?s independent visual craft
+      - Inez?s observations of changing conditions
+      character_pressure: Tomas decides whether to wait for conditions or alter the
+        panel while preserving the precise effect he wants. Preserve this character?s
+        work as worthwhile even if the inquiry learns nothing from it.
+      setup:
+      - Keep Tomas?s experiment an artistic aim rather than a clue contrivance.
+      payoff: []
+      reader_after: A shift in light can alter the screen?s image without proving
+        who changed its arrangement.
+      source_cartographer_outline: null
+      source_heading: null
+      source_item_id: tomas-sharp-flight
+      source_section_sha256: null
+      source_evidence: a moment could belong to its conditions as much as to the hands
+        that made it.
+      source_interpretation: Tomas recognizes a visual effect depends on conditions,
+        a resonance with Inez?s inquiry that does not make him her investigator.
+      source_uncertainties:
+      - Whether Tomas shares or keeps the experiment private remains open.
+      proposed_developments:
+      - Inez could learn from changing conditions while Tomas retains control of his
+        experiment.
+    accepted_inputs_fingerprint: c15ee5e065c05b1c83e7baf84a327934b69e911a073ab3576513a0f635cf2f76

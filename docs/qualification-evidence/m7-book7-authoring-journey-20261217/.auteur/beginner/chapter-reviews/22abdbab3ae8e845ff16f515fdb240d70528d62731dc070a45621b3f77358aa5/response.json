@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:5:3:e7ee1f7a3d31b5fcbb82bd922ac7f3cff962e636e2a4396013154693ee019f23:025e672a95dbf022a64b7c2ad48cb56aaf9e5fd089a86f69536d0bd3d39209f1:22abdbab3ae8e845",
+  "candidate_id": "chapter-review:5:3:e7ee1f7a3d31b5fcbb82bd922ac7f3cff962e636e2a4396013154693ee019f23:025e672a95dbf022a64b7c2ad48cb56aaf9e5fd089a86f69536d0bd3d39209f1",
+  "request_sha256": "22abdbab3ae8e845ff16f515fdb240d70528d62731dc070a45621b3f77358aa5",
+  "text": "{\"responses\":[{\"critic\":\"contract\",\"text\":\"findings: []\"},{\"critic\":\"arc\",\"text\":\"findings: []\"},{\"critic\":\"tension\",\"text\":\"findings: []\"},{\"critic\":\"slop\",\"text\":\"findings: []\"},{\"critic\":\"theme\",\"text\":\"findings:\\n  - severity: warning\\n    rule: theme:motif_absent\\n    evidence: The prose stays with the paper wing's tactile spring and does not include a listed motif such as a shadow or touch the screen's changed arrangement.\\n    requested_change: Add one small, concrete image that echoes a listed motif while keeping Tomas's craft independent of Inez's inquiry.\"}]}",
+  "backend": "host-agent",
+  "runtime": "collaboration",
+  "model": "GPT-6 subagent",
+  "completed_at": "2026-12-17T13:52:39.579206+00:00",
+  "elapsed_seconds": null
+}

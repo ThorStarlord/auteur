@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:5:5:b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6:e5cc40d68146f1a67d64c59d8686e6f659e16329137fe92afb684a4a06676122:b7813586d735916a",
+  "candidate_id": "chapter-review:5:5:b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6:e5cc40d68146f1a67d64c59d8686e6f659e16329137fe92afb684a4a06676122",
+  "request_sha256": "b7813586d735916a989d5f12cc244896a87b6f3c442e5783c1fc426f18bd506d",
+  "text": "{\"responses\": [{\"critic\": \"contract\", \"text\": \"findings: []\\n\"}, {\"critic\": \"arc\", \"text\": \"findings: []\\n\"}, {\"critic\": \"tension\", \"text\": \"findings: []\\n\"}, {\"critic\": \"slop\", \"text\": \"findings: []\\n\"}, {\"critic\": \"theme\", \"text\": \"findings:\\n  - severity: warning\\n    rule: theme:motif_absent\\n    evidence: The prose stays with the paper wing's tactile spring and includes no listed motif, such as a shadow.\\n    requested_change: Add one small, concrete image of a shadow from the paper wing without reopening Inez's completed inquiry.\\n\"}]}",
+  "backend": "host-agent",
+  "runtime": "collaboration",
+  "model": "host-agent-review-agent",
+  "completed_at": "2026-12-17T14:17:15.818373+00:00",
+  "elapsed_seconds": null
+}

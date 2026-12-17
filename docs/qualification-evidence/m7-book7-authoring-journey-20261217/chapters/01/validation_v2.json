@@ -1,0 +1,14 @@
+{
+  "chapter_index": 1,
+  "iteration": 2,
+  "findings": [
+    {
+      "critic": "contract",
+      "severity": "error",
+      "rule": "pacing:word_count_drift_severe",
+      "evidence": "The focused revision remains about 1,638 words against the seeded Chapter target of about 3,600 words.",
+      "requested_change": "Reconcile the generated Chapter target with the accepted literary scope, or expand only if the author-approved Chapter purpose warrants further material."
+    }
+  ],
+  "passed": false
+}

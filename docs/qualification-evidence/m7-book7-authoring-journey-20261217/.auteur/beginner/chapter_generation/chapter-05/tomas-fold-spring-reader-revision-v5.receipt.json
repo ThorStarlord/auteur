@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "tomas-fold-spring-reader-revision-v5",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-tomas-fold-spring-reader-revision-v5",
+  "source_fingerprint": "f4ba37be81c64d9ccda20c7f1b72fbb818966b09ff1429686ee89d9efc14c0e9",
+  "request_id": "chapter-05-tomas-fold-spring-reader-revision-v5:ea84a780c51868c4",
+  "request_sha256": "ea84a780c51868c4f43cc05bbdf4bee202e18582757d6c72e3f104e522e5b462",
+  "artistic_goal": "Clarify that the uncut folded bird is a distinct new experiment following Tomas?s earlier notched bird. Give Tomas a small, settled decision at the end about what he has learned or will do next, while preserving the quiet tactile movement, the imperfect wing, Inez?s limited point of view and her completed screen inquiry. Do not use the bird as evidence, add symbolism, add another scene, or resolve the mystery.",
+  "revision_draft_version": 3,
+  "draft_version": 5,
+  "candidate_sha256": "b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6",
+  "response_sha256": "04f88089d3eb69a4e8df114306ab8b22eb8ec75a5df361ddef2e9487392efccf",
+  "response_file": "tomas-fold-spring-reader-revision-v5.response.json",
+  "provider": "host-agent/collaboration/host-agent-literary-agent",
+  "elapsed_seconds": null
+}

@@ -1,0 +1,78 @@
+scope: chapter
+chapter_index: 5
+chapter_summary: In a later common-room afternoon, Tomas explores whether the uncut
+  folded bird's wing can reopen after being pressed closed. A first crease keeps it
+  shut; easing the fold lets it spring partway open, though unevenly. Inez shares
+  the room without resuming her completed screen inquiry.
+scenes:
+- scene_id: test_the_fold
+  pov_character: Inez
+  location: Common room, west window
+  summary: 'Tomas sets a new tactile craft aim for the folded bird: he wants its wing
+    to reopen after being pressed closed. His first release leaves it flat, and he
+    adjusts the crease while Inez quietly shares the room.'
+  key_events:
+  - Tomas says he wants the wing to reopen without being held.
+  - He presses the wing inward and releases it; the crease keeps it shut.
+  - He eases the crease with his thumbnail and tests the wing's spring.
+  - Inez remains present without making a new investigation or treating his work as
+    evidence.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 2
+  emotional_tone: patient curiosity
+- scene_id: leave_the_fold_open
+  pov_character: Inez
+  location: Common room, west window
+  summary: Tomas changes how far he opens the wing before releasing it. The fold returns
+    partway and rests at an uneven angle; after one different repeat, he chooses to
+    leave the first successful fold uncut and set the bird aside for tomorrow.
+  key_events:
+  - Tomas opens the wing by a smaller amount and releases it.
+  - The wing springs partway open and settles at an uneven angle.
+  - A repeat produces a different return, which Tomas allows to stand.
+  - Tomas leaves the partly open bird uncut and sets it aside for tomorrow.
+  - Inez stays a quiet co-occupant and does not reopen her screen inquiry.
+  character_state_changes: []
+  arc_advancements: []
+  estimated_tension: 2
+  emotional_tone: quiet satisfaction
+arc_pushes:
+- Tomas advances his independent paper-folding practice through a tactile question
+  distinct from the completed short work's shadow experiment.
+contract_compliance:
+- rule: Keep Inez's single limited point of view.
+  how_honored: The scenes describe what Inez observes and what Tomas says or does.
+- rule: Preserve the four-Chapter ending as a completed short work.
+  how_honored: The proposed chapter is a later, separately identified continuation
+    and does not revise the accepted ending.
+- rule: Do not make Tomas's craft evidence in Inez's completed screen inquiry.
+  how_honored: Tomas's tactile experiment proceeds independently; Inez undertakes
+    no investigative beat.
+- rule: Do not repeat the earlier bank-and-shadow demonstration.
+  how_honored: The craft question concerns crease resistance, release, and the wing's
+    resting shape; no shadow experiment is proposed.
+- rule: Keep Tomas's next possibilities open.
+  how_honored: He preserves the uncut bird and leaves further work for tomorrow.
+expected_elements_touched: []
+forbidden_tropes_avoided: []
+estimated_chapter_tension: 2
+thematic_reinforcement: Tomas's independent act of making can find a small stopping
+  point without becoming an answer to Inez's completed inquiry.
+conflict_report: null
+source_provenance:
+  kind: accepted_prior_chapter_context
+  plan_command_id: tomas-fold-spring-replan-v2
+  request_id: chapter-05-plan-tomas-fold-spring-replan-v2:7c7339de49d60a75
+  request_sha256: 7c7339de49d60a75397b31764c9bd6fed612cba12a4ee6f27e86a5cd01e86adb
+  source_fingerprint: 7e6459a3628095868234ad6cf3b68ca330f08e1661305e2c67dd43270c9da20f
+  accepted_chapter_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md
+  accepted_expression_refs:
+  - chapters/01/final.md
+  - chapters/02/final.md
+  - chapters/03/final.md
+  - chapters/04/final.md

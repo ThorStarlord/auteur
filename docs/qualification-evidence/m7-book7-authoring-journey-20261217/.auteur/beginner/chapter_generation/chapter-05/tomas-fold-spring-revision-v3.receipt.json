@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "tomas-fold-spring-revision-v3",
+  "chapter_index": 5,
+  "candidate_id": "chapter-05-tomas-fold-spring-revision-v3",
+  "source_fingerprint": "c512f0cd0e6f0718e9fd1a02b97e78c9331dc59b3030a3eb00a4653988a3e898",
+  "request_id": "chapter-05-tomas-fold-spring-revision-v3:109b7f3e4a17ddaa",
+  "request_sha256": "109b7f3e4a17ddaa50f6dc8a656fbf2d6ada1f36e64ec977553457305e40ee04",
+  "artistic_goal": "Revise the accepted v2 draft only to name the bird as the uncut folded bird at its opening, preserving its source continuity, and remove the generic closing phrase. End on Tomas's physical handling of the partly-open wing or another concrete detail. Keep the tactile spring development distinct from the prior shadow-bank realization. Preserve the deliberate choice not to add a screen or mystery motif: Tomas's independent craft should not be forced into Inez's thematic inquiry. Use ASCII punctuation only.",
+  "revision_draft_version": 2,
+  "draft_version": 3,
+  "candidate_sha256": "e7ee1f7a3d31b5fcbb82bd922ac7f3cff962e636e2a4396013154693ee019f23",
+  "response_sha256": "4b4a94ce7e6151be6eda24e7a8be1854b445df392d83ac1115cca20d9267822a",
+  "response_file": "tomas-fold-spring-revision-v3.response.json",
+  "provider": "host-agent/collaboration/GPT-6 subagent",
+  "elapsed_seconds": null
+}

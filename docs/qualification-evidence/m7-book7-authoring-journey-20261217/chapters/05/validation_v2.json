@@ -1,0 +1,21 @@
+{
+  "chapter_index": 5,
+  "iteration": 2,
+  "findings": [
+    {
+      "critic": "slop",
+      "severity": "warning",
+      "rule": "slop:stock_closing",
+      "evidence": "Inez remained by the wall while the room fell quiet around them.",
+      "requested_change": "Replace the generic closing phrase with a concrete room detail or end on Tomas's handling of the partly open wing."
+    },
+    {
+      "critic": "theme",
+      "severity": "warning",
+      "rule": "theme:question_and_motif_absent",
+      "evidence": "The chapter stays with the paper's tactile spring and does not touch the screen's changed arrangement or include a listed motif such as a shadow.",
+      "requested_change": "Add one small image that lightly recalls the screen's unresolved arrangement without turning Tomas's craft into evidence."
+    }
+  ],
+  "passed": true
+}

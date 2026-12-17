@@ -1,0 +1,29 @@
+{
+  "acceptance_result": {
+    "authority_result": {
+      "data": {
+        "chapter_index": 5,
+        "latest_draft_name": "draft_v4.md",
+        "summary": "In a later common-room afternoon, Tomas explores whether the uncut folded bird's wing can spring back to an open position after being pressed closed. A first crease collapses; a small adjustment lets the paper recover partway and hold an imperfect shape. Inez shares the room without turning his craft into evidence or reopening the completed screen inquiry.",
+        "tension": 2
+      },
+      "error": null,
+      "exit_code": 0,
+      "suggestion": null
+    },
+    "chapter_index": 5,
+    "command_id": "tomas-v4-author-keep-20261217-accept",
+    "reconciled": false
+  },
+  "candidate_sha256": "609c89906e3ffed87b75c1a91578e44a1dbca613aa23c1abc9d53dd89f5c441d",
+  "canonical": false,
+  "chapter_accepted": true,
+  "chapter_index": 5,
+  "command_id": "tomas-v4-author-keep-20261217",
+  "decision": "keep_intentional_divergence",
+  "discoveries": [],
+  "proposal_items": [],
+  "review_was_stale": false,
+  "source_draft": "draft_v4.md",
+  "status": "acknowledged_intentional_divergence"
+}
