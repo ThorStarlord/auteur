@@ -10,4 +10,4 @@ The author decision used Auteur's Book owner in a fresh copy of the retained Pro
 auteur expression accept-book book_01:expression_v002 --project <disposable-copy> --by simulated-author
 ```
 
-A separate fresh CLI process inspected the accepted expression as `accepted` and `fresh`, with no stale sources. The exact accepted metadata, Book acceptance record, inspection result and their hashes are retained here. The fork is disposable and does not change canonical narrative state.
+A separate fresh CLI process inspected the accepted expression as `accepted` and `fresh`, with no stale sources. The exact accepted Book metadata and fresh inspection result are retained here with their archive hashes. The fork is disposable and does not change canonical narrative state.
