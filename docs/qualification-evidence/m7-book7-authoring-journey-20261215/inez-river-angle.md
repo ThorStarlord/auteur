@@ -12,6 +12,12 @@ This is a working Studio scene produced through Auteur Quick Draft, not accepted
 
 An independent reader, given only this scene and its preceding Inez source scene, found the continuation coherent. The reader noted that the changing viewpoint develops Inez's perception without adding evidence about who moved the screen or when, and that Mara's repair remains independent. No consequential continuity issue was reported.
 
+## Whole-Book reception
+
+An independent reader later read the corrected four-Chapter Book Expression v003 and this scene, without workflow notes or prior review findings. The scene preserves the inquiry's limits and Mara's separate repair, but its doorway/side-step comparison largely repeats Chapter 2's same-position observation and Chapter 4's conclusion that the screen stayed in place while its picture changed. Its personal note about Inez's remembered whole adds a small inward turn, but the existing Book already earns that recognition cumulatively. The reader recommends keeping this scene as separate working material rather than appending it after the satisfying ending; placing it before the ending would warrant a distinct emotional turn or replacement of some existing comparison. The earlier continuity reading remains valid within its narrower source-scene scope; it did not establish that the addition strengthens the complete Book.
+
+The displayed terminal output rendered smart punctuation as mojibake. UTF-8 code-point inspection of the exact Quick Draft response, saved scene, and Canvas revision 32 confirmed proper curly apostrophes and quotation marks. No punctuation correction or literary rewrite was made.
+
 ## Working prose
 
 At four, Inez returned to the common room.

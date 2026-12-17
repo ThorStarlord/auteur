@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "command_id": "book7-chapter-1-focused-revision",
+  "chapter_index": 1,
+  "candidate_id": "chapter-01-book7-chapter-1-focused-revision",
+  "source_fingerprint": "8e99a70cce38232918819a824bf6529d94fe132eaf5053172ad15fe2c5781539",
+  "request_id": "chapter-01-book7-chapter-1-focused-revision:ae4382742e275f1f",
+  "request_sha256": "ae4382742e275f1fbad873e6b42d2aa1f20fec9b79daa9ae4bdbe5eff162096e",
+  "artistic_goal": "Source-bound revision of Working draft 1. Keep this opening concise and within its accepted single-scene purpose; the ~3,600-word length is an automatically seeded estimate, not a specific author request, so do not add material solely to reach it. Address the focused prose concern by replacing one repeated negative construction with a concrete positive image. Preserve Inez's careful evidence boundary, Mara's independent repair, Tomas's intrinsically satisfying craft, the current open ending, and all source provenance.",
+  "revision_draft_version": 1,
+  "draft_version": 2,
+  "candidate_sha256": "7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64",
+  "response_sha256": "2e2e58ddedf826a2007de2321b24c2d6fc4dd98767ef3bb2d33a61478af8d69e",
+  "response_file": "book7-chapter-1-focused-revision.response.json",
+  "provider": "host-agent/OpenAI coding-agent runtime/UNAVAILABLE",
+  "elapsed_seconds": null
+}

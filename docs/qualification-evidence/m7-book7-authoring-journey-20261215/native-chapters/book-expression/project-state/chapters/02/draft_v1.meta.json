@@ -1,0 +1,23 @@
+{
+  "chapter_index": 2,
+  "draft_version": 1,
+  "status": "validated",
+  "candidate_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+  "generation_request_id": "chapter-02-book7-chapter-2-draft:036b31699659c44f",
+  "generation_request_sha256": "036b31699659c44fc97ee76f6ab8745da48164745379a316e22f13eb6f856319",
+  "generation_response_sha256": "6b387e66177824df16f672047b10a522d452872208e99a1e352bdd8c7f25e7af",
+  "generation_source_fingerprint": "64f4408307fd2153df44bf757baa3aea79298bdc88cfa8c2c64945a40d697f04",
+  "upstream_fingerprint": "8cb8ccd48e199d60e5c57dd4a3707a18ebea748ec9aeaebb92055550fe779b92",
+  "generation_backend": "host-agent",
+  "generation_runtime": "OpenAI coding-agent runtime",
+  "generation_model": "UNAVAILABLE",
+  "validation_artifact": "validation_v1.json",
+  "reviewed_candidate_sha256": "6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c",
+  "reviewed_upstream_fingerprint": "8cb8ccd48e199d60e5c57dd4a3707a18ebea748ec9aeaebb92055550fe779b92",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "OpenAI coding-agent runtime",
+    "model": "UNAVAILABLE",
+    "request_sha256": "c8ae280573c0c9e9fbad53c729c5dfed5963eae0ef1dc725a22b628ed3afe2d4"
+  }
+}

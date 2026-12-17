@@ -1,0 +1,14 @@
+{
+  "chapter_index": 4,
+  "iteration": 1,
+  "findings": [
+    {
+      "critic": "contract",
+      "severity": "error",
+      "rule": "pacing:word_count_drift_severe",
+      "evidence": "The supplied WORD COUNT states target_per_chapter 3600 and actual 853, a shortfall greater than 50 percent.",
+      "requested_change": "Reconsider the chapter's intended scope and length, then revise the candidate or its upstream plan through the authoring owner before acceptance."
+    }
+  ],
+  "passed": false
+}

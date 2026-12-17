@@ -1,0 +1,49 @@
+id: scene_01_01
+chapter_id: chapter_01
+status: incomplete
+narrative_position: 1
+story_time: null
+temporal_relation: null
+pov_character_id: protagonist
+participants:
+- protagonist
+goal:
+  actor_id: protagonist
+  objective: Respond to the chapter's immediate pressure.
+  rationale: Inez notices the screen in an unfamiliar arrangement and asks to inspect
+    its hinge without naming who moved it.
+opposition:
+  source_id: external
+  pressure: Inez asks without accusation; Tomas pursues a precise image for its own
+    sake.
+  rationale: Projected from the accepted Scene Plan conflict.
+turn: null
+decision: null
+outcome:
+  result: partial
+  knowledge_added: []
+  knowledge_questioned: []
+  emotional_shifts: {}
+  consequences:
+  - The protagonist leaves the scene with a changed immediate situation.
+  arc_beats_realized: []
+entry_state: null
+exit_state: null
+realizes_arc_beats: []
+setups_created: []
+payoffs_triggered: []
+notes: "Projected from the accepted Beginner Scene Plan:\nsource_scene_id: scene-01-01\n\
+  workspace_id: the-light-fold\ncontinuation_fingerprint: 74df5b4389f86e11f47b512eb3ab431a9bcd505ad76d8088633945d4d7b0de1f\n\
+  handoff_source_fingerprint: 0b4f929922fd6b7cbabb9015ec244d6e2a64e53ddbaecdc828e580cd58d5056e\n\
+  purpose: Inez notices the screen in an unfamiliar arrangement and asks to inspect\n\
+  \  its hinge without naming who moved it.\npov: protagonist\nentry_state: The protagonist\
+  \ is still operating under the prior story assumption.\nimportant_change:\n- Inez\
+  \ notices the screen in an unfamiliar arrangement and asks to inspect its hinge\n\
+  \  without naming who moved it.\nending_state: The protagonist leaves the scene\
+  \ with a changed immediate situation.\ncontinuity_constraints:\n- Preserve accepted\
+  \ StoryIdentity and Structure commitments.\n- 'Clue distribution: Even clue distribution'\n\
+  - 'Final revelation: Solution is one of several reasonable readings'\n- 'Investigation\
+  \ disruption: Steady rhythm of discovery'\noutcome_result_basis: 'partial is a provisional\
+  \ projection: the accepted plan describes\n  a changed immediate state without claiming\
+  \ the whole-story question is resolved'"
+tags: []

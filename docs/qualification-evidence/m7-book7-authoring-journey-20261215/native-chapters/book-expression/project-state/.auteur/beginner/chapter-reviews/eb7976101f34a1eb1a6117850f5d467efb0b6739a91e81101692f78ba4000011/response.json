@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:3:2:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60:400aadc7ef0253e3e40def16d064017971d3ec83f5b19851ffff6dc8fdeb63db:eb7976101f34a1eb",
+  "candidate_id": "chapter-review:3:2:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60:400aadc7ef0253e3e40def16d064017971d3ec83f5b19851ffff6dc8fdeb63db",
+  "request_sha256": "eb7976101f34a1eb1a6117850f5d467efb0b6739a91e81101692f78ba4000011",
+  "text": "{\"responses\":[{\"critic\":\"contract\",\"text\":\"findings:\\n  - severity: error\\n    rule: pacing:word_count_drift_severe\\n    evidence: The supplied WORD COUNT states target_per_chapter 3600 and actual 889, a shortfall greater than 50 percent.\\n    requested_change: Reconsider the chapter's intended scope and length, then revise the candidate or its upstream plan through the authoring owner before acceptance.\"},{\"critic\":\"arc\",\"text\":\"findings: []\"},{\"critic\":\"tension\",\"text\":\"findings: []\"},{\"critic\":\"slop\",\"text\":\"findings: []\"},{\"critic\":\"theme\",\"text\":\"findings: []\"}]}",
+  "backend": "host-agent",
+  "runtime": "Codex",
+  "model": "GPT-6",
+  "completed_at": "2026-12-16T15:45:11.008139+00:00",
+  "elapsed_seconds": null
+}
