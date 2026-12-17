@@ -2953,10 +2953,15 @@
     evidenceContainer.dataset.candidateSha256 = review.draft_sha256 || "";
     var reviewNotes = [];
     if (review.review_error) {
+      var reviewLead = review.accepted
+        ? "Accepted Chapter preserved."
+        : "Automated review unavailable.";
+      var reviewFollowup = review.accepted
+        ? "The acceptance remains unchanged; this review warning does not reopen the Chapter."
+        : "Read the draft before deciding whether to keep it.";
       evidence.push(
-        '<p class="hint"><strong>Automated review unavailable.</strong> ' +
-        escapeHtml(review.review_error) +
-        ' Read the draft before deciding whether to keep it.</p>'
+        '<p class="hint"><strong>' + reviewLead + '</strong> ' +
+        escapeHtml(review.review_error) + " " + reviewFollowup + "</p>"
       );
     }
     if (review.blocking_findings && review.blocking_findings.length) {

@@ -236,6 +236,33 @@ outcome: The watchkeeper preserves the unresolved crossing window.
     assert review.stale is False
 
 
+def test_accepted_chapter_with_older_plan_basis_keeps_an_actionable_next_step(tmp_path: Path) -> None:
+    chapter = _chapter(tmp_path, 4)
+    prose = b"The accepted Chapter remains unchanged."
+    (chapter / "draft_v1.md").write_bytes(prose)
+    (chapter / "final.md").write_bytes(prose)
+    (chapter / "draft_v1.meta.json").write_text(
+        json.dumps({
+            "candidate_sha256": hashlib.sha256(prose).hexdigest(),
+            "upstream_fingerprint": "0" * 64,
+        }),
+        encoding="utf-8",
+    )
+    (chapter / "validation_v1.json").write_text(
+        json.dumps({"findings": []}),
+        encoding="utf-8",
+    )
+
+    review = project_draft_review(tmp_path, 4)
+
+    assert review.accepted is True
+    assert review.stale is True
+    assert review.review_available is False
+    assert "older story plan" in (review.review_error or "")
+    assert review.revision_options == []
+    assert review.recommended_next_action == "Re-orient the story and plan Chapter 5."
+
+
 def test_prior_chapter_bible_event_stales_current_draft(tmp_path: Path) -> None:
     root = tmp_path / "project"
     blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"

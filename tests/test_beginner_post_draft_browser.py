@@ -1,4 +1,13 @@
+import hashlib
+import json
 from pathlib import Path
+import os
+
+from playwright.sync_api import sync_playwright
+
+from auteur.beginner.server import BeginnerWorkspaceServer
+from auteur.blueprint import StoryBlueprint
+from auteur.project import Project
 
 
 def test_browser_exposes_post_draft_actions_without_direct_canonical_write() -> None:
@@ -34,4 +43,72 @@ def test_browser_reconciliation_bridge_keeps_author_choice_explicit() -> None:
     assert "/reconcile-new-elements" in app
     assert "prepare_creative_divergence_resolution" in server
     assert "write_final" not in app
+
+
+def test_accepted_chapter_with_stale_review_keeps_acceptance_and_next_action_clear(tmp_path) -> None:
+    blueprint_path = Path(__file__).resolve().parents[1] / "examples" / "sample_blueprint.yaml"
+    project = Project.init(tmp_path / "project", StoryBlueprint.from_yaml(blueprint_path))
+    project.bible.save()
+    chapter = project.chapter_dir(4)
+    chapter.mkdir(parents=True, exist_ok=True)
+    prose = "The accepted Chapter remains unchanged."
+    draft = chapter / "draft_v1.md"
+    final = chapter / "final.md"
+    draft.write_text(prose, encoding="utf-8")
+    final.write_text(prose, encoding="utf-8")
+    (chapter / "draft_v1.meta.json").write_text(
+        json.dumps({
+            "candidate_sha256": hashlib.sha256(draft.read_bytes()).hexdigest(),
+            "upstream_fingerprint": "0" * 64,
+        }),
+        encoding="utf-8",
+    )
+    (chapter / "validation_v1.json").write_text(
+        json.dumps({"findings": []}),
+        encoding="utf-8",
+    )
+    expected_draft = draft.read_bytes()
+    expected_final = final.read_bytes()
+
+    server = BeginnerWorkspaceServer(project.path, port=0)
+    thread = server.start_in_thread()
+    with sync_playwright() as playwright:
+        options = {"headless": True, "args": ["--no-sandbox"]}
+        if os.environ.get("CHROMIUM_PATH"):
+            options["executable_path"] = os.environ["CHROMIUM_PATH"]
+        browser = playwright.chromium.launch(**options)
+        page = browser.new_page()
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        try:
+            page.goto(
+                f"http://127.0.0.1:{server.port}/beginner.html?chapter=4",
+                wait_until="domcontentloaded",
+            )
+            page.wait_for_function(
+                "document.querySelector('#post-draft-review') && "
+                "!document.querySelector('#post-draft-review').hidden && "
+                "document.querySelector('#post-draft-next-action').textContent.includes('Chapter 5')"
+            )
+
+            assert page.locator("#post-draft-status").inner_text() == "Chapter 4 · accepted"
+            assert page.locator("#post-draft-next-action").inner_text() == (
+                "Re-orient the story and plan Chapter 5."
+            )
+            evidence = page.locator("#post-draft-evidence").inner_text()
+            assert "prepared against an older story plan" in evidence
+            assert "Accepted Chapter preserved." in evidence
+            assert "acceptance remains unchanged" in evidence
+            assert page.locator("#post-draft-run-review").is_hidden()
+            assert page.locator("#post-draft-accept").is_hidden()
+            assert page.locator("#post-draft-revise").is_hidden()
+            assert page.locator("#post-draft-plan-next").is_visible()
+            assert errors == []
+            assert draft.read_bytes() == expected_draft
+            assert final.read_bytes() == expected_final
+        finally:
+            browser.close()
+            server.stop()
+            thread.join(timeout=2)
+            assert not thread.is_alive()
 
