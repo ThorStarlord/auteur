@@ -19,3 +19,9 @@ The current `c782…` request is an Inez inquiry revision that explicitly preser
 ## Claim limits
 
 These are disposable, working Studio artifacts. They establish source-bound Story Realization and a real working scene with preserved request provenance. They do not establish author acceptance of the Studio proposal, native Chapter acceptance, human usability, or completion of the broader M6/M7 mission.
+
+## Later whole-work interaction deliberation
+
+A disposable clone of the unchanged revision-32 Canvas used the existing Story Realization owner to examine whether Inez's fair inquiry, Mara's repair and Tomas's private craft should interact later in the work. The exact request is `8125796b88298a444f491d809574a2d0846c159303e1e97b3195bad924882092` (`realization-3c0a6761e94bb716b443c8f2:8125796b88298a44`, candidate `realization-3c0a6761e94bb716b443c8f2`; source SHA `878a2f32fac4d4484c99f0f63d166c76b3e5ec5e10ccd8c11a522c7d9adff26b`). The host-agent response matches all three request-identity fields. Its review is a revision against prior request SHA `c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb` (request ID `realization-daad1e537b9b6d621a91ac79:c782f51b0d84e879`); the response is stored as a pending revision and remains unapplied. `changed_sources` was empty.
+
+The response explored a negotiated shared adjustment, separate adaptations to light, and continued parallel activity. The independent reading in [the retained assessment](later-whole-work-interaction-20261217/independent-reading.md) found each either invents a practical conflict or repeats existing material. No option was selected, no Chapter was drafted and the parent revision-32 source was not changed. This preserves the alternatives and the reason to wait for an actual material need before connecting these purposes.
