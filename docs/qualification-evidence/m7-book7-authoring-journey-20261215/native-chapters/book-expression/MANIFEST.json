@@ -6,8 +6,8 @@
       "path": "README.md",
       "source_bytes": 2254,
       "source_sha256": "a421ac6d93c78ed1084d6786f11ba3284b57973064567f58187a57fa1fdbf1df",
-      "archive_bytes": 2445,
-      "archive_sha256": "5d94e5655f880be87755f336e92c2ba83643e77fdd4df7097e22e3340d5d3e20"
+      "archive_bytes": 2761,
+      "archive_sha256": "60773b66da6ffa16a5bb6aab6d0811e2dc13a82336c9095b39e69f6db39d04ee"
     },
     {
       "path": "book/expression/book_v001.md",
@@ -582,6 +582,13 @@
       "source_sha256": "1468afb9cc242321e997fa2606874faab6bc7b910100c28272c27a6b1d714909",
       "archive_bytes": 83,
       "archive_sha256": "1468afb9cc242321e997fa2606874faab6bc7b910100c28272c27a6b1d714909"
+    },
+    {
+      "path": "served-api-reentry-20261217.json",
+      "source_bytes": 2745,
+      "source_sha256": "790aa35797382a22fade6ef3899543ab6754b920c872837fe4893a75bb93f137",
+      "archive_bytes": 2745,
+      "archive_sha256": "790aa35797382a22fade6ef3899543ab6754b920c872837fe4893a75bb93f137"
     }
   ]
 }

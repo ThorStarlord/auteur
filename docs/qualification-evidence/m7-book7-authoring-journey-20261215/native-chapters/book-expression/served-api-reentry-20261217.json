@@ -1,0 +1,76 @@
+{
+  "purpose": "Served Beginner entry and fresh-process re-entry observation for the disposable Book 7 Project.",
+  "canonical_main": "3c180130ba8ae4840fe0ec51df64c10bb2d89890",
+  "product_code_baseline": "9d14331d8ddd6b6814afc1622dcaa0f9b321c193",
+  "server": "existing auteur.beginner.server; exact worktree src import; server process restarted between observations; project root is disposable copy",
+  "served_root": {
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 37253,
+    "sha256": "0d11897de69f46d28105aa8cf4e1003a591594f713bb796afb4aaba004655c94"
+  },
+  "workspace_index": {
+    "http": {
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 519,
+      "sha256": "6b1502678708055addaa4fd9ea2a20ef5e2a870f8139a5353ab3bf38c662f1df"
+    },
+    "workspace_ids": [
+      "the-light-fold"
+    ]
+  },
+  "workspace_projection": {
+    "http": {
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 92979,
+      "sha256": "3bdba9e911a94e9f04907418a914397eb296c1ab7b9467255f7dae5da7925866"
+    },
+    "workspace_id": "the-light-fold",
+    "session_version": 22,
+    "source_manifest_sha256": "19bc0b9565bb7bbcb6d6d1ed72c98c0193950f079574e98f676b7160c1833a62",
+    "source_canvas_revision": 20,
+    "selected_items": [
+      [
+        "story-vision",
+        "note"
+      ],
+      [
+        "room-at-four",
+        "scene"
+      ],
+      [
+        "mara-pale-seam",
+        "scene"
+      ],
+      [
+        "tomas-sharp-flight",
+        "scene"
+      ]
+    ],
+    "primary_surface": "complete",
+    "next_action": "Review Whole-Story Structure",
+    "authority_status": "DERIVED / NOT CANON"
+  },
+  "accepted_book": {
+    "id": "book_01:expression_v003",
+    "lifecycle": "accepted",
+    "accepted_by": "simulated-author: reviewed four-Chapter punctuation restoration in disposable Project",
+    "freshness": "fresh",
+    "chapter_order": [
+      "chapter_01",
+      "chapter_02",
+      "chapter_03",
+      "chapter_04"
+    ],
+    "chapter_expression_freshness": {
+      "chapter_01": "fresh",
+      "chapter_02": "fresh",
+      "chapter_03": "fresh",
+      "chapter_04": "fresh"
+    }
+  },
+  "claim_limit": "The server root, workspace index and owner projection returned 200 after a fresh server process. This exercises served API resumption and persisted orientation, not browser rendering, user interaction, human usability or the full C1/C11 acceptance observation. Browser automation host was unavailable: Chrome was running without DevToolsActivePort, and CUA reported browser access host unavailable. No product defect was established.",
+  "observed_at_utc": "2026-12-17T00:40:04.268224+00:00"
+}
