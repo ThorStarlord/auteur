@@ -362,7 +362,9 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
     ) if latest else []
     reconciliation_available = bool(latest and not accepted and (discoveries or blocking or review_stale))
 
-    if stale:
+    if accepted:
+        next_action = f"Re-orient the story and plan Chapter {chapter_index + 1}."
+    elif stale:
         next_action = "Review the draft against the newer story plan."
     elif review_stale:
         next_action = "The draft changed after review. Keep it and update the story, keep it as intentional divergence, or revise toward the plan."
@@ -370,8 +372,6 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
         next_action = "Decide whether to keep the discovery, keep it as an intentional divergence, or revise toward the plan."
     elif reconciliation_available:
         next_action = "Review what changed while writing before deciding what the story should remember."
-    elif accepted:
-        next_action = f"Re-orient the story and plan Chapter {chapter_index + 1}."
     elif latest:
         next_action = "Review the draft before keeping or revising it."
     else:
