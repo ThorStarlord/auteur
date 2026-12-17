@@ -60,7 +60,41 @@ def test_unaccepted_revision_does_not_erase_history(tmp_path):
     assert result.current_chapter == 1
     assert result.current_chapter_state == "Working"
     assert result.next_story_action == "Continue Chapter 1"
+    assert result.orientation_reason == (
+        "Revise Chapter 1 from its accepted version; earlier versions remain history."
+    )
     assert result.recent_changes[0].state == "Kept"
+
+
+def test_new_chapter_draft_gets_chapter_specific_orientation(tmp_path):
+    chapter(tmp_path, 1)
+    chapter(tmp_path, 2, prose=None, draft="Working Chapter 2 prose.")
+
+    result = orientation.project_book_orientation(tmp_path, planned_chapters=4)
+
+    assert result.current_chapter == 2
+    assert result.next_story_action == "Continue Chapter 2"
+    assert result.orientation_reason == (
+        "Continue Chapter 2 from its latest working draft; earlier versions remain history."
+    )
+
+
+def test_unstarted_first_chapter_gets_first_chapter_orientation(tmp_path):
+    result = orientation.project_book_orientation(tmp_path, planned_chapters=4)
+
+    assert result.current_chapter == 1
+    assert result.next_story_action == "Write Chapter 1"
+    assert result.orientation_reason == "Begin Chapter 1; no accepted Chapter is present."
+
+
+def test_later_unstarted_chapter_names_accepted_predecessors(tmp_path):
+    chapter(tmp_path, 1)
+
+    result = orientation.project_book_orientation(tmp_path, planned_chapters=4)
+
+    assert result.current_chapter == 2
+    assert result.next_story_action == "Write Chapter 2"
+    assert result.orientation_reason == "Write Chapter 2 after the accepted earlier Chapters."
 
 
 def test_first_gap_and_numeric_order_not_lexical_order(tmp_path):

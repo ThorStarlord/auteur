@@ -1,0 +1,286 @@
+identity:
+  title: The Night Route
+  author_intent: A harbor signaler tries to reopen one night ferry route before seasonal
+    winds close it, developing a more discriminating reading of overlapping sky-currents
+    while the living sky remains beyond complete explanation.
+  target_experience:
+    primary: Enjoy the beauty and satisfaction of craft alongside anticipation for
+      a difficult crossing.
+    progression: From attentive practice, through a more precise reading, toward a
+      consequential but bounded route decision.
+    secondary:
+    - Wonder at a living sky that is partly legible but never mastered.
+    avoid:
+    - A contest structure.
+    - A lesson scene that explains craft instead of making its pleasure experiential.
+    - Treating one successful reading as universal mastery or proof of safety.
+    primary_emotional_promise: The pleasure of exact attention can be valuable before
+      it solves the practical problem.
+    secondary_palette:
+    - wonder
+    - anticipation
+    - quiet satisfaction
+    avoided_experiences:
+    - complete explanation of the living sky
+    - automatic assurance that a crossing is safe
+    emotional_trajectory: null
+    genre_emotion_stack: null
+    pov_experience_contracts: null
+  length_class: novella
+  genre: other
+  subgenre: null
+  subgenres: []
+  mode: adventure
+  medium: novella
+  medium_contract:
+    medium: novella
+    format: novella
+    release_model: complete_release
+    interaction_model: passive_reader
+    unit_of_delivery: chapter
+    representation_units:
+    - prose narration
+    - scenes
+    - chapters
+    modulation_biases:
+    - focused escalation
+    - limited subplot spread
+    medium_failure_modes:
+    - novel-scale machinery crowds the shorter form
+  target_audience: adult
+  pov_type: third_person_limited_single
+  genre_contract_snapshot:
+    genre_id: other
+    display_name: Other
+    core_truth: Actions have consequences and characters have clear intent.
+    audience_product: Engagement and narrative satisfaction.
+    primary_excitement_beats:
+    - inciting incident
+    - rising action
+    - climax
+    - resolution
+    required_tropes: []
+    optional_tropes: []
+    forbidden_mismatches: []
+    common_failure_modes: []
+    psychology_budget:
+      level: functional
+      reason: Default functional psychology suitable for most genres.
+      motivation_clarity: required
+      psychological_depth: optional
+      character_texture: encouraged
+    scope_profile:
+      natural_lengths:
+      - novella
+      - novel
+      minimum_viable_length: short_story
+      default_length: novel
+      narrative_runway: medium
+      recommended_complexity: standard
+      mechanical_load: medium
+      worldbuilding_load: medium
+      cast_load: medium
+      compression_strategies:
+      - Prefer one main conflict and collapse optional threads into the main pressure.
+      expansion_strategies:
+      - Increase length before adding ensemble POVs, factions, or parallel timelines.
+      scope_failure_modes:
+      - The selected container carries more cast, setting, or subplot machinery than
+        it can pay off.
+    setup_contract:
+      emotional_runway: medium
+      relationship_establishment: optional
+      baseline_world_establishment: optional
+      minimum_setup_beats:
+      - Establish the protagonist's ordinary starting status quo
+      - Introduce the initial point of connection or threat trigger
+      forbidden_shortcuts:
+      - Stating the relationships or stakes purely through exposition without scene
+        work
+      compression_strategies:
+      - Compress the setup by introducing the core conflict within the first scene
+    default_engine_biases: []
+    recommended_subversions: []
+  genre_overrides: {}
+structure:
+  estimated_chapters: 8
+  estimated_word_count: 35000
+  act_structure: three_act
+  max_pov_characters: 2
+  max_characters_total: 12
+  subplot_budget: 1
+  scope_contract:
+    recommended_complexity: standard
+    narrative_runway: medium
+    mechanical_load: medium
+    setting_footprint: null
+    timeframe: null
+    worldbuilding_load: medium
+    cast_load: medium
+    trope_load: null
+    scope_notes:
+    - Auto-generated from Other contract.
+    - 'Natural lengths: novella, novel.'
+    scope_warnings: []
+story_engine:
+  main_thread:
+    type: main_plot
+    want:
+      author_text: Reopen one night ferry route before the seasonal winds close it.
+      checkable_claims:
+      - 'protagonist acts on desire: Reopen one night ferry route before the seasonal
+        winds close it.'
+      consequence_scale: null
+      escalation_ceiling: null
+    resistance:
+      author_text: The signaler can read one moving sky-current but cannot yet distinguish
+        overlapping currents reliably enough for the intended crossing.
+      checkable_claims:
+      - "resistance manifests: The signaler can read one moving sky-current but cannot\
+        \ yet distinguish\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    conflict:
+      author_text: Develop and use a bounded reading of the currents without mistaking
+        partial perception for mastery of the living sky.
+      checkable_claims:
+      - "collision point emerges: Develop and use a bounded reading of the currents\
+        \ without mistaking partial\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    stakes:
+      author_text: Whether the route can be reopened for the people who depend on
+        it before the seasonal opportunity closes.
+      checkable_claims:
+      - "external stakes are tested: Whether the route can be reopened for the people\
+        \ who depend on it before the\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    change:
+      author_text: The signaler may gain a more discriminating practice while the
+        sky and its larger nature remain unexplained.
+      checkable_claims:
+      - "protagonist undergoes transformation: The signaler may gain a more discriminating\
+        \ practice while the sky and its\u2026"
+      consequence_scale: null
+      escalation_ceiling: null
+    thematic_function: 'Explores the central question: The available Identity genre
+      enum has no general fantasy option; ''other'' is a schema-compatible placeholder,
+      not a change to the author''s stated genre.'
+  threads: []
+contract:
+  content_rating: R
+  explicit_violence: implied_only
+  explicit_sex: fade_to_black
+  profanity: moderate
+  on_page_torture: false
+  child_harm: false
+  mandatory_ending_tone: bittersweet
+  expected_elements: []
+  forbidden_tropes: []
+  rejected_outcomes: []
+  profile_emotional_targets: {}
+  custom_rules:
+  - A contest about who reads the sky best.
+  - A lesson scene whose purpose is instruction alone.
+emotional_design:
+  overall_emotional_arc: A adventure arc focusing on Enjoy the beauty and satisfaction
+    of craft alongside anticipation for a difficult crossing..
+  per_act_tones:
+  - act_index: 1
+    label: Setup
+    tone: "From attentive practice, through a more precise reading, toward a consequential\
+      \ but bounded route decision.: Establishing the initial situation and the core\
+      \ desire: Reopen one night ferry route before the seasonal winds\u2026."
+  - act_index: 2
+    label: Confrontation
+    tone: "From attentive practice, through a more precise reading, toward a consequential\
+      \ but bounded route decision.: Rising conflict driven by the core resistance:\
+      \ The signaler can read one moving sky-current but cannot yet\u2026."
+  - act_index: 3
+    label: Resolution
+    tone: "From attentive practice, through a more precise reading, toward a consequential\
+      \ but bounded route decision.: The final confrontation, high stakes, and the\
+      \ ultimate transformation: The signaler may gain a more discriminating practice\
+      \ while\u2026."
+characters:
+- name: Protagonist
+  role: protagonist
+  arc_type: growth
+  arc_start_percentage: 0
+  arc_end_percentage: 100
+  current_arc_percentage: 0
+  key_milestones:
+  - at_percentage: 25
+    description: Commitment to search.
+  - at_percentage: 50
+    description: The point of no return.
+  - at_percentage: 75
+    description: The lowest ebb.
+  - at_percentage: 100
+    description: The final choice.
+  current_state:
+    location: start_location
+    physical: healthy
+    emotional: determined
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity: null
+  categorization: null
+- name: Antagonist
+  role: antagonist
+  arc_type: flat
+  arc_start_percentage: 0
+  arc_end_percentage: 0
+  current_arc_percentage: 0
+  key_milestones: []
+  current_state:
+    location: start_location
+    physical: intact
+    emotional: unyielding
+    inventory: []
+    relationships: []
+    secrets_known: []
+  identity: null
+  categorization: null
+tension_waveform:
+  target_curve:
+  - chapter_index: 1
+    score: 3
+    label: opening
+  - chapter_index: 4
+    score: 7
+    label: midpoint
+  - chapter_index: 7
+    score: 9
+    label: climax
+  - chapter_index: 8
+    score: 5
+    label: coda
+  realized_scores: []
+theme:
+  central_question: Can precise attention be pleasurable in its own right while the
+    route remains uncertain?
+  thesis: The pleasure of exact attention can be genuine before it resolves practical
+    uncertainty; one reading does not master the living sky.
+  motifs: []
+profile_derivation: null
+identity_propagation:
+  outcomes:
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[0]
+    value: A contest about who reads the sky best.
+    source: not_this[0]
+    reason: null
+  - rule: identity.not_this.custom_rules
+    classification: DIRECT_DETERMINISTIC
+    destination: contract.custom_rules[1]
+    value: A lesson scene whose purpose is instruction alone.
+    source: not_this[1]
+    reason: null
+structural_referents: []
+cartographer_model: null
+bard_model: null
+critic_model: null

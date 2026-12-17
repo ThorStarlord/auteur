@@ -1,0 +1,24 @@
+{
+  "chapter_index": 1,
+  "draft_version": 3,
+  "status": "validated",
+  "candidate_sha256": "1184212d776ddf322f63c507f5b99c8b266f1f8e7706f2292816d09ddc4b1125",
+  "generation_request_id": "chapter-01-sky-signal-chapter1-revision-v3:58f56a78b11ff4b0",
+  "generation_request_sha256": "58f56a78b11ff4b0316d90c50e74cf1aabd8a0a43d432557104c20faf063ea93",
+  "generation_response_sha256": "3baeab5846e1c5f413b5a613c315c2104c2b3d7af2628361701da6f2d5c436e3",
+  "generation_source_fingerprint": "a4578d28023a880f250a5c706fe5764db137c27b70d85c5a78c3aca1f3af3d49",
+  "upstream_fingerprint": "a953df21210ea4d2a817f77f3c36430f1c215ad218a787f8fa6a6303f9e95c65",
+  "generation_backend": "host-agent",
+  "generation_runtime": "codex-session",
+  "generation_model": "GPT-6",
+  "generation_revision_draft_version": 2,
+  "validation_artifact": "validation_v3.json",
+  "reviewed_candidate_sha256": "1184212d776ddf322f63c507f5b99c8b266f1f8e7706f2292816d09ddc4b1125",
+  "reviewed_upstream_fingerprint": "a953df21210ea4d2a817f77f3c36430f1c215ad218a787f8fa6a6303f9e95c65",
+  "review_executor": {
+    "backend": "host-agent",
+    "runtime": "codex-session",
+    "model": "GPT-6",
+    "request_sha256": "7f66757455bb37b49f47f19206865c0ce3b25bfcf116c5cb08c5ec1d60f425bb"
+  }
+}

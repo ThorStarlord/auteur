@@ -1,0 +1,12 @@
+{
+  "schema": "auteur_host_agent_response_v1",
+  "request_id": "chapter-review:2:1:b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536:df5581fb73de077b96606b56c7e25fa8d64e11998cabda3657c620f305e65bcc:504c4b34397b5597",
+  "candidate_id": "chapter-review:2:1:b5fa006f1e9976ce215bdfe746a16ff42405d7878f3f6fffe39486b7f4907536:df5581fb73de077b96606b56c7e25fa8d64e11998cabda3657c620f305e65bcc",
+  "request_sha256": "504c4b34397b5597150f4ff70dd959e68850bbdc656f4f7da7ac79870020f10b",
+  "text": "{\"responses\":[{\"critic\":\"contract\",\"text\":\"findings:\\n  - severity: error\\n    rule: pacing:word_count_drift_severe\\n    evidence: The draft is about 1,494 words against an estimated chapter target of about 4,375 words.\\n    requested_change: Reconsider the chapter scope and length expectation or develop additional consequential material; do not add filler.\\n\"},{\"critic\":\"arc\",\"text\":\"findings: []\\n\"},{\"critic\":\"tension\",\"text\":\"findings: []\\n\"},{\"critic\":\"slop\",\"text\":\"findings:\\n  - severity: warning\\n    rule: slop:repeated-observation-beat\\n    evidence: The later window, lee-side, and notebook passages repeat the same uncertain distinction and refusal to mark the route.\\n    requested_change: Compress or vary one repeated observation beat so the first distinction retains its force.\\n\"},{\"critic\":\"theme\",\"text\":\"findings: []\\n\"}]}",
+  "backend": "host-agent",
+  "runtime": "ChatGPT-hosted agent",
+  "model": "GPT-6",
+  "completed_at": "2026-12-17T04:03:10.316451+00:00",
+  "elapsed_seconds": 1.0
+}

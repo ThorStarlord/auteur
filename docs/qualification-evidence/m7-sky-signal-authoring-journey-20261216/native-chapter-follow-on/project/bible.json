@@ -1,0 +1,17 @@
+{
+  "characters": {},
+  "locations": {},
+  "items": {},
+  "factions": {},
+  "events": [
+    {
+      "chapter_index": 1,
+      "summary": "Establish the harbor signaler?s wish to reopen one night route before the seasonal window closes, and make the route matter to its users before technique appears to solve anything.",
+      "deltas": {
+        "manually_accepted": true
+      },
+      "accepted_content_sha256": "sha256:1184212d776ddf322f63c507f5b99c8b266f1f8e7706f2292816d09ddc4b1125"
+    }
+  ],
+  "realized_tension": []
+}
