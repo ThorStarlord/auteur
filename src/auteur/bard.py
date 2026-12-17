@@ -81,7 +81,8 @@ def render_bard_prompt(
         f"Title: {blueprint.identity.title}",
         f"POV: {pov}",
         f"Genre: {blueprint.identity.genre.value}",
-        f"Target chapter length: ~{target_words} words (±20% acceptable).",
+        f"Book-average chapter length: ~{target_words} words (planning reference only; "
+        "follow this Chapter's accepted outline and do not add filler to match the average).",
         "",
         "## OUTLINE",
         format_outline_block(outline),

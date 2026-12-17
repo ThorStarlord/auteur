@@ -4,9 +4,9 @@
 Errors:  forbidden tropes used; content rating breached; on_page_torture/
          child_harm violated; character state continuity broken (e.g. the
          draft has Kael wielding a two-handed weapon while bible says
-         broken_arm); chapter word count more than 50% off target.
-Warnings: expected element not touched; word count 20-50% off target;
-          custom_rules infractions that are stylistic rather than hard.
+         broken_arm).
+Warnings: expected element not touched; custom_rules infractions that are
+          stylistic rather than hard.
 """
 
 from __future__ import annotations
@@ -44,11 +44,15 @@ You must detect violations and emit them as structured YAML.
    an error. If the Bible says Kael is in taverntown and the draft has
    him conversing in the Capital without any transition scene, that's an
    error.
-4. Word-count / pacing: the outline implies a target chapter length
-   (estimated_word_count / estimated_chapters). The actual draft length
-   will be supplied. Drift over 50% is an error
-   (rule="pacing:word_count_drift_severe"); 20-50% drift is a warning
-   (rule="pacing:word_count_drift").
+4. Chapter scope and pacing: the book-average word count is a planning
+   reference, not a required length for every Chapter. Chapters may be
+   purposefully shorter or longer. Do not emit a word-count or pacing finding
+   solely because the draft differs from the book average, and do not request
+   expansion merely to approach it. Evaluate the accepted Chapter outline:
+   report an omission only when a consequential scene or event it actually
+   requires is missing, and report padding or repetition only with specific
+   textual evidence. Do not invent a Chapter-specific target absent from the
+   accepted outline.
 5. Expected elements: emit a WARNING for each expected_element that the
    outline claimed would be touched but the draft fails to honor.
 6. Custom rules: line-by-line scan for the project's custom_rules.
@@ -121,9 +125,10 @@ def render(
 ## BIBLE CONTEXT (for characters in this chapter)
 {bible_block}
 
-## WORD COUNT
-target_per_chapter: {target_words}
-actual: {actual_words}
+## WORD COUNT (PLANNING REFERENCE)
+book_average_words_per_chapter: {target_words}
+actual_chapter_words: {actual_words}
+The average is not a per-Chapter requirement. Assess the accepted outline and prose, not arithmetic variance alone.
 
 ## DRAFT
 {draft}
