@@ -865,6 +865,26 @@
       "archive_sha256": "f88a779ca8d90c71266267c4f8077d487160b97b63c9238d4c40bea9958466a3"
     },
     {
+      "path": "story-realization-identity-reconciliation/later-whole-work-interaction-20261217/independent-reading.md",
+      "bytes": 1267,
+      "sha256": "5a54870577a0c781a2eb9d3e57b5995dc598ed33a15631c5fdef0f5d94229cf7"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/later-whole-work-interaction-20261217/owner-review.json",
+      "bytes": 5482,
+      "sha256": "cdbc504fb0acf6e79cd2a80c6c1c03a00f7dcfadc39b107af7f027a55f90921c"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/later-whole-work-interaction-20261217/request.json",
+      "bytes": 49183,
+      "sha256": "9d5994aa698a14b03f3e51622a67fea5678f3e97cfd035dccf90c827e34a2418"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/later-whole-work-interaction-20261217/response.json",
+      "bytes": 4315,
+      "sha256": "26539a485189ab4f00e4cb657c951ab83e1bec0441c41cdbacf659e5799c4591"
+    },
+    {
       "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/current.json",
       "source_bytes": 17332,
       "source_sha256": "997e703dac9d04e1ca6eca7cfd8b2375fe26731fcac519b0ec49bc2bcec759fb",
