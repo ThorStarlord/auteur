@@ -1,16 +1,16 @@
 # Auteur — Current Repository Status
 
-**Last reconciled:** 2026-12-16 (P01-P50 integrated; canonical main `c59c97853c1f720d0f775a7d38ced954b86858f1`; product-code baseline `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`; M6 remains open)
+**Last reconciled:** 2026-12-17 (P01-P50 integrated; canonical main `b35a0422bebe230870d15fa3362f71997d124a33`; product-code baseline `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`; M6 remains open)
 **Agent-first Narrative Architecture implementation baseline:** [PR #510](https://github.com/ThorStarlord/auteur/pull/510) — implemented and verified for its authorized scope; not release-qualified.
-**Main reviewed for this reconciliation:** `c59c97853c1f720d0f775a7d38ced954b86858f1`; PRs #809, #816, and #817 and their later evidence records are included. Product-code baseline is `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`.
+**Main reviewed for this reconciliation:** `b35a0422bebe230870d15fa3362f71997d124a33`; PRs #809 and #816-#818 and their retained evidence are included. PR #818 updates the C1-C12 reconciliation and current evidence; it changes no product code. Product-code baseline is `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`.
 **Product-use evidence baseline:** `4122321fe09d1959278fdd087fc29f85e2f3a9d2` (PR #436 merge)
 **Latest published release:** `v0.37.1` (`pyproject.toml` `1.0.0` is not publication evidence)
 
 Short operational handoff only; history belongs in Git, PRs, issues, qualification, and evidence records. Read [MISSION.md](MISSION.md), [docs/narrative-architecture.md](docs/narrative-architecture.md), and [docs/product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 
-## Current handoff - 2026-12-16
+## Current handoff - 2026-12-17
 
-Canonical main is `c59c97853c1f720d0f775a7d38ced954b86858f1`; the integrated product-code baseline is `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`. PR #809 corrects Book reconciliation so independent edits in multiple Chapters route through their Chapter owners while a detected moved paragraph remains unresolved. Its focused tests passed 33/33; Ruff and diff checks passed, and independent review found no blocker. PR #816 preserves the bounded four-Chapter Book 7 punctuation correction and Book Expression v003 export journey. PR #817 reconciles the fresh served-API re-entry evidence and current C1-C12 baseline. These are local evidence and documentation increments; no hosted CI or release qualification was initiated.
+Canonical main is `b35a0422bebe230870d15fa3362f71997d124a33`; the integrated product-code baseline remains `9d14331d8ddd6b6814afc1622dcaa0f9b321c193`. PR #809 corrects Book reconciliation so independent edits in multiple Chapters route through their Chapter owners while a detected moved paragraph remains unresolved. Its focused tests passed 33/33; Ruff and diff checks passed, and independent review found no blocker. PR #816 preserves the bounded four-Chapter Book 7 punctuation correction and Book Expression v003 export journey. PR #817 records fresh served-API re-entry. PR #818 reconciles the current C1-C12 evidence and claim limits; it changes no product code. These are local evidence and documentation increments; no hosted CI or release qualification was initiated.
 
 The retained Book 7 Tomas request identity was reconciled: request `1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160`, candidate `realization-96fe1025d2f70f1d2be3ff82`, and response envelope match the persisted latest request. The superseded Inez response remains valid only for its own older request and is refused against Tomas's current pointer; no response was relabeled. No separate rejected envelope was retained. The exact dependency comparison and the independent recommendation to keep Tomas's scene as separate working Studio material are in the [Tomas continuation record](docs/qualification-evidence/m7-book7-authoring-journey-20261215/tomas-continuation.md).
 
