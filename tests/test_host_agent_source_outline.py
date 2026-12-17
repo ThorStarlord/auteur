@@ -174,6 +174,8 @@ def _outline_output(manifest):
                 purpose="Inez notices the screen's changed arrangement and asks to inspect the hinge.",
                 advancing_threads=("Inez's inquiry", "Tomas's craft"),
                 character_pressure="Inez asks without accusation; Tomas pursues his shadow experiment.",
+                setup=("The screen's changed arrangement is visible, but its cause remains open.",),
+                payoff=("Inez's request begins an inquiry without naming a responsible person.",),
                 reader_after="The screen has moved, but its cause remains open.",
                 source_item_id="room-at-four",
                 source_evidence="May I look at the hinge?",
@@ -264,6 +266,12 @@ def test_source_derived_chapter_plan_and_draft_keep_only_its_exact_source(tmp_pa
         expected_session_version=projection.session_version,
         command_id="propose-source-chapter-plan",
     )
+    chapter_plan = projection.continuation.chapter_plan
+    assert chapter_plan is not None
+    assert chapter_plan.reader_knows == "The request begins an inquiry without naming a responsible person."
+    assert chapter_plan.reader_feels is None
+    assert "The screen's changed arrangement is visible" in chapter_plan.recommended_shape
+    assert "Inez's request begins an inquiry" in chapter_plan.recommended_shape
     projection = app.accept_chapter_plan(
         expected_session_version=projection.session_version,
         command_id="accept-source-chapter-plan",

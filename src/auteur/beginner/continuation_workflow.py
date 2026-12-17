@@ -475,6 +475,24 @@ def propose_chapter_plan(current: ContinuationState | None) -> ContinuationState
         return current
     assert current.outline_proposal is not None
     source = current.outline_proposal.chapters[0]
+    source_grounded = bool(
+        source.source_item_id and source.source_evidence and source.source_interpretation
+    )
+    if source_grounded:
+        shape_open = source.setup[0] if source.setup else source.role
+        shape_close = source.payoff[-1] if source.payoff else source.reader_after
+        recommended_shape = (
+            f"Begin with the Outline setup: {shape_open} "
+            f"Develop the Chapter's stated purpose, then close with the Outline payoff: {shape_close}"
+        )
+        reader_knows = source.source_interpretation
+        reader_feels = None
+    else:
+        recommended_shape = (
+            "Enter from the current state, apply pressure, and end with a changed choice."
+        )
+        reader_knows = source.reader_after
+        reader_feels = "The story's central pressure is now active."
     plan = ChapterPlan(
         chapter_index=source.chapter_index,
         role=source.role,
@@ -483,11 +501,9 @@ def propose_chapter_plan(current: ContinuationState | None) -> ContinuationState
         character_pressure=source.character_pressure,
         setup=source.setup,
         payoff=source.payoff,
-        reader_knows=source.reader_after,
-        reader_feels="The story's central pressure is now active.",
-        recommended_shape=(
-            "Enter from the current state, apply pressure, and end with a changed choice."
-        ),
+        reader_knows=reader_knows,
+        reader_feels=reader_feels,
+        recommended_shape=recommended_shape,
     )
     return current.model_copy(update={"chapter_plan": plan})
 

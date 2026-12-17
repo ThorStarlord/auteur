@@ -73,7 +73,7 @@ class ChapterPlan(BaseModel):
     setup: tuple[str, ...] = ()
     payoff: tuple[str, ...] = ()
     reader_knows: str = Field(min_length=1)
-    reader_feels: str = Field(min_length=1)
+    reader_feels: str | None = None
     recommended_shape: str = Field(min_length=1)
 
 
