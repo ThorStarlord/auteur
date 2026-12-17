@@ -269,7 +269,7 @@ def test_source_derived_chapter_plan_and_draft_keep_only_its_exact_source(tmp_pa
     chapter_plan = projection.continuation.chapter_plan
     assert chapter_plan is not None
     assert chapter_plan.reader_knows == "The request begins an inquiry without naming a responsible person."
-    assert chapter_plan.reader_feels == "The screen has moved, but its cause remains open."
+    assert chapter_plan.reader_feels is None
     assert "The screen's changed arrangement is visible" in chapter_plan.recommended_shape
     assert "Inez's request begins an inquiry" in chapter_plan.recommended_shape
     projection = app.accept_chapter_plan(

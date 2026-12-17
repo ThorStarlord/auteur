@@ -486,7 +486,7 @@ def propose_chapter_plan(current: ContinuationState | None) -> ContinuationState
             f"Develop the Chapter's stated purpose, then close with the Outline payoff: {shape_close}"
         )
         reader_knows = source.source_interpretation
-        reader_feels = source.reader_after
+        reader_feels = None
     else:
         recommended_shape = (
             "Enter from the current state, apply pressure, and end with a changed choice."
