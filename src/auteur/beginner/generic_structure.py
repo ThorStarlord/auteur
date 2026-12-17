@@ -103,9 +103,14 @@ _GENERIC_CARDS: tuple[QualificationCard, ...] = (
         card_id="structure.reversal-placement",
         stage=QualificationStage.STRUCTURE,
         title="Reversal placement",
-        question="Where should the story's major reversal land?",
+        question="How should the story use a major reversal, if at all?",
         source_subject="Generic structure: reversal",
-        options=("Midpoint reversal", "Reversal near the climax", "Many small reversals"),
+        options=(
+            "Midpoint reversal",
+            "Reversal near the climax",
+            "Many small reversals",
+            "No single major reversal",
+        ),
         recommendation="Midpoint reversal",
         narrative_principle="Reversal placement decides when the story reframes what the protagonist believed.",
         warnings_or_tensions=(
@@ -117,7 +122,12 @@ _GENERIC_CARDS: tuple[QualificationCard, ...] = (
         ),
         evidence_references=_evidence(
             "generic.structure.reversal",
-            ("Midpoint reversal", "Reversal near the climax", "Many small reversals"),
+            (
+                "Midpoint reversal",
+                "Reversal near the climax",
+                "Many small reversals",
+                "No single major reversal",
+            ),
             "Midpoint reversal",
         ),
     ),
