@@ -601,6 +601,44 @@ She went after Tovan and Oran. Behind her, the next pair of porters had reached 
 
 **Cold excerpt reading:** An independent reader experienced the span as useful and attractive in its ordinary use, with the pause over the river carrying the scene's appeal. The reader found no consequential confusion after an earlier, unclear exchange about the west post was removed. They noted minor uncertainty about the bend and path positions; the current revision clarifies those movements. This is reception of one working excerpt, not an assessment of the whole Book.
 
+### Working scene: The high way through
+
+**Status:** provisional working prose, not accepted fiction or established Series history. This realizes the planned first walk through the three tunnels and the completed passage. It provisionally places the new passage beyond the third, upper tunnel; that geographic relationship remains a working Structure proposal, not an accepted decision. The plateau remains an open destination, not a discovered settlement or promised reward.
+
+The first full walk took longer than Iria expected.
+
+They went in the order Tovan had marked on his working survey: the old high track and first tunnel, the exposed climb, the second and third tunnels, then the new passage joining the route beyond them. The new way did not straighten the gorge. It let people cross it without pretending the rock had been made level.
+
+At the first tunnel, the river's noise followed them under the stone. At the second, it dropped away so suddenly that Iria heard the scrape of a pack buckle against the wall. The third, highest tunnel opened onto a strip of sky and the red roofs below. Nothing in the tunnels matched; one held the day's warmth, another smelled of rain, and the last gave the river back in a wide bright reach.
+
+Oran walked the passage twice. On the first walk he watched where boots fell and where pack frames needed room. On the second he stopped at the turn where the rail followed the rock's curve.
+
+"That is the line I wanted," he said.
+
+He did not look at Iria. He set his palm near the rail, leaving a little space, as if he could feel its curve without touching it. The passage made the longer alignment visible. It had not hidden the difficult ground or asked her to mistake a pause for effortless reach. The stone held where Oran had judged it would; the span met it cleanly.
+
+Tovan stayed near the third, upper tunnel mouth, checking a mark on the survey against the face of the rock. His commission had begun as a route through the gorge. The town had separately commissioned him to return and survey that tunnel after the route line was finished.
+
+An elderly mapmaker waited at the work table beside the trail. He had brought a sheet folded into quarters, its corners soft from handling. When Tovan came over, the mapmaker opened it without ceremony.
+
+The drawn contours reached a rise beyond the upper tunnel and stopped at the edge of the surveyed ground. Past that, the paper was blank.
+
+"The plateau continues," the mapmaker said. "The survey does not."
+
+Tovan bent over the sheet. He asked about the last fixed point, the season, and whether the old bearings had been checked against the newer stone marks. The mapmaker answered what he knew and tapped the blank with one finger where he did not.
+
+Iria looked from the open map to the way they had just crossed. She wanted to go beyond the measured line and find out what the path felt like after it ended. Tovan was already asking what an upper-tunnel survey would require, and Oran had turned back toward the passage to speak with the stone crew.
+
+The mapmaker refolded the sheet along its old creases and handed it to Tovan.
+
+Iria waited until Tovan had finished his questions before she told him she wanted to travel there. He looked up from the map.
+
+"The upper tunnel first," he said. "Then I'll know where a new line can begin."
+
+It was not a promise of what they would find. Iria looked once more through the three tunnel mouths, each holding a different piece of the gorge, and started back toward town.
+
+**Cold excerpt reading:** An independent reader understood Iria's desire to travel, Tovan's evidence-first survey work, and Oran's design satisfaction as distinct purposes. The reader found the passage's river and tunnel sequence legible, but asked which tunnel was upper and where the new passage joined. The current working version identifies the third as upper and proposes that the passage joins beyond it; those positions remain provisional Structure, not accepted canon. This was reception of one excerpt, not the whole Book.
+
 ## Book V — The White Quarry
 
 **Artistic center:** spectacular strength, direct rivalry, and a genuinely distinct achievement.
