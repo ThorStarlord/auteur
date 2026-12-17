@@ -24,3 +24,9 @@ Two blind whole-work readings were performed against the five-Chapter assembled 
 The Product's existing owners completed Chapter planning, source-bound Chapter drafting, critic review, explicit Chapter acceptance, Chapter Expression acceptance, five-Chapter Book assembly and fresh-process freshness inspection. These are local disposable-project exercises. They do not establish human usability, full-Book completion, independent effectiveness beyond the stated readings, M6 completion, release qualification, or canonical author acceptance.
 
 The original Project was created under the system temporary directory and copied here intact except for transient lock files. Relative Project content and provenance are preserved. The archived `bible.json` includes the later Chapter 5 working revision; its manifest retains the earlier source fingerprint and records the current archive fingerprint. No accepted narrative state in an author-owned canonical Project was changed.
+
+## Served browser re-entry on current main
+
+On product baseline `3404671b9d0950a46b950f7f2a00daafa7ec83ae`, a fresh served Beginner browser reopened the retained Chapter 5 and Book 7 working continuation in a disposable reconstruction from this Project snapshot and the accepted-book fork's two manifested Book files. It showed Chapter 5 as accepted, Chapter 6 as the current Working position and next action, and Book Expression revision 2 as the accepted snapshot. The plan remains 5 accepted Chapters out of 25 planned. No JavaScript errors occurred, and Chapter 5 prose and acceptance hashes were unchanged. Exact details are in [the served re-entry receipt](served-browser-reentry-20261217.json).
+
+This advances C11's current-work orientation and fresh re-entry observation. It did not execute critics, reconcile or export the Book, or demonstrate human usability. The local publishing preflight applies to the accepted snapshot; it does not mark the 25-Chapter plan complete.

@@ -1,0 +1,57 @@
+{
+  "evidence_type": "served-browser-reentry",
+  "observed_at": "2026-12-17",
+  "product_baseline": {
+    "git_sha": "3404671b9d0950a46b950f7f2a00daafa7ec83ae",
+    "tree": "3c5ddacb90e0cd89ff04f069c081664c1de0cd64",
+    "runtime_import": "src/auteur/__init__.py"
+  },
+  "disposable_project": {
+    "name": "The Light Behind the Fold - Book 7 Working Continuation",
+    "source_package": "docs/qualification-evidence/m7-book7-authoring-journey-20261217",
+    "source_manifest_sha256": "0b337cb5fe7cb81c32a56493919641266de894ece3c5deb05e83c1c02da89412",
+    "accepted_working_book_fork_manifest_sha256": "ec1d1e9d3c3a7dd98c17866d87f00bb36c16125154c47c874b5ddf61f7529046",
+    "reconstruction": "Disposable copy of the retained Project snapshot with the two accepted Book Expression files overlaid exactly from the fork manifest; no author-owned Project was opened or changed.",
+    "overlaid_files": [
+      {
+        "path": "book/expression/accepted.yaml",
+        "sha256": "0af81a4925cb3638e8934ce6d9f35b9b5aa2986e32b7b711141ff3620d73463d"
+      },
+      {
+        "path": "book/expression/book_v002.yaml",
+        "sha256": "0af81a4925cb3638e8934ce6d9f35b9b5aa2986e32b7b711141ff3620d73463d"
+      }
+    ],
+    "chapter_5_candidate_sha256": "b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6"
+  },
+  "served_journey": {
+    "server": "fresh BeginnerWorkspaceServer process on an ephemeral localhost port",
+    "browser": "headless Chromium via Playwright",
+    "route": "/beginner.html?chapter=5",
+    "actions": [
+      "Opened Chapter 5 review and Book orientation from the same Project.",
+      "Expanded the optional Technical Book details to inspect the accepted Book expression and publication preflight."
+    ],
+    "observed_state": {
+      "chapter_status": "Chapter 5 · accepted",
+      "chapter_next_action": "Re-orient the story and plan Chapter 6.",
+      "book_position": "Chapter 6 · Working",
+      "book_next_action": "Write Chapter 6",
+      "accepted_chapters": 5,
+      "planned_chapters": 25,
+      "book_expression": "accepted (rev 2)",
+      "reconciliation_status": "not_started",
+      "publication_preflight_ready": true,
+      "book_review_copy_visible": false,
+      "javascript_errors": []
+    },
+    "prose_and_acceptance_hashes_unchanged": true
+  },
+  "claim_limits": [
+    "This is a served re-entry observation of retained working material, not a new Chapter critic execution or acceptance decision.",
+    "The accepted Book expression is the current working continuation snapshot; the 25-Chapter plan remains open and the browser's next action is to write Chapter 6.",
+    "The publication preflight indicates local export availability for the accepted snapshot; no export was run, and this does not establish Book completion.",
+    "Headless browser inspection does not establish human usability or preference.",
+    "No product code or narrative state changed."
+  ]
+}
