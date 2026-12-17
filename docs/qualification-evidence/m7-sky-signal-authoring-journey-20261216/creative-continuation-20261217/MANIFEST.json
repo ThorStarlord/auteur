@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/current.json",
+      "source_sha256": "c6622ea0d49265f06fff2fcadaac332e2c70669e8f6f28ad73d62d8f09a76441",
+      "source_bytes": 17730,
+      "git_sha256": "c6622ea0d49265f06fff2fcadaac332e2c70669e8f6f28ad73d62d8f09a76441",
+      "git_bytes": 17730
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/latest_request.json",
+      "source_sha256": "c5a11e516a06c4a42388cd0aeb40b47b69e27cbb7df6682f0e5534d2880ab1b0",
+      "source_bytes": 91,
+      "git_sha256": "c5a11e516a06c4a42388cd0aeb40b47b69e27cbb7df6682f0e5534d2880ab1b0",
+      "git_bytes": 91
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/100951ed61e843e415f0b2bdf6f5626cd21cb78b7107a03f99454427b70ca8e3/request.json",
+      "source_sha256": "a7e0c112dea552966ec4ee66ca17b983c6841bfa4d562296acbe233826c098de",
+      "source_bytes": 54357,
+      "git_sha256": "a7e0c112dea552966ec4ee66ca17b983c6841bfa4d562296acbe233826c098de",
+      "git_bytes": 54357
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/100951ed61e843e415f0b2bdf6f5626cd21cb78b7107a03f99454427b70ca8e3/response.json",
+      "source_sha256": "73122ec3448597d25c8a30dcb8f9de29f791ca789c603f0ee38ba532683a73d9",
+      "source_bytes": 1514,
+      "git_sha256": "73122ec3448597d25c8a30dcb8f9de29f791ca789c603f0ee38ba532683a73d9",
+      "git_bytes": 1514
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/100951ed61e843e415f0b2bdf6f5626cd21cb78b7107a03f99454427b70ca8e3/result.json",
+      "source_sha256": "1279ee0facfb12bd971fff6e3d613e60d4d68d9210c7c51f5df7c5a06c7d5bba",
+      "source_bytes": 4611,
+      "git_sha256": "1279ee0facfb12bd971fff6e3d613e60d4d68d9210c7c51f5df7c5a06c7d5bba",
+      "git_bytes": 4611
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/81fcd0e889dd82b8fcb5b8d761724f7c6adad5971e95fc12eec7807f199ac1f9/request.json",
+      "source_sha256": "308c8af19f40a0c705a52f87275ffa95f546bb686ff9a2a5429e626702225092",
+      "source_bytes": 54165,
+      "git_sha256": "308c8af19f40a0c705a52f87275ffa95f546bb686ff9a2a5429e626702225092",
+      "git_bytes": 54165
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/81fcd0e889dd82b8fcb5b8d761724f7c6adad5971e95fc12eec7807f199ac1f9/response.json",
+      "source_sha256": "8b1d03cd440139626260d724ba181fcd9caf2687a61d4e125f42c00036e466b0",
+      "source_bytes": 1412,
+      "git_sha256": "8b1d03cd440139626260d724ba181fcd9caf2687a61d4e125f42c00036e466b0",
+      "git_bytes": 1412
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/81fcd0e889dd82b8fcb5b8d761724f7c6adad5971e95fc12eec7807f199ac1f9/result.json",
+      "source_sha256": "fff770c8b5b0d3d8801bdcc3bbd73ddf1130afd4546bec8acd23df222c9a952d",
+      "source_bytes": 4310,
+      "git_sha256": "fff770c8b5b0d3d8801bdcc3bbd73ddf1130afd4546bec8acd23df222c9a952d",
+      "git_bytes": 4310
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/discoveries/requests/95499ad2cb174bf019d923d92a3f055b78b83ef6bdb78fa13200e681e3e1906d/request.json",
+      "source_sha256": "46646ccb73b85159c78f306c62cd224f36bcd7d7f12747b0929fa33a640a9391",
+      "source_bytes": 54357,
+      "git_sha256": "46646ccb73b85159c78f306c62cd224f36bcd7d7f12747b0929fa33a640a9391",
+      "git_bytes": 54357
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/latest_request.json",
+      "source_sha256": "402ad8638073bc37f50c951e21b0715352d4ead912adf72751f7686df5032563",
+      "source_bytes": 91,
+      "git_sha256": "402ad8638073bc37f50c951e21b0715352d4ead912adf72751f7686df5032563",
+      "git_bytes": 91
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/requests/24f7388e0b4e2fffd9c43a8133bc1c190d55a517a4cf324c3779be0f91fe3261/request.json",
+      "source_sha256": "2cb22301ae92205b4143b37396d4dc8bdac3b0bb08901f7e391cebafb3b3c18f",
+      "source_bytes": 84498,
+      "git_sha256": "2cb22301ae92205b4143b37396d4dc8bdac3b0bb08901f7e391cebafb3b3c18f",
+      "git_bytes": 84498
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/requests/24f7388e0b4e2fffd9c43a8133bc1c190d55a517a4cf324c3779be0f91fe3261/response.json",
+      "source_sha256": "f218e8ea6f44951c6dbadd8f4efc01f522a2b9d2f00ea91392d59adac69a19c1",
+      "source_bytes": 11069,
+      "git_sha256": "f218e8ea6f44951c6dbadd8f4efc01f522a2b9d2f00ea91392d59adac69a19c1",
+      "git_bytes": 11069
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/architecture/requests/8a40543fc85acac3a056dfe20e9e0fdba2fcdc41e91e9541d32156f5f4616307/request.json",
+      "source_sha256": "f8eefa98c8f94d03eead01a6a8d6eb80b63cfacd9055419f2bd28b4be4d8050c",
+      "source_bytes": 49070,
+      "git_sha256": "f8eefa98c8f94d03eead01a6a8d6eb80b63cfacd9055419f2bd28b4be4d8050c",
+      "git_bytes": 49070
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/canvas.json",
+      "source_sha256": "8290c296219a29269760729cd285e5cb872e461813ff5b19d6b7125ad2964167",
+      "source_bytes": 14251,
+      "git_sha256": "8290c296219a29269760729cd285e5cb872e461813ff5b19d6b7125ad2964167",
+      "git_bytes": 14251
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/current.json",
+      "source_sha256": "cb788f65e32b798cdffa29137c0363c954f76c2dfc3de3dc73cddaf874137944",
+      "source_bytes": 3678,
+      "git_sha256": "7c111203e20e08cb2c9c15a77112a4556c4d7c2d70b406197316aaf9a717da07",
+      "git_bytes": 3632
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/latest_request.json",
+      "source_sha256": "1438d30486f96a2e06f8ce8b105b4cb7d443cc71ad0084f1607b57a72a25108d",
+      "source_bytes": 94,
+      "git_sha256": "8c06aeadadc35746c91d99eaaf3a11692d5f4f46bc30d3f277431429196320ae",
+      "git_bytes": 91
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/763f3cec808613f6a6e3d4ea1526eb38654048b538968b8e6bf54f3203146d51/request.json",
+      "source_sha256": "4abb9dce46926840c74fc60079c816c904edb0fc17e62b175d758d35706c7f58",
+      "source_bytes": 47774,
+      "git_sha256": "4abb9dce46926840c74fc60079c816c904edb0fc17e62b175d758d35706c7f58",
+      "git_bytes": 47774
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/763f3cec808613f6a6e3d4ea1526eb38654048b538968b8e6bf54f3203146d51/response.json",
+      "source_sha256": "c74e091b904030e3d2087df37ad8503d8775b29f5f77520d3c8d9a14577e0de0",
+      "source_bytes": 2985,
+      "git_sha256": "c74e091b904030e3d2087df37ad8503d8775b29f5f77520d3c8d9a14577e0de0",
+      "git_bytes": 2985
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/763f3cec808613f6a6e3d4ea1526eb38654048b538968b8e6bf54f3203146d51/review.json",
+      "source_sha256": "cbd3a2521352be0fe15ca14f3cf6e8df0a0df3d4b3001a4d57b7b6a5420d377f",
+      "source_bytes": 3742,
+      "git_sha256": "cbd3a2521352be0fe15ca14f3cf6e8df0a0df3d4b3001a4d57b7b6a5420d377f",
+      "git_bytes": 3742
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/8be23fd8247c5896b1bffd045281cc7f4faf43d9bedc241c5e25d31f02784fcd/request.json",
+      "source_sha256": "e2db9c9b06468745710204e4f2c6b4aaf7ca9c31d9c304bcbed110437fac3c81",
+      "source_bytes": 48694,
+      "git_sha256": "5e2d2d330e19dc4805a4b4a024bec5446b43c8ce9a65d5a37d8cce9e41aaa8cc",
+      "git_bytes": 48669
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/8be23fd8247c5896b1bffd045281cc7f4faf43d9bedc241c5e25d31f02784fcd/response.json",
+      "source_sha256": "c8429809a3b0f088545dd982bf6115128119fa5d96e4e2eab9a55f10997ea194",
+      "source_bytes": 3622,
+      "git_sha256": "40737a8a751d33222a7d6b7b039b8f85e811f58d5de5080a8bcc07dce6a05857",
+      "git_bytes": 3610
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/8be23fd8247c5896b1bffd045281cc7f4faf43d9bedc241c5e25d31f02784fcd/review.json",
+      "source_sha256": "2de0522ba5326c47452ae535566a197cf33723e7e7176174e963a37615a3ab98",
+      "source_bytes": 4668,
+      "git_sha256": "a39d9dd48c26d3dd84f68fbfbcd0271ca0119ac53233d63f4934c8621b347e48",
+      "git_bytes": 4596
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/f912a0ee006287d65c7a1f7b5cd15354d181f431569097a90bc2654de3934272/host-agent-response.json",
+      "source_sha256": "fc16397d1c1f9768045c190fcab67a9f1a3a26cc3a8f28eec9e99e9bd598c3e7",
+      "source_bytes": 2231,
+      "git_sha256": "fc16397d1c1f9768045c190fcab67a9f1a3a26cc3a8f28eec9e99e9bd598c3e7",
+      "git_bytes": 2231
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/f912a0ee006287d65c7a1f7b5cd15354d181f431569097a90bc2654de3934272/request.json",
+      "source_sha256": "d9b2d98f22b2f2f6005f90ad2d9221a05372d4357471bb2336f6ee06c080b25d",
+      "source_bytes": 44321,
+      "git_sha256": "d9b2d98f22b2f2f6005f90ad2d9221a05372d4357471bb2336f6ee06c080b25d",
+      "git_bytes": 44321
+    },
+    {
+      "path": ".auteur/beginner/studio/canvases/sky-signal-studio-20261216/realization/requests/f912a0ee006287d65c7a1f7b5cd15354d181f431569097a90bc2654de3934272/response.json",
+      "source_sha256": "fc16397d1c1f9768045c190fcab67a9f1a3a26cc3a8f28eec9e99e9bd598c3e7",
+      "source_bytes": 2231,
+      "git_sha256": "fc16397d1c1f9768045c190fcab67a9f1a3a26cc3a8f28eec9e99e9bd598c3e7",
+      "git_bytes": 2231
+    },
+    {
+      "path": ".auteur/quick_draft/quick-20261217T115604136489Z-f942c5b1/host_agent_request.json",
+      "source_sha256": "18293886cd08c9bdc82e22ca3066051709e8d5df901a01606304b9e8cd0320b8",
+      "source_bytes": 9649,
+      "git_sha256": "8d83b664b3058b06ff2cb8dd7b45178496b7ce6af927acb8adac2d822b95097d",
+      "git_bytes": 9635
+    },
+    {
+      "path": ".auteur/quick_draft/quick-20261217T115604136489Z-f942c5b1/host_agent_response.json",
+      "source_sha256": "9023356b2f359952a3fb8ec62f0b91575b1eea99c90316903e47daa1c4a030c6",
+      "source_bytes": 3834,
+      "git_sha256": "7c73eaf4c6cbfe5b13661763a89cb7e29001549eaae9cad681520f7c5f5e0eb2",
+      "git_bytes": 3822
+    },
+    {
+      "path": ".auteur/quick_draft/quick-20261217T115604136489Z-f942c5b1/provisional_bible.json",
+      "source_sha256": "9c21c14fc9a113ac520e6a364ebfaf3d8e5982f8e5d85c31112c13cc1b9da6ba",
+      "source_bytes": 123,
+      "git_sha256": "090b408353729d91d466137db1d1822cd31471ba16296caade35ac5fc0fd62f4",
+      "git_bytes": 116
+    },
+    {
+      "path": ".auteur/quick_draft/quick-20261217T115604136489Z-f942c5b1/scaffold.yaml",
+      "source_sha256": "cd30b7144251f5e01bad5bf3d51ab592d8a833ff35dde27c00b14021102a4f5a",
+      "source_bytes": 9304,
+      "git_sha256": "bbdd6faec4b11b49deefdc91e54cfda6879cc1519f776d1314efc5c6bf1732b0",
+      "git_bytes": 9132
+    },
+    {
+      "path": ".auteur/quick_draft/quick-20261217T115604136489Z-f942c5b1/scene_draft.md",
+      "source_sha256": "a38849a8a973155d42835780201a53bae961e1c0bc0c331f6a660d3c22dccc98",
+      "source_bytes": 3351,
+      "git_sha256": "a38849a8a973155d42835780201a53bae961e1c0bc0c331f6a660d3c22dccc98",
+      "git_bytes": 3351
+    }
+  ]
+}

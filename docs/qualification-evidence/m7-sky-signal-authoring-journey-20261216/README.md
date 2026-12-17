@@ -38,3 +38,5 @@ The retained Vision calls the work fantasy, but the current native `StoryType.ge
 A fresh Python process reopened the source manifest, accepted Story Direction and Story Identity at session version 7. The project did not produce accepted Structure, Outline, Chapters or a Book. No code changed; this was local product exercise, not served-browser or human-usability evidence, release qualification, or M6 completion.
 
 The retained owner packets, Canvas, Quick Draft state, accepted candidate and response are copied alongside this record. Because Git normalizes several Windows CRLF files to LF, `MANIFEST.json` records both the copied run-artifact SHA-256/byte length and the Git-index SHA-256/byte length for each retained file.
+
+The undertaking continued on 2026-12-17 with a current-request Realization response and a source-bound, unaccepted Quick Draft scene. Its exact request/response files and updated disposable Canvas are preserved in [the creative continuation](creative-continuation-20261217/README.md), with a separate manifest for those additions.

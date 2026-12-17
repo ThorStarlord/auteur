@@ -1,0 +1,172 @@
+schema: quick_draft_spike_v1
+session_id: quick-20261217T115604136489Z-f942c5b1
+status: inferred_provisional
+authority:
+  story_setup: not_accepted
+  structure: not_accepted
+  scene_draft: working_only
+  canon_acceptance: deferred_until_after_draft
+  structural_reconciliation: deferred_until_after_draft
+inputs:
+  premise: On one finite evening, a harbor signaler considers whether to reopen a
+    familiar ferry route before seasonal winds close. She can distinguish overlapping
+    sky-currents only in a bounded view; the living sky remains larger than any reading.
+    A fellow signaler pursues an observatory apprenticeship for his own reasons.
+  first_scene_intent: 'Let the signaler complete her careful observation from shore,
+    then experience the harbor changing as a possible crossing moves: familiar lamps
+    separate, vanish behind one another, and return in altered relations across water
+    and sky. Keep the pleasure in perception and the crossing''s own lived movement,
+    without turning it into another test of skill. Do not establish that the ferry
+    safely departs or arrives. Leave the route decision and the sky''s larger meaning
+    open. Keep the apprentice independent and offstage unless the source gives him
+    a reason to be present.'
+  reader_experience: Make familiar harbor lights feel newly strange through motion
+    while their partial recognizability and the crossing's uncertainty remain pleasurable.
+inferred_scaffolding:
+  status: inferred_provisional
+  lenses:
+  - name: Main Story Engine
+    status: inferred_provisional
+  - name: Emotional & Aesthetic Framing
+    status: inferred_provisional
+  - name: Common Tropes
+    status: inferred_provisional
+  - name: Structural Shape
+    status: inferred_provisional
+  - name: Reader Experience
+    status: inferred_provisional
+  identity_container:
+    status: inferred_provisional
+    title: On one finite evening, a harbor signaler considers whether to reopen a
+      f
+    core_answer: On one finite evening, a harbor signaler considers whether to reopen
+      a familiar ferry route before seasonal winds close. She can distinguish overlapping
+      sky-currents only in a bounded view; the living sky remains larger than any
+      reading. A fellow signaler pursues an observatory apprenticeship for his own
+      reasons.
+    target_experience:
+      status: inferred_provisional
+      value:
+        primary: Make familiar harbor lights feel newly strange through motion while
+          their partial recognizability and the crossing's uncertainty remain pleasurable.
+        progression: static
+        secondary: []
+        avoid: []
+        primary_emotional_promise: Make familiar harbor lights feel newly strange
+          through motion while their partial recognizability and the crossing's uncertainty
+          remain pleasurable.
+        secondary_palette: []
+        avoided_experiences: []
+        emotional_trajectory: null
+        genre_emotion_stack: null
+        pov_experience_contracts: null
+      author_input_status: author_stated
+      author_input: Make familiar harbor lights feel newly strange through motion
+        while their partial recognizability and the crossing's uncertainty remain
+        pleasurable.
+      progression_status: not_author_specified
+      note: Any schema-default progression is provisional scaffolding, not an author-selected
+        emotional trajectory.
+    story_type:
+      status: inferred_provisional
+      value:
+        medium: short_story
+        mode: other
+        genre: other
+        subgenres: []
+        target_audience: adult
+        length_class: short_story
+    central_engine:
+      status: inferred_provisional
+      value:
+        want: 'Let the signaler complete her careful observation from shore, then
+          experience the harbor changing as a possible crossing moves: familiar lamps
+          separate, vanish behind one another, and return in altered relations across
+          water and sky. Keep the pleasure in perception and the crossing''s own lived
+          movement, without turning it into another test of skill. Do not establish
+          that the ferry safely departs or arrives. Leave the route decision and the
+          sky''s larger meaning open. Keep the apprentice independent and offstage
+          unless the source gives him a reason to be present.'
+        resistance: An immediate obstacle, uncertainty, or opposing desire prevents
+          the opening intention from resolving cleanly.
+        conflict: The first-scene intention meets resistance and forces a concrete
+          choice or discovery.
+        stakes: The opening must create a meaningful reason for the reader and the
+          viewpoint character to continue.
+        change: By the end of the first scene, the situation is meaningfully different
+          from how it began.
+    confidence: 0.25
+  scene_plan:
+    status: inferred_provisional
+    scene_id: quick_scene_01
+    pov_character: ''
+    location: ''
+    summary: 'Let the signaler complete her careful observation from shore, then experience
+      the harbor changing as a possible crossing moves: familiar lamps separate, vanish
+      behind one another, and return in altered relations across water and sky. Keep
+      the pleasure in perception and the crossing''s own lived movement, without turning
+      it into another test of skill. Do not establish that the ferry safely departs
+      or arrives. Leave the route decision and the sky''s larger meaning open. Keep
+      the apprentice independent and offstage unless the source gives him a reason
+      to be present.'
+    key_events:
+    - 'Let the signaler complete her careful observation from shore, then experience
+      the harbor changing as a possible crossing moves: familiar lamps separate, vanish
+      behind one another, and return in altered relations across water and sky. Keep
+      the pleasure in perception and the crossing''s own lived movement, without turning
+      it into another test of skill. Do not establish that the ferry safely departs
+      or arrives. Leave the route decision and the sky''s larger meaning open. Keep
+      the apprentice independent and offstage unless the source gives him a reason
+      to be present.'
+    character_state_changes: []
+    arc_advancements: []
+    estimated_tension: 5
+    emotional_tone: Make familiar harbor lights feel newly strange through motion
+      while their partial recognizability and the crossing's uncertainty remain pleasurable.
+    entry_state: On one finite evening, a harbor signaler considers whether to reopen
+      a familiar ferry route before seasonal winds close. She can distinguish overlapping
+      sky-currents only in a bounded view; the living sky remains larger than any
+      reading. A fellow signaler pursues an observatory apprenticeship for his own
+      reasons.
+    immediate_goal: 'Let the signaler complete her careful observation from shore,
+      then experience the harbor changing as a possible crossing moves: familiar lamps
+      separate, vanish behind one another, and return in altered relations across
+      water and sky. Keep the pleasure in perception and the crossing''s own lived
+      movement, without turning it into another test of skill. Do not establish that
+      the ferry safely departs or arrives. Leave the route decision and the sky''s
+      larger meaning open. Keep the apprentice independent and offstage unless the
+      source gives him a reason to be present.'
+    conflict: Introduce a plausible immediate obstacle or uncertainty that arises
+      naturally from the premise.
+    continuity_constraints:
+    - 'Premise: On one finite evening, a harbor signaler considers whether to reopen
+      a familiar ferry route before seasonal winds close. She can distinguish overlapping
+      sky-currents only in a bounded view; the living sky remains larger than any
+      reading. A fellow signaler pursues an observatory apprenticeship for his own
+      reasons.'
+    - Do not invent a whole-story ending or lock future structure.
+    - If viewpoint or location is ambiguous, keep it flexible rather than treating
+      an inference as established fact.
+draft:
+  status: draft_ready
+  review_status: not_reviewed
+  accepted: false
+  provider: host-agent/codex-subagent/GPT-6
+  current_file: scene_draft.md
+  edit_count: 0
+  backend_request:
+    file: host_agent_request.json
+    literary_source:
+      canvas_id: sky-signal-studio-20261216
+      item_id: sky-crossing-harbor
+      prose: 12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126
+      intentions: a0646f93e4e31cc38309f981062e113f7c471b525289a54d8c29d2a5dcf1959d
+    request_id: quick-20261217T115604136489Z-f942c5b1:2cb66e9a0cac386e
+    request_sha256: 2cb66e9a0cac386e9ace89e35bb73f6ce9ce751bf4245853f4d8ca81a47c8db6
+  candidate_sha256: a38849a8a973155d42835780201a53bae961e1c0bc0c331f6a660d3c22dccc98
+  backend_response:
+    file: host_agent_response.json
+    runtime: codex-subagent
+    model: GPT-6
+next_author_decision: Read or edit the draft first. Story setup decisions and story
+  updates remain intentionally deferred.
