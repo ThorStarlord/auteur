@@ -26,7 +26,7 @@ def test_cross_section_trace_has_source_linked_navigation_and_return():
 
 def test_focus_restoration_does_not_serialize_facet_as_story_content():
     js = (BROWSER / "studio.js").read_text(encoding="utf-8")
-    snapshot = js.split("function snapshot()", 1)[1].split("function queueSave()", 1)[0]
+    snapshot = js.split("function snapshot()", 1)[1].split("function queueSave(", 1)[0]
     assert "facet" not in snapshot and "selectedPhase" not in snapshot
     assert "function rememberFocus()" in js and "function restoreFocus()" in js
     assert 'phase: state.selectedPhase, search: $("find-nodes").value' in js

@@ -156,6 +156,7 @@ def test_discovery_is_invoked_without_choosing_questions_and_its_possibility_is_
         revised = copy.deepcopy(_candidate(store)["candidate"])
         revised["open_questions"][12] = revised["open_questions"][12] + REWORDED
         page.evaluate("() => { document.getElementById('architecture-handoff').open = true; }")
+        page.locator("#architecture-handoff summary").filter(has_text="Paste the coding agent's response yourself").click()
         page.locator("#architecture-response").fill(replay(waiting, revised))
         page.locator("#architecture-complete").click()
         page.wait_for_selector("#architecture-review:not([hidden])", timeout=15000)

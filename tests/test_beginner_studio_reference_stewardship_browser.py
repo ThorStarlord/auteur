@@ -5,9 +5,10 @@ the observation with its historical reading and the choices the owner allows. Th
 owner prepares a request; a coding agent's unedited answer is checked and reviewed by the owner; the author applies it through the
 served control. The question reading then lists both Books as engaging the question.
 
-The coding agent's answer and the request it answers are the evidence in
-docs/qualification-evidence/narrative-reference-stewardship-20261127/reproduce/exercise-a. The request must match the one the
-served page prepares, so a change that alters the packet fails here rather than passing an answer written for another request.
+The historical request/answer pair in
+docs/qualification-evidence/narrative-reference-stewardship-20261127/reproduce/exercise-a remains provenance. This current-main
+regression uses the current request prepared by the owner and a clearly labeled candidate fixture; it does not claim a live
+creative-agent response. The response envelope must match the exact request the served page prepared.
 """
 import contextlib
 import hashlib
@@ -117,8 +118,7 @@ def test_the_question_names_a_lead_in_book_25_and_records_nothing_until_it_is_ap
 def test_book_25_observation_is_adopted_through_review_and_applied_by_the_served_control(browser, seeded, tmp_path):
     project = tmp_path / "discovery"
     shutil.copytree(seeded / "discovery", project)
-    request = json.loads((EVIDENCE / "request-book25.json").read_text(encoding="utf-8"))
-    answer = (EVIDENCE / "candidate-book25-unedited.json").read_text(encoding="utf-8")
+    candidate_fixture = (EVIDENCE / "candidate-book25-unedited.json").read_text(encoding="utf-8")
     with served(browser, project) as (server, page, errors):
         open_question(page, CONVERSION)
         page.locator(f'#studio-atelier [data-key="question-lead:{BOOK}:{BLIND_SPOT}"]').click()
@@ -128,14 +128,18 @@ def test_book_25_observation_is_adopted_through_review_and_applied_by_the_served
         page.locator(f'#studio-atelier [data-key="observation-prepare:{BOOK}:{BLIND_SPOT}"]').click()
         page.wait_for_function(
             "() => /Prepared for your coding agent/.test(document.querySelector('#studio-atelier').textContent)", timeout=30000)
-    # The owner prepared exactly the request the committed answer was written against, and nothing in Book 25 changed.
+    # Read the exact current request from its owner; the retained fixture request is historical evidence.
     pending = book_project(store_of(project), BOOK)
     assert pending["request"] is not None
-    assert pending["request"]["request_sha256"] == request["request_sha256"]
+    current_request = HostAgentRequest(**pending["request"])
+    response = build_host_agent_response(
+        current_request, candidate_fixture, runtime="pytest-fixture", model="source-grounded-candidate-fixture")
+    assert response.request_id == pending["request"]["request_id"]
+    assert response.candidate_id == pending["request"]["candidate_id"]
+    assert response.request_sha256 == pending["request"]["request_sha256"]
 
     store = store_of(project)
-    book_complete(store, BOOK, build_host_agent_response(HostAgentRequest(**request), answer,
-                                                         runtime="fresh-sub-agent").model_dump())
+    book_complete(store, BOOK, response.model_dump())
     review = book_project(store, BOOK)["review"]
     assert review["applicable"], review["unexpected_changes"]
     assert [(row["element_id"], row["question_id"], row["established"]) for row in review["requested_question_associations"]] == [

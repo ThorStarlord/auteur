@@ -262,7 +262,7 @@ def test_an_architecture_change_makes_the_inquiry_stale(project):
     view = ask(project)
     seed.impact.reword_unrelated(store_of(project))
     assert project_architecture_inquiry(store_of(project))["status"] == "stale"
-    with pytest.raises(BeginnerConcurrencyError, match="inquiry baseline or design context changed"):
+    with pytest.raises(BeginnerConcurrencyError, match="inquiry baseline, intentions or design context changed"):
         complete_architecture_inquiry(store_of(project), answer(view))
 
 

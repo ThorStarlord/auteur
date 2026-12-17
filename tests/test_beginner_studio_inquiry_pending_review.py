@@ -164,7 +164,7 @@ def test_stale_proposal_rejects_the_answer_after_a_newer_revision(tmp_path):
     quieter["summary"] = "A newer proposal."
     complete_architecture(store, response(newer, quieter))
     assert project_architecture_inquiry(store)["status"] == "stale"
-    with pytest.raises(BeginnerConcurrencyError, match="baseline or design context changed"):
+    with pytest.raises(BeginnerConcurrencyError, match="baseline, intentions or design context changed"):
         complete_architecture_inquiry(store, packet(prepared, _review_answer()))
 
 

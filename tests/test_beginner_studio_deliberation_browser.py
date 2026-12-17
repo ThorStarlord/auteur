@@ -154,6 +154,7 @@ def test_two_questions_are_compared_investigated_revised_and_applied_with_their_
         # The revision also rewords a question the comparison did not concern: the review must say so.
         revised["open_questions"][OUTSIDE] = revised["open_questions"][OUTSIDE] + " Revised in passing."
         page.evaluate("() => { document.getElementById('architecture-handoff').open = true; }")
+        page.locator("#architecture-handoff summary").filter(has_text="Paste the coding agent's response yourself").click()
         page.locator("#architecture-response").fill(replay(waiting, revised))
         page.locator("#architecture-complete").click()
         page.wait_for_selector("#architecture-review:not([hidden])", timeout=15000)

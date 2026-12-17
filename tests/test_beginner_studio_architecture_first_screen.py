@@ -100,6 +100,7 @@ def test_architecture_opens_short_and_every_perspective_starts_on_the_first_scre
     try:
         page.goto(f"http://127.0.0.1:{server.port}/studio.html?canvas=oath")
         page.wait_for_selector("#architecture-reader:not([hidden])")
+        page.wait_for_function("() => !document.querySelector('#architecture-synthesis').hidden")
         reader = page.locator("#architecture-reader")
         glance = reader.inner_text()
         assert "At a glance" in glance
@@ -112,6 +113,7 @@ def test_architecture_opens_short_and_every_perspective_starts_on_the_first_scre
         assert "Functional tropes" not in glance
         assert reader.bounding_box()["height"] < 600
         assert top(page, "#viewport") < 1000
+        assert top(page, "#architecture-synthesis") > top(page, "#viewport")
 
         page.get_by_text("Read the full architecture").click()
         assert "Functional tropes" in reader.inner_text()
