@@ -96,6 +96,7 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
     outline_chapter = continuation.outline_proposal.chapters[0]
     source_outline = outline_chapter.source_cartographer_outline or {}
     scenes = []
+    selected_source_contexts = []
     for scene in continuation.scene_plans:
         source_scene = scene.source_cartographer_scene or {}
         source_events = source_scene.get("key_events", [])
@@ -104,8 +105,7 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
             key_events = [event for event in source_events if isinstance(event, str)]
         if not key_events and not scene.key_events_overridden:
             key_events = [scene.important_change]
-        scenes.append(
-            {
+        scene_outline = {
                 **source_scene,
                 "scene_id": scene.scene_id,
                 "pov_character": scene.pov,
@@ -121,8 +121,21 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
                 "conflict": scene.conflict,
                 "continuity_constraints": list(scene.continuity_constraints),
             }
-        )
-    return {
+        if scene.source_item_id is not None:
+            source_context = {
+                "source_manifest_sha256": scene.source_manifest_sha256,
+                "source_item_id": scene.source_item_id,
+                "source_section_sha256": scene.source_section_sha256,
+                "source_heading": scene.source_heading,
+                "source_evidence": scene.source_evidence,
+                "source_interpretation": scene.source_interpretation,
+                "source_uncertainties": list(scene.source_uncertainties),
+                "proposed_developments": list(scene.proposed_developments),
+            }
+            scene_outline["studio_source_context"] = source_context
+            selected_source_contexts.append(source_context)
+        scenes.append(scene_outline)
+    result = {
         **source_outline,
         "scope": "chapter",
         "chapter_index": 1,
@@ -136,6 +149,12 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
         "thematic_reinforcement": source_outline.get("thematic_reinforcement") or plan.reader_feels,
         "conflict_report": source_outline.get("conflict_report"),
     }
+    if continuation.outline_proposal.source_manifest_sha256 is not None:
+        result["studio_source_context"] = {
+            "source_manifest_sha256": continuation.outline_proposal.source_manifest_sha256,
+            "selected_sources": selected_source_contexts,
+        }
+    return result
 
 
 def _project_for_candidate(project_root: Path) -> Project:
