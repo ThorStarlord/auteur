@@ -1902,6 +1902,54 @@
     });
   }
 
+  function identityMappingValue(identity, destination) {
+    var parts = destination.split(".");
+    var value = identity;
+    for (var i = 0; i < parts.length; i += 1) {
+      if (!value || typeof value !== "object") return undefined;
+      value = value[parts[i]];
+    }
+    return value;
+  }
+
+  function identityMappingLabel(destination, value) {
+    if (destination === "story_type.genre" && value === "other") return "Other / left open";
+    return String(value).replace(/_/g, " ");
+  }
+
+  function identityMappingReviewHtml(selectedCandidate, preview) {
+    if (!selectedCandidate || !preview || !preview.candidate_identity) return "";
+    var labels = {
+      "story_type.genre": "Genre",
+      "story_type.length_class": "Story length",
+      "target_experience.primary": "Main reader experience",
+    };
+    var differences = (preview.mapping_records || []).filter(function (record) {
+      if (record.disposition !== "MAPS_TO_CANON" || !labels[record.destination_field]) return false;
+      var selectedValue = identityMappingValue(selectedCandidate, record.destination_field);
+      var composedValue = identityMappingValue(preview.candidate_identity, record.destination_field);
+      return selectedValue !== undefined && selectedValue !== null && selectedValue !== composedValue;
+    });
+    if (!differences.length) return "";
+    return '<section class="identity-mapping-review" aria-label="Review changes to your chosen direction">' +
+      "<h3>Review a changed choice</h3>" +
+      "<p>Auteur's working composition changes a value from the direction you chose. Review the two values before deciding whether to keep the composition.</p>" +
+      differences.map(function (record) {
+        var destination = record.destination_field;
+        var selectedValue = identityMappingValue(selectedCandidate, destination);
+        var composedValue = identityMappingValue(preview.candidate_identity, destination);
+        return '<article class="identity-mapping-difference"><h4>' + escapeHtml(labels[destination]) + "</h4>" +
+          '<p><strong>Your chosen direction:</strong> ' + escapeHtml(identityMappingLabel(destination, selectedValue)) + "</p>" +
+          '<p><strong>Current composition:</strong> ' + escapeHtml(identityMappingLabel(destination, composedValue)) + "</p>" +
+          '<button type="button" class="review-action" data-preserve-identity-mapping="' +
+          escapeHtml(record.mapping_id) + '" data-preserve-identity-value="' +
+          escapeHtml(String(selectedValue)) + '" data-preserve-identity-label="' +
+          escapeHtml(labels[destination]) + '" data-testid="preserve-identity-mapping">Keep the chosen direction value</button></article>';
+      }).join("") +
+      '<p class="hint">This revises the working Identity proposal. The final acceptance decision remains separate.</p>' +
+      "</section>";
+  }
+
   function renderIdentitySurface(projection) {
     var surface = $("identity-surface");
     var candidate = projection.identity_candidate;
@@ -1928,7 +1976,25 @@
           return "<h4>" + escapeHtml(group[0]) + "</h4>" + listHtml(group[1]);
         }).join("")
       ) +
+      identityMappingReviewHtml(candidate, preview) +
       '<button id="accept-story-identity" class="continue-button">Yes, keep going</button>';
+    Array.prototype.forEach.call(
+      $("identity-candidate").querySelectorAll("button[data-preserve-identity-mapping]"),
+      function (button) {
+        button.addEventListener("click", function () {
+          var label = button.getAttribute("data-preserve-identity-label");
+          sendAction(
+            "override-mapping",
+            {
+              mapping_id: button.getAttribute("data-preserve-identity-mapping"),
+              replacement_value: button.getAttribute("data-preserve-identity-value"),
+              rationale: "Kept the selected Story Direction " + label + " value after reviewing the composition.",
+            },
+            "Keeping the chosen direction " + label.toLowerCase()
+          );
+        });
+      }
+    );
     $("accept-story-identity").addEventListener("click", function () {
       sendAction("accept-identity", {}, "Keeping this story core");
     });

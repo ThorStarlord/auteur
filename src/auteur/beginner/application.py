@@ -2656,6 +2656,11 @@ class BeginnerWorkspaceApplication:
         composition = self._active_working_composition(session)
         if composition is None:
             raise BeginnerWorkspaceError("no working composition exists")
+        composition = self._refresh_composition(
+            composition,
+            session,
+            candidate_identity=self._selected_discovery_identity(session),
+        )
         mapping = next((item for item in composition.mapping_records if item.mapping_id == resolved_id), None)
         if mapping is None:
             raise BeginnerWorkspaceError(f"unknown mapping: {resolved_id}")
