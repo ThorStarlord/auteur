@@ -857,6 +857,188 @@
       "archive_sha256": "001ebfae15ffea88d8972eec6eda88b95856ce53c38a05a8840cf559d8b8b49d"
     },
     {
+      "path": "story-realization-identity-reconciliation/identity-audit.json",
+      "source_bytes": 3246,
+      "source_sha256": "f88a779ca8d90c71266267c4f8077d487160b97b63c9238d4c40bea9958466a3",
+      "archive_bytes": 3246,
+      "archive_sha256": "f88a779ca8d90c71266267c4f8077d487160b97b63c9238d4c40bea9958466a3"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/.canvas.lock",
+      "source_bytes": 1,
+      "source_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "archive_bytes": 1,
+      "archive_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/current.json",
+      "source_bytes": 17332,
+      "source_sha256": "997e703dac9d04e1ca6eca7cfd8b2375fe26731fcac519b0ec49bc2bcec759fb",
+      "archive_bytes": 17332,
+      "archive_sha256": "997e703dac9d04e1ca6eca7cfd8b2375fe26731fcac519b0ec49bc2bcec759fb"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/latest_request.json",
+      "source_bytes": 91,
+      "source_sha256": "f286bf54ed2aabdd2e58219b81cb38f059bbce1c62e52f2d0f8a10df9621fcb0",
+      "archive_bytes": 91,
+      "archive_sha256": "f286bf54ed2aabdd2e58219b81cb38f059bbce1c62e52f2d0f8a10df9621fcb0"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/requests/f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226/request.json",
+      "source_bytes": 99127,
+      "source_sha256": "c6b59d699d396fc528d44ef8672ca1538ac92ac9a5ac3d46f5bcda11ab30c159",
+      "archive_bytes": 99127,
+      "archive_sha256": "c6b59d699d396fc528d44ef8672ca1538ac92ac9a5ac3d46f5bcda11ab30c159"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/requests/f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226/response.json",
+      "source_bytes": 15229,
+      "source_sha256": "eaa20dbc5cf1ced7607ea9c3902857f22982486e3e4c4c9b93f58585cbba8ff7",
+      "archive_bytes": 15229,
+      "archive_sha256": "eaa20dbc5cf1ced7607ea9c3902857f22982486e3e4c4c9b93f58585cbba8ff7"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/architecture/requests/f60fb209a337f415b1408982ac112004a01d4dabd7a74bb63ad377e7edea5226/review.json",
+      "source_bytes": 40030,
+      "source_sha256": "82d9aba0dc6ce787dae036b4ac9f6f49da5278b7dc24f3fa01db46ac0ed0ba43",
+      "archive_bytes": 40030,
+      "archive_sha256": "82d9aba0dc6ce787dae036b4ac9f6f49da5278b7dc24f3fa01db46ac0ed0ba43"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/canvas.json",
+      "source_bytes": 42688,
+      "source_sha256": "18aa4e03a97d5a5be42b5d081123aa6d1360e5d6985c2fbbad1415387807cfb4",
+      "archive_bytes": 42688,
+      "archive_sha256": "18aa4e03a97d5a5be42b5d081123aa6d1360e5d6985c2fbbad1415387807cfb4"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/.gitattributes",
+      "source_bytes": 31,
+      "source_sha256": "87883c9fd2e229176548d81f6e6887f848f97d0b4628cccaffd9f14c8ab2e847",
+      "archive_bytes": 31,
+      "archive_sha256": "87883c9fd2e229176548d81f6e6887f848f97d0b4628cccaffd9f14c8ab2e847"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/current.json",
+      "source_bytes": 6444,
+      "source_sha256": "dc531fa9732a554863eacd60bbc15441ff8fbbaad311e2cd83afe1853155435d",
+      "archive_bytes": 6444,
+      "archive_sha256": "dc531fa9732a554863eacd60bbc15441ff8fbbaad311e2cd83afe1853155435d"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/latest_request.json",
+      "source_bytes": 94,
+      "source_sha256": "f7d27ea4e7e8e95f0d86e9ad75a731cf0c9d562938f0b41a639980f5b469148c",
+      "archive_bytes": 94,
+      "archive_sha256": "f7d27ea4e7e8e95f0d86e9ad75a731cf0c9d562938f0b41a639980f5b469148c"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160/request.json",
+      "source_bytes": 40217,
+      "source_sha256": "8b2600f4b395a4a73192e3815dde9f790937dcc46bc0cf215ce0608b59998420",
+      "archive_bytes": 40217,
+      "archive_sha256": "8b2600f4b395a4a73192e3815dde9f790937dcc46bc0cf215ce0608b59998420"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160/response.json",
+      "source_bytes": 2126,
+      "source_sha256": "d73d90adb45437ff5b0e053f421497e6377c3781daa8f993afcf96761f99db8a",
+      "archive_bytes": 2126,
+      "archive_sha256": "d73d90adb45437ff5b0e053f421497e6377c3781daa8f993afcf96761f99db8a"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/1d755c6238fe214e9f83086112537c22b00043ab6f926166806279a1ae4e8160/review.json",
+      "source_bytes": 2639,
+      "source_sha256": "93a6758c6b8ae6541d2e375a93d262c268c483a75092d3424a16fa1a2f83c1cd",
+      "archive_bytes": 2639,
+      "archive_sha256": "93a6758c6b8ae6541d2e375a93d262c268c483a75092d3424a16fa1a2f83c1cd"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/327923e1725974d1185a6f55a4dc002c28f722b612314174c440987de2881361/request.json",
+      "source_bytes": 36929,
+      "source_sha256": "c6135d1e58f420cdf405057f5d0ca2912086d607d8e505aa15e142cb0ee0dee9",
+      "archive_bytes": 36929,
+      "archive_sha256": "c6135d1e58f420cdf405057f5d0ca2912086d607d8e505aa15e142cb0ee0dee9"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/99adb63594ba964bf6696a9f2e07e2523a50bdc158f32217a5a94e834097dea5/request.json",
+      "source_bytes": 42129,
+      "source_sha256": "c94709ec35bd2ff622c9bcc97449d74e4a0cb09246f24519d638e79b9c3d227d",
+      "archive_bytes": 42129,
+      "archive_sha256": "c94709ec35bd2ff622c9bcc97449d74e4a0cb09246f24519d638e79b9c3d227d"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/99adb63594ba964bf6696a9f2e07e2523a50bdc158f32217a5a94e834097dea5/response.json",
+      "source_bytes": 1931,
+      "source_sha256": "d7fc99fe939db53540a3decc8b24012e65515ce2ad1fbcf75a22c4da764bd431",
+      "archive_bytes": 1931,
+      "archive_sha256": "d7fc99fe939db53540a3decc8b24012e65515ce2ad1fbcf75a22c4da764bd431"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/99adb63594ba964bf6696a9f2e07e2523a50bdc158f32217a5a94e834097dea5/review.json",
+      "source_bytes": 2745,
+      "source_sha256": "ebbff5949da5525dafdd148f41ca09d3dfc9ab31531137c4e5621ce4edf3afe6",
+      "archive_bytes": 2745,
+      "archive_sha256": "ebbff5949da5525dafdd148f41ca09d3dfc9ab31531137c4e5621ce4edf3afe6"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb/request.json",
+      "source_bytes": 43372,
+      "source_sha256": "57c93f726207ddb57d9f858c20e26e49aba80d7b17f7f87988d8d09b885ba04d",
+      "archive_bytes": 43372,
+      "archive_sha256": "57c93f726207ddb57d9f858c20e26e49aba80d7b17f7f87988d8d09b885ba04d"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb/response.json",
+      "source_bytes": 6128,
+      "source_sha256": "0e570e0d8195391a66f7a9050ec79f9bc655285adfb0116d1196e006113fe216",
+      "archive_bytes": 6128,
+      "archive_sha256": "0e570e0d8195391a66f7a9050ec79f9bc655285adfb0116d1196e006113fe216"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/c782f51b0d84e87908e05183aa234a825db0a3f9dfe4b2f81b540778ad65aecb/review.json",
+      "source_bytes": 7325,
+      "source_sha256": "778cc6ec0eff2ee2166ac0cc87a3cd775857378fb8f7c3516007bdce782b249f",
+      "archive_bytes": 7325,
+      "archive_sha256": "778cc6ec0eff2ee2166ac0cc87a3cd775857378fb8f7c3516007bdce782b249f"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/e68b822e3800f8459f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71/request.json",
+      "source_bytes": 39875,
+      "source_sha256": "557ff6a81ec82fe52b64accfdf8c65d42b37abd9c048a18fe31d015f3de57600",
+      "archive_bytes": 39875,
+      "archive_sha256": "557ff6a81ec82fe52b64accfdf8c65d42b37abd9c048a18fe31d015f3de57600"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/e68b822e3800f8459f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71/response.json",
+      "source_bytes": 2069,
+      "source_sha256": "bb0d3fa1dbcd4fe894b3b9ced7f5e3805cab3d73ea11936d7c9da991709d050e",
+      "archive_bytes": 2069,
+      "archive_sha256": "bb0d3fa1dbcd4fe894b3b9ced7f5e3805cab3d73ea11936d7c9da991709d050e"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/requests/e68b822e3800f8459f5a7f5bf4b4f055cdb0a67721da28fb6b52691538a2ed71/review.json",
+      "source_bytes": 2598,
+      "source_sha256": "15c9b4a6cac088e572592cbb42bbf058c5e3dd6246c1affeefc9c21e173f12ea",
+      "archive_bytes": 2598,
+      "archive_sha256": "15c9b4a6cac088e572592cbb42bbf058c5e3dd6246c1affeefc9c21e173f12ea"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/.auteur/beginner/studio/canvases/the-light-fold/realization/superseded-root-pending-realization-request.json",
+      "source_bytes": 39874,
+      "source_sha256": "12c70ad1ded5596ced6fdea9b5265919c1e1f3af03c8e80e867a9349cb4f0374",
+      "archive_bytes": 39874,
+      "archive_sha256": "12c70ad1ded5596ced6fdea9b5265919c1e1f3af03c8e80e867a9349cb4f0374"
+    },
+    {
+      "path": "story-realization-identity-reconciliation/source-project/story_identity.yaml",
+      "source_bytes": 8176,
+      "source_sha256": "74e2b9e2e75e9565569168861591ac7e4e53dc53a22865411a799a71c554a2e1",
+      "archive_bytes": 8176,
+      "archive_sha256": "74e2b9e2e75e9565569168861591ac7e4e53dc53a22865411a799a71c554a2e1"
+    },
+    {
       "path": "story_identity.yaml",
       "source_bytes": 6682,
       "source_sha256": "531b479a53328e04624f80c82d70024603982c0675e4e3c923b32bf713329728",
