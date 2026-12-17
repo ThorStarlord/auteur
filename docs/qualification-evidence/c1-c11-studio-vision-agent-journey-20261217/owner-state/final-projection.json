@@ -1,0 +1,332 @@
+{
+  "status": "ready",
+  "changed_sources": [],
+  "downstream_changed": false,
+  "request": null,
+  "handoff": {
+    "show": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c1c11-served-20261217\" --canvas vision-atelier show",
+    "resume": "python -m auteur.beginner.studio_architecture --project \"C:\\Users\\Admin\\AppData\\Local\\Temp\\auteur-c1c11-served-20261217\" --canvas vision-atelier resume",
+    "guide": "docs/agents/studio-architecture-bridge.md"
+  },
+  "candidate": {
+    "schema_version": 2,
+    "summary": "Provisional finite architecture for gentle wonder and fellowship. The listener's trust, the keeper's careful practice, and the apprentice's self-directed, enjoyable craft coexist and alter one shared practice; the bell's cause remains unresolved.",
+    "nodes": [
+      {
+        "id": "wonder",
+        "title": "Wonder under quiet unease",
+        "category": "reader_experience",
+        "summary": "Primary promise: delight in evocative craft and communal rituals alongside an unresolved sense that the bell anticipates weather.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "craft-aesthetic",
+        "title": "Attentive craft texture",
+        "category": "aesthetic",
+        "summary": "Sensory attention to bronze tone, repair, ledger keeping, and practiced town rituals makes inquiry pleasurable in itself.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "speculative-mystery",
+        "title": "Open speculative mystery",
+        "category": "genre",
+        "summary": "A restrained speculative mode treats the bell's apparent anticipation as meaningful but never establishes proof or explanation.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "craft-trope",
+        "title": "Testable handmade instrument",
+        "category": "trope",
+        "summary": "The apprentice wants to make a bell that can be tested and played by hand. This self-directed craft pursuit is enjoyable in its own right, not merely a service to other interpretations.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "shared-practice",
+        "title": "Renewable communal practice",
+        "category": "engine",
+        "summary": "Bell care, listening, ledger practice, and independent making coexist in one shared practice. Choices gradually change what the workers can do together while preserving each purpose.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "distinct-knowing",
+        "title": "Different standards of knowing",
+        "category": "engine",
+        "summary": "The listener trusts her hearing; the keeper uses the old ledger and treats uncertainty about memory as careful practice; the apprentice pursues self-directed making. These distinct purposes meet without subsuming one another.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "cooperation-change",
+        "title": "Changing capacity for cooperation",
+        "category": "thread",
+        "summary": "Choices alter one shared practice and the workers' capacity to act together, while the listener trusts her hearing, the keeper practices care, and the apprentice enjoys independent craft.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "finite-progression",
+        "title": "Finite inquiry and changed practice",
+        "category": "structure",
+        "summary": "A bounded progression moves from ritual familiarity through intensified uncertainty toward changed shared practice, leaving causation open.",
+        "scope": "whole_story",
+        "parent_id": null
+      },
+      {
+        "id": "uncertainty-theme",
+        "title": "Knowledge without closure",
+        "category": "theme",
+        "summary": "The story explores how people can act together amid evidence that remains ambiguous.",
+        "scope": "whole_story",
+        "parent_id": null
+      }
+    ],
+    "links": [
+      {
+        "id": "aesthetic-serves-wonder",
+        "source": "craft-aesthetic",
+        "target": "wonder",
+        "function": "Makes craft and ritual pleasurable while sharpening attentive uncertainty"
+      },
+      {
+        "id": "mystery-sustains-wonder",
+        "source": "speculative-mystery",
+        "target": "wonder",
+        "function": "Keeps apparent anticipation uncanny without resolving its cause"
+      },
+      {
+        "id": "practice-generates-encounters",
+        "source": "shared-practice",
+        "target": "distinct-knowing",
+        "function": "Lets distinct listening, careful record keeping, and self-directed making meet"
+      },
+      {
+        "id": "trope-tests-knowledge",
+        "source": "craft-trope",
+        "target": "distinct-knowing",
+        "function": "Expresses the apprentice's independent craft inquiry alongside listening and careful records"
+      },
+      {
+        "id": "choices-change-cooperation",
+        "source": "distinct-knowing",
+        "target": "cooperation-change",
+        "function": "Distinct purposes reshape shared practice while remaining intact"
+      },
+      {
+        "id": "practice-enables-change",
+        "source": "shared-practice",
+        "target": "cooperation-change",
+        "function": "Repeated work offers opportunities for negotiated cooperation"
+      },
+      {
+        "id": "progression-shapes-practice",
+        "source": "finite-progression",
+        "target": "shared-practice",
+        "function": "Moves recurring rituals toward meaningfully altered shared practice"
+      },
+      {
+        "id": "theme-emerges",
+        "source": "cooperation-change",
+        "target": "uncertainty-theme",
+        "function": "Embodies acting together without certainty about cause"
+      }
+    ],
+    "phases": [
+      {
+        "id": "ritual-familiarity",
+        "title": "Ritual and attentive listening",
+        "order": 0,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative-mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative-mystery",
+            "basic_emotions": [],
+            "trope_functions": [],
+            "structural_function": "Establish the shared practice as pleasurable and reveal distinct purposes: trust in hearing, careful ledger use, and self-directed making."
+          }
+        ],
+        "reader_experience": "Enjoyment of craft and ritual with gentle curiosity.",
+        "aesthetic": "Attentive sound, bronze craft, and everyday communal detail.",
+        "narrative_function": "Establish the shared practice as pleasurable and reveal distinct purposes: trust in hearing, careful ledger use, and self-directed making.",
+        "transition": "Recurring practice makes the different purposes consequential to one another.",
+        "parallel_with": []
+      },
+      {
+        "id": "distinct-practices-converge",
+        "title": "Distinct purposes reshape shared practice",
+        "order": 1,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative-mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative-mystery",
+            "basic_emotions": [],
+            "trope_functions": [],
+            "structural_function": "Allow careful practice, trusted hearing, and the apprentices independent testable craft to affect one shared practice without reducing them to one purpose."
+          }
+        ],
+        "reader_experience": "Fellowship and pleasure in making coexist with quiet unease.",
+        "aesthetic": "Tactile craft and recurring communal ritual carry the uncertainty.",
+        "narrative_function": "Allow the keeper to practice care, the listener to trust what she hears, and the apprentice to pursue enjoyable, self-directed testable craft; let these purposes affect one shared practice without reducing them to one purpose.",
+        "transition": "Their choices leave the practice changed while the cause remains uncertain.",
+        "parallel_with": []
+      },
+      {
+        "id": "changed-practice-open-cause",
+        "title": "Changed capacity, open cause",
+        "order": 2,
+        "scope": "whole_story",
+        "genres": [
+          {
+            "genre": "speculative-mystery",
+            "role": "governing"
+          }
+        ],
+        "genre_activations": [
+          {
+            "genre_node_id": "speculative-mystery",
+            "basic_emotions": [],
+            "trope_functions": [],
+            "structural_function": "Complete the finite progression through a meaningful change in what the workers can do together, preserving the listeners trust, the keepers care, the apprentices self-directed craft, and the unexplained cause."
+          }
+        ],
+        "reader_experience": "Gentle wonder and fellowship remain alongside unresolved quiet unease.",
+        "aesthetic": "Return to familiar craft and ritual with altered shared capacity.",
+        "narrative_function": "Complete the finite progression through a meaningful change in what the workers can do together. Preserve the listener trusting what she hears, the keeper using the ledger carefully despite doubt about memory, the apprentice pursuing self-directed craft, and the unexplained cause.",
+        "transition": null,
+        "parallel_with": []
+      }
+    ],
+    "open_questions": [
+      "How much practical change should cooperation achieve while leaving the bell's cause open",
+      "Should apparent anticipation remain consistently uncanny, or fluctuate in salience across the finite progression"
+    ],
+    "opportunities": [],
+    "interpretations": [],
+    "emotion_targets": [
+      {
+        "id": "wonder",
+        "emotion": "surprise",
+        "role": "primary",
+        "intended_effect": "Invite curiosity and astonishment at a bell that sometimes sounds ahead of clouds, without turning surprise into proof.",
+        "eliciting_condition": "The tone appears to precede weather, while records, memory, and testing remain inconclusive.",
+        "aesthetic_strategy": "Use attentive sound and craft detail, restrained ambiguity, and recurring ritual.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "fellowship",
+        "emotion": "joy",
+        "role": "supporting",
+        "intended_effect": "Let readers enjoy the workers' craft and town rituals, with fellowship growing through choices.",
+        "eliciting_condition": "Shared practices bring distinct purposes into contact and gradually change what can be done together.",
+        "aesthetic_strategy": "Give recurring communal work warmth and concrete sensory pleasure.",
+        "provenance": "author_declared"
+      },
+      {
+        "id": "quiet-unease",
+        "emotion": "fear",
+        "role": "contrasting",
+        "intended_effect": "Maintain low, unsettled apprehension without escalating into confirmed danger.",
+        "eliciting_condition": "The bell's apparent anticipation resists a settled explanation.",
+        "aesthetic_strategy": "Keep uncertainty quiet, recurring, and unproved.",
+        "provenance": "author_declared"
+      }
+    ],
+    "complex_emotions": [],
+    "genre_contracts": [
+      {
+        "genre_node_id": "speculative-mystery",
+        "role": "governing",
+        "emotion_target_ids": [
+          "wonder",
+          "quiet-unease"
+        ],
+        "complex_emotion_ids": [],
+        "trope_functions": [
+          "The apparently anticipatory bell sustains a question without requiring a solution.",
+          "Hands-on testing gives uncertainty a practical form."
+        ],
+        "trope_function_refs": [
+          {
+            "function_index": 0,
+            "trope_node_id": "craft-trope"
+          },
+          {
+            "function_index": 1,
+            "trope_node_id": "craft-trope"
+          }
+        ],
+        "narrative_engine": "Recurring listening, record keeping, and attempts at testing generate new interpretations while preserving uncertainty.",
+        "structural_pattern": "Finite inquiry with recurring practices, changing cooperation, and an unresolved cause.",
+        "aesthetic_strategies": [],
+        "payoff_expectations": [
+          "Deliver pleasure in craft and ritual.",
+          "Show choices changing shared capacity.",
+          "Leave the bell's cause open and unproved."
+        ]
+      }
+    ],
+    "genre_interactions": []
+  },
+  "candidate_request_sha256": "4f002faeca93ed0a256e211d11e6be81826abb0973eee134b617f4003cbe13a5",
+  "review": null,
+  "governing_objective": null,
+  "premise_status": null,
+  "collaboration": null,
+  "opportunities": {
+    "authority": "noncanonical_opportunity",
+    "count": 0,
+    "items": [],
+    "comparison": {
+      "governing_purpose_authority": "author_expressed",
+      "alternative_count": 0,
+      "alternatives": [],
+      "requires_author_decision": [],
+      "provisional_primary": null,
+      "working_selection_is_not_acceptance": true,
+      "note": "Artistic potential and intention fidelity are separate claims. An alternative is not better because it is more developed, and the expressed direction is not superior because it came first. Any alternative that would replace the author's purpose requires an explicit author decision. A provisional primary direction is a working selection under delegated goal discovery, never accepted Story Identity."
+    },
+    "note": "Incidental creative possibilities the agent noticed while doing the requested work. They are not defects, not required author decisions, and not accepted narrative meaning. Ignoring them is a complete response."
+  },
+  "working_interpretations": {
+    "authority": "agent_interpretation",
+    "count": 0,
+    "items": [],
+    "requires_author_decision": [],
+    "note": "Consequential readings the agent is using while proposing this architecture. They are recommendations, not author-established commitments, and none becomes canon without the existing acceptance path."
+  },
+  "author_emotion_grounding": null,
+  "question_changes": {
+    "identity_introduced": false,
+    "questions": [
+      {
+        "id": null,
+        "index": 0,
+        "text": "How much practical change should cooperation achieve while leaving the bell's cause open",
+        "status": "no_identity"
+      },
+      {
+        "id": null,
+        "index": 1,
+        "text": "Should apparent anticipation remain consistently uncanny, or fluctuate in salience across the finite progression",
+        "status": "no_identity"
+      }
+    ],
+    "removed": []
+  }
+}

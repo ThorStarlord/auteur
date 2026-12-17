@@ -1,0 +1,7 @@
+{
+  "old_request_sha256": "ee05d90aa0906371e03b702fd8731ef829ca93ddc887218b058ab8de443d12c3",
+  "newer_request_sha256": "9fccf97d16043f57f4e287abb64fec5fd837ecd37aa0618a01cc74bbebb66b6d",
+  "http_status": 400,
+  "error": "host-agent response belongs to a different request",
+  "newer_request_preserved": true
+}

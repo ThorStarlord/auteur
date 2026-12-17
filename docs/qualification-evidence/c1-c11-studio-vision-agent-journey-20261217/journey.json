@@ -1,0 +1,40 @@
+{
+  "kind": "served-studio-story-vision-agent-architecture-journey",
+  "canonical_main": "160de5f2c419c45644122ed6d94dbda132e28e49",
+  "tested_checkout": "ca7d2ab725d49c1744dcdb29db7d47b42d9fb4bc",
+  "source_tree": "7de7b0eec6ef76cd21d497449ff3fa46d80cf010",
+  "python": "3.14.3",
+  "canvas_id": "vision-atelier",
+  "initial_candidate_node_count": 0,
+  "vision_characters": 585,
+  "vision": "I want a finite story of wonder and fellowship, with a quiet unease that never settles into proof. In a mountain town, workers keep a weather bell whose bronze tone sometimes sounds before the clouds arrive. One young listener trusts what she hears; the keeper trusts the old ledger but doubts her memory; a repair apprentice wants to make a bell that can be tested and played by hand. Let the reader enjoy the craft and the town's rituals as much as the question. Keep their purposes distinct, and leave the cause open while allowing their choices to change what they can do together.",
+  "final_candidate_request_sha256": "4f002faeca93ed0a256e211d11e6be81826abb0973eee134b617f4003cbe13a5",
+  "final_node_count": 9,
+  "final_link_count": 8,
+  "final_phase_ids": [
+    "ritual-familiarity",
+    "distinct-practices-converge",
+    "changed-practice-open-cause"
+  ],
+  "fresh_process": {
+    "verified": true,
+    "server_instance_id": "a4ff8082-f34b-460a-921d-0507030aa2db",
+    "started_utc": "2026-12-17T08:13:27.473936+00:00",
+    "vision_restored": true,
+    "candidate_restored": true,
+    "timeline_restored": true,
+    "workspaces": [],
+    "identity_files": [],
+    "blueprint_files": [],
+    "page_errors": []
+  },
+  "stale_response_refusal": {
+    "old_request_sha256": "ee05d90aa0906371e03b702fd8731ef829ca93ddc887218b058ab8de443d12c3",
+    "newer_request_sha256": "9fccf97d16043f57f4e287abb64fec5fd837ecd37aa0618a01cc74bbebb66b6d",
+    "http_status": 400,
+    "error": "host-agent response belongs to a different request",
+    "newer_request_preserved": true
+  },
+  "standing": "working Studio Architecture only; no Project, Story Identity, Structure, Chapter, Book, or accepted narrative state created",
+  "human_usability_claim": false
+}
