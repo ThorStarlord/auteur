@@ -1,0 +1,42 @@
+book_expression_id: book_01:expression_v002
+book_id: book_01
+revision: 2
+authority: derived
+lifecycle: accepted
+freshness: fresh
+chapters: &id001
+- chapter_id: chapter_01
+  chapter_expression_id: chapter_01:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:7818df76e4c73d69f7cbdd277d63bc7fc23a2604305b12fdbff38ce5e4d96f64
+  position: 1
+- chapter_id: chapter_02
+  chapter_expression_id: chapter_02:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:6b1ac68cc76721f5e95785dac8bb02fe9a015ce36df94699ccf890167c891f7c
+  position: 2
+- chapter_id: chapter_03
+  chapter_expression_id: chapter_03:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:da6483e18c71a2f73a6c31d7ceca10732b99302d32c7b6e27ff5261fe9420e60
+  position: 3
+- chapter_id: chapter_04
+  chapter_expression_id: chapter_04:expression_v001
+  accepted_revision: 1
+  content_hash: sha256:b1efd3edc90fa3fa40dd0c8f986204e1221060a95fb77b95a028ea7b600c421c
+  position: 4
+- chapter_id: chapter_05
+  chapter_expression_id: chapter_05:expression_v002
+  accepted_revision: 2
+  content_hash: sha256:b872479377bc659491ab8dbd187326064e31d5cf0a654c7e50e3d5850aa6e1d6
+  position: 5
+book_owned_content:
+  title: The Light Behind the Fold - Book 7 Working Continuation
+  separator: '---'
+transformation:
+  id: expression.compose_book
+  version: 2
+dependencies: *id001
+created_at: '2026-12-17T14:17:52.380114+00:00'
+accepted_by: simulated-author
+accepted_at: '2026-12-17T16:01:45.684302+00:00'

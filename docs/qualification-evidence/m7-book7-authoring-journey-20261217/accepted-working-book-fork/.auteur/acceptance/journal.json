@@ -1,0 +1,55 @@
+[
+  {
+    "operation_id": "7b894344aabe4776b67b710427692b8d",
+    "target_artifact_id": "beginner:the-light-fold:story_identity",
+    "candidate_id": "composed:ac1c110ca0fc532dc7e83c878495c0a09f6ec258da89b36c21e920bbb7b9520f",
+    "status": "started",
+    "error": "",
+    "command_id": "simulated-author-accepts-book7-identity",
+    "result": null,
+    "recorded_at": "2026-12-16T14:37:41.954202+00:00"
+  },
+  {
+    "operation_id": "7b894344aabe4776b67b710427692b8d",
+    "target_artifact_id": "beginner:the-light-fold:story_identity",
+    "candidate_id": "composed:ac1c110ca0fc532dc7e83c878495c0a09f6ec258da89b36c21e920bbb7b9520f",
+    "status": "completed",
+    "error": "",
+    "command_id": "simulated-author-accepts-book7-identity",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:the-light-fold:story_identity",
+      "canonical_artifact_id": "story_identity",
+      "fingerprint": "sha256:b181e7266120b4fe283c1f3e41dd46560cde3c6c3add25fdf2bfd07aa2979c9f",
+      "milestone": "story_identity",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-16T14:37:42.210114+00:00"
+  },
+  {
+    "operation_id": "3396e09edcd049b383b231985afc7c1a",
+    "target_artifact_id": "beginner:the-light-fold:whole_story_structure",
+    "candidate_id": "the-light-fold:whole_story_structure:rev1:6fe1307e7c6aff42",
+    "status": "started",
+    "error": "",
+    "command_id": "sim-author-accept-structure",
+    "result": null,
+    "recorded_at": "2026-12-16T14:39:17.009061+00:00"
+  },
+  {
+    "operation_id": "3396e09edcd049b383b231985afc7c1a",
+    "target_artifact_id": "beginner:the-light-fold:whole_story_structure",
+    "candidate_id": "the-light-fold:whole_story_structure:rev1:6fe1307e7c6aff42",
+    "status": "completed",
+    "error": "",
+    "command_id": "sim-author-accept-structure",
+    "result": {
+      "accepted": true,
+      "artifact_id": "beginner:the-light-fold:whole_story_structure",
+      "fingerprint": "6fe1307e7c6aff42",
+      "milestone": "whole_story_structure",
+      "revision": 1
+    },
+    "recorded_at": "2026-12-16T14:39:17.010117+00:00"
+  }
+]

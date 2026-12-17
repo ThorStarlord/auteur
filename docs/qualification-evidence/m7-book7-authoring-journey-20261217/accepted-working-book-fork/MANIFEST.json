@@ -1,0 +1,28 @@
+{
+  "source_project": "m7-book7-authoring-journey-20261217, copied to an isolated temporary directory",
+  "book_expression_id": "book_01:expression_v002",
+  "decision": "accepted as the current working continuation by simulated-author",
+  "fresh_inspection": "accepted and fresh",
+  "files": [
+    {
+      "path": ".auteur/acceptance/journal.json",
+      "bytes": 2088,
+      "sha256": "dec0a5365809063e4b454fd3ab09a11a273c4b765e8c2b5415e7426aa7204326"
+    },
+    {
+      "path": "book/expression/accepted.yaml",
+      "bytes": 1507,
+      "sha256": "0962a130d2be9185e129f7b496eb860984a1573cf481982e812ebb1fc84d0ef4"
+    },
+    {
+      "path": "book/expression/book_v002.yaml",
+      "bytes": 1507,
+      "sha256": "0962a130d2be9185e129f7b496eb860984a1573cf481982e812ebb1fc84d0ef4"
+    },
+    {
+      "path": "fresh-inspection.json",
+      "bytes": 3494,
+      "sha256": "cf9ffbd5ad52c68486adce60d47e0e91807d60b746491fa6d1ce2238bfddb83b"
+    }
+  ]
+}
