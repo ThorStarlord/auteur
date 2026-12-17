@@ -427,4 +427,3 @@ def test_revision_selection_does_not_persist_after_concurrent_session_change(tmp
         )
     resumed = type(app)(tmp_path, "book7-outline")
     assert resumed.projection().discovery.selected_direction_id is None
-
