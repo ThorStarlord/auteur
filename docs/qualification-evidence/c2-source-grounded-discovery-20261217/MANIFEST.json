@@ -1,0 +1,80 @@
+﻿{
+    "source_snapshot":  "Disposable Auteur Project and exact owner request/response artifacts for source-grounded Story Direction refinement",
+    "files":  [
+                  {
+                      "path":  "owner/commands/complete-refined-book7-source-discovery-20261217.json",
+                      "archive_bytes":  865,
+                      "archive_sha256":  "354b6f9acb7ac10f1e22b744806751154cfd8217132cf356d2520295681576d7"
+                  },
+                  {
+                      "path":  "owner/commands/consume-agent-response-08532408.json",
+                      "archive_bytes":  848,
+                      "archive_sha256":  "1eb6438ec318716fb76cdfaf865bee73db16697182e7456b3fc2af26dd2f48aa"
+                  },
+                  {
+                      "path":  "owner/commands/simulated-author-accept-refined-direction-20261217.json",
+                      "archive_bytes":  1264,
+                      "archive_sha256":  "890cd914827c788fa816f44cab0748da3bdf4fd7d35b32d49e7a1cddd5f2fca4"
+                  },
+                  {
+                      "path":  "owner/commands/simulated-author-refine-light-behind-fold-20261217.json",
+                      "archive_bytes":  912,
+                      "archive_sha256":  "fedb546d4fb75b701fdcbab6edc04e8976759477ac75a197edfbe5ee646b7d64"
+                  },
+                  {
+                      "path":  "owner/commands/simulated-author-review-refined-direction-20261217.json",
+                      "archive_bytes":  578,
+                      "archive_sha256":  "1812907235a5bcfdf49df132150f382da33d87614187ef07ab3830d99b0f3bb5"
+                  },
+                  {
+                      "path":  "owner/commands/simulated-author-select-refined-direction-20261217.json",
+                      "archive_bytes":  622,
+                      "archive_sha256":  "8d13ed5cdd8fcb2c994aacbe3a6ee2c33e0e79663d4b66bc8bf0c247d7cf1425"
+                  },
+                  {
+                      "path":  "owner/commands/simulated-author-select-source-grounded-direction-20261217.json",
+                      "archive_bytes":  630,
+                      "archive_sha256":  "da7cba0373d4a333d5591deada10c2d9b03295842e32f2d6fcbc87b9a685b87e"
+                  },
+                  {
+                      "path":  "owner/journey.json",
+                      "archive_bytes":  1618,
+                      "archive_sha256":  "8ff6fa004f9c2ccff52028073523b52ad8ea0a696c132ff71ad3cf929fddaf25"
+                  },
+                  {
+                      "path":  "owner/latest_request.json",
+                      "archive_bytes":  94,
+                      "archive_sha256":  "48d901493fca5e3aa5e5694b07185345bf38f1f5c169af3c88fcc2ef1bc936da"
+                  },
+                  {
+                      "path":  "owner/session.json",
+                      "archive_bytes":  31005,
+                      "archive_sha256":  "717d3676bcbbbe193ddf67e9d8d8749323fe955367abadbfe954ea2959b27561"
+                  },
+                  {
+                      "path":  "requests/initial/request.json",
+                      "archive_bytes":  46289,
+                      "archive_sha256":  "98d25e3fe98c07f356773800bfc1f002be54ccf0eef46ff1c5b62876514d2be4"
+                  },
+                  {
+                      "path":  "requests/initial/response.json",
+                      "archive_bytes":  5132,
+                      "archive_sha256":  "efd90463c51a55fe3af72348a32d724d1a56d3ffcf24255fe093bd9cbe2e8e62"
+                  },
+                  {
+                      "path":  "requests/refined/request.json",
+                      "archive_bytes":  50049,
+                      "archive_sha256":  "ad7bed4f1bdff603c278d209da64603db95bf57ea89ac507d188b9f7c3df961a"
+                  },
+                  {
+                      "path":  "requests/refined/response.json",
+                      "archive_bytes":  7064,
+                      "archive_sha256":  "6e98d1b35e8d98241ce6e7140ce41ff1676b7cc6dc565fd5741061121b9c1ce9"
+                  },
+                  {
+                      "path":  "source/literary-source.json",
+                      "archive_bytes":  2029,
+                      "archive_sha256":  "89fd2cca77aa87156108243edc0fe5b3ed58964d376d08253c4beefeca6eda73"
+                  }
+              ]
+}
