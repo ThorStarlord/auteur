@@ -90,5 +90,26 @@ def test_contract_critic_uses_low_temperature(tmp_path):
     assert client.calls[0].temperature == 0.0
 
 
-def test_contract_critic_system_prompt_mentions_word_count_drift():
-    assert "word_count" in SYSTEM_PROMPT or "pacing" in SYSTEM_PROMPT
+def test_contract_critic_system_prompt_treats_chapter_average_as_reference():
+    prompt = " ".join(SYSTEM_PROMPT.split())
+    assert "book-average word count is a planning reference" in prompt
+    assert "Do not emit a word-count or pacing finding solely" in prompt
+    assert "consequential scene or event it actually requires is missing" in prompt
+
+
+def test_contract_critic_shows_book_average_as_reference_not_requirement(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
+    bible = StoryBible(tmp_path / "b.json")
+
+    _system, user = render_contract(
+        draft="A concise chapter that fulfills its accepted outline.",
+        outline=_sample_outline(),
+        blueprint=blueprint,
+        bible=bible,
+        chapter_index=1,
+    )
+
+    assert "## WORD COUNT (PLANNING REFERENCE)" in user
+    assert "book_average_words_per_chapter:" in user
+    assert "actual_chapter_words:" in user
+    assert "not a per-Chapter requirement" in user

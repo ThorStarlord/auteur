@@ -40,6 +40,24 @@ def test_render_bard_prompt_draft_mode(tmp_path):
     assert "REWRITE TASK" not in user
 
 
+def test_render_bard_prompt_does_not_treat_book_average_as_chapter_requirement(tmp_path):
+    blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
+    bible = StoryBible(tmp_path / "b.json")
+
+    _system, user = render_bard_prompt(
+        outline=OUTLINE,
+        bible=bible,
+        blueprint=blueprint,
+        chapter_index=1,
+        prior_draft=None,
+        findings=None,
+    )
+
+    assert "Book-average chapter length:" in user
+    assert "planning reference only" in user
+    assert "do not add filler to match the average" in user
+
+
 def test_render_bard_prompt_rewrite_mode_includes_findings(tmp_path):
     blueprint = StoryBlueprint.from_yaml(SAMPLE_YAML)
     bible = StoryBible(tmp_path / "b.json")
