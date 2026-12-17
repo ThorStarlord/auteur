@@ -679,6 +679,7 @@ class CommandReceiptStore:
             command_type=existing.command_type,
             target_milestone=existing.target_milestone,
             promotion_intent=existing.promotion_intent,
+            operation_intent=existing.operation_intent,
             domain_result_reference=existing.domain_result_reference,
             requested_domain_result_reference=existing.requested_domain_result_reference,
         )
