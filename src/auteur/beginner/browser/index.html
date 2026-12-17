@@ -41,6 +41,18 @@
             <option value="scene">Scene</option>
           </select>
           <div id="studio-source-options" aria-label="Available Studio sources"></div>
+          <section id="studio-architecture-context" aria-label="Working Studio Architecture" hidden>
+            <h3>Working Architecture</h3>
+            <p id="studio-architecture-status" class="hint"></p>
+            <label id="studio-architecture-choice" hidden>
+              <input id="carry-studio-architecture" type="checkbox" checked />
+              Carry this exact working Architecture into the Project as context
+            </label>
+            <details id="studio-architecture-detail" hidden>
+              <summary>Inspect the current working candidate</summary>
+              <pre id="studio-architecture-candidate"></pre>
+            </details>
+          </section>
         </section>
         <button type="submit" class="continue-button">Explore this story →</button>
         <div class="quick-draft-entry">

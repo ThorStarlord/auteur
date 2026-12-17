@@ -178,6 +178,14 @@ def _studio_chapter_context(
             "source_heading": alignment.source_heading,
             "source_section_sha256": alignment.source_section_sha256,
             "source_section": section,
+            "selected_sources": [
+                {
+                    "source_item_id": alignment.source_item_id,
+                    "source_heading": alignment.source_heading,
+                    "source_section_sha256": alignment.source_section_sha256,
+                    "source_evidence": outline_chapter.source_evidence,
+                }
+            ],
             "outline_chapter": outline_chapter.model_dump(mode="json"),
             "accepted_inputs_fingerprint": accepted_inputs,
         }
@@ -206,6 +214,12 @@ def _studio_chapter_context(
         "source_interpretation": outline_chapter.source_interpretation,
         "source_uncertainties": outline_chapter.source_uncertainties,
         "proposed_developments": outline_chapter.proposed_developments,
+        "selected_sources": [
+            {
+                "source_item_id": item.item_id,
+                "source_evidence": outline_chapter.source_evidence,
+            }
+        ],
         "outline_chapter": outline_chapter.model_dump(mode="json"),
         "accepted_inputs_fingerprint": accepted_inputs,
     }

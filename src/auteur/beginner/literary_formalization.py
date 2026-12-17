@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
@@ -24,6 +24,31 @@ class FormalizationSourceItem(BaseModel):
     content_sha256: str
 
 
+class StudioArchitectureContext(BaseModel):
+    """Exact applied Studio candidate retained as noncanonical Project context."""
+
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    authority_status: Literal["WORKING / NOT ACCEPTED"] = "WORKING / NOT ACCEPTED"
+    canvas_id: str = Field(min_length=1)
+    canvas_revision: int = Field(ge=0)
+    canvas_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    candidate_request_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    candidate_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
+    candidate: dict[str, Any] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def verify_candidate_digest(self) -> "StudioArchitectureContext":
+        digest = hashlib.sha256(
+            json.dumps(
+                self.candidate, sort_keys=True, ensure_ascii=False, separators=(",", ":")
+            ).encode("utf-8")
+        ).hexdigest()
+        if digest != self.candidate_sha256:
+            raise ValueError("Studio Architecture candidate digest does not match its preserved candidate")
+        return self
+
+
 class LiterarySourceManifest(BaseModel):
     """Immutable v1 snapshot; it records working sources and never accepts canon."""
 
@@ -35,6 +60,7 @@ class LiterarySourceManifest(BaseModel):
     canvas_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
     scope: LiteraryScope
     items: tuple[FormalizationSourceItem, ...] = Field(min_length=1, max_length=25)
+    studio_architecture: StudioArchitectureContext | None = None
     manifest_sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
 
     @model_validator(mode="after")
@@ -44,6 +70,12 @@ class LiterarySourceManifest(BaseModel):
             for item in self.items
         ):
             raise ValueError("Studio source content hash does not match its preserved item")
+        if self.studio_architecture is not None and (
+            self.studio_architecture.canvas_id != self.canvas_id
+            or self.studio_architecture.canvas_revision != self.canvas_revision
+            or self.studio_architecture.canvas_sha256 != self.canvas_sha256
+        ):
+            raise ValueError("Studio Architecture context does not match its source Canvas snapshot")
         body = {
             "canvas_id": self.canvas_id,
             "canvas_revision": self.canvas_revision,
@@ -51,6 +83,8 @@ class LiterarySourceManifest(BaseModel):
             "scope": self.scope,
             "items": [item.model_dump(mode="json") for item in self.items],
         }
+        if self.studio_architecture is not None:
+            body["studio_architecture"] = self.studio_architecture.model_dump(mode="json")
         digest = hashlib.sha256(
             json.dumps(body, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         ).hexdigest()
@@ -154,6 +188,7 @@ def build_literary_source_manifest(
     expected_revision: int,
     item_ids: list[str],
     scope: str,
+    studio_architecture: StudioArchitectureContext | dict[str, Any] | None = None,
 ) -> LiterarySourceManifest:
     if canvas.revision != expected_revision:
         raise ValueError(
@@ -184,6 +219,13 @@ def build_literary_source_manifest(
         "scope": scope,
         "items": [item.model_dump(mode="json") for item in items],
     }
+    if studio_architecture is not None:
+        context = (
+            studio_architecture
+            if isinstance(studio_architecture, StudioArchitectureContext)
+            else StudioArchitectureContext.model_validate(studio_architecture)
+        )
+        body["studio_architecture"] = context.model_dump(mode="json")
     digest = hashlib.sha256(
         json.dumps(body, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     ).hexdigest()

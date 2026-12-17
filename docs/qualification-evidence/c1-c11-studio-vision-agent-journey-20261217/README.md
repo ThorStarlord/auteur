@@ -6,6 +6,21 @@ This evidence records an agent-first browser journey for a fresh, disposable Stu
 
 This is a bounded Studio accomplishment. It does not demonstrate guided Project formation, accepted Story Identity or Structure, Chapter/Book development, human usability, or M6 completion. No Project workspace, Story Identity, Blueprint, or accepted narrative record was created. The worktree was not changed by this disposable Project.
 
+## Follow-on: Studio-to-Project and source Discovery
+
+The isolated PR #833 candidate (`92a6a26c0c1d715cfdeef0192ad95f0fed755764`, based on canonical main `109fa5ca0be48ac9b07a5f178c522e7230b5069f`) was exercised in a separate disposable workspace through the served browser. The author selected the existing `vision-atelier` canvas and Book scope, inspected the carried source, and continued into source-grounded Discovery. The Project manifest retained the exact applied Studio Architecture as `WORKING / NOT ACCEPTED`, bound to its canvas revision and candidate digests; it created no accepted Identity or Structure and introduced no canonical references.
+
+The source Discovery request and response are retained in [`project-handoff/`](project-handoff/). Request identity was consistent across the latest-request pointer, persisted request, and response envelope:
+
+- Request ID: `beginner-source-discovery-41d2f64fa12e0383ff97608d:53b4c8616144544c`.
+- Candidate ID: `beginner-source-discovery-41d2f64fa12e0383ff97608d`.
+- Request SHA-256: `53b4c8616144544cf9a647c1c221a6f484ff9a451e6f514ab2f02ae88b122342`.
+- Source-manifest SHA-256: `a37edb208dd55234e7e384d8f98d90312e2c203bbd0b035ad748de3b8cda891f`.
+
+An actual host-agent response was persisted and reopened in a fresh server process. Its source reading and proposed direction remain unselected. Review found that the candidate labeled itself `short_story` while also including a Literary Fiction contract whose minimum viable scope is novella; the existing Identity validator reports `identity.genre.scope.runway_mismatch`. It also contains question-mark substitutions in possessive text. These are retained as an unaccepted candidate-quality finding, not as canonical meaning or a passing Identity result. No attempt was made to relabel or accept the contradictory candidate.
+
+This follow-on advances C1 and C11 by demonstrating the served handoff, recoverable source provenance, and actual source-grounded agent request/response. It does not establish an accepted Story Identity, author resolution of the scope conflict, human usability, or M6 completion. The product should make contradictory candidate constraints legible and provide a supported author-directed recovery before an Identity is accepted.
+
 ## Exact source and execution
 
 - Canonical main: `160de5f2c419c45644122ed6d94dbda132e28e49`.

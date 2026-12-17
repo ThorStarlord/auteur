@@ -247,6 +247,10 @@ def prepare_host_agent_source_discovery_request(
         "working_composition": (
             composition.model_dump(mode="json") if composition is not None else None
         ),
+        "studio_working_architecture": (
+            source.studio_architecture.model_dump(mode="json")
+            if source.studio_architecture is not None else None
+        ),
         "selected_source_items": [
             {
                 "item_id": item.item_id,
@@ -276,6 +280,8 @@ def prepare_host_agent_source_discovery_request(
         "from that item. For each supplied source division, return one chapter_reading in order, preserving its exact "
         "heading, item id, and section digest; distinguish literary function, advancing threads, character pressure, "
         "setups/payoffs, intended reader transformation, interpretation, uncertainty, and proposed development. "
+        "The optional Studio Architecture snapshot is working context only, not source evidence or accepted native "
+        "Identity/Structure; use it selectively, preserve open questions, and allow later author decisions to revise it. "
         "Then propose one faithful working Identity direction from the author's intention and this reading. Do not "
         "summarize the manuscript in place of interpretation, turn an inference or proposal into established fact, "
         "resolve stated uncertainty, invent an ending, enlarge the selected scope, or overwrite independent character "
@@ -488,6 +494,20 @@ class StoryDiscoveryRecommender:
                     "invent a new ending. Leave unresolved meanings open in open_questions."
                 ),
             }
+            if source.studio_architecture is not None:
+                context["studio_working_architecture"] = {
+                    "authority_status": source.studio_architecture.authority_status,
+                    "canvas_id": source.studio_architecture.canvas_id,
+                    "canvas_revision": source.studio_architecture.canvas_revision,
+                    "candidate_request_sha256": source.studio_architecture.candidate_request_sha256,
+                    "candidate_sha256": source.studio_architecture.candidate_sha256,
+                    "candidate": source.studio_architecture.candidate,
+                    "instruction": (
+                        "Use this prior Studio Architecture as optional working interpretation, not as source-established "
+                        "meaning or accepted native Identity/Structure. Preserve its useful intentions, but allow the "
+                        "source reading and current author intention to revise or reject it."
+                    ),
+                }
             result = handle_identity_recommend(
                 client=self.client,
                 premise_text=premise,

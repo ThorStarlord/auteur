@@ -19,9 +19,11 @@ concurrency/idempotency conflicts, 422 domain/readiness rejection.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import logging
 import mimetypes
+import re
 import secrets
 import threading
 from dataclasses import asdict, dataclass, is_dataclass
@@ -59,7 +61,12 @@ from .discovery import (
 from .contracts import MutationCommand
 from .persistence import BeginnerConcurrencyError, BeginnerPersistenceError
 from .studio_store import CanvasStore, list_canvas_summaries
-from .literary_formalization import build_literary_source_manifest, load_literary_source
+from .literary_formalization import (
+    StudioArchitectureContext,
+    build_literary_source_manifest,
+    canvas_fingerprint,
+    load_literary_source,
+)
 from .studio_full_evidence import project_legacy_genre_evidence
 from .studio_architecture import (
     apply_architecture_review, complete_architecture, prepare_architecture, project_architecture,
@@ -1896,17 +1903,50 @@ class _RequestHandler(BaseHTTPRequestHandler):
             expected_revision = studio_source_request.get("expected_revision")
             item_ids = studio_source_request.get("item_ids")
             scope = studio_source_request.get("scope")
+            architecture_request_sha256 = studio_source_request.get("architecture_request_sha256")
             if canvas_id != workspace_id or type(expected_revision) is not int or not isinstance(item_ids, list):
                 raise BeginnerRequestError(400, "studio_source must identify the current Canvas, revision, selected items, and scope")
             if type(scope) is not str or not all(isinstance(item_id, str) for item_id in item_ids):
                 raise BeginnerRequestError(400, "studio_source scope and item_ids are invalid")
+            if architecture_request_sha256 is not None and (
+                not isinstance(architecture_request_sha256, str)
+                or not re.fullmatch(r"[a-f0-9]{64}", architecture_request_sha256)
+            ):
+                raise BeginnerRequestError(400, "studio Architecture request identity must be a SHA-256 digest")
             try:
                 canvas = CanvasStore(self.project_root, canvas_id).load()
+                studio_architecture = None
+                if architecture_request_sha256 is not None:
+                    architecture = project_architecture(CanvasStore(self.project_root, canvas_id))
+                    candidate = architecture.get("candidate")
+                    if (
+                        architecture.get("status") != "ready"
+                        or architecture.get("candidate_request_sha256") != architecture_request_sha256
+                        or not isinstance(candidate, dict)
+                    ):
+                        raise BeginnerRequestError(
+                            409,
+                            "Studio Architecture changed after inspection; refresh and review it again",
+                        )
+                    candidate_sha256 = hashlib.sha256(
+                        json.dumps(
+                            candidate, sort_keys=True, ensure_ascii=False, separators=(",", ":")
+                        ).encode("utf-8")
+                    ).hexdigest()
+                    studio_architecture = StudioArchitectureContext(
+                        canvas_id=canvas.canvas_id,
+                        canvas_revision=canvas.revision,
+                        canvas_sha256=canvas_fingerprint(canvas),
+                        candidate_request_sha256=architecture_request_sha256,
+                        candidate_sha256=candidate_sha256,
+                        candidate=candidate,
+                    )
                 source_manifest = build_literary_source_manifest(
                     canvas,
                     expected_revision=expected_revision,
                     item_ids=item_ids,
                     scope=scope,
+                    studio_architecture=studio_architecture,
                 )
                 literary_source = source_manifest.model_dump(mode="json")
             except (FileNotFoundError, OSError, ValueError) as exc:

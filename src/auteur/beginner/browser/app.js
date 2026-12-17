@@ -20,6 +20,7 @@
     workspaceId: null,
     studioCanvasId: null,
     studioCanvasSnapshot: null,
+    studioArchitectureSnapshot: null,
     sessionVersion: 0,
     currentCardId: null,
     commandCounter: 0,
@@ -747,14 +748,23 @@
     var selected = Array.prototype.slice.call(
       document.querySelectorAll("input[name='studio-source-item']:checked")
     ).map(function (input) { return input.value; });
+    var studioSource = {
+      canvas_id: state.studioCanvasId,
+      expected_revision: state.studioCanvasSnapshot.revision,
+      item_ids: selected,
+      scope: $("formalization-scope").value,
+    };
+    if (
+      state.studioArchitectureSnapshot &&
+      $("carry-studio-architecture") &&
+      $("carry-studio-architecture").checked
+    ) {
+      studioSource.architecture_request_sha256 =
+        state.studioArchitectureSnapshot.candidate_request_sha256;
+    }
     return createStoryFromPremise(premise, {
       guidance_genre: "generic",
-      studio_source: {
-        canvas_id: state.studioCanvasId,
-        expected_revision: state.studioCanvasSnapshot.revision,
-        item_ids: selected,
-        scope: $("formalization-scope").value,
-      },
+      studio_source: studioSource,
     });
   }
 
@@ -2770,7 +2780,16 @@
     $("literary-source-summary").textContent =
       "Working " + source.scope + " scope from Studio Canvas " + source.canvas_id +
       " revision " + source.canvas_revision + ". This snapshot is preserved as source material; Identity and Structure decisions remain separate.";
-    $("literary-source-items").innerHTML = (source.items || []).map(function (item) {
+    var architecture = source.studio_architecture;
+    var architectureHtml = architecture
+      ? '<details><summary>Working Studio Architecture Â· WORKING / NOT ACCEPTED</summary>' +
+        '<p class="hint">Canvas revision ' + escapeHtml(String(architecture.canvas_revision)) +
+        ' Â· request SHA-256 ' + escapeHtml(architecture.candidate_request_sha256) +
+        ' Â· candidate SHA-256 ' + escapeHtml(architecture.candidate_sha256) +
+        '. This is preserved as interpretive context; it has not been accepted as Story Identity or Structure.</p>' +
+        '<pre>' + escapeHtml(JSON.stringify(architecture.candidate, null, 2)) + '</pre></details>'
+      : "";
+    $("literary-source-items").innerHTML = architectureHtml + (source.items || []).map(function (item) {
       var sourceItem = item.canvas_item || {};
       return '<details><summary>' + escapeHtml(sourceItem.title) + ' · ' + escapeHtml(sourceItem.kind) +
         '</summary><p class="hint">Source item ' + escapeHtml(item.item_id) +
@@ -3802,8 +3821,25 @@
         state.studioCanvasSnapshot = canvas;
         $("new-story-premise").value = vision.content;
         renderStudioSourceOptions(canvas);
-        $("home-status").textContent =
-          "Your saved Story Vision is ready as a working idea. No project or accepted story decisions have been created yet.";
+        return fetch(
+          "/api/beginner/studio/canvases/" + encodeURIComponent(canvasId) + "/architecture",
+          { headers: { Accept: "application/json" } }
+        )
+          .then(readJson)
+          .then(function (architecture) {
+            renderStudioArchitectureContext(architecture);
+            return canvas;
+          })
+          .catch(function () {
+            renderStudioArchitectureContext(null);
+            return canvas;
+          });
+      })
+      .then(function (canvas) {
+        if (canvas) {
+          $("home-status").textContent =
+            "Your saved Story Vision is ready as a working idea. No project or accepted story decisions have been created yet.";
+        }
         return canvas;
       })
       .catch(function (error) {
@@ -3827,6 +3863,35 @@
         escapeHtml(item.id) + '</code></p><details><summary>Inspect this source</summary><p>' +
         escapeHtml(item.content) + '</p></details></div>';
     }).join("");
+  }
+
+  function renderStudioArchitectureContext(projection) {
+    var panel = $("studio-architecture-context");
+    var choice = $("studio-architecture-choice");
+    var detail = $("studio-architecture-detail");
+    if (!panel) return;
+    var candidate = projection && projection.candidate;
+    if (!candidate) {
+      panel.hidden = true;
+      state.studioArchitectureSnapshot = null;
+      return;
+    }
+    panel.hidden = false;
+    detail.hidden = false;
+    $("studio-architecture-candidate").textContent = JSON.stringify(candidate, null, 2);
+    var requestSha = projection.candidate_request_sha256;
+    var current = projection.status === "ready" && /^[a-f0-9]{64}$/.test(requestSha || "");
+    choice.hidden = !current;
+    if (current) {
+      state.studioArchitectureSnapshot = projection;
+      $("carry-studio-architecture").checked = true;
+      $("studio-architecture-status").textContent =
+        "Current applied candidate, request " + requestSha + ". It will be preserved as WORKING / NOT ACCEPTED context; this does not accept Story Identity or Structure.";
+    } else {
+      state.studioArchitectureSnapshot = null;
+      $("studio-architecture-status").textContent =
+        "A saved candidate exists, but its current status is " + String(projection.status || "unknown") + ". Refresh and review it in Studio before carrying it; you can continue with the selected Vision and source items.";
+    }
   }
 
   function restoreStudioCanvasForWorkspace(workspaceId, canvasId) {
