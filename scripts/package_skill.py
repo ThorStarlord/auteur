@@ -3,10 +3,14 @@ from __future__ import annotations
 import argparse
 import re
 import sys
-import zipfile
 from pathlib import Path
+from zipfile import ZIP_DEFLATED
 
 import yaml
+
+# Vendored MIT resource: ThorStarlord/astrofinancial-sensemaking at 624a37b0c1d1b8a36c90220b2136da2f37713bab.
+# Update the core deliberately with its license and tests; keep source selection local.
+from portable_skill_archive import write_verified_zip
 
 
 MAX_SKILL_NAME_LENGTH = 64
@@ -20,18 +24,25 @@ class PackageSkillError(ValueError):
 
 def package_skill(skill_path: Path, output_path: Path | None = None) -> Path:
     skill_path = skill_path.resolve()
-    _validate_package_ready(skill_path)
+    if not skill_path.is_dir():
+        raise PackageSkillError(f"Skill directory not found: {skill_path}")
 
     if output_path is None:
         output_path = skill_path / "skill.zip"
+    if output_path.is_symlink():
+        raise PackageSkillError("Output archive must not be a symlink")
     output_path = output_path.resolve()
-    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if output_path.is_relative_to(skill_path) and output_path != skill_path / "skill.zip":
+        raise PackageSkillError("Only the default skill.zip may be written inside skill source")
 
     files = _package_files(skill_path)
-    with zipfile.ZipFile(output_path, mode="w", compression=zipfile.ZIP_DEFLATED) as archive:
-        for file_path in files:
-            archive.write(file_path, file_path.relative_to(skill_path).as_posix())
-
+    _validate_package_ready(skill_path)
+    members = [(p.relative_to(skill_path).as_posix(), p.read_bytes()) for p in files]
+    modes = {p.relative_to(skill_path).as_posix(): p.stat().st_mode & 0o777 for p in files}
+    try:
+        write_verified_zip(output_path, members, compression=ZIP_DEFLATED, modes=modes)
+    except ValueError as exc:
+        raise PackageSkillError(str(exc)) from exc
     return output_path
 
 
@@ -90,14 +101,18 @@ def _package_files(skill_path: Path) -> list[Path]:
     files: list[Path] = []
     for path in skill_path.rglob("*"):
         relative = path.relative_to(skill_path)
-        if not path.is_file():
-            continue
         if any(part in SKIP_PARTS for part in relative.parts):
             continue
         if path.suffix in SKIP_SUFFIXES:
             continue
         if relative.as_posix() == "skill.zip":
             continue
+        if path.is_symlink():
+            raise PackageSkillError(f"Symlink in skill source: {relative.as_posix()}")
+        if path.is_dir():
+            continue
+        if not path.is_file():
+            raise PackageSkillError(f"Nonregular skill source: {relative.as_posix()}")
         files.append(path)
     return sorted(files, key=lambda item: item.relative_to(skill_path).as_posix())
 
