@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "canvas_id": "book7-outline",
+  "canvas_revision": 1,
+  "canvas_sha256": "7ee480ddb35820b2efd4ed86e62440834715c8c0d425b117d4b19f66266ca45c",
+  "scope": "book",
+  "items": [
+    {
+      "item_id": "story-vision",
+      "canvas_item": {
+        "id": "story-vision",
+        "kind": "note",
+        "title": "Story Vision",
+        "content": "A fair, tactile mystery follows the screen's physical evidence.",
+        "scene_premise": "",
+        "scene_intent": "",
+        "quick_draft_session_id": "",
+        "group": "",
+        "architecture_role": null,
+        "proposal_origin": null,
+        "intention_status": null
+      },
+      "content_sha256": "195e0994793f1dfe0c02f7fc8f704b42db10e57953075051f52ab2182d5375e0"
+    },
+    {
+      "item_id": "room-at-four",
+      "canvas_item": {
+        "id": "room-at-four",
+        "kind": "scene",
+        "title": "The Room at Four",
+        "content": "Inez sees the hinge mark and asks, 'May I look at the hinge?'",
+        "scene_premise": "",
+        "scene_intent": "",
+        "quick_draft_session_id": "",
+        "group": "",
+        "architecture_role": null,
+        "proposal_origin": null,
+        "intention_status": null
+      },
+      "content_sha256": "98da6b82873f114eac348f724e43525b286e27fc2aeb1d5303770fd414c27d7c"
+    },
+    {
+      "item_id": "mara",
+      "canvas_item": {
+        "id": "mara",
+        "kind": "scene",
+        "title": "A Softer Light",
+        "content": "Mara tests the repair in changing light.",
+        "scene_premise": "",
+        "scene_intent": "",
+        "quick_draft_session_id": "",
+        "group": "",
+        "architecture_role": null,
+        "proposal_origin": null,
+        "intention_status": null
+      },
+      "content_sha256": "fd3b9cb327b95eee5210c1aa7e16bc00cab61b5703650bdcdb146aedef4847e4"
+    }
+  ],
+  "studio_architecture": null,
+  "manifest_sha256": "151fb7711a6ef80b9d98642066ca39ebfe0b2bfe8621befef5daa0aee89ef3ff"
+}

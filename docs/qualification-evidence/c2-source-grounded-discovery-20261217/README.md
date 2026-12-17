@@ -1,0 +1,13 @@
+﻿# Source-grounded Discovery refinement
+
+This disposable `book7-outline` workspace exercises C2's author refinement and existing Story Direction acceptance path using Auteur's source-grounded Discovery owner. It complements the materially different Sky Signal possibilities; it is not a prose-generation or literary-effectiveness claim.
+
+The first owner-prepared request (`0853240856c413f581ccc263e62853afb9fcb855ea71515d7f6ab4ecf1b82b82`) used three source excerpts and the author intention to keep Inez's inquiry fair, preserve Mara's repair, retain Tomas's independent craft, and let changing light make a crossing feel newly possible while leaving safety unresolved. Its actual Codex-subagent response proposed *The Hinge and the Harbor Light*, shifting the candidate title and central question toward the crossing.
+
+The simulated author refined the working premise through `reanalyze_premise`: retain *The Light Behind the Fold* and the folding-screen mystery; treat crossing only as a felt possibility; establish no literal crossing, safety result, or new plot; preserve Mara and Tomas's independent accomplishments. Auteur prepared a new request against the same source-manifest SHA-256 `151fb7711a6ef80b9d98642066ca39ebfe0b2bfe8621befef5daa0aee89ef3ff` (`a0fc32708d878658acac3a6d46190b265262e42ddab4dac120aac1f96a31fe6c`). A second actual Codex-subagent response returned a source-grounded candidate under the original title, separated source meaning, interpretation, uncertainty, and development, and stated two explicit tradeoffs.
+
+The simulated author selected that direction, opened the existing Discovery review, and accepted Story Direction revision 2 through `accept_revised_story_direction`. The final owner snapshot preserves the accepted direction separately from the still-proposed Story Identity candidate and the earlier Structure; it did not write to a canonical author project. Both request/response pairs retain their own exact request, candidate, and SHA identities.
+
+The excerpts are sparse and do not establish the whole plot, scope, ending, hinge origin, or a literal crossing. The responses were produced by a delegated host agent, not a configured provider. This evidence advances the C2 refinement and explicit direction-acceptance observation on the disposable project; it does not establish human usability, prose realization, independent artistic reception, or M6 completion.
+
+`MANIFEST.json` records the exact archived source and owner artifacts. Hashes identify this retained evidence snapshot; the source project was disposable and was not an author's canonical project.
