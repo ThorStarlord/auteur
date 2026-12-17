@@ -97,6 +97,22 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
     source_outline = outline_chapter.source_cartographer_outline or {}
     scenes = []
     selected_source_contexts = []
+    if continuation.outline_proposal.source_manifest_sha256 is not None:
+        if (
+            not outline_chapter.source_item_id
+            or not outline_chapter.source_evidence
+        ):
+            raise ValueError("the accepted source-bound Outline has no selected source evidence")
+        selected_source_contexts.append({
+            "source_manifest_sha256": continuation.outline_proposal.source_manifest_sha256,
+            "source_item_id": outline_chapter.source_item_id,
+            "source_section_sha256": outline_chapter.source_section_sha256,
+            "source_heading": outline_chapter.source_heading,
+            "source_evidence": outline_chapter.source_evidence,
+            "source_interpretation": outline_chapter.source_interpretation,
+            "source_uncertainties": list(outline_chapter.source_uncertainties),
+            "proposed_developments": list(outline_chapter.proposed_developments),
+        })
     for scene in continuation.scene_plans:
         source_scene = scene.source_cartographer_scene or {}
         source_events = source_scene.get("key_events", [])
@@ -133,7 +149,20 @@ def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[
                 "proposed_developments": list(scene.proposed_developments),
             }
             scene_outline["studio_source_context"] = source_context
-            selected_source_contexts.append(source_context)
+            source_key = (
+                source_context["source_item_id"],
+                source_context["source_heading"],
+                source_context["source_section_sha256"],
+            )
+            if not any(
+                (
+                    selected["source_item_id"],
+                    selected["source_heading"],
+                    selected["source_section_sha256"],
+                ) == source_key
+                for selected in selected_source_contexts
+            ):
+                selected_source_contexts.append(source_context)
         scenes.append(scene_outline)
     result = {
         **source_outline,

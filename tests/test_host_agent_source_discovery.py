@@ -1,12 +1,17 @@
 from __future__ import annotations
 
 import json
+import hashlib
 
 import pytest
 
 from auteur.beginner.application import BeginnerWorkspaceApplication, BeginnerConcurrencyError, BeginnerWorkspaceError
 from auteur.beginner.discovery_models import LiterarySourceClaim, LiterarySourceReading
-from auteur.beginner.literary_formalization import build_literary_source_manifest
+from auteur.beginner.literary_formalization import (
+    StudioArchitectureContext,
+    build_literary_source_manifest,
+    canvas_fingerprint,
+)
 from auteur.beginner.studio_store import CanvasItem, CanvasPosition, WorkingCanvas
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from tests.fixtures.beginner_hybrid_mystery import HYBRID_SELECTED_IDENTITY
@@ -24,9 +29,10 @@ def _canvas() -> WorkingCanvas:
     )
 
 
-def _app(tmp_path):
+def _app(tmp_path, *, studio_architecture=None):
     manifest = build_literary_source_manifest(
-        _canvas(), expected_revision=1, item_ids=["vision", "chapter-one"], scope="book"
+        _canvas(), expected_revision=1, item_ids=["vision", "chapter-one"], scope="book",
+        studio_architecture=studio_architecture,
     )
     app = BeginnerWorkspaceApplication(tmp_path, "source-project")
     app.create_workspace(
@@ -38,6 +44,31 @@ def _app(tmp_path):
     )
     assert projection.discovery.status == "unavailable"
     return app, manifest
+
+
+def test_host_agent_source_discovery_receives_exact_studio_architecture_as_context(tmp_path):
+    canvas = _canvas()
+    candidate = {"title": "The crossing's shared signal", "phases": [{"title": "A new practice"}]}
+    context = StudioArchitectureContext(
+        canvas_id=canvas.canvas_id,
+        canvas_revision=canvas.revision,
+        canvas_sha256=canvas_fingerprint(canvas),
+        candidate_request_sha256="b" * 64,
+        candidate_sha256=hashlib.sha256(
+            json.dumps(candidate, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        ).hexdigest(),
+        candidate=candidate,
+    )
+    app, manifest = _app(tmp_path, studio_architecture=context)
+
+    _, handoff, request = _prepared(app)
+    user = json.loads(request.user)
+
+    assert handoff["request_sha256"] == request.request_sha256
+    assert request.settings["source_manifest_sha256"] == manifest.manifest_sha256
+    assert user["source_manifest_sha256"] == manifest.manifest_sha256
+    assert user["studio_working_architecture"] == context.model_dump(mode="json")
+    assert "not source evidence or accepted native Identity/Structure" in request.system
 
 
 def _prepared(app):

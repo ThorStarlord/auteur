@@ -6,7 +6,11 @@ import pytest
 from playwright.sync_api import expect
 
 from auteur.beginner.server import BeginnerWorkspaceServer
-from auteur.beginner.studio_architecture import complete_architecture, prepare_architecture
+from auteur.beginner.studio_architecture import (
+    complete_architecture,
+    prepare_architecture,
+    project_architecture,
+)
 from test_beginner_studio_architecture import response, working_store
 from test_beginner_studio_architecture_to_realization_browser import browser as _browser_source_fixture  # noqa: F401
 from test_beginner_studio_integrated_creative_architecture import CASES
@@ -184,6 +188,7 @@ def test_story_vision_handoff_starts_the_same_working_project(tmp_path, browser)
         )
         assert page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"] == []
 
+        page.locator("#formalization-scope").select_option("book")
         page.locator("#new-story-form button[type='submit']").click()
         expect(page.locator("#workspace-meta")).to_contain_text(store.canvas_id)
         studio_link = page.locator("#studio-button")
@@ -212,6 +217,82 @@ def test_story_vision_handoff_starts_the_same_working_project(tmp_path, browser)
         expect(page).to_have_url(f"{base_url}/index.html?workspace={store.canvas_id}")
         expect(page.locator("#workspace-meta")).to_contain_text(store.canvas_id)
         assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_carries_exact_applied_architecture_as_working_context(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    store = working_store(tmp_path, case["vision"])
+    prepared = prepare_architecture(store)
+    applied = complete_architecture(store, response(prepared, deepcopy(case["candidate"])))
+    candidate_sha = applied["candidate_request_sha256"]
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/studio.html?canvas={store.canvas_id}")
+        page.locator("#studio-workspace-return").click()
+        expect(page).to_have_url(f"{base_url}/index.html?studio_canvas={store.canvas_id}")
+        expect(page.locator("#studio-architecture-context")).to_be_visible()
+        expect(page.locator("#studio-architecture-context")).to_contain_text("WORKING / NOT ACCEPTED")
+        expect(page.locator("#studio-architecture-context")).to_contain_text(candidate_sha)
+        expect(page.locator("#carry-studio-architecture")).to_be_checked()
+        page.locator("#formalization-scope").select_option("book")
+        page.locator("#new-story-form button[type='submit']").click()
+        expect(page.locator("#workspace-meta")).to_contain_text(store.canvas_id)
+
+        projection = page.request.get(
+            f"{base_url}/api/beginner/workspaces/{store.canvas_id}"
+        ).json()
+        source = projection["workspace"]["literary_source"]
+        context = source["studio_architecture"]
+        assert source["items"][0]["item_id"] == "story-vision"
+        assert source["scope"] == "book"
+        assert context["authority_status"] == "WORKING / NOT ACCEPTED"
+        assert context["candidate_request_sha256"] == candidate_sha
+        assert context["candidate_sha256"]
+        assert context["candidate"] == applied["candidate"]
+        assert projection["canonical_refs"] == []
+
+        # A fresh served process restores the same noncanonical candidate reference.
+        page.goto(f"{base_url}/index.html?workspace={store.canvas_id}")
+        expect(page.locator("#literary-source-context")).to_be_visible()
+        expect(page.locator("#literary-source-context")).to_contain_text("Working Studio Architecture")
+        expect(page.locator("#literary-source-context")).to_contain_text(candidate_sha)
+        assert not errors
+    finally:
+        page.close()
+        server.stop()
+        thread.join(timeout=5)
+
+
+def test_story_vision_handoff_refuses_a_superseded_studio_architecture(tmp_path, browser):
+    case = next(row for row in CASES if row["id"] == "last-message")
+    store = working_store(tmp_path, case["vision"])
+    prepared = prepare_architecture(store)
+    applied = complete_architecture(store, response(prepared, deepcopy(case["candidate"])))
+    candidate_sha = applied["candidate_request_sha256"]
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    try:
+        base_url = f"http://127.0.0.1:{server.port}"
+        page.goto(f"{base_url}/index.html?studio_canvas={store.canvas_id}")
+        expect(page.locator("#carry-studio-architecture")).to_be_checked()
+        # A newer Studio request supersedes the inspected applied candidate before Project creation.
+        prepare_architecture(store, "Preserve the author's intent but develop a different working possibility.")
+        page.locator("#formalization-scope").select_option("book")
+        page.locator("#new-story-form button[type='submit']").click()
+        expect(page.locator("#home-status")).to_contain_text("Studio Architecture changed after inspection")
+        assert page.request.get(f"{base_url}/api/beginner/workspaces").json()["workspaces"] == []
+        assert project_architecture(store)["status"] == "awaiting_host_agent"
+        assert candidate_sha == project_architecture(store)["candidate_request_sha256"]
     finally:
         page.close()
         server.stop()
@@ -807,7 +888,7 @@ def test_observatory_manuscript_transitions_as_a_five_chapter_working_source(tmp
             and response.url.endswith("/chapter-generation/prepare")
         ) as prepared_response:
             page.locator('[data-chapter-launch="host-agent"]').click()
-        assert prepared_response.value.status == 202
+        assert prepared_response.value.status == 202, prepared_response.value.text()
         prepared = prepared_response.value.json()
         expect(page.locator('[data-testid="chapter-agent-handoff"]')).to_be_visible()
         from auteur.host_agent import build_host_agent_response, load_host_agent_request, write_host_agent_response

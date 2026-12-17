@@ -1,11 +1,16 @@
 from __future__ import annotations
 
+import hashlib
+import json
+
 import pytest
 
 from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.persistence import BeginnerPersistenceError
 from auteur.beginner.literary_formalization import (
+    StudioArchitectureContext,
     build_literary_source_manifest,
+    canvas_fingerprint,
     load_literary_source,
     persist_literary_source,
     propose_source_organization,
@@ -38,6 +43,54 @@ def test_formalization_manifest_preserves_selected_working_sources_and_scope():
     assert manifest.items[1].canvas_item.content == "Sorrel finds a blue thread."
     assert manifest.items[1].canvas_item.scene_intent == "Preserve wonder and uncertainty."
     assert manifest.manifest_sha256
+
+
+def test_formalization_manifest_binds_exact_working_studio_architecture_context():
+    canvas = _canvas()
+    candidate = {"title": "A bell kept by three hands", "phases": [{"title": "Changed practice"}]}
+    candidate_sha = hashlib.sha256(
+        json.dumps(candidate, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()
+    context = StudioArchitectureContext(
+        authority_status="WORKING / NOT ACCEPTED",
+        canvas_id="observatory-working",
+        canvas_revision=4,
+        canvas_sha256=canvas_fingerprint(canvas),
+        candidate_request_sha256="b" * 64,
+        candidate_sha256=candidate_sha,
+        candidate=candidate,
+    )
+
+    manifest = build_literary_source_manifest(
+        canvas, expected_revision=4, item_ids=["story-vision"], scope="book",
+        studio_architecture=context,
+    )
+
+    assert manifest.studio_architecture == context
+    assert manifest.studio_architecture.candidate_request_sha256 == "b" * 64
+    assert manifest.studio_architecture.candidate == candidate
+    assert manifest.manifest_sha256 != build_literary_source_manifest(
+        canvas, expected_revision=4, item_ids=["story-vision"], scope="book",
+    ).manifest_sha256
+
+
+def test_studio_architecture_context_rejects_changed_candidate_digest():
+    candidate = {"title": "Original working candidate"}
+    candidate_sha = hashlib.sha256(
+        json.dumps(candidate, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()
+    payload = {
+        "authority_status": "WORKING / NOT ACCEPTED",
+        "canvas_id": "observatory-working",
+        "canvas_revision": 4,
+        "canvas_sha256": "a" * 64,
+        "candidate_request_sha256": "b" * 64,
+        "candidate_sha256": candidate_sha,
+        "candidate": {"title": "Changed after inspection"},
+    }
+
+    with pytest.raises(ValueError, match="candidate digest"):
+        StudioArchitectureContext.model_validate(payload)
 
 
 def test_observatory_source_divisions_align_to_working_chapters_without_inventing_scenes():
