@@ -571,6 +571,36 @@ The obstacle is **operating reach and continuity of placement**, not a twenty-bl
 
 **What must remain:** Orchard Bridge does not disappear when the new work begins. A letter from Sevi reports its second harvest; Iria can recognize how a practical lesson from Book II has become her normal repertoire. This Book's success is geographical and vocational expansion, not another formal competition.
 
+### Working scene: The market crossing
+
+**Status:** provisional working prose, not accepted fiction or established Series history. This scene develops the planned early short span as a worthwhile public work in its own right, before the final passage. It does not settle the later upper-tunnel survey or the incomplete plateau map.
+
+The first market morning after the short span opened, no one announced it.
+
+Two porters came up the chosen path with baskets of slate cups between them. They stopped at the cut where the trail met the new deck. One looked across. The other glanced back along the path as it bent out of sight around the rock.
+
+"This is the way now?" he asked.
+
+Oran, crouched beside the abutment with a small rule in his hand, stood. "This is one of the ways. The old track still reaches the tunnels."
+
+The porter nodded as if that answered a question he had not meant to ask. He stepped onto the span. The baskets swung once, then settled. His companion followed, leaving a careful distance between their loads.
+
+Iria watched their feet more than the baskets. The deck held steady under each step. At the middle, the first porter slowed. From there the river opened below the rock instead of appearing in the narrow slices between the tunnel mouths. Beyond it, red grass brightened the slate roofs of the town. He turned his head to follow the river, then continued without setting down his load.
+
+The second porter reached the far side and waited. They had come carrying together; now they were looking at the same river from opposite banks.
+
+Tovan had taken out his notebook. He marked where the porters had reached the span and the direction they took toward the eastern tunnel. When one told him the market stall had moved nearer that entrance, Tovan added the detail in the margin.
+
+Oran ran his rule along the west rail, checked the post and traced the joint with his thumb. He wrote down a measurement on the back of his sketch. The porters set off toward the market. The first glanced once over his shoulder at the river, then both followed the worn bend toward the tunnel. Tovan and Oran turned back toward the upper path.
+
+Iria remained on the deck after the others had started back. The span was short enough that she could see both ends without turning. Its anchors were not hidden, its joins not made elegant by distance. She knew where the work had paused, where they had lowered the section onto its support and changed lines before lifting again. A person carrying cups did not have to know any of that to trust the crossing.
+
+She stepped to the center and looked down. The river made no path for her. It went on beneath the deck, broadening past the rock and narrowing again where the old tunnels held the high trail. For the first time, the gorge seemed less like a distance to overcome than a place with several ways through it.
+
+She went after Tovan and Oran. Behind her, the next pair of porters had reached the near bank.
+
+**Cold excerpt reading:** An independent reader experienced the span as useful and attractive in its ordinary use, with the pause over the river carrying the scene's appeal. The reader found no consequential confusion after an earlier, unclear exchange about the west post was removed. They noted minor uncertainty about the bend and path positions; the current revision clarifies those movements. This is reception of one working excerpt, not an assessment of the whole Book.
+
 ## Book V — The White Quarry
 
 **Artistic center:** spectacular strength, direct rivalry, and a genuinely distinct achievement.
