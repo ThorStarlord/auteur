@@ -1,77 +1,317 @@
-"""Focused tests for scripts/verify_vendored_contract.py."""
+"""Focused tests for scripts/verify_vendored_contract.py (manifest schema 2)."""
 
+from __future__ import annotations
+
+import hashlib
 import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts import verify_vendored_contract as vvc  # noqa: E402
 
+PIN = "a" * 40
+HEAD = "b" * 40
 
-class TestManifestLoad:
-    def test_real_manifest_loads(self):
+
+def _normalise(data: bytes) -> bytes:
+    if data.startswith(b"\xef\xbb\xbf"):
+        data = data[3:]
+    return data.replace(b"\r\n", b"\n")
+
+
+def _sha(data: bytes) -> str:
+    return hashlib.sha256(_normalise(data)).hexdigest()
+
+
+def _entry(path: str, data: bytes, relation: str = "identical_to_pin"):
+    return (path, data, relation)
+
+
+def _write(tmp_path: Path, path: str, data: bytes) -> Path:
+    target = tmp_path / path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)
+    return target
+
+
+def _contract(
+    tmp_path: Path,
+    files,
+    *,
+    skills=None,
+    scripts=None,
+    docs=None,
+    excluded=None,
+    legacy=None,
+    outside=None,
+    verifier: str = "scripts/verify_vendored_contract.py",
+    create_verifier: bool = True,
+    comparison=None,
+):
+    content = {}
+    for path, data, relation in files:
+        _write(tmp_path, path, data)
+        content[path] = {"relation": relation, "sha256": _sha(data)}
+    if create_verifier:
+        _write(tmp_path, verifier, b"# stub verifier\n")
+    return {
+        "schema_version": 2,
+        "contract_name": "demo-contract",
+        "status": "intentional_curated_subset",
+        "verifier": verifier,
+        "source": {
+            "revision": PIN,
+            "comparison": comparison
+            if comparison is not None
+            else {
+                "upstream_head": HEAD,
+                "commits_behind": 7,
+                "compared_at": "2026-12-06",
+                "method": "normalised content comparison",
+                "normalization": "strip UTF-8 BOM; CRLF -> LF",
+                "upstream_version_at_pin": "0.1.0",
+                "upstream_version_at_comparison": "1.0.0",
+            },
+        },
+        "included": {
+            "skills": skills if skills is not None else ["demo-skill"],
+            "scripts": scripts or [],
+            "framework_docs": docs or [],
+        },
+        "content": content,
+        "excluded": excluded or [],
+        "retained_legacy_deviations": legacy or {"skills": [], "scripts": []},
+        "auteur_owned_paths": outside or [],
+    }
+
+
+def _base_files():
+    return [
+        _entry("skills/demo-skill/SKILL.md", b"# demo\n"),
+        _entry("skills/demo-skill/references/evidence-rules.md", b"rules\n"),
+        _entry("scripts/demo-script.py", b"print('x')\n"),
+        _entry("docs/demo.md", b"# doc\n"),
+    ]
+
+
+def _base(tmp_path: Path, **kwargs):
+    return _contract(
+        tmp_path,
+        _base_files(),
+        scripts=["demo-script.py"],
+        docs=["docs/demo.md"],
+        **kwargs,
+    )
+
+
+def _load(tmp_path: Path, manifest) -> dict:
+    path = tmp_path / "VENDORED.yaml"
+    path.write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
+    return vvc.load_manifest(path)
+
+
+class TestManifest:
+    def test_real_manifest_records_pin_and_comparison(self):
         manifest = vvc.load_manifest()
-        assert manifest["contract_name"] == "vendored-sensemaking-subset"
-        assert manifest["status"] == "intentional_curated_subset"
+        assert manifest["schema_version"] == 2
+        assert manifest["verifier"] == "scripts/verify_vendored_contract.py"
         assert (
             manifest["source"]["revision"]
             == "1458f9210c79336175878b8527ed7ecba1e0b6a3"
         )
-        assert manifest["source"]["baseline_status"] == "canonical_pinned"
-        assert manifest["historical_provenance"]["previous_revision"] == "UNRECORDED"
+        comparison = manifest["source"]["comparison"]
         assert (
-            manifest["historical_provenance"]["provenance_status"]
-            == "unrecoverable_for_pinning"
+            comparison["upstream_head"]
+            == "6a0a5c688d8fca34c8fcbc94d85e3308e09d3bea"
         )
+        assert comparison["commits_behind"] == 3681
+        assert comparison["compared_at"] == "2026-12-06"
+        assert comparison["upstream_version_at_pin"] == "0.2.2"
+        assert comparison["upstream_version_at_comparison"] == "1.0.0rc5.dev0"
+        assert comparison["normalization"]
 
     def test_missing_manifest_raises(self, tmp_path):
         with pytest.raises(FileNotFoundError):
             vvc.load_manifest(tmp_path / "nope.yaml")
 
-    def test_malformed_manifest_raises(self, tmp_path):
-        bad = tmp_path / "bad.yaml"
-        bad.write_text("schema_version: 2\n")
-        with pytest.raises(ValueError):
-            vvc.load_manifest(bad)
+    def test_schema_1_manifest_is_rejected(self, tmp_path):
+        path = tmp_path / "VENDORED.yaml"
+        path.write_text("schema_version: 1\n", encoding="utf-8")
+        with pytest.raises(ValueError, match="schema_version 2"):
+            vvc.load_manifest(path)
+
+    def test_missing_comparison_metadata_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        del manifest["source"]["comparison"]
+        with pytest.raises(ValueError, match=r"source\.comparison"):
+            _load(tmp_path, manifest)
+
+    def test_unknown_relation_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["content"]["skills/demo-skill/SKILL.md"]["relation"] = "probably_fine"
+        with pytest.raises(ValueError, match="unknown relation"):
+            _load(tmp_path, manifest)
+
+    def test_bad_digest_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["content"]["skills/demo-skill/SKILL.md"]["sha256"] = "not-a-digest"
+        with pytest.raises(ValueError, match="sha256"):
+            _load(tmp_path, manifest)
+
+    def test_duplicate_yaml_key_is_rejected(self, tmp_path):
+        path = tmp_path / "VENDORED.yaml"
+        path.write_text(
+            "schema_version: 2\ncontent:\n"
+            "  skills/demo-skill/SKILL.md: {relation: identical_to_pin, sha256: "
+            + "0" * 64
+            + "}\n"
+            "  skills/demo-skill/SKILL.md: {relation: identical_to_pin, sha256: "
+            + "1" * 64
+            + "}\n",
+            encoding="utf-8",
+        )
+        with pytest.raises(ValueError, match="duplicate manifest key"):
+            vvc.load_manifest(path)
+
+    def test_content_path_traversal_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["content"]["skills/../demo-skill/SKILL.md"] = manifest["content"].pop(
+            "skills/demo-skill/SKILL.md"
+        )
+        with pytest.raises(ValueError, match="repo-relative"):
+            _load(tmp_path, manifest)
+
+    def test_content_backslash_path_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["content"]["skills\\demo-skill\\SKILL.md"] = manifest["content"].pop(
+            "skills/demo-skill/SKILL.md"
+        )
+        with pytest.raises(ValueError, match="forward slashes"):
+            _load(tmp_path, manifest)
+
+    def test_duplicate_included_skill_is_rejected(self, tmp_path):
+        manifest = _contract(
+            tmp_path,
+            _base_files(),
+            skills=["demo-skill", "demo-skill"],
+            scripts=["demo-script.py"],
+            docs=["docs/demo.md"],
+        )
+        with pytest.raises(ValueError, match="duplicate included skill"):
+            _load(tmp_path, manifest)
+
+    def test_content_entry_with_extra_key_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path)
+        manifest["content"]["skills/demo-skill/SKILL.md"]["approved"] = True
+        with pytest.raises(ValueError, match="only relation and sha256"):
+            _load(tmp_path, manifest)
+
+    def test_duplicate_excluded_path_is_rejected(self, tmp_path):
+        manifest = _base(tmp_path, excluded=["skills/upstream-only", "skills/upstream-only"])
+        with pytest.raises(ValueError, match="duplicate excluded path"):
+            _load(tmp_path, manifest)
+
+    def test_auteur_owned_path_missing_is_drift(self, tmp_path):
+        manifest = _base(
+            tmp_path,
+            outside=[
+                {"path": "scripts/missing-owned.py", "disposition": "AUTEUR_OWNED"}
+            ],
+        )
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("Auteur-owned path missing" in p for p in problems)
 
 
 class TestDrift:
-    def _manifest(self, tmp_path, root, included=None, excluded=None):
-        manifest = {
-            "schema_version": 1,
-            "included": included or {
-                "skills": ["demo-skill"],
-                "scripts": ["demo-script.py"],
-                "framework_docs": ["docs/demo.md"],
-            },
-            "excluded": excluded or ["skills/workflow-planner"],
-        }
-        # Build the included files so the baseline is clean.
-        (root / "skills" / "demo-skill").mkdir(parents=True, exist_ok=True)
-        (root / "skills" / "demo-skill" / "SKILL.md").write_text("x")
-        (root / "scripts").mkdir(parents=True, exist_ok=True)
-        (root / "scripts" / "demo-script.py").write_text("x")
-        (root / "docs").mkdir(parents=True, exist_ok=True)
-        (root / "docs" / "demo.md").write_text("x")
-        return manifest
-
     def test_clean_contract(self, tmp_path):
-        manifest = self._manifest(tmp_path, root=tmp_path)
+        manifest = _base(tmp_path)
         assert vvc.check_drift(manifest, root=tmp_path) == []
 
-    def test_missing_included_is_drift(self, tmp_path):
-        manifest = self._manifest(tmp_path, root=tmp_path)
+    def test_missing_declared_file_is_drift(self, tmp_path):
+        manifest = _base(tmp_path)
         (tmp_path / "scripts" / "demo-script.py").unlink()
         problems = vvc.check_drift(manifest, root=tmp_path)
         assert any("demo-script.py" in p for p in problems)
 
-    def test_excluded_present_is_drift(self, tmp_path):
-        manifest = self._manifest(tmp_path, root=tmp_path)
-        (tmp_path / "skills" / "workflow-planner").mkdir(parents=True)
+    def test_changed_declared_content_is_drift(self, tmp_path):
+        manifest = _base(tmp_path)
+        _write(tmp_path, "skills/demo-skill/SKILL.md", b"# demo changed\n")
         problems = vvc.check_drift(manifest, root=tmp_path)
-        assert any("workflow-planner" in p for p in problems)
+        assert any(
+            "skills/demo-skill/SKILL.md" in p and "content changed" in p
+            for p in problems
+        )
+        assert any("must update" in p for p in problems)
+
+    def test_undeclared_skill_file_is_drift(self, tmp_path):
+        manifest = _base(tmp_path)
+        _write(tmp_path, "skills/demo-skill/references/extra.md", b"extra\n")
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("undeclared file" in p and "extra.md" in p for p in problems)
+
+    def test_missing_supporting_file_is_drift(self, tmp_path):
+        manifest = _base(tmp_path)
+        (tmp_path / "skills" / "demo-skill" / "references" / "evidence-rules.md").unlink()
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("evidence-rules.md" in p for p in problems)
+
+    def test_excluded_present_is_drift(self, tmp_path):
+        manifest = _base(tmp_path, excluded=["skills/upstream-only"])
+        _write(tmp_path, "skills/upstream-only/SKILL.md", b"x\n")
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("upstream-only" in p for p in problems)
+
+    def test_absent_included_component_needs_legacy_disposition(self, tmp_path):
+        files = [_entry("skills/legacy/SKILL.md", b"x\n", "absent_from_pin")]
+        manifest = _contract(tmp_path, files, skills=["legacy"])
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("retained_legacy_deviations" in p for p in problems)
+
+    def test_retained_path_must_be_governed_or_outside(self, tmp_path):
+        manifest = _base(
+            tmp_path,
+            legacy={
+                "skills": [],
+                "scripts": [{"path": "scripts/ghost.py", "disposition": "RETAIN"}],
+            },
+        )
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("not governed" in p for p in problems)
+
+    def test_auteur_owned_path_cannot_stay_in_content(self, tmp_path):
+        manifest = _base(
+            tmp_path,
+            outside=[
+                {"path": "scripts/demo-script.py", "disposition": "AUTEUR_OWNED"}
+            ],
+        )
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("also declared in content" in p for p in problems)
+
+    def test_verifier_reference_must_exist(self, tmp_path):
+        manifest = _base(
+            tmp_path,
+            verifier="scripts/missing_verifier.py",
+            create_verifier=False,
+        )
+        problems = vvc.check_drift(manifest, root=tmp_path)
+        assert any("verifier" in p and "missing" in p for p in problems)
+
+    def test_crlf_and_bom_match_recorded_lf_digest(self, tmp_path):
+        manifest = _base(tmp_path)
+        _write(
+            tmp_path,
+            "skills/demo-skill/SKILL.md",
+            b"\xef\xbb\xbf# demo\r\n",
+        )
+        assert vvc.check_drift(manifest, root=tmp_path) == []
+        assert vvc.content_sha256(b"a\n") == vvc.content_sha256(
+            b"\xef\xbb\xbfa\r\n"
+        )
 
     def test_real_tree_is_clean(self):
         manifest = vvc.load_manifest()
