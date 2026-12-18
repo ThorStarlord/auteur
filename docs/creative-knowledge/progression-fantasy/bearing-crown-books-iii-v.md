@@ -795,6 +795,52 @@ They ordered another pot of tea.
 
 *Boundary:* this fragment preserves friendship, admiration and real rivalry without converting the lost competition into a moral triumph. A different author might want bitterness or estrangement; those are different artistic choices, not corrections required here.
 
+### Working scene: The open edge
+
+**Status:** provisional working prose, not accepted fiction or established Series history. It develops Iria's independent attraction to the sculptor's commission after the quarry event. The three lifting eyes and sequential certified placement are existing working constraints; exact load and placement measurements remain open.
+
+The sculptor brought the drawing to Iria three days after the quarry trial. No medal came with it, and no one from the event had sent them together. The commission was for a balcony above a courtyard where the stonecutters' families gathered after work.
+
+The first drawing showed a curve with one end longer than the other. A cluster of carved leaves rose from its outer corner, heavy enough to pull the eye toward it. Along the underside, three openings changed shape: round, narrow, then wide enough to show a piece of sky.
+
+"The first cut will want to make this side match," the sculptor said. They touched the shorter end of the drawing. "If it does, the line goes quiet."
+
+Iria looked at the curve again. The balcony did not close into a balanced ring. It reached over the courtyard, then stopped, leaving a clean span of open air beside it. She could imagine standing underneath and seeing the openings arrive one at a time as she crossed.
+
+"You want the weight here," she said, pointing to the leaves.
+
+"I want the stone to keep reaching there. The weight is part of the reach."
+
+The sculptor turned the drawing over. On the reverse, three lifting eyes were marked under the stone. Their positions did not make the ornament even. They made a sequence possible: a certified pair at a time, with the prepared rests taking the work between placements. No single lift had to control all three eyes at once.
+
+Iria followed the marks with her finger without touching the ink. She knew the sequence. It would ask her to place the rests where they could carry the load, let the first pair go, and begin again from the next prepared set. It would not ask her to make the balcony symmetrical.
+
+"Can the leaves stay as drawn?" she asked.
+
+"That is why I want this shape."
+
+She looked at the open edge. The piece would be beautiful because its weight did not disappear into a matching curve; the carved leaves would pull one end outward, and the openings would keep changing as a person moved beneath them. She wanted to see the stone hold that line above the courtyard.
+
+"I want the commission," she said.
+
+The sculptor waited, then folded the drawing along its blank margin. "You know the placement is a sequence, not one long lift."
+
+"Yes."
+
+"And the final position still has to be inspected before we call it finished."
+
+"Yes. I want to carry it as it is."
+
+The sculptor opened the fold again and wrote her name beside the three eyes. Iria watched the pencil move. The agreement did not erase the quarry slate. She still wanted the load she had failed to lift, and she would train for it. But this work asked for another kind of attention: not a larger number, but the care to keep an uneven form true through each prepared placement.
+
+She took the drawing when the sculptor offered it. The open side of the balcony faced the blank edge of the page. Iria turned it toward the courtyard.
+
+**Alternative retained:** The later opening visit could be its own scene, centered on Nemi's specific response to the completed balcony. That would make their reciprocal recognition a distinct experience; it is not compressed into Iria's choice of the commission.
+
+**Developmental consequence:** A new artistic attraction can follow a real defeat without functioning as compensation when its value comes from the work's own form and use. The protagonist may choose that work and still want the contest she lost. Skill then serves a created object without replacing the ambition that remains open.
+
+**Blind excerpt reception:** An independent reader saw the balcony's asymmetrical reach, carved leaves, and changing openings as an attraction in their own right. Iria's wish to exceed the quarry loss remains explicit. The reader found the staged placement understandable, with a brief technical passage, and noted that the final reflection on “another kind of attention” is the scene's most authorial-sounding line. No material voice or continuity issue stood out. Reviewed prose: 520 words, SHA-256 `830b9428ee17a1686bbfe405d19ab2acdaec19525159bc94ef775a52c7a2b727`. This is excerpt reception only, not whole-Book assessment.
+
 ## Prospective continuity ledger
 
 | Earlier accomplishment or condition | Books III–V use | What is not established |
