@@ -735,6 +735,44 @@ The White Quarry has an amphitheater where massive slabs are cut from pale stone
 - Nemi visits the balcony after it opens. She is impressed; she still won the quarry competition. Iria may privately resent that fact while enjoying the completed balcony.
 - The capital exhibition becomes a new desire: show a permanent work and surpass Dessa's historical eighteen-block sustained benchmark under comparable conditions. The relationship with Dessa is neither obligatory hostility nor automatic approval.
 
+### Working scene: The higher load
+
+**Status:** provisional working prose, not accepted fiction or established Series history. It develops Nemi's independent quarry mastery and Iria's real loss under the existing Book V conception. The event's certified increments, reserve, and clearance conditions are common to both competitors; their exact measurements remain for later author decision.
+
+The quarry amphitheater held the morning cold longer than the town below. Pale walls enclosed the ring, and every cut in them caught the light differently: a broad white face, a blue seam, a ledge dark with shadow. The lifting slabs stood on low beds at the center. Their edges had been squared so precisely that the stone looked less broken from the mountain than delivered to the event by a careful hand.
+
+The rules board was set beside the caller's stand. Each load increment was certified. The same reserve and clearance limits applied to every school. A slate beneath the board listed the marks in order, with space for the result of each attempt. Nothing on it promised a successful lift.
+
+Nemi stood near the first bed, checking the two lifting eyes on the sling. She pulled once at each, then asked the marshal to confirm the slab's mark. He read it aloud. She nodded and stepped back while he checked the clearance measure and the reserve condition. When he was finished, she looked once at the surface of the stone, then at the next mark on the slate.
+
+Iria had seen Nemi lift before. At school, the demonstrations had always ended when the frame settled back onto its rest. Here the quarry gave the lift a place to be seen: a pale slab, open air around it, rows of faces above. The stone seemed too large for the bed beneath it. Iria wanted to know what it would feel like at the next increment. She wanted to make it rise.
+
+Her first loads cleared the height. She held them long enough for the marshal to read the mark, then lowered each to its bed. The crowd's sound changed with every result: a murmur, a few calls, the soft scrape of slate. Iria listened for her own name and hated that she did. She had not come to hear a name. She had come to win.
+
+At the next increment, she set her hands and drew breath. The load answered with pressure through her arms, but the slab did not leave the bed. She held the effort for a moment, waiting for the smallest lift. Nothing changed. The published reserve limit remained clear in her mind. Iria let the force go before she crossed it.
+
+The slab returned no sound. It had not moved.
+
+She stood still while the marshal recorded the result. Her hands felt capable of more than the stone had allowed, which was not the same as being able to lift it. She wanted the next increment too. She wanted all of them. The slate gave her no way to write that down.
+
+Nemi stepped forward when her turn came. She did not look toward Iria. She checked the sling once more, set her feet beneath the paired lines, and put her hands where the load could answer them. The movement began at her shoulders and passed through her whole stance. The slab came clear of its bed.
+
+It rose without a jerk. Nemi kept it level as it passed the first mark. She continued. The clearance measure stayed open beneath the stone. The marshal checked the height and reserve condition before the caller recorded it. Nemi then lowered the slab until it rested exactly where it had begun.
+
+For a breath, no one called. The mass of the stone seemed to remain in the air after it had settled. Then the quarry answered with a sound that filled the ring and came back from the pale walls.
+
+Nemi stepped away from the lines. She looked first at the marshal, waiting for the record; then at the slate. Her hand touched the edge of the board beside her result. She smiled without turning to Iria.
+
+The caller read the totals. Nemi had completed the higher certified load. The decision was plain on the slate and in the medal the marshal placed in her hands. She did not make a show of lifting it. She weighed it once, then closed her fingers around the ribbon.
+
+She stayed with the marshal, asking where the next quarry trial would be held. Iria remained beside the slate. The mark she could not clear stood between her result and Nemi's. She did not cross it out. The loss belonged to this day; the desire did not end with it.
+
+**Alternative working conception:** A closer Iria-centered scene could make her failed attempt the main event, with Nemi's success arriving as the view she must endure. That would sharpen Iria's bodily disappointment, but risks making Nemi's achievement function chiefly as a contrast. This scene instead lets Nemi's performance be attractive on its own terms while leaving Iria's ambition unsatisfied.
+
+**Blind excerpt reception:** At source SHA-256 `2afe4a5d38bddb156ee0938749891f638bc9ab6356414b9d989ac462f8d50fa5`, an independent reader found Nemi's achievement attractive in its own right, Iria's loss concrete and unresolved, and Iria's ambition intact without a consolation lesson. The shared reserve and clearance conditions made the comparison fair; no material technical or continuity confusion was found. This is reception of one working scene, not an assessment of the whole Book. Exact event measurements remain a later author decision.
+
+**Developmental consequence:** Rivalry can preserve independent excellence when each character's accomplishment has its own center of attention: Nemi earns a complete performance, while Iria's failure remains a real result rather than a device that teaches her contentment. Shared conditions make the comparison legible without making the characters' desires identical. This is a working craft insight derived from this scene, not a mandatory contest formula.
+
 **A contrasting scene after the loss:**
 
 Nemi put the quarry medal on the table between their cups.
