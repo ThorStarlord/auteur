@@ -1,0 +1,158 @@
+{
+  "schema_version": 2,
+  "claims": [
+    {
+      "id": "devstate:ea1781d9964880be6a222e31",
+      "kind": "lifecycle_state",
+      "statement": "Auteur can carry its governing owner intent and consequential developmental state as source-pinned typed continuity records usable by later Skills and coding sessions.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:38e276573fbec1eaeb25d2a6f3efc47a24ad0fde:MISSION.md:line:12",
+      "evidence_refs": [
+        "git:38e276573fbec1eaeb25d2a6f3efc47a24ad0fde:MISSION.md:line:12"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "semantic-continuity",
+          "record_type": "developmental_state",
+          "producer": "owner-intent-reconstruction / repository-semantic-steward",
+          "standing": "proposed",
+          "consumes": [
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:ca3dd1f5df4ede1bc96deddc"
+          ],
+          "sources": [
+            {
+              "revision": "38e276573fbec1eaeb25d2a6f3efc47a24ad0fde",
+              "path": "MISSION.md",
+              "quote": "Narrative Architecture, ontology-grounded knowledge, provenance,\nand authority boundaries are the means.",
+              "line": 12,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "dimension": "capability",
+          "stage": "design",
+          "effect": "Later agents can inspect recorded owner intent and developmental history through the native continuity query and generated view.",
+          "claim_ceiling": "Proposed continuity capability; no implementation or independent use yet demonstrated.",
+          "previous_state": null
+        }
+      }
+    },
+    {
+      "id": "devstate:52d5d74cf9bc556abf8ecce6",
+      "kind": "lifecycle_state",
+      "statement": "Auteur's typed owner intent was built, queried, and projected in a clean checkout at the recorded revision; the current owner-intent queue is empty.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:8"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "semantic-continuity",
+          "record_type": "developmental_state",
+          "producer": "owner-intent-reconstruction / repository-semantic-steward",
+          "standing": "verified",
+          "consumes": [
+            "devstate:ea1781d9964880be6a222e31",
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:ca3dd1f5df4ede1bc96deddc"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt",
+              "quote": "\"code\": \"SEMANTIC_KNOWLEDGE_INDEXED\"",
+              "line": 4,
+              "content_sha256": "87044680faaeb73fce5613e2aca6f6e045085eabfcb035c671203a139668a8c0"
+            },
+            {
+              "path": ".sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt",
+              "quote": "\"code\": \"SEMANTIC_CONTINUITY_PROJECTION_CURRENT\"",
+              "line": 8,
+              "content_sha256": "87044680faaeb73fce5613e2aca6f6e045085eabfcb035c671203a139668a8c0"
+            }
+          ],
+          "dimension": "capability",
+          "stage": "verification",
+          "effect": "The repository now has durable source-pinned owner intent and continuity verification evidence usable by later Skills and sessions.",
+          "claim_ceiling": "Source-inspected implementation and focused native index/projection checks on this repository; no independent comparative qualification or general benefit.",
+          "previous_state": "devstate:ea1781d9964880be6a222e31"
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "continuity-edge:7e9227f47e3ce6e06433baba",
+      "subject": "devstate:ea1781d9964880be6a222e31",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:38e276573fbec1eaeb25d2a6f3efc47a24ad0fde:MISSION.md:line:12"
+      ]
+    },
+    {
+      "id": "continuity-edge:642032e2bbe3a7528e499693",
+      "subject": "devstate:ea1781d9964880be6a222e31",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:38e276573fbec1eaeb25d2a6f3efc47a24ad0fde:MISSION.md:line:12"
+      ]
+    },
+    {
+      "id": "continuity-edge:19737c75d1627d3da81a0eff",
+      "subject": "devstate:52d5d74cf9bc556abf8ecce6",
+      "predicate": "references",
+      "object": "devstate:ea1781d9964880be6a222e31",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:8"
+      ]
+    },
+    {
+      "id": "continuity-edge:eaf0e4e332dcf72f6f6104ed",
+      "subject": "devstate:52d5d74cf9bc556abf8ecce6",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:8"
+      ]
+    },
+    {
+      "id": "continuity-edge:ff9cb717609aeed90cf26561",
+      "subject": "devstate:52d5d74cf9bc556abf8ecce6",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:8"
+      ]
+    },
+    {
+      "id": "continuity-edge:4dde6f18a7dba97ed61e82c7",
+      "subject": "devstate:ea1781d9964880be6a222e31",
+      "predicate": "transitions_to",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:4",
+        "file:.sensemaking/evidence/2026-12-18-owner-intent-continuity-verification.txt:line:8"
+      ]
+    }
+  ]
+}

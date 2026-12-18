@@ -1,0 +1,468 @@
+{
+  "schema_version": 2,
+  "claims": [
+    {
+      "id": "intent:89ff5eb70128fa5fe0f32cf7",
+      "kind": "goal",
+      "statement": "Auteur exists to expand what creators and intelligent agents can conceive, create, develop, transform, and sustain together, with realized creative value as the objective.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:11",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "realized-creative-value",
+          "record_type": "owner_intent",
+          "role": "purpose",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "Realized creative value is\nthe objective.",
+              "line": 11,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:93758270d354cb1b6e2b17d4",
+      "kind": "goal",
+      "statement": "The whole-story structure engine comes first; chapter drafting comes second.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:23",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:23"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "whole-story-first",
+          "record_type": "owner_intent",
+          "role": "preference",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "The whole-story\nstructure engine comes first; chapter drafting comes second.",
+              "line": 23,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:da2a63dfee29ed2b367258ce",
+      "kind": "goal",
+      "statement": "Creative beginners using guided authoring with progressive disclosure remain the intended default experience, while advanced authors and engineers retain full, inspectable control.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:29",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:29"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "beginner-default-with-expert-control",
+          "record_type": "owner_intent",
+          "role": "goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "Creative beginners using guided authoring with progressive disclosure remain the\nintended default experience",
+              "line": 29,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:dc31397c10e1b17adeb51d6c",
+      "kind": "non_goal",
+      "statement": "No auto-accept: a recommendation never becomes canonical state without an explicit author action, and no request may add an auto-accept mode.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:47",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:47"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-auto-accept",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "A recommendation never becomes canonical state without an\n  explicit author action. No request may add an auto-accept mode.",
+              "line": 47,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:3831e98eeb28af46015dabc7",
+      "kind": "non_goal",
+      "statement": "No cloud, multi-author, or real-time collaboration service; Auteur is single-author and local-first.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:49",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:49"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "local-first-single-author",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**No cloud, multi-author, or real-time collaboration service.** Auteur is\n  single-author and local-first.",
+              "line": 49,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:61c7c2017a10c2517e730d0e",
+      "kind": "non_goal",
+      "statement": "No native GUI app; the browser phase visualization stays, and a desktop app does not appear.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:53",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:53"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-native-gui",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**No native GUI app.** The browser phase visualization stays; a desktop app\n  does not appear.",
+              "line": 53,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:e0d84214c2a7ae0000215012",
+      "kind": "non_goal",
+      "statement": "No auto-publishing to external platforms such as Kindle, WebNovel or RoyalRoad.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:51",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:51"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-auto-publishing",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**No auto-publishing** to external platforms (Kindle, WebNovel, RoyalRoad,\n  or any other).",
+              "line": 51,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:c7c2ace31487d3ff3162c7f6",
+      "kind": "non_goal",
+      "statement": "No payments or subscription billing.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:55",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:55"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-payments",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**No payments or subscription billing.** *[owner-confirmed 2026-09-04]*",
+              "line": 55,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:add64fce261ba4203aa70ba7",
+      "kind": "non_goal",
+      "statement": "No scraping or importing third-party story content.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:56",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:56"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-third-party-story-import",
+          "record_type": "owner_intent",
+          "role": "non_goal",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**No scraping or importing third-party story content.** *[owner-confirmed\n  2026-09-04]*",
+              "line": 56,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:ca3dd1f5df4ede1bc96deddc",
+      "kind": "constraint",
+      "statement": "Any operation modifying StoryIdentity requires explicit author action, shows the proposed change, persists atomically, retains provenance and rationale, and leaves prior state unchanged on failure.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:61",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:61"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "author-authority",
+          "record_type": "owner_intent",
+          "role": "constraint",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "Any operation modifying StoryIdentity requires an\n   explicit author action, shows the proposed change, persists atomically,\n   retains provenance and rationale, and leaves prior state unchanged on\n   failure.",
+              "line": 61,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:2ea02b1c0314e0da80ba20b8",
+      "kind": "constraint",
+      "statement": "A failed write never corrupts or half-destroys the prior state.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:65",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:65"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "no-author-data-loss",
+          "record_type": "owner_intent",
+          "role": "constraint",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "A failed write never corrupts or half-destroys the\n   prior state.",
+              "line": 65,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:9e7f37a6ff7dd69d4d178120",
+      "kind": "constraint",
+      "statement": "Deterministic validation: same input, same choices, same verdict, always.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:67",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:67"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "deterministic-validation",
+          "record_type": "owner_intent",
+          "role": "constraint",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**Deterministic validation.** Same input, same choices, same verdict -",
+              "line": 67,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:c9c3016d1810acaaed2619a9",
+      "kind": "constraint",
+      "statement": "No breaking changes to existing Series, Book, or Story Identity layers.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:72",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:72"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "backwards-compatibility",
+          "record_type": "owner_intent",
+          "role": "constraint",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**Backwards compatibility.** No breaking changes to existing Series, Book,\n   or Story Identity layers.",
+              "line": 72,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    },
+    {
+      "id": "intent:7a43eec9d79f0241382d01ab",
+      "kind": "constraint",
+      "statement": "Author-facing behavior must not depend on a specific coding-agent vendor, model family, session format, tool name or provider credential; a capable active coding agent is preferred as the generation backend.",
+      "epistemic_status": "declared",
+      "authority_kind": "document",
+      "authority_ref": "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:74",
+      "evidence_refs": [
+        "git:2464f3f5a410dc50d0f0c541fe8990bbb6da1c10:MISSION.md:line:74"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "execution-backend-neutrality",
+          "record_type": "owner_intent",
+          "role": "constraint",
+          "standing": "recorded_ratification",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "revision": "2464f3f5a410dc50d0f0c541fe8990bbb6da1c10",
+              "path": "MISSION.md",
+              "quote": "**Execution-backend neutrality.** Author-facing behavior must not depend on a\n   specific coding-agent vendor, model family, session format, tool name, or\n   provider credential.",
+              "line": 74,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "revises": null,
+          "owner_attribution": "Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.",
+          "ratification_question": null
+        }
+      }
+    }
+  ],
+  "relations": []
+}
