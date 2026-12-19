@@ -126,3 +126,36 @@ links in the installed tree.
    `Pinned sources`. Regenerating the unchanged owner-intent records changes the
    committed Markdown view. This is expected when renderer wording changes, but
    it means an upgrade can require unrelated-looking projection refresh.
+
+7. **Adaptive selection object identity is sticky across supersession.** The
+   first selection used object_id `auteur-series-authority-disclosure`. After the
+   owner overruled that selection and named a different product responsibility,
+   the CLI rejected a new selection with a new object_id and `previous_state`
+   pointing at the old selection with `continuity predecessor object mismatch`.
+   The record contract requires a successor's `record_type`, `object_id` and
+   target fields to match its predecessor. Because the gate forbids overwriting
+   history, the single-chain remedy was to keep the old object_id on the
+   superseding selection and state the changed responsibility in the statement.
+   The generated view now shows a Series-named object_id carrying a
+   Studio-to-Project selection. Adaptive-selection identifiers therefore do not
+   reliably describe the selected work after responsibility changes; a new
+   object_id would require leaving the old selection current or deleting history.
+
+8. **The first Forward chain omitted the evidence that decided a failing-test
+   question.** The producer treated two failures in
+   `tests/test_series_productization.py` as a product authority/provenance defect,
+   but had not consulted the owner-merged October vocabulary pass
+   (`9e393e09`, `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md`)
+   or the owner-authored `STATUS.md` entries recording the same failures as stale
+   test expectations. The independent fresh-context review caught the omission and
+   raised an Owner Confirmation item. The owner selected the current plain Series
+   wording, test-only reconciliation and a different next product priority. The
+   review gate worked, but the initial responsibility selection was wrong.
+
+9. **The first Forward chain over-attributed product direction.** It described
+   "owner-selected Unified Author UI follow-ons" and named Investigation
+   Notebooks and a Relationship Navigator as if they were in repository evidence.
+   They were not. The review flagged the unsupported feature names and the
+   attribution; the revised chain removed them and uses only the
+   owner-authored next responsibility in `STATUS.md`, the selected design
+   document's Guided Project formation, and actual owner statements.
