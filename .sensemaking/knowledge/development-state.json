@@ -485,6 +485,350 @@
           "previous_state": "devstate:abbdcf8a66bde946475e2450"
         }
       }
+    },
+    {
+      "id": "devstate:21492db45cebdff435c1244f",
+      "kind": "lifecycle_state",
+      "statement": "The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-definition-established",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "domain-understanding-development",
+          "consumes": [
+            "stage:cf785b01d4830eea3b9ae8c0"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "Auteur is an opinionated narrative-engine toolkit for long-form",
+              "line": 15,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "README.md",
+              "quote": "Auteur is a **local-first, author-agent system for sustained long-form and long-series narrative creation**.",
+              "line": 3,
+              "sha256": "61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**",
+              "line": 11,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            }
+          ],
+          "effect": "Carries the product definition into design and preserves the central product boundary.",
+          "claim_ceiling": "Definition-stage state at this revision; not new authority, qualification or benefit claim.",
+          "previous_state": "devstate:4cbf1ee5d147ed8cd063b00e"
+        }
+      }
+    },
+    {
+      "id": "devstate:d3f20e6e09b3ba67fd14c378",
+      "kind": "lifecycle_state",
+      "statement": "The design is adequate for the existing Guided Project formation path and for the next bounded Expression bridge. Current code already carries selected Studio source, scope and optional applied Architecture into an immutable Project manifest; exposes them in the beginner workspace; supports source-grounded Identity, Structure, Outline and Chapter planning; and uses existing explicit acceptance owners. Focused formalization and browser tests cover that path. The design is not yet fully realized for Expression: the current code has no Studio working-prose adapter into the existing source-bound imported-draft path, and the design records that working prose and revision history are not yet part of this bounded handoff. The two failing Series productization tests are stale expectations from the owner-merged vocabulary pass, not a design defect; the owner has directed their test-only reconciliation as maintenance. The design does not establish native scope configuration, full working-prose revision history, snapshot lineage, later-Chapter working-prose handoff, full Unified Author UI completion, human usability or creative effectiveness.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_literary_formalization.py:line:35",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_integrated_creative_architecture_browser.py:line:433",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-design-adequacy",
+          "record_type": "developmental_state",
+          "dimension": "adequacy",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "product-design-adequacy-assessment",
+          "consumes": [
+            "stage:4e250eaebe52d9aff36310db"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Working prose and revision history are not yet part of this bounded handoff.",
+              "line": 486,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "**Guided Project formation:** begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.",
+              "line": 463,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.",
+              "line": 132,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/literary_formalization.py",
+              "quote": "\"\"\"Source-bound working material carried from Studio into a Beginner Project.\"\"\"",
+              "line": 1,
+              "sha256": "2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_literary_formalization.py",
+              "quote": "def test_formalization_manifest_preserves_selected_working_sources_and_scope():",
+              "line": 35,
+              "sha256": "750a7b2cdb647dc6f0c4db813553d12550f40a0c9c26ecf9a9463a7b4de043ef"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_beginner_studio_integrated_creative_architecture_browser.py",
+              "quote": "def test_studio_material_forms_a_source_bound_working_project_and_resumes(tmp_path, browser):",
+              "line": 433,
+              "sha256": "7bafef32aadeb34c052da249d62978b6e33f27d078da2780512a6eb712a39843"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/chapter_generation.py",
+              "quote": "Stage a source-bound import as a Working Chapter candidate for existing review.",
+              "line": 150,
+              "sha256": "c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md",
+              "quote": "narrative authority | accepted story material",
+              "line": 83,
+              "sha256": "63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "No formatter behavior was changed here.",
+              "line": 157,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            }
+          ],
+          "effect": "Identifies the missing Studio working-prose adapter into the existing Expression path and records the stale Series test classification.",
+          "claim_ceiling": "Bounded design adequacy at the inspected main revision; no full transition, human-usability, creative-quality or release-qualification claim.",
+          "previous_state": "devstate:1297f12130ae8cb9e60a3a4b"
+        }
+      }
+    },
+    {
+      "id": "devstate:62451adecd354168ed3b27fc",
+      "kind": "lifecycle_state",
+      "statement": "The implementation aligns with the design for the bounded Studio-to-Project Expression bridge. CanvasStore and Project state remain separate; literary_formalization persists the immutable source manifest and validates its hashes; the Beginner application owns Project creation and the Chapter 1 drafting handoff; the existing imported-draft path stages a source-bound Working Chapter candidate; and the existing review/acceptance owners retain approval. The missing piece is a Studio-source adapter and workspace action that supplies a selected source-manifest scene to that existing path with the accepted Chapter 1 planning checks, not a new architecture layer. The Series test failures are stale vocabulary expectations, not an alignment defect. Native scope configuration, full revision history, snapshot lineage, later-Chapter handoff, human usability and release qualification remain unassessed.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:733",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:733",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:140",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:89",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:752",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:261",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:438",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:128",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:116",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:466"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-architecture-alignment",
+          "record_type": "developmental_state",
+          "dimension": "architecture",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "product-architecture-alignment-review",
+          "consumes": [
+            "stage:58c3616e26dfb1fb32dfe065"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/application.py",
+              "quote": "def create_workspace(",
+              "line": 733,
+              "sha256": "c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/application.py",
+              "quote": "def draft_chapter_one(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:",
+              "line": 2119,
+              "sha256": "c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/literary_formalization.py",
+              "quote": "\"\"\"Source-bound working material carried from Studio into a Beginner Project.\"\"\"",
+              "line": 1,
+              "sha256": "2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/chapter_generation.py",
+              "quote": "Stage a source-bound import as a Working Chapter candidate for existing review.",
+              "line": 150,
+              "sha256": "c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/chapter_generation.py",
+              "quote": "def stage_imported_chapter_revision(",
+              "line": 140,
+              "sha256": "c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/drafting.py",
+              "quote": "def outline_from_accepted_continuation(continuation: ContinuationState) -> dict[str, Any]:",
+              "line": 89,
+              "sha256": "19c3f426bd029c77362788fe78ae368b99d0c0792e1fbf8d8321e35301e0090f"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/drafting.py",
+              "quote": "def accept_beginner_chapter(project_root: Path, chapter_index: int) -> Any:",
+              "line": 752,
+              "sha256": "19c3f426bd029c77362788fe78ae368b99d0c0792e1fbf8d8321e35301e0090f"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/post_draft.py",
+              "quote": "def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewProjection:",
+              "line": 261,
+              "sha256": "fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/post_draft.py",
+              "quote": "def accept_latest_chapter(",
+              "line": 438,
+              "sha256": "fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/project.py",
+              "quote": "def write_draft(",
+              "line": 128,
+              "sha256": "c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/project.py",
+              "quote": "def next_draft_version(",
+              "line": 116,
+              "sha256": "c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Use guided Project formation. Keep CanvasStore as the exploratory source and existing Project/Beginner state as the structured working destination. Do not merge these stores or create a parallel narrative owner.",
+              "line": 466,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            }
+          ],
+          "effect": "Confirms the implementation/design correspondence for the bounded path and directs the change to the existing application, import-draft and acceptance owners.",
+          "claim_ceiling": "Source-inspected code and focused-test alignment at this revision; no human value, release qualification or semantic truth claim.",
+          "previous_state": "devstate:a83b0dbcbab7397d2baea22d"
+        }
+      }
+    },
+    {
+      "id": "devstate:63879825b9b97081328f4b6e",
+      "kind": "lifecycle_state",
+      "statement": "The Auteur Forward roadmap is established for the bounded Studio working-prose to Chapter 1 Expression bridge and the owner-directed stale-test maintenance. The larger Studio-to-Project transition, native scope configuration, full revision history, snapshot lineage and later-Chapter handoff remain open.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-development-roadmap-established",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "development-strategy-review",
+          "consumes": [
+            "stage:ec80f9a4461e1e5bdb955669"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Working prose and revision history are not yet part of this bounded handoff.",
+              "line": 486,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.",
+              "line": 132,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/chapter_generation.py",
+              "quote": "Stage a source-bound import as a Working Chapter candidate for existing review.",
+              "line": 150,
+              "sha256": "c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md",
+              "quote": "narrative authority | accepted story material",
+              "line": 83,
+              "sha256": "63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "No formatter behavior was changed here.",
+              "line": 157,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            }
+          ],
+          "effect": "Carries the roadmap into the typed continuity state for Cycle 2 and later sessions.",
+          "claim_ceiling": "Roadmap state at this revision; no implementation authorization, calendar commitment, human-value or qualification claim.",
+          "previous_state": "devstate:b0bc2e539fd6cda3cc6928fc"
+        }
+      }
     }
   ],
   "relations": [
@@ -1056,6 +1400,144 @@
       "derivation": "authored",
       "evidence_refs": [
         "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:f8ec62d64f31a08d78c79b87",
+      "subject": "devstate:21492db45cebdff435c1244f",
+      "predicate": "references",
+      "object": "stage:cf785b01d4830eea3b9ae8c0",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:99ca63b58fa20f4c2850ba22",
+      "subject": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "predicate": "transitions_to",
+      "object": "devstate:21492db45cebdff435c1244f",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:fbc8079dc9ed25d080c01e7c",
+      "subject": "devstate:d3f20e6e09b3ba67fd14c378",
+      "predicate": "references",
+      "object": "stage:4e250eaebe52d9aff36310db",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_literary_formalization.py:line:35",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_integrated_creative_architecture_browser.py:line:433",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:98e2ecf9106908ede9231d1a",
+      "subject": "devstate:1297f12130ae8cb9e60a3a4b",
+      "predicate": "transitions_to",
+      "object": "devstate:d3f20e6e09b3ba67fd14c378",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_literary_formalization.py:line:35",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_integrated_creative_architecture_browser.py:line:433",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:d9a1d9e1ff6523de622e6fac",
+      "subject": "devstate:62451adecd354168ed3b27fc",
+      "predicate": "references",
+      "object": "stage:58c3616e26dfb1fb32dfe065",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:733",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:140",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:89",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:752",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:261",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:438",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:128",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:116",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:466"
+      ]
+    },
+    {
+      "id": "continuity-edge:42280cac8727f70e8a80c2ff",
+      "subject": "devstate:a83b0dbcbab7397d2baea22d",
+      "predicate": "transitions_to",
+      "object": "devstate:62451adecd354168ed3b27fc",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:733",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:1",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:140",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:89",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/drafting.py:line:752",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:261",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/post_draft.py:line:438",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:128",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/project.py:line:116",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:466"
+      ]
+    },
+    {
+      "id": "continuity-edge:73caad60e9cb9a2130e92626",
+      "subject": "devstate:63879825b9b97081328f4b6e",
+      "predicate": "references",
+      "object": "stage:ec80f9a4461e1e5bdb955669",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:b6b9074778816d625e28ef51",
+      "subject": "devstate:b0bc2e539fd6cda3cc6928fc",
+      "predicate": "transitions_to",
+      "object": "devstate:63879825b9b97081328f4b6e",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
       ]
     }
   ]

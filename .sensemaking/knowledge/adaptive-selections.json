@@ -85,6 +85,117 @@
           "reconsider_when": "The owner explicitly rejects the explicit provenance/authority disclosure contract, or the Series CLI formatters are replaced by another author-facing surface before construction."
         }
       }
+    },
+    {
+      "id": "adaptive:3267aeba3a7ce75c18d06546",
+      "kind": "decision",
+      "statement": "Execute the bounded Studio-to-Project Expression bridge selected by the current Forward roadmap: add an explicit workspace action and application adapter that validate a book- or chapter-scope immutable Studio source manifest and selected scene, require the current accepted Chapter 1 plan/scene-plan draft handoff, and stage the exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path with full manifest and item provenance. The existing Keep-this-draft acceptance owner remains the only acceptance path. Reconcile the two stale Series productization tests to the owner-selected wording as maintenance; do not change the Series product copy. This is real product code, not docs-only or meta-continuity.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-studio-working-prose-chapter1-draft",
+          "record_type": "adaptive_selection",
+          "disposition": "execute",
+          "target": "construction",
+          "standing": "selected",
+          "producer": "using-sensemaking",
+          "consumes": [
+            "stage:ec80f9a4461e1e5bdb955669",
+            "devstate:63879825b9b97081328f4b6e",
+            "stage:58c3616e26dfb1fb32dfe065",
+            "devstate:62451adecd354168ed3b27fc",
+            "stage:4e250eaebe52d9aff36310db",
+            "devstate:d3f20e6e09b3ba67fd14c378",
+            "stage:cf785b01d4830eea3b9ae8c0",
+            "devstate:21492db45cebdff435c1244f",
+            "devstate:0da058eaa760b97f3b7b1218",
+            "devstate:52d5d74cf9bc556abf8ecce6",
+            "intent:0b84fabf09a5fd2cd6412603",
+            "intent:ca3dd1f5df4ede1bc96deddc",
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:dc31397c10e1b17adeb51d6c",
+            "intent:da2a63dfee29ed2b367258ce",
+            "intent:9e7f37a6ff7dd69d4d178120",
+            "intent:c9c3016d1810acaaed2619a9",
+            "intent:93758270d354cb1b6e2b17d4"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Working prose and revision history are not yet part of this bounded handoff.",
+              "line": 486,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "**Guided Project formation:** begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.",
+              "line": 463,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.",
+              "line": 132,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/chapter_generation.py",
+              "quote": "Stage a source-bound import as a Working Chapter candidate for existing review.",
+              "line": 150,
+              "sha256": "c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/application.py",
+              "quote": "def draft_chapter_one(self, *, expected_session_version: int, command_id: str) -> WorkspaceProjection:",
+              "line": 2119,
+              "sha256": "c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/beginner/literary_formalization.py",
+              "quote": "\"\"\"Immutable v1 snapshot; it records working sources and never accepts canon.\"\"\"",
+              "line": 53,
+              "sha256": "2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md",
+              "quote": "narrative authority | accepted story material",
+              "line": 83,
+              "sha256": "63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "STATUS.md",
+              "quote": "No formatter behavior was changed here.",
+              "line": 157,
+              "sha256": "167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d"
+            }
+          ],
+          "effect": "Selects the next product construction step for Cycle 2 and records why the bounded Studio-to-Project Expression bridge is warranted now.",
+          "claim_ceiling": "Selection evidence at this revision; it authorizes no implementation by itself and does not override repository rules, tests, authority or owner boundaries.",
+          "previous_state": "adaptive:2793b5fa324d2003211fdc9d",
+          "alternative_ref": null,
+          "reconsider_when": "The owner selects a different bounded Studio-to-Project slice, or the existing imported-draft path cannot carry the Studio manifest and item provenance without a new store or acceptance path."
+        }
+      }
     }
   ],
   "relations": [
@@ -326,6 +437,348 @@
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:708fd020f3e3c64b695af056",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "stage:ec80f9a4461e1e5bdb955669",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:7ab9374c9ffcbd2604cf4d3e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:63879825b9b97081328f4b6e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:48b780e87d0fa4d236d960ad",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "stage:58c3616e26dfb1fb32dfe065",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:04a82373ef40e028febf003e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:62451adecd354168ed3b27fc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:3dbb719bb4ac448823874b4e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "stage:4e250eaebe52d9aff36310db",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:61bfd771cdd7d625a747b3f0",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:d3f20e6e09b3ba67fd14c378",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:9d288eb7b2b85d5fffc707fd",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "stage:cf785b01d4830eea3b9ae8c0",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:119bee1e7a2861efdc1a35db",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:21492db45cebdff435c1244f",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:e4d3552bcbb1e9425df98498",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:0da058eaa760b97f3b7b1218",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:28577934a7992893f449465e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:43b42d9ea5806c69e593bac3",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:e499790c42337616480f7674",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:697430309ded04ea7d6015e3",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:0b5bd5c348ce82cab7a24c3f",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:dc31397c10e1b17adeb51d6c",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:82a356d7821e8939030b597e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:da2a63dfee29ed2b367258ce",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:68f431fc0d525cdefcf6cea2",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:9e7f37a6ff7dd69d4d178120",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:aac2946abea1bc71ac9a8f5e",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:c9c3016d1810acaaed2619a9",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:ebcbb84de2398f6197ecd703",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "references",
+      "object": "intent:93758270d354cb1b6e2b17d4",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:4cf4cde16b91e38edd1f72d8",
+      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "predicate": "supersedes",
+      "object": "adaptive:2793b5fa324d2003211fdc9d",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:463",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:132",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/chapter_generation.py:line:150",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/application.py:line:2119",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/beginner/literary_formalization.py:line:53",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
       ]
     }
   ]
