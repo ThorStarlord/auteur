@@ -2682,6 +2682,53 @@
           "reconsider_when": "The owner determines that no bounded Studio-to-Project product change is warranted this cycle."
         }
       }
+    },
+    {
+      "id": "stage:7b7806ad3fa2790d8b211c30",
+      "kind": "alternative",
+      "statement": "Prioritize another Unified Author UI follow-on before the Studio working-prose bridge.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-roadmap-ui-follow-on-first",
+          "record_type": "forward_stage",
+          "stage": "development-roadmap",
+          "standing": "rejected",
+          "producer": "development-strategy-review",
+          "consumes": [
+            "stage:9edf561fe172617e99cf0192",
+            "stage:dc011d955c32f5c24e869d7f",
+            "devstate:304715e7b56966820a526f1c"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Graph-first Studio is the **selected target default**",
+              "line": 15,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**",
+              "line": 11,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            }
+          ],
+          "effect": "Would advance the broader Studio direction before the owner-selected Studio-to-Project priority and the bounded Expression bridge.",
+          "claim_ceiling": "Rejected alternative for this cycle; not the active roadmap.",
+          "previous_state": "stage:14cf596ac431b69b14b0e8a2",
+          "alternative_to": "stage:9edf561fe172617e99cf0192",
+          "reconsider_when": "The owner later selects a different UI priority before this roadmap is executed."
+        }
+      }
     }
   ],
   "relations": [
@@ -8332,6 +8379,90 @@
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md:line:83",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:STATUS.md:line:157"
+      ]
+    },
+    {
+      "id": "continuity-edge:314ae60d2712ad2fc2851be2",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "references",
+      "object": "stage:9edf561fe172617e99cf0192",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:c0800679673fcff2428c3ac8",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "references",
+      "object": "stage:dc011d955c32f5c24e869d7f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:0b63d49601a98594a8a1cdb9",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "references",
+      "object": "devstate:304715e7b56966820a526f1c",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:c35b5f6341d79001ee5487ea",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "derived_from",
+      "object": "stage:9edf561fe172617e99cf0192",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:268f6ba46d3b639b8a066708",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "derived_from",
+      "object": "stage:dc011d955c32f5c24e869d7f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:d31b131ad91ce28554c41819",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "derived_from",
+      "object": "devstate:304715e7b56966820a526f1c",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:6e0c246dfb223df3ba4eea33",
+      "subject": "stage:7b7806ad3fa2790d8b211c30",
+      "predicate": "supersedes",
+      "object": "stage:14cf596ac431b69b14b0e8a2",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
       ]
     }
   ]
