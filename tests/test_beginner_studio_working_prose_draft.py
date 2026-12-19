@@ -1,7 +1,9 @@
+import hashlib
 import json
 
 import pytest
 
+from auteur.beginner.chapter_generation import stage_imported_chapter_revision
 from auteur.beginner.drafting import (
     accept_beginner_chapter,
     stage_studio_working_prose_draft as stage_studio_working_prose,
@@ -9,7 +11,9 @@ from auteur.beginner.drafting import (
 from auteur.beginner.literary_formalization import build_literary_source_manifest
 from auteur.beginner.post_draft import accept_latest_chapter, project_draft_review
 from auteur.beginner.server import _COMMAND_HANDLERS
+from auteur.cli_handlers import handle_accept
 from auteur.host_agent import build_host_agent_response, load_host_agent_request
+from auteur.project import Project
 from tests.test_host_agent_source_outline import _canvas, _outline_output, _ready_app
 
 
@@ -170,6 +174,131 @@ def test_studio_working_prose_refuses_changed_planning_at_acceptance(tmp_path):
             owner=accept_beginner_chapter,
         )
     assert not (tmp_path / "chapters" / "01" / "final.md").exists()
+
+
+def test_studio_working_prose_stale_source_is_refused_by_cli_acceptance(tmp_path):
+    app, manifest, projection = _ready_handoff_app(tmp_path)
+    app.stage_studio_working_prose_draft(
+        expected_session_version=projection.session_version,
+        command_id="stage-studio-prose-cli-stale",
+        source_item_id="room-at-four",
+    )
+    manifest_path = (
+        tmp_path
+        / ".auteur"
+        / "beginner"
+        / "workspaces"
+        / manifest.canvas_id
+        / "literary-source.json"
+    )
+    manifest_path.write_text(
+        manifest_path.read_text(encoding="utf-8") + "\n",
+        encoding="utf-8",
+    )
+
+    result = handle_accept(Project.load(tmp_path), 1)
+    assert not result.is_success
+    assert "import source" in (result.error or "")
+    assert not (tmp_path / "chapters" / "01" / "final.md").exists()
+
+
+def test_studio_working_prose_acceptance_reconciles_matching_final_after_source_changed(
+    tmp_path,
+):
+    app, manifest, projection = _ready_handoff_app(tmp_path)
+    app.stage_studio_working_prose_draft(
+        expected_session_version=projection.session_version,
+        command_id="stage-studio-prose-crash",
+        source_item_id="room-at-four",
+    )
+
+    def crashing_owner(root, chapter_index):
+        chapter_dir = root / "chapters" / "01"
+        latest = sorted(chapter_dir.glob("draft_v*.md"))[-1]
+        (chapter_dir / "final.md").write_text(
+            latest.read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        raise RuntimeError("crash after authority")
+
+    with pytest.raises(RuntimeError):
+        accept_latest_chapter(
+            tmp_path,
+            1,
+            command_id="studio-prose-crash",
+            owner=crashing_owner,
+        )
+    manifest_path = (
+        tmp_path
+        / ".auteur"
+        / "beginner"
+        / "workspaces"
+        / manifest.canvas_id
+        / "literary-source.json"
+    )
+    manifest_path.write_text(
+        manifest_path.read_text(encoding="utf-8") + "\n",
+        encoding="utf-8",
+    )
+    replay = accept_latest_chapter(
+        tmp_path,
+        1,
+        command_id="studio-prose-crash",
+        owner=crashing_owner,
+    )
+    assert replay.reconciled is True
+    assert (tmp_path / "chapters" / "01" / "final.md").is_file()
+
+
+def test_studio_working_prose_repeated_staging_is_idempotent(tmp_path):
+    app, manifest, projection = _ready_handoff_app(tmp_path)
+    first = app.stage_studio_working_prose_draft(
+        expected_session_version=projection.session_version,
+        command_id="stage-studio-prose-once",
+        source_item_id="room-at-four",
+    )
+    second = app.stage_studio_working_prose_draft(
+        expected_session_version=first.session_version,
+        command_id="stage-studio-prose-twice",
+        source_item_id="room-at-four",
+    )
+    drafts = sorted((tmp_path / "chapters" / "01").glob("draft_v*.md"))
+    assert [draft.name for draft in drafts] == ["draft_v1.md"]
+    assert second.continuation.draft_status == "drafted"
+
+
+def test_changed_planning_identity_stages_a_new_imported_candidate(tmp_path):
+    app, manifest, projection = _ready_handoff_app(tmp_path)
+    app.stage_studio_working_prose_draft(
+        expected_session_version=projection.session_version,
+        command_id="stage-studio-prose-replan-first",
+        source_item_id="room-at-four",
+    )
+    source = _source_item(manifest, "room-at-four")
+    manifest_path = (
+        tmp_path
+        / ".auteur"
+        / "beginner"
+        / "workspaces"
+        / manifest.canvas_id
+        / "literary-source.json"
+    )
+    stage_imported_chapter_revision(
+        tmp_path,
+        1,
+        source.canvas_item.content,
+        import_run_id="studio-replanned",
+        source_ref=manifest_path.relative_to(tmp_path).as_posix(),
+        source_sha256=hashlib.sha256(manifest_path.read_bytes()).hexdigest(),
+        imported_content_sha256=source.content_sha256,
+        extra_import_source={
+            "source_kind": "studio_working_prose",
+            "planning_fingerprint": "replanned",
+        },
+        planning_fingerprint="replanned",
+    )
+    drafts = sorted((tmp_path / "chapters" / "01").glob("draft_v*.md"))
+    assert [draft.name for draft in drafts] == ["draft_v1.md", "draft_v2.md"]
 
 
 def test_studio_working_prose_staging_rejects_chapter_scope_manifest(tmp_path):
