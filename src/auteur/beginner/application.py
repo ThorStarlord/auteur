@@ -2153,6 +2153,63 @@ class BeginnerWorkspaceApplication:
             raise BeginnerWorkspaceError(str(exc)) from exc
         return self.projection()
 
+    def stage_studio_working_prose_draft(
+        self,
+        *,
+        expected_session_version: int,
+        command_id: str,
+        source_item_id: str,
+    ) -> WorkspaceProjection:
+        """Stage selected Studio working prose as a Chapter 1 working draft.
+
+        This uses the existing accepted Chapter 1 planning handoff and imported-draft
+        owner. It never accepts the draft and leaves the acceptance decision to the
+        existing Chapter acceptance path.
+        """
+        session = self.session_store.load()
+        self._check_version(session, expected_session_version)
+        if not isinstance(source_item_id, str) or not source_item_id:
+            raise BeginnerWorkspaceError("source_item_id must be a non-empty string")
+        try:
+            source = load_literary_source(self.session_store.workspace_root, self.workspace_id)
+        except (OSError, ValueError) as exc:
+            raise BeginnerWorkspaceError("The selected Studio source snapshot could not be verified.") from exc
+        if source is None:
+            raise BeginnerWorkspaceError("This Project has no Studio source snapshot to carry into a draft.")
+        if source.canvas_id != self.workspace_id:
+            raise BeginnerWorkspaceError("The Studio source snapshot does not belong to this Project.")
+        if source.scope != "book":
+            raise BeginnerWorkspaceError(
+                "Studio working prose can be staged as a Chapter 1 draft only from a book-scope source snapshot."
+            )
+        chapter_index, outline, source_handoff = self._chapter_generation_inputs(session)
+        if chapter_index != 1:
+            raise BeginnerWorkspaceError("Studio working prose staging currently supports Chapter 1 only.")
+        root = self.session_store.workspace_root
+        if (root / "chapters" / "01" / "final.md").is_file() or (
+            session.continuation is not None and session.continuation.draft_status == "accepted"
+        ):
+            raise BeginnerWorkspaceError(
+                "Chapter 1 is already accepted; use the existing revision path for accepted prose."
+            )
+        source_path = (
+            root / ".auteur" / "beginner" / "workspaces" / self.workspace_id / "literary-source.json"
+        )
+        try:
+            from .drafting import stage_studio_working_prose_draft
+
+            stage_studio_working_prose_draft(
+                root,
+                outline,
+                manifest=source,
+                source_manifest_path=source_path,
+                source_item_id=source_item_id,
+                planning_fingerprint=source_handoff["handoff_source_fingerprint"],
+            )
+        except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
+            raise BeginnerWorkspaceError(str(exc)) from exc
+        return self.projection()
+
     def _record_architecture_seen(self, *, analysis_id: str, command_id: str) -> None:
         seen = list(self._journey.get("architecture_seen") or [])
         if not any(

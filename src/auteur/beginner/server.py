@@ -471,6 +471,7 @@ _COMMAND_HANDLERS: dict[str, str] = {
     "prepare-draft-handoff": "prepare_draft_handoff",
     "seed-blueprint": "seed_blueprint",
     "draft-chapter-1": "draft_chapter_one",
+    "use-studio-working-prose-draft": "stage_studio_working_prose_draft",
 }
 
 _IDEMPOTENCY_MARKERS = ("already in progress", "receipt mismatch", "intent conflict", "already exists")
@@ -2047,6 +2048,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
             "prepare-draft-handoff",
             "seed-blueprint",
             "draft-chapter-1",
+            "use-studio-working-prose-draft",
         }
         if slug in rich_commands:
             kwargs: dict[str, Any] = {
