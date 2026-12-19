@@ -87,9 +87,9 @@
       }
     },
     {
-      "id": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "adaptive:379341ba50b895425030ccd3",
       "kind": "decision",
-      "statement": "Execute the bounded Studio-to-Project Expression bridge selected by the current Forward roadmap: add an explicit workspace action and application adapter that validate a book- or chapter-scope immutable Studio source manifest and selected scene, require the current accepted Chapter 1 plan/scene-plan draft handoff, and stage the exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path with full manifest and item provenance. The existing Keep-this-draft acceptance owner remains the only acceptance path. Reconcile the two stale Series productization tests to the owner-selected wording as maintenance; do not change the Series product copy. This is real product code, not docs-only or meta-continuity.",
+      "statement": "Execute the bounded Studio-to-Project Expression bridge selected by the current Forward roadmap: add an explicit workspace action and application adapter that validate a book- or chapter-scope immutable Studio source manifest and selected scene, require the current accepted Chapter 1 plan/scene-plan draft handoff, and stage the exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path with full manifest and item provenance. The existing Keep-this-draft acceptance owner remains the only acceptance path. Reconcile the two stale Series productization tests to the owner-selected wording as maintenance; do not change the Series product copy. This is real product code, not docs-only or meta-continuity. This selection supersedes the earlier Series authority-disclosure selection after the owner confirmed the current Series wording and named the Studio-to-Project transition as the next priority. The adaptive-selection object identity is retained from that earlier selection to preserve a single supersession chain; the statement, not the identifier, states the newly selected responsibility.",
       "epistemic_status": "declared",
       "authority_kind": "delegated",
       "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:486",
@@ -105,7 +105,7 @@
       ],
       "attributes": {
         "continuity_v1": {
-          "object_id": "auteur-studio-working-prose-chapter1-draft",
+          "object_id": "auteur-series-authority-disclosure",
           "record_type": "adaptive_selection",
           "disposition": "execute",
           "target": "construction",
@@ -440,8 +440,8 @@
       ]
     },
     {
-      "id": "continuity-edge:708fd020f3e3c64b695af056",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:7c7b814b8f4c76ffda52608d",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "stage:ec80f9a4461e1e5bdb955669",
       "epistemic_status": "declared",
@@ -458,8 +458,8 @@
       ]
     },
     {
-      "id": "continuity-edge:7ab9374c9ffcbd2604cf4d3e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:26a19d8e0361438e3a5d5675",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:63879825b9b97081328f4b6e",
       "epistemic_status": "declared",
@@ -476,8 +476,8 @@
       ]
     },
     {
-      "id": "continuity-edge:48b780e87d0fa4d236d960ad",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:08b0f697d40451f774601805",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "stage:58c3616e26dfb1fb32dfe065",
       "epistemic_status": "declared",
@@ -494,8 +494,8 @@
       ]
     },
     {
-      "id": "continuity-edge:04a82373ef40e028febf003e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:8e7436c8bdd4e74a90077206",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:62451adecd354168ed3b27fc",
       "epistemic_status": "declared",
@@ -512,8 +512,8 @@
       ]
     },
     {
-      "id": "continuity-edge:3dbb719bb4ac448823874b4e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:255071c725b8624dd0fc7e65",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "stage:4e250eaebe52d9aff36310db",
       "epistemic_status": "declared",
@@ -530,8 +530,8 @@
       ]
     },
     {
-      "id": "continuity-edge:61bfd771cdd7d625a747b3f0",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:22a17bdfc898062a433352c8",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:d3f20e6e09b3ba67fd14c378",
       "epistemic_status": "declared",
@@ -548,8 +548,8 @@
       ]
     },
     {
-      "id": "continuity-edge:9d288eb7b2b85d5fffc707fd",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:bba4a49aec2dc7d3a31c179c",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "stage:cf785b01d4830eea3b9ae8c0",
       "epistemic_status": "declared",
@@ -566,8 +566,8 @@
       ]
     },
     {
-      "id": "continuity-edge:119bee1e7a2861efdc1a35db",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:875df4cd2cafec313c8e174f",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:21492db45cebdff435c1244f",
       "epistemic_status": "declared",
@@ -584,8 +584,8 @@
       ]
     },
     {
-      "id": "continuity-edge:e4d3552bcbb1e9425df98498",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:29396174215dd5eefbc78952",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:0da058eaa760b97f3b7b1218",
       "epistemic_status": "declared",
@@ -602,8 +602,8 @@
       ]
     },
     {
-      "id": "continuity-edge:28577934a7992893f449465e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:2256538a035e4d04e226cb7a",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "devstate:52d5d74cf9bc556abf8ecce6",
       "epistemic_status": "declared",
@@ -620,8 +620,8 @@
       ]
     },
     {
-      "id": "continuity-edge:43b42d9ea5806c69e593bac3",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:7f364f2e5bae2d35d739a709",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:0b84fabf09a5fd2cd6412603",
       "epistemic_status": "declared",
@@ -638,8 +638,8 @@
       ]
     },
     {
-      "id": "continuity-edge:e499790c42337616480f7674",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:12a3c85750836ff441c8d9ba",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:ca3dd1f5df4ede1bc96deddc",
       "epistemic_status": "declared",
@@ -656,8 +656,8 @@
       ]
     },
     {
-      "id": "continuity-edge:697430309ded04ea7d6015e3",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:41645692b95e8bfdf22701ae",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:89ff5eb70128fa5fe0f32cf7",
       "epistemic_status": "declared",
@@ -674,8 +674,8 @@
       ]
     },
     {
-      "id": "continuity-edge:0b5bd5c348ce82cab7a24c3f",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:19e334ebd7e7f94118ccd403",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:dc31397c10e1b17adeb51d6c",
       "epistemic_status": "declared",
@@ -692,8 +692,8 @@
       ]
     },
     {
-      "id": "continuity-edge:82a356d7821e8939030b597e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:7940d14bad2b9d6516100d62",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:da2a63dfee29ed2b367258ce",
       "epistemic_status": "declared",
@@ -710,8 +710,8 @@
       ]
     },
     {
-      "id": "continuity-edge:68f431fc0d525cdefcf6cea2",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:8d89f50e0a937d675d482c8b",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:9e7f37a6ff7dd69d4d178120",
       "epistemic_status": "declared",
@@ -728,8 +728,8 @@
       ]
     },
     {
-      "id": "continuity-edge:aac2946abea1bc71ac9a8f5e",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:829598e8873c0dfb5a4efea6",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:c9c3016d1810acaaed2619a9",
       "epistemic_status": "declared",
@@ -746,8 +746,8 @@
       ]
     },
     {
-      "id": "continuity-edge:ebcbb84de2398f6197ecd703",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:bbe652d03b8a1439157d4bb9",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "references",
       "object": "intent:93758270d354cb1b6e2b17d4",
       "epistemic_status": "declared",
@@ -764,8 +764,8 @@
       ]
     },
     {
-      "id": "continuity-edge:4cf4cde16b91e38edd1f72d8",
-      "subject": "adaptive:3267aeba3a7ce75c18d06546",
+      "id": "continuity-edge:8dfa660477bfcb776f0f90bf",
+      "subject": "adaptive:379341ba50b895425030ccd3",
       "predicate": "supersedes",
       "object": "adaptive:2793b5fa324d2003211fdc9d",
       "epistemic_status": "declared",
