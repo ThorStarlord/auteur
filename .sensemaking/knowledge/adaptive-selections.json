@@ -430,6 +430,53 @@
           "reconsider_when": "The independent review or hosted validation finds a material product, architecture or evidence problem; return to the appropriate upstream or construction responsibility before merge. If verification passes, reassess the next Studio-to-Project roadmap step."
         }
       }
+    },
+    {
+      "id": "adaptive:4e7bde00052dc6d613415057",
+      "kind": "decision",
+      "statement": "Execute verification of the implemented book-scope Studio working-prose to Chapter 1 working draft bridge. The feature is built and locally verified (17 focused tests, 100 related backend tests, 15 related served-browser tests, Ruff, Node syntax and repository validators); the next required responsibility is independent fresh-context review and optional hosted L1 validation of the exact PR head before merge. The selection does not start another product slice and does not accept narrative state. After the review and hosted validation, reassess the next Studio-to-Project roadmap step rather than automatically beginning another slice. The adaptive-selection object identity remains inherited from the earlier selection to preserve the supersession chain; the statement states the current responsibility.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-series-authority-disclosure",
+          "record_type": "adaptive_selection",
+          "disposition": "execute",
+          "target": "verification",
+          "standing": "selected",
+          "producer": "using-sensemaking",
+          "consumes": [
+            "adaptive:5f0b1bf04346850644ac92a1",
+            "devstate:e0195b50861bbdfdeaae2077",
+            "devstate:914ccff6a9de09a062dc617b",
+            "intent:0b84fabf09a5fd2cd6412603"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-studio-working-prose-verification.md",
+              "quote": "Studio working-prose Chapter 1 bridge - verification evidence (2026-12-19)",
+              "line": 1,
+              "content_sha256": "a2607d5efa86abe0e0049c40f8d569475f97c659c015899079bba95dd8add17f"
+            },
+            {
+              "path": ".sensemaking/evidence/2026-12-19-studio-working-prose-build.md",
+              "quote": "Studio working-prose Chapter 1 bridge - build evidence (2026-12-19)",
+              "line": 1,
+              "content_sha256": "22ce9d34f6427d080a541b52b71e6b08e0fe4e7565f1c7ed5b70bb3d0dc89c2e"
+            }
+          ],
+          "effect": "Selects final verification of the implemented bridge before merge and defers the next roadmap assessment.",
+          "claim_ceiling": "Selection evidence at this revision; authorizes no implementation or acceptance by itself; review and hosted validation are still required.",
+          "previous_state": "adaptive:4a474cde4b1d5026c71c3848",
+          "alternative_ref": null,
+          "reconsider_when": "The independent review or hosted validation finds a material product, architecture or evidence problem; return to the appropriate upstream or construction responsibility before merge. If verification passes, reassess the next Studio-to-Project roadmap step."
+        }
+      }
     }
   ],
   "relations": [
@@ -1629,6 +1676,66 @@
       "subject": "adaptive:4a474cde4b1d5026c71c3848",
       "predicate": "supersedes",
       "object": "adaptive:5f0b1bf04346850644ac92a1",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:cfe4d9439a82a682d644ba3f",
+      "subject": "adaptive:4e7bde00052dc6d613415057",
+      "predicate": "references",
+      "object": "adaptive:5f0b1bf04346850644ac92a1",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:7943438451fd437492323c76",
+      "subject": "adaptive:4e7bde00052dc6d613415057",
+      "predicate": "references",
+      "object": "devstate:e0195b50861bbdfdeaae2077",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:0e3d6fadc320a6c4a5064b28",
+      "subject": "adaptive:4e7bde00052dc6d613415057",
+      "predicate": "references",
+      "object": "devstate:914ccff6a9de09a062dc617b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:ebe97c9c0737075cc48347af",
+      "subject": "adaptive:4e7bde00052dc6d613415057",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:027ae58b2b024d3a620bd671",
+      "subject": "adaptive:4e7bde00052dc6d613415057",
+      "predicate": "supersedes",
+      "object": "adaptive:4a474cde4b1d5026c71c3848",
       "epistemic_status": "declared",
       "derivation": "authored",
       "evidence_refs": [
