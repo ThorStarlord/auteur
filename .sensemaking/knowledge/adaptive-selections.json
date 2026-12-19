@@ -1,0 +1,332 @@
+{
+  "schema_version": 2,
+  "claims": [
+    {
+      "id": "adaptive:2793b5fa324d2003211fdc9d",
+      "kind": "decision",
+      "statement": "Execute the bounded Auteur product repair selected by the current Forward roadmap: restore explicit provenance disclosure and the 'No narrative authority has changed' assurance in the advanced-author Series Focus and Continuity Review CLI outputs, while retaining the current author-readable wording, and add focused regression coverage. This is a real product-code repair in the existing Series formatter owner, not a docs-only or meta-continuity change. It is selected because the two Series productization tests fail on main and the MISSION and owner intent make author authority and provenance central.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-series-authority-disclosure",
+          "record_type": "adaptive_selection",
+          "disposition": "execute",
+          "target": "construction",
+          "standing": "selected",
+          "producer": "using-sensemaking",
+          "consumes": [
+            "stage:405461eb55e0e8a7ae9d98c5",
+            "devstate:b0bc2e539fd6cda3cc6928fc",
+            "stage:f372bac8b207c80be816752a",
+            "devstate:a83b0dbcbab7397d2baea22d",
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "devstate:1297f12130ae8cb9e60a3a4b",
+            "stage:c7427633137087210f82702f",
+            "devstate:4cbf1ee5d147ed8cd063b00e",
+            "devstate:abbdcf8a66bde946475e2450",
+            "devstate:52d5d74cf9bc556abf8ecce6",
+            "intent:ca3dd1f5df4ede1bc96deddc",
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:dc31397c10e1b17adeb51d6c",
+            "intent:da2a63dfee29ed2b367258ce",
+            "intent:9e7f37a6ff7dd69d4d178120",
+            "intent:c9c3016d1810acaaed2619a9"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"PROVENANCE\" in output",
+              "line": 171,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"No narrative authority has changed.\" in default_output",
+              "line": 221,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "lines.extend([\"\", \"SOURCE HISTORY\"])",
+              "line": 387,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "\"No accepted story material has changed.\"",
+              "line": 530,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "keeps canonical story state under the author's control.",
+              "line": 18,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "effect": "Selects the next product construction step for Cycle 2 and records why it is warranted now.",
+          "claim_ceiling": "Selection evidence at this revision; it authorizes no implementation by itself and does not override repository rules, tests, authority or owner boundaries.",
+          "previous_state": null,
+          "alternative_ref": null,
+          "reconsider_when": "The owner explicitly rejects the explicit provenance/authority disclosure contract, or the Series CLI formatters are replaced by another author-facing surface before construction."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "continuity-edge:0343946f4fb75313891f3420",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "stage:405461eb55e0e8a7ae9d98c5",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:bf4e6032c77ae77cabb31f7e",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:b0bc2e539fd6cda3cc6928fc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:d02d24b9864dc6d726ce2b79",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:72280df42ced4af74ba361e6",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:c383f3edf8972a2fe35592cf",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:22aa162c86e63596021ba857",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:3243ed308eaed4fbfab16578",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:8f03af1a849932649b96823c",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:f323ce69030d3d8758aec8fc",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:d5fa3e2a4db1569294dee727",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:15e21f2ba73ef3df6258b97e",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:f80d988b901fa1517dc0e235",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:bec4ea11f98a365209ebd7ab",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:dc31397c10e1b17adeb51d6c",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:b465f18adeff4ae4db1f4896",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:da2a63dfee29ed2b367258ce",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:db82d9c4535aeefe908b388a",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:9e7f37a6ff7dd69d4d178120",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    },
+    {
+      "id": "continuity-edge:f6d3d373d9baca796624367d",
+      "subject": "adaptive:2793b5fa324d2003211fdc9d",
+      "predicate": "references",
+      "object": "intent:c9c3016d1810acaaed2619a9",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2360 @@
+{
+  "schema_version": 2,
+  "claims": [
+    {
+      "id": "stage:c7427633137087210f82702f",
+      "kind": "decision",
+      "statement": "Auteur serves creators undertaking sustained long-form and long-series narrative development. It is a local-first, author-agent narrative compiler: deterministic code owns schemas, project files, validation, persistence, provenance and retry rails; the active coding agent is the preferred generation backend, with optional provider adapters for standalone use. Creative beginners use guided authoring with progressive disclosure; advanced authors retain full inspectable control through the Python CLI and YAML/JSON/Markdown artifacts. The current owner-authorized direction is an integrated local narrative atelier extending the original toolkit; the whole-story structure engine remains primary and chapter drafting follows. Auteur is not an auto-accepting author, cloud or multi-author service, auto-publishing platform, native desktop GUI, payment or subscription service, or scraper/importer of third-party story content.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-definition",
+          "record_type": "forward_stage",
+          "stage": "product-definition",
+          "standing": "active",
+          "producer": "domain-understanding-development",
+          "consumes": [
+            "intent:2ea02b1c0314e0da80ba20b8",
+            "intent:3831e98eeb28af46015dabc7",
+            "intent:61c7c2017a10c2517e730d0e",
+            "intent:7a43eec9d79f0241382d01ab",
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:93758270d354cb1b6e2b17d4",
+            "intent:9e7f37a6ff7dd69d4d178120",
+            "intent:add64fce261ba4203aa70ba7",
+            "intent:c7c2ace31487d3ff3162c7f6",
+            "intent:c9c3016d1810acaaed2619a9",
+            "intent:ca3dd1f5df4ede1bc96deddc",
+            "intent:da2a63dfee29ed2b367258ce",
+            "intent:dc31397c10e1b17adeb51d6c",
+            "intent:e0d84214c2a7ae0000215012",
+            "devstate:abbdcf8a66bde946475e2450",
+            "devstate:52d5d74cf9bc556abf8ecce6"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "Auteur exists to expand what creators and intelligent agents can conceive,",
+              "line": 9,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "Auteur is an opinionated narrative-engine toolkit for long-form",
+              "line": 15,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "keeps canonical story state under the author's control.",
+              "line": 18,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "Creative beginners using guided authoring with progressive disclosure remain the",
+              "line": 29,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "advanced authors and engineers using the Python CLI",
+              "line": 30,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "structure engine comes first; chapter drafting comes second.",
+              "line": 24,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "explicit author action. No request may add an auto-accept mode.",
+              "line": 48,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "the active coding agent is the preferred generation backend;",
+              "line": 22,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "README.md",
+              "quote": "Auteur is a **local-first, author-agent system for sustained long-form and long-series narrative creation**.",
+              "line": 3,
+              "sha256": "61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "This is the canonical architecture specification for Auteur.",
+              "line": 3,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**",
+              "line": 11,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            }
+          ],
+          "effect": "Establishes the served beneficiaries, domain, real product boundary, authority and out-of-scope constraints, and current owner-authorized development direction for design.",
+          "claim_ceiling": "Source-grounded product definition at this revision; not a new product thesis, market or qualification claim, or permission to change mission invariants.",
+          "previous_state": null,
+          "alternative_to": null,
+          "reconsider_when": null
+        }
+      }
+    },
+    {
+      "id": "stage:e0ca8de64ae433d8c5fd416a",
+      "kind": "decision",
+      "statement": "The intended experience is a single, inspectable creative loop over Auteur's existing narrative owners. A creator can begin from a Story Vision or rough idea, work through Story Lenses and a provisional Narrative Architecture, move into prose from a scene in the local Browser Studio or use the Python CLI and YAML/JSON/Markdown artifacts, inspect source-backed explanations and provenance, and return to the same writing task without losing the working document or confusing working material with accepted story. Accepted identity, plans and prose become canonical only through explicit author actions with provenance and no hidden mutation. The experience also holds for changed cases: a read-only preview or failed save that must not silently change the active writing task; a changed or unavailable source; a pending owner decision; a rejected or returned creative choice; a fresh browser session that re-enters the durable working document; and advanced-author Series Focus/Continuity Review read-only views that must explicitly disclose provenance and that no narrative authority has changed.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:51",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_return_to_writing_browser.py:line:182",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-design",
+          "record_type": "forward_stage",
+          "stage": "product-design",
+          "standing": "active",
+          "producer": "product-design-construction",
+          "consumes": [
+            "stage:c7427633137087210f82702f",
+            "devstate:4cbf1ee5d147ed8cd063b00e"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-unified-author-experience-architecture.md",
+              "quote": "The author decides the story. Auteur manages the machinery required to realize, remember, and revise those decisions.",
+              "line": 112,
+              "sha256": "2ebee84fc24acdd4fac20a5bd886fc800f3ede00c8d861d0f532676f46c493fd"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "A writer can reach prose directly from a scene.",
+              "line": 13,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "The paused origin never stores prose, story authority, task history or source links.",
+              "line": 51,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Graph-first Studio is the **selected target default**",
+              "line": 15,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_beginner_studio_return_to_writing_browser.py",
+              "quote": "def test_inspecting_a_connected_item_pauses_writing_and_return_restores_exact_position",
+              "line": 182,
+              "sha256": "045e1b457b3bb33c083f7f64eddc649624066c2e75aecdb7c6bbf1dd6a20b296"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"PROVENANCE\" in output",
+              "line": 171,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"No narrative authority has changed.\" in default_output",
+              "line": 221,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "Author-declared identity contracts and plans are canonical when explicitly",
+              "line": 70,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            }
+          ],
+          "effect": "Defines the target author/agent experience, ordinary and changed cases, authority/provenance obligations and the Series CLI disclosure expectation for the next adequacy assessment.",
+          "claim_ceiling": "Design choice at this revision; not an implementation, adequacy, human-usability, creative-effect or owner-ratification claim.",
+          "previous_state": null,
+          "alternative_to": null,
+          "reconsider_when": null
+        }
+      }
+    },
+    {
+      "id": "stage:a60d32580a65d56a896dd4fe",
+      "kind": "alternative",
+      "statement": "Make the Python CLI and YAML/JSON/Markdown artifacts the default authoring path, with the Browser Studio as an optional aid rather than the selected target default.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-design-cli-first",
+          "record_type": "forward_stage",
+          "stage": "product-design",
+          "standing": "deferred",
+          "producer": "product-design-construction",
+          "consumes": [
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "stage:c7427633137087210f82702f",
+            "devstate:4cbf1ee5d147ed8cd063b00e"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Graph-first Studio is the **selected target default**",
+              "line": 15,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "README.md",
+              "quote": "The Python CLI and YAML/JSON/Markdown artifacts remain the transparent engineering and advanced-author surface.",
+              "line": 5,
+              "sha256": "61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9"
+            }
+          ],
+          "effect": "Would keep advanced inspectability but make guided browser discovery optional rather than the default author experience.",
+          "claim_ceiling": "Deferred alternative; not the active product design.",
+          "previous_state": null,
+          "alternative_to": "stage:e0ca8de64ae433d8c5fd416a",
+          "reconsider_when": "The owner reverses the selected Studio default after human evidence, or a target environment cannot support the local browser Studio and still needs authoring."
+        }
+      }
+    },
+    {
+      "id": "stage:3291b949671a9dfe51015f82",
+      "kind": "alternative",
+      "statement": "Make Auteur a generic chat/document writing assistant where model suggestions can become working story material without explicit accepted-state ownership, provenance boundaries or author acceptance.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-design-chat-first",
+          "record_type": "forward_stage",
+          "stage": "product-design",
+          "standing": "rejected",
+          "producer": "product-design-construction",
+          "consumes": [
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "stage:c7427633137087210f82702f",
+            "devstate:4cbf1ee5d147ed8cd063b00e"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "keeps canonical story state under the author's control.",
+              "line": 18,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "explicit author action. No request may add an auto-accept mode.",
+              "line": 48,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            }
+          ],
+          "effect": "Would lower ceremony but conflict with author authority and accepted-state ownership.",
+          "claim_ceiling": "Rejected alternative; conflicts with owner intent.",
+          "previous_state": null,
+          "alternative_to": "stage:e0ca8de64ae433d8c5fd416a",
+          "reconsider_when": "The owner retires the narrative-authority, provenance and no-auto-accept invariants and selects a generic writing-assistant product."
+        }
+      }
+    },
+    {
+      "id": "stage:f372bac8b207c80be816752a",
+      "kind": "decision",
+      "statement": "Auteur's canonical architecture is a five-layer narrative compiler (Ontology, Identity, Structure, Realization, Expression) across optional Universe/Series/Book/Chapter/Scene scopes, with validation, orchestration, editing, versioning, diagnostics, import/export and provenance as cross-cutting systems. Author-declared identity contracts and plans become canonical only through explicit acceptance; compiled graphs, reports and working material are derived/noncanonical. The local Python CLI and Browser Studio call the same narrative owners; a backend-neutral host-agent boundary supplies creative generation, with optional provider adapters. Series Focus and Continuity Review are derived read-only views produced by the Series productization layer; the identified authority/provenance gap is owned by `src/auteur/series/vertical_slice_formatters.py`, which already receives the report provenance and can render the expected disclosure without a new store, semantic layer or orchestration runtime.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-product-architecture",
+          "record_type": "forward_stage",
+          "stage": "product-architecture",
+          "standing": "active",
+          "producer": "product-architecture-alignment-review",
+          "consumes": [
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "devstate:1297f12130ae8cb9e60a3a4b",
+            "devstate:4cbf1ee5d147ed8cd063b00e",
+            "devstate:abbdcf8a66bde946475e2450",
+            "devstate:52d5d74cf9bc556abf8ecce6"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "This is the canonical architecture specification for Auteur.",
+              "line": 3,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "These layers describe kinds of knowledge.",
+              "line": 18,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "Author-declared identity contracts and plans are canonical when explicitly",
+              "line": 70,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "provenance operate across the semantic layers.",
+              "line": 37,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "README.md",
+              "quote": "Auteur uses five semantic layers:",
+              "line": 64,
+              "sha256": "61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "\"\"\"Render the productized Focus with progressive provenance disclosure.\"\"\"",
+              "line": 357,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "def format_series_continuity_review(",
+              "line": 416,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "MISSION.md",
+              "quote": "the active coding agent is the preferred generation backend;",
+              "line": 22,
+              "sha256": "09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "README.md",
+              "quote": "The Python CLI and YAML/JSON/Markdown artifacts remain the transparent engineering and advanced-author surface.",
+              "line": 5,
+              "sha256": "61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9"
+            }
+          ],
+          "effect": "Defines the product structural mechanisms, owner boundaries and the localized Series formatter boundary for the identified gap.",
+          "claim_ceiling": "Architecture description at this revision; independent review is recorded separately; not release qualification, human-usability evidence or semantic truth.",
+          "previous_state": null,
+          "alternative_to": null,
+          "reconsider_when": null
+        }
+      }
+    },
+    {
+      "id": "stage:9ddd89c0bf93bb44067af50b",
+      "kind": "alternative",
+      "statement": "Replace the five-layer/scoped author-owned architecture with a single generalized narrative graph/store and generalized retrieval or orchestration layer.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-architecture-generalized-layer",
+          "record_type": "forward_stage",
+          "stage": "product-architecture",
+          "standing": "rejected",
+          "producer": "product-architecture-alignment-review",
+          "consumes": [
+            "stage:f372bac8b207c80be816752a",
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "devstate:1297f12130ae8cb9e60a3a4b"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "This is the canonical architecture specification for Auteur.",
+              "line": 3,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "It does not select a new product thesis, change a permanent non-goal, create a new semantic layer, or authorize automatic acceptance, merging, publication or release.",
+              "line": 13,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            }
+          ],
+          "effect": "Would centralize cross-layer access but add a new semantic/runtime layer and risk bypassing existing owners and acceptance boundaries.",
+          "claim_ceiling": "Rejected alternative; conflicts with the architecture owner-based boundary.",
+          "previous_state": null,
+          "alternative_to": "stage:f372bac8b207c80be816752a",
+          "reconsider_when": "Repeated cross-layer operations cannot be expressed through existing owners without duplicated contracts or lost provenance, and the owner authorizes a new semantic or runtime layer."
+        }
+      }
+    },
+    {
+      "id": "stage:9bc615784a7db2f43f783266",
+      "kind": "alternative",
+      "statement": "Create a shared author-facing provenance/authority presentation layer for Series and Book CLI outputs rather than repairing individual formatters.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-architecture-shared-provenance-presentation",
+          "record_type": "forward_stage",
+          "stage": "product-architecture",
+          "standing": "deferred",
+          "producer": "product-architecture-alignment-review",
+          "consumes": [
+            "stage:f372bac8b207c80be816752a",
+            "stage:e0ca8de64ae433d8c5fd416a",
+            "devstate:1297f12130ae8cb9e60a3a4b"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/narrative-architecture.md",
+              "quote": "provenance operate across the semantic layers.",
+              "line": 37,
+              "sha256": "e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "\"\"\"Render the productized Focus with progressive provenance disclosure.\"\"\"",
+              "line": 357,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"PROVENANCE\" in output",
+              "line": 171,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            }
+          ],
+          "effect": "Would centralize the disclosure contract across multiple author-facing CLI surfaces.",
+          "claim_ceiling": "Deferred alternative; not the active architecture.",
+          "previous_state": null,
+          "alternative_to": "stage:f372bac8b207c80be816752a",
+          "reconsider_when": "Two or more author-facing CLI families exhibit the same provenance/authority disclosure defect, or multiple outputs must share one disclosure contract."
+        }
+      }
+    },
+    {
+      "id": "stage:405461eb55e0e8a7ae9d98c5",
+      "kind": "decision",
+      "statement": "The next bounded product step is to repair the Series author-facing authority and provenance disclosure in the existing Series Focus and Continuity Review CLI formatters: explicitly include the provenance heading and term and the unchanged-narrative-authority assurance expected by the Series productization tests, while preserving the plain-language wording introduced for author readability. Then run the focused Series productization tests and the relevant Auteur checks. After that, reassess the next step from actual evidence: continue the owner-selected Unified Author UI follow-ons only as bounded, owner or ticket-authorized work, or address another concrete author-facing seam. Do not implement the full Unified Author UI design at once, do not add a new semantic layer, store or runtime, and do not weaken author authority, provenance or no-auto-accept. The broader M6/M7 convergence, human usability, creative value and release qualification remain open.",
+      "epistemic_status": "declared",
+      "authority_kind": "delegated",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-development-roadmap",
+          "record_type": "forward_stage",
+          "stage": "development-roadmap",
+          "standing": "active",
+          "producer": "development-strategy-review",
+          "consumes": [
+            "stage:f372bac8b207c80be816752a",
+            "devstate:a83b0dbcbab7397d2baea22d",
+            "devstate:4cbf1ee5d147ed8cd063b00e",
+            "devstate:1297f12130ae8cb9e60a3a4b",
+            "devstate:abbdcf8a66bde946475e2450",
+            "devstate:52d5d74cf9bc556abf8ecce6"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"PROVENANCE\" in output",
+              "line": 171,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"No narrative authority has changed.\" in default_output",
+              "line": 221,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "lines.extend([\"\", \"SOURCE HISTORY\"])",
+              "line": 387,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "\"No accepted story material has changed.\"",
+              "line": 530,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**",
+              "line": 11,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "It does not select a new product thesis, change a permanent non-goal, create a new semantic layer, or authorize automatic acceptance, merging, publication or release.",
+              "line": 13,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Graph-first Studio is the **selected target default**",
+              "line": 15,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            }
+          ],
+          "effect": "Sets the next bounded product repair and evidence-based reassessment order without selecting a new product thesis or large unratified feature.",
+          "claim_ceiling": "Roadmap proposal at this revision; no implementation authority by itself, no calendar or qualification claim, and later UI follow-ons remain owner or ticket-gated.",
+          "previous_state": null,
+          "alternative_to": null,
+          "reconsider_when": null
+        }
+      }
+    },
+    {
+      "id": "stage:805e472d91bc3557941b9884",
+      "kind": "alternative",
+      "statement": "Prioritize a further owner-selected Unified Author UI follow-on, for example investigation notebooks or relationship navigation, before repairing the Series authority and provenance disclosure.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-roadmap-ui-follow-on-first",
+          "record_type": "forward_stage",
+          "stage": "development-roadmap",
+          "standing": "deferred",
+          "producer": "development-strategy-review",
+          "consumes": [
+            "stage:405461eb55e0e8a7ae9d98c5",
+            "stage:f372bac8b207c80be816752a",
+            "devstate:a83b0dbcbab7397d2baea22d",
+            "devstate:1297f12130ae8cb9e60a3a4b"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/design/2026-10-09-living-story-studio.md",
+              "quote": "Graph-first Studio is the **selected target default**",
+              "line": 15,
+              "sha256": "ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "docs/product/auteur-product-convergence-roadmap.md",
+              "quote": "Select **the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone**",
+              "line": 11,
+              "sha256": "d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de"
+            }
+          ],
+          "effect": "Would advance the broader Studio experience before the localized Series CLI contract repair.",
+          "claim_ceiling": "Deferred alternative; not the active roadmap.",
+          "previous_state": null,
+          "alternative_to": "stage:405461eb55e0e8a7ae9d98c5",
+          "reconsider_when": "The owner or an authorized ticket selects a specific UI follow-on as the next priority, or independent evidence shows the Series disclosure contract is not a product requirement."
+        }
+      }
+    },
+    {
+      "id": "stage:db1bf2c2c4955f85f6495878",
+      "kind": "alternative",
+      "statement": "Resolve the two failing Series assertions only by changing the tests to the current author-readable wording, leaving the product output unchanged.",
+      "epistemic_status": "hypothetical",
+      "authority_kind": "hypothesis",
+      "authority_ref": "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-roadmap-test-only-reconcile",
+          "record_type": "forward_stage",
+          "stage": "development-roadmap",
+          "standing": "rejected",
+          "producer": "development-strategy-review",
+          "consumes": [
+            "stage:405461eb55e0e8a7ae9d98c5",
+            "stage:f372bac8b207c80be816752a",
+            "devstate:a83b0dbcbab7397d2baea22d",
+            "devstate:1297f12130ae8cb9e60a3a4b"
+          ],
+          "sources": [
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"PROVENANCE\" in output",
+              "line": 171,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "src/auteur/series/vertical_slice_formatters.py",
+              "quote": "lines.extend([\"\", \"SOURCE HISTORY\"])",
+              "line": 387,
+              "sha256": "02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0"
+            },
+            {
+              "revision": "1aea7da2f2af6c3115f53f356480c927f0a47ade",
+              "path": "tests/test_series_productization.py",
+              "quote": "assert \"No narrative authority has changed.\" in default_output",
+              "line": 221,
+              "sha256": "0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c"
+            }
+          ],
+          "effect": "Would remove the test failures without restoring the explicit provenance and narrative-authority disclosure in the author-facing CLI output.",
+          "claim_ceiling": "Rejected alternative; conflicts with the owner author-authority/provenance intent and the current Series contract tests.",
+          "previous_state": null,
+          "alternative_to": "stage:405461eb55e0e8a7ae9d98c5",
+          "reconsider_when": "The owner explicitly confirms that the current author-readable wording supersedes the explicit provenance/authority disclosure contract."
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "continuity-edge:d3e4578cf691da5ec0b62b50",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:2ea02b1c0314e0da80ba20b8",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:7fe21c8160ac156b9aa3f66e",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:3831e98eeb28af46015dabc7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:3d502a72a17a21652863d0d2",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:61c7c2017a10c2517e730d0e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:b6fd41fd051f5ee433439d13",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:7a43eec9d79f0241382d01ab",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:79b211eee9cc5db67bdd9c0a",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:2345929c7f5fe1af54cd6f0c",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:93758270d354cb1b6e2b17d4",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:5dc5b684b30d649554f6a6f0",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:9e7f37a6ff7dd69d4d178120",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:380806c8111707f5aae09f1f",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:add64fce261ba4203aa70ba7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:2ce380be7ccc33f52d744a14",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:c7c2ace31487d3ff3162c7f6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:27cdcab39494e7a5a96ce1b3",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:c9c3016d1810acaaed2619a9",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:f79aee43d7cc168f10572792",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:9f5015e7411785c36b8ec812",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:da2a63dfee29ed2b367258ce",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:7a50affe0f99a8291514dd97",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:dc31397c10e1b17adeb51d6c",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:daaef7868c11b52aa98b4bf5",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "intent:e0d84214c2a7ae0000215012",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:21270f30483762414996b3f3",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:c7b7ffa02fbe825bcc285684",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:82e96dafa10382f1ee593264",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:2ea02b1c0314e0da80ba20b8",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:b63c9c34e77de7002486e799",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:3831e98eeb28af46015dabc7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:c6b79856c95d67ee9b3428f2",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:61c7c2017a10c2517e730d0e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:0aa727a6ad23efe6bf29bd9d",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:7a43eec9d79f0241382d01ab",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:a62715b430aa0216945964e7",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:8aee341c6765bd8bf6703dfb",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:93758270d354cb1b6e2b17d4",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:47145db3bdfa72d5e5b7b492",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:9e7f37a6ff7dd69d4d178120",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:37e88821809201f8a57558ba",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:add64fce261ba4203aa70ba7",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:85b27c0c527e4a2964c5ab31",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:c7c2ace31487d3ff3162c7f6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:9bb2cfc2bc3af2a277718ab3",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:c9c3016d1810acaaed2619a9",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:2c7ebce778ad3c035900e301",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:e4bdb05cb3d7e2084fd53840",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:da2a63dfee29ed2b367258ce",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:b2d807f15569d62ffb2bf066",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:dc31397c10e1b17adeb51d6c",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:7a19d1e9bd0174825cb83da4",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "intent:e0d84214c2a7ae0000215012",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:3f8275ac87fd5dfd64d6234a",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:7d45c0e919e87f5333162eb3",
+      "subject": "stage:c7427633137087210f82702f",
+      "predicate": "derived_from",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:9",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:29",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:30",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:24",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:5f7288875b9ed4e26673a337",
+      "subject": "stage:e0ca8de64ae433d8c5fd416a",
+      "predicate": "references",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:51",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_return_to_writing_browser.py:line:182",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70"
+      ]
+    },
+    {
+      "id": "continuity-edge:ca6cfc1f94123e1355b4efaa",
+      "subject": "stage:e0ca8de64ae433d8c5fd416a",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:51",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_return_to_writing_browser.py:line:182",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70"
+      ]
+    },
+    {
+      "id": "continuity-edge:fd18bebae4108ebf2fe5a9d9",
+      "subject": "stage:e0ca8de64ae433d8c5fd416a",
+      "predicate": "derived_from",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:51",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_return_to_writing_browser.py:line:182",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70"
+      ]
+    },
+    {
+      "id": "continuity-edge:098b5036e6ecb9d8bcb536a7",
+      "subject": "stage:e0ca8de64ae433d8c5fd416a",
+      "predicate": "derived_from",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-unified-author-experience-architecture.md:line:112",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:51",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_beginner_studio_return_to_writing_browser.py:line:182",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70"
+      ]
+    },
+    {
+      "id": "continuity-edge:587a2ed672b6af830387f30a",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:62f077820e4969d7a9a9dd3c",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "references",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:154767a0acb5daa66b8a0338",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:b4a2cddbc0c8dacd7b4aa805",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "derived_from",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:0903e467f330acf17ee3e2c1",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "derived_from",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:ada795d862059a061f70741e",
+      "subject": "stage:a60d32580a65d56a896dd4fe",
+      "predicate": "derived_from",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:f50a200cfca61b27095c6f77",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:39b7de7f8b4fef55e8281a18",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "references",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:33d6fedd55192beb09b23adc",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:9937de6f549ead12bc22b2e5",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "derived_from",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:cdc64b920d33ab937fd0e74a",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "derived_from",
+      "object": "stage:c7427633137087210f82702f",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:c74440ab3d2e34e547a5d8da",
+      "subject": "stage:3291b949671a9dfe51015f82",
+      "predicate": "derived_from",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:48"
+      ]
+    },
+    {
+      "id": "continuity-edge:69c844dd6d176c0652e5ce4f",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:49a9b12175a799e8642a64da",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:1fd44aae9422d51cfe8c754c",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:0f1bafb0ecda06b5edbbd872",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "references",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:25f00b28e2475765015b899a",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:7f6640ef7503068b347600cb",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "derived_from",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:b7866acef3a300b8289d480c",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:2771a83a68a46848211412b5",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "derived_from",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:6522fe15c9ed45d5f920e60a",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "derived_from",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:c6307a34ed7dbbd757a32054",
+      "subject": "stage:f372bac8b207c80be816752a",
+      "predicate": "derived_from",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:18",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:70",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:64",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:416",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:MISSION.md:line:22",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:README.md:line:5"
+      ]
+    },
+    {
+      "id": "continuity-edge:27e6e50db89e8c1da78d9734",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:033a2cf6c73126e56138a3c9",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:25d3b49ec32488cf5f65d934",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:7fc8c21a0629042dab8d0b5d",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "derived_from",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:1b4c2fcdfd04b7c4d87a45de",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "derived_from",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:b44649dee4db2f03da1fb63f",
+      "subject": "stage:9ddd89c0bf93bb44067af50b",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:3",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13"
+      ]
+    },
+    {
+      "id": "continuity-edge:e84be87f19c6451c81748b1f",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:41e1b56b84935839527acf58",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "references",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:17ced0d21ef3b435f10c8744",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:ca3ff5af261610f22054cafd",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "derived_from",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:105b2e9a8d64a5d99fb5661c",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "derived_from",
+      "object": "stage:e0ca8de64ae433d8c5fd416a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:f37ba739be092053b0e545e0",
+      "subject": "stage:9bc615784a7db2f43f783266",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/narrative-architecture.md:line:37",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:357",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171"
+      ]
+    },
+    {
+      "id": "continuity-edge:8ad2e71e5e26ec31387bbe42",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:baf35bf999be3ee0b1656f27",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:1abd61711cccce84ba55a0e9",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:c52e8295a7247aea766461b3",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:9b513c6fd84f21b0be1b1900",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:4e041482e523ad18afe778c7",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:a7bed79aacf22632b96158bf",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:a569042d632b02acddec9f8d",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:034adaaff725d36551326f4f",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "devstate:4cbf1ee5d147ed8cd063b00e",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:4da42904c3106a23ad88e275",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:2bf41704d06b33c03363445e",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "devstate:abbdcf8a66bde946475e2450",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:a2f0be78fabfe8b4905a2837",
+      "subject": "stage:405461eb55e0e8a7ae9d98c5",
+      "predicate": "derived_from",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "declared",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:13",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:fa0744152a600cead2615738",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "references",
+      "object": "stage:405461eb55e0e8a7ae9d98c5",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:a163f8032a98b611daec022e",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:5041a8ae8e52853e00ac3ff1",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "references",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:253fc1c3f1b68d898f56a587",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:84586ef1ba38f4705f0bc516",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "derived_from",
+      "object": "stage:405461eb55e0e8a7ae9d98c5",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:e6be2fc5c6ab5a39717d2211",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "derived_from",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:4c096bd126c114ffdc1eaf01",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "derived_from",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:460907c321c75b50646e886b",
+      "subject": "stage:805e472d91bc3557941b9884",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/design/2026-10-09-living-story-studio.md:line:15",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:6436efb446bc90cbf15d1fe1",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "references",
+      "object": "stage:405461eb55e0e8a7ae9d98c5",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:816832811ad91d991e10b50e",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "references",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:d2e20685a12de41bbe630aa7",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "references",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:4e9a7b44379cce01be573f86",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "references",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:b5b360add3fbab66118e0b73",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "derived_from",
+      "object": "stage:405461eb55e0e8a7ae9d98c5",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:233c14d541acdace66838013",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "derived_from",
+      "object": "stage:f372bac8b207c80be816752a",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:9a8244e394e6e7f0407142ca",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "derived_from",
+      "object": "devstate:a83b0dbcbab7397d2baea22d",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    },
+    {
+      "id": "continuity-edge:58e95e9b8e541f2883cf286a",
+      "subject": "stage:db1bf2c2c4955f85f6495878",
+      "predicate": "derived_from",
+      "object": "devstate:1297f12130ae8cb9e60a3a4b",
+      "epistemic_status": "hypothetical",
+      "derivation": "authored",
+      "evidence_refs": [
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:387",
+        "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:221"
+      ]
+    }
+  ]
+}
