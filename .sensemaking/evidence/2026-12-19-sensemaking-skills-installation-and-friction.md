@@ -168,3 +168,18 @@ links in the installed tree.
     and alternatives for audit and adds implementation pins. The build and renders
     still pass, but substantial further Forward growth should move to a new pack
     before the limit. This is a pack-sizing risk, not a current validation failure.
+
+11. **Downstream construction/verification states that consume Forward stage records
+    break the next stage's handoff check.** In Cycle 2 the first Build and Verification
+    developmental states consumed the active Stage 2-5 records to show traceability.
+    `forward-render` then rejected existing handoffs with messages such as
+    `product-design must consume all current findings for the product-definition stage`
+    (and the same through the later stages), because the new current construction and
+    verification states looked like new findings for those earlier stages. The remedy was
+    to have downstream construction and verification consume the current Adaptive selection
+    and final review rather than the Forward stages directly, and to supersede the
+    verification record without re-consuming the stages. This required extra supersession
+    records and made the Forward trace less direct. The contract could either exclude
+    downstream construction/verification states from the "findings" that later Forward
+    stages must consume, or document that downstream work should consume the Adaptive
+    selection rather than the Forward stage records.
