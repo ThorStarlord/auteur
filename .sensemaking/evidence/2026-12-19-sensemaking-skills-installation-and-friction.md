@@ -159,3 +159,12 @@ links in the installed tree.
    attribution; the revised chain removed them and uses only the
    owner-authored next responsibility in `STATUS.md`, the selected design
    document's Guided Project formation, and actual owner statements.
+
+10. **Forward pack growth approaches the 512 KiB per-pack bound.**
+    `.sensemaking/knowledge/forward-stages.json` grew from 130,995 bytes after the
+    first Forward pass to 486,544 bytes after owner-resolution and review-driven
+    supersession layers (38 claims, 346 relations), leaving 37,744 bytes below the
+    512 KiB (524,288-byte) bound. The final chain retains superseded active records
+    and alternatives for audit and adds implementation pins. The build and renders
+    still pass, but substantial further Forward growth should move to a new pack
+    before the limit. This is a pack-sizing risk, not a current validation failure.
