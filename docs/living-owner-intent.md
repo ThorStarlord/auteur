@@ -23,7 +23,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 61, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — Any operation modifying StoryIdentity requires an\\n   explicit author action, shows the proposed change, persists atomically,\\n   retains provenance and rationale, and leaves prior state unchanged on\\n   failure.
@@ -37,7 +37,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 72, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*Backwards compatibility.\*\* No breaking changes to existing Series, Book,\\n   or Story Identity layers.
@@ -51,7 +51,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 29, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — Creative beginners using guided authoring with progressive disclosure remain the\\nintended default experience
@@ -65,7 +65,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 67, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*Deterministic validation.\*\* Same input, same choices, same verdict -
@@ -79,7 +79,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 74, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*Execution-backend neutrality.\*\* Author-facing behavior must not depend on a\\n   specific coding-agent vendor, model family, session format, tool name, or\\n   provider credential.
@@ -93,7 +93,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 49, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*No cloud, multi-author, or real-time collaboration service.\*\* Auteur is\\n  single-author and local-first.
@@ -107,7 +107,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 65, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — A failed write never corrupts or half-destroys the\\n   prior state.
@@ -121,7 +121,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 47, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — A recommendation never becomes canonical state without an\\n  explicit author action. No request may add an auto-accept mode.
@@ -135,7 +135,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 51, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*No auto-publishing\*\* to external platforms (Kindle, WebNovel, RoyalRoad,\\n  or any other).
@@ -149,7 +149,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 53, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*No native GUI app.\*\* The browser phase visualization stays; a desktop app\\n  does not appear.
@@ -163,7 +163,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 55, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*No payments or subscription billing.\*\* \*\[owner-confirmed 2026-09-04\]\*
@@ -177,7 +177,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 56, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — \*\*No scraping or importing third-party story content.\*\* \*\[owner-confirmed\\n  2026-09-04\]\*
@@ -191,7 +191,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 11, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — Realized creative value is\\nthe objective.
@@ -205,7 +205,7 @@ the rendering does not include its own enclosing commit ID.
 - Producer: owner-intent-reconstruction
 - Revises: none
 - Consumes: none
-- Pinned original sources:
+- Pinned sources:
   - `MISSION.md` line 23, revision `2464f3f5a410dc50d0f0c541fe8990bbb6da1c10`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — The whole-story\\nstructure engine comes first; chapter drafting comes second.
