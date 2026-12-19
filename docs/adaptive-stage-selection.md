@@ -1,0 +1,196 @@
+# Adaptive stage selection
+
+Repository: **ThorStarlord/auteur**
+
+Generated from exact indexed typed continuity records. Do not edit this view.
+The agent interprets these inputs under the Adaptive Stage-Selection contract;
+this view selects no disposition, scores no readiness and routes no work.
+Original authority prevails; source attribution is not independent authentication,
+and no record, selection or projection grants action authority or implementation.
+Missing records mean not assessed, not absent.
+
+Record IDs, original pinned source revisions and content-addressed evidence identify this view's inputs;
+the rendering does not include its own enclosing commit ID.
+
+## Current adaptive selections
+
+### auteur-series-authority-disclosure
+
+- Record: `adaptive:5f0b1bf04346850644ac92a1`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute the bounded book-scope Studio-to-Project Expression bridge selected by the current Forward roadmap: add an explicit workspace action and application adapter that validate a book-scope immutable Studio source manifest and selected scene, require the current accepted Chapter 1 plan/scene-plan draft handoff, write the accepted Chapter 1 outline, and stage the exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path. Extend that existing path's metadata with Studio manifest, scope, Canvas revision, item identity and content provenance plus planning identity; surface the provenance in the draft review/workspace; and recheck import-source and current planning/upstream freshness in the existing acceptance path so the Keep-this-draft owner refuses a stale source or planning context. The existing acceptance owner remains the only acceptance path. Reconcile the two stale Series productization tests to the owner-selected wording as maintenance; do not change the Series product copy. This is real product code, not docs-only or meta-continuity. This selection supersedes the earlier selections after the owner confirmed the current Series wording and named the Studio-to-Project transition as the next priority. The adaptive-selection object identity is retained from that earlier selection to preserve a single supersession chain; the statement, not the identifier, states the newly selected responsibility.
+- Alternative: none
+- Consumes: stage:9edf561fe172617e99cf0192, devstate:99664843ebb0f208d5c72d91, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c, stage:fad1131b6e63bd0127b55733, devstate:a9efdbbd35f150ff014d846e, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6, intent:0b84fabf09a5fd2cd6412603, intent:ca3dd1f5df4ede1bc96deddc, intent:89ff5eb70128fa5fe0f32cf7, intent:dc31397c10e1b17adeb51d6c, intent:da2a63dfee29ed2b367258ce, intent:9e7f37a6ff7dd69d4d178120, intent:c9c3016d1810acaaed2619a9, intent:93758270d354cb1b6e2b17d4
+- Reconsider when: The owner selects a different bounded Studio-to-Project slice; the existing imported-draft path cannot carry the Studio manifest, item and planning provenance without a new store or acceptance path; or the owner requires chapter-scope source-manifest support, which would require expanding source-bound Chapter planning.
+- Previous: adaptive:379341ba50b895425030ccd3
+- Pinned sources:
+  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — Working prose and revision history are not yet part of this bounded handoff.
+  - `docs/design/2026-10-09-living-story-studio.md` line 463, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*Guided Project formation:\*\* begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
+  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
+  - `src/auteur/beginner/chapter_generation.py` line 150, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — Stage a source-bound import as a Working Chapter candidate for existing review.
+  - `src/auteur/beginner/chapter_generation.py` line 140, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — def stage\_imported\_chapter\_revision(
+  - `src/auteur/beginner/chapter_generation.py` line 112, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — def assert\_import\_source\_current(
+  - `src/auteur/beginner/chapter_generation.py` line 181, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — import\_source = \{\\n            "run\_id": import\_run\_id,\\n            "source\_ref": source\_ref,\\n            "source\_sha256": source\_sha256,\\n            "imported\_content\_sha256": imported\_content\_sha256,\\n        \}
+  - `src/auteur/beginner/application.py` line 2119, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58`)
+    — def draft\_chapter\_one(self, \*, expected\_session\_version: int, command\_id: str) -\> WorkspaceProjection:
+  - `src/auteur/project.py` line 128, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003`)
+    — def write\_draft(
+  - `src/auteur/project.py` line 123, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003`)
+    — def write\_outline(
+  - `src/auteur/beginner/drafting.py` line 89, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `19c3f426bd029c77362788fe78ae368b99d0c0792e1fbf8d8321e35301e0090f`)
+    — def outline\_from\_accepted\_continuation(continuation: ContinuationState) -\> dict\[str, Any\]:
+  - `src/auteur/beginner/post_draft.py` line 35, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87`)
+    — class DraftReviewProjection:
+  - `src/auteur/beginner/post_draft.py` line 438, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87`)
+    — def accept\_latest\_chapter(
+  - `src/auteur/beginner/literary_formalization.py` line 125, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
+    — if manifest.scope \!= "book":
+  - `src/auteur/beginner/continuation_workflow.py` line 103, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `864f0acc4417bc5406d67d97aabd29fb507c55a1c0a4d33f4841687c7d676a10`)
+    — the selected manuscript has no supported source organization for a native Outline; the source is preserved
+  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
+    — narrative authority \| accepted story material
+  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — No formatter behavior was changed here.
+
+## Selection inputs
+
+### Active Forward stages
+
+- **product-definition** `stage:cf785b01d4830eea3b9ae8c0`: Auteur serves creators undertaking sustained long-form and long-series narrative development. It is a local-first, author-agent narrative compiler: deterministic code owns schemas, project files, validation, persistence, provenance and retry rails; the active coding agent is the preferred generation backend, with optional provider adapters for standalone use. Creative beginners use guided authoring with progressive disclosure; advanced authors retain full inspectable control through the Python CLI and YAML/JSON/Markdown artifacts. The current owner-authorized direction is an integrated local narrative atelier extending the original toolkit; the whole-story structure engine remains primary and chapter drafting follows. Auteur is not an auto-accepting author, cloud or multi-author service, auto-publishing platform, native desktop GUI, payment or subscription service, or scraper/importer of third-party story content.
+- **product-design** `stage:fad1131b6e63bd0127b55733`: The owner-selected Guided Project formation remains the author experience for moving exploratory Studio work into a Project: the author explicitly continues selected Studio source, chooses the intended scope, inspects the source-bound working Project and its provenance, resolves representational gaps through the existing composition and promotion owners, and enters the native Identity, Structure, Chapter and Expression lifecycle without pretending the source is already accepted. The current design focus is the missing Expression bridge within that transition for a book-scope source manifest: a selected Studio working-prose scene should be able to enter a new Chapter 1 working draft through the existing Chapter owner and its Keep-this-draft acceptance path, with exact source-manifest, scope, Canvas revision, item identity and content-hash provenance. The review surface must show the Studio source origin, and acceptance must refuse a draft whose import source or accepted planning context is no longer current. Creating or copying the draft does not accept it; the author retains acceptance authority. The design covers changed cases including a stale or unavailable source, changed upstream planning, an unsupported scope or item, a failed write, fresh-process resumption, and retention of earlier drafts. Chapter-scope, series, universe and scene source manifests require a larger source-bound planning expansion and are outside this slice, as are complete working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff and the broader Unified Author UI.
+- **product-architecture** `stage:dc011d955c32f5c24e869d7f`: Auteur's architecture remains a five-layer/scoped narrative compiler with separate noncanonical CanvasStore and structured Beginner Project state, explicit existing acceptance owners, and an immutable source manifest bridging them. Guided Project formation already stores the selected scope, Canvas identity, item hashes and optional working Architecture in the Project. The existing imported-draft path (stage\_imported\_chapter\_revision) stages a source-bound Working Chapter candidate and hands it to the existing Chapter review/acceptance path, but it currently records only run\_id, source\_ref, source\_sha256 and imported\_content\_sha256, omits a planning fingerprint, exposes no import provenance in DraftReviewProjection, and acceptance does not currently recheck import freshness. The missing Expression bridge can be added within these boundaries as a bounded Studio-source adapter and explicit workspace action: require a book-scope immutable Studio manifest, a selected scene item, and the current accepted Chapter 1 plan/scene-plan draft handoff; write the accepted Chapter 1 outline through outline\_from\_accepted\_continuation and Project.write\_outline; stage the exact Studio prose through the existing imported-draft path with Studio manifest, scope, Canvas revision, item and content provenance plus planning identity; expose that provenance in the draft review/workspace; and recheck import source and current planning/upstream freshness in the existing acceptance path. No new store, semantic layer, draft writer, generation backend or acceptance owner is required. The two failing Series tests are stale vocabulary expectations, not an architecture defect.
+- **development-roadmap** `stage:9edf561fe172617e99cf0192`: The next bounded product work is the book-scope Studio working-prose to Chapter 1 Expression bridge. Following the owner's direct next-priority decision, add an explicit workspace action that lets an author choose a selected scene from a book-scope immutable Studio source manifest and stage its exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path, after the accepted Chapter 1 plan/scene-plan draft handoff is current; write the accepted Chapter 1 outline through the existing continuation-to-outline and Project.write\_outline path. Extend the existing imported-draft metadata with Studio manifest, scope, Canvas revision, item ID/title/kind/content hash and planning identity; surface that provenance in the draft review/workspace; and recheck import-source and current planning/upstream freshness in the existing acceptance path so the Keep-this-draft owner refuses a stale source or planning context. Keep earlier drafts and accepted state unchanged; the existing Keep-this-draft acceptance owner remains the only acceptance path. The two stale Series productization tests are owner-confirmed maintenance and should be updated to the current owner-selected wording. Verify the new adapter, source-manifest and scope refusal cases, provenance display, acceptance freshness refusal, existing imported-draft review/acceptance, browser action and stale-test reconciliation. After that, reassess. Chapter-scope source-manifest support, native scope configuration, full working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff, the broader Unified Author UI and human or creative qualification remain open; chapter-scope support would require expanding source-bound Chapter planning.
+
+### Current developmental states
+
+- `devstate:99664843ebb0f208d5c72d91` — capability/reviewed at review: The Auteur Forward roadmap is established for the bounded book-scope Studio working-prose to Chapter 1 Expression bridge, including the existing imported-draft provenance/review/acceptance extension and the owner-directed stale-test maintenance. The larger Studio-to-Project transition, chapter-scope source-manifest planning, native scope configuration, full revision history, snapshot lineage and later-Chapter handoff remain open.
+- `devstate:914ccff6a9de09a062dc617b` — evidence/reviewed at review: The third independent fresh-context review found the chain substantively sound and ready for PR 1 merge after normal verification, conditional on two record-accuracy corrections: recording this third review state and removing the unsupported 'owner-selected' attribution from the current rejected UI follow-on alternative. Both are now applied. No new plain-language Owner Confirmation is required; the book-scope narrowing is within the owner's selected bounded Studio-to-Project option. The reviewer verified all three corrections from review 2, the owner and adaptive history, the accepted Chapter 1 outline write, pins, contexts, projections and focused tests. Non-blocking precision notes remain about the import-source sub-record wording, recognized source organization for book scope, the first review's blocked/hypothetical standing, and the absence of an extra commit pin for 9e393e09.
+- `devstate:0da058eaa760b97f3b7b1218` — evidence/reviewed at review: Auteur's 14 MISSION-derived owner-intent records remain consistent with the mission and current product. The independent fresh-context review found that the earlier forward chain omitted the owner-merged Series vocabulary decision; the owner then directly selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority. Those direct statements are now recorded as current owner intent. Stage 1 is retained as the starting input; no Owner Confirmation item remains open.
+- `devstate:304715e7b56966820a526f1c` — architecture/reviewed at review: The implementation aligns with the design for the bounded book-scope Studio-to-Project Expression bridge, but the existing imported-draft path needs the bounded extension the design and roadmap require. CanvasStore and Project state remain separate; literary\_formalization persists the immutable source manifest and validates its hashes; the Beginner application owns Project creation and the Chapter 1 drafting handoff; the existing imported-draft path stages a source-bound Working Chapter candidate; and the existing review/acceptance owners retain approval. Current draft metadata records only four import-source fields and no planning fingerprint, DraftReviewProjection exposes no import provenance, and acceptance does not currently recheck import freshness. The slice must add Studio provenance and planning identity to the existing metadata, surface it in the review/workspace, and recheck source and current planning/upstream freshness in the existing acceptance path. Chapter-scope source manifests are not supported by current source-bound outline/Chapter planning and are outside this slice. The missing piece is a bounded adapter and extension, not a new architecture layer. The Series test failures are stale vocabulary expectations, not an alignment defect. Native scope configuration, full revision history, snapshot lineage, later-Chapter handoff, human usability and release qualification remain unassessed.
+- `devstate:21492db45cebdff435c1244f` — capability/reviewed at review: The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.
+- `devstate:a9efdbbd35f150ff014d846e` — adequacy/reviewed at review: The design is adequate for the next bounded book-scope Expression bridge, defined to include the imported-draft provenance and acceptance extension below. Current code already carries selected Studio source, scope and optional applied Architecture into an immutable Project manifest; exposes them in the beginner workspace; supports source-grounded Identity, Structure, Outline and Chapter planning for a book-scope manifest with recognized source organization; and uses existing explicit acceptance owners. Focused formalization and browser tests cover that path. The design is not yet fully realized for Expression: the current code has no Studio working-prose adapter into the existing source-bound imported-draft path, and the design records that working prose and revision history are not yet part of this bounded handoff. The existing imported-draft path records only run\_id, source\_ref, source\_sha256 and imported\_content\_sha256, omits a planning fingerprint, exposes no import provenance in DraftReviewProjection, and acceptance does not currently recheck import freshness; the slice must extend those existing boundaries rather than claim they already support Studio provenance. Current source-bound Outline and Chapter planning also supports only book-scope manifests; chapter-scope is a larger future expansion. The two failing Series productization tests are stale expectations from the owner-merged vocabulary pass, not a design defect; the owner has directed their test-only reconciliation as maintenance. The design does not establish native scope configuration, full working-prose revision history, snapshot lineage, later-Chapter working-prose handoff, full Unified Author UI completion, human usability or creative effectiveness.
+- `devstate:52d5d74cf9bc556abf8ecce6` — capability/verified at verification: Auteur's typed owner intent was built, queried, and projected in a clean checkout at the recorded revision; the current owner-intent queue is empty.
+
+### Deferred or rejected alternatives
+
+- `stage:dab55c878e170a1e91a3f745` — product-design/rejected: Use a generic chat-first writing assistant. It may ask the author to confirm changes, but it would not preserve Auteur's five-layer accepted-state owners, explicit scope acceptance or the Studio-to-Project source-manifest provenance.
+  - Targets: stage:fad1131b6e63bd0127b55733
+  - Reconsider when: The owner retires the five-layer accepted-state, provenance and no-auto-accept invariants and selects a generic writing-assistant product.
+- `stage:1d117c91b43c170b26e13ce0` — product-design/deferred: Make the Python CLI and YAML/JSON/Markdown artifacts the default authoring path, with the Browser Studio and Guided Project formation as optional aids.
+  - Targets: stage:fad1131b6e63bd0127b55733
+  - Reconsider when: The owner reverses the selected Studio default after human evidence, or a target environment cannot support the local browser Studio and still needs authoring.
+- `stage:689a195fcfd79ecaadb27279` — product-design/deferred: Use explicit transfer/export between Studio and the Project, leaving the author to reconstruct scope, source choices and earlier decisions in the next workspace.
+  - Targets: stage:fad1131b6e63bd0127b55733
+  - Reconsider when: Guided Project formation adds more ceremony than continuity value for a simple project, or the author needs only a one-way direct transfer without preserved source identity.
+- `stage:f9220226236e3d1b632e05a7` — product-design/rejected: Use one continuous workspace/store that merges CanvasStore and Project authorities into a single authoring surface.
+  - Targets: stage:fad1131b6e63bd0127b55733
+  - Reconsider when: The separate stores repeatedly lose source identity or acceptance boundaries, and the owner authorizes a single store.
+- `stage:f4441711da781b1319e496d2` — product-architecture/rejected: Replace the five-layer/scoped author-owned architecture with a single generalized narrative graph/store and generalized retrieval or orchestration layer.
+  - Targets: stage:dc011d955c32f5c24e869d7f
+  - Reconsider when: Repeated cross-layer operations cannot be expressed through existing owners without duplicated contracts or lost provenance, and the owner authorizes a new semantic or runtime layer.
+- `stage:934e75047d39a85f9de78431` — product-architecture/deferred: Create a shared author-facing provenance presentation across Studio source views and Project source views rather than surface-local displays.
+  - Targets: stage:dc011d955c32f5c24e869d7f
+  - Reconsider when: Multiple Studio or Project surfaces must show the same source manifest and their labels or selected items begin to diverge.
+- `stage:d8a68d188ebc9157126dfc7d` — development-roadmap/deferred: Build complete Studio working-prose revision history and reviewable Project snapshot lineage before a current-snapshot Chapter 1 draft bridge.
+  - Targets: stage:9edf561fe172617e99cf0192
+  - Reconsider when: Author evidence shows a single current-prose snapshot loses necessary revision context or in-place refresh is required.
+- `stage:fb14da1c492404e51c3cd267` — development-roadmap/deferred: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before building the Studio working-prose to Chapter 1 bridge.
+  - Targets: stage:9edf561fe172617e99cf0192
+  - Reconsider when: The working-intent scope label blocks author decisions, the owner prioritizes native scope formalization over the Expression bridge, or the owner requires chapter-scope source-manifest support that needs expanded source-bound Chapter planning.
+- `stage:533167a282239e03939cbf78` — development-roadmap/rejected: Resolve only the stale Series tests as maintenance and make no further Studio-to-Project product change this cycle.
+  - Targets: stage:9edf561fe172617e99cf0192
+  - Reconsider when: The owner determines that no bounded Studio-to-Project product change is warranted this cycle.
+- `stage:7b7806ad3fa2790d8b211c30` — development-roadmap/rejected: Prioritize another Unified Author UI follow-on before the Studio working-prose bridge.
+  - Targets: stage:9edf561fe172617e99cf0192
+  - Reconsider when: The owner later selects a different UI priority before this roadmap is executed.
+
+### Pending owner questions
+
+No indexed pending owner question.
+
+## Historical adaptive selections
+
+### auteur-series-authority-disclosure
+
+- Record: `adaptive:2793b5fa324d2003211fdc9d`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute the bounded Auteur product repair selected by the current Forward roadmap: restore explicit provenance disclosure and the 'No narrative authority has changed' assurance in the advanced-author Series Focus and Continuity Review CLI outputs, while retaining the current author-readable wording, and add focused regression coverage. This is a real product-code repair in the existing Series formatter owner, not a docs-only or meta-continuity change. It is selected because the two Series productization tests fail on main and the MISSION and owner intent make author authority and provenance central.
+- Alternative: none
+- Consumes: stage:405461eb55e0e8a7ae9d98c5, devstate:b0bc2e539fd6cda3cc6928fc, stage:f372bac8b207c80be816752a, devstate:a83b0dbcbab7397d2baea22d, stage:e0ca8de64ae433d8c5fd416a, devstate:1297f12130ae8cb9e60a3a4b, stage:c7427633137087210f82702f, devstate:4cbf1ee5d147ed8cd063b00e, devstate:abbdcf8a66bde946475e2450, devstate:52d5d74cf9bc556abf8ecce6, intent:ca3dd1f5df4ede1bc96deddc, intent:89ff5eb70128fa5fe0f32cf7, intent:dc31397c10e1b17adeb51d6c, intent:da2a63dfee29ed2b367258ce, intent:9e7f37a6ff7dd69d4d178120, intent:c9c3016d1810acaaed2619a9
+- Reconsider when: The owner explicitly rejects the explicit provenance/authority disclosure contract, or the Series CLI formatters are replaced by another author-facing surface before construction.
+- Previous: none
+- Pinned sources:
+  - `tests/test_series_productization.py` line 171, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
+    — assert "PROVENANCE" in output
+  - `tests/test_series_productization.py` line 221, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
+    — assert "No narrative authority has changed." in default\_output
+  - `src/auteur/series/vertical_slice_formatters.py` line 387, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0`)
+    — lines.extend(\["", "SOURCE HISTORY"\])
+  - `src/auteur/series/vertical_slice_formatters.py` line 530, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0`)
+    — "No accepted story material has changed."
+  - `MISSION.md` line 18, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
+    — keeps canonical story state under the author's control.
+
+### auteur-series-authority-disclosure
+
+- Record: `adaptive:379341ba50b895425030ccd3`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute the bounded Studio-to-Project Expression bridge selected by the current Forward roadmap: add an explicit workspace action and application adapter that validate a book- or chapter-scope immutable Studio source manifest and selected scene, require the current accepted Chapter 1 plan/scene-plan draft handoff, and stage the exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path with full manifest and item provenance. The existing Keep-this-draft acceptance owner remains the only acceptance path. Reconcile the two stale Series productization tests to the owner-selected wording as maintenance; do not change the Series product copy. This is real product code, not docs-only or meta-continuity. This selection supersedes the earlier Series authority-disclosure selection after the owner confirmed the current Series wording and named the Studio-to-Project transition as the next priority. The adaptive-selection object identity is retained from that earlier selection to preserve a single supersession chain; the statement, not the identifier, states the newly selected responsibility.
+- Alternative: none
+- Consumes: stage:ec80f9a4461e1e5bdb955669, devstate:63879825b9b97081328f4b6e, stage:58c3616e26dfb1fb32dfe065, devstate:62451adecd354168ed3b27fc, stage:4e250eaebe52d9aff36310db, devstate:d3f20e6e09b3ba67fd14c378, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6, intent:0b84fabf09a5fd2cd6412603, intent:ca3dd1f5df4ede1bc96deddc, intent:89ff5eb70128fa5fe0f32cf7, intent:dc31397c10e1b17adeb51d6c, intent:da2a63dfee29ed2b367258ce, intent:9e7f37a6ff7dd69d4d178120, intent:c9c3016d1810acaaed2619a9, intent:93758270d354cb1b6e2b17d4
+- Reconsider when: The owner selects a different bounded Studio-to-Project slice, or the existing imported-draft path cannot carry the Studio manifest and item provenance without a new store or acceptance path.
+- Previous: adaptive:2793b5fa324d2003211fdc9d
+- Pinned sources:
+  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — Working prose and revision history are not yet part of this bounded handoff.
+  - `docs/design/2026-10-09-living-story-studio.md` line 463, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*Guided Project formation:\*\* begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
+  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
+  - `src/auteur/beginner/chapter_generation.py` line 150, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — Stage a source-bound import as a Working Chapter candidate for existing review.
+  - `src/auteur/beginner/application.py` line 2119, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58`)
+    — def draft\_chapter\_one(self, \*, expected\_session\_version: int, command\_id: str) -\> WorkspaceProjection:
+  - `src/auteur/beginner/literary_formalization.py` line 53, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
+    — """Immutable v1 snapshot; it records working sources and never accepts canon."""
+  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
+    — narrative authority \| accepted story material
+  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — No formatter behavior was changed here.
