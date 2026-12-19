@@ -54,6 +54,8 @@ class DraftReviewProjection:
     review_action_ready: bool = False
     creative_discoveries: list[dict[str, str]] = field(default_factory=list)
     reconciliation_available: bool = False
+    import_source: dict[str, Any] | None = None
+    planning_fingerprint: str | None = None
 
 
 @dataclass(frozen=True)
@@ -146,6 +148,38 @@ def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) 
             digest.update(path.relative_to(project_root).as_posix().encode())
             digest.update(path.read_bytes())
     return digest.hexdigest()
+
+
+def assert_imported_draft_current(
+    project_root: Path,
+    chapter_index: int,
+    draft_path: Path,
+) -> None:
+    """Refuse a staged imported draft whose source or planning context is no longer current."""
+    metadata_path = Path(draft_path).with_suffix(".meta.json")
+    if not metadata_path.is_file():
+        return
+    try:
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"invalid draft metadata for {Path(draft_path).name}") from exc
+    if not isinstance(metadata, dict):
+        raise ValueError(f"invalid draft metadata for {Path(draft_path).name}")
+    import_source = metadata.get("import_source")
+    if import_source is None:
+        return
+    if not isinstance(import_source, dict):
+        raise ValueError("draft import source metadata is invalid")
+    candidate_sha256 = hashlib.sha256(Path(draft_path).read_bytes()).hexdigest()
+    from .chapter_generation import assert_import_source_current
+
+    assert_import_source_current(project_root, import_source, candidate_sha256)
+    stored_upstream = metadata.get("upstream_fingerprint")
+    if isinstance(stored_upstream, str) and stored_upstream:
+        if stored_upstream != chapter_review_upstream_fingerprint(project_root, chapter_index):
+            raise ValueError(
+                "The story plan changed after this draft was staged; review or restage before keeping it."
+            )
 
 
 def _findings(report: Any) -> tuple[list[str], list[str]]:
@@ -295,6 +329,7 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
             except (OSError, ValueError) as exc:
                 stale = True
                 review_stale = True
+                metadata = {}
                 metadata_error = f"Invalid review metadata: {exc}"
 
     review_action_ready = bool(
@@ -400,6 +435,12 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
         review_action_ready=review_action_ready,
         creative_discoveries=discoveries,
         reconciliation_available=reconciliation_available,
+        import_source=metadata.get("import_source") if isinstance(metadata.get("import_source"), dict) else None,
+        planning_fingerprint=(
+            metadata.get("planning_fingerprint")
+            if isinstance(metadata.get("planning_fingerprint"), str)
+            else None
+        ),
     )
 
 
@@ -476,6 +517,11 @@ def accept_latest_chapter(
             if not final.is_file() or final.read_bytes() != candidate_bytes:
                 raise ValueError("The accepted chapter no longer matches this acceptance request.")
             return AcceptanceReconciliation(chapter_index, command_id, True, receipt.get("authority_result"))
+    # If the owning service completed before the process died, the matching
+    # final artifact is sufficient to reconcile without replaying acceptance.
+    reconciled = final.is_file() and final.read_bytes() == candidate_bytes
+    if not reconciled:
+        assert_imported_draft_current(project_root, chapter_index, latest)
     receipt = {
         "status": "started",
         "chapter_index": chapter_index,
@@ -485,9 +531,6 @@ def accept_latest_chapter(
     }
     _write_json_atomic(receipt_path, receipt)
 
-    # If the owning service completed before the process died, the matching
-    # final artifact is sufficient to reconcile without replaying acceptance.
-    reconciled = final.is_file() and final.read_bytes() == candidate_bytes
     if reconciled:
         result: Any = {"accepted": True, "reconciled_from_authority": True}
     else:

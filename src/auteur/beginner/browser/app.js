@@ -2832,12 +2832,46 @@
     renderReviews(projection);
     renderWorkingComposition(projection);
     renderContinuation(projection);
-    renderLiterarySource(projection.workspace && projection.workspace.literary_source);
+    renderLiterarySource(projection);
   }
 
-  function renderLiterarySource(source) {
+  function studioProseDraftReadiness(projection) {
+    var continuation = projection && projection.continuation;
+    if (!continuation) {
+      return { ready: false, reason: "Finish the accepted Chapter 1 planning before using Studio working prose." };
+    }
+    if (continuation.draft_status === "accepted") {
+      return { ready: false, reason: "Chapter 1 is already accepted; use the existing revision path." };
+    }
+    if (!continuation.chapter_plan_accepted || !continuation.scene_plans_accepted) {
+      return { ready: false, reason: "Accept the Chapter 1 plan and scene plans before using Studio working prose as a draft." };
+    }
+    if (!continuation.draft_handoff || continuation.draft_handoff.status !== "ready") {
+      return { ready: false, reason: "Prepare the Chapter 1 draft handoff first." };
+    }
+    if ((projection.available_actions || []).indexOf("seed-blueprint") >= 0) {
+      return { ready: false, reason: "Create the Blueprint from accepted story setup before staging Studio working prose." };
+    }
+    return { ready: true, reason: "" };
+  }
+
+  function studioProseDraftAction(source, sourceItem, item, projection) {
+    if (!sourceItem || sourceItem.kind !== "scene" || !String(sourceItem.content || "").trim()) return "";
+    if (source.scope !== "book") {
+      return '<p class="hint">This Studio snapshot has ' + escapeHtml(String(source.scope || "unknown")) +
+        ' scope. The Chapter 1 working-prose bridge is available only for book-scope snapshots.</p>';
+    }
+    var readiness = studioProseDraftReadiness(projection);
+    if (!readiness.ready) return '<p class="hint">' + escapeHtml(readiness.reason) + '</p>';
+    return '<button type="button" class="continue-button" data-use-studio-prose="' +
+      escapeHtml(item.item_id) + '">Use this working prose as a new Chapter 1 draft</button>' +
+      '<p class="hint">Creates a working draft only. Nothing is accepted; use the existing Keep this draft path.</p>';
+  }
+
+  function renderLiterarySource(projection) {
     var panel = $("literary-source-context");
     if (!panel) return;
+    var source = projection && projection.workspace && projection.workspace.literary_source;
     if (!source) {
       panel.hidden = true;
       return;
@@ -2864,8 +2898,34 @@
         (sourceItem.scene_intent ? '<p><strong>Scene intention:</strong> ' + escapeHtml(sourceItem.scene_intent) + '</p>' : '') +
         (sourceItem.scene_reader_experience ? '<p><strong>Reader experience:</strong> ' + escapeHtml(sourceItem.scene_reader_experience) + '</p>' : '') +
         (sourceItem.scene_premise ? '<p><strong>Scene premise:</strong> ' + escapeHtml(sourceItem.scene_premise) + '</p>' : '') +
+        studioProseDraftAction(source, sourceItem, item, projection) +
         '</details>';
     }).join("");
+    Array.prototype.forEach.call(
+      $("literary-source-items").querySelectorAll("[data-use-studio-prose]"),
+      function (button) {
+        button.addEventListener("click", function () {
+          var itemId = button.getAttribute("data-use-studio-prose");
+          if (!itemId) return;
+          button.disabled = true;
+          sendAction(
+            "use-studio-working-prose-draft",
+            { source_item_id: itemId },
+            "Staging Studio working prose"
+          ).then(function (next) {
+            if (!next) {
+              button.disabled = false;
+              return null;
+            }
+            return openChapterReview(1).then(function (review) {
+              var reviewPanel = $("post-draft-review");
+              if (reviewPanel) reviewPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+              return review;
+            });
+          });
+        });
+      }
+    );
   }
 
   function bookUpdateStatusLabel(status) {
@@ -3015,6 +3075,26 @@
     return loadPostDraftReview();
   }
 
+  function draftImportSourceHtml(importSource, planningFingerprint) {
+    if (!importSource) return "";
+    var pieces = [];
+    if (importSource.source_kind === "studio_working_prose" || importSource.manifest_sha256) {
+      pieces.push("Studio scene " + String(importSource.item_title || importSource.item_id || "unknown"));
+      if (importSource.item_id) pieces.push("Item " + String(importSource.item_id));
+      if (importSource.scope) pieces.push("Scope " + String(importSource.scope));
+      if (importSource.canvas_revision != null) pieces.push("Canvas revision " + String(importSource.canvas_revision));
+      if (importSource.manifest_sha256) pieces.push("Snapshot " + String(importSource.manifest_sha256).slice(0, 12));
+      if (importSource.item_content_sha256) pieces.push("Content " + String(importSource.item_content_sha256).slice(0, 12));
+    } else {
+      pieces.push("Imported working draft");
+      if (importSource.source_ref) pieces.push("Source " + String(importSource.source_ref));
+      if (importSource.source_sha256) pieces.push("Source SHA-256 " + String(importSource.source_sha256).slice(0, 12));
+    }
+    if (planningFingerprint) pieces.push("Planning " + String(planningFingerprint).slice(0, 12));
+    return '<p class="hint"><strong>Working draft source:</strong> ' +
+      pieces.map(escapeHtml).join(" - ") + "</p>";
+  }
+
   function renderPostDraftReview(chapter, review) {
     var panel = $("post-draft-review");
     if (!panel) return;
@@ -3032,6 +3112,16 @@
         escapeHtml(review.draft_text) +
         "</div></article>"
       );
+    }
+    if (review.import_source) {
+      evidence.push(draftImportSourceHtml(review.import_source, review.planning_fingerprint));
+      evidence.push(detailsRow(
+        "Draft provenance",
+        "<pre>" + escapeHtml(JSON.stringify({
+          import_source: review.import_source,
+          planning_fingerprint: review.planning_fingerprint || null
+        }, null, 2)) + "</pre>"
+      ));
     }
     var evidenceContainer = $("post-draft-evidence");
     evidenceContainer.dataset.draftVersion = review.draft_version == null ? "" : String(review.draft_version);

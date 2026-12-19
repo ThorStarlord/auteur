@@ -33,6 +33,7 @@ from auteur.host_agent import (
 )
 
 from .continuation import ContinuationState
+from .literary_formalization import LiterarySourceManifest
 from .persistence import _FilesystemLock
 
 
@@ -747,6 +748,71 @@ def draft_candidate_chapter(project_root, continuation, *, llm, command_id):
         return _draft_candidate_chapter_locked(
             root, continuation, llm=llm, command_id=command_id
         )
+
+
+def stage_studio_working_prose_draft(
+    project_root: Path,
+    outline: dict[str, Any],
+    *,
+    manifest: LiterarySourceManifest,
+    source_manifest_path: Path,
+    source_item_id: str,
+    planning_fingerprint: str,
+) -> Path:
+    """Stage one Studio scene's exact working prose as a Chapter 1 draft candidate.
+
+    The selected source is the Project's immutable Studio source-manifest sidecar. The
+    imported-draft path records the manifest, item, scope and planning identity; acceptance
+    remains with the existing Chapter owner and its acceptance checks.
+    """
+    root = Path(project_root).resolve()
+    if manifest.scope != "book":
+        raise ValueError("Studio working prose can be staged as a Chapter 1 draft only from a book-scope source snapshot")
+    if not isinstance(planning_fingerprint, str) or not planning_fingerprint:
+        raise ValueError("the accepted Chapter 1 planning identity is missing")
+    if not (root / "blueprint.yaml").is_file():
+        raise ValueError("create the Blueprint from accepted Story Identity before staging Studio working prose as a draft")
+    item = next((candidate for candidate in manifest.items if candidate.item_id == source_item_id), None)
+    if item is None:
+        raise ValueError("the selected Studio working prose is no longer in the source snapshot")
+    if item.canvas_item.kind != "scene":
+        raise ValueError("only a Studio scene's working prose can be staged as a Chapter 1 draft")
+    if not item.canvas_item.content.strip():
+        raise ValueError("the selected Studio working prose is empty")
+    manifest_path = Path(source_manifest_path)
+    if manifest_path.is_symlink():
+        raise ValueError("Studio source manifest must not be a symbolic link")
+    resolved_manifest = manifest_path.resolve()
+    if not resolved_manifest.is_relative_to(root) or not resolved_manifest.is_file():
+        raise FileNotFoundError("Studio source manifest is missing or outside the Project")
+    source_sha256 = hashlib.sha256(resolved_manifest.read_bytes()).hexdigest()
+    project = Project.load(root)
+    with _FilesystemLock(root / ".auteur" / "beginner" / "chapter-review.lock"):
+        project.write_outline(1, outline)
+    from .chapter_generation import stage_imported_chapter_revision
+
+    return stage_imported_chapter_revision(
+        root,
+        1,
+        item.canvas_item.content,
+        import_run_id=f"studio-{manifest.manifest_sha256[:16]}-{item.item_id}",
+        source_ref=resolved_manifest.relative_to(root).as_posix(),
+        source_sha256=source_sha256,
+        imported_content_sha256=item.content_sha256,
+        extra_import_source={
+            "source_kind": "studio_working_prose",
+            "manifest_sha256": manifest.manifest_sha256,
+            "canvas_id": manifest.canvas_id,
+            "canvas_revision": manifest.canvas_revision,
+            "scope": manifest.scope,
+            "item_id": item.item_id,
+            "item_title": item.canvas_item.title,
+            "item_kind": item.canvas_item.kind,
+            "item_content_sha256": item.content_sha256,
+            "planning_fingerprint": planning_fingerprint,
+        },
+        planning_fingerprint=planning_fingerprint,
+    )
 
 
 def accept_beginner_chapter(project_root: Path, chapter_index: int) -> Any:

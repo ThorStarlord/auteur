@@ -1376,6 +1376,12 @@ def handle_accept(
         return HandlerResult.failure(f"No drafts found in {chapter_dir}")
 
     latest = drafts[-1]
+    try:
+        from auteur.beginner.post_draft import assert_imported_draft_current
+
+        assert_imported_draft_current(project.path, chapter_index, latest)
+    except (FileNotFoundError, OSError, ValueError) as exc:
+        return HandlerResult.failure(str(exc))
     project.write_final(chapter_index, latest.read_text(encoding="utf-8"))
     final_path = chapter_dir / "final.md"
     accepted_content_sha256 = "sha256:" + hashlib.sha256(final_path.read_bytes()).hexdigest()

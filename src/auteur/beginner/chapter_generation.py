@@ -146,6 +146,8 @@ def stage_imported_chapter_revision(
     source_ref: str,
     source_sha256: str,
     imported_content_sha256: str,
+    extra_import_source: dict[str, Any] | None = None,
+    planning_fingerprint: str | None = None,
 ) -> Path:
     """Stage a source-bound import as a Working Chapter candidate for existing review."""
     root = Path(project_root).resolve()
@@ -159,6 +161,16 @@ def stage_imported_chapter_revision(
     candidate_bytes = prose.encode("utf-8")
     if hashlib.sha256(candidate_bytes).hexdigest() != imported_content_sha256:
         raise ValueError("imported candidate identity does not match its content")
+    if extra_import_source is not None and not isinstance(extra_import_source, dict):
+        raise ValueError("extra_import_source must be an object")
+    extra = dict(extra_import_source or {})
+    reserved = {"run_id", "source_ref", "source_sha256", "imported_content_sha256"}
+    if reserved.intersection(extra):
+        raise ValueError("extra import source metadata cannot replace reserved fields")
+    if planning_fingerprint is not None and (
+        not isinstance(planning_fingerprint, str) or not planning_fingerprint
+    ):
+        raise ValueError("planning_fingerprint must be a non-empty string")
 
     from .post_draft import chapter_review_upstream_fingerprint
 
@@ -183,6 +195,7 @@ def stage_imported_chapter_revision(
             "source_ref": source_ref,
             "source_sha256": source_sha256,
             "imported_content_sha256": imported_content_sha256,
+            **extra,
         }
         for metadata_path in chapter_dir.glob("draft_v*.meta.json"):
             try:
@@ -191,6 +204,8 @@ def stage_imported_chapter_revision(
                 continue
             if metadata.get("import_source") != import_source:
                 continue
+            if planning_fingerprint is not None and metadata.get("planning_fingerprint") != planning_fingerprint:
+                raise ValueError("previously promoted import has a different planning identity")
             existing = metadata_path.with_name(metadata_path.name.removesuffix(".meta.json") + ".md")
             if not existing.is_file() or hashlib.sha256(existing.read_bytes()).hexdigest() != imported_content_sha256:
                 raise RuntimeError("previously promoted import no longer matches its recorded candidate")
@@ -212,6 +227,8 @@ def stage_imported_chapter_revision(
             "candidate_sha256": imported_content_sha256,
             "upstream_fingerprint": chapter_review_upstream_fingerprint(root, chapter_index),
             "import_source": import_source,
+            **({"planning_fingerprint": planning_fingerprint}
+               if planning_fingerprint is not None else {}),
         }
         _write_json(draft_path.with_suffix(".meta.json"), metadata)
         return draft_path
