@@ -1341,6 +1341,99 @@
           "previous_state": "devstate:4a68c5cd0dd5254ce694756a"
         }
       }
+    },
+    {
+      "id": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "kind": "lifecycle_state",
+      "statement": "The book-scope Studio working-prose to Chapter 1 working draft bridge was implemented in Auteur's existing Beginner application, imported-draft staging path and Chapter acceptance path. The implementation records Studio manifest, scope, Canvas revision, item/content and planning provenance; exposes draft provenance in the review; rechecks imported-source and planning freshness before the existing Keep-this-draft acceptance; and reconciles the two owner-confirmed stale Series assertions without changing Series product output.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-studio-working-prose-chapter1-draft",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "build",
+          "standing": "observed",
+          "producer": "using-sensemaking",
+          "consumes": [
+            "adaptive:5f0b1bf04346850644ac92a1",
+            "stage:9edf561fe172617e99cf0192",
+            "stage:dc011d955c32f5c24e869d7f",
+            "stage:fad1131b6e63bd0127b55733",
+            "devstate:a9efdbbd35f150ff014d846e",
+            "devstate:304715e7b56966820a526f1c",
+            "stage:cf785b01d4830eea3b9ae8c0",
+            "devstate:21492db45cebdff435c1244f",
+            "devstate:99664843ebb0f208d5c72d91",
+            "devstate:0da058eaa760b97f3b7b1218",
+            "intent:0b84fabf09a5fd2cd6412603",
+            "devstate:914ccff6a9de09a062dc617b"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-studio-working-prose-build.md",
+              "quote": "Studio working-prose Chapter 1 bridge - build evidence (2026-12-19)",
+              "line": 1,
+              "content_sha256": "22ce9d34f6427d080a541b52b71e6b08e0fe4e7565f1c7ed5b70bb3d0dc89c2e"
+            }
+          ],
+          "effect": "Records the implemented feature and its changed code and test boundaries for verification and review.",
+          "claim_ceiling": "Implementation evidence at the branch head; not acceptance of narrative meaning, human usability, release qualification or product benefit.",
+          "previous_state": null
+        }
+      }
+    },
+    {
+      "id": "devstate:56d8702eb23df3be2ae78c83",
+      "kind": "lifecycle_state",
+      "statement": "The implemented book-scope Studio working-prose bridge passed the focused 17-test set (11 Series tests including the reconciled stale assertions, 5 new application tests and 1 served browser test), 100 related backend regression tests, 15 related served-browser regression tests, Ruff, Node syntax, repository validators and diff checks. The evidence supports the bounded build; the independent fresh-context review and optional hosted L1 validation remain the next verification gates.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-studio-working-prose-chapter1-draft",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "verification",
+          "standing": "verified",
+          "producer": "repository-semantic-steward",
+          "consumes": [
+            "adaptive:5f0b1bf04346850644ac92a1",
+            "stage:9edf561fe172617e99cf0192",
+            "stage:dc011d955c32f5c24e869d7f",
+            "stage:fad1131b6e63bd0127b55733",
+            "devstate:a9efdbbd35f150ff014d846e",
+            "devstate:304715e7b56966820a526f1c",
+            "stage:cf785b01d4830eea3b9ae8c0",
+            "devstate:21492db45cebdff435c1244f",
+            "devstate:99664843ebb0f208d5c72d91",
+            "devstate:0da058eaa760b97f3b7b1218",
+            "intent:0b84fabf09a5fd2cd6412603",
+            "devstate:914ccff6a9de09a062dc617b",
+            "devstate:1308c5cd7f26b829f8ea3fc0"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-studio-working-prose-verification.md",
+              "quote": "Studio working-prose Chapter 1 bridge - verification evidence (2026-12-19)",
+              "line": 1,
+              "content_sha256": "a2607d5efa86abe0e0049c40f8d569475f97c659c015899079bba95dd8add17f"
+            }
+          ],
+          "effect": "Records the Build to Verification transition for the selected feature and the remaining review/CI gate.",
+          "claim_ceiling": "Focused local test and static evidence at the branch head; no full-suite, hosted-CI, human-usability, creative-value or release-qualification claim.",
+          "previous_state": "devstate:1308c5cd7f26b829f8ea3fc0"
+        }
+      }
     }
   ],
   "relations": [
@@ -2278,6 +2371,292 @@
       "derivation": "authored",
       "evidence_refs": [
         "file:.sensemaking/evidence/2026-12-19-auteur-forward-fresh-context-review-3.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:cb97aa5d876b6216f7c969ea",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "adaptive:5f0b1bf04346850644ac92a1",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:5168c0dc014cd91b60fd0178",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "stage:9edf561fe172617e99cf0192",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:43aad4cdbe67b6a30cfc5f60",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "stage:dc011d955c32f5c24e869d7f",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:26d6b4bbae6fc78fdac6d6b2",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "stage:fad1131b6e63bd0127b55733",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:4ba79498663633cc93302d7f",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:a9efdbbd35f150ff014d846e",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:6050791437247232d1ea3679",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:304715e7b56966820a526f1c",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:5b9732c8276fe06f3a9e8139",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "stage:cf785b01d4830eea3b9ae8c0",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:f19019d979b0ba419786b33a",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:21492db45cebdff435c1244f",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:3640a8a1c229e036921ca4d1",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:99664843ebb0f208d5c72d91",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:d41fc77fafc601e2fad6b324",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:0da058eaa760b97f3b7b1218",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:6af6644b7d82d21d635df55a",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:e2d9b3fbc391826a5228e1f7",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "references",
+      "object": "devstate:914ccff6a9de09a062dc617b",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-build.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:762f491477090ff012835a0f",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "adaptive:5f0b1bf04346850644ac92a1",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:552080b09a31f3c0dcd83235",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "stage:9edf561fe172617e99cf0192",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:0001a12067842927f6f8ca7a",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "stage:dc011d955c32f5c24e869d7f",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:998836d7ab77368fce09d384",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "stage:fad1131b6e63bd0127b55733",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:c4b7962378b4ca894451915f",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:a9efdbbd35f150ff014d846e",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:7da683884f1400a0c059f756",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:304715e7b56966820a526f1c",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:fd5a99890676582b1c3bffd8",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "stage:cf785b01d4830eea3b9ae8c0",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:0964660440b66164555125db",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:21492db45cebdff435c1244f",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:93bde355cddb952e7727d08a",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:99664843ebb0f208d5c72d91",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:ec66752b62858b1ae5a32715",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:0da058eaa760b97f3b7b1218",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:0d5c7a3ed6db8dd5b129cc73",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:45e08468daec6738493829ef",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:914ccff6a9de09a062dc617b",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:f4d52988e83463cbf4010960",
+      "subject": "devstate:56d8702eb23df3be2ae78c83",
+      "predicate": "references",
+      "object": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:4decc667a3c5aaa36e2b498d",
+      "subject": "devstate:1308c5cd7f26b829f8ea3fc0",
+      "predicate": "transitions_to",
+      "object": "devstate:56d8702eb23df3be2ae78c83",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification.md:line:1"
       ]
     }
   ]
