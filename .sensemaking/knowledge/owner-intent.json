@@ -462,6 +462,38 @@
           "ratification_question": null
         }
       }
+    },
+    {
+      "id": "intent:0b84fabf09a5fd2cd6412603",
+      "kind": "decision",
+      "statement": "The owner selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority for Cycle 2.",
+      "epistemic_status": "declared",
+      "authority_kind": "owner",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:11",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:11"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "series-wording-and-next-product-priority",
+          "record_type": "owner_intent",
+          "role": "commitment",
+          "standing": "direct_owner_statement",
+          "producer": "owner-intent-reconstruction",
+          "consumes": [],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md",
+              "quote": "Keep wording; update tests; next work = Studio-to-Project transition (Recommended)",
+              "line": 11,
+              "content_sha256": "7e59574a2a1df50a917eb3153348bff50dee338b2bbc44752bdb2ddff66ba995"
+            }
+          ],
+          "owner_attribution": "Owner selected this option in response to the fresh-context review's Owner Confirmation item in this session on 2026-12-19; the selected option is reproduced in the cited evidence file.",
+          "ratification_question": null,
+          "revises": null
+        }
+      }
     }
   ],
   "relations": []

@@ -435,6 +435,56 @@
           "previous_state": null
         }
       }
+    },
+    {
+      "id": "devstate:0da058eaa760b97f3b7b1218",
+      "kind": "lifecycle_state",
+      "statement": "Auteur's 14 MISSION-derived owner-intent records remain consistent with the mission and current product. The independent fresh-context review found that the earlier forward chain omitted the owner-merged Series vocabulary decision; the owner then directly selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority. Those direct statements are now recorded as current owner intent. Stage 1 is retained as the starting input; no Owner Confirmation item remains open.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-owner-intent-recheck",
+          "record_type": "developmental_state",
+          "dimension": "evidence",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "repository-semantic-steward",
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md",
+              "quote": "Follow the review: reconcile the stale tests as maintenance, then make a bounded slice of the owner-authored next responsibility (connecting Studio working material to Project Identity, Structure, Chapter and Expression owners with explicit scope and acceptance) the real product work for Cycle 2.",
+              "line": 15,
+              "content_sha256": "7e59574a2a1df50a917eb3153348bff50dee338b2bbc44752bdb2ddff66ba995"
+            }
+          ],
+          "consumes": [
+            "intent:0b84fabf09a5fd2cd6412603",
+            "intent:2ea02b1c0314e0da80ba20b8",
+            "intent:3831e98eeb28af46015dabc7",
+            "intent:61c7c2017a10c2517e730d0e",
+            "intent:7a43eec9d79f0241382d01ab",
+            "intent:89ff5eb70128fa5fe0f32cf7",
+            "intent:93758270d354cb1b6e2b17d4",
+            "intent:9e7f37a6ff7dd69d4d178120",
+            "intent:add64fce261ba4203aa70ba7",
+            "intent:c7c2ace31487d3ff3162c7f6",
+            "intent:c9c3016d1810acaaed2619a9",
+            "intent:ca3dd1f5df4ede1bc96deddc",
+            "intent:da2a63dfee29ed2b367258ce",
+            "intent:dc31397c10e1b17adeb51d6c",
+            "intent:e0d84214c2a7ae0000215012",
+            "devstate:52d5d74cf9bc556abf8ecce6"
+          ],
+          "effect": "Records the owner resolution, the stale-test maintenance decision and the next product priority; retains Stage 1 as current intent.",
+          "claim_ceiling": "Owner-statement and continuity re-check at this revision; not new product authority beyond the cited owner selection, qualification or permission to alter mission invariants.",
+          "previous_state": "devstate:abbdcf8a66bde946475e2450"
+        }
+      }
     }
   ],
   "relations": [
@@ -819,6 +869,193 @@
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:tests/test_series_productization.py:line:171",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:src/auteur/series/vertical_slice_formatters.py:line:530",
         "git:1aea7da2f2af6c3115f53f356480c927f0a47ade:docs/product/auteur-product-convergence-roadmap.md:line:11"
+      ]
+    },
+    {
+      "id": "continuity-edge:d6315954b5da866eabe6d6c9",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:372d588f5274dd72bfd16f29",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:2ea02b1c0314e0da80ba20b8",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:c5739770d92b749521c2caac",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:3831e98eeb28af46015dabc7",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:341efe380b2998e39c6e6d55",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:61c7c2017a10c2517e730d0e",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:e6935b413df5fb8b4a0f8b4f",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:7a43eec9d79f0241382d01ab",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:bdf2d5103b75ab00619b88b9",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:89ff5eb70128fa5fe0f32cf7",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:451ce551c62be898ebde6d35",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:93758270d354cb1b6e2b17d4",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:442f199cd66ddb756e62a708",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:9e7f37a6ff7dd69d4d178120",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:e81462ff7950ebea8ef507cd",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:add64fce261ba4203aa70ba7",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:b6cd33d4c4a082bb79733f3d",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:c7c2ace31487d3ff3162c7f6",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:c40e47a5c57e2cc7b3cd9598",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:c9c3016d1810acaaed2619a9",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:24af9dc2cbc2c343f84a00f1",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:ca3dd1f5df4ede1bc96deddc",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:fa6a8d88b3a3a5eaa0397b66",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:da2a63dfee29ed2b367258ce",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:89965bba0b81a2e1362c816d",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:dc31397c10e1b17adeb51d6c",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:303c68141a2fdecc800642b8",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "intent:e0d84214c2a7ae0000215012",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:54e313b62291b4958b7482f8",
+      "subject": "devstate:0da058eaa760b97f3b7b1218",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
+      ]
+    },
+    {
+      "id": "continuity-edge:cead173c5361e05a75b11ca6",
+      "subject": "devstate:abbdcf8a66bde946475e2450",
+      "predicate": "transitions_to",
+      "object": "devstate:0da058eaa760b97f3b7b1218",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md:line:15"
       ]
     }
   ]
