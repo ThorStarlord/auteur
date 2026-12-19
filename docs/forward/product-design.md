@@ -18,37 +18,47 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-product-design
 
-- Record: `stage:e0ca8de64ae433d8c5fd416a`
+- Record: `stage:4e250eaebe52d9aff36310db`
 - Forward stage: product-design; standing: **active**
-- Statement: The intended experience is a single, inspectable creative loop over Auteur's existing narrative owners. A creator can begin from a Story Vision or rough idea, work through Story Lenses and a provisional Narrative Architecture, move into prose from a scene in the local Browser Studio or use the Python CLI and YAML/JSON/Markdown artifacts, inspect source-backed explanations and provenance, and return to the same writing task without losing the working document or confusing working material with accepted story. Accepted identity, plans and prose become canonical only through explicit author actions with provenance and no hidden mutation. The experience also holds for changed cases: a read-only preview or failed save that must not silently change the active writing task; a changed or unavailable source; a pending owner decision; a rejected or returned creative choice; a fresh browser session that re-enters the durable working document; and advanced-author Series Focus/Continuity Review read-only views that must explicitly disclose provenance and that no narrative authority has changed.
-- Effect: Defines the target author/agent experience, ordinary and changed cases, authority/provenance obligations and the Series CLI disclosure expectation for the next adequacy assessment.
+- Statement: The owner-selected Guided Project formation remains the author experience for moving exploratory Studio work into a Project: the author explicitly continues selected Studio source, chooses the intended scope, inspects the source-bound working Project and its provenance, resolves representational gaps through the existing composition and promotion owners, and enters the native Identity, Structure, Chapter and Expression lifecycle without pretending the source is already accepted. The current design focus is the missing Expression bridge within that transition: a selected Studio working-prose scene should be able to enter a new Chapter 1 working draft through the existing Chapter owner and its Keep-this-draft acceptance path, with exact source-manifest, scope, Canvas revision, item identity and content-hash provenance. Creating or copying the draft does not accept it; the author retains acceptance authority. The design covers changed cases including a stale or unavailable source, changed upstream planning, an unsupported scope or item, a failed write, fresh-process resumption, and retention of earlier drafts. This pass does not design native scope configuration, complete working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff or the broader Unified Author UI.
+- Effect: Defines the author experience and bounded Expression bridge for the next adequacy assessment, including ordinary and changed cases and explicit provenance and acceptance obligations.
 - Claim ceiling: Design choice at this revision; not an implementation, adequacy, human-usability, creative-effect or owner-ratification claim.
-- Consumes: stage:c7427633137087210f82702f, devstate:4cbf1ee5d147ed8cd063b00e
+- Previous state: stage:e0ca8de64ae433d8c5fd416a
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f
 - Pinned sources:
-  - `docs/product/auteur-unified-author-experience-architecture.md` line 112, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `2ebee84fc24acdd4fac20a5bd886fc800f3ede00c8d861d0f532676f46c493fd`)
-    — The author decides the story. Auteur manages the machinery required to realize, remember, and revise those decisions.
+  - `docs/design/2026-10-09-living-story-studio.md` line 463, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*Guided Project formation:\*\* begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
+  - `docs/design/2026-10-09-living-story-studio.md` line 480, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — A handoff creates working state only. Creating a Project, copying prose, proposing an Identity/Structure, or selecting a source does not accept narrative meaning.
+  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — Working prose and revision history are not yet part of this bounded handoff.
+  - `docs/design/2026-10-09-living-story-studio.md` line 456, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — Progressive Literary Formalization lets an author develop exploratory Studio work into sustained Project, Identity, Structure, Chapter, Scene, Realization, Expression, Book and Series work without reconstructing its source or prematurely accepting its meaning.
   - `docs/design/2026-10-09-living-story-studio.md` line 13, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
     — A writer can reach prose directly from a scene.
-  - `docs/design/2026-10-09-living-story-studio.md` line 51, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — The paused origin never stores prose, story authority, task history or source links.
-  - `docs/design/2026-10-09-living-story-studio.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Graph-first Studio is the \*\*selected target default\*\*
-  - `tests/test_beginner_studio_return_to_writing_browser.py` line 182, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `045e1b457b3bb33c083f7f64eddc649624066c2e75aecdb7c6bbf1dd6a20b296`)
-    — def test\_inspecting\_a\_connected\_item\_pauses\_writing\_and\_return\_restores\_exact\_position
-  - `tests/test_series_productization.py` line 171, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
-    — assert "PROVENANCE" in output
-  - `tests/test_series_productization.py` line 221, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
-    — assert "No narrative authority has changed." in default\_output
-  - `docs/narrative-architecture.md` line 70, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `e26ede0e81906f958994e5850769b25e4429bda06d24d771878958a2952f2387`)
-    — Author-declared identity contracts and plans are canonical when explicitly
+  - `docs/product/auteur-unified-author-experience-architecture.md` line 112, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `2ebee84fc24acdd4fac20a5bd886fc800f3ede00c8d861d0f532676f46c493fd`)
+    — The author decides the story. Auteur manages the machinery required to realize, remember, and revise those decisions.
+  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
+  - `tests/test_literary_formalization.py` line 35, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `750a7b2cdb647dc6f0c4db813553d12550f40a0c9c26ecf9a9463a7b4de043ef`)
+    — def test\_formalization\_manifest\_preserves\_selected\_working\_sources\_and\_scope():
+  - `tests/test_beginner_studio_integrated_creative_architecture_browser.py` line 433, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `7bafef32aadeb34c052da249d62978b6e33f27d078da2780512a6eb712a39843`)
+    — def test\_studio\_material\_forms\_a\_source\_bound\_working\_project\_and\_resumes(tmp\_path, browser):
+  - `MISSION.md` line 48, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
+    — explicit author action. No request may add an auto-accept mode.
+  - `MISSION.md` line 18, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
+    — keeps canonical story state under the author's control.
 
 ## Consumed records and context
 
@@ -169,6 +179,15 @@ the rendering does not include its own enclosing commit ID.
 - Owner attribution: Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.
 - Consumes: none
 
+### series-wording-and-next-product-priority
+
+- Record: `intent:0b84fabf09a5fd2cd6412603`
+- Owner intent; standing: **direct\_owner\_statement**
+- Statement: The owner selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority for Cycle 2.
+- Role: commitment
+- Owner attribution: Owner selected this option in response to the fresh-context review's Owner Confirmation item in this session on 2026-12-19; the selected option is reproduced in the cited evidence file.
+- Consumes: none
+
 ### whole-story-first
 
 - Record: `intent:93758270d354cb1b6e2b17d4`
@@ -180,30 +199,33 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-product-definition
 
-- Record: `stage:c7427633137087210f82702f`
+- Record: `stage:cf785b01d4830eea3b9ae8c0`
 - Forward stage: product-definition; standing: **active**
 - Statement: Auteur serves creators undertaking sustained long-form and long-series narrative development. It is a local-first, author-agent narrative compiler: deterministic code owns schemas, project files, validation, persistence, provenance and retry rails; the active coding agent is the preferred generation backend, with optional provider adapters for standalone use. Creative beginners use guided authoring with progressive disclosure; advanced authors retain full inspectable control through the Python CLI and YAML/JSON/Markdown artifacts. The current owner-authorized direction is an integrated local narrative atelier extending the original toolkit; the whole-story structure engine remains primary and chapter drafting follows. Auteur is not an auto-accepting author, cloud or multi-author service, auto-publishing platform, native desktop GUI, payment or subscription service, or scraper/importer of third-party story content.
 - Effect: Establishes the served beneficiaries, domain, real product boundary, authority and out-of-scope constraints, and current owner-authorized development direction for design.
 - Claim ceiling: Source-grounded product definition at this revision; not a new product thesis, market or qualification claim, or permission to change mission invariants.
-- Consumes: intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:abbdcf8a66bde946475e2450, devstate:52d5d74cf9bc556abf8ecce6
+- Previous state: stage:c7427633137087210f82702f
+- Consumes: intent:0b84fabf09a5fd2cd6412603, intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6
 
 ### auteur-owner-intent-recheck
 
-- Record: `devstate:abbdcf8a66bde946475e2450`
+- Record: `devstate:0da058eaa760b97f3b7b1218`
 - Developmental state (evidence; review); standing: **reviewed**
-- Statement: Auteur's 14 current owner-intent records and MISSION.md were cross-checked against the current CLI, Browser Studio, five-layer narrative architecture and owner-authorized product-convergence direction at main 1aea7da2. The current product extends the mission's narrative toolkit and browser visualization into an integrated local authoring atelier without contradicting the recorded out-of-scope boundaries or the structure-first and author-authority invariants. No genuine MISSION/actual-behavior contradiction was found; Stage 1 is retained as the starting input and no Owner Confirmation item is raised.
-- Effect: Records the Stage 1 re-check and permits the Forward chain to proceed from the existing owner intent.
-- Claim ceiling: Source-grounded continuity re-check at this revision; not a new owner intent, general qualification, human-usability claim or permission to alter product identity.
-- Consumes: intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:52d5d74cf9bc556abf8ecce6
+- Statement: Auteur's 14 MISSION-derived owner-intent records remain consistent with the mission and current product. The independent fresh-context review found that the earlier forward chain omitted the owner-merged Series vocabulary decision; the owner then directly selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority. Those direct statements are now recorded as current owner intent. Stage 1 is retained as the starting input; no Owner Confirmation item remains open.
+- Effect: Records the owner resolution, the stale-test maintenance decision and the next product priority; retains Stage 1 as current intent.
+- Claim ceiling: Owner-statement and continuity re-check at this revision; not new product authority beyond the cited owner selection, qualification or permission to alter mission invariants.
+- Previous state: devstate:abbdcf8a66bde946475e2450
+- Consumes: intent:0b84fabf09a5fd2cd6412603, intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:52d5d74cf9bc556abf8ecce6
 
 ### auteur-product-definition-established
 
-- Record: `devstate:4cbf1ee5d147ed8cd063b00e`
+- Record: `devstate:21492db45cebdff435c1244f`
 - Developmental state (capability; review); standing: **reviewed**
 - Statement: The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.
 - Effect: Carries the product definition into design and preserves the central product boundary.
 - Claim ceiling: Definition-stage state at this revision; not new authority, qualification or benefit claim.
-- Consumes: stage:c7427633137087210f82702f
+- Previous state: devstate:4cbf1ee5d147ed8cd063b00e
+- Consumes: stage:cf785b01d4830eea3b9ae8c0
 
 ### semantic-continuity
 
@@ -219,44 +241,55 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-product-design-adequacy
 
-- Record: `devstate:1297f12130ae8cb9e60a3a4b`
+- Record: `devstate:d3f20e6e09b3ba67fd14c378`
 - Developmental state (adequacy; review); standing: **reviewed**
-- Statement: The design is adequate for the current bounded authoring path and for the next product repair: the five-layer narrative architecture, explicit acceptance owners, local CLI, Browser Studio, and the Explore→Write→Investigate→Return Studio slice exist and have focused browser coverage. It is not yet fully realized across every author-facing Series output: the Series Focus and Continuity Review CLI formatters currently emit 'SOURCE HISTORY' and 'No accepted story material has changed.' while the Series contract tests expect the explicit provenance heading and 'No narrative authority has changed.'; two tests fail on main. The design is not adequate evidence for full unified-author-UI completion, Investigation Notebooks, Relationship Navigator, multi-task navigation, human usability or creative effectiveness.
-- Effect: Identifies the specific authority/provenance disclosure gap in the Series CLI and keeps the larger unified-author-UI and human-value claims unassessed.
-- Claim ceiling: Bounded design adequacy at the inspected main revision; no product-wide, human-usability, creative-quality or release-qualification claim.
-- Consumes: stage:e0ca8de64ae433d8c5fd416a
+- Statement: The design is adequate for the existing Guided Project formation path and for the next bounded Expression bridge. Current code already carries selected Studio source, scope and optional applied Architecture into an immutable Project manifest; exposes them in the beginner workspace; supports source-grounded Identity, Structure, Outline and Chapter planning; and uses existing explicit acceptance owners. Focused formalization and browser tests cover that path. The design is not yet fully realized for Expression: the current code has no Studio working-prose adapter into the existing source-bound imported-draft path, and the design records that working prose and revision history are not yet part of this bounded handoff. The two failing Series productization tests are stale expectations from the owner-merged vocabulary pass, not a design defect; the owner has directed their test-only reconciliation as maintenance. The design does not establish native scope configuration, full working-prose revision history, snapshot lineage, later-Chapter working-prose handoff, full Unified Author UI completion, human usability or creative effectiveness.
+- Effect: Identifies the missing Studio working-prose adapter into the existing Expression path and records the stale Series test classification.
+- Claim ceiling: Bounded design adequacy at the inspected main revision; no full transition, human-usability, creative-quality or release-qualification claim.
+- Previous state: devstate:1297f12130ae8cb9e60a3a4b
+- Consumes: stage:4e250eaebe52d9aff36310db
 - Pinned sources:
-  - `tests/test_series_productization.py` line 171, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
-    — assert "PROVENANCE" in output
-  - `tests/test_series_productization.py` line 221, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
-    — assert "No narrative authority has changed." in default\_output
-  - `src/auteur/series/vertical_slice_formatters.py` line 387, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0`)
-    — lines.extend(\["", "SOURCE HISTORY"\])
-  - `src/auteur/series/vertical_slice_formatters.py` line 530, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0`)
-    — "No accepted story material has changed."
-  - `tests/test_beginner_studio_return_to_writing_browser.py` line 182, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `045e1b457b3bb33c083f7f64eddc649624066c2e75aecdb7c6bbf1dd6a20b296`)
-    — def test\_inspecting\_a\_connected\_item\_pauses\_writing\_and\_return\_restores\_exact\_position
-  - `docs/design/2026-10-09-living-story-studio.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Graph-first Studio is the \*\*selected target default\*\*
+    — Working prose and revision history are not yet part of this bounded handoff.
+  - `docs/design/2026-10-09-living-story-studio.md` line 463, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*Guided Project formation:\*\* begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
+  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
+  - `src/auteur/beginner/literary_formalization.py` line 1, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
+    — """Source-bound working material carried from Studio into a Beginner Project."""
+  - `tests/test_literary_formalization.py` line 35, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `750a7b2cdb647dc6f0c4db813553d12550f40a0c9c26ecf9a9463a7b4de043ef`)
+    — def test\_formalization\_manifest\_preserves\_selected\_working\_sources\_and\_scope():
+  - `tests/test_beginner_studio_integrated_creative_architecture_browser.py` line 433, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `7bafef32aadeb34c052da249d62978b6e33f27d078da2780512a6eb712a39843`)
+    — def test\_studio\_material\_forms\_a\_source\_bound\_working\_project\_and\_resumes(tmp\_path, browser):
+  - `src/auteur/beginner/chapter_generation.py` line 150, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
+    — Stage a source-bound import as a Working Chapter candidate for existing review.
+  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
+    — narrative authority \| accepted story material
+  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
+    — No formatter behavior was changed here.
 
 ## Deferred or rejected alternatives
 
 ### auteur-design-chat-first
 
-- Record: `stage:3291b949671a9dfe51015f82`
+- Record: `stage:875bc275709ad08becd936f8`
 - Forward stage: product-design; standing: **rejected**
-- Statement: Make Auteur a generic chat/document writing assistant where model suggestions can become working story material without explicit accepted-state ownership, provenance boundaries or author acceptance.
-- Effect: Would lower ceremony but conflict with author authority and accepted-state ownership.
+- Statement: Use a generic chat-first writing assistant. It may ask the author to confirm changes, but it would not preserve Auteur's five-layer accepted-state owners, explicit scope acceptance or the Studio-to-Project source-manifest provenance.
+- Effect: Would lower ceremony but conflict with the accepted-state, provenance and author-authority boundary.
 - Claim ceiling: Rejected alternative; conflicts with owner intent.
-- Alternative to: stage:e0ca8de64ae433d8c5fd416a
-- Reconsider when: The owner retires the narrative-authority, provenance and no-auto-accept invariants and selects a generic writing-assistant product.
-- Consumes: stage:e0ca8de64ae433d8c5fd416a, stage:c7427633137087210f82702f, devstate:4cbf1ee5d147ed8cd063b00e
+- Previous state: stage:3291b949671a9dfe51015f82
+- Alternative to: stage:4e250eaebe52d9aff36310db
+- Reconsider when: The owner retires the five-layer accepted-state, provenance and no-auto-accept invariants and selects a generic writing-assistant product.
+- Consumes: stage:4e250eaebe52d9aff36310db, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f
 - Pinned sources:
   - `MISSION.md` line 18, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
@@ -267,18 +300,49 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-design-cli-first
 
-- Record: `stage:a60d32580a65d56a896dd4fe`
+- Record: `stage:5281fb37d5e6e90a738b0c2c`
 - Forward stage: product-design; standing: **deferred**
-- Statement: Make the Python CLI and YAML/JSON/Markdown artifacts the default authoring path, with the Browser Studio as an optional aid rather than the selected target default.
-- Effect: Would keep advanced inspectability but make guided browser discovery optional rather than the default author experience.
+- Statement: Make the Python CLI and YAML/JSON/Markdown artifacts the default authoring path, with the Browser Studio and Guided Project formation as optional aids.
+- Effect: Would keep advanced inspectability but make guided Studio discovery optional rather than the selected default author experience.
 - Claim ceiling: Deferred alternative; not the active product design.
-- Alternative to: stage:e0ca8de64ae433d8c5fd416a
+- Previous state: stage:a60d32580a65d56a896dd4fe
+- Alternative to: stage:4e250eaebe52d9aff36310db
 - Reconsider when: The owner reverses the selected Studio default after human evidence, or a target environment cannot support the local browser Studio and still needs authoring.
-- Consumes: stage:e0ca8de64ae433d8c5fd416a, stage:c7427633137087210f82702f, devstate:4cbf1ee5d147ed8cd063b00e
+- Consumes: stage:4e250eaebe52d9aff36310db, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f
 - Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Graph-first Studio is the \*\*selected target default\*\*
   - `README.md` line 5, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `61d2504f8018cd2dc4046b9945be813dfbc1e01a928fc0e38e4b692803b955b9`)
     — The Python CLI and YAML/JSON/Markdown artifacts remain the transparent engineering and advanced-author surface.
+  - `docs/design/2026-10-09-living-story-studio.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — Graph-first Studio is the \*\*selected target default\*\*
+
+### auteur-design-explicit-transfer
+
+- Record: `stage:b82ba62d63f380bcc632d7e6`
+- Forward stage: product-design; standing: **deferred**
+- Statement: Use explicit transfer/export between Studio and the Project, leaving the author to reconstruct scope, source choices and earlier decisions in the next workspace.
+- Effect: Would preserve a simpler transfer surface but leave the central continuity work with the author.
+- Claim ceiling: Deferred alternative; not the active product design.
+- Alternative to: stage:4e250eaebe52d9aff36310db
+- Reconsider when: Guided Project formation adds more ceremony than continuity value for a simple project, or the author needs only a one-way direct transfer without preserved source identity.
+- Consumes: stage:4e250eaebe52d9aff36310db, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f
+- Pinned sources:
+  - `docs/design/2026-10-09-living-story-studio.md` line 462, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*Explicit transfer/export:\*\* keeps the source visible, but asks authors to reconstruct scope, source choices and earlier decisions in the next workspace. This leaves the central continuity problem with the author.
+
+### auteur-design-one-workspace
+
+- Record: `stage:e4e3343df17b51912b98d174`
+- Forward stage: product-design; standing: **rejected**
+- Statement: Use one continuous workspace/store that merges CanvasStore and Project authorities into a single authoring surface.
+- Effect: Would make transitions seamless but risk collapsing the exploratory and accepted-state authorities.
+- Claim ceiling: Rejected alternative; not the active product design.
+- Alternative to: stage:4e250eaebe52d9aff36310db
+- Reconsider when: The separate stores repeatedly lose source identity or acceptance boundaries, and the owner authorizes a single store.
+- Consumes: stage:4e250eaebe52d9aff36310db, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f
+- Pinned sources:
+  - `docs/design/2026-10-09-living-story-studio.md` line 464, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
+    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
+    — \*\*One continuous workspace/store:\*\* can make transitions visually seamless, but risks collapsing CanvasStore and Project authorities or introducing a second canon. It is broader than this product gap requires.

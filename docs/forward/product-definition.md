@@ -18,12 +18,13 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-product-definition
 
-- Record: `stage:c7427633137087210f82702f`
+- Record: `stage:cf785b01d4830eea3b9ae8c0`
 - Forward stage: product-definition; standing: **active**
 - Statement: Auteur serves creators undertaking sustained long-form and long-series narrative development. It is a local-first, author-agent narrative compiler: deterministic code owns schemas, project files, validation, persistence, provenance and retry rails; the active coding agent is the preferred generation backend, with optional provider adapters for standalone use. Creative beginners use guided authoring with progressive disclosure; advanced authors retain full inspectable control through the Python CLI and YAML/JSON/Markdown artifacts. The current owner-authorized direction is an integrated local narrative atelier extending the original toolkit; the whole-story structure engine remains primary and chapter drafting follows. Auteur is not an auto-accepting author, cloud or multi-author service, auto-publishing platform, native desktop GUI, payment or subscription service, or scraper/importer of third-party story content.
 - Effect: Establishes the served beneficiaries, domain, real product boundary, authority and out-of-scope constraints, and current owner-authorized development direction for design.
 - Claim ceiling: Source-grounded product definition at this revision; not a new product thesis, market or qualification claim, or permission to change mission invariants.
-- Consumes: intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:abbdcf8a66bde946475e2450, devstate:52d5d74cf9bc556abf8ecce6
+- Previous state: stage:c7427633137087210f82702f
+- Consumes: intent:0b84fabf09a5fd2cd6412603, intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6
 - Pinned sources:
   - `MISSION.md` line 9, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
@@ -178,6 +179,15 @@ the rendering does not include its own enclosing commit ID.
 - Owner attribution: Auteur repository mission record; recorded authority assertion, not independently authenticated human evidence.
 - Consumes: none
 
+### series-wording-and-next-product-priority
+
+- Record: `intent:0b84fabf09a5fd2cd6412603`
+- Owner intent; standing: **direct\_owner\_statement**
+- Statement: The owner selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority for Cycle 2.
+- Role: commitment
+- Owner attribution: Owner selected this option in response to the fresh-context review's Owner Confirmation item in this session on 2026-12-19; the selected option is reproduced in the cited evidence file.
+- Consumes: none
+
 ### whole-story-first
 
 - Record: `intent:93758270d354cb1b6e2b17d4`
@@ -189,12 +199,13 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-owner-intent-recheck
 
-- Record: `devstate:abbdcf8a66bde946475e2450`
+- Record: `devstate:0da058eaa760b97f3b7b1218`
 - Developmental state (evidence; review); standing: **reviewed**
-- Statement: Auteur's 14 current owner-intent records and MISSION.md were cross-checked against the current CLI, Browser Studio, five-layer narrative architecture and owner-authorized product-convergence direction at main 1aea7da2. The current product extends the mission's narrative toolkit and browser visualization into an integrated local authoring atelier without contradicting the recorded out-of-scope boundaries or the structure-first and author-authority invariants. No genuine MISSION/actual-behavior contradiction was found; Stage 1 is retained as the starting input and no Owner Confirmation item is raised.
-- Effect: Records the Stage 1 re-check and permits the Forward chain to proceed from the existing owner intent.
-- Claim ceiling: Source-grounded continuity re-check at this revision; not a new owner intent, general qualification, human-usability claim or permission to alter product identity.
-- Consumes: intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:52d5d74cf9bc556abf8ecce6
+- Statement: Auteur's 14 MISSION-derived owner-intent records remain consistent with the mission and current product. The independent fresh-context review found that the earlier forward chain omitted the owner-merged Series vocabulary decision; the owner then directly selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority. Those direct statements are now recorded as current owner intent. Stage 1 is retained as the starting input; no Owner Confirmation item remains open.
+- Effect: Records the owner resolution, the stale-test maintenance decision and the next product priority; retains Stage 1 as current intent.
+- Claim ceiling: Owner-statement and continuity re-check at this revision; not new product authority beyond the cited owner selection, qualification or permission to alter mission invariants.
+- Previous state: devstate:abbdcf8a66bde946475e2450
+- Consumes: intent:0b84fabf09a5fd2cd6412603, intent:2ea02b1c0314e0da80ba20b8, intent:3831e98eeb28af46015dabc7, intent:61c7c2017a10c2517e730d0e, intent:7a43eec9d79f0241382d01ab, intent:89ff5eb70128fa5fe0f32cf7, intent:93758270d354cb1b6e2b17d4, intent:9e7f37a6ff7dd69d4d178120, intent:add64fce261ba4203aa70ba7, intent:c7c2ace31487d3ff3162c7f6, intent:c9c3016d1810acaaed2619a9, intent:ca3dd1f5df4ede1bc96deddc, intent:da2a63dfee29ed2b367258ce, intent:dc31397c10e1b17adeb51d6c, intent:e0d84214c2a7ae0000215012, devstate:52d5d74cf9bc556abf8ecce6
 
 ### semantic-continuity
 
@@ -210,12 +221,13 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-product-definition-established
 
-- Record: `devstate:4cbf1ee5d147ed8cd063b00e`
+- Record: `devstate:21492db45cebdff435c1244f`
 - Developmental state (capability; review); standing: **reviewed**
 - Statement: The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.
 - Effect: Carries the product definition into design and preserves the central product boundary.
 - Claim ceiling: Definition-stage state at this revision; not new authority, qualification or benefit claim.
-- Consumes: stage:c7427633137087210f82702f
+- Previous state: devstate:4cbf1ee5d147ed8cd063b00e
+- Consumes: stage:cf785b01d4830eea3b9ae8c0
 - Pinned sources:
   - `MISSION.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)

@@ -196,6 +196,20 @@ the rendering does not include its own enclosing commit ID.
     (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
     — Realized creative value is\\nthe objective.
 
+### series-wording-and-next-product-priority
+
+- Record: `intent:0b84fabf09a5fd2cd6412603`
+- Role: commitment; standing: **direct\_owner\_statement**
+- Statement: The owner selected the current plain Series wording, directed the two stale tests to be reconciled as maintenance, and named the Studio-to-Project transition as the next product priority for Cycle 2.
+- Owner attribution: Owner selected this option in response to the fresh-context review's Owner Confirmation item in this session on 2026-12-19; the selected option is reproduced in the cited evidence file.
+- Producer: owner-intent-reconstruction
+- Revises: none
+- Consumes: none
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-19-owner-confirmation-series-wording-and-next-work.md` line 11, immutable file at target revision
+    (SHA-256: `7e59574a2a1df50a917eb3153348bff50dee338b2bbc44752bdb2ddff66ba995`)
+    — Keep wording; update tests; next work = Studio-to-Project transition (Recommended)
+
 ### whole-story-first
 
 - Record: `intent:93758270d354cb1b6e2b17d4`
