@@ -1581,6 +1581,44 @@
           "previous_state": "devstate:530fa267fa99867b535b35db"
         }
       }
+    },
+    {
+      "id": "devstate:a44f5cc207f884f993ba8dc9",
+      "kind": "lifecycle_state",
+      "statement": "The repaired Studio working-prose bridge has passed the second independent fresh-context review with no remaining High or Medium code or product-boundary defect. The malformed-metadata contract file passes 21 tests total, including six malformed-metadata cases; the earlier '21 malformed-metadata tests' wording is corrected. The optional hosted L1 run must use PR base 667572b7, will include two known pre-existing baseline failures, and will skip the new browser test without Playwright; it is to be run and reported, not treated as a green gate. Under the known-baseline-failure policy the PR can merge after that report; a green run would require a separate authorized maintenance change.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-studio-working-prose-chapter1-draft",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "verification",
+          "standing": "verified",
+          "producer": "repository-semantic-steward",
+          "consumes": [
+            "devstate:594850aca831ae9a66ed1092",
+            "adaptive:5f0b1bf04346850644ac92a1",
+            "devstate:914ccff6a9de09a062dc617b",
+            "intent:0b84fabf09a5fd2cd6412603"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md",
+              "quote": "Studio working-prose bridge - verification wording correction (2026-12-19)",
+              "line": 1,
+              "content_sha256": "327ee8cd39410926aec42e99f9e4161a5dab7b051a1c963febc85ea606663c51"
+            }
+          ],
+          "effect": "Reaffirms the reviewed verification and corrects the malformed-metadata count and hosted-L1 disposition.",
+          "claim_ceiling": "Focused local tests and independent review at the repaired head; hosted L1 is not yet run and is expected to show two pre-existing baseline failures; no green-CI, human-usability, creative-value or release-qualification claim.",
+          "previous_state": "devstate:a94b561515d8beb0431e1569"
+        }
+      }
     }
   ],
   "relations": [
@@ -2958,6 +2996,61 @@
       "derivation": "authored",
       "evidence_refs": [
         "file:.sensemaking/evidence/2026-12-19-auteur-cycle2-repair-review.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:50443b07106ae24642d168ae",
+      "subject": "devstate:a44f5cc207f884f993ba8dc9",
+      "predicate": "references",
+      "object": "devstate:594850aca831ae9a66ed1092",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:49e22f763d424506cb1e4005",
+      "subject": "devstate:a44f5cc207f884f993ba8dc9",
+      "predicate": "references",
+      "object": "adaptive:5f0b1bf04346850644ac92a1",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:9a8d0ccb594145f13f46d852",
+      "subject": "devstate:a44f5cc207f884f993ba8dc9",
+      "predicate": "references",
+      "object": "devstate:914ccff6a9de09a062dc617b",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:7eff13267edc21dbef15615f",
+      "subject": "devstate:a44f5cc207f884f993ba8dc9",
+      "predicate": "references",
+      "object": "intent:0b84fabf09a5fd2cd6412603",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:ef0da1e5aac74529ad4c09fa",
+      "subject": "devstate:a94b561515d8beb0431e1569",
+      "predicate": "transitions_to",
+      "object": "devstate:a44f5cc207f884f993ba8dc9",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
       ]
     }
   ]
