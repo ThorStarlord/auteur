@@ -76,11 +76,11 @@ For every decision fork: the chosen option, then every option that was set aside
 
 **Deferred (kept open): Auteur definition agent atelier**
 
-- **What it is:** Auteur is primarily an agent-led narrative atelier: the author and their coding agent explore and write in the Studio, and the compiler stages act as a background consistency service.
+- **What it is:** Auteur becomes a Studio-first atelier: the author and their coding agent explore and write in the Studio first, and the compiler stages become a background consistency service. This inverts the current structure-first order, where the whole-story structure engine leads and drafting follows.
 - **What it would give you:** Would put Studio exploration first and make the compiler a backend.
 - **Current standing:** Deferred alternative; not the active product definition.
 - **Fit with owner intent:** It fits the owner's authorized atelier direction but strains the ratified rule that the whole-story structure engine comes first.
-- **How this definition differs (identity, beneficiary or boundary):** It changes product identity from a narrative compiler to a creative workspace, with the same beneficiaries.
+- **How this definition differs (identity, beneficiary or boundary):** It changes product identity by inverting the order: Studio exploration leads and the compiler follows, where today the structure engine leads; the beneficiaries stay the same.
 - **Verified codebase prerequisites and risks:** The Studio store, Canvas and Studio-to-Project bridge exist, but acceptance authority lives in the compiler owners, so this would demote existing owners.
 - **Why it lost:** It lost because the owner already absorbed its useful part as the atelier direction, and nothing recorded shows the structure-first order costs authors value.
 - **Revisit when:** Author evidence shows most realized value is created in Studio and the compiler stages are routinely skipped or felt as ceremony, and the owner chooses to reorder structure-first.
@@ -255,12 +255,12 @@ For every decision fork: the chosen option, then every option that was set aside
 
 **Chosen: carry out construction or verification work (target: construction)**
 
-- **Reasoning:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- **Reasoning:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
 - **What it does:** Moves Cycle 3 from owner question to construction of the later-Chapter Studio handoff.
 - **Other dispositions considered:** advance to the next Forward stage; stop and ask the owner; reopen a previously deferred option; go back and revise an earlier stage. The selection record states why none of them is warranted now.
 - **Revisit when:** The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
 
-<sub>Traceable record: `adaptive:ed5a817b3624e39d32050364` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:a81771c53b02bffe0a57fdfd` (identity only; read the text above).</sub>
 
 ## 3. Final development roadmap (Stage 5)
 
@@ -286,7 +286,7 @@ For every decision fork: the chosen option, then every option that was set aside
 
 ### The #1 recommendation right now
 
-- **Recommendation:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- **Recommendation:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
 - **Why it serves owner intent:** The owner chose this path directly and kept the real-author journey as the next step, which matches the recorded Studio-to-Project priority.
 - **How it advances the Product Definition:** Sustained long-form work is the Product Definition's core; a Studio bridge that stops at Chapter 1 cannot carry a Book.
 - **What the codebase requires first, and the risks:** Per-Chapter planning already plans any Chapter and the imported-draft owner accepts any Chapter index; two explicit Chapter 1 gates remain to be replaced with Chapter N plan freshness checks.
@@ -295,7 +295,7 @@ For every decision fork: the chosen option, then every option that was set aside
 
 Approve it, or redirect by choosing any path in section 2.
 
-<sub>Traceable record: `adaptive:ed5a817b3624e39d32050364` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:a81771c53b02bffe0a57fdfd` (identity only; read the text above).</sub>
 
 ## 4. Independent critic objections and owner choice points
 
@@ -304,6 +304,7 @@ Approve it, or redirect by choosing any path in section 2.
 - The second independent Cycle 2 fresh-context review found the repair substantively sound, with no remaining High or Medium code or product-boundary defect. It confirmed the malformed-metadata regression is fixed, the shared import-source/planning guard covers both Keep-this-draft and direct CLI acceptance, crash reconciliation is preserved and tested, and the idempotency evidence is corrected and covered. It found two Low accuracy items: the '21 malformed-metadata tests' wording counts all 21 tests in the contract file rather than the six malformed-metadata parameters, and the original build evidence still contains superseded wording. It also confirmed the optional L1 job cannot be green on this base because it includes two known pre-existing baseline failures; the run must use PR base 667572b7 and report them honestly. PR 2 is mergeable under the known-baseline-failure policy once this review is recorded and that hosted run is reported. _Limit:_ Independent review at the repaired head; not semantic truth, implementation authority, release qualification or a green-CI claim. Two pre-existing L1 failures remain reported.
 - The third independent fresh-context review found the chain substantively sound and ready for PR 1 merge after normal verification, conditional on two record-accuracy corrections: recording this third review state and removing the unsupported 'owner-selected' attribution from the current rejected UI follow-on alternative. Both are now applied. No new plain-language Owner Confirmation is required; the book-scope narrowing is within the owner's selected bounded Studio-to-Project option. The reviewer verified all three corrections from review 2, the owner and adaptive history, the accepted Chapter 1 outline write, pins, contexts, projections and focused tests. Non-blocking precision notes remain about the import-source sub-record wording, recognized source organization for book scope, the first review's blocked/hypothetical standing, and the absence of an extra commit pin for 9e393e09. _Limit:_ Independent review of the chain at the reviewed revision; the two required corrections are now applied; not semantic truth, implementation authority or product release qualification.
 - The implementation aligns with the design for the bounded book-scope Studio-to-Project Expression bridge, but the existing imported-draft path needs the bounded extension the design and roadmap require. CanvasStore and Project state remain separate; literary\_formalization persists the immutable source manifest and validates its hashes; the Beginner application owns Project creation and the Chapter 1 drafting handoff; the existing imported-draft path stages a source-bound Working Chapter candidate; and the existing review/acceptance owners retain approval. Current draft metadata records only four import-source fields and no planning fingerprint, DraftReviewProjection exposes no import provenance, and acceptance does not currently recheck import freshness. The slice must add Studio provenance and planning identity to the existing metadata, surface it in the review/workspace, and recheck source and current planning/upstream freshness in the existing acceptance path. Chapter-scope source manifests are not supported by current source-bound outline/Chapter planning and are outside this slice. The missing piece is a bounded adapter and extension, not a new architecture layer. The Series test failures are stale vocabulary expectations, not an alignment defect. Native scope configuration, full revision history, snapshot lineage, later-Chapter handoff, human usability and release qualification remain unassessed. _Limit:_ Source-inspected code and focused-test alignment at this revision; no human value, release qualification or semantic truth claim.
+- Fresh-context review of the Stage 2 divergence and Cycle 3 path records: sound with findings, Owner Confirmation not required. Code claims were confirmed in source. The producer restated the Studio-first atelier candidate and added the owner's conditions and full build scope to the construction selection. _Limit:_ One read-only fresh-context review; not approval, owner ratification or semantic truth.
 
 ### Claims that remain unproven
 

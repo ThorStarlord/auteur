@@ -243,11 +243,12 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-definition-agent-atelier
 
-- Record: `stage:9fef1d50f6a16fb976bae514`
+- Record: `stage:82e900594836f30e54ef08ec`
 - Forward stage: product-definition; standing: **deferred**
-- Statement: Auteur is primarily an agent-led narrative atelier: the author and their coding agent explore and write in the Studio, and the compiler stages act as a background consistency service.
+- Statement: Auteur becomes a Studio-first atelier: the author and their coding agent explore and write in the Studio first, and the compiler stages become a background consistency service. This inverts the current structure-first order, where the whole-story structure engine leads and drafting follows.
 - Effect: Would put Studio exploration first and make the compiler a backend.
 - Claim ceiling: Deferred alternative; not the active product definition.
+- Previous state: stage:9fef1d50f6a16fb976bae514
 - Alternative to: stage:cf785b01d4830eea3b9ae8c0
 - Reconsider when: Author evidence shows most realized value is created in Studio and the compiler stages are routinely skipped or felt as ceremony, and the owner chooses to reorder structure-first.
 - Consumes: stage:cf785b01d4830eea3b9ae8c0
@@ -255,6 +256,9 @@ the rendering does not include its own enclosing commit ID.
   - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 35, immutable file at target revision
     (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
     — - \*\*P1 Agent-led narrative atelier (identity shift).\*\*
+  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 17, immutable file at target revision
+    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
+    — restated as a Studio-first atelier that inverts structure-first.
 
 ### auteur-definition-agent-narrative-substrate
 

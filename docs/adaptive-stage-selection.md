@@ -16,13 +16,13 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-cycle3-selection
 
-- Record: `adaptive:ed5a817b3624e39d32050364`
+- Record: `adaptive:a81771c53b02bffe0a57fdfd`
 - Disposition: **execute**; target: **construction**; standing: **selected**
-- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
 - Alternative: none
 - Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
 - Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
-- Previous: adaptive:a27096cca2bf5d41c0d3e1d6
+- Previous: adaptive:ed5a817b3624e39d32050364
 - Pinned sources:
   - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
     (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
@@ -30,6 +30,12 @@ the rendering does not include its own enclosing commit ID.
   - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
     (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
     — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 9, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner conditions for C: keep the Chapter 1 and stale-source acceptance guards intact,
+  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 19, immutable file at target revision
+    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
+    — 3. Low: the build scope must name both Chapter 1 refusals and the book-scope precondition.
 
 ## Selection inputs
 
@@ -52,11 +58,12 @@ the rendering does not include its own enclosing commit ID.
 - `devstate:21492db45cebdff435c1244f` — capability/reviewed at review: The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.
 - `devstate:a9efdbbd35f150ff014d846e` — adequacy/reviewed at review: The design is adequate for the next bounded book-scope Expression bridge, defined to include the imported-draft provenance and acceptance extension below. Current code already carries selected Studio source, scope and optional applied Architecture into an immutable Project manifest; exposes them in the beginner workspace; supports source-grounded Identity, Structure, Outline and Chapter planning for a book-scope manifest with recognized source organization; and uses existing explicit acceptance owners. Focused formalization and browser tests cover that path. The design is not yet fully realized for Expression: the current code has no Studio working-prose adapter into the existing source-bound imported-draft path, and the design records that working prose and revision history are not yet part of this bounded handoff. The existing imported-draft path records only run\_id, source\_ref, source\_sha256 and imported\_content\_sha256, omits a planning fingerprint, exposes no import provenance in DraftReviewProjection, and acceptance does not currently recheck import freshness; the slice must extend those existing boundaries rather than claim they already support Studio provenance. Current source-bound Outline and Chapter planning also supports only book-scope manifests; chapter-scope is a larger future expansion. The two failing Series productization tests are stale expectations from the owner-merged vocabulary pass, not a design defect; the owner has directed their test-only reconciliation as maintenance. The design does not establish native scope configuration, full working-prose revision history, snapshot lineage, later-Chapter working-prose handoff, full Unified Author UI completion, human usability or creative effectiveness.
 - `devstate:a44f5cc207f884f993ba8dc9` — capability/verified at verification: The repaired Studio working-prose bridge has passed the second independent fresh-context review with no remaining High or Medium code or product-boundary defect. The malformed-metadata contract file passes 21 tests total, including six malformed-metadata cases; the earlier '21 malformed-metadata tests' wording is corrected. The optional hosted L1 run must use PR base 667572b7, will include two known pre-existing baseline failures, and will skip the new browser test without Playwright; it is to be run and reported, not treated as a green gate. Under the known-baseline-failure policy the PR can merge after that report; a green run would require a separate authorized maintenance change.
+- `devstate:ed59fc8b2b97d230abf9f7ac` — evidence/reviewed at review: Fresh-context review of the Stage 2 divergence and Cycle 3 path records: sound with findings, Owner Confirmation not required. Code claims were confirmed in source. The producer restated the Studio-first atelier candidate and added the owner's conditions and full build scope to the construction selection.
 - `devstate:52d5d74cf9bc556abf8ecce6` — capability/verified at verification: Auteur's typed owner intent was built, queried, and projected in a clean checkout at the recorded revision; the current owner-intent queue is empty.
 
 ### Deferred or rejected alternatives
 
-- `stage:9fef1d50f6a16fb976bae514` — product-definition/deferred: Auteur is primarily an agent-led narrative atelier: the author and their coding agent explore and write in the Studio, and the compiler stages act as a background consistency service.
+- `stage:82e900594836f30e54ef08ec` — product-definition/deferred: Auteur becomes a Studio-first atelier: the author and their coding agent explore and write in the Studio first, and the compiler stages become a background consistency service. This inverts the current structure-first order, where the whole-story structure engine leads and drafting follows.
   - Targets: stage:cf785b01d4830eea3b9ae8c0
   - Reconsider when: Author evidence shows most realized value is created in Studio and the compiler stages are routinely skipped or felt as ceremony, and the owner chooses to reorder structure-first.
 - `stage:cb05b1e3d697b00c8780cb45` — product-definition/rejected: Auteur is agent-facing narrative state infrastructure: deterministic schemas, validation and provenance that any coding agent drives, with no author-facing UI ambition.
@@ -121,6 +128,23 @@ No indexed pending owner question.
   - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 55, immutable file at target revision
     (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
     — Convergence: keep the current definition. None of the candidates is materially
+
+### auteur-cycle3-selection
+
+- Record: `adaptive:ed5a817b3624e39d32050364`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- Alternative: none
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
+- Previous: adaptive:a27096cca2bf5d41c0d3e1d6
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
 
 ### auteur-series-authority-disclosure
 
