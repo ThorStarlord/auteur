@@ -77,6 +77,14 @@ claim ceiling, exact consumed IDs and previous_state where a state changed.
 Use the Steward's proposal/index lifecycle and preserve the single controller.
 Neither a review finding nor inferred intent is owner ratification.
 
+As the Forward Stage 2 owner, challenge the first definition extracted from
+`MISSION.md`, `README` or existing docs. Invoke `divergent-exploration` for two
+or three candidates that differ in identity, beneficiary or boundary. Judge them
+against Owner Intent and pinned code. Persist the losers with a `rationale` and
+`reconsider_when`, and send an identity-shifting winner to the owner before
+merge. See "Stage 2: challenge the first definition" in the `using-sensemaking`
+Forward sequence reference.
+
 ## Developed practice
 
 When an inventory or existing expertise does not explain the consequential

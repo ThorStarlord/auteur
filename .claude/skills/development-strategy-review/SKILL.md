@@ -82,6 +82,24 @@ final response. If roadmap priority changed without a prior explicit owner
 selection, present the options before merging. The full rule is in the
 `using-sensemaking` Forward sequence reference, "Owner decision brief".
 
+When you propose next development paths, do not recycle leftover backlog items:
+
+1. **Diverge.** Invoke `divergent-exploration` to widen the path set. Challenge
+   the current framing, remove a hidden prerequisite, or put a different
+   user-value lever first.
+2. **Ground every path.** For each path, write the four `rationale` parts:
+   how it advances or strains Owner Intent and the active Product Definition
+   (and Design/Architecture constraints), the prerequisites and risks verified
+   in code you pin, and why it wins or lost with an observable reopening
+   condition.
+3. **Commit to a #1 recommendation.** Argue why one path is strongest now,
+   then give the owner the full comparison to approve or redirect. A two-line
+   pros/cons menu or "you pick" is not a recommendation.
+
+Persist non-selected paths as deferred `development-roadmap` alternatives. Put
+the recommendation's rationale on the Stage 5 record or the current Adaptive
+selection.
+
 ## Developed practice
 
 When a changed premise requires constructing or reconstructing a trajectory,

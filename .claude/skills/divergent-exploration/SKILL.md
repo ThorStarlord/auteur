@@ -109,3 +109,11 @@ relevant source when available; disclose what you could not inspect.
 ## Continuing an idea
 
 When prior ideas could change the result, use [generative continuity](../using-sensemaking/references/generative-continuity.md) with recipient `divergent-exploration`. Try changing the assumption shared by recovered contributions. Return new expressions with their parent differences. Leave recording and selection to separately authorized activity. No idea quota or extra write authority follows.
+
+## Forward recipients
+
+At Forward Stage 2 the foothold is the first extracted Product Definition. Return
+two or three candidates that differ in identity, beneficiary or boundary. For
+next-path work at Stage 5 or Adaptive selection, return paths that change the
+framing, remove a prerequisite or put another user-value lever first. The
+recipient Skill evaluates and records them; this Skill does not select.

@@ -190,6 +190,10 @@ The Skill Set is built and has been exercised prospectively; the owner's next
 milestone is real product/feature validation on `Auteur`. Selecting a
 disposition authorizes no implementation and claims no benefit.
 
+Stage 2 invokes `divergent-exploration` against the first extracted Product
+Definition. Proposed next paths carry a grounded `rationale` per path and an
+argued #1 recommendation, not a thin menu.
+
 **Owner Decision & Roadmap Brief.** When a Forward run, a Stage 5 roadmap update
 or a major Adaptive pivot completes, regenerate `docs/owner-decision-brief.md`
 with `semantic owner-brief-render` and pass `--check` at the committed revision.

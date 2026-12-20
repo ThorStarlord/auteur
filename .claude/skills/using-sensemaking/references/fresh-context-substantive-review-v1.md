@@ -99,6 +99,11 @@ These checks are necessary, not sufficient.
    more authority than its records? Identify competing trackers and implement a
    single authority with thin pointers where the owner has authorized that
    correction.
+6. **Divergence depth.** Did Stage 2 compare two or three genuinely distinct
+   definitions (identity, beneficiary or boundary), or adopt the first
+   extraction? Do next-path recommendations carry a grounded rationale for
+   every path and an argued #1 recommendation, or a thin menu? Check that each
+   `prerequisites` claim matches the cited code.
 
 ## Pre-merge product boundary
 

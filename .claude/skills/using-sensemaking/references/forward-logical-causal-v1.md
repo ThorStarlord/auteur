@@ -66,10 +66,43 @@ developmental state and remediate or surface findings rather than rewriting
 history. A producer cannot be the sole reviewer; a same-context pass is
 provisional only.
 
+## Stage 2: challenge the first definition
+
+Do not adopt the first Product Definition you extract from `MISSION.md`,
+`README` or existing docs. Invoke `divergent-exploration` with that extraction as
+its foothold. Develop two or three genuinely distinct candidate definitions, each
+differing in product identity, target beneficiary or core operating boundary;
+wording variants and strawmen do not count. Evaluate each candidate against the
+current Owner Intent records and against real code that you pin as sources. Then
+converge on one active definition, and persist each non-selected candidate as a
+deferred or rejected `product-definition` record with an observable
+`reconsider_when` and a `rationale`. New Stage 2 alternatives without a
+rationale are refused at preparation.
+
+If the exploration finds a materially better definition that would shift the
+current product identity, do not lock it on `main`. Present the full comparison
+and rationale for Owner Confirmation under the
+[pre-merge product boundary](fresh-context-substantive-review-v1.md#pre-merge-product-boundary).
+
+## Rationale field
+
+`forward_stage` and `adaptive_selection` records may carry an optional
+`rationale` object. When present, all four parts are required as plain sentences:
+
+- `intent_fit`: how the option advances or strains current Owner Intent.
+- `definition_fit`: how it advances or strains the active Product Definition.
+  For a Stage 2 candidate, how it differs in identity, beneficiary or boundary.
+- `prerequisites`: the codebase prerequisites, dependencies and risks, verified
+  against code you cite in `sources`, not guessed.
+- `comparison`: for the chosen option, why it wins. For a non-selected option,
+  why it lost; its `reconsider_when` names what reopens it.
+
+Packs written before the field existed remain valid, and the owner brief marks
+their missing reasoning as a gap.
+
 ## Targeted divergence
 
 Before converging Product Design, Product Architecture or Development Roadmap,
-and Product Definition only when identity or scope is genuinely contested,
 compare the strong ordinary or simpler conception with the materially different
 live alternatives that could change the choice. Do not manufacture a fixed
 number of alternatives or a strawman. Converge on one active choice per stage.
@@ -114,7 +147,8 @@ sensemaking-skills semantic owner-brief-render --db "$DB" --repository "$ID" \
   --target-ref "$NEW_REF" --output docs/owner-decision-brief.md --check
 ```
 
-It has four sections: upstream stage choices (Stages 1-4), all explored options
+It shows the rationale of every option that has one, a Stage 2 divergence check,
+and the reasoned #1 recommendation. It has four sections: upstream stage choices (Stages 1-4), all explored options
 with what each gives, why the chosen option wins and when to revisit, the Stage 5
 roadmap with non-goals and real-world evidence, and critic objections with
 Keep / Swap Option / Adjust Priority choice points. When a Forward run or a

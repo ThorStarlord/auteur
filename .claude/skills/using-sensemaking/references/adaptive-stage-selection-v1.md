@@ -75,6 +75,17 @@ selection that changes product direction uses the existing
 record that review as a separate source-pinned `developmental_state` consuming
 the selection record, and do not claim review without a separate reviewer.
 
+## Reasoned recommendation
+
+A selection is the controller's #1 recommendation. Before recording it, use
+`divergent-exploration` to consider the dispositions and development paths that
+could plausibly be better, including ones that challenge the current framing.
+Give the selection a `rationale` (see the Forward sequence reference, "Rationale
+field") that ties it to Owner Intent, the Product Definition and code you
+verified, and says why it beats the paths considered. Persist the materially
+different paths as deferred `development-roadmap` alternatives with their own
+rationale. The owner brief presents the recommendation with the full comparison.
+
 ## Record and projection
 
 Persist the selection as a source-pinned `adaptive_selection` record in
