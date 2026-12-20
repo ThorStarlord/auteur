@@ -18,65 +18,23 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-development-roadmap
 
-- Record: `stage:9edf561fe172617e99cf0192`
+- Record: `stage:34b4763ea2c70cbcdb3a9b19`
 - Forward stage: development-roadmap; standing: **active**
-- Statement: The next bounded product work is the book-scope Studio working-prose to Chapter 1 Expression bridge. Following the owner's direct next-priority decision, add an explicit workspace action that lets an author choose a selected scene from a book-scope immutable Studio source manifest and stage its exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path, after the accepted Chapter 1 plan/scene-plan draft handoff is current; write the accepted Chapter 1 outline through the existing continuation-to-outline and Project.write\_outline path. Extend the existing imported-draft metadata with Studio manifest, scope, Canvas revision, item ID/title/kind/content hash and planning identity; surface that provenance in the draft review/workspace; and recheck import-source and current planning/upstream freshness in the existing acceptance path so the Keep-this-draft owner refuses a stale source or planning context. Keep earlier drafts and accepted state unchanged; the existing Keep-this-draft acceptance owner remains the only acceptance path. The two stale Series productization tests are owner-confirmed maintenance and should be updated to the current owner-selected wording. Verify the new adapter, source-manifest and scope refusal cases, provenance display, acceptance freshness refusal, existing imported-draft review/acceptance, browser action and stale-test reconciliation. After that, reassess. Chapter-scope source-manifest support, native scope configuration, full working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff, the broader Unified Author UI and human or creative qualification remain open; chapter-scope support would require expanding source-bound Chapter planning.
-- Effect: Sets the next bounded book-scope product repair, including the existing imported-draft provenance/acceptance extension and evidence-based reassessment order.
-- Claim ceiling: Roadmap proposal at this revision; no implementation authority by itself, no calendar or qualification claim, and later UI follow-ons remain owner or ticket-gated.
-- Previous state: stage:ec80f9a4461e1e5bdb955669
-- Consumes: stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:a9efdbbd35f150ff014d846e, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6
+- Statement: The next bounded product work is to continue the Book from Studio: generalize the book-scope Studio working-prose bridge from Chapter 1 to the next planned Chapter. An author with an accepted Chapter N plan from the existing per-Chapter planning owner can choose a scene from the current book-scope Studio source snapshot and stage its exact prose as a Chapter N working draft through the existing imported-draft owner, with the same Studio provenance, planning identity and acceptance freshness checks used for Chapter 1. Earlier accepted Chapters stay unchanged and the existing Keep-this-draft owner remains the only acceptance path. After that, run a real-author Studio to Chapter 2 journey to gather creative-value evidence, then reassess native scope, working-prose history and non-Book sources.
+- Effect: Sets later-Chapter Studio handoff as the next bounded product slice, followed by real-author journey evidence and reassessment.
+- Claim ceiling: Roadmap recommendation at this revision awaiting owner confirmation; no implementation authority by itself, no calendar, human-usability or creative-value claim.
+- Previous state: stage:9edf561fe172617e99cf0192
+- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:a9efdbbd35f150ff014d846e, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6, devstate:a44f5cc207f884f993ba8dc9, intent:0b84fabf09a5fd2cd6412603
 - Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Working prose and revision history are not yet part of this bounded handoff.
-  - `docs/design/2026-10-09-living-story-studio.md` line 463, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — \*\*Guided Project formation:\*\* begins from the existing Studio-to-Beginner Vision handoff, then lets the author choose scope and source material, inspect a source-bound working Project proposal, resolve representational gaps through the existing composition and promotion owners, and enter the existing native lifecycle. This preserves the separation between exploration and accepted narrative state while reducing manual reconstruction.
-  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
-    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
-  - `src/auteur/beginner/chapter_generation.py` line 150, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — Stage a source-bound import as a Working Chapter candidate for existing review.
-  - `src/auteur/beginner/chapter_generation.py` line 140, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — def stage\_imported\_chapter\_revision(
-  - `src/auteur/beginner/chapter_generation.py` line 112, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — def assert\_import\_source\_current(
-  - `src/auteur/beginner/chapter_generation.py` line 181, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — import\_source = \{\\n            "run\_id": import\_run\_id,\\n            "source\_ref": source\_ref,\\n            "source\_sha256": source\_sha256,\\n            "imported\_content\_sha256": imported\_content\_sha256,\\n        \}
-  - `src/auteur/beginner/application.py` line 2119, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c5960731cfeb0955840c941aea06b1d001215452e1429a6015e48ec7f7fcef58`)
-    — def draft\_chapter\_one(self, \*, expected\_session\_version: int, command\_id: str) -\> WorkspaceProjection:
-  - `src/auteur/project.py` line 128, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003`)
-    — def write\_draft(
-  - `src/auteur/project.py` line 123, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c6d742b3accf83712fb4e989de0cfc099bd2806957350410b8c0ad3f13930003`)
-    — def write\_outline(
-  - `src/auteur/beginner/drafting.py` line 89, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `19c3f426bd029c77362788fe78ae368b99d0c0792e1fbf8d8321e35301e0090f`)
-    — def outline\_from\_accepted\_continuation(continuation: ContinuationState) -\> dict\[str, Any\]:
-  - `src/auteur/beginner/post_draft.py` line 35, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87`)
-    — class DraftReviewProjection:
-  - `src/auteur/beginner/post_draft.py` line 438, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `fefcf391a3af66687efbfab0476c4118944ca82d1fea4f95ef89fdefb9eeeb87`)
-    — def accept\_latest\_chapter(
-  - `src/auteur/beginner/literary_formalization.py` line 125, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
-    — if manifest.scope \!= "book":
-  - `src/auteur/beginner/continuation_workflow.py` line 103, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `864f0acc4417bc5406d67d97aabd29fb507c55a1c0a4d33f4841687c7d676a10`)
-    — the selected manuscript has no supported source organization for a native Outline; the source is preserved
-  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
-    — narrative authority \| accepted story material
-  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
-    — No formatter behavior was changed here.
+  - `src/auteur/beginner/application.py` line 2187, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
+    — Studio working prose staging currently supports Chapter 1 only.
+  - `src/auteur/beginner/chapter_planning.py` line 130, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `c95e0fc3a0bba48c9c7f328d018cfa0a067dc34454fbbae1e325b60fe4dca4c0`)
+    — Return the selected working Studio division for this Chapter, if present.
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 62, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — \*\*C. Continue the Book from Studio (later-Chapter handoff) - \#1.\*\*
 
 ## Consumed records and context
 
@@ -265,6 +223,26 @@ the rendering does not include its own enclosing commit ID.
 - Previous state: devstate:62451adecd354168ed3b27fc
 - Consumes: stage:dc011d955c32f5c24e869d7f
 
+### auteur-cycle2-fresh-context-review
+
+- Record: `devstate:594850aca831ae9a66ed1092`
+- Developmental state (evidence; review); standing: **reviewed**
+- Statement: The second independent Cycle 2 fresh-context review found the repair substantively sound, with no remaining High or Medium code or product-boundary defect. It confirmed the malformed-metadata regression is fixed, the shared import-source/planning guard covers both Keep-this-draft and direct CLI acceptance, crash reconciliation is preserved and tested, and the idempotency evidence is corrected and covered. It found two Low accuracy items: the '21 malformed-metadata tests' wording counts all 21 tests in the contract file rather than the six malformed-metadata parameters, and the original build evidence still contains superseded wording. It also confirmed the optional L1 job cannot be green on this base because it includes two known pre-existing baseline failures; the run must use PR base 667572b7 and report them honestly. PR 2 is mergeable under the known-baseline-failure policy once this review is recorded and that hosted run is reported.
+- Effect: Closes the post-repair review gate as reviewed and records the known-baseline L1 disposition and minor accuracy corrections.
+- Claim ceiling: Independent review at the repaired head; not semantic truth, implementation authority, release qualification or a green-CI claim. Two pre-existing L1 failures remain reported.
+- Previous state: devstate:530fa267fa99867b535b35db
+- Consumes: adaptive:41e3385811954b8e507ca69c, devstate:a94b561515d8beb0431e1569
+
+### auteur-forward-fresh-context-review
+
+- Record: `devstate:914ccff6a9de09a062dc617b`
+- Developmental state (evidence; review); standing: **reviewed**
+- Statement: The third independent fresh-context review found the chain substantively sound and ready for PR 1 merge after normal verification, conditional on two record-accuracy corrections: recording this third review state and removing the unsupported 'owner-selected' attribution from the current rejected UI follow-on alternative. Both are now applied. No new plain-language Owner Confirmation is required; the book-scope narrowing is within the owner's selected bounded Studio-to-Project option. The reviewer verified all three corrections from review 2, the owner and adaptive history, the accepted Chapter 1 outline write, pins, contexts, projections and focused tests. Non-blocking precision notes remain about the import-source sub-record wording, recognized source organization for book scope, the first review's blocked/hypothetical standing, and the absence of an extra commit pin for 9e393e09.
+- Effect: Closes the PR 1 fresh-context review gate after applying the two required record-accuracy corrections.
+- Claim ceiling: Independent review of the chain at the reviewed revision; the two required corrections are now applied; not semantic truth, implementation authority or product release qualification.
+- Previous state: devstate:4a68c5cd0dd5254ce694756a
+- Consumes: stage:9edf561fe172617e99cf0192, adaptive:5f0b1bf04346850644ac92a1
+
 ### auteur-owner-intent-recheck
 
 - Record: `devstate:0da058eaa760b97f3b7b1218`
@@ -285,6 +263,16 @@ the rendering does not include its own enclosing commit ID.
 - Previous state: devstate:4cbf1ee5d147ed8cd063b00e
 - Consumes: stage:cf785b01d4830eea3b9ae8c0
 
+### auteur-studio-working-prose-chapter1-draft
+
+- Record: `devstate:a44f5cc207f884f993ba8dc9`
+- Developmental state (capability; verification); standing: **verified**
+- Statement: The repaired Studio working-prose bridge has passed the second independent fresh-context review with no remaining High or Medium code or product-boundary defect. The malformed-metadata contract file passes 21 tests total, including six malformed-metadata cases; the earlier '21 malformed-metadata tests' wording is corrected. The optional hosted L1 run must use PR base 667572b7, will include two known pre-existing baseline failures, and will skip the new browser test without Playwright; it is to be run and reported, not treated as a green gate. Under the known-baseline-failure policy the PR can merge after that report; a green run would require a separate authorized maintenance change.
+- Effect: Reaffirms the reviewed verification and corrects the malformed-metadata count and hosted-L1 disposition.
+- Claim ceiling: Focused local tests and independent review at the repaired head; hosted L1 is not yet run and is expected to show two pre-existing baseline failures; no green-CI, human-usability, creative-value or release-qualification claim.
+- Previous state: devstate:a94b561515d8beb0431e1569
+- Consumes: devstate:594850aca831ae9a66ed1092, adaptive:5f0b1bf04346850644ac92a1, devstate:914ccff6a9de09a062dc617b, intent:0b84fabf09a5fd2cd6412603
+
 ### semantic-continuity
 
 - Record: `devstate:52d5d74cf9bc556abf8ecce6`
@@ -297,138 +285,112 @@ the rendering does not include its own enclosing commit ID.
 
 ## Linked developmental records
 
-### auteur-development-roadmap-established
-
-- Record: `devstate:99664843ebb0f208d5c72d91`
-- Developmental state (capability; review); standing: **reviewed**
-- Statement: The Auteur Forward roadmap is established for the bounded book-scope Studio working-prose to Chapter 1 Expression bridge, including the existing imported-draft provenance/review/acceptance extension and the owner-directed stale-test maintenance. The larger Studio-to-Project transition, chapter-scope source-manifest planning, native scope configuration, full revision history, snapshot lineage and later-Chapter handoff remain open.
-- Effect: Carries the book-scope roadmap and its provenance/acceptance obligations into the typed continuity state for Cycle 2 and later sessions.
-- Claim ceiling: Roadmap state at this revision; no implementation authorization, calendar commitment, human-value or qualification claim.
-- Previous state: devstate:63879825b9b97081328f4b6e
-- Consumes: stage:9edf561fe172617e99cf0192
-- Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Working prose and revision history are not yet part of this bounded handoff.
-  - `STATUS.md` line 132, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
-    — resolve the author-controlled Studio-to-Project transition through existing Identity, Structure, Chapter and Expression owners, keeping scope choice and acceptance explicit.
-  - `src/auteur/beginner/chapter_generation.py` line 150, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — Stage a source-bound import as a Working Chapter candidate for existing review.
-  - `src/auteur/beginner/chapter_generation.py` line 112, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — def assert\_import\_source\_current(
-  - `src/auteur/beginner/chapter_generation.py` line 181, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `c7daba5e2ff33bd648338b8e4a20b4bd438f2dc2ac52addb8022c993f83c3e6a`)
-    — import\_source = \{\\n            "run\_id": import\_run\_id,\\n            "source\_ref": source\_ref,\\n            "source\_sha256": source\_sha256,\\n            "imported\_content\_sha256": imported\_content\_sha256,\\n        \}
-  - `src/auteur/beginner/literary_formalization.py` line 125, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
-    — if manifest.scope \!= "book":
-  - `src/auteur/beginner/continuation_workflow.py` line 103, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `864f0acc4417bc5406d67d97aabd29fb507c55a1c0a4d33f4841687c7d676a10`)
-    — the selected manuscript has no supported source organization for a native Outline; the source is preserved
-  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
-    — narrative authority \| accepted story material
-  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
-    — No formatter behavior was changed here.
-
-### auteur-forward-fresh-context-review
-
-- Record: `devstate:914ccff6a9de09a062dc617b`
-- Developmental state (evidence; review); standing: **reviewed**
-- Statement: The third independent fresh-context review found the chain substantively sound and ready for PR 1 merge after normal verification, conditional on two record-accuracy corrections: recording this third review state and removing the unsupported 'owner-selected' attribution from the current rejected UI follow-on alternative. Both are now applied. No new plain-language Owner Confirmation is required; the book-scope narrowing is within the owner's selected bounded Studio-to-Project option. The reviewer verified all three corrections from review 2, the owner and adaptive history, the accepted Chapter 1 outline write, pins, contexts, projections and focused tests. Non-blocking precision notes remain about the import-source sub-record wording, recognized source organization for book scope, the first review's blocked/hypothetical standing, and the absence of an extra commit pin for 9e393e09.
-- Effect: Closes the PR 1 fresh-context review gate after applying the two required record-accuracy corrections.
-- Claim ceiling: Independent review of the chain at the reviewed revision; the two required corrections are now applied; not semantic truth, implementation authority or product release qualification.
-- Previous state: devstate:4a68c5cd0dd5254ce694756a
-- Consumes: stage:9edf561fe172617e99cf0192, adaptive:5f0b1bf04346850644ac92a1
-- Pinned sources:
-  - `.sensemaking/evidence/2026-12-19-auteur-forward-fresh-context-review-3.md` line 1, immutable file at target revision
-    (SHA-256: `9f6b871c5bc7cd6d75feeb460aaa28e319741794866178543e477d96da9f16c6`)
-    — Auteur Forward/Adaptive fresh-context review 3 (2026-12-19)
+No indexed findings or reviews consume this active record.
 
 ## Deferred or rejected alternatives
 
 ### auteur-roadmap-full-working-prose-history-first
 
-- Record: `stage:d8a68d188ebc9157126dfc7d`
+- Record: `stage:319d0e197f50035f24fd43d7`
 - Forward stage: development-roadmap; standing: **deferred**
-- Statement: Build complete Studio working-prose revision history and reviewable Project snapshot lineage before a current-snapshot Chapter 1 draft bridge.
-- Effect: Would address the full history and snapshot-lineage limitation before the current-prose bridge.
+- Statement: Build Studio working-prose revision history and in-place draft refresh before extending the bridge.
+- Effect: Would replace stale-source refusals with history and refresh.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Previous state: stage:b7de72022ef0774d763e8184
-- Alternative to: stage:9edf561fe172617e99cf0192
-- Reconsider when: Author evidence shows a single current-prose snapshot loses necessary revision context or in-place refresh is required.
-- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c
+- Previous state: stage:d8a68d188ebc9157126dfc7d
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: An author repeatedly hits stale-source refusals or loses needed revision context from the single current snapshot.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
 - Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 476, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — To use later Studio work, form a separately reviewable Project snapshot; compare it with the earlier Project and retain both. In-place refresh and snapshot lineage are not currently supported.
-  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Working prose and revision history are not yet part of this bounded handoff.
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 72, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*B. Working-prose history and in-place refresh.\*\*
+  - `src/auteur/beginner/studio_store.py` line 350, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `cb503869b865c81d1b771a0def8eec442bd5fe8d6b3db997282a85a693c6b4ad`)
+    — raw\["revision"\] = current.revision + 1
 
 ### auteur-roadmap-native-scope-first
 
-- Record: `stage:fb14da1c492404e51c3cd267`
+- Record: `stage:3d372e3485e57eef819b1948`
 - Forward stage: development-roadmap; standing: **deferred**
-- Statement: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before building the Studio working-prose to Chapter 1 bridge.
-- Effect: Would address the scope-label limitation before the working-prose Expression bridge.
+- Statement: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before extending the Studio bridge.
+- Effect: Would remove book-only gates before adding new writing capability.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Previous state: stage:e15e14f7d203741923b15f9f
-- Alternative to: stage:9edf561fe172617e99cf0192
-- Reconsider when: The working-intent scope label blocks author decisions, the owner prioritizes native scope formalization over the Expression bridge, or the owner requires chapter-scope source-manifest support that needs expanded source-bound Chapter planning.
-- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c
+- Previous state: stage:fb14da1c492404e51c3cd267
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: A recorded author decision is blocked by the scope label, or the owner prioritizes non-Book sources.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
 - Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 483, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — The chosen scope is recorded as working intent in the source manifest and Chapter request. It does not yet configure a native Project, Book, Series, Universe or Scene owner.
-  - `docs/design/2026-10-09-living-story-studio.md` line 486, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Working prose and revision history are not yet part of this bounded handoff.
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 69, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*A. Native scope configuration.\*\*
+  - `src/auteur/beginner/literary_formalization.py` line 125, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
+    —     if manifest.scope \!= "book":
+
+### auteur-roadmap-non-book-sources
+
+- Record: `stage:1282d32fd2a28ea55e0081e4`
+- Forward stage: development-roadmap; standing: **deferred**
+- Statement: Support chapter-scope, Series, Universe and Scene Studio source manifests in the Project bridge.
+- Effect: Would widen which Studio sources can enter a Project.
+- Claim ceiling: Deferred alternative; not the active roadmap.
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: Native scope configuration lands, or authors bring non-Book Studio material they cannot use.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 80, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*E. Chapter-scope and other non-Book source manifests.\*\*
+  - `src/auteur/beginner/application.py` line 1462, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
+    — source-derived Chapter organization requires a selected Book
+
+### auteur-roadmap-real-author-journey-first
+
+- Record: `stage:a07d8b51da65a80bfd00e9c0`
+- Forward stage: development-roadmap; standing: **deferred**
+- Statement: Run a real-author Studio to Chapter 2 journey to gather creative-value evidence before more construction.
+- Effect: Would produce the first human creative-value evidence.
+- Claim ceiling: Deferred alternative; not the active roadmap.
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: The later-Chapter bridge lands, or the owner wants evidence before any further construction.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 75, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*D. Real-author journey qualification first.\*\*
+  - `src/auteur/beginner/application.py` line 1814, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
+    — the Beginner continuation currently hands off Chapter 1
 
 ### auteur-roadmap-test-only-reconcile
 
-- Record: `stage:533167a282239e03939cbf78`
+- Record: `stage:e4cbd749072984ab658a4821`
 - Forward stage: development-roadmap; standing: **rejected**
-- Statement: Resolve only the stale Series tests as maintenance and make no further Studio-to-Project product change this cycle.
-- Effect: Would remove the stale test failures without advancing the owner-selected Studio-to-Project priority.
-- Claim ceiling: Rejected alternative for this cycle; not the active roadmap.
-- Previous state: stage:cd0ccc54cc011dc4a606eb40
-- Alternative to: stage:9edf561fe172617e99cf0192
-- Reconsider when: The owner determines that no bounded Studio-to-Project product change is warranted this cycle.
-- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c
+- Statement: Make no product change this cycle beyond maintenance.
+- Effect: Would keep the codebase green without advancing the product.
+- Claim ceiling: Rejected alternative; not the active roadmap.
+- Previous state: stage:533167a282239e03939cbf78
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: The owner determines that no bounded Studio-to-Project change is warranted this cycle.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
 - Pinned sources:
-  - `tests/test_series_productization.py` line 171, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `0a6838a142cf1fb3206058d9dec3f2f72af30a3e787a2347640b32cae98fee4c`)
-    — assert "PROVENANCE" in output
-  - `src/auteur/series/vertical_slice_formatters.py` line 387, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `02c41bc6bd08c642870af79ad84da128125b3d545ea4adc963158854fab544b0`)
-    — lines.extend(\["", "SOURCE HISTORY"\])
-  - `docs/product-validation/2026-10-03-beginner-interface-vocabulary-audit.md` line 83, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `63a32b41e9554d5e6ebae25dfee09d2e66b0d11c3c3bc1ae416a69c292533530`)
-    — narrative authority \| accepted story material
-  - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
-    — No formatter behavior was changed here.
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 82, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*UI follow-on first\*\* and \*\*test-only cycle\*\* remain rejected for this cycle.
 
 ### auteur-roadmap-ui-follow-on-first
 
-- Record: `stage:7b7806ad3fa2790d8b211c30`
+- Record: `stage:265963c1e88700417f0a243f`
 - Forward stage: development-roadmap; standing: **rejected**
-- Statement: Prioritize another Unified Author UI follow-on before the Studio working-prose bridge.
-- Effect: Would advance the broader Studio direction before the owner-selected Studio-to-Project priority and the bounded Expression bridge.
-- Claim ceiling: Rejected alternative for this cycle; not the active roadmap.
-- Previous state: stage:14cf596ac431b69b14b0e8a2
-- Alternative to: stage:9edf561fe172617e99cf0192
-- Reconsider when: The owner later selects a different UI priority before this roadmap is executed.
-- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c
+- Statement: Prioritize another Unified Author UI follow-on before the Studio bridge work.
+- Effect: Would advance the broader Studio UI before the Studio-to-Project priority.
+- Claim ceiling: Rejected alternative; not the active roadmap.
+- Previous state: stage:7b7806ad3fa2790d8b211c30
+- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Reconsider when: The owner selects a different UI priority before this roadmap is executed.
+- Consumes: stage:34b4763ea2c70cbcdb3a9b19
 - Pinned sources:
-  - `docs/design/2026-10-09-living-story-studio.md` line 15, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `ec35a4d8bcc9f5740384bb89c6e0df150d8510cd77279e23aa4471873c540565`)
-    — Graph-first Studio is the \*\*selected target default\*\*
-  - `docs/product/auteur-product-convergence-roadmap.md` line 11, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
-    (SHA-256: `d30f9856f393e543a4c556749edaef6c5ab098d9f491b980129f33ad636773de`)
-    — Select \*\*the evolved atelier as the target; the existing bounded 1.0 support scope is an intermediate milestone\*\*
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 82, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*UI follow-on first\*\* and \*\*test-only cycle\*\* remain rejected for this cycle.

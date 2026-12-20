@@ -241,4 +241,54 @@ the rendering does not include its own enclosing commit ID.
 
 ## Deferred or rejected alternatives
 
-No indexed deferred or rejected alternatives for this active record.
+### auteur-definition-agent-atelier
+
+- Record: `stage:82e900594836f30e54ef08ec`
+- Forward stage: product-definition; standing: **deferred**
+- Statement: Auteur becomes a Studio-first atelier: the author and their coding agent explore and write in the Studio first, and the compiler stages become a background consistency service. This inverts the current structure-first order, where the whole-story structure engine leads and drafting follows.
+- Effect: Would put Studio exploration first and make the compiler a backend.
+- Claim ceiling: Deferred alternative; not the active product definition.
+- Previous state: stage:9fef1d50f6a16fb976bae514
+- Alternative to: stage:cf785b01d4830eea3b9ae8c0
+- Reconsider when: Author evidence shows most realized value is created in Studio and the compiler stages are routinely skipped or felt as ceremony, and the owner chooses to reorder structure-first.
+- Consumes: stage:cf785b01d4830eea3b9ae8c0
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 35, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*P1 Agent-led narrative atelier (identity shift).\*\*
+  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 17, immutable file at target revision
+    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
+    — restated as a Studio-first atelier that inverts structure-first.
+
+### auteur-definition-agent-narrative-substrate
+
+- Record: `stage:cb05b1e3d697b00c8780cb45`
+- Forward stage: product-definition; standing: **rejected**
+- Statement: Auteur is agent-facing narrative state infrastructure: deterministic schemas, validation and provenance that any coding agent drives, with no author-facing UI ambition.
+- Effect: Would shrink the product boundary to the deterministic core.
+- Claim ceiling: Rejected alternative; not the active product definition.
+- Alternative to: stage:cf785b01d4830eea3b9ae8c0
+- Reconsider when: The owner withdraws the guided beginner and browser Studio commitments and asks for Auteur to be a library for other agent products.
+- Consumes: stage:cf785b01d4830eea3b9ae8c0
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 48, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*P3 Agent-facing narrative state substrate (boundary shift).\*\*
+
+### auteur-definition-series-continuity-engine
+
+- Record: `stage:ad4836581df12a0541c5e92b`
+- Forward stage: product-definition; standing: **deferred**
+- Statement: Auteur is a Series-scale continuity and revision engine for experienced serial authors managing many Books; guided beginner authoring is secondary.
+- Effect: Would narrow the served beneficiary to experienced serial authors.
+- Claim ceiling: Deferred alternative; not the active product definition.
+- Alternative to: stage:cf785b01d4830eea3b9ae8c0
+- Reconsider when: The owner retires the beginner-default commitment, or evidence shows beginners rarely reach multi-Book work while experienced serial authors depend on Series continuity.
+- Consumes: stage:cf785b01d4830eea3b9ae8c0
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 41, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — - \*\*P2 Series continuity engine for experienced serial authors (beneficiary
+  - `MISSION.md` line 32, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
+    (SHA-256: `09743d4f7b99371af92fa7809bdda9d8725f5417aae526e788783c7dba09bddb`)
+    — Expertise changes the support an author needs, not who the product is for.

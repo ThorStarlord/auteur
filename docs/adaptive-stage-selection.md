@@ -14,22 +14,28 @@ the rendering does not include its own enclosing commit ID.
 
 ## Current adaptive selections
 
-### auteur-series-authority-disclosure
+### auteur-cycle3-selection
 
-- Record: `adaptive:b0f5e194a21f7c28d85226fe`
-- Disposition: **execute**; target: **verification**; standing: **selected**
-- Statement: Execute the final hosted L1 run and report for the repaired book-scope Studio working-prose bridge. The repair is independently reviewed; local feature and product tests passed. The validation job must use PR base 667572b734353dc288d954b0b3cc78f5ba614b91 and will include two known pre-existing baseline failures and skip the new browser test without Playwright. Run and report that result honestly; do not treat it as a green gate. Under the known-baseline-failure policy, merge after reporting; a green run would require a separate authorized maintenance change to the two stale baseline tests. The selection does not start another product slice and does not accept narrative state. The adaptive-selection object identity remains inherited from the earlier selection to preserve the supersession chain; the statement states the current responsibility.
+- Record: `adaptive:a81771c53b02bffe0a57fdfd`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
 - Alternative: none
-- Consumes: devstate:a44f5cc207f884f993ba8dc9, devstate:594850aca831ae9a66ed1092, adaptive:5f0b1bf04346850644ac92a1, devstate:914ccff6a9de09a062dc617b, intent:0b84fabf09a5fd2cd6412603
-- Reconsider when: The hosted run exposes a material new product, architecture or evidence problem beyond the two known baseline failures; return to the appropriate upstream or construction responsibility before merge. If the run and report are complete, merge under the known-baseline-failure policy and reassess the next Studio-to-Project roadmap step.
-- Previous: adaptive:41e3385811954b8e507ca69c
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
+- Previous: adaptive:ed5a817b3624e39d32050364
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md` line 1, immutable file at target revision
-    (SHA-256: `327ee8cd39410926aec42e99f9e4161a5dab7b051a1c963febc85ea606663c51`)
-    — Studio working-prose bridge - verification wording correction (2026-12-19)
-  - `.sensemaking/evidence/2026-12-19-auteur-cycle2-repair-review.md` line 1, immutable file at target revision
-    (SHA-256: `e3db49bc21589601770c8ca093d22a1ee69e34c14e0ac1b4af092244819808e2`)
-    — Auteur Cycle 2 repair review (2026-12-19)
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 9, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner conditions for C: keep the Chapter 1 and stale-source acceptance guards intact,
+  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 19, immutable file at target revision
+    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
+    — 3. Low: the build scope must name both Chapter 1 refusals and the book-scope precondition.
 
 ## Selection inputs
 
@@ -38,7 +44,7 @@ the rendering does not include its own enclosing commit ID.
 - **product-definition** `stage:cf785b01d4830eea3b9ae8c0`: Auteur serves creators undertaking sustained long-form and long-series narrative development. It is a local-first, author-agent narrative compiler: deterministic code owns schemas, project files, validation, persistence, provenance and retry rails; the active coding agent is the preferred generation backend, with optional provider adapters for standalone use. Creative beginners use guided authoring with progressive disclosure; advanced authors retain full inspectable control through the Python CLI and YAML/JSON/Markdown artifacts. The current owner-authorized direction is an integrated local narrative atelier extending the original toolkit; the whole-story structure engine remains primary and chapter drafting follows. Auteur is not an auto-accepting author, cloud or multi-author service, auto-publishing platform, native desktop GUI, payment or subscription service, or scraper/importer of third-party story content.
 - **product-design** `stage:fad1131b6e63bd0127b55733`: The owner-selected Guided Project formation remains the author experience for moving exploratory Studio work into a Project: the author explicitly continues selected Studio source, chooses the intended scope, inspects the source-bound working Project and its provenance, resolves representational gaps through the existing composition and promotion owners, and enters the native Identity, Structure, Chapter and Expression lifecycle without pretending the source is already accepted. The current design focus is the missing Expression bridge within that transition for a book-scope source manifest: a selected Studio working-prose scene should be able to enter a new Chapter 1 working draft through the existing Chapter owner and its Keep-this-draft acceptance path, with exact source-manifest, scope, Canvas revision, item identity and content-hash provenance. The review surface must show the Studio source origin, and acceptance must refuse a draft whose import source or accepted planning context is no longer current. Creating or copying the draft does not accept it; the author retains acceptance authority. The design covers changed cases including a stale or unavailable source, changed upstream planning, an unsupported scope or item, a failed write, fresh-process resumption, and retention of earlier drafts. Chapter-scope, series, universe and scene source manifests require a larger source-bound planning expansion and are outside this slice, as are complete working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff and the broader Unified Author UI.
 - **product-architecture** `stage:dc011d955c32f5c24e869d7f`: Auteur's architecture remains a five-layer/scoped narrative compiler with separate noncanonical CanvasStore and structured Beginner Project state, explicit existing acceptance owners, and an immutable source manifest bridging them. Guided Project formation already stores the selected scope, Canvas identity, item hashes and optional working Architecture in the Project. The existing imported-draft path (stage\_imported\_chapter\_revision) stages a source-bound Working Chapter candidate and hands it to the existing Chapter review/acceptance path, but it currently records only run\_id, source\_ref, source\_sha256 and imported\_content\_sha256, omits a planning fingerprint, exposes no import provenance in DraftReviewProjection, and acceptance does not currently recheck import freshness. The missing Expression bridge can be added within these boundaries as a bounded Studio-source adapter and explicit workspace action: require a book-scope immutable Studio manifest, a selected scene item, and the current accepted Chapter 1 plan/scene-plan draft handoff; write the accepted Chapter 1 outline through outline\_from\_accepted\_continuation and Project.write\_outline; stage the exact Studio prose through the existing imported-draft path with Studio manifest, scope, Canvas revision, item and content provenance plus planning identity; expose that provenance in the draft review/workspace; and recheck import source and current planning/upstream freshness in the existing acceptance path. No new store, semantic layer, draft writer, generation backend or acceptance owner is required. The two failing Series tests are stale vocabulary expectations, not an architecture defect.
-- **development-roadmap** `stage:9edf561fe172617e99cf0192`: The next bounded product work is the book-scope Studio working-prose to Chapter 1 Expression bridge. Following the owner's direct next-priority decision, add an explicit workspace action that lets an author choose a selected scene from a book-scope immutable Studio source manifest and stage its exact working prose as a new Chapter 1 working draft through the existing source-bound imported-draft path, after the accepted Chapter 1 plan/scene-plan draft handoff is current; write the accepted Chapter 1 outline through the existing continuation-to-outline and Project.write\_outline path. Extend the existing imported-draft metadata with Studio manifest, scope, Canvas revision, item ID/title/kind/content hash and planning identity; surface that provenance in the draft review/workspace; and recheck import-source and current planning/upstream freshness in the existing acceptance path so the Keep-this-draft owner refuses a stale source or planning context. Keep earlier drafts and accepted state unchanged; the existing Keep-this-draft acceptance owner remains the only acceptance path. The two stale Series productization tests are owner-confirmed maintenance and should be updated to the current owner-selected wording. Verify the new adapter, source-manifest and scope refusal cases, provenance display, acceptance freshness refusal, existing imported-draft review/acceptance, browser action and stale-test reconciliation. After that, reassess. Chapter-scope source-manifest support, native scope configuration, full working-prose revision history, in-place snapshot refresh or lineage, later-Chapter working-prose handoff, the broader Unified Author UI and human or creative qualification remain open; chapter-scope support would require expanding source-bound Chapter planning.
+- **development-roadmap** `stage:34b4763ea2c70cbcdb3a9b19`: The next bounded product work is to continue the Book from Studio: generalize the book-scope Studio working-prose bridge from Chapter 1 to the next planned Chapter. An author with an accepted Chapter N plan from the existing per-Chapter planning owner can choose a scene from the current book-scope Studio source snapshot and stage its exact prose as a Chapter N working draft through the existing imported-draft owner, with the same Studio provenance, planning identity and acceptance freshness checks used for Chapter 1. Earlier accepted Chapters stay unchanged and the existing Keep-this-draft owner remains the only acceptance path. After that, run a real-author Studio to Chapter 2 journey to gather creative-value evidence, then reassess native scope, working-prose history and non-Book sources.
 
 ### Current developmental states
 
@@ -52,10 +58,20 @@ the rendering does not include its own enclosing commit ID.
 - `devstate:21492db45cebdff435c1244f` — capability/reviewed at review: The Auteur product definition is established for this Forward pass: a local-first, author-agent narrative compiler with guided beginner authoring, expert CLI/artifact control, whole-story structure first, explicit author authority and provenance, and no auto-accept, cloud collaboration, auto-publishing, native desktop GUI, payments or third-party story import. The current owner-authorized direction extends the toolkit into an integrated local atelier without changing the mission invariants.
 - `devstate:a9efdbbd35f150ff014d846e` — adequacy/reviewed at review: The design is adequate for the next bounded book-scope Expression bridge, defined to include the imported-draft provenance and acceptance extension below. Current code already carries selected Studio source, scope and optional applied Architecture into an immutable Project manifest; exposes them in the beginner workspace; supports source-grounded Identity, Structure, Outline and Chapter planning for a book-scope manifest with recognized source organization; and uses existing explicit acceptance owners. Focused formalization and browser tests cover that path. The design is not yet fully realized for Expression: the current code has no Studio working-prose adapter into the existing source-bound imported-draft path, and the design records that working prose and revision history are not yet part of this bounded handoff. The existing imported-draft path records only run\_id, source\_ref, source\_sha256 and imported\_content\_sha256, omits a planning fingerprint, exposes no import provenance in DraftReviewProjection, and acceptance does not currently recheck import freshness; the slice must extend those existing boundaries rather than claim they already support Studio provenance. Current source-bound Outline and Chapter planning also supports only book-scope manifests; chapter-scope is a larger future expansion. The two failing Series productization tests are stale expectations from the owner-merged vocabulary pass, not a design defect; the owner has directed their test-only reconciliation as maintenance. The design does not establish native scope configuration, full working-prose revision history, snapshot lineage, later-Chapter working-prose handoff, full Unified Author UI completion, human usability or creative effectiveness.
 - `devstate:a44f5cc207f884f993ba8dc9` — capability/verified at verification: The repaired Studio working-prose bridge has passed the second independent fresh-context review with no remaining High or Medium code or product-boundary defect. The malformed-metadata contract file passes 21 tests total, including six malformed-metadata cases; the earlier '21 malformed-metadata tests' wording is corrected. The optional hosted L1 run must use PR base 667572b7, will include two known pre-existing baseline failures, and will skip the new browser test without Playwright; it is to be run and reported, not treated as a green gate. Under the known-baseline-failure policy the PR can merge after that report; a green run would require a separate authorized maintenance change.
+- `devstate:ed59fc8b2b97d230abf9f7ac` — evidence/reviewed at review: Fresh-context review of the Stage 2 divergence and Cycle 3 path records: sound with findings, Owner Confirmation not required. Code claims were confirmed in source. The producer restated the Studio-first atelier candidate and added the owner's conditions and full build scope to the construction selection.
 - `devstate:52d5d74cf9bc556abf8ecce6` — capability/verified at verification: Auteur's typed owner intent was built, queried, and projected in a clean checkout at the recorded revision; the current owner-intent queue is empty.
 
 ### Deferred or rejected alternatives
 
+- `stage:82e900594836f30e54ef08ec` — product-definition/deferred: Auteur becomes a Studio-first atelier: the author and their coding agent explore and write in the Studio first, and the compiler stages become a background consistency service. This inverts the current structure-first order, where the whole-story structure engine leads and drafting follows.
+  - Targets: stage:cf785b01d4830eea3b9ae8c0
+  - Reconsider when: Author evidence shows most realized value is created in Studio and the compiler stages are routinely skipped or felt as ceremony, and the owner chooses to reorder structure-first.
+- `stage:cb05b1e3d697b00c8780cb45` — product-definition/rejected: Auteur is agent-facing narrative state infrastructure: deterministic schemas, validation and provenance that any coding agent drives, with no author-facing UI ambition.
+  - Targets: stage:cf785b01d4830eea3b9ae8c0
+  - Reconsider when: The owner withdraws the guided beginner and browser Studio commitments and asks for Auteur to be a library for other agent products.
+- `stage:ad4836581df12a0541c5e92b` — product-definition/deferred: Auteur is a Series-scale continuity and revision engine for experienced serial authors managing many Books; guided beginner authoring is secondary.
+  - Targets: stage:cf785b01d4830eea3b9ae8c0
+  - Reconsider when: The owner retires the beginner-default commitment, or evidence shows beginners rarely reach multi-Book work while experienced serial authors depend on Series continuity.
 - `stage:dab55c878e170a1e91a3f745` — product-design/rejected: Use a generic chat-first writing assistant. It may ask the author to confirm changes, but it would not preserve Auteur's five-layer accepted-state owners, explicit scope acceptance or the Studio-to-Project source-manifest provenance.
   - Targets: stage:fad1131b6e63bd0127b55733
   - Reconsider when: The owner retires the five-layer accepted-state, provenance and no-auto-accept invariants and selects a generic writing-assistant product.
@@ -74,24 +90,61 @@ the rendering does not include its own enclosing commit ID.
 - `stage:934e75047d39a85f9de78431` — product-architecture/deferred: Create a shared author-facing provenance presentation across Studio source views and Project source views rather than surface-local displays.
   - Targets: stage:dc011d955c32f5c24e869d7f
   - Reconsider when: Multiple Studio or Project surfaces must show the same source manifest and their labels or selected items begin to diverge.
-- `stage:d8a68d188ebc9157126dfc7d` — development-roadmap/deferred: Build complete Studio working-prose revision history and reviewable Project snapshot lineage before a current-snapshot Chapter 1 draft bridge.
-  - Targets: stage:9edf561fe172617e99cf0192
-  - Reconsider when: Author evidence shows a single current-prose snapshot loses necessary revision context or in-place refresh is required.
-- `stage:fb14da1c492404e51c3cd267` — development-roadmap/deferred: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before building the Studio working-prose to Chapter 1 bridge.
-  - Targets: stage:9edf561fe172617e99cf0192
-  - Reconsider when: The working-intent scope label blocks author decisions, the owner prioritizes native scope formalization over the Expression bridge, or the owner requires chapter-scope source-manifest support that needs expanded source-bound Chapter planning.
-- `stage:533167a282239e03939cbf78` — development-roadmap/rejected: Resolve only the stale Series tests as maintenance and make no further Studio-to-Project product change this cycle.
-  - Targets: stage:9edf561fe172617e99cf0192
-  - Reconsider when: The owner determines that no bounded Studio-to-Project product change is warranted this cycle.
-- `stage:7b7806ad3fa2790d8b211c30` — development-roadmap/rejected: Prioritize another Unified Author UI follow-on before the Studio working-prose bridge.
-  - Targets: stage:9edf561fe172617e99cf0192
-  - Reconsider when: The owner later selects a different UI priority before this roadmap is executed.
+- `stage:319d0e197f50035f24fd43d7` — development-roadmap/deferred: Build Studio working-prose revision history and in-place draft refresh before extending the bridge.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: An author repeatedly hits stale-source refusals or loses needed revision context from the single current snapshot.
+- `stage:3d372e3485e57eef819b1948` — development-roadmap/deferred: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before extending the Studio bridge.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: A recorded author decision is blocked by the scope label, or the owner prioritizes non-Book sources.
+- `stage:1282d32fd2a28ea55e0081e4` — development-roadmap/deferred: Support chapter-scope, Series, Universe and Scene Studio source manifests in the Project bridge.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: Native scope configuration lands, or authors bring non-Book Studio material they cannot use.
+- `stage:a07d8b51da65a80bfd00e9c0` — development-roadmap/deferred: Run a real-author Studio to Chapter 2 journey to gather creative-value evidence before more construction.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: The later-Chapter bridge lands, or the owner wants evidence before any further construction.
+- `stage:e4cbd749072984ab658a4821` — development-roadmap/rejected: Make no product change this cycle beyond maintenance.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: The owner determines that no bounded Studio-to-Project change is warranted this cycle.
+- `stage:265963c1e88700417f0a243f` — development-roadmap/rejected: Prioritize another Unified Author UI follow-on before the Studio bridge work.
+  - Targets: stage:34b4763ea2c70cbcdb3a9b19
+  - Reconsider when: The owner selects a different UI priority before this roadmap is executed.
 
 ### Pending owner questions
 
 No indexed pending owner question.
 
 ## Historical adaptive selections
+
+### auteur-cycle3-selection
+
+- Record: `adaptive:a27096cca2bf5d41c0d3e1d6`
+- Disposition: **owner-question**; target: **development-roadmap**; standing: **selected**
+- Statement: Present the re-examined Product Definition and the \#1 Cycle 3 recommendation (continue the Book from Studio: later-Chapter handoff) with the full path comparison, and wait for the owner to confirm or redirect before any Cycle 3 code.
+- Alternative: none
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The owner confirms a path (then execute construction) or redirects to another explored path or a new one.
+- Previous: adaptive:b0f5e194a21f7c28d85226fe
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 55, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — Convergence: keep the current definition. None of the candidates is materially
+
+### auteur-cycle3-selection
+
+- Record: `adaptive:ed5a817b3624e39d32050364`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- Alternative: none
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
+- Previous: adaptive:a27096cca2bf5d41c0d3e1d6
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
 
 ### auteur-series-authority-disclosure
 
@@ -263,3 +316,20 @@ No indexed pending owner question.
   - `STATUS.md` line 157, revision `1aea7da2f2af6c3115f53f356480c927f0a47ade`
     (SHA-256: `167f5741a045c7198b563164a9573b76c0b7e8c818baf38e41185453a3a4b60d`)
     — No formatter behavior was changed here.
+
+### auteur-series-authority-disclosure
+
+- Record: `adaptive:b0f5e194a21f7c28d85226fe`
+- Disposition: **execute**; target: **verification**; standing: **selected**
+- Statement: Execute the final hosted L1 run and report for the repaired book-scope Studio working-prose bridge. The repair is independently reviewed; local feature and product tests passed. The validation job must use PR base 667572b734353dc288d954b0b3cc78f5ba614b91 and will include two known pre-existing baseline failures and skip the new browser test without Playwright. Run and report that result honestly; do not treat it as a green gate. Under the known-baseline-failure policy, merge after reporting; a green run would require a separate authorized maintenance change to the two stale baseline tests. The selection does not start another product slice and does not accept narrative state. The adaptive-selection object identity remains inherited from the earlier selection to preserve the supersession chain; the statement states the current responsibility.
+- Alternative: none
+- Consumes: devstate:a44f5cc207f884f993ba8dc9, devstate:594850aca831ae9a66ed1092, adaptive:5f0b1bf04346850644ac92a1, devstate:914ccff6a9de09a062dc617b, intent:0b84fabf09a5fd2cd6412603
+- Reconsider when: The hosted run exposes a material new product, architecture or evidence problem beyond the two known baseline failures; return to the appropriate upstream or construction responsibility before merge. If the run and report are complete, merge under the known-baseline-failure policy and reassess the next Studio-to-Project roadmap step.
+- Previous: adaptive:41e3385811954b8e507ca69c
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md` line 1, immutable file at target revision
+    (SHA-256: `327ee8cd39410926aec42e99f9e4161a5dab7b051a1c963febc85ea606663c51`)
+    — Studio working-prose bridge - verification wording correction (2026-12-19)
+  - `.sensemaking/evidence/2026-12-19-auteur-cycle2-repair-review.md` line 1, immutable file at target revision
+    (SHA-256: `e3db49bc21589601770c8ca093d22a1ee69e34c14e0ac1b4af092244819808e2`)
+    — Auteur Cycle 2 repair review (2026-12-19)
