@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convergent Evaluation"
+  short_description: "Develop comparative judgment and better choices"
+  default_prompt: "Compare the strongest credible alternatives, develop their decisive consequences, discover better arrangements where useful, and return a warranted recommendation or scoped choice."

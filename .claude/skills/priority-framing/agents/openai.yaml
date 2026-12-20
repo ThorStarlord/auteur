@@ -1,0 +1,4 @@
+interface:
+  display_name: "Priority Framing"
+  short_description: "Discover what matters most and why"
+  default_prompt: "Develop a grounded qualitative value frame through concrete beneficiary experiences, competing values and developmental possibilities."

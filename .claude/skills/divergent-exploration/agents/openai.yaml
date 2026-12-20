@@ -1,0 +1,4 @@
+interface:
+  display_name: "Divergent Exploration"
+  short_description: "Discover and develop transformative possibilities"
+  default_prompt: "Explore materially different questions, ends, mechanisms and possible futures; develop concrete alternatives without premature selection."

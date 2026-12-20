@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementation Planning"
+  short_description: "Develop coherent construction trajectories"
+  default_prompt: "Turn this outcome into a source-grounded sequence of meaningful realizations, dependencies, alternatives and proportionate verification."

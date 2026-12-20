@@ -1,0 +1,4 @@
+interface:
+  display_name: "Failure Mode Review"
+  short_description: "Understand failure mechanisms and develop corrective responses"
+  default_prompt: "Reconstruct the failed or threatened activity, distinguish rival causal mechanisms, and develop a concrete correction that preserves what works."

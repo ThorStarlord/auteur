@@ -1,0 +1,448 @@
+# Skill Registry: Sensemaking Toolkit
+#
+# Status vocabulary: `deprecated` or `proposed` on an entry describes that entry's
+# legacy invocation metadata or unshipped status. It does not describe Skill support,
+# which is governed by release-v1.0.yaml and docs/release-v1.0-contract.md.
+
+ecosystems:
+  core:
+    name: Core Sensemaking
+    skills:
+      - id: problem-framer
+        purpose: frame the problem behind the problem
+        artifact: problem_frame
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/problem-framer" }
+      - id: unknowns-mapper
+        purpose: map knowns, unknowns, and assumptions
+        artifact: unknowns_map
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/unknowns-mapper" }
+      - id: repo-sensemaker
+        purpose: diagnose repository shape and weakest boundary
+        artifact: repository_sensemaking_brief
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/repo-sensemaker" }
+      - id: repository-semantic-steward
+        purpose: bootstrap, recall and reconcile source-grounded repository architecture memory
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+      - id: divergent-exploration
+        purpose: develop materially distinct questions, ends, mechanisms and possible worlds through generative operations
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: depth-exploration
+        purpose: develop conditional consequence structures, causal worlds and latent developmental possibilities
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: convergent-evaluation
+        purpose: develop comparative judgment, generative convergence and scoped recommendations or selections
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: architecture-synthesis
+        purpose: construct coherent integrated arrangements and meaningful operative exchanges
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: situational-diagnosis
+        purpose: reconstruct actual situations and discriminate explanatory mechanisms and evidence boundaries
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: priority-framing
+        purpose: develop qualitative value frames, competing ends and developmental priorities without ranking
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: generative-understanding
+        purpose: develop productive explanations, conceptual distinctions and analogical understanding
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: adversarial-review
+        purpose: challenge consequential claims and designs through grounded objections and generative responses
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: failure-mode-review
+        purpose: understand failure-producing mechanisms and develop corrective responses
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: implementation-planning
+        purpose: develop coherent construction trajectories, intermediate value and dependencies
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: reflective-learning
+        purpose: develop conditional understanding and future intellectual repertoire from actual experience
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: possibility-consolidation
+        purpose: reconcile distinct possibilities, shared foundations and complementary contributions
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental agent-native Skill; no automatic routing, registered output artifact, or native qualification."
+      - id: owner-intent-reconstruction
+        purpose: reconstruct and develop governing owner intent with explicit provenance and standing
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: domain-understanding-development
+        purpose: develop a coherent substantive understanding of a domain and its conditions
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: product-design-construction
+        purpose: construct a discriminating product conception as an intended beneficiary experience
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: product-design-adequacy-assessment
+        purpose: assess whether an intended product design is developed enough to guide consequential choices
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: product-architecture-alignment-review
+        purpose: evaluate and improve correspondence between intended design, architecture and realization
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: development-strategy-review
+        purpose: review strategies, roadmaps and architecture decisions and construct better feasible development paths
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status: current
+        status_note: "Experimental shipped specialist for Forward Stage 5; explicit use, no automatic routing, registered output artifact, or native qualification."
+      - id: strategic-repository-analysis
+        purpose: model repository evolution paths and strategic tradeoffs
+        artifact: strategic_repository_analysis
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/strategic-repository-analysis" }
+      - id: strategic-sensemaking-loop
+        purpose: start or resume end-to-end strategic repository Sensemaking from one prompt
+        artifact: session_summary
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/strategic-sensemaking-loop" }
+      - id: strategic-repository-reconciliation
+        purpose: reconcile returned evidence against a prior strategic analysis
+        artifact: strategic_reconciliation
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/strategic-repository-reconciliation" }
+      - id: owner-decision-capsule
+        purpose: package an owner-reserved decision without selecting it
+        artifact: owner_decision_capsule
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/owner-decision-capsule" }
+      - id: thesis-review-packet
+        purpose: prepare a Level-4 thesis review without ratifying it
+        artifact: thesis_review_packet
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/thesis-review-packet" }
+      - id: external-evidence-packet
+        purpose: preserve decision-relevant external evidence provenance and currentness
+        artifact: external_evidence_packet
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/external-evidence-packet" }
+      - id: multi-repository-strategic-analysis
+        purpose: analyze explicit repository boundaries and capability allocations
+        artifact: multi_repository_strategic_analysis
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/multi-repository-strategic-analysis" }
+      - id: change-impact-analysis
+        purpose: analyze decision-relevant affected surfaces around a bounded change
+        artifact: change_impact_analysis
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/change-impact-analysis" }
+      - id: workflow-planner
+        purpose: select and configure the recommended workflow for execution
+        artifact: workflow_orchestration_plan
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/workflow-planner" }
+      - id: architectural-review
+        purpose: evaluate proposed architectural responses against principal-engineer judgment
+        artifact: architectural_review_recommendation
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/architectural-review", input_artifact: repository_sensemaking_brief, input_source: proposed_direction, output_artifact: architectural_review_recommendation }
+      - id: sensemaking-docs-reconciler
+        purpose: align repository docs, registries, and contracts
+        artifact: docs_contract_reconciliation_report
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        capabilities: [write_files]
+      - id: output-reconciler
+        purpose: verify claims about completed work against durable artifacts
+        artifact: reconciliation_report
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        capabilities: [write_files]
+      - id: repair-verifier
+        purpose: verify that reconciliation repairs closed the original brief findings
+        artifact: repair_verification_report
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+        capabilities: [write_files]
+      - id: handoff
+        purpose: summarize a session and prepare the next handoff
+        artifact: session_summary
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+      - id: skill-maintainer
+        purpose: translate usage research into auditable skill improvements
+        artifact: skill_improvement_plan
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+      - id: usage-researcher
+        purpose: evaluate skill performance in realistic scenarios
+        artifact: usage_research_report
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+      - id: setup-sensemaking-skills
+        purpose: install the canonical Skill tree into an explicitly selected harness scope
+        artifact: setup_report
+        availability: { type: local, executable_by_orchestrator: true, requires_installed_skill: true }
+      - id: using-sensemaking
+        purpose: public entrypoint for repository understanding; composes specialists under the active agent's judgment
+        availability: { type: local_command, executable_by_orchestrator: false, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/using-sensemaking" }
+
+  drafting:
+    name: Implementation Drafting
+    skills:
+      - id: docs-aligner
+        purpose: align implementation with repository documentation
+        artifact: domain_alignment_report
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        capabilities: [write_files]
+        invocation: { runtime: claude_code, command: "/docs-aligner" }
+      - id: to-issues
+        purpose: transform PRD into specific implementation issues
+        artifact: issue_list
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/to-issues", input_artifact: prd, output_artifact: issue_list }
+      - id: triage
+        purpose: assign issues to agent briefs
+        status: proposed
+        status_note: "STILL-PROPOSED - referenced as a consumer of user_intent and issue_list in the current operating workflow (docs/agent-native-operating-workflow.md:331,339) but not yet implemented."
+        artifact: agent_brief
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/triage", input_artifact: issue_list, output_artifact: agent_brief }
+      - id: tdd
+        purpose: execute implementation with TDD loop
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - no implementation under skills/; wayfinder-era skill. Deprecated, not deleted, to keep registry/workflow/validator references reconciling."
+        artifact: code_patch
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/tdd", input_artifact: agent_brief, output_artifact: code_patch }
+      - id: ui-brief
+        purpose: create a high-fidelity UI specification
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - no implementation under skills/; wayfinder-era skill."
+        artifact: ui_specification
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/ui-brief", input_artifact: prd, output_artifact: ui_specification, can_write_files: false }
+      - id: ui-flow
+        purpose: document user journeys and interaction flows
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - no implementation under skills/; wayfinder-era skill."
+        artifact: ui_flows
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/ui-flow", input_artifact: domain_alignment_report, output_artifact: ui_flows }
+      - id: ui-screen-spec
+        purpose: specify individual screen content and interactions
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - no implementation under skills/; wayfinder-era skill."
+        artifact: screen_specs
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/ui-screen-spec", input_artifact: ui_flows, output_artifact: screen_specs }
+
+  product:
+    name: Product Management
+    skills:
+      - id: to-prd
+        purpose: transform alignment report into a PRD
+        artifact: prd
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/to-prd", input_artifact: domain_alignment_report, output_artifact: prd }
+      - id: persona
+        purpose: define target user and player fantasy
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - wayfinder-era invocation metadata; current canonical implementation lives under skills/persona/."
+        artifact: persona_definition
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/persona", input_artifact: repository_sensemaking_brief, output_artifact: persona_definition }
+      - id: discovery
+        purpose: investigate problem space and user needs
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - wayfinder-era invocation metadata; current canonical implementation lives under skills/discovery/."
+        artifact: discovery_findings
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/discovery", input_artifact: persona_definition, output_artifact: discovery_findings }
+      - id: interview-synthesis
+        purpose: extract patterns from customer interviews
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - wayfinder-era invocation metadata; current canonical implementation lives under skills/interview-synthesis/."
+        artifact: synthesis_report
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/interview-synthesis", input_artifact: discovery_findings, output_artifact: synthesis_report }
+      - id: competitive-analysis
+        purpose: audit market alternatives and positioning
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/competitive-analysis/."
+        artifact: market_analysis
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/competitive-analysis", input_artifact: repository_sensemaking_brief, output_artifact: market_analysis }
+      - id: strategy
+        purpose: synthesize product strategy choices and non-choices
+        artifact: strategy_doc
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status_note: "CURRENT agent-agnostic canonical implementation lives under skills/strategy/; no historical Claude command is execution authority."
+      - id: opportunity-tree
+        purpose: map problems to desired outcomes
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - wayfinder-era invocation metadata; current canonical implementation lives under skills/opportunity-tree/."
+        artifact: opportunity_map
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/opportunity-tree", input_artifact: synthesis_report, output_artifact: opportunity_map }
+      - id: hypothesis
+        purpose: define testable product bets
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - wayfinder-era invocation metadata; current canonical implementation lives under skills/hypothesis/."
+        artifact: hypothesis_statement
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/hypothesis", input_artifact: opportunity_map, output_artifact: hypothesis_statement }
+      - id: customer-journey
+        purpose: map user flow and friction points
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/customer-journey/."
+        artifact: journey_map
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/customer-journey", input_artifact: persona_definition, output_artifact: journey_map }
+      - id: ideal-customer-profile
+        purpose: model evidence-aware ideal customer fit and disqualifiers
+        artifact: ideal_customer_profile
+        availability: { type: local, executable_by_orchestrator: false, requires_installed_skill: true }
+        status_note: "CURRENT agent-agnostic canonical implementation lives under skills/ideal-customer-profile/; no historical Wayfinder identity or Claude invocation is execution authority."
+      - id: prd
+        purpose: synthesize requirements into a spec
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - upstream/current methodology is merged into canonical to-prd; this id is not current execution authority."
+        artifact: prd
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/prd", input_artifact: hypothesis_statement, output_artifact: prd }
+      - id: user-stories
+        purpose: define feature slices from user perspective
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/user-stories/."
+        artifact: story_list
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/user-stories", input_artifact: prd, output_artifact: story_list }
+      - id: acceptance-criteria
+        purpose: define done states for features
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/acceptance-criteria/."
+        artifact: criteria_list
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/acceptance-criteria", input_artifact: story_list, output_artifact: criteria_list }
+      - id: prioritize
+        purpose: rank work by impact and feasibility
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/prioritize/."
+        artifact: prioritized_list
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/prioritize", input_artifact: story_list, output_artifact: prioritized_list }
+      - id: roadmap
+        purpose: sequence work across time
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/roadmap/."
+        artifact: roadmap
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/roadmap", input_artifact: strategy_doc, output_artifact: sequencing_roadmap }
+      - id: okr
+        purpose: define goals and key results
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/okr/."
+        artifact: okr_list
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/okr", input_artifact: strategy_doc, output_artifact: okr_list }
+      - id: lean-canvas
+        purpose: summarize business model on one page
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/lean-canvas/."
+        artifact: business_canvas
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/lean-canvas", input_artifact: strategy_doc, output_artifact: business_canvas }
+      - id: pricing
+        purpose: design monetization and packaging
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/pricing/."
+        artifact: pricing_model
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/pricing", input_artifact: market_analysis, output_artifact: pricing_model }
+      - id: north-star
+        purpose: identify core leading metric
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/north-star/."
+        artifact: north_star_metric
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/north-star", input_artifact: strategy_doc, output_artifact: north_star_metric }
+      - id: experiment-design
+        purpose: plan validation tests for hypotheses
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/experiment-design/."
+        artifact: experiment_plan
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/experiment-design", input_artifact: hypothesis_statement, output_artifact: experiment_plan }
+      - id: measure-pmf
+        purpose: audit product-market fit signals
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/measure-pmf/."
+        artifact: pmf_report
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/measure-pmf", input_artifact: okr_list, output_artifact: pmf_report }
+      - id: ab-test-analysis
+        purpose: evaluate results of split tests
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/ab-test-analysis/."
+        artifact: test_results
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/ab-test-analysis", input_artifact: experiment_plan, output_artifact: test_results }
+      - id: pre-mortem
+        purpose: identify failure modes before launch
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/pre-mortem/."
+        artifact: risk_analysis
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/pre-mortem", input_artifact: prd, output_artifact: risk_analysis }
+      - id: launch-checklist
+        purpose: verify operational readiness for release
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/launch-checklist/."
+        artifact: readiness_report
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/launch-checklist", input_artifact: prd, output_artifact: readiness_report }
+      - id: release-notes
+        purpose: communicate value to users and stakeholders
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/release-notes/."
+        artifact: feature_announcement
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/release-notes", input_artifact: prd, output_artifact: feature_announcement }
+      - id: stakeholder-update
+        purpose: communicate progress and blockers
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/stakeholder-update/."
+        artifact: stakeholder_update
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/stakeholder-update", input_artifact: okr_list, output_artifact: stakeholder_update }
+      - id: gtm
+        purpose: define go-to-market execution plan
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/gtm/."
+        artifact: gtm_plan
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/gtm", input_artifact: strategy_doc, output_artifact: gtm_plan }
+      - id: battlecard
+        purpose: summarize competitive talk tracks
+        status: deprecated
+        status_note: "HISTORICAL/DEPRECATED - invocation metadata is wayfinder-era; current canonical implementation lives under skills/battlecard/."
+        artifact: battlecard
+        availability: { type: local_command, executable_by_orchestrator: true, requires_installed_skill: true }
+        invocation: { runtime: claude_code, command: "/battlecard", input_artifact: market_analysis, output_artifact: battlecard }
