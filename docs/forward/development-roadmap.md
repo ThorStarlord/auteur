@@ -36,6 +36,10 @@ the rendering does not include its own enclosing commit ID.
     (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
     — \*\*C. Continue the Book from Studio (later-Chapter handoff) - \#1.\*\*
 
+## Multi-horizon completion roadmap
+
+This roadmap record predates the multi-horizon completion contract: it names a next step but records no horizons to a complete product, no compared multi-step trajectories and no architectural-ceiling / throwaway-adapter check. Treat that as an open gap; the next Stage 5 revision must add them.
+
 ## Consumed records and context
 
 ### author-authority

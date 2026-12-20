@@ -16,26 +16,90 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-cycle3-selection
 
-- Record: `adaptive:a81771c53b02bffe0a57fdfd`
-- Disposition: **execute**; target: **construction**; standing: **selected**
-- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
-- Alternative: none
-- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
-- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
-- Previous: adaptive:ed5a817b3624e39d32050364
+- Record: `adaptive:a73075bdc445dd83dcd39d5d`
+- Disposition: **reconsider-alternative**; target: **development-roadmap**; standing: **selected**
+- Statement: Correct the Development Roadmap upstream by reopening the deferred real-author journey alternative: the Cycle 3 premise that Chapter 2 is blocked without C is broken, because the native route (Studio, source-grounded Outline, Chapter-N planning from accepted prior-Chapter context) already reaches later Chapters. The owner chose T4; the current next step is T4 Step 1, an owner-run real writing session for Chapters 1 to 3 on that route, with no product code changes until its notes return.
+- Alternative: stage:a07d8b51da65a80bfd00e9c0
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9, stage:a07d8b51da65a80bfd00e9c0
+- Reconsider when: T4 Step 1 shows the native route is unusable and the writer will only write in Studio working prose, which would justify C on evidence.
+- Previous: adaptive:a81771c53b02bffe0a57fdfd
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
-    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
-    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
-  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
-    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
-    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
-  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 9, immutable file at target revision
-    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
-    — Owner conditions for C: keep the Chapter 1 and stale-source acceptance guards intact,
-  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 19, immutable file at target revision
-    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
-    — 3. Low: the build scope must name both Chapter 1 refusals and the book-scope precondition.
+  - `.sensemaking/evidence/2026-12-20-t4-return-upstream.md` line 7, immutable file at target revision
+    (SHA-256: `ab0ff8872670e33eba675f528e3b1ad28260239316ca0fa9c833e231416d9eb4`)
+    — Owner decision: choose T4 and supersede the Cycle 3 path C selection.
+  - `.sensemaking/evidence/2026-12-20-t4-return-upstream.md` line 8, immutable file at target revision
+    (SHA-256: `ab0ff8872670e33eba675f528e3b1ad28260239316ca0fa9c833e231416d9eb4`)
+    — Next step: T4 Step 1, an owner-run real writing session through the native route for Chapters 1, 2 and 3.
+  - `.sensemaking/evidence/2026-12-20-t4-return-upstream.md` line 14, immutable file at target revision
+    (SHA-256: `ab0ff8872670e33eba675f528e3b1ad28260239316ca0fa9c833e231416d9eb4`)
+    — Code on main 48c61c3b shows Chapter N is already reachable without C: Chapter 2+ planning uses accepted prior-Chapter context.
+  - `.sensemaking/evidence/2026-12-20-t4-return-upstream.md` line 9, immutable file at target revision
+    (SHA-256: `ab0ff8872670e33eba675f528e3b1ad28260239316ca0fa9c833e231416d9eb4`)
+    — No product code changes until the owner returns real writing notes from T4 Step 1.
+
+#### Adaptive Assessment & Stage-Routing Brief
+
+**1. Reality and hard-gains health check**
+
+- Verdict: Mixed - some cycles compound, others pile on local or throwaway work.
+- Evidence: Owners compound: chapter\_planning.py plans any Chapter, Book reconciliation and publish exist, and Book 7 reached accepted Chapter 5.
+- Evidence: Recent cycles add Studio-side entry paths beside the native route: application.py keeps Chapter 1 only gates at lines 1813 and 2186.
+
+**2. Empirical outcome evidence audit**
+
+- Code and unit-test verification (not outcome evidence): Focused tests, served replays and agent critics cover Chapter-N planning, drafting, Book acceptance and export.
+- Real user, beneficiary or external-evaluator outcome data: No real writer has used Auteur; all journeys use simulated authors and agent readers.
+- WARNING: zero real user or outcome observations across recent build cycles. Passing tests do not show that the product works for anyone.
+
+**3. Upstream assumption and reconsider_when audit**
+
+- `stage:cf785b01d4830eea3b9ae8c0` (upstream assumption): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:fad1131b6e63bd0127b55733` (upstream assumption): **strained** - Guided Project formation holds, but Chapter entry has three code paths with different Chapter 1 rules, which T4 Step 2 will converge.
+- `stage:1d117c91b43c170b26e13ce0` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:dab55c878e170a1e91a3f745` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:689a195fcfd79ecaadb27279` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:f9220226236e3d1b632e05a7` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:dc011d955c32f5c24e869d7f` (upstream assumption): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:f4441711da781b1319e496d2` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:934e75047d39a85f9de78431` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:34b4763ea2c70cbcdb3a9b19` (upstream assumption): **BROKEN** - Its premise that Chapter 2 is blocked without C is false: chapter\_generation.py accepts accepted\_prior\_chapter\_context plans and Book 7 accepted Chapters 1-4 on the native route.
+- `stage:ad4836581df12a0541c5e92b` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:cb05b1e3d697b00c8780cb45` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:3d372e3485e57eef819b1948` (revisit trigger): **unverified** - Book-only scope gates remain in literary\_formalization.py; no author decision is recorded as blocked by them.
+- `stage:319d0e197f50035f24fd43d7` (revisit trigger): **unverified** - studio\_store.py still overwrites working prose on each apply; no author has yet hit a stale refusal or overwrite.
+- `stage:a07d8b51da65a80bfd00e9c0` (revisit trigger): **FIRED** - Its trigger fired: the native route already reaches Chapter N, so a real-author journey no longer only measures the C gap; the owner chose it as T4 Step 1.
+- `stage:1282d32fd2a28ea55e0081e4` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:265963c1e88700417f0a243f` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:e4cbd749072984ab658a4821` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:82e900594836f30e54ef08ec` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+
+**4. Competing stage moves**
+
+- **#1 selected: reconsider-alternative -> development-roadmap** - Supersede C and reopen the real-author journey alternative as T4, with T4 Step 1 as the next action.
+  - Fit with owner intent: Matches the owner choice of T4.
+  - Fit with the Product Definition: Keeps the long-form core central.
+  - Verified codebase prerequisites and risks: Needs only a records change now.
+  - Why it wins: Corrects a broken premise before more code is built on it.
+- **Alternative 2: return-upstream -> product-architecture** - Design one converged Chapter-N entry before any writing trial.
+  - Fit with owner intent: Addresses the seam the owner wants fixed before more adapters.
+  - Fit with the Product Definition: Serves long-form continuity across Chapters.
+  - Verified codebase prerequisites and risks: Needs design work across several owners with no author evidence yet.
+  - Why it lost: It lost because the seam to fix should be chosen from real writing friction, which T4 Step 1 supplies first.
+- **Alternative 3: execute -> verification** - Run T4 Step 1: an owner real writing session for Chapters 1 to 3 on the native route.
+  - Fit with owner intent: The owner asked for real writing evidence first.
+  - Fit with the Product Definition: Tests realized creative value directly.
+  - Verified codebase prerequisites and risks: The route exists on main; no code is needed.
+  - Why it lost: It is the action this correction routes to, not a competing build.
+- **Alternative 4: execute -> construction** - Build C anyway: generalize the Studio working-prose bridge to later Chapters.
+  - Fit with owner intent: The owner previously confirmed it.
+  - Fit with the Product Definition: It eases Studio prose into later Chapters.
+  - Verified codebase prerequisites and risks: Its adapter prerequisites exist.
+  - Why it lost: It lost because Chapter N is already reachable and it would add a second Chapter-N route.
+
+**5. Next-cycle stop / pivot guardrail**
+
+- Stop when: In T4 Step 1 the writer must copy Studio prose into Chapter 2 or 3 by hand, or hits a stale refusal or overwrite.
+- Then: Stop and return upstream to design one converged Chapter-N entry with prose history, not the narrow C adapter.
 
 ## Selection inputs
 
@@ -128,6 +192,29 @@ No indexed pending owner question.
   - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 55, immutable file at target revision
     (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
     — Convergence: keep the current definition. None of the candidates is materially
+
+### auteur-cycle3-selection
+
+- Record: `adaptive:a81771c53b02bffe0a57fdfd`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters. Both Chapter 1 refusals (the Beginner continuation and the Studio prose staging) and the book-scope precondition are in scope; the Chapter 1 and stale-source acceptance guards stay intact. Update the Stage 3 and Stage 4 records if the wiring reveals consequential design decisions, and verify with hosted L1 plus local Playwright browser tests. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- Alternative: none
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
+- Previous: adaptive:ed5a817b3624e39d32050364
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 9, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner conditions for C: keep the Chapter 1 and stale-source acceptance guards intact,
+  - `.sensemaking/evidence/2026-12-20-pr867-fresh-context-review.md` line 19, immutable file at target revision
+    (SHA-256: `5fd550f6001e77d20e17590c0e36799ce81a4cee0aa464feef1ee28378224ebd`)
+    — 3. Low: the build scope must name both Chapter 1 refusals and the book-scope precondition.
 
 ### auteur-cycle3-selection
 
