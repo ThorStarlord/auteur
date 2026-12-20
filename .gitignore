@@ -66,3 +66,5 @@ nbproject/
 ehthumbs.db
 Thumbs.db
 ```
+# Local experiment runs (never tracked)
+experiments/local-run/
