@@ -1,0 +1,4 @@
+interface:
+  display_name: "Possibility Consolidation"
+  short_description: "Reveal distinct possibilities and their relations"
+  default_prompt: "Reconcile these source expressions into an intelligible landscape, preserve meaningful differences and provenance, and develop useful new combinations without ranking."

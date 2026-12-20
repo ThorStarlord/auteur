@@ -1619,6 +1619,77 @@
           "previous_state": "devstate:a94b561515d8beb0431e1569"
         }
       }
+    },
+    {
+      "id": "devstate:40b69459d534d078a33c91f0",
+      "kind": "lifecycle_state",
+      "statement": "An independent fresh-context review of the ad5a9370 upgrade, pack compaction, owner-brief render and five L1 baseline test repairs found no High or Medium defect; pack compaction removed only copied relation evidence lists, Playwright imports were made skippable without weakening assertions, and the two seed-blueprint tests were genuinely stale against P15's accepted explicit Blueprint step.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:24",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:24"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-pr1-fresh-context-review",
+          "record_type": "developmental_state",
+          "dimension": "evidence",
+          "stage": "review",
+          "standing": "reviewed",
+          "producer": "repository-semantic-steward",
+          "previous_state": null,
+          "consumes": [
+            "devstate:a44f5cc207f884f993ba8dc9"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md",
+              "quote": "## Fresh-context substantive review",
+              "line": 24,
+              "content_sha256": "ff1ec56a52c54b4bf9809bc492bf123b0e9576d80dc110b0b0cb9d49d7a796f5"
+            }
+          ],
+          "effect": "Clears the PR 1 change set for merge subject to hosted L1.",
+          "claim_ceiling": "Diff review and focused local tests only; no human-usability, creative-value or release-qualification claim."
+        }
+      }
+    },
+    {
+      "id": "devstate:d738d4e96bc432d70227c265",
+      "kind": "lifecycle_state",
+      "statement": "Auteur's project-scope Sensemaking Skills match the ad5a9370 CLI with no skew; forward-stages and adaptive-selections packs are compacted without losing claim ids or pins; the Owner Decision and Roadmap Brief is rendered; and the five pre-existing hosted-L1 baseline failures (three Playwright collection errors and two stale seed-blueprint expectations) are repaired by test maintenance only, superseding the earlier known-baseline disposition.",
+      "epistemic_status": "observed",
+      "authority_kind": "document",
+      "authority_ref": "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:1",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:1"
+      ],
+      "attributes": {
+        "continuity_v1": {
+          "object_id": "auteur-hosted-l1-baseline-and-sensemaking-tooling",
+          "record_type": "developmental_state",
+          "dimension": "capability",
+          "stage": "verification",
+          "standing": "verified",
+          "producer": "repository-semantic-steward",
+          "previous_state": null,
+          "consumes": [
+            "devstate:a44f5cc207f884f993ba8dc9",
+            "devstate:52d5d74cf9bc556abf8ecce6"
+          ],
+          "sources": [
+            {
+              "path": ".sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md",
+              "quote": "# Sensemaking ad5a9370 upgrade, pack compaction and hosted-L1 baseline repair (2026-12-19)",
+              "line": 1,
+              "content_sha256": "ff1ec56a52c54b4bf9809bc492bf123b0e9576d80dc110b0b0cb9d49d7a796f5"
+            }
+          ],
+          "effect": "Hosted L1 can be a genuinely green gate for beginner changes; the next product cycle starts from aligned tooling and compact packs.",
+          "claim_ceiling": "Focused local tests, independent review and hosted L1 focused validation; no full-suite, human-usability or release-qualification claim."
+        }
+      }
     }
   ],
   "relations": [
@@ -3051,6 +3122,39 @@
       "derivation": "authored",
       "evidence_refs": [
         "file:.sensemaking/evidence/2026-12-19-studio-working-prose-verification-correction.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:10b476f4ab73c7536291ffd7",
+      "subject": "devstate:40b69459d534d078a33c91f0",
+      "predicate": "references",
+      "object": "devstate:a44f5cc207f884f993ba8dc9",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:24"
+      ]
+    },
+    {
+      "id": "continuity-edge:c13036cfffc38db8d7975230",
+      "subject": "devstate:d738d4e96bc432d70227c265",
+      "predicate": "references",
+      "object": "devstate:a44f5cc207f884f993ba8dc9",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:1"
+      ]
+    },
+    {
+      "id": "continuity-edge:46c0113ffa48045982f52657",
+      "subject": "devstate:d738d4e96bc432d70227c265",
+      "predicate": "references",
+      "object": "devstate:52d5d74cf9bc556abf8ecce6",
+      "epistemic_status": "observed",
+      "derivation": "authored",
+      "evidence_refs": [
+        "file:.sensemaking/evidence/2026-12-19-sensemaking-ad5a9370-upgrade-and-l1-baseline.md:line:1"
       ]
     }
   ]

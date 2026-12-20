@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reflective Learning"
+  short_description: "Turn experience into a stronger future repertoire"
+  default_prompt: "Recover the actual experience and its surprises, develop conditional domain or methodological insights, and exercise useful transfer on a new case."

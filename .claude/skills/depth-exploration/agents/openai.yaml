@@ -1,0 +1,4 @@
+interface:
+  display_name: "Depth Exploration"
+  short_description: "Discover what follows from a possibility"
+  default_prompt: "Develop this possibility into a concrete conditional world; follow causal effects, interactions, success and failure, and new possibilities without premature selection."

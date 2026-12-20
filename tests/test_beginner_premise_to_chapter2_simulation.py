@@ -176,6 +176,8 @@ def test_scripted_novice_reaches_contextual_chapter_two_without_mechanical_dead_
         continuation = app.projection()
 
         steps = (
+            # P15: the derived Blueprint is seeded explicitly before Chapter work.
+            ("seed-blueprint", app.seed_blueprint),
             ("propose-outline", app.propose_outline),
             ("accept-outline", app.accept_outline),
             ("propose-chapter-plan", app.propose_chapter_plan),

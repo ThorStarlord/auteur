@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generative Understanding"
+  short_description: "Make previously obscure relationships intelligible"
+  default_prompt: "Develop a productive explanation or conceptual distinction from concrete cases, challenge it, and discover what it makes newly possible."

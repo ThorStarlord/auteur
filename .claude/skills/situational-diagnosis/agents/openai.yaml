@@ -1,0 +1,4 @@
+interface:
+  display_name: "Situational Diagnosis"
+  short_description: "Discover what is happening and why"
+  default_prompt: "Reconstruct the actual situation, inspect decisive evidence, contrast causal explanations and locate the consequential relationship producing it."

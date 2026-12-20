@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Synthesis"
+  short_description: "Construct coherent, generative arrangements"
+  default_prompt: "Develop an integrated architecture from concrete experiences, interacting mechanisms and constraints; show what the whole enables and how it operates."

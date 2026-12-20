@@ -4,7 +4,7 @@ import os
 import re
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+import pytest
 
 from auteur.beginner.chapter_generation import complete_chapter_generation
 from auteur.beginner.chapter_planning import (
@@ -18,6 +18,8 @@ from auteur.host_agent import build_host_agent_response, load_host_agent_request
 from auteur.project import Project
 
 from tests.test_beginner_chapter_n_planning import _chapter_two_plan, _project
+
+sync_playwright = pytest.importorskip("playwright.sync_api").sync_playwright
 
 
 def test_served_artistic_revision_preserves_selected_working_source(tmp_path: Path) -> None:

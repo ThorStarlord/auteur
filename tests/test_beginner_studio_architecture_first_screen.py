@@ -8,12 +8,13 @@ import json
 import os
 
 import pytest
-from playwright.sync_api import sync_playwright
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 from auteur.beginner.studio_architecture import complete_architecture, prepare_architecture
 from auteur.beginner.studio_store import CanvasStore
 from auteur.host_agent import HostAgentRequest, build_host_agent_response
+
+sync_playwright = pytest.importorskip("playwright.sync_api").sync_playwright
 
 
 def node(id_, title, category, summary):

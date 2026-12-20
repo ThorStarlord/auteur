@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adversarial Review"
+  short_description: "Challenge understanding to make it stronger"
+  default_prompt: "Reconstruct the strongest version of this claim or proposal, develop consequential grounded objections and responses, and discover what should change."
