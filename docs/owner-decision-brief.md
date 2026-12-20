@@ -253,14 +253,14 @@ For every decision fork: the chosen option, then every option that was set aside
 
 ### Adaptive stage selection - what to do next
 
-**Chosen: stop and ask the owner (target: development-roadmap)**
+**Chosen: carry out construction or verification work (target: construction)**
 
-- **Reasoning:** Present the re-examined Product Definition and the \#1 Cycle 3 recommendation (continue the Book from Studio: later-Chapter handoff) with the full path comparison, and wait for the owner to confirm or redirect before any Cycle 3 code.
-- **What it does:** Pauses construction for owner confirmation of the Cycle 3 roadmap.
-- **Other dispositions considered:** advance to the next Forward stage; carry out construction or verification work; reopen a previously deferred option; go back and revise an earlier stage. The selection record states why none of them is warranted now.
-- **Revisit when:** The owner confirms a path (then execute construction) or redirects to another explored path or a new one.
+- **Reasoning:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- **What it does:** Moves Cycle 3 from owner question to construction of the later-Chapter Studio handoff.
+- **Other dispositions considered:** advance to the next Forward stage; stop and ask the owner; reopen a previously deferred option; go back and revise an earlier stage. The selection record states why none of them is warranted now.
+- **Revisit when:** The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
 
-<sub>Traceable record: `adaptive:a27096cca2bf5d41c0d3e1d6` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:ed5a817b3624e39d32050364` (identity only; read the text above).</sub>
 
 ## 3. Final development roadmap (Stage 5)
 
@@ -286,16 +286,16 @@ For every decision fork: the chosen option, then every option that was set aside
 
 ### The #1 recommendation right now
 
-- **Recommendation:** Present the re-examined Product Definition and the \#1 Cycle 3 recommendation (continue the Book from Studio: later-Chapter handoff) with the full path comparison, and wait for the owner to confirm or redirect before any Cycle 3 code.
-- **Why it serves owner intent:** The owner asked to confirm Cycle 3 before coding, and the roadmap choice is owner-reserved.
-- **How it advances the Product Definition:** The Product Definition was kept, so the question is only which slice best serves sustained long-form work.
-- **What the codebase requires first, and the risks:** Code checks show later-Chapter planning exists while history storage and native scope do not, which grounds the recommendation.
-- **Why it beats the other paths:** Asking now beats executing because the roadmap is an owner decision; it beats returning upstream because Stage 2 found no better definition.
-- **What would change this recommendation:** The owner confirms a path (then execute construction) or redirects to another explored path or a new one.
+- **Recommendation:** Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
+- **Why it serves owner intent:** The owner chose this path directly and kept the real-author journey as the next step, which matches the recorded Studio-to-Project priority.
+- **How it advances the Product Definition:** Sustained long-form work is the Product Definition's core; a Studio bridge that stops at Chapter 1 cannot carry a Book.
+- **What the codebase requires first, and the risks:** Per-Chapter planning already plans any Chapter and the imported-draft owner accepts any Chapter index; two explicit Chapter 1 gates remain to be replaced with Chapter N plan freshness checks.
+- **Why it beats the other paths:** It beats running the real-author journey first, which would stop at Chapter 1 and mostly measure this gap, and beats history storage and native scope, whose prerequisites are absent and whose need is unobserved.
+- **What would change this recommendation:** The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
 
 Approve it, or redirect by choosing any path in section 2.
 
-<sub>Traceable record: `adaptive:a27096cca2bf5d41c0d3e1d6` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:ed5a817b3624e39d32050364` (identity only; read the text above).</sub>
 
 ## 4. Independent critic objections and owner choice points
 

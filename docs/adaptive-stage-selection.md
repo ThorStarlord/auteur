@@ -16,17 +16,20 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-cycle3-selection
 
-- Record: `adaptive:a27096cca2bf5d41c0d3e1d6`
-- Disposition: **owner-question**; target: **development-roadmap**; standing: **selected**
-- Statement: Present the re-examined Product Definition and the \#1 Cycle 3 recommendation (continue the Book from Studio: later-Chapter handoff) with the full path comparison, and wait for the owner to confirm or redirect before any Cycle 3 code.
+- Record: `adaptive:ed5a817b3624e39d32050364`
+- Disposition: **execute**; target: **construction**; standing: **selected**
+- Statement: Execute Cycle 3 construction: continue the Book from Studio by extending the Studio working-prose bridge to later planned Chapters, keeping the Chapter 1 and stale-source acceptance guards. The owner confirmed this path; the real-author Studio to Chapter 2 journey is queued directly after it lands.
 - Alternative: none
 - Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
-- Reconsider when: The owner confirms a path (then execute construction) or redirects to another explored path or a new one.
-- Previous: adaptive:b0f5e194a21f7c28d85226fe
+- Reconsider when: The later-Chapter wiring proves to need new compiler semantics, a new store or a weaker acceptance guard; or the owner redirects.
+- Previous: adaptive:a27096cca2bf5d41c0d3e1d6
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 55, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — Convergence: keep the current definition. None of the candidates is materially
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 6, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Owner decision: proceed with C, Continue the Book from Studio (later Chapters).
+  - `.sensemaking/evidence/2026-12-20-owner-confirms-cycle3.md` line 7, immutable file at target revision
+    (SHA-256: `a759d691f007fd5311ed9cb3351eb0c7d7957fcaf7922d05e83c4ccb381f861b`)
+    — Queued next: D, the real-author Studio to Chapter 2 journey, immediately after C lands.
 
 ## Selection inputs
 
@@ -104,6 +107,20 @@ the rendering does not include its own enclosing commit ID.
 No indexed pending owner question.
 
 ## Historical adaptive selections
+
+### auteur-cycle3-selection
+
+- Record: `adaptive:a27096cca2bf5d41c0d3e1d6`
+- Disposition: **owner-question**; target: **development-roadmap**; standing: **selected**
+- Statement: Present the re-examined Product Definition and the \#1 Cycle 3 recommendation (continue the Book from Studio: later-Chapter handoff) with the full path comparison, and wait for the owner to confirm or redirect before any Cycle 3 code.
+- Alternative: none
+- Consumes: stage:cf785b01d4830eea3b9ae8c0, stage:34b4763ea2c70cbcdb3a9b19, devstate:a44f5cc207f884f993ba8dc9
+- Reconsider when: The owner confirms a path (then execute construction) or redirects to another explored path or a new one.
+- Previous: adaptive:b0f5e194a21f7c28d85226fe
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 55, immutable file at target revision
+    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
+    — Convergence: keep the current definition. None of the candidates is materially
 
 ### auteur-series-authority-disclosure
 
