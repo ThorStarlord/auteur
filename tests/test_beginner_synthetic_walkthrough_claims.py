@@ -39,6 +39,7 @@ PREMISE = (
 )
 
 CONTINUATION_ACTIONS = {
+    "seed-blueprint",
     "propose-outline",
     "accept-outline",
     "propose-chapter-plan",
@@ -259,6 +260,18 @@ def test_synthetic_walkthrough_covers_the_four_experiential_claims(tmp_path: Pat
         assert "accept-direction" not in available
         assert "accept-identity" not in available
         assert "accept-structure" not in available
+        continuation_actions = [action for action in available if action in CONTINUATION_ACTIONS]
+        # P15 made the derived Blueprint an explicit single step before Chapter work.
+        assert continuation_actions == ["seed-blueprint"]
+        assert projection["primary_action"] == {
+            "action_id": "seed-blueprint",
+            "label": "Create Blueprint from accepted Identity",
+            "kind": "continuation",
+            "reason": "Create the Blueprint derived from accepted Identity before Chapter work.",
+        }
+        projection = _command(server, workspace_id, "seed-blueprint", projection)
+        available = projection["available_actions"]
+        assert "seed-blueprint" not in available
         continuation_actions = [action for action in available if action in CONTINUATION_ACTIONS]
         assert continuation_actions == ["propose-outline"]
         assert projection["primary_action"] == {

@@ -3,7 +3,6 @@ import os
 import socket
 
 import pytest
-from playwright.sync_api import sync_playwright
 
 from auteur.beginner.server import BeginnerWorkspaceServer
 
@@ -31,6 +30,7 @@ def test_server_queues_a_full_parallel_page_load_while_accept_is_busy(tmp_path):
 
 @pytest.fixture(scope="module")
 def browser():
+    sync_playwright = pytest.importorskip("playwright.sync_api").sync_playwright
     with sync_playwright() as playwright:
         options = {"headless": True, "args": ["--no-sandbox"]}
         if os.environ.get("CHROMIUM_PATH"):
