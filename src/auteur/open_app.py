@@ -65,6 +65,7 @@ def is_auteur_running(port: int, *, opener=urlopen) -> bool:
 
 
 _PORT_SEARCH_LIMIT = 50
+_ADDRESS_IN_USE = {98, 48, 10048}  # EADDRINUSE on Linux, macOS, Windows
 
 
 def _dependencies(provider: str | None, model: str | None) -> BeginnerRuntimeDependencies:
@@ -129,6 +130,9 @@ def open_auteur(
                 dependencies=_dependencies(provider, model),
             )
         except OSError as exc:
+            if exc.errno not in _ADDRESS_IN_USE:
+                print(f"Could not start Auteur on 127.0.0.1:{candidate}: {exc}.", file=sys.stderr)
+                return 1
             if candidate == requested_port:
                 print(
                     f"Could not start Auteur on 127.0.0.1:{candidate}: {exc}. "
