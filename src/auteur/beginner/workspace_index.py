@@ -41,6 +41,20 @@ def _premise_preview(premise: str, *, limit: int = 180) -> str:
     return (clipped or compact[: limit - 1]).rstrip(" ,;:-") + "…"
 
 
+def _story_title(session: SessionEnvelope) -> str | None:
+    """The chosen story's title, so re-entry shows the Book, not its premise."""
+    recommendation = session.discovery_recommendation
+    selected = getattr(recommendation, "selected_direction_id", None)
+    if recommendation is None or selected is None:
+        return None
+    try:
+        title = recommendation.direction(selected).identity_candidate.title
+    except (KeyError, AttributeError):
+        return None
+    title = " ".join(str(title or "").split())
+    return title or None
+
+
 def list_workspace_summaries(project_root: Path | str) -> tuple[WorkspaceSummary, ...]:
     """Return readable workspaces newest-first without mutating or repairing them."""
 
@@ -67,7 +81,7 @@ def list_workspace_summaries(project_root: Path | str) -> tuple[WorkspaceSummary
                 WorkspaceSummary(
                     workspace_id=candidate.name,
                     project_id=session.project_id,
-                    title=_display_title(session.premise),
+                    title=_story_title(session) or _display_title(session.premise),
                     premise_preview=_premise_preview(session.premise),
                     session_version=session.session_version,
                     accepted_milestones=tuple(

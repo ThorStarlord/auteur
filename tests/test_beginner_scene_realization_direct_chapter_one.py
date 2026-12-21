@@ -287,17 +287,19 @@ def test_rejected_scene_knowledge_does_not_mutate_the_projected_scene(tmp_path: 
         runtime="test-runtime",
         model="test-model",
     )
-    complete_scene_realization_handoff(
-        app,
-        chapter_index=1,
-        scene_id="scene_01_02",
-        command_id="reject-impossible-knowledge",
-        response_payload=second_response.model_dump(),
-    )
-
     scene_path = root / "chapters" / "01" / "scenes" / "scene_01_02.yaml"
     original_scene = scene_path.read_bytes()
-    with pytest.raises(ValueError, match="Layer 3 knowledge validation"):
+    # The knowledge check now runs when the response is submitted, naming the fact.
+    with pytest.raises(ValueError, match="Layer 3 knowledge validation") as refused:
+        complete_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_02",
+            command_id="reject-impossible-knowledge",
+            response_payload=second_response.model_dump(),
+        )
+    assert "Mara already knows an unsupported fact." in str(refused.value)
+    with pytest.raises(ValueError, match="not ready for author review"):
         accept_scene_realization_handoff(
             app,
             chapter_index=1,

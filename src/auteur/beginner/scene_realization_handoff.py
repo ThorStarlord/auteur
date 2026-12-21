@@ -265,12 +265,19 @@ def complete_scene_realization_handoff(
         allow_unicode=True,
     ).encode("utf-8")
     candidate_sha256 = hashlib.sha256(candidate_content).hexdigest()
-    if receipt.get("status") in {"completed", "accepted"}:
+    replaceable = (
+        receipt.get("status") == "completed"
+        and receipt.get("candidate_status") != SceneStatus.READY.value
+    )
+    if receipt.get("status") in {"completed", "accepted"} and not replaceable:
         if (
             receipt.get("candidate_sha256") != candidate_sha256
             or receipt.get("response_sha256") != response_sha256
         ):
-            raise ValueError("Scene Realization request already completed with a different response")
+            raise ValueError(
+                "Scene Realization request already completed with a different response; "
+                "prepare a new request to replace an acceptable proposal"
+            )
         return {
             "chapter_index": chapter_index,
             "scene_id": scene_id,
@@ -286,6 +293,20 @@ def complete_scene_realization_handoff(
             "candidate_sha256": candidate_sha256,
             "replayed": True,
         }
+
+    if candidate.status is SceneStatus.READY:
+        # Validate at submission, not only at Accept, so an agent can correct
+        # the same request instead of producing an unacceptable candidate.
+        reasons = _knowledge_violations(candidate)
+        if not reasons:
+            _, reasons = _preflight(
+                source,
+                scene_id=scene_id,
+                chapter_index=chapter_index,
+                candidate_content=candidate_content,
+            )
+        if reasons:
+            raise ValueError(_validation_message(reasons))
 
     write_host_agent_response(paths["response"], response)
     _write_bytes_atomic(paths["candidate"], candidate_content)
@@ -311,6 +332,81 @@ def complete_scene_realization_handoff(
         "candidate_sha256": candidate_sha256,
         "replayed": False,
     }
+
+
+
+def _knowledge_violations(candidate: SceneOutline) -> list[str]:
+    """Layer 3 knowledge violations, each with its fix, in author language."""
+    validation = KnowledgeValidator().validate_scene(candidate)
+    return [
+        (f"Fact \"{violation.fact_what}\": " if violation.fact_what else "")
+        + violation.message
+        + (f" Fix: {violation.suggestion}" if violation.suggestion else "")
+        for violation in validation.violations
+    ]
+
+
+def _validation_message(reasons: list[str]) -> str:
+    return (
+        "Scene Realization failed Layer 3 knowledge validation. Correct the response and "
+        "submit it again to the same request: " + "; ".join(reasons)
+    )
+
+
+def _preflight(
+    source: dict[str, Any],
+    *,
+    scene_id: str,
+    chapter_index: int,
+    candidate_content: bytes,
+) -> tuple[list[DependencySpec], list[str]]:
+    """Run the provenance-level continuity check the accepted Scene must pass."""
+    scene_path = source["scene_path"]
+    if scene_path is None:
+        raise ValueError("Scene Realization target is missing")
+    store = ArtifactStore(source["root"])
+    scene_path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary_name = tempfile.mkstemp(
+        prefix=f".{scene_id}-preflight-",
+        suffix=".yaml",
+        dir=scene_path.parent,
+    )
+    os.close(descriptor)
+    preflight_path = Path(temporary_name)
+    try:
+        preflight_path.write_bytes(candidate_content)
+        dependencies = [
+            dependency
+            for dependency in store._infer_dependencies(preflight_path, "scene_realization")
+            if dependency.artifact_type != "chapter_outline"
+        ]
+        dependencies.append(
+            DependencySpec(
+                artifact_id=store.artifact_id_for(source["outline_path"]),
+                artifact_type="chapter_outline",
+                path=source["outline_path"],
+                kind=DependencyKind.STRUCTURAL,
+                source=DependencySource.DECLARED,
+            )
+        )
+        dependencies.append(
+            DependencySpec(
+                artifact_id=f"chapter_{chapter_index:02d}_accepted_prose",
+                artifact_type="accepted_chapter_prose",
+                path=source["final_path"],
+                kind=DependencyKind.SEMANTIC,
+                source=DependencySource.DECLARED,
+            )
+        )
+        preflight = ArtifactMetadata(
+            artifact_id=store.artifact_id_for(scene_path),
+            artifact_type="scene_realization",
+            content_hash=store.content_hash(preflight_path),
+            dependencies=store._records(dependencies),
+        )
+        return dependencies, store._knowledge_invalid(preflight_path, preflight)
+    finally:
+        preflight_path.unlink(missing_ok=True)
 
 
 def accept_scene_realization_handoff(
@@ -367,60 +463,18 @@ def accept_scene_realization_handoff(
     candidate_hash = hashlib.sha256(candidate_content).hexdigest()
     if candidate_hash != receipt.get("candidate_sha256"):
         raise ValueError("Scene Realization candidate changed after author review")
-    validation = KnowledgeValidator().validate_scene(candidate)
-    if not validation.is_valid:
-        raise ValueError("Scene Realization failed Layer 3 knowledge validation")
-
+    violations = _knowledge_violations(candidate)
+    if violations:
+        raise ValueError(_validation_message(violations))
     scene_path = source["scene_path"]
     if scene_path is None:
         raise ValueError("Scene Realization target is missing")
     store = ArtifactStore(source["root"])
-    descriptor, temporary_name = tempfile.mkstemp(
-        prefix=f".{scene_id}-preflight-",
-        suffix=".yaml",
-        dir=scene_path.parent,
+    dependencies, invalid_reasons = _preflight(
+        source, scene_id=scene_id, chapter_index=chapter_index, candidate_content=candidate_content
     )
-    os.close(descriptor)
-    preflight_path = Path(temporary_name)
-    try:
-        preflight_path.write_bytes(candidate_content)
-        dependencies = [
-            dependency
-            for dependency in store._infer_dependencies(preflight_path, "scene_realization")
-            if dependency.artifact_type != "chapter_outline"
-        ]
-        dependencies.append(
-            DependencySpec(
-                artifact_id=store.artifact_id_for(source["outline_path"]),
-                artifact_type="chapter_outline",
-                path=source["outline_path"],
-                kind=DependencyKind.STRUCTURAL,
-                source=DependencySource.DECLARED,
-            )
-        )
-        dependencies.append(
-            DependencySpec(
-                artifact_id=f"chapter_{chapter_index:02d}_accepted_prose",
-                artifact_type="accepted_chapter_prose",
-                path=source["final_path"],
-                kind=DependencyKind.SEMANTIC,
-                source=DependencySource.DECLARED,
-            )
-        )
-        preflight = ArtifactMetadata(
-            artifact_id=store.artifact_id_for(scene_path),
-            artifact_type="scene_realization",
-            content_hash=store.content_hash(preflight_path),
-            dependencies=store._records(dependencies),
-        )
-        invalid_reasons = store._knowledge_invalid(preflight_path, preflight)
-        if invalid_reasons:
-            raise ValueError(
-                "Scene Realization failed Layer 3 knowledge validation: "
-                + "; ".join(invalid_reasons)
-            )
-    finally:
-        preflight_path.unlink(missing_ok=True)
+    if invalid_reasons:
+        raise ValueError(_validation_message(invalid_reasons))
 
     _write_bytes_atomic(scene_path, candidate_content)
     metadata = store.accept(

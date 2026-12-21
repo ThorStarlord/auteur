@@ -536,10 +536,12 @@ def test_beginner_default_premise_to_prose_path_targets_eight_visible_interactio
         "Use this direction",
         "Yes, keep going",
         "Use recommended story shape",
+        # T4 trial: the recommended shape is shown for review, never accepted silently.
+        "Use this story shape",
         "Plan Chapter 1 →",
         "Ask your coding agent to draft Chapter 1",
     )
-    assert len(default_path) == 8
+    assert len(default_path) == 9
     combined = html + js + _read(PROJECTIONS)
     for interaction in default_path:
         assert interaction in combined

@@ -170,7 +170,7 @@ class PlanningCall(BaseModel):
             pov_type=blueprint.identity.pov_type,
             act_structure=blueprint.structure.act_structure,
             estimated_chapters=blueprint.structure.estimated_chapters or 0,
-            contract_rules=_flatten_contract(contract),
+            contract_rules=_flatten_contract(contract, blueprint.identity_propagation),
             forbidden_tropes=list(contract.forbidden_tropes),
             expected_elements=list(contract.expected_elements),
             story_engine_want=engine.main_thread.want.author_text if engine else None,
@@ -201,8 +201,29 @@ def _emotional_target_for_act(
     return blueprint.emotional_design.overall_emotional_arc
 
 
+_EXCLUSION_LABELS = {
+    "identity.not_this.custom_rules": "NOT THIS (exclusion; the story must avoid this): ",
+    "identity.rejected_directions.custom_rules": "REJECTED DIRECTION (avoid): ",
+}
+
+
+def _custom_rule_labels(propagation: object | None) -> dict[int, str]:
+    """Map custom_rules indexes that came from Identity exclusions to labels."""
+    labels: dict[int, str] = {}
+    for outcome in getattr(propagation, "outcomes", None) or ():
+        label = _EXCLUSION_LABELS.get(getattr(outcome, "rule", ""))
+        destination = str(getattr(outcome, "destination", "") or "")
+        if label and destination.startswith("contract.custom_rules[") and destination.endswith("]"):
+            try:
+                labels[int(destination[len("contract.custom_rules["):-1])] = label
+            except ValueError:
+                continue
+    return labels
+
+
 def _flatten_contract(
     contract: AuthorAudienceContract,
+    propagation: object | None = None,
 ) -> list[str]:
     rules = [
         f"content_rating = {contract.content_rating.value}",
@@ -213,7 +234,12 @@ def _flatten_contract(
         f"child_harm = {contract.child_harm}",
         f"mandatory_ending_tone = {contract.mandatory_ending_tone.value}",
     ]
-    rules.extend(contract.custom_rules)
+    # Exclusions propagated from Identity ``not_this`` are rules about what
+    # the story is NOT; unlabelled they read as requirements (T4 trial).
+    labels = _custom_rule_labels(propagation)
+    rules.extend(
+        labels.get(index, "") + rule for index, rule in enumerate(contract.custom_rules)
+    )
     return rules
 
 

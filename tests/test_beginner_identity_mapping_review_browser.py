@@ -1,6 +1,8 @@
 """The served Identity review lets authors preserve their selected direction."""
 from __future__ import annotations
 
+import pytest
+
 from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.discovery_models import (
     DiscoveryRecommendationStatus,
@@ -16,7 +18,8 @@ from auteur.beginner.server import BeginnerWorkspaceServer
 
 
 def test_served_identity_review_can_keep_selected_direction_value(tmp_path) -> None:
-    from playwright.sync_api import expect, sync_playwright
+    sync_api = pytest.importorskip("playwright.sync_api")
+    expect, sync_playwright = sync_api.expect, sync_api.sync_playwright
 
     selected_identity = HYBRID_SELECTED_IDENTITY.model_copy(
         update={
@@ -91,6 +94,16 @@ def test_served_identity_review_can_keep_selected_direction_value(tmp_path) -> N
             assert revised["mapping_preview"]["candidate_identity"]["story_type"]["genre"] == "other"
             assert "story_identity" not in {ref["milestone_id"] for ref in revised["canonical_refs"]}
 
+            # T4 trial: Book length must be confirmed before the Identity locks it.
+            # Wait for the re-render that follows the mapping change to land first.
+            expect(page.get_by_test_id("preserve-identity-mapping")).to_have_count(0)
+            assert page.locator("#accept-story-identity").is_disabled()
+            assert "What accepting this commits your Book to" in page.locator(
+                "#identity-candidate"
+            ).inner_text()
+            page.locator("#identity-book-length").select_option("novella")
+            page.locator("#identity-set-book-length").click()
+            expect(page.locator("#accept-story-identity")).to_be_enabled(timeout=10000)
             page.locator("#accept-story-identity").click()
             page.wait_for_function(
                 """async (path) => {

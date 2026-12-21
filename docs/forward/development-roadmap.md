@@ -18,27 +18,109 @@ the rendering does not include its own enclosing commit ID.
 
 ### auteur-development-roadmap
 
-- Record: `stage:34b4763ea2c70cbcdb3a9b19`
+- Record: `stage:08896fa82b0ba2a5155c97a8`
 - Forward stage: development-roadmap; standing: **active**
-- Statement: The next bounded product work is to continue the Book from Studio: generalize the book-scope Studio working-prose bridge from Chapter 1 to the next planned Chapter. An author with an accepted Chapter N plan from the existing per-Chapter planning owner can choose a scene from the current book-scope Studio source snapshot and stage its exact prose as a Chapter N working draft through the existing imported-draft owner, with the same Studio provenance, planning identity and acceptance freshness checks used for Chapter 1. Earlier accepted Chapters stay unchanged and the existing Keep-this-draft owner remains the only acceptance path. After that, run a real-author Studio to Chapter 2 journey to gather creative-value evidence, then reassess native scope, working-prose history and non-Book sources.
-- Effect: Sets later-Chapter Studio handoff as the next bounded product slice, followed by real-author journey evidence and reassessment.
-- Claim ceiling: Roadmap recommendation at this revision awaiting owner confirmation; no implementation authority by itself, no calendar, human-usability or creative-value claim.
-- Previous state: stage:9edf561fe172617e99cf0192
-- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:a9efdbbd35f150ff014d846e, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6, devstate:a44f5cc207f884f993ba8dc9, intent:0b84fabf09a5fd2cd6412603
+- Statement: Development Roadmap: fix the four T4 Step 1 native-route blockers found by an agent-operated trial before pursuing C, then put a human writer on the fixed route, converge Chapter entry with a coding-agent critic step, and finish a 6-8 Chapter Book.
+- Effect: Sets fixing the T4 Step 1 native-route blockers as the current slice, ahead of C, followed by human writing on the fixed route, Chapter-entry convergence with a coding-agent critic step, and a finished Book.
+- Claim ceiling: Owner-directed roadmap at this revision; the trial behind it was agent-operated, so it carries no human-usability or creative-value claim.
+- Previous state: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:9edf561fe172617e99cf0192, stage:dc011d955c32f5c24e869d7f, devstate:304715e7b56966820a526f1c, stage:cf785b01d4830eea3b9ae8c0, devstate:21492db45cebdff435c1244f, devstate:a9efdbbd35f150ff014d846e, devstate:0da058eaa760b97f3b7b1218, devstate:52d5d74cf9bc556abf8ecce6, devstate:a44f5cc207f884f993ba8dc9, intent:0b84fabf09a5fd2cd6412603, stage:34b4763ea2c70cbcdb3a9b19, stage:a07d8b51da65a80bfd00e9c0
 - Pinned sources:
-  - `src/auteur/beginner/application.py` line 2187, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
-    — Studio working prose staging currently supports Chapter 1 only.
-  - `src/auteur/beginner/chapter_planning.py` line 130, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `c95e0fc3a0bba48c9c7f328d018cfa0a067dc34454fbbae1e325b60fe4dca4c0`)
-    — Return the selected working Studio division for this Chapter, if present.
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 62, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — \*\*C. Continue the Book from Studio (later-Chapter handoff) - \#1.\*\*
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 5, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — The trial was agent-operated, not human-clicked: Claude Code wrote the premise, every agent response and all three chapters.
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 7, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — No Studio prose was copied by hand and no stale refusal or overwrite was hit on Chapter entry.
+  - `experiments/t4-step1-native-route-20261220/README.md` line 46, revision `b14e460f7aedfd7bde28b9d04924f9f7b0902770`
+    (SHA-256: `5b34a286ccdef2effa377c8b58130bec0ba32a2575393e9d822a61f2b11bd4b7`)
+    — Showstoppers (each fixed on \`fix/t4-native-route-blockers\`, with regressions):
+  - `src/auteur/beginner/browser/app.js` line 3334, revision `b14e460f7aedfd7bde28b9d04924f9f7b0902770`
+    (SHA-256: `83b3ae884e952402d6e7c69673a7d9eca7af0d03e1fcf3f35cff971a373b6a10`)
+    — Scene Realization is optional: next-Chapter planning reads the accepted
+  - `src/auteur/beginner/discovery.py` line 317, revision `b14e460f7aedfd7bde28b9d04924f9f7b0902770`
+    (SHA-256: `80c1ed13213527384ec9d6bc173ddcf87d789bb3e5b742c1f538b975c980bae4`)
+    — def without\_assumed\_story\_type(
+  - `src/auteur/open_app.py` line 35, revision `b14e460f7aedfd7bde28b9d04924f9f7b0902770`
+    (SHA-256: `9fb9b7ae00877190ceb51a910d464fe7fcffc25e5a37c496dc30599d2cda9161`)
+    — def project\_fingerprint(project: Path) -\> str:
+  - `src/auteur/beginner/scene_realization_handoff.py` line 298, revision `b14e460f7aedfd7bde28b9d04924f9f7b0902770`
+    (SHA-256: `78f12ab816b9e35522a14f6d6776bc8b3ca279a84f49e4dceb0e3a36d5901b2e`)
+    — \# Validate at submission, not only at Accept, so an agent can correct
 
 ## Multi-horizon completion roadmap
 
-This roadmap record predates the multi-horizon completion contract: it names a next step but records no horizons to a complete product, no compared multi-step trajectories and no architectural-ceiling / throwaway-adapter check. Treat that as an open gap; the next Stage 5 revision must add them.
+**Horizon 1 - immediate core**
+
+- Outcome: A writer can go from a Studio Story Vision to three kept Chapters on the native route with no hidden gate, no silent default and no cross-project server.
+- Steps:
+  1. Fix the four T4 Step 1 blockers on the native route: optional Scene Realization, visible Identity and Structure defaults with explicit Book length, project-safe auteur open, and Scene Realization validation at submission.
+  2. Record the agent-operated trial and its friction as evidence, not as human adequacy.
+- How it builds toward completion: Removes the blockers that would otherwise dominate any human trial.
+
+**Horizon 2 - empirical adequacy and user validation**
+
+- Outcome: A human writer completes T4 Step 1 on the fixed route and the owner judges whether the chapters are worth continuing.
+- Steps:
+  1. The owner reads the three agent-written Chapters and a human writer repeats T4 Step 1 on the fixed route, recording friction.
+  2. Add a host-agent Chapter critic step if the human run confirms review is missed.
+- How it builds toward completion: Supplies the first real-writer observations that decide convergence and prose-history work.
+
+**Completion horizon - a genuinely complete, usable product**
+
+- Outcome: A writer finishes and exports a 6-8 Chapter Book, starts Book 2, and the release is qualified on an exact frozen candidate.
+- Steps:
+  1. Converge Chapter entry onto the Chapter-N owner and add a host-agent critic step, so every Chapter gets the same review on the coding-agent route.
+  2. A human writer finishes a compact 6-8 Chapter Book with export, then starts Book 2; then release qualification.
+- How it builds toward completion: A complete, usable long-form product on one Chapter-N route.
+
+### Trajectories to completion compared
+
+**Selected: fix-native-blockers-first**
+
+- Steps:
+  1. Fix the four T4 Step 1 blockers on the native route: optional Scene Realization, visible Identity and Structure defaults with explicit Book length, project-safe auteur open, and Scene Realization validation at submission.
+  2. The owner reads the three agent-written Chapters and a human writer repeats T4 Step 1 on the fixed route, recording friction.
+  3. Converge Chapter entry onto the Chapter-N owner and add a host-agent critic step, so every Chapter gets the same review on the coding-agent route.
+  4. A human writer finishes a compact 6-8 Chapter Book with export, then starts Book 2; then release qualification.
+- Fit with owner intent: Matches the owner direction after the trial.
+- Fit with the Product Definition: Keeps one native Chapter-N route at the center of long-form work.
+- Verified codebase prerequisites and risks: All owners exist on main; the fixes are bounded and regression-tested.
+- Why it wins: Chosen: it removes observed blockers before spending human time or adding a second route.
+- Throwaway-adapter / hard-gains risk: Low: fixes land in the existing owners and browser surface rather than new adapters.
+- What gets harder in Horizons 2-3 if taken now: Little: convergence and critics build on the same Chapter-N owner.
+- Condition that forces pivoting to the foundational refactor: A human writer on the fixed route refuses the native route and writes only in Studio prose, which would justify a converged Studio entry.
+
+**Not selected: bridge-c-first**
+
+- Steps:
+  1. Build C first: let Studio working prose seed Chapter 2 and later drafts through the later-Chapter bridge.
+  2. Then fix whichever native-route blockers still matter once writers draft in Studio.
+  3. Then run the real-author journey on the bridge route.
+- Fit with owner intent: The owner chose C before the trial and has now stopped it.
+- Fit with the Product Definition: Serves writers who draft in Studio, a need the trial did not show.
+- Verified codebase prerequisites and risks: Needs a later-Chapter adapter beside the native owner.
+- Why it lost: Lost: it adds a second Chapter-N route and leaves the observed blockers in place.
+- Throwaway-adapter / hard-gains risk: High: a narrow Studio-to-Chapter-N adapter beside the native owner.
+- What gets harder in Horizons 2-3 if taken now: Convergence must later remove or absorb the second route.
+- Condition that forces pivoting to the foundational refactor: Writers hand-copy Studio prose into later Chapters.
+
+**Not selected: human-trial-on-unfixed-route**
+
+- Steps:
+  1. Run a human T4 Step 1 on the unfixed route before any code, to measure the blockers on a real writer.
+  2. Then fix the blockers that human run confirms.
+  3. Then converge Chapter entry and complete a Book as in the fix-first path.
+- Fit with owner intent: Matches the original T4 intent of human notes before code.
+- Fit with the Product Definition: Measures real-writer adequacy directly.
+- Verified codebase prerequisites and risks: No code needed first, but the known blockers stay.
+- Why it lost: Lost: the agent run already exposed the showstoppers, so a human would spend the session rediscovering them.
+- Throwaway-adapter / hard-gains risk: None in the near term; no code.
+- What gets harder in Horizons 2-3 if taken now: Delays every horizon by one human session spent on known defects.
+- Condition that forces pivoting to the foundational refactor: The fixes are disputed and only human evidence can settle them.
 
 ## Consumed records and context
 
@@ -295,106 +377,114 @@ No indexed findings or reviews consume this active record.
 
 ### auteur-roadmap-full-working-prose-history-first
 
-- Record: `stage:319d0e197f50035f24fd43d7`
+- Record: `stage:3646eff6696ef2b52d81224d`
 - Forward stage: development-roadmap; standing: **deferred**
 - Statement: Build Studio working-prose revision history and in-place draft refresh before extending the bridge.
 - Effect: Would replace stale-source refusals with history and refresh.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Previous state: stage:d8a68d188ebc9157126dfc7d
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:319d0e197f50035f24fd43d7
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
 - Reconsider when: An author repeatedly hits stale-source refusals or loses needed revision context from the single current snapshot.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 72, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*B. Working-prose history and in-place refresh.\*\*
-  - `src/auteur/beginner/studio_store.py` line 350, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `cb503869b865c81d1b771a0def8eec442bd5fe8d6b3db997282a85a693c6b4ad`)
-    — raw\["revision"\] = current.revision + 1
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
 
 ### auteur-roadmap-native-scope-first
 
-- Record: `stage:3d372e3485e57eef819b1948`
+- Record: `stage:9b9ef21542010add10458913`
 - Forward stage: development-roadmap; standing: **deferred**
 - Statement: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before extending the Studio bridge.
 - Effect: Would remove book-only gates before adding new writing capability.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Previous state: stage:fb14da1c492404e51c3cd267
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:3d372e3485e57eef819b1948
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
 - Reconsider when: A recorded author decision is blocked by the scope label, or the owner prioritizes non-Book sources.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 69, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*A. Native scope configuration.\*\*
-  - `src/auteur/beginner/literary_formalization.py` line 125, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `2b404166843d11084e62a4cd609f84cca171c26a7941b5a94c7d2c7c55d1ab47`)
-    —     if manifest.scope \!= "book":
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
 
 ### auteur-roadmap-non-book-sources
 
-- Record: `stage:1282d32fd2a28ea55e0081e4`
+- Record: `stage:50bf719a5b1d77201183322f`
 - Forward stage: development-roadmap; standing: **deferred**
 - Statement: Support chapter-scope, Series, Universe and Scene Studio source manifests in the Project bridge.
 - Effect: Would widen which Studio sources can enter a Project.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:1282d32fd2a28ea55e0081e4
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
 - Reconsider when: Native scope configuration lands, or authors bring non-Book Studio material they cannot use.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 80, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*E. Chapter-scope and other non-Book source manifests.\*\*
-  - `src/auteur/beginner/application.py` line 1462, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
-    — source-derived Chapter organization requires a selected Book
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
 
 ### auteur-roadmap-real-author-journey-first
 
-- Record: `stage:a07d8b51da65a80bfd00e9c0`
+- Record: `stage:76aa5ed1dcc7a5c0c9b6489e`
 - Forward stage: development-roadmap; standing: **deferred**
 - Statement: Run a real-author Studio to Chapter 2 journey to gather creative-value evidence before more construction.
-- Effect: Would produce the first human creative-value evidence.
+- Effect: Would produce the first human creative-value evidence; an agent-operated run already exercised the route.
 - Claim ceiling: Deferred alternative; not the active roadmap.
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
-- Reconsider when: The later-Chapter bridge lands, or the owner wants evidence before any further construction.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:a07d8b51da65a80bfd00e9c0
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
+- Reconsider when: The T4 Step 1 blocker fixes land; a human writer then runs Chapters 1-3 on the fixed route.
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 75, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*D. Real-author journey qualification first.\*\*
-  - `src/auteur/beginner/application.py` line 1814, revision `cfe69e04b2d509297cd6e484f6dff8948d03bac1`
-    (SHA-256: `e5c41c18f7c0a7444d7baec31cb036d6c3aae4b205bd7c75e657222c75f20edc`)
-    — the Beginner continuation currently hands off Chapter 1
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
+
+### auteur-roadmap-studio-later-chapter-bridge
+
+- Record: `stage:f5c7c384a6602afd8dbdd926`
+- Forward stage: development-roadmap; standing: **deferred**
+- Statement: Deferred roadmap alternative C: generalize the Studio working-prose bridge so Studio prose can seed Chapter 2 and later drafts.
+- Effect: Would let writers who draft in Studio carry that prose into later Chapters.
+- Claim ceiling: Deferred alternative; not the active roadmap.
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
+- Reconsider when: A human writer on the fixed native route copies Studio prose into Chapter 2 or later by hand, or refuses the native route and writes only in Studio.
+- Consumes: stage:08896fa82b0ba2a5155c97a8
+- Pinned sources:
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 7, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — No Studio prose was copied by hand and no stale refusal or overwrite was hit on Chapter entry.
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
 
 ### auteur-roadmap-test-only-reconcile
 
-- Record: `stage:e4cbd749072984ab658a4821`
+- Record: `stage:ca4ad2e8454e4129542fe283`
 - Forward stage: development-roadmap; standing: **rejected**
 - Statement: Make no product change this cycle beyond maintenance.
 - Effect: Would keep the codebase green without advancing the product.
 - Claim ceiling: Rejected alternative; not the active roadmap.
-- Previous state: stage:533167a282239e03939cbf78
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:e4cbd749072984ab658a4821
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
 - Reconsider when: The owner determines that no bounded Studio-to-Project change is warranted this cycle.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 82, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*UI follow-on first\*\* and \*\*test-only cycle\*\* remain rejected for this cycle.
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.
 
 ### auteur-roadmap-ui-follow-on-first
 
-- Record: `stage:265963c1e88700417f0a243f`
+- Record: `stage:7deb2c84a6f4531c95cff317`
 - Forward stage: development-roadmap; standing: **rejected**
 - Statement: Prioritize another Unified Author UI follow-on before the Studio bridge work.
 - Effect: Would advance the broader Studio UI before the Studio-to-Project priority.
 - Claim ceiling: Rejected alternative; not the active roadmap.
-- Previous state: stage:7b7806ad3fa2790d8b211c30
-- Alternative to: stage:34b4763ea2c70cbcdb3a9b19
+- Previous state: stage:265963c1e88700417f0a243f
+- Alternative to: stage:08896fa82b0ba2a5155c97a8
 - Reconsider when: The owner selects a different UI priority before this roadmap is executed.
-- Consumes: stage:34b4763ea2c70cbcdb3a9b19
+- Consumes: stage:08896fa82b0ba2a5155c97a8
 - Pinned sources:
-  - `.sensemaking/evidence/2026-12-20-stage2-divergence-and-cycle3-paths.md` line 82, immutable file at target revision
-    (SHA-256: `79a996d4e81b59f80f0cbb1507c2ffbf894b512baede28775ec6982681908eb7`)
-    — - \*\*UI follow-on first\*\* and \*\*test-only cycle\*\* remain rejected for this cycle.
+  - `.sensemaking/evidence/2026-12-21-t4-step1-agent-trial.md` line 15, immutable file at target revision
+    (SHA-256: `77c3f6a45f0ecbbf484565ebec15028424fea2b018d6e50b23ad285d60b82fb8`)
+    — Owner decision after reading the trial report: stop pursuing C and fix these T4 Step 1 blockers first.

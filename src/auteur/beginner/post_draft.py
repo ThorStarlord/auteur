@@ -119,7 +119,12 @@ def chapter_review_upstream_fingerprint(project_root: Path, chapter_index: int) 
                     ]
                 tension = bible.get("realized_tension")
                 if isinstance(tension, list):
-                    bible["realized_tension"] = tension[: max(chapter_index - 1, 0)]
+                    prior = tension[: max(chapter_index - 1, 0)]
+                    # Accepting a later Chapter pads earlier unrecorded slots
+                    # with None; that padding is not an upstream change (T4).
+                    while prior and prior[-1] is None:
+                        prior.pop()
+                    bible["realized_tension"] = prior
                 digest.update(bible_path.relative_to(project_root).as_posix().encode())
                 digest.update(json.dumps(bible, indent=2, ensure_ascii=False).encode())
             else:
