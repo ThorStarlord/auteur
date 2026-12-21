@@ -1,6 +1,8 @@
 """The served Identity review lets authors preserve their selected direction."""
 from __future__ import annotations
 
+import pytest
+
 from auteur.beginner.application import BeginnerWorkspaceApplication
 from auteur.beginner.discovery_models import (
     DiscoveryRecommendationStatus,
@@ -16,7 +18,8 @@ from auteur.beginner.server import BeginnerWorkspaceServer
 
 
 def test_served_identity_review_can_keep_selected_direction_value(tmp_path) -> None:
-    from playwright.sync_api import expect, sync_playwright
+    sync_api = pytest.importorskip("playwright.sync_api")
+    expect, sync_playwright = sync_api.expect, sync_api.sync_playwright
 
     selected_identity = HYBRID_SELECTED_IDENTITY.model_copy(
         update={

@@ -72,3 +72,9 @@ Positive: every Chapter-N request carried the full accepted earlier chapters,
 and the drafts kept Chapter 1 facts (coat and folder, broom-handle chip, the
 Pons dial, the winch scar, the Nantes buyer). Punctuation survived intact.
 A restart resumed at Chapter 4 with Chapters 1-3 kept.
+
+## Follow-ups (owner decisions, 2026-12-21)
+
+- Book length before Identity acceptance stays browser-only. Minor follow-up: enforce it in `accept_story_identity` and update the API fixtures that accept with no length.
+- All Studio items stay pre-ticked for the Discovery request (owner kept the default).
+- Coding-agent critic step for Chapter review (critics currently need `--provider`).
