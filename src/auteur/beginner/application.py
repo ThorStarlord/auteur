@@ -5344,7 +5344,7 @@ class BeginnerWorkspaceApplication:
             {
                 "title": "Untitled story",
                 "core_answer": "The story's central truth is still being discovered.",
-                "story_type": {"genre": "other", "subgenres": []},
+                "story_type": {"genre": "other", "mode": "other", "subgenres": []},
                 "target_experience": {"primary": "dread", "progression": "rising", "avoid": []},
                 "central_engine": {
                     "want": "Understand what is happening.",

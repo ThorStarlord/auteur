@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from auteur import cli
-from auteur.open_app import open_auteur
+from auteur.open_app import open_auteur, project_fingerprint
 
 
 class FakeThread:
@@ -42,13 +42,63 @@ def test_launcher_reuses_running_auteur_and_only_opens_browser(tmp_path: Path) -
         project=tmp_path,
         port=8791,
         browser_open=opened.append,
-        running_probe=lambda port: port == 8791,
+        running_probe=lambda port: project_fingerprint(tmp_path) if port == 8791 else None,
         server_factory=FakeServer,
     )
 
     assert result == 0
     assert opened == ["http://127.0.0.1:8791/"]
     assert FakeServer.instances == []
+
+
+def test_launcher_never_reuses_a_server_for_a_different_project(tmp_path: Path) -> None:
+    """T4 trial: port 8791 held another project's Auteur and `open` attached to it."""
+    FakeServer.instances.clear()
+    opened = []
+    other = tmp_path / "other-book"
+    other.mkdir()
+    mine = tmp_path / "t4-trial"
+    mine.mkdir()
+
+    result = open_auteur(
+        project=mine,
+        port=8791,
+        browser_open=opened.append,
+        running_probe=lambda port: project_fingerprint(other) if port == 8791 else None,
+        server_factory=FakeServer,
+    )
+
+    assert result == 0
+    assert opened == ["http://127.0.0.1:8792/"]
+    assert [(s.project, s.port) for s in FakeServer.instances] == [(mine.resolve(), 8792)]
+
+
+def test_launcher_does_not_trust_an_auteur_that_hides_its_project(tmp_path: Path) -> None:
+    FakeServer.instances.clear()
+
+    result = open_auteur(
+        project=tmp_path,
+        port=8791,
+        open_browser=False,
+        running_probe=lambda port: "" if port == 8791 else None,
+        server_factory=FakeServer,
+    )
+
+    assert result == 0
+    assert [server.port for server in FakeServer.instances] == [8792]
+
+
+def test_served_health_reports_the_project_fingerprint(tmp_path: Path) -> None:
+    from auteur.beginner.server import BeginnerWorkspaceServer
+    from auteur.open_app import running_auteur_project
+
+    server = BeginnerWorkspaceServer(tmp_path, port=0)
+    thread = server.start_in_thread()
+    try:
+        assert running_auteur_project(server.port) == project_fingerprint(tmp_path)
+    finally:
+        server.stop()
+        thread.join(timeout=2)
 
 
 def test_launcher_starts_local_server_and_opens_home(tmp_path: Path) -> None:
@@ -59,7 +109,7 @@ def test_launcher_starts_local_server_and_opens_home(tmp_path: Path) -> None:
         project=tmp_path,
         port=9123,
         browser_open=opened.append,
-        running_probe=lambda port: False,
+        running_probe=lambda port: None,
         server_factory=FakeServer,
     )
 

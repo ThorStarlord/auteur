@@ -970,10 +970,7 @@
               { stage: "story_structure" },
               "Checking recommended story shape",
               { render: false, keepStatus: true }
-            ).then(function (reviewed) {
-              if (!reviewed) return null;
-              return sendAction("accept-structure", {}, "Using recommended story shape");
-            });
+            ).then(showRecommendedShapeForReview);
           }
           return sendAction(
             "continue",
@@ -994,9 +991,20 @@
         ).then(advance);
       }
       if (actions.indexOf("accept-structure") >= 0) {
-        return sendAction("accept-structure", {}, "Using recommended story shape");
+        return showRecommendedShapeForReview(projection);
       }
       return Promise.resolve(projection);
+    }
+
+    // The recommended choices are applied but never accepted silently: the
+    // author sees the whole shape in Review and accepts it explicitly.
+    function showRecommendedShapeForReview(reviewed) {
+      if (!reviewed) return null;
+      render(reviewed);
+      setStatus("Recommended story shape applied. Review every choice below, then choose \"Use this story shape\" to accept it.");
+      var review = $("review-body");
+      if (review && review.scrollIntoView) review.scrollIntoView({ block: "start" });
+      return reviewed;
     }
 
     return advance(state.currentProjection).then(function (projection) {
@@ -1950,6 +1958,81 @@
       "</section>";
   }
 
+  var BOOK_LENGTH_OPTIONS = [
+    { value: "short_story", label: "Short story (about 1 chapter / 5,000 words)" },
+    { value: "novella", label: "Novella (about 8 chapters / 35,000 words)" },
+    { value: "novel", label: "Novel (about 25 chapters / 90,000 words)" },
+    { value: "epic_novel", label: "Epic novel (about 45 chapters / 150,000 words)" },
+  ];
+
+  function chosenBookLength(projection) {
+    var composition = projection.working_composition;
+    var dimension = composition && (composition.dimensions || []).find(function (item) {
+      return item.category === "BOOK_LENGTH" && item.status !== "SUPERSEDED" && item.status !== "REJECTED";
+    });
+    if (dimension) return String(dimension.label || "").trim().toLowerCase().replace(/[ -]+/g, "_");
+    var consequences = projection.identity_consequences;
+    return consequences && consequences.length_chosen ? String(consequences.length_class) : "";
+  }
+
+  function identityLengthChosen(projection) {
+    return !!chosenBookLength(projection);
+  }
+
+  function humanValue(value) {
+    return String(value == null ? "" : value).replace(/_/g, " ");
+  }
+
+  // Everything accepting the Identity commits the Book to, including values
+  // Auteur would otherwise derive silently (ending, length, arcs, placeholders).
+  function identityConsequencesHtml(projection) {
+    var c = projection.identity_consequences;
+    if (!c) return "";
+    var rows = [];
+    var mode = String(c.mode || "");
+    rows.push("<li><strong>Genre:</strong> " + escapeHtml(humanValue(c.genre)) + "</li>");
+    rows.push("<li><strong>Story mode:</strong> " + escapeHtml(
+      mode === "other" ? "not chosen (Auteur will not assume one)" : humanValue(mode)) + "</li>");
+    if (c.ending_tone) {
+      rows.push("<li><strong>Ending tone the Blueprint will require:</strong> " + escapeHtml(humanValue(c.ending_tone)) + "</li>");
+    }
+    var length = chosenBookLength(projection);
+    rows.push("<li><strong>Book length:</strong> " + (length
+      ? escapeHtml(humanValue(length))
+      : '<span class="blocking-inline">not chosen yet' +
+        (c.estimated_chapters ? " (the default would be " + escapeHtml(String(c.estimated_chapters)) + " chapters)" : "") +
+        "</span>") + "</li>");
+    var characters = (c.characters || []).map(function (character) {
+      return escapeHtml(character.name) + " (" + escapeHtml(humanValue(character.role)) +
+        (character.arc ? ", " + escapeHtml(humanValue(character.arc)) + " arc" : "") + ")";
+    });
+    if (characters.length) rows.push("<li><strong>Characters:</strong> " + characters.join("; ") + "</li>");
+    var derived = (c.derived_roles || []).map(function (role) {
+      return escapeHtml(role.name) + " — " + escapeHtml(humanValue(role.role)) +
+        (role.arc ? ", " + escapeHtml(humanValue(role.arc)) + " arc" : "") +
+        (role.placeholder ? " <em>(placeholder Auteur invents; not in your story)</em>" : "");
+    });
+    if (derived.length) rows.push("<li><strong>Roles the Blueprint will derive:</strong> " + derived.join("; ") + "</li>");
+    var html = '<section class="identity-consequences" aria-label="What accepting this commits to">' +
+      "<h4>What accepting this commits your Book to</h4><ul>" + rows.join("") + "</ul>";
+    if ((c.hard_constraints || []).length) {
+      html += "<h5>Must hold (requirements)</h5>" + listHtml(c.hard_constraints);
+    }
+    if ((c.not_this || []).length) {
+      html += '<h5>Not this (exclusions: the story must avoid these)</h5><ul class="not-this-list">' +
+        c.not_this.map(function (item) { return "<li>Avoid: " + escapeHtml(item) + "</li>"; }).join("") + "</ul>";
+    }
+    if (!length) {
+      html += '<div class="book-length-control"><label for="identity-book-length">Confirm Book length before accepting</label>' +
+        '<select id="identity-book-length"><option value="" selected disabled>Choose a single-Book length</option>' +
+        BOOK_LENGTH_OPTIONS.map(function (option) {
+          return '<option value="' + option.value + '">' + escapeHtml(option.label) + "</option>";
+        }).join("") + '</select><button id="identity-set-book-length" type="button">Set Book length</button>' +
+        '<p class="hint">Accepting the Story Identity locks the Book length, so choose it first.</p></div>';
+    }
+    return html + "</section>";
+  }
+
   function renderIdentitySurface(projection) {
     var surface = $("identity-surface");
     var candidate = projection.identity_candidate;
@@ -1977,7 +2060,9 @@
         }).join("")
       ) +
       identityMappingReviewHtml(candidate, preview) +
-      '<button id="accept-story-identity" class="continue-button">Yes, keep going</button>';
+      identityConsequencesHtml(projection) +
+      '<button id="accept-story-identity" class="continue-button"' +
+      (identityLengthChosen(projection) ? "" : " disabled") + '>Yes, keep going</button>';
     Array.prototype.forEach.call(
       $("identity-candidate").querySelectorAll("button[data-preserve-identity-mapping]"),
       function (button) {
@@ -1995,6 +2080,16 @@
         });
       }
     );
+    var identityLengthButton = $("identity-set-book-length");
+    if (identityLengthButton) identityLengthButton.addEventListener("click", function () {
+      var selectedLength = $("identity-book-length").value;
+      if (!selectedLength) return;
+      sendAction("add-dimension", {
+        category: "BOOK_LENGTH",
+        label: selectedLength,
+        rationale: "The author explicitly confirmed this Book length before accepting the Story Identity.",
+      }, "Set Book length");
+    });
     $("accept-story-identity").addEventListener("click", function () {
       sendAction("accept-identity", {}, "Keeping this story core");
     });
@@ -2474,7 +2569,7 @@
         '<p>Auteur will derive this Blueprint from the accepted Story Identity. This keeps the accepted Identity and Structure unchanged. ' +
         'If no Book length was explicitly accepted, any seeded length is only a planning default. Set and accept a Book length in Story interpretation first if it should reflect author intent.</p>' +
         '<button type="button" class="continue-button primary-next-action" data-continuation-action="seed-blueprint">' +
-        escapeHtml(stepByStepLabels["seed-blueprint"]) + " â†’</button>" +
+        escapeHtml(stepByStepLabels["seed-blueprint"]) + " →</button>" +
         "</section>";
       var seedButton = body.querySelector("[data-continuation-action]");
       if (seedButton) seedButton.addEventListener("click", function () {
@@ -2716,7 +2811,9 @@
         '<button type="button" class="continue-button primary-next-action" data-chapter-launch="read">Read Chapter 1 →</button>' +
         "</section>"
       );
-    } else if (accepted) {
+    } else if (accepted && !(currentChapterFromQuery() > 1)) {
+      // The launch surface describes Chapter 1 only; later Chapters carry
+      // their own kept status in the Chapter review (T4 trial).
       html.push(
         '<section class="chapter-launch-summary"><h3>Chapter 1 is kept</h3>' +
         '<p>The accepted chapter is now part of the story.</p></section>'
@@ -2772,7 +2869,10 @@
         });
         return revised;
       });
-      sendAction("revise-outline", { chapters: chapters }, "Saving Outline revisions");
+      sendAction("revise-outline", { chapters: chapters }, "Saving Outline revisions", { keepStatus: true })
+        .then(function (saved) {
+          if (saved) setStatus("Outline revisions saved (" + chapters.length + " chapters).");
+        });
     });
     var addScenePlan = body.querySelector("[data-add-scene-plan]");
     var scenePlanHolder = body.querySelector('[aria-label="Review and revise working Scene proposal"]');
@@ -3068,6 +3168,25 @@
     }
   }
 
+  // Opening a Chapter that has no draft yet means planning it from the
+  // accepted previous Chapter; reloading its empty review would loop.
+  function openCurrentChapter(chapter) {
+    if (chapter <= 1) return openChapterReview(chapter);
+    return fetch("/api/beginner/chapters/" + chapter + "/review", {
+      headers: { Accept: "application/json" },
+    })
+      .then(readJson)
+      .then(function (review) { return review && review.draft_text ? review : null; })
+      .catch(function () { return null; })
+      .then(function (review) {
+        if (review) return openChapterReview(chapter);
+        return openChapterReview(chapter - 1).then(function (previous) {
+          if (previous && previous.accepted) return loadNextChapterPlan();
+          return previous;
+        });
+      });
+  }
+
   function openChapterReview(chapter) {
     var url = new URL(window.location.href);
     url.searchParams.set("chapter", String(chapter));
@@ -3134,9 +3253,13 @@
       var reviewFollowup = review.accepted
         ? "The acceptance remains unchanged; this review warning does not reopen the Chapter."
         : "Read the draft before deciding whether to keep it.";
+      var reviewMissingOnly = /^review artifact missing for draft_v\d+$/.test(String(review.review_error));
+      var reviewReason = reviewMissingOnly && !review.accepted && !review.automated_review_available
+        ? "Chapter critics run only when Auteur is opened with a model provider (auteur open --provider anthropic or openai); the coding-agent route has no critic step yet."
+        : review.review_error;
       evidence.push(
-        '<p class="hint"><strong>' + reviewLead + '</strong> ' +
-        escapeHtml(review.review_error) + " " + reviewFollowup + "</p>"
+        '<p class="hint" data-review-unavailable><strong>' + reviewLead + '</strong> ' +
+        escapeHtml(reviewReason) + " " + reviewFollowup + "</p>"
       );
     }
     if (review.blocking_findings && review.blocking_findings.length) {
@@ -3205,21 +3328,12 @@
     planNext.textContent = "Plan Chapter " + (chapter + 1);
   }
 
-  function sceneRealizationsComplete(data) {
-    return !!data && Array.isArray(data.scenes) && data.scenes.length > 0 &&
-      data.scenes.every(function (scene) {
-        return scene.status === "accepted" && scene.scene_status === "ready" &&
-          scene.health === "valid" && scene.freshness === "fresh";
-      });
-  }
-
   function updateNextChapterAvailability(review) {
     var button = $("post-draft-plan-next");
     if (!button) return;
-    var chapter = currentChapterFromQuery();
-    var needsSceneRealization = !!chapter && !!state.workspaceId;
-    button.hidden = !review || !review.accepted ||
-      (needsSceneRealization && !sceneRealizationsComplete(state.sceneRealization));
+    // Scene Realization is optional: next-Chapter planning reads the accepted
+    // Chapter prose, not realized Scenes, so it must not gate planning.
+    button.hidden = !review || !review.accepted;
   }
 
   function renderSelectedSceneRealization() {
@@ -3235,7 +3349,12 @@
     var request = state.sceneRealizationRequest;
     var requestForScene = request && selected && request.scene_id === selected.scene_id;
     $("scene-realization-agent-handoff").hidden = !requestForScene;
-    if (requestForScene) $("scene-realization-agent-message").value = request.agent_message || "";
+    if (requestForScene) {
+      $("scene-realization-agent-message").value = request.agent_message || "";
+      $("scene-realization-request-path").textContent = request.request_path || "";
+      $("scene-realization-response-path").textContent = request.response_path || "";
+      $("scene-realization-request-sha").textContent = request.request_sha256 || "";
+    }
 
     var candidate = selected && selected.candidate;
     var candidatePanel = $("scene-realization-candidate");
@@ -3654,20 +3773,9 @@
       });
   }
 
-  function loadNextChapterPlan(sceneStateVerified) {
+  function loadNextChapterPlan() {
     var chapter = currentChapterFromQuery();
     if (!chapter) return;
-    if (chapter && state.workspaceId && !sceneStateVerified) {
-      setStatus("Checking current Scene Realization before planning the next Chapter…");
-      loadSceneRealization({ accepted: true }).then(function (data) {
-        if (!sceneRealizationsComplete(data)) {
-          setStatus("Accept every planned Scene Realization for Chapter " + chapter + " while it is fresh before planning Chapter " + (chapter + 1) + ".");
-          return null;
-        }
-        return loadNextChapterPlan(true);
-      });
-      return;
-    }
     var next = chapter + 1;
     setStatus("Planning Chapter " + next + "…");
     fetch("/api/beginner/chapters/" + next + "/plan", {
@@ -3792,7 +3900,13 @@
     return '<section class="chapter-agent-handoff" data-chapter="' + chapter + '"' +
       (revision ? ' data-artistic-revision-source="' + handoff.revision_draft_version + '"' : '') + '><h4>' +
       (kind === "plan" ? "Plan with your coding agent" : "Draft with your coding agent") +
-      '</h4><p>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256 || "") +
+      '</h4><p class="hint">Request file: <code class="handoff-identifier">' + escapeHtml(handoff.request_path || "") +
+      '</code><br>Save the response to: <code class="handoff-identifier">' + escapeHtml(handoff.response_path || "") +
+      '</code><br>Then run: <code class="handoff-identifier">python -m auteur.beginner.' +
+      (kind === "plan" ? "chapter_planning" : "chapter_generation") + " --project . --chapter " + chapter +
+      " complete --command-id " + escapeHtml(JSON.stringify(handoff.command_id || "")) + " --response-file " +
+      escapeHtml(JSON.stringify(handoff.response_path || "")) +
+      '</code><br>Request SHA-256: <code>' + escapeHtml(handoff.request_sha256 || "") +
       '</code></p><textarea readonly rows="9" aria-label="Chapter agent instructions">' +
       escapeHtml(instructions) + '</textarea><div class="surface-actions">' +
       '<button type="button" data-next-chapter-action="copy-handoff">Copy instructions</button>' +
@@ -4012,7 +4126,9 @@
       "Source Canvas " + canvas.canvas_id + " · revision " + canvas.revision +
       ". The saved Project will retain this exact snapshot.";
     $("studio-source-options").innerHTML = (canvas.items || []).map(function (item) {
-      var checked = item.id === "story-vision" ? " checked" : "";
+      // Carry every authored item by default; the author unticks what to leave
+      // behind (T4 trial: the author's own scenes were left out silently).
+      var checked = String(item.content || "").trim() ? " checked" : "";
       return '<div class="studio-source-choice"><label><input type="checkbox" name="studio-source-item" value="' +
         escapeHtml(item.id) + '"' + checked + '> Carry “' + escapeHtml(item.title) + '” (' +
         escapeHtml(item.kind) + ') into the Project</label><p class="hint">Source item ID: <code>' +
@@ -4271,7 +4387,7 @@
     $("post-draft-plan-next").addEventListener("click", loadNextChapterPlan);
     $("book-open-current-chapter").addEventListener("click", function () {
       var chapter = Number($("book-open-current-chapter").dataset.chapter);
-      if (Number.isInteger(chapter) && chapter > 0) openChapterReview(chapter);
+      if (Number.isInteger(chapter) && chapter > 0) openCurrentChapter(chapter);
     });
     $("book-review-copy").addEventListener("click", downloadBookReviewCopy);
   }

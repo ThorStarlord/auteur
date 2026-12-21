@@ -400,6 +400,7 @@ def projection_to_dict(
             if hasattr(projection.mapping_preview, "model_dump")
             else projection.mapping_preview
         ),
+        "identity_consequences": projection.identity_consequences,
         "story_orientation": (
             None
             if projection.story_orientation is None
@@ -607,7 +608,19 @@ class _RequestHandler(BaseHTTPRequestHandler):
                 return
             parts = [part for part in path.split("/") if part]
             if parts == ["api", "beginner", "health"]:
-                self._send_json(200, {"app": "auteur", "surface": "beginner", "status": "ok"})
+                from auteur.open_app import project_fingerprint
+
+                self._send_json(
+                    200,
+                    {
+                        "app": "auteur",
+                        "surface": "beginner",
+                        "status": "ok",
+                        # Lets `auteur open` refuse to reuse a server that is
+                        # serving a different project (T4 trial).
+                        "project": project_fingerprint(self.project_root),
+                    },
+                )
                 return
             if parts == ["api", "beginner", "book", "progress"]:
                 self._send_json(200, project_book_progress(self.project_root))

@@ -231,8 +231,8 @@
           <p><strong>Recommended next step:</strong> <span id="post-draft-next-action"></span></p>
           <div id="post-draft-evidence"></div>
           <section id="scene-realization-handoff" class="review-panel" hidden aria-label="Scene Realization handoff">
-            <h4>Make what happened in the Scene explicit</h4>
-            <p class="hint">Your accepted Chapter plan describes intent. Your accepted Chapter prose records what happened. Ask your agent to reconcile one planned Scene, review the proposed facts, and accept them here.</p>
+            <h4>Make what happened in the Scene explicit (optional)</h4>
+            <p class="hint">Your accepted Chapter plan describes intent. Your accepted Chapter prose records what happened. Ask your agent to reconcile one planned Scene, review the proposed facts, and accept them here. This is optional: planning the next Chapter reads your accepted prose and does not wait for it.</p>
             <div id="scene-realization-scenes"></div>
             <label for="scene-realization-scene">Planned Scene</label>
             <select id="scene-realization-scene"></select>
@@ -247,6 +247,7 @@
             <p id="scene-realization-status" class="hint" role="status" aria-live="polite"></p>
             <section id="scene-realization-agent-handoff" hidden>
               <p><strong>Give this request to your agent.</strong> The request is source-bound and does not accept story facts.</p>
+              <p class="hint">Request file: <code id="scene-realization-request-path" class="handoff-identifier"></code><br>Save the response to: <code id="scene-realization-response-path" class="handoff-identifier"></code><br>Request SHA-256: <code id="scene-realization-request-sha" class="handoff-identifier"></code></p>
               <textarea id="scene-realization-agent-message" rows="3" readonly aria-label="Message for your agent"></textarea>
               <button id="scene-realization-copy-message" type="button">Copy agent message</button>
               <label for="scene-realization-response">Host-agent response JSON</label>

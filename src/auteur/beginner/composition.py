@@ -42,8 +42,16 @@ def _apply_mapping(identity: StoryIdentity, mapping: MappingRecord) -> StoryIden
     if mapping.destination_field is None or mapping.proposed_value is None:
         return identity
     if mapping.destination_field == "story_type.genre":
+        from auteur.genres.registry import load_genre_contract
+
+        genre = Genre(mapping.proposed_value)
+        # model_copy skips validators, so refresh the genre contract snapshot
+        # explicitly; otherwise the old genre's contract survives (T4 trial).
         return identity.model_copy(
-            update={"story_type": identity.story_type.model_copy(update={"genre": Genre(mapping.proposed_value)})}
+            update={
+                "story_type": identity.story_type.model_copy(update={"genre": genre}),
+                "genre_contract_snapshot": load_genre_contract(genre),
+            }
         )
     if mapping.destination_field == "story_type.length_class":
         return identity.model_copy(

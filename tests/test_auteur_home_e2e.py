@@ -61,11 +61,13 @@ def test_home_to_new_story_to_story_architecture_round_trip(tmp_path: Path) -> N
             assert 'id="new-story-form"' in html
             assert "Workspace ID" in html  # retained only in the advanced disclosure
 
-        assert _get_json(server, "/api/beginner/health") == {
+        health = _get_json(server, "/api/beginner/health")
+        assert {key: health[key] for key in ("app", "surface", "status")} == {
             "app": "auteur",
             "surface": "beginner",
             "status": "ok",
         }
+        assert len(health["project"]) == 16
         assert _get_json(server, "/api/beginner/workspaces") == {"workspaces": []}
 
         status, created = _post_json(

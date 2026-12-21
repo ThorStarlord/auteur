@@ -91,6 +91,18 @@ def test_served_identity_review_can_keep_selected_direction_value(tmp_path) -> N
             assert revised["mapping_preview"]["candidate_identity"]["story_type"]["genre"] == "other"
             assert "story_identity" not in {ref["milestone_id"] for ref in revised["canonical_refs"]}
 
+            # T4 trial: Book length must be confirmed before the Identity locks it.
+            assert page.locator("#accept-story-identity").is_disabled()
+            assert "What accepting this commits your Book to" in page.locator(
+                "#identity-candidate"
+            ).inner_text()
+            page.locator("#identity-book-length").select_option("novella")
+            page.locator("#identity-set-book-length").click()
+            page.wait_for_function(
+                "() => { const b = document.querySelector('#accept-story-identity');"
+                " return b && !b.disabled; }",
+                timeout=10000,
+            )
             page.locator("#accept-story-identity").click()
             page.wait_for_function(
                 """async (path) => {

@@ -313,6 +313,41 @@ def prepare_host_agent_source_discovery_request(
     )
 
 
+
+def without_assumed_story_type(
+    identity: StoryIdentity, guidance_genre: str | None = None
+) -> StoryIdentity:
+    """Replace StoryType model defaults the proposer never stated.
+
+    ``StoryType`` defaults to ``mode=tragic`` / ``genre=grimdark_fantasy`` for
+    legacy compatibility. A Discovery proposal that omits them must not
+    silently commit the Book to a tragic ending or a grimdark genre contract
+    (T4 trial), so unstated values become ``other`` (or the guidance genre).
+    """
+    explicit = (
+        identity.story_type.model_fields_set
+        if "story_type" in identity.model_fields_set
+        else set()
+    )
+    update: dict[str, object] = {}
+    if "mode" not in explicit:
+        update["mode"] = StoryMode.OTHER
+    if "genre" not in explicit:
+        try:
+            update["genre"] = Genre(guidance_genre) if guidance_genre else Genre.OTHER
+        except ValueError:
+            update["genre"] = Genre.OTHER
+    if not update:
+        return identity
+    story_type = identity.story_type.model_copy(update=update)
+    changes: dict[str, object] = {"story_type": story_type}
+    if story_type.genre != identity.story_type.genre:
+        from auteur.genres.registry import load_genre_contract
+
+        changes["genre_contract_snapshot"] = load_genre_contract(story_type.genre)
+    return identity.model_copy(update=changes)
+
+
 def host_agent_source_discovery_recommendation(
     *,
     response_text: str,
@@ -325,6 +360,13 @@ def host_agent_source_discovery_recommendation(
     from .literary_formalization import source_chapter_sections
 
     output = HostAgentSourceDiscoveryOutput.model_validate_json(response_text)
+    output = output.model_copy(
+        update={
+            "identity_candidate": without_assumed_story_type(
+                output.identity_candidate, guidance_genre
+            )
+        }
+    )
     if output.source_manifest_sha256 != source.manifest_sha256:
         raise ValueError("host-agent Discovery refers to a different literary source snapshot")
     sources = {item.item_id: item.canvas_item.content for item in source.items}
@@ -538,7 +580,7 @@ class StoryDiscoveryRecommender:
             direction_id=f"direction:{candidate.candidate_id}",
             title=candidate.identity.title,
             summary=candidate.identity.core_answer,
-            identity_candidate=candidate.identity,
+            identity_candidate=without_assumed_story_type(candidate.identity, guidance_genre),
             architecture_summary=_architecture_summary(analysis),
             tradeoffs=tuple(candidate.candidate.tradeoffs),
             risks=tuple(candidate.candidate.risks),

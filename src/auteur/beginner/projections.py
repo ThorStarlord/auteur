@@ -277,6 +277,60 @@ class IdentityCandidateProjection(BaseModel):
     authority_status: str = "PROPOSED / NOT CANON"
 
 
+def identity_consequences_preview(identity: object | None) -> dict[str, object] | None:
+    """Show what accepting this Identity commits the Book to, before acceptance.
+
+    Uses the same compiler as Blueprint creation, so defaults the author never
+    chose (ending tone, Book length, protagonist arc, placeholder roles) are
+    visible instead of being accepted silently.
+    """
+    from auteur.identity import StoryIdentity, compile_to_blueprint
+
+    if not isinstance(identity, StoryIdentity):
+        return None
+    story_type = identity.story_type
+    try:
+        blueprint = compile_to_blueprint(identity)
+    except Exception:  # noqa: BLE001 - a preview must never break the workspace
+        blueprint = None
+    named = {character.name for character in identity.characters}
+    derived_roles: list[dict[str, object]] = []
+    estimated_chapters = None
+    ending_tone = None
+    if blueprint is not None:
+        estimated_chapters = blueprint.structure.estimated_chapters
+        contract = blueprint.contract
+        ending_tone = getattr(getattr(contract, "mandatory_ending_tone", None), "value", None)
+        for character in blueprint.characters:
+            derived_roles.append(
+                {
+                    "name": character.name,
+                    "role": getattr(character.role, "value", str(character.role)),
+                    "arc": getattr(getattr(character, "arc_type", None), "value", None),
+                    "placeholder": character.name not in named,
+                }
+            )
+    return {
+        "genre": getattr(story_type.genre, "value", story_type.genre),
+        "mode": getattr(story_type.mode, "value", story_type.mode),
+        "length_class": getattr(story_type.length_class, "value", story_type.length_class),
+        "length_chosen": story_type.length_class is not None,
+        "estimated_chapters": estimated_chapters,
+        "ending_tone": ending_tone,
+        "characters": [
+            {
+                "name": character.name,
+                "role": getattr(character.structural_role, "value", character.structural_role),
+                "arc": getattr(character.arc_type, "value", character.arc_type),
+            }
+            for character in identity.characters
+        ],
+        "derived_roles": derived_roles,
+        "hard_constraints": list(identity.hard_constraints),
+        "not_this": list(identity.not_this),
+    }
+
+
 def _accepted_milestone_ids(session: SessionEnvelope) -> set[str]:
     return {reference.milestone_id for reference in session.accepted_milestones}
 
@@ -389,6 +443,7 @@ class WorkspaceProjection:
     guidance_inspector: GuidanceInspectorProjection | None = None
     working_composition: WorkingComposition | None = None
     mapping_preview: object | None = None
+    identity_consequences: dict[str, object] | None = None
     story_orientation: StoryOrientationProjection | None = None
     primary_surface: PrimaryWorkspaceSurface = "discovery"
     discovery: DiscoveryProjection | None = None
@@ -854,6 +909,9 @@ def build_workspace_projection(
         guidance_inspector=guidance_inspector,
         working_composition=working_composition if working_composition is not None else session.working_composition,
         mapping_preview=mapping_preview,
+        identity_consequences=identity_consequences_preview(
+            getattr(mapping_preview, "candidate_identity", None)
+        ),
         story_orientation=story_orientation,
         primary_surface=primary_surface,
         discovery=_discovery_projection(session),

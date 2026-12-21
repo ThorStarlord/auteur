@@ -524,7 +524,8 @@ def test_served_scene_realization_handoff_supports_accepted_chapter_two(
                 )
                 page.locator("#scene-realization-handoff").wait_for(state="visible")
                 assert "scene_02_02" in page.locator("#scene-realization-scenes").inner_text()
-                assert page.locator("#post-draft-plan-next").is_hidden()
+                # Scene Realization is optional; it does not gate planning Chapter 3.
+                assert page.locator("#post-draft-plan-next").is_visible()
                 assert errors == []
             finally:
                 page.close()
@@ -562,9 +563,10 @@ def test_browser_exposes_review_and_explicit_scene_acceptance_controls() -> None
     assert "window.confirm" in app
 
 
-def test_served_browser_requires_fresh_scene_acceptance_before_chapter_two(
+def test_served_browser_plans_chapter_two_without_scene_realization(
     tmp_path: Path,
 ) -> None:
+    """T4 trial: Scene Realization is optional and must not hide next-Chapter planning."""
     playwright_api = pytest.importorskip("playwright.sync_api")
     root = tmp_path / "project"
     app = _accepted_chapter_workspace(root)
@@ -583,31 +585,8 @@ def test_served_browser_requires_fresh_scene_acceptance_before_chapter_two(
                     f"?workspace={app.workspace_id}&chapter=1"
                 )
                 page.locator("#scene-realization-handoff").wait_for(state="visible")
-                assert page.locator("#post-draft-plan-next").is_hidden()
-
-                with page.expect_response(
-                    lambda response: response.url.endswith("/scene-realization/prepare")
-                ) as prepared_response:
-                    page.locator("#scene-realization-prepare").click()
-                prepared = prepared_response.value.json()
-                page.locator("#scene-realization-agent-handoff").wait_for(state="visible")
-                request = load_host_agent_request(root / prepared["request_path"])
-                response = build_host_agent_response(request, json.dumps(_ready_scene()))
-                page.locator("#scene-realization-response").fill(
-                    json.dumps(response.model_dump())
-                )
-                page.locator("#scene-realization-review-response").click()
-                page.locator("#scene-realization-accept").wait_for(state="visible")
-                assert page.locator("#post-draft-plan-next").is_hidden()
-
-                page.on("dialog", lambda dialog: dialog.accept())
-                page.locator("#scene-realization-accept").click()
-                page.wait_for_function(
-                    "document.querySelector('#post-draft-plan-next').hidden === false"
-                )
-                assert "accepted, ready, valid, fresh" in page.locator(
-                    "#scene-realization-scenes"
-                ).inner_text()
+                assert "optional" in page.locator("#scene-realization-handoff").inner_text()
+                page.locator("#post-draft-plan-next").wait_for(state="visible")
                 page.locator("#post-draft-plan-next").click()
                 page.get_by_text("Chapter 2 context", exact=True).wait_for(state="visible")
                 assert errors == []
@@ -617,3 +596,134 @@ def test_served_browser_requires_fresh_scene_acceptance_before_chapter_two(
     finally:
         server.stop()
         thread.join(timeout=2)
+
+
+def test_served_open_next_chapter_starts_planning_instead_of_reloading(
+    tmp_path: Path,
+) -> None:
+    """T4 trial: "Open Chapter 2" with no Chapter 2 draft must not reload Chapter 1."""
+    playwright_api = pytest.importorskip("playwright.sync_api")
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    server = BeginnerWorkspaceServer(root, port=0)
+    thread = server.start_in_thread()
+    errors: list[str] = []
+
+    try:
+        with playwright_api.sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
+            page = browser.new_page()
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            try:
+                page.goto(
+                    f"http://127.0.0.1:{server.port}/beginner.html"
+                    f"?workspace={app.workspace_id}&chapter=1"
+                )
+                page.locator("#post-draft-review").wait_for(state="visible")
+                page.evaluate(
+                    "() => { const b = document.querySelector('#book-open-current-chapter');"
+                    " b.hidden = false; b.dataset.chapter = '2'; b.click(); }"
+                )
+                page.get_by_text("Chapter 2 context", exact=True).wait_for(state="visible")
+                assert errors == []
+            finally:
+                page.close()
+                browser.close()
+    finally:
+        server.stop()
+        thread.join(timeout=2)
+
+
+def test_invalid_ready_scene_is_refused_at_submission_with_fixes_and_resubmittable(
+    tmp_path: Path,
+) -> None:
+    """T4 trial: an invalid proposal was accepted at complete, then refused opaquely at Accept."""
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="resubmit-first-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    invalid = _ready_scene()
+    # Knowledge added in the Scene but missing from its exit state.
+    invalid["outcome"]["knowledge_added"] = ["The notation predates the ferry."]
+    response = build_host_agent_response(request, json.dumps(invalid))
+
+    with pytest.raises(ValueError) as refused:
+        complete_scene_realization_handoff(
+            app,
+            chapter_index=1,
+            scene_id="scene_01_01",
+            command_id="resubmit-first-scene",
+            response_payload=response.model_dump(),
+        )
+    message = str(refused.value)
+    assert "The notation predates the ferry." in message
+    assert "submit it again to the same request" in message
+
+    corrected = _ready_scene()
+    corrected["outcome"]["knowledge_added"] = ["The notation predates the ferry."]
+    corrected["exit_state"]["knowledge"] = [
+        {
+            "what": "The notation predates the ferry.",
+            "how_known": "perceived",
+            "degree": "certain",
+            "source": "chapter_position",
+        }
+    ]
+    completed = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="resubmit-first-scene",
+        response_payload=build_host_agent_response(
+            request, json.dumps(corrected)
+        ).model_dump(),
+    )
+    assert completed["candidate_status"] == "awaiting_author_acceptance"
+    accepted = accept_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="resubmit-first-scene",
+    )
+    assert accepted["accepted"] is True
+
+
+def test_incomplete_scene_candidate_can_be_replaced_on_the_same_request(
+    tmp_path: Path,
+) -> None:
+    root = tmp_path / "project"
+    app = _accepted_chapter_workspace(root)
+    prepared = prepare_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="replace-incomplete-scene",
+        source_excerpt="Mara copied the ledger entry before the ferry left.",
+    )
+    request = load_host_agent_request(root / prepared["request_path"])
+    incomplete = _ready_scene()
+    incomplete["status"] = "incomplete"
+    complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="replace-incomplete-scene",
+        response_payload=build_host_agent_response(request, json.dumps(incomplete)).model_dump(),
+    )
+
+    replaced = complete_scene_realization_handoff(
+        app,
+        chapter_index=1,
+        scene_id="scene_01_01",
+        command_id="replace-incomplete-scene",
+        response_payload=build_host_agent_response(request, json.dumps(_ready_scene())).model_dump(),
+    )
+
+    assert replaced["candidate_status"] == "awaiting_author_acceptance"
+    assert replaced["replayed"] is False
