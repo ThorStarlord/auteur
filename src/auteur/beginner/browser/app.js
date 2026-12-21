@@ -2027,7 +2027,7 @@
         '<select id="identity-book-length"><option value="" selected disabled>Choose a single-Book length</option>' +
         BOOK_LENGTH_OPTIONS.map(function (option) {
           return '<option value="' + option.value + '">' + escapeHtml(option.label) + "</option>";
-        }).join("") + '</select><button id="identity-set-book-length" type="button">Set Book length</button>' +
+        }).join("") + '</select><button id="identity-set-book-length" type="button">Confirm Book length</button>' +
         '<p class="hint">Accepting the Story Identity locks the Book length, so choose it first.</p></div>';
     }
     return html + "</section>";
