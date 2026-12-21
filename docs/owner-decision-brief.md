@@ -175,13 +175,13 @@ For every decision fork: the chosen option, then every option that was set aside
 
 **Chosen: Auteur development roadmap**
 
-- **What it is:** The next bounded product work is to continue the Book from Studio: generalize the book-scope Studio working-prose bridge from Chapter 1 to the next planned Chapter. An author with an accepted Chapter N plan from the existing per-Chapter planning owner can choose a scene from the current book-scope Studio source snapshot and stage its exact prose as a Chapter N working draft through the existing imported-draft owner, with the same Studio provenance, planning identity and acceptance freshness checks used for Chapter 1. Earlier accepted Chapters stay unchanged and the existing Keep-this-draft owner remains the only acceptance path. After that, run a real-author Studio to Chapter 2 journey to gather creative-value evidence, then reassess native scope, working-prose history and non-Book sources.
-- **What you gain:** Sets later-Chapter Studio handoff as the next bounded product slice, followed by real-author journey evidence and reassessment.
-- **What it leaves unproven:** Roadmap recommendation at this revision awaiting owner confirmation; no implementation authority by itself, no calendar, human-usability or creative-value claim.
-- **Fit with owner intent:** It advances the owner's named Studio-to-Project priority past a single Chapter without auto-accept, new compiler semantics or a new store.
-- **Fit with the Product Definition:** Sustained long-form development is the definition's core; a Studio bridge that stops at Chapter 1 cannot carry a Book, so this is the smallest step that makes the bridge serve that beneficiary.
-- **Verified codebase prerequisites and risks:** Per-Chapter planning already plans any chapter\_index, reads the selected Studio division per Chapter and is served; the imported-draft owner accepts any chapter index. The work is a bounded adapter plus replacing two explicit Chapter-1 gates with Chapter-N plan freshness checks.
-- **Why it wins:** It beats native scope and working-prose history because their prerequisites are absent or larger (new history storage; several scope owners) and no author decision is recorded as blocked by them, and it beats real-author qualification-first because today that journey ends at Chapter 1 and would mainly measure this gap.
+- **What it is:** Development Roadmap: fix the four T4 Step 1 native-route blockers found by an agent-operated trial before pursuing C, then put a human writer on the fixed route, converge Chapter entry with a coding-agent critic step, and finish a 6-8 Chapter Book.
+- **What you gain:** Sets fixing the T4 Step 1 native-route blockers as the current slice, ahead of C, followed by human writing on the fixed route, Chapter-entry convergence with a coding-agent critic step, and a finished Book.
+- **What it leaves unproven:** Owner-directed roadmap at this revision; the trial behind it was agent-operated, so it carries no human-usability or creative-value claim.
+- **Fit with owner intent:** The owner read the trial report and directed: stop pursuing C and fix the real T4 Step 1 blockers first.
+- **Fit with the Product Definition:** Sustained long-form work needs a route a writer can follow past Chapter 1; the trial showed the native route reaches Chapter 3 but hides Chapter 2 planning and commits silent defaults.
+- **Verified codebase prerequisites and risks:** The fixes touch app.js, discovery.py, projections.py, open\_app.py and scene\_realization\_handoff.py on the existing owners; no new store or second Chapter-N route.
+- **Why it wins:** It beats C because no Studio prose was copied by hand in the trial, so C solves no observed problem, and beats a human-first run on the unfixed route, which would mostly rediscover known blockers.
 
 **Deferred (kept open): Auteur roadmap full working prose history first**
 
@@ -219,13 +219,24 @@ For every decision fork: the chosen option, then every option that was set aside
 **Deferred (kept open): Auteur roadmap real author journey first**
 
 - **What it is:** Run a real-author Studio to Chapter 2 journey to gather creative-value evidence before more construction.
-- **What it would give you:** Would produce the first human creative-value evidence.
+- **What it would give you:** Would produce the first human creative-value evidence; an agent-operated run already exercised the route.
 - **Current standing:** Deferred alternative; not the active roadmap.
 - **Fit with owner intent:** It directly serves the stated objective of realized creative value.
 - **Fit with the Product Definition:** It tests the definition's beneficiary claim instead of adding capability.
 - **Verified codebase prerequisites and risks:** No human-author evidence exists, and today the Studio journey stops at Chapter 1 because the continuation hands off Chapter 1 only.
 - **Why it lost:** It lost only on ordering: run now, it would mostly measure the Chapter-1 limit; it is recommended immediately after the later-Chapter bridge.
-- **Revisit when:** The later-Chapter bridge lands, or the owner wants evidence before any further construction.
+- **Revisit when:** The T4 Step 1 blocker fixes land; a human writer then runs Chapters 1-3 on the fixed route.
+
+**Deferred (kept open): Auteur roadmap studio later chapter bridge**
+
+- **What it is:** Deferred roadmap alternative C: generalize the Studio working-prose bridge so Studio prose can seed Chapter 2 and later drafts.
+- **What it would give you:** Would let writers who draft in Studio carry that prose into later Chapters.
+- **Current standing:** Deferred alternative; not the active roadmap.
+- **Fit with owner intent:** The owner selected C in PR \#867 and stopped it after the T4 Step 1 trial.
+- **Fit with the Product Definition:** It serves Studio-first drafting, a need no writer has yet shown on the native route.
+- **Verified codebase prerequisites and risks:** It needs a later-Chapter adapter beside the existing Chapter-N owner and two Chapter 1 gates replaced.
+- **Why it lost:** It lost to fixing the native blockers because the trial needed no Studio prose copying and C would add a second Chapter-N route.
+- **Revisit when:** A human writer on the fixed native route copies Studio prose into Chapter 2 or later by hand, or refuses the native route and writes only in Studio.
 
 **Rejected (closed unless its revisit condition occurs): Auteur roadmap test only reconcile**
 
@@ -249,30 +260,31 @@ For every decision fork: the chosen option, then every option that was set aside
 - **Why it lost:** It lost because the owner named a different priority.
 - **Revisit when:** The owner selects a different UI priority before this roadmap is executed.
 
-<sub>Traceable record: `stage:34b4763ea2c70cbcdb3a9b19` (identity only; read the text above).</sub>
+<sub>Traceable record: `stage:08896fa82b0ba2a5155c97a8` (identity only; read the text above).</sub>
 
 ### Adaptive stage selection - what to do next
 
-**Chosen: reopen a previously deferred option (target: development-roadmap)**
+**Chosen: carry out construction or verification work (target: construction)**
 
-- **Reasoning:** Correct the Development Roadmap upstream by reopening the deferred real-author journey alternative: the Cycle 3 premise that Chapter 2 is blocked without C is broken, because the native route (Studio, source-grounded Outline, Chapter-N planning from accepted prior-Chapter context) already reaches later Chapters. The owner chose T4; the current next step is T4 Step 1, an owner-run real writing session for Chapters 1 to 3 on that route, with no product code changes until its notes return.
-- **What it does:** Supersedes the C construction selection; routes the roadmap upstream with T4 Step 1 as the next action.
-- **Other dispositions considered:** advance to the next Forward stage; carry out construction or verification work; stop and ask the owner; go back and revise an earlier stage. The selection record states why none of them is warranted now.
-- **Revisit when:** T4 Step 1 shows the native route is unusable and the writer will only write in Studio working prose, which would justify C on evidence.
+- **Reasoning:** Execute the roadmap slice that fixes the four T4 Step 1 native-route blockers found by an agent-operated trial: optional Scene Realization and no Open-Chapter loop, visible Identity and Structure defaults with explicit Book length and labelled exclusions, project-safe auteur open, and Scene Realization validation at submission. C stays deferred.
+- **What it does:** Supersedes the T4 Step 1 routing selection; the blocker fixes are the current construction, and a human writer on the fixed route is the next verification.
+- **Other dispositions considered:** advance to the next Forward stage; stop and ask the owner; reopen a previously deferred option; go back and revise an earlier stage. The selection record states why none of them is warranted now.
+- **Revisit when:** A human writer on the fixed route still cannot reach Chapter 3, or copies Studio prose into later Chapters by hand.
 
-<sub>Traceable record: `adaptive:a73075bdc445dd83dcd39d5d` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:80848177f992f54a96dbdb9a` (identity only; read the text above).</sub>
 
 ## 3. Final development roadmap (Stage 5)
 
-- **Next milestone:** The next bounded product work is to continue the Book from Studio: generalize the book-scope Studio working-prose bridge from Chapter 1 to the next planned Chapter. An author with an accepted Chapter N plan from the existing per-Chapter planning owner can choose a scene from the current book-scope Studio source snapshot and stage its exact prose as a Chapter N working draft through the existing imported-draft owner, with the same Studio provenance, planning identity and acceptance freshness checks used for Chapter 1. Earlier accepted Chapters stay unchanged and the existing Keep-this-draft owner remains the only acceptance path. After that, run a real-author Studio to Chapter 2 journey to gather creative-value evidence, then reassess native scope, working-prose history and non-Book sources.
-- **What it unlocks:** Sets later-Chapter Studio handoff as the next bounded product slice, followed by real-author journey evidence and reassessment.
+- **Next milestone:** Development Roadmap: fix the four T4 Step 1 native-route blockers found by an agent-operated trial before pursuing C, then put a human writer on the fixed route, converge Chapter entry with a coding-agent critic step, and finish a 6-8 Chapter Book.
+- **What it unlocks:** Sets fixing the T4 Step 1 native-route blockers as the current slice, ahead of C, followed by human writing on the fixed route, Chapter-entry convergence with a coding-agent critic step, and a finished Book.
 - **Depends on:** Auteur product definition; Auteur product architecture
 - **Explicit non-goals:**
-  - Roadmap recommendation at this revision awaiting owner confirmation; no implementation authority by itself, no calendar, human-usability or creative-value claim.
+  - Owner-directed roadmap at this revision; the trial behind it was agent-operated, so it carries no human-usability or creative-value claim.
   - Not: Build Studio working-prose revision history and in-place draft refresh before extending the bridge.
   - Not: Configure the chosen scope into native Project, Book, Series, Universe or Scene owners before extending the Studio bridge.
   - Not: Support chapter-scope, Series, Universe and Scene Studio source manifests in the Project bridge.
   - Not: Run a real-author Studio to Chapter 2 journey to gather creative-value evidence before more construction.
+  - Not: Deferred roadmap alternative C: generalize the Studio working-prose bridge so Studio prose can seed Chapter 2 and later drafts.
   - Not: Make no product change this cycle beyond maintenance.
   - Not: Prioritize another Unified Author UI follow-on before the Studio bridge work.
 - **Real-world evidence of success so far (distinct from unit tests):**
@@ -282,24 +294,91 @@ For every decision fork: the chosen option, then every option that was set aside
 - **Downstream build and verification results recorded against this roadmap:**
   - None yet. Success has not been demonstrated on the milestone itself.
 
-<sub>Traceable record: `stage:34b4763ea2c70cbcdb3a9b19` (identity only; read the text above).</sub>
+<sub>Traceable record: `stage:08896fa82b0ba2a5155c97a8` (identity only; read the text above).</sub>
 
 ### Multi-horizon completion roadmap
 
-This roadmap record predates the multi-horizon completion contract: it names a next step but records no horizons to a complete product, no compared multi-step trajectories and no architectural-ceiling / throwaway-adapter check. Treat that as an open gap; the next Stage 5 revision must add them.
+**Horizon 1 - immediate core**
+
+- Outcome: A writer can go from a Studio Story Vision to three kept Chapters on the native route with no hidden gate, no silent default and no cross-project server.
+- Steps:
+  1. Fix the four T4 Step 1 blockers on the native route: optional Scene Realization, visible Identity and Structure defaults with explicit Book length, project-safe auteur open, and Scene Realization validation at submission.
+  2. Record the agent-operated trial and its friction as evidence, not as human adequacy.
+- How it builds toward completion: Removes the blockers that would otherwise dominate any human trial.
+
+**Horizon 2 - empirical adequacy and user validation**
+
+- Outcome: A human writer completes T4 Step 1 on the fixed route and the owner judges whether the chapters are worth continuing.
+- Steps:
+  1. The owner reads the three agent-written Chapters and a human writer repeats T4 Step 1 on the fixed route, recording friction.
+  2. Add a host-agent Chapter critic step if the human run confirms review is missed.
+- How it builds toward completion: Supplies the first real-writer observations that decide convergence and prose-history work.
+
+**Completion horizon - a genuinely complete, usable product**
+
+- Outcome: A writer finishes and exports a 6-8 Chapter Book, starts Book 2, and the release is qualified on an exact frozen candidate.
+- Steps:
+  1. Converge Chapter entry onto the Chapter-N owner and add a host-agent critic step, so every Chapter gets the same review on the coding-agent route.
+  2. A human writer finishes a compact 6-8 Chapter Book with export, then starts Book 2; then release qualification.
+- How it builds toward completion: A complete, usable long-form product on one Chapter-N route.
+
+#### Trajectories to completion compared
+
+**Selected: fix-native-blockers-first**
+
+- Steps:
+  1. Fix the four T4 Step 1 blockers on the native route: optional Scene Realization, visible Identity and Structure defaults with explicit Book length, project-safe auteur open, and Scene Realization validation at submission.
+  2. The owner reads the three agent-written Chapters and a human writer repeats T4 Step 1 on the fixed route, recording friction.
+  3. Converge Chapter entry onto the Chapter-N owner and add a host-agent critic step, so every Chapter gets the same review on the coding-agent route.
+  4. A human writer finishes a compact 6-8 Chapter Book with export, then starts Book 2; then release qualification.
+- Fit with owner intent: Matches the owner direction after the trial.
+- Fit with the Product Definition: Keeps one native Chapter-N route at the center of long-form work.
+- Verified codebase prerequisites and risks: All owners exist on main; the fixes are bounded and regression-tested.
+- Why it wins: Chosen: it removes observed blockers before spending human time or adding a second route.
+- Throwaway-adapter / hard-gains risk: Low: fixes land in the existing owners and browser surface rather than new adapters.
+- What gets harder in Horizons 2-3 if taken now: Little: convergence and critics build on the same Chapter-N owner.
+- Condition that forces pivoting to the foundational refactor: A human writer on the fixed route refuses the native route and writes only in Studio prose, which would justify a converged Studio entry.
+
+**Not selected: bridge-c-first**
+
+- Steps:
+  1. Build C first: let Studio working prose seed Chapter 2 and later drafts through the later-Chapter bridge.
+  2. Then fix whichever native-route blockers still matter once writers draft in Studio.
+  3. Then run the real-author journey on the bridge route.
+- Fit with owner intent: The owner chose C before the trial and has now stopped it.
+- Fit with the Product Definition: Serves writers who draft in Studio, a need the trial did not show.
+- Verified codebase prerequisites and risks: Needs a later-Chapter adapter beside the native owner.
+- Why it lost: Lost: it adds a second Chapter-N route and leaves the observed blockers in place.
+- Throwaway-adapter / hard-gains risk: High: a narrow Studio-to-Chapter-N adapter beside the native owner.
+- What gets harder in Horizons 2-3 if taken now: Convergence must later remove or absorb the second route.
+- Condition that forces pivoting to the foundational refactor: Writers hand-copy Studio prose into later Chapters.
+
+**Not selected: human-trial-on-unfixed-route**
+
+- Steps:
+  1. Run a human T4 Step 1 on the unfixed route before any code, to measure the blockers on a real writer.
+  2. Then fix the blockers that human run confirms.
+  3. Then converge Chapter entry and complete a Book as in the fix-first path.
+- Fit with owner intent: Matches the original T4 intent of human notes before code.
+- Fit with the Product Definition: Measures real-writer adequacy directly.
+- Verified codebase prerequisites and risks: No code needed first, but the known blockers stay.
+- Why it lost: Lost: the agent run already exposed the showstoppers, so a human would spend the session rediscovering them.
+- Throwaway-adapter / hard-gains risk: None in the near term; no code.
+- What gets harder in Horizons 2-3 if taken now: Delays every horizon by one human session spent on known defects.
+- Condition that forces pivoting to the foundational refactor: The fixes are disputed and only human evidence can settle them.
 
 ### The #1 recommendation right now
 
-- **Recommendation:** Correct the Development Roadmap upstream by reopening the deferred real-author journey alternative: the Cycle 3 premise that Chapter 2 is blocked without C is broken, because the native route (Studio, source-grounded Outline, Chapter-N planning from accepted prior-Chapter context) already reaches later Chapters. The owner chose T4; the current next step is T4 Step 1, an owner-run real writing session for Chapters 1 to 3 on that route, with no product code changes until its notes return.
-- **Why it serves owner intent:** The owner chose T4 directly after the long-horizon assessment and asked to stop building bridge adapters until real writing notes exist.
-- **How it advances the Product Definition:** Sustained long-form work is the definition core, and the native route already carries a Book past Chapter 1, so the next question is human adequacy, not reachability.
-- **What the codebase requires first, and the risks:** Chapter-N planning, drafting, critics, Book reconciliation and export already exist on main; T4 Step 1 needs no code.
-- **Why it beats the other paths:** It beats C, whose premise is broken and which would entrench a second Chapter-N route, and beats native scope or prose history, whose need no author has shown.
-- **What would change this recommendation:** T4 Step 1 shows the native route is unusable and the writer will only write in Studio working prose, which would justify C on evidence.
+- **Recommendation:** Execute the roadmap slice that fixes the four T4 Step 1 native-route blockers found by an agent-operated trial: optional Scene Realization and no Open-Chapter loop, visible Identity and Structure defaults with explicit Book length and labelled exclusions, project-safe auteur open, and Scene Realization validation at submission. C stays deferred.
+- **Why it serves owner intent:** The owner read the trial report and directed fixing these blockers ahead of C.
+- **How it advances the Product Definition:** A long-form route must carry a writer past Chapter 1 without hidden gates or silent commitments.
+- **What the codebase requires first, and the risks:** Each fix lands in an existing owner with a regression; no new store or route.
+- **Why it beats the other paths:** It beats C, which no trial observation needs, and a human run on the unfixed route, which would rediscover known defects.
+- **What would change this recommendation:** A human writer on the fixed route still cannot reach Chapter 3, or copies Studio prose into later Chapters by hand.
 
 Approve it, or redirect by choosing any path in section 2.
 
-<sub>Traceable record: `adaptive:a73075bdc445dd83dcd39d5d` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:80848177f992f54a96dbdb9a` (identity only; read the text above).</sub>
 
 ## 4. Independent critic objections and owner choice points
 
@@ -315,7 +394,7 @@ Approve it, or redirect by choosing any path in section 2.
 - Stage 2 - Product Definition: Source-grounded product definition at this revision; not a new product thesis, market or qualification claim, or permission to change mission invariants.
 - Stage 3 - Product Design: Design choice at this revision; not an implementation, adequacy, human-usability, creative-effect or owner-ratification claim.
 - Stage 4 - Product Architecture: Architecture description at this revision; not release qualification, human-usability evidence or semantic truth.
-- Stage 5 - Development Roadmap: Roadmap recommendation at this revision awaiting owner confirmation; no implementation authority by itself, no calendar, human-usability or creative-value claim.
+- Stage 5 - Development Roadmap: Owner-directed roadmap at this revision; the trial behind it was agent-operated, so it carries no human-usability or creative-value claim.
 
 ### Decisions you can make
 
@@ -337,7 +416,8 @@ Each line is a plain choice. Saying nothing keeps the current choice.
   - or Swap Option to "Auteur roadmap full working prose history first" - sensible if: An author repeatedly hits stale-source refusals or loses needed revision context from the single current snapshot.
   - or Swap Option to "Auteur roadmap native scope first" - sensible if: A recorded author decision is blocked by the scope label, or the owner prioritizes non-Book sources.
   - or Swap Option to "Auteur roadmap non book sources" - sensible if: Native scope configuration lands, or authors bring non-Book Studio material they cannot use.
-  - or Swap Option to "Auteur roadmap real author journey first" - sensible if: The later-Chapter bridge lands, or the owner wants evidence before any further construction.
+  - or Swap Option to "Auteur roadmap real author journey first" - sensible if: The T4 Step 1 blocker fixes land; a human writer then runs Chapters 1-3 on the fixed route.
+  - or Swap Option to "Auteur roadmap studio later chapter bridge" - sensible if: A human writer on the fixed native route copies Studio prose into Chapter 2 or later by hand, or refuses the native route and writes only in Studio.
   - or Swap Option to "Auteur roadmap test only reconcile" - sensible if: The owner determines that no bounded Studio-to-Project change is warranted this cycle.
   - or Swap Option to "Auteur roadmap ui follow on first" - sensible if: The owner selects a different UI priority before this roadmap is executed.
   - or Adjust Priority: name a different next milestone or reorder the roadmap; the agent records it as a new roadmap decision.
@@ -348,70 +428,66 @@ No owner question is currently pending in the records.
 
 Whether the recent work is compounding toward a complete product, what real outcome evidence exists, which upstream assumptions and revisit triggers hold, the stage moves compared, and the condition that stops the next cycle.
 
-**Selected: reopen a previously deferred option (target: development-roadmap)**
+**Selected: carry out construction or verification work (target: construction)**
 
-- **Selection:** Correct the Development Roadmap upstream by reopening the deferred real-author journey alternative: the Cycle 3 premise that Chapter 2 is blocked without C is broken, because the native route (Studio, source-grounded Outline, Chapter-N planning from accepted prior-Chapter context) already reaches later Chapters. The owner chose T4; the current next step is T4 Step 1, an owner-run real writing session for Chapters 1 to 3 on that route, with no product code changes until its notes return.
+- **Selection:** Execute the roadmap slice that fixes the four T4 Step 1 native-route blockers found by an agent-operated trial: optional Scene Realization and no Open-Chapter loop, visible Identity and Structure defaults with explicit Book length and labelled exclusions, project-safe auteur open, and Scene Realization validation at submission. C stays deferred.
 
 **1. Reality and hard-gains health check**
 
 - Verdict: Mixed - some cycles compound, others pile on local or throwaway work.
-- Evidence: Owners compound: chapter\_planning.py plans any Chapter, Book reconciliation and publish exist, and Book 7 reached accepted Chapter 5.
-- Evidence: Recent cycles add Studio-side entry paths beside the native route: application.py keeps Chapter 1 only gates at lines 1813 and 2186.
+- Evidence: The native route reached three kept Chapters and re-entered at Chapter 4 after a restart.
+- Evidence: It needed four workarounds an ordinary writer could not find: a hidden gate, silent defaults, a cross-project server and an opaque validation refusal.
 
 **2. Empirical outcome evidence audit**
 
-- Code and unit-test verification (not outcome evidence): Focused tests, served replays and agent critics cover Chapter-N planning, drafting, Book acceptance and export.
-- Real user, beneficiary or external-evaluator outcome data: No real writer has used Auteur; all journeys use simulated authors and agent readers.
-- WARNING: zero real user or outcome observations across recent build cycles. Passing tests do not show that the product works for anyone.
+- Code and unit-test verification (not outcome evidence): Regression tests and served Playwright journeys cover each blocker fix.
+- Real user, beneficiary or external-evaluator outcome data: One agent-operated run; no human writer has used the route.
+- Real outcome observations recorded: 1.
 
 **3. Upstream assumption and reconsider_when audit**
 
-- `stage:cf785b01d4830eea3b9ae8c0` (upstream assumption): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:fad1131b6e63bd0127b55733` (upstream assumption): **strained** - Guided Project formation holds, but Chapter entry has three code paths with different Chapter 1 rules, which T4 Step 2 will converge.
-- `stage:1d117c91b43c170b26e13ce0` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:dab55c878e170a1e91a3f745` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:689a195fcfd79ecaadb27279` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:f9220226236e3d1b632e05a7` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:dc011d955c32f5c24e869d7f` (upstream assumption): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:f4441711da781b1319e496d2` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:934e75047d39a85f9de78431` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:34b4763ea2c70cbcdb3a9b19` (upstream assumption): **BROKEN** - Its premise that Chapter 2 is blocked without C is false: chapter\_generation.py accepts accepted\_prior\_chapter\_context plans and Book 7 accepted Chapters 1-4 on the native route.
-- `stage:ad4836581df12a0541c5e92b` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:cb05b1e3d697b00c8780cb45` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:3d372e3485e57eef819b1948` (revisit trigger): **unverified** - Book-only scope gates remain in literary\_formalization.py; no author decision is recorded as blocked by them.
-- `stage:319d0e197f50035f24fd43d7` (revisit trigger): **unverified** - studio\_store.py still overwrites working prose on each apply; no author has yet hit a stale refusal or overwrite.
-- `stage:a07d8b51da65a80bfd00e9c0` (revisit trigger): **FIRED** - Its trigger fired: the native route already reaches Chapter N, so a real-author journey no longer only measures the C gap; the owner chose it as T4 Step 1.
-- `stage:1282d32fd2a28ea55e0081e4` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:265963c1e88700417f0a243f` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:e4cbd749072984ab658a4821` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
-- `stage:82e900594836f30e54ef08ec` (revisit trigger): **held** - Rechecked against main 48c61c3b and the 2026-12-20 global long-horizon assessment; nothing observed changes it.
+- `stage:cf785b01d4830eea3b9ae8c0` (upstream assumption): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:fad1131b6e63bd0127b55733` (upstream assumption): **strained** - Guided Project formation holds, but the trial showed Identity and Structure defaults accepted unseen; the fix makes them visible and requires an explicit Book length.
+- `stage:1d117c91b43c170b26e13ce0` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:dab55c878e170a1e91a3f745` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:689a195fcfd79ecaadb27279` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:f9220226236e3d1b632e05a7` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:dc011d955c32f5c24e869d7f` (upstream assumption): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:f4441711da781b1319e496d2` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:934e75047d39a85f9de78431` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:ad4836581df12a0541c5e92b` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:cb05b1e3d697b00c8780cb45` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:82e900594836f30e54ef08ec` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:08896fa82b0ba2a5155c97a8` (upstream assumption): **held** - The roadmap was set from the T4 Step 1 trial and the owner direction on 2026-12-21; the fixes it names are implemented with regressions on fix/t4-native-route-blockers.
+- `stage:f5c7c384a6602afd8dbdd926` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:9b9ef21542010add10458913` (revisit trigger): **held** - The trial ran at Book scope and no author decision was blocked by the Book-only scope gates.
+- `stage:3646eff6696ef2b52d81224d` (revisit trigger): **held** - The trial hit no stale refusal or overwrite on Chapter entry, so working-prose history is still not needed.
+- `stage:76aa5ed1dcc7a5c0c9b6489e` (revisit trigger): **FIRED** - Its trigger fired: an agent-operated real-author journey ran Chapters 1-3 and found four blockers; a human run on the fixed route is now the next step.
+- `stage:50bf719a5b1d77201183322f` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:7deb2c84a6f4531c95cff317` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
+- `stage:ca4ad2e8454e4129542fe283` (revisit trigger): **held** - Rechecked against the T4 Step 1 agent trial of 2026-12-20; nothing observed changes it.
 
 **4. Competing stage moves**
 
-- **#1 selected: reconsider-alternative -> development-roadmap** - Supersede C and reopen the real-author journey alternative as T4, with T4 Step 1 as the next action.
-  - Fit with owner intent: Matches the owner choice of T4.
-  - Fit with the Product Definition: Keeps the long-form core central.
-  - Verified codebase prerequisites and risks: Needs only a records change now.
-  - Why it wins: Corrects a broken premise before more code is built on it.
-- **Alternative 2: return-upstream -> product-architecture** - Design one converged Chapter-N entry before any writing trial.
-  - Fit with owner intent: Addresses the seam the owner wants fixed before more adapters.
-  - Fit with the Product Definition: Serves long-form continuity across Chapters.
-  - Verified codebase prerequisites and risks: Needs design work across several owners with no author evidence yet.
-  - Why it lost: It lost because the seam to fix should be chosen from real writing friction, which T4 Step 1 supplies first.
-- **Alternative 3: execute -> verification** - Run T4 Step 1: an owner real writing session for Chapters 1 to 3 on the native route.
-  - Fit with owner intent: The owner asked for real writing evidence first.
-  - Fit with the Product Definition: Tests realized creative value directly.
-  - Verified codebase prerequisites and risks: The route exists on main; no code is needed.
-  - Why it lost: It is the action this correction routes to, not a competing build.
-- **Alternative 4: execute -> construction** - Build C anyway: generalize the Studio working-prose bridge to later Chapters.
-  - Fit with owner intent: The owner previously confirmed it.
-  - Fit with the Product Definition: It eases Studio prose into later Chapters.
-  - Verified codebase prerequisites and risks: Its adapter prerequisites exist.
-  - Why it lost: It lost because Chapter N is already reachable and it would add a second Chapter-N route.
+- **#1 selected: execute -> construction** - Fix the four blockers on the native route now.
+  - Fit with owner intent: The owner directed fixing the T4 Step 1 blockers ahead of C.
+  - Fit with the Product Definition: It unblocks sustained long-form work past Chapter 1 on one route.
+  - Verified codebase prerequisites and risks: Each fix is a bounded change in an existing owner with a regression test.
+  - Why it wins: Chosen because it removes every observed blocker before human time is spent.
+- **Alternative 2: execute -> verification** - Put a human writer on the unfixed route first.
+  - Fit with owner intent: It matches the earlier plan of human notes before any code.
+  - Fit with the Product Definition: It would measure real-writer adequacy directly on the current route.
+  - Verified codebase prerequisites and risks: It needs no code, but every known blocker would remain in place.
+  - Why it lost: It lost because the agent trial already exposed the blockers a human would hit.
+- **Alternative 3: reconsider-alternative -> development-roadmap** - Resume C, the later-Chapter Studio bridge.
+  - Fit with owner intent: The owner chose C in PR \#867 and has since stopped it.
+  - Fit with the Product Definition: It serves Studio-first drafting, which no writer has yet needed.
+  - Verified codebase prerequisites and risks: It needs a later-Chapter adapter beside the existing Chapter-N owner.
+  - Why it lost: It lost because the trial needed no Studio prose copying at all.
 
 **5. Next-cycle stop / pivot guardrail**
 
-- Stop when: In T4 Step 1 the writer must copy Studio prose into Chapter 2 or 3 by hand, or hits a stale refusal or overwrite.
-- Then: Stop and return upstream to design one converged Chapter-N entry with prose history, not the narrow C adapter.
+- Stop when: A human writer on the fixed route hits a hidden gate or silent default again, or copies Studio prose by hand.
+- Then: Stop construction and return upstream to the Development Roadmap with that evidence.
 
-<sub>Traceable record: `adaptive:a73075bdc445dd83dcd39d5d` (identity only; read the text above).</sub>
+<sub>Traceable record: `adaptive:80848177f992f54a96dbdb9a` (identity only; read the text above).</sub>
