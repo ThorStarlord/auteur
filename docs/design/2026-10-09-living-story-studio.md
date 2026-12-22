@@ -514,3 +514,16 @@ words with the new plan. Include only the relevant deltas from extra events,
 with their exact event references and a selection reason. A current or future
 Chapter, suggested update, or similar field name cannot override accepted state.
 This projection neither infers synonyms nor resolves disagreements in prose.
+
+### Reviewing continuation before replacing a Chapter plan
+
+Use the same Chapter context on first open and after every plan action. Show
+the latest accepted value for each selected field with its exact source, and
+let the author unfold earlier selected values in Bible order. Explain the
+selection and disclose omissions. Keep suggestions and unresolved notices
+outside the accepted record. The view reads the existing author context only.
+
+When earlier evidence changes, keep the old plan readable beside the working
+replacement. Keep the staged handoff accessible while the author waits. Use
+the accepted outline alone for current scenes, and require explicit acceptance
+of the replacement through the existing owner before offering a draft.

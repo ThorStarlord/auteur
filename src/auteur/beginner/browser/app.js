@@ -3773,108 +3773,155 @@
       });
   }
 
+  function chapterValue(value) {
+    return escapeHtml(JSON.stringify(value));
+  }
+
+  function chapterContinuityHtml(author) {
+    var state = author.accepted_state || {};
+    var history = author.accepted_history || [];
+    var fields = new Map();
+    history.forEach(function (event) {
+      Object.keys(event.deltas || {}).forEach(function (key) {
+        if (!fields.has(key)) fields.set(key, []);
+        fields.get(key).push(event);
+      });
+    });
+    var rows = Object.keys(state).map(function (key) {
+      var current = state[key];
+      var trail = fields.get(key) || [];
+      var steps = trail.map(function (event) {
+        var reasons = (event.relevance_reasons || []).map(function (reason) {
+          if (reason === "recent_accepted_outcome") return "Recent outcome";
+          if (reason.startsWith("current_plan_overlap:")) return "Plan mentions " + reason.split(":")[1];
+          if (reason.startsWith("latest_accepted_update:")) return "Latest update to a selected field";
+          return reason;
+        });
+        return "<li>Chapter " + escapeHtml(event.chapter_index) + " · " +
+          chapterValue(event.deltas[key]) + " — " + escapeHtml(event.summary || "Accepted outcome") +
+          "<br><code>" + escapeHtml(event.source_ref) + "</code> · " +
+          escapeHtml(Array.from(new Set(reasons)).join(" · ")) + "</li>";
+      }).join("");
+      return '<details class="chapter-state-field"><summary><strong>' + escapeHtml(key) +
+        "</strong> = " + chapterValue(current.value) + " · Chapter " + escapeHtml(current.chapter_index) +
+        (trail.length > 1 ? " · " + trail.length + " selected entries" : "") +
+        "</summary><ol>" + steps + "</ol></details>";
+    }).join("");
+    var omitted = (author.evidence_index || {}).omitted_accepted_event_refs || [];
+    var notices = (author.pending_updates || []).concat(author.uncertainty || []);
+    return (rows ? "<h5>Latest accepted values</h5>" +
+      '<p class="hint">Open a field to trace selected entries in story Bible order.</p>' + rows : "") +
+      (omitted.length ? "<details><summary>Earlier events outside this selection (" + omitted.length +
+        ")</summary><ul>" + omitted.map(function (ref) {
+          return "<li><code>" + escapeHtml(ref) + "</code></li>";
+        }).join("") + "</ul></details>" : "") +
+      (notices.length ? "<h5>Still open</h5><ul>" + notices.map(function (item) {
+        return "<li><strong>" + (item.authority === "suggested" ? "Suggestion" : "Needs attention") +
+          "</strong> — " + escapeHtml(item.summary) + " <code>" + escapeHtml(item.source_ref) + "</code></li>";
+      }).join("") + "</ul>" : "");
+  }
+
+  function chapterOutlineHtml(outline) {
+    if (!outline) return "";
+    var scenes = (Array.isArray(outline.scenes) ? outline.scenes : []).filter(Boolean).map(function (scene) {
+      return "<li><strong>" + escapeHtml(scene.scene_id || "Scene") + "</strong> — " +
+        escapeHtml(scene.summary || "") + (scene.pov_character ? " · POV " + escapeHtml(scene.pov_character) : "") +
+        (Array.isArray(scene.key_events) ? scene.key_events : []).map(function (event) { return "<br>" + escapeHtml(event); }).join("") + "</li>";
+    }).join("");
+    return "<p>" + escapeHtml(outline.chapter_summary || "") + "</p>" + (scenes ? "<ol>" + scenes + "</ol>" : "");
+  }
+
+  function renderNextChapterPlan(next, payload) {
+    var evidence = $("post-draft-evidence");
+    var planning = payload.planning || {};
+    var context = planning.context || {};
+    var author = context.author_context || {};
+    var history = author.accepted_history || [];
+    var expressions = author.accepted_expression || [];
+    var historyHtml = history.length
+      ? "<ul>" + history.map(function (item) {
+          var deltas = Object.keys(item.deltas || {}).map(function (key) {
+            return key + ": " + JSON.stringify(item.deltas[key]);
+          }).join(" · ");
+          return "<li><strong>Chapter " + escapeHtml(String(item.chapter_index)) + "</strong> " +
+            escapeHtml(item.summary || "Accepted story outcome") +
+            (deltas ? " <span class=\"muted\">(" + escapeHtml(deltas) + ")</span>" : "") +
+            "</li>";
+        }).join("") + "</ul>"
+      : '<p class="muted">No accepted outcome record is available for earlier Chapters.</p>';
+    var expressionHtml = expressions.length
+      ? expressions.map(function (item) {
+          var excerpt = String(item.text || "").trim();
+          if (excerpt.length > 540) excerpt = excerpt.slice(0, 540).trimEnd() + "…";
+          return '<details class="chapter-context-source"><summary>Accepted Chapter ' +
+            escapeHtml(String(item.chapter_index)) + " · " + escapeHtml(item.source_ref || "") +
+            "</summary><p>" + escapeHtml(excerpt) + "</p></details>";
+        }).join("")
+      : '<p class="muted">No accepted prose passage is selected for this Chapter yet.</p>';
+    var stale = planning.outline_status === "accepted" && !planning.outline_ready;
+    var previous = stale ? '<section class="chapter-plan-card"><h4>Accepted Chapter plan needs review</h4>' +
+      '<p class="hint">Earlier inputs changed or the plan is invalid. Check the old plan against the current evidence before replacing it.</p>' +
+      chapterOutlineHtml(planning.outline) + '</section>' : "";
+    var planHtml = "";
+    if (planning.outline_status === "accepted" && planning.outline_ready && planning.outline) {
+      planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan</h4>' +
+        chapterOutlineHtml(planning.outline) +
+        '<button type="button" class="continue-button" data-next-chapter-action="prepare-draft" data-chapter="' + next + '">Prepare Chapter ' + next + ' draft</button></section>';
+    } else if (planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate) {
+      planHtml = '<section class="chapter-plan-card"><h4>Chapter ' + next + (stale ? ' replacement plan proposal' : ' plan proposal') + '</h4>' +
+        chapterOutlineHtml(planning.candidate) +
+        '<p class="hint">This is a proposal. ' + (stale ? 'Accept it to replace the stale current Chapter plan.' : 'Accept it to make it the current Chapter plan and unlock drafting.') + '</p>' +
+        '<button type="button" class="continue-button" data-next-chapter-action="accept-plan" data-chapter="' + next + '" data-candidate="' + escapeHtml(planning.latest_plan.candidate_id || "") + '">' + (stale ? 'Accept replacement Chapter ' : 'Accept Chapter ') + next + ' plan</button></section>';
+    } else if (planning.latest_plan && planning.latest_plan.status === "awaiting_host_agent") {
+      var planHandoff = {
+        chapter_index: next,
+        command_id: planning.latest_plan.command_id,
+        request_sha256: planning.latest_plan.request_sha256,
+        request_path: planning.latest_plan.request_path,
+        response_path: planning.latest_plan.response_path,
+      };
+      planHtml = nextChapterHandoffHtml(planHandoff, "plan");
+    } else if (planning.latest_plan && planning.latest_plan.status === "conflict") {
+      planHtml = '<p class="hint"><strong>Planning paused.</strong> ' +
+        escapeHtml(planning.latest_plan.conflict_report || "The current inputs conflict; review them before planning this Chapter.") +
+        "</p>";
+    } else if (stale) {
+      planHtml = '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Plan a replacement for Chapter ' + next + '</button>';
+    } else {
+      planHtml = '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Ask your agent to plan Chapter ' + next + '</button>';
+    }
+    if (!planning.outline_ready && planning.latest_plan &&
+        ["proposed", "awaiting_host_agent", "conflict"].includes(planning.latest_plan.status)) {
+      planHtml += '<button type="button" data-next-chapter-action="prepare-plan" data-chapter="' + next +
+        '">Start a new request from current evidence</button>';
+    }
+    var sourceRefs = (planning.source_refs || []).map(function (ref) {
+      return "<li><code>" + escapeHtml(ref) + "</code></li>";
+    }).join("");
+    var card = evidence.querySelector(".chapter-context-card");
+    if (card) card.remove();
+    evidence.insertAdjacentHTML("beforeend",
+      '<section class="chapter-context-card"><h4>Chapter ' + next + ' context</h4>' +
+      '<p><strong>Working direction:</strong> ' +
+      escapeHtml(planning.intended_role || "Continue from the accepted whole-story Structure and prior Chapter outcomes.") +
+      '</p>' + chapterContinuityHtml(author) + '<h5>Accepted story outcomes</h5>' + historyHtml +
+      '<h5>Accepted prose to carry forward</h5>' + expressionHtml +
+      (planning.divergences && planning.divergences.length
+        ? "<h5>Changes from the earlier plan</h5>" + listHtml(planning.divergences.map(function (item) {
+            return item.field + " · Planned: " + JSON.stringify(item.planned) + " · Accepted: " + JSON.stringify(item.accepted) + " · " + String(item.recommendation || "Review");
+          }))
+        : "") +
+      (sourceRefs ? '<details><summary>Context sources</summary><ul>' + sourceRefs + "</ul></details>" : "") +
+      previous + planHtml + '</section>');
+    evidence.dataset.chapter = String(next);
+  }
+
   function loadNextChapterPlan() {
     var chapter = currentChapterFromQuery();
     if (!chapter) return;
     var next = chapter + 1;
     setStatus("Planning Chapter " + next + "…");
-    fetch("/api/beginner/chapters/" + next + "/plan", {
-      headers: { Accept: "application/json" },
-    })
-      .then(readJson)
-      .then(function (payload) {
-        var evidence = $("post-draft-evidence");
-        var planning = payload.planning || {};
-        var context = planning.context || {};
-        var author = context.author_context || {};
-        var history = author.accepted_history || [];
-        var expressions = author.accepted_expression || [];
-        var historyHtml = history.length
-          ? "<ul>" + history.map(function (item) {
-              var deltas = Object.keys(item.deltas || {}).map(function (key) {
-                return key + ": " + String(item.deltas[key]);
-              }).join(" · ");
-              return "<li><strong>Chapter " + escapeHtml(String(item.chapter_index)) + "</strong> " +
-                escapeHtml(item.summary || "Accepted story outcome") +
-                (deltas ? " <span class=\"muted\">(" + escapeHtml(deltas) + ")</span>" : "") +
-                "</li>";
-            }).join("") + "</ul>"
-          : '<p class="muted">No accepted outcome record is available for earlier Chapters.</p>';
-        var expressionHtml = expressions.length
-          ? expressions.map(function (item) {
-              var excerpt = String(item.text || "").trim();
-              if (excerpt.length > 540) excerpt = excerpt.slice(0, 540).trimEnd() + "…";
-              return '<details class="chapter-context-source"><summary>Accepted Chapter ' +
-                escapeHtml(String(item.chapter_index)) + " · " + escapeHtml(item.source_ref || "") +
-                "</summary><p>" + escapeHtml(excerpt) + "</p></details>";
-            }).join("")
-          : '<p class="muted">No accepted prose passage is selected for this Chapter yet.</p>';
-        var sceneHtml = (planning.candidate && planning.candidate.scenes || []).map(function (scene) {
-          return '<li><strong>' + escapeHtml(scene.scene_id || "Scene") + "</strong> — " +
-            escapeHtml(scene.summary || "") + "</li>";
-        }).join("");
-        var planHtml = "";
-        if (planning.outline_status === "accepted" && planning.outline_ready && planning.outline) {
-          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan</h4><p>' +
-            escapeHtml(planning.outline.chapter_summary || "") +
-            (sceneHtml ? "<ol>" + sceneHtml + "</ol>" : "") +
-            '<button type="button" class="continue-button" data-next-chapter-action="prepare-draft" data-chapter="' + next + '">Prepare Chapter ' + next + ' draft</button></section>';
-        } else if (planning.outline_status === "accepted" && !(planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate)) {
-          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan needs review</h4>' +
-            '<p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review the current plan before drafting.</p></section>';
-        } else if (planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate) {
-          var candidateScenes = (planning.candidate.scenes || []).map(function (scene) {
-            return "<li><strong>" + escapeHtml(scene.scene_id || "Scene") + "</strong> — " +
-              escapeHtml(scene.summary || "") + "</li>";
-          }).join("");
-          var replacingPlan = planning.outline_status === "accepted";
-          planHtml = '<section class="chapter-plan-card"><h4>Chapter ' + next + (replacingPlan ? ' replacement plan proposal' : ' plan proposal') + '</h4><p>' +
-            escapeHtml(planning.candidate.chapter_summary || "") +
-            (candidateScenes ? "<ol>" + candidateScenes + "</ol>" : "") +
-            '<p class="hint">This is a proposal. ' + (replacingPlan ? 'Accept it to replace the stale current Chapter plan.' : 'Accept it to make it the current Chapter plan and unlock drafting.') + '</p>' +
-            '<button type="button" class="continue-button" data-next-chapter-action="accept-plan" data-chapter="' + next + '" data-candidate="' + escapeHtml(planning.latest_plan.candidate_id || "") + '">' + (replacingPlan ? 'Accept replacement Chapter ' : 'Accept Chapter ') + next + ' plan</button></section>';
-        } else if (planning.latest_plan && planning.latest_plan.status === "awaiting_host_agent") {
-          var planHandoff = {
-            chapter_index: next,
-            command_id: planning.latest_plan.command_id,
-            request_sha256: planning.latest_plan.request_sha256,
-            request_path: planning.latest_plan.request_path,
-            response_path: planning.latest_plan.response_path,
-          };
-          planHtml = nextChapterHandoffHtml(planHandoff, "plan");
-        } else if (planning.latest_plan && planning.latest_plan.status === "conflict") {
-          planHtml = '<p class="hint"><strong>Planning paused.</strong> ' +
-            escapeHtml(planning.latest_plan.conflict_report || "The current inputs conflict; review them before planning this Chapter.") +
-            "</p>";
-        } else if (planning.outline_status === "accepted") {
-          planHtml = '<section class="chapter-plan-card"><h4>Accepted Chapter plan needs review</h4>' +
-            '<p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review it or propose a replacement before drafting.</p>' +
-            '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Plan a replacement for Chapter ' + next + '</button></section>';
-        } else {
-          planHtml = '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="' + next + '">Ask your agent to plan Chapter ' + next + '</button>';
-        }
-        var sourceRefs = (planning.source_refs || []).map(function (ref) {
-          return "<li><code>" + escapeHtml(ref) + "</code></li>";
-        }).join("");
-        evidence.innerHTML =
-          '<section class="chapter-context-card"><h4>Chapter ' + next + ' context</h4>' +
-          '<p><strong>Working direction:</strong> ' +
-          escapeHtml(planning.intended_role || "Continue from the accepted whole-story Structure and prior Chapter outcomes.") +
-          '</p><h5>Accepted story outcomes</h5>' + historyHtml +
-          '<h5>Accepted prose to carry forward</h5>' + expressionHtml +
-          (planning.divergences && planning.divergences.length
-            ? "<h5>Changes from the earlier plan</h5>" + listHtml(planning.divergences.map(function (item) {
-                return { label: item.field, value: "Planned: " + String(item.planned) + " · Accepted: " + String(item.accepted) + " · " + String(item.recommendation || "Review") };
-              }))
-            : "") +
-          (sourceRefs ? '<details><summary>Context sources</summary><ul>' + sourceRefs + "</ul></details>" : "") +
-          planHtml + '</section>';
-        evidence.dataset.chapter = String(next);
-        setStatus("");
-      })
-      .catch(function (error) {
-        setStatus("Next-chapter planning failed: " + error.message);
-      });
+    return refreshNextChapterPlan(next);
   }
 
   function nextChapterHandoffHtml(handoff, kind) {
@@ -3984,38 +4031,9 @@
     return fetch("/api/beginner/chapters/" + chapter + "/plan", {
       headers: { Accept: "application/json" },
     }).then(readJson).then(function (payload) {
-      var priorChapter = chapter - 1;
-      var evidence = $("post-draft-evidence");
-      evidence.dataset.chapter = String(priorChapter);
-      return fetch("/api/beginner/chapters/" + priorChapter + "/review", {
-        headers: { Accept: "application/json" },
-      }).then(readJson).then(function (review) {
-        renderPostDraftReview(priorChapter, review);
-        // Render the next-Chapter section without changing the current Chapter route.
-        var planning = payload.planning || {};
-        var context = planning.context || {};
-        var author = context.author_context || {};
-        var history = author.accepted_history || [];
-        var expressions = author.accepted_expression || [];
-        var html = '<section class="chapter-context-card"><h4>Chapter ' + chapter + ' context</h4>' +
-          '<p><strong>Working direction:</strong> ' + escapeHtml(planning.intended_role || "Continue from the accepted whole-story Structure and prior Chapter outcomes.") + '</p>' +
-          '<h5>Accepted outcomes</h5>' + (history.length ? "<ul>" + history.map(function(item){ return "<li><strong>Chapter " + escapeHtml(String(item.chapter_index)) + "</strong> " + escapeHtml(item.summary || "Accepted outcome") + "</li>"; }).join("") + "</ul>" : '<p class="muted">No accepted outcome record is available.</p>') +
-          '<h5>Accepted prose carried forward</h5>' + (expressions.length ? expressions.map(function(item){ var excerpt=String(item.text||"").trim(); if(excerpt.length>540) excerpt=excerpt.slice(0,540).trimEnd()+"…"; return '<details><summary>Chapter '+escapeHtml(String(item.chapter_index))+' · '+escapeHtml(item.source_ref||"")+'</summary><p>'+escapeHtml(excerpt)+'</p></details>'; }).join("") : '<p class="muted">No accepted prose passage is selected yet.</p>');
-        if (planning.outline_status === "accepted" && planning.outline_ready && planning.outline) {
-          html += '<h5>Accepted Chapter plan</h5><p>' + escapeHtml(planning.outline.chapter_summary || "") + '</p><button type="button" class="continue-button" data-next-chapter-action="prepare-draft" data-chapter="' + chapter + '">Prepare Chapter ' + chapter + ' draft</button>';
-        } else if (planning.outline_status === "accepted" && !(planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate)) {
-          html += '<h5>Accepted Chapter plan needs review</h5><p class="hint">Its recorded dependencies or accepted earlier-Chapter context have changed. Review it or propose a replacement before drafting.</p><button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="'+chapter+'">Plan a replacement for Chapter '+chapter+'</button>';
-        } else if (planning.latest_plan && planning.latest_plan.status === "proposed" && planning.candidate) {
-          html += '<h5>Plan proposal</h5><p>' + escapeHtml(planning.candidate.chapter_summary || "") + '</p><ol>' + (planning.candidate.scenes || []).map(function(scene){ return '<li><strong>'+escapeHtml(scene.scene_id||"Scene")+'</strong> — '+escapeHtml(scene.summary||"")+'</li>'; }).join("") + '</ol><p class="hint">Review and explicitly accept this plan before drafting.</p><button type="button" class="continue-button" data-next-chapter-action="accept-plan" data-chapter="'+chapter+'" data-candidate="'+escapeHtml(planning.latest_plan.candidate_id||"")+'">Accept Chapter '+chapter+' plan</button>';
-        } else if (planning.latest_plan && planning.latest_plan.status === "awaiting_host_agent") {
-          html += nextChapterHandoffHtml({chapter_index:chapter,command_id:planning.latest_plan.command_id,request_sha256:planning.latest_plan.request_sha256,request_path:planning.latest_plan.request_path,response_path:planning.latest_plan.response_path}, "plan");
-        } else {
-          html += '<button type="button" class="continue-button" data-next-chapter-action="prepare-plan" data-chapter="'+chapter+'">Ask your agent to plan Chapter '+chapter+'</button>';
-        }
-        evidence.insertAdjacentHTML("beforeend", html + '</section>');
-        setStatus("");
-        return payload;
-      });
+      renderNextChapterPlan(chapter, payload);
+      setStatus("");
+      return payload;
     }).catch(function(error){ setStatus("Next-chapter planning failed: " + error.message); return null; });
   }
 

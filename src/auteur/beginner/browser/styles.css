@@ -1069,3 +1069,24 @@ summary:focus-visible {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
+
+.chapter-context-card {
+  overflow-wrap: anywhere;
+}
+
+.chapter-context-card h5 {
+  margin: 1rem 0 0.4rem;
+}
+
+.chapter-state-field {
+  border-bottom: 1px solid var(--line, #d8d3c7);
+  padding: 0.5rem 0;
+}
+
+.chapter-context-card summary {
+  cursor: pointer;
+}
+
+.chapter-state-field li + li {
+  margin-top: 0.5rem;
+}
