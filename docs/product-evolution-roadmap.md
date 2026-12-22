@@ -630,3 +630,43 @@ When a candidate becomes active work:
 4. after merge/qualification, mark it `SHIPPED` or replace it with the next evidence-driven question.
 
 This keeps Auteur's future visible without allowing future ideas to silently become production scope.
+
+## CANDIDATE — Generative Long-Horizon Product Development (2026-12-22)
+
+**Standing:** owner-endorsed documentation direction; proposed product futures, not selected implementation or qualified capabilities. Transferable methodology belongs in [Sensemaking](https://github.com/ThorStarlord/sensemaking-skills/blob/main/docs/generative-long-horizon-development.md). Preserve the Mission, whole-story-first orientation, canonical semantic architecture and explicit author acceptance.
+
+### Product futures and beneficiary accomplishments
+
+| Future | Beneficiary accomplishment | Candidate mechanism | Principal risk |
+|---|---|---|---|
+| Narrative production environment | Complete and export a coherent Book and continue a Series | Reliable native Chapter progression and whole-work revision | Efficient production without artistic distinction |
+| Generative creative environment | Discover and experience previously unimagined narrative possibilities | Reversible competing architectures and scene realizations in Studio | Endless exploration without convergence |
+| Sustained artistic partnership | Transform earlier decisions with intelligible downstream consequences | Source-bound narrative understanding, criticism and author-selected revision | Overconfident interpretation or excessive formalization |
+| Artistic intelligence development | Learn to diagnose and resolve artistic problems through developing one's own work | Compare actual alternative passages, explain their dramatic consequences and transfer the insight to later writing | Didactic friction or substituting agent taste for author judgment |
+
+Investigate productive integration rather than presume all mechanisms must be built. Production provides material for discovery; discovery supplies alternatives for revision; accumulated revision experience can develop the author's craft. For example, an author who feels a reconciliation is unearned could inspect earlier relationship scenes, compare alternative dramatic preparations, realize selected changes in prose and examine the next Chapter. Preserve competing interpretations and explicit acceptance; no automatic canon mutation.
+
+### Integrated developmental trajectory
+
+- **Corrective:** reconcile the four T4 native-route blockers with merged [PR #869](https://github.com/ThorStarlord/auteur/pull/869); verify optional Scene Realization does not obstruct Chapter progression or produce contradictory guidance. Do not repeat completed construction merely because a roadmap is stale.
+- **Realization:** exercise independent three-Chapter authorship, interruption/recovery and meaningful revision; progress toward a compact six-to-eight-Chapter Book and subsequent Book only as evidence warrants.
+- **Generative:** investigate consequential artistic revision, comparative artistic construction and craft learning through the same evolving manuscript. Compare the experimental [Amber](https://github.com/ThorStarlord/auteur/tree/claude/auteur-trajectory-amber) continuity and [Cobalt](https://github.com/ThorStarlord/auteur/tree/claude/auteur-trajectory-cobalt) criticism trajectories before selecting mechanisms; neither is established main-branch capability or demonstrated superior creative value.
+
+The developmental potential is cumulative: accepted narrative history enables consequence reasoning; criticism can turn that reasoning into alternative artistic aims; actual revised prose and subsequent Chapters reveal whether those aims were realized. This is a hypothesis, not evidence of realized artistic value. Prefer existing Studio, Project, acceptance and review owners before inventing new subsystems.
+
+### Creative-value qualification and feedback
+
+| Horizon | Observation | Adaptation |
+|---|---|---|
+| Technical | Served progression, persistence and unchanged canon before acceptance | Repair smallest owning boundary |
+| Functional | Independent completion and resumption of a writing journey | Simplify or converge workflow |
+| Experiential | Author interruptions, confusion, reconstruction effort and desire to continue | Revise interaction design |
+| Artistic | Blind reading of actual competing passages and author judgment of dramatic credibility and emotional development | Revise or retire creative mechanisms |
+| Comparative | Matched manuscript responsibilities with ordinary tools versus Auteur; record effort and resulting work | Select mechanisms only on discriminating evidence |
+| Longitudinal | A fresh collaborator carries a chosen revision into subsequent Chapters or Books without silently changing canon | Revise continuity and developmental strategy |
+
+First investigate a real author-controlled revision of a substantial manuscript, with an earlier decision, competing realizations, interruption, explicit acceptance and subsequent Chapter consequences. Preserve source versions, observations, unresolved uncertainty and decision rationale. If both approaches preserve continuity but neither improves the writing experience, reconsider the creative hypothesis rather than expand infrastructure. Human artistic judgment remains indispensable; synthetic fixtures and green tests cannot establish literary quality.
+
+### Authority and currentness
+
+This advisory candidate extends the opportunity landscape; it does not supersede the generated [Forward roadmap](forward/development-roadmap.md), authorize every future capability, or change product contracts. Reconcile active typed Forward records through the Steward lifecycle when the relevant evidence and selection warrant it; never hand-edit generated projections. The immediate documentation decision is to retain these possibilities for investigation. Actual human trials, comparative superiority and sustained creative benefit remain unqualified.
