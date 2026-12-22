@@ -288,7 +288,8 @@ def _accepted_bible_events(project_root: Path) -> list[dict[str, Any]]:
     events = value.get("events", []) if isinstance(value, dict) else []
     if not isinstance(events, list):
         return []
-    return [event for event in events if isinstance(event, dict)]
+    # Preserve JSON pointer positions even when an entry is malformed.
+    return [event if isinstance(event, dict) else {} for event in events]
 
 
 def _chapter_role(project_root: Path, chapter_index: int) -> tuple[str | None, str | None]:

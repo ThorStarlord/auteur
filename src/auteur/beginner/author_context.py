@@ -137,6 +137,12 @@ def compose_author_context(
     all_event_refs: list[str] = []
     omitted_event_refs: list[str] = []
 
+    # Resolve current values against the entire eligible ledger, not just
+    # lexical matches. A reversal may share no words with the original event.
+    latest: dict[str, int] = {}
+    selected_fields: set[str] = set()
+    selected_reasons: dict[int, list[str]] = {}
+    eligible: list[int] = []
     for position, event in enumerate(accepted_events):
         if not isinstance(event, dict):
             continue
@@ -145,20 +151,45 @@ def compose_author_context(
             continue
         source_ref = f"bible.json#/events/{position}"
         all_event_refs.append(source_ref)
+        eligible.append(position)
+        deltas = event.get("deltas")
+        if not isinstance(deltas, dict):
+            deltas = {}
+        for field in deltas:
+            latest[field] = position
         reasons: list[str] = []
         if event_chapter >= recent_floor:
             reasons.append("recent_accepted_outcome")
         overlap = sorted(focus & _event_tokens(event))
         if overlap:
             reasons.append("current_plan_overlap:" + ",".join(overlap[:6]))
+        if reasons:
+            selected_fields.update(deltas)
+            selected_reasons[position] = reasons
+
+    # One extra event at most per selected field. Do not recursively expand
+    # the selection through unrelated fields from those additional events.
+    for position in eligible:
+        event = accepted_events[position]
+        event_chapter = event["chapter_index"]
+        source_ref = f"bible.json#/events/{position}"
+        deltas = event.get("deltas")
+        deltas = dict(deltas) if isinstance(deltas, dict) else {}
+        reasons = selected_reasons.get(position, [])
         if not reasons:
-            omitted_event_refs.append(source_ref)
-            continue
+            deltas = {
+                field: value for field, value in deltas.items()
+                if field in selected_fields and latest[field] == position
+            }
+            if not deltas:
+                omitted_event_refs.append(source_ref)
+                continue
+            reasons = [f"latest_accepted_update:{field}" for field in deltas]
         accepted_history.append(
             {
                 "chapter_index": event_chapter,
                 "summary": event.get("summary") if isinstance(event.get("summary"), str) else None,
-                "deltas": dict(event.get("deltas") or {}) if isinstance(event.get("deltas"), dict) else {},
+                "deltas": deltas,
                 "source_ref": source_ref,
                 "authority": "accepted",
                 "relevance_reasons": reasons,

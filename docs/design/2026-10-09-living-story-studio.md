@@ -502,3 +502,15 @@ The result remains a derived reading and an unselected Identity direction. The a
 A source with recognized explicit Chapter divisions continues through the existing exact division-reading and Outline assembly path. When a selected Book source consists of exploratory scenes or fragments without a supported Chapter organization, do not coerce those fragments into Chapters or fall back to a generic Outline. After accepted Story Identity and whole-story Structure, let the existing Outline owner prepare an optional host-agent request grounded in the exact source manifest, current accepted inputs, source reading, and author intention. The response may propose new working Chapter divisions as creative development; each Chapter must cite exact selected-source evidence and distinguish that evidence from interpretation and proposed development.
 
 Persist the result as the existing editable `OutlineProposal`, bound to source and accepted-input fingerprints. Retain the proposal rationale, materially different structural readings, and tradeoffs with the working proposal so the author can deliberate, revise, reject, or explicitly accept through existing Outline controls. A rejected or stale response never advances Chapter planning. Source-free Outline behavior and the existing five-division manuscript path remain unchanged. Chapter and Scene boundaries are proposed only when the author wants them; the handoff does not accept Structure, create canon, or invent source history.
+
+### Chapter continuation after a distant reversal
+
+When a returning motif brings an old outcome into Chapter context, keep its
+historical value and show the latest accepted update for each selected field,
+in Bible event order. For example, a lighthouse scene may recall a key issued
+twenty Chapters earlier. If the key was surrendered later, the writer needs
+both the original scene and the surrender, even when the surrender shares no
+words with the new plan. Include only the relevant deltas from extra events,
+with their exact event references and a selection reason. A current or future
+Chapter, suggested update, or similar field name cannot override accepted state.
+This projection neither infers synonyms nor resolves disagreements in prose.
