@@ -40,6 +40,7 @@ class DraftReviewProjection:
     draft_sha256: str | None
     production_status: ChapterProductionStatus
     accepted: bool
+    revision_comparison: dict[str, Any] | None = None
     review_artifact: str | None = None
     review_available: bool = False
     review_error: str | None = None
@@ -297,6 +298,29 @@ def _plan_alignment(chapter_dir: Path, draft: Path | None) -> dict[str, Any]:
     }
 
 
+def _revision_comparison(
+    root: Path, directory: Path, metadata: dict[str, Any], version: int | None
+) -> dict[str, Any] | None:
+    """Only show the earlier prose when it still matches the staged revision."""
+    prior = metadata.get("generation_revision_draft_version")
+    expected = metadata.get("revision_source_sha256")
+    aim = metadata.get("revision_aim")
+    if not version or type(prior) is not int or not 0 < prior < version:
+        return None
+    if not isinstance(expected, str) or not isinstance(aim, str):
+        return None
+    source = directory / f"draft_v{prior}.md"
+    try:
+        if source.is_symlink() or not source.resolve().is_relative_to(root.resolve()) or not source.is_file():
+            return None
+        raw = source.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != expected:
+            return None
+        return {"version": prior, "text": raw.decode("utf-8"), "aim": aim}
+    except (OSError, ValueError, RuntimeError):
+        return None
+
+
 def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewProjection:
     """Project a beginner-readable review without mutating or invoking providers."""
     chapter_dir = project_root / "chapters" / f"{chapter_index:02d}"
@@ -423,6 +447,11 @@ def project_draft_review(project_root: Path, chapter_index: int) -> DraftReviewP
         draft_version=version,
         draft_sha256=draft_sha256,
         production_status=status,
+        revision_comparison=(
+            _revision_comparison(project_root, chapter_dir, metadata, version)
+            if draft_sha256 and metadata.get("candidate_sha256") == draft_sha256 and not stale
+            else None
+        ),
         accepted=accepted,
         review_artifact=review_artifact,
         review_available=review_available,

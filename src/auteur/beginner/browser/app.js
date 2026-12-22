@@ -3306,6 +3306,13 @@
         "</div></article>"
       );
     }
+    var prior = review.revision_comparison;
+    if (prior) {
+      evidence.push('<details id="revision-comparison"><summary>Compare with draft ' +
+        prior.version + '</summary><p><strong>Your revision aim</strong></p><div class="draft-prose">' +
+        escapeHtml(prior.aim) + '</div><h4>Earlier draft ' + prior.version +
+        '</h4><div class="draft-prose">' + escapeHtml(prior.text) + '</div></details>');
+    }
     if (review.import_source) {
       evidence.push(draftImportSourceHtml(review.import_source, review.planning_fingerprint));
       evidence.push(detailsRow(
@@ -3396,7 +3403,8 @@
       !!review.review_stale ||
       needsReconciliation ||
       (review.blocking_findings || []).length > 0;
-    revise.hidden = review.accepted || !review.source_draft || needsReconciliation;
+    revise.hidden = review.accepted || !review.source_draft || needsReconciliation ||
+      (chapter > 1 && $("artistic-revision-panel").hidden);
     planNext.hidden = !review.accepted || (!!state.workspaceId && chapter > 0);
     accept.textContent = "Keep this draft";
     revise.textContent = "Revise";
@@ -3631,18 +3639,61 @@
     $("scene-realization-status").textContent = copied ? "Agent request copied." : "Select and copy the request text.";
   }
 
+  function offerRevisionFeedback(review) {
+    var box = $("revision-feedback");
+    box.replaceChildren();
+    if (!review.review_available) return;
+    var goal = $("artistic-revision-goal");
+    function offer(label, note) {
+      var item = document.createElement("p");
+      item.textContent = label + " · " + note + " ";
+      var add = document.createElement("button");
+      add.type = "button";
+      add.textContent = "Add to editable aim";
+      add.onclick = function () {
+        var proposed = (goal.value ? goal.value + "\n" : "") + note;
+        if (proposed.length > goal.maxLength) {
+          $("artistic-revision-status").textContent =
+            "This would exceed 2,000 characters. Summarize the feedback in your own words.";
+          return;
+        }
+        goal.value = proposed;
+        goal.focus();
+      };
+      item.appendChild(add);
+      box.appendChild(item);
+    }
+    (review.blocking_findings || []).forEach(function (note) { offer("Needs attention", note); });
+    (review.warnings || []).forEach(function (note) { offer("Optional warning", note); });
+    if (box.childElementCount) {
+      var lead = document.createElement("p");
+      lead.textContent = "Choose feedback to explore. Edit the aim to say what to change and what to protect.";
+      box.prepend(lead);
+    }
+  }
+
   function loadArtisticRevisionContext(chapter, review) {
     var panel = $("artistic-revision-panel");
     var enabled = chapter > 1 && review && review.source_draft && review.draft_version != null &&
       !review.accepted && !review.stale && !review.review_stale;
     panel.hidden = !enabled;
+    var identity = [chapter, review.draft_version, review.draft_sha256].join("/");
+    if (!enabled || panel.dataset.source !== identity) {
+      $("artistic-revision-goal").value = "";
+      $("artistic-revision-handoff").replaceChildren();
+    }
+    panel.dataset.source = identity;
+    $("artistic-revision-prepare").disabled = true;
+    $("artistic-revision-expression-options").replaceChildren();
     if (!enabled) return Promise.resolve(null);
+    offerRevisionFeedback(review);
     $("artistic-revision-status").textContent = "Loading accepted earlier passages for this Chapter…";
     return fetch("/api/beginner/chapters/" + chapter + "/plan", {
       headers: { Accept: "application/json" },
     })
       .then(readJson)
       .then(function (payload) {
+        if (panel.dataset.source !== identity || panel.hidden) return null;
         var planning = payload.planning || payload;
         var author = ((planning.context || {}).author_context || {});
         var expressions = author.accepted_expression || [];
@@ -3663,6 +3714,7 @@
         return planning;
       })
       .catch(function (error) {
+        if (panel.dataset.source !== identity || panel.hidden) return null;
         $("artistic-revision-expression-options").textContent =
           "Unable to load accepted earlier passages: " + error.message;
         $("artistic-revision-status").textContent = "The Chapter plan must be available before a source-bound revision can be prepared.";
@@ -3688,6 +3740,11 @@
       $("artistic-revision-status").textContent = "Select at most four accepted earlier passages.";
       return;
     }
+    var panel = $("artistic-revision-panel");
+    var identity = panel.dataset.source;
+    function current() {
+      return !panel.hidden && panel.dataset.source === identity && currentChapterFromQuery() === chapter;
+    }
     var button = $("artistic-revision-prepare");
     button.disabled = true;
     $("artistic-revision-status").textContent = "Preparing a source-bound Working revision request…";
@@ -3697,20 +3754,23 @@
       body: JSON.stringify({
         command_id: nextCommandId("artistic-revision"),
         revision_draft_version: version,
+        revision_draft_sha256: evidence.dataset.candidateSha256,
         selected_expression_refs: refs,
         artistic_goal: goal,
       }),
     })
       .then(readJson)
       .then(function (handoff) {
+        if (!current()) return;
         $("artistic-revision-handoff").innerHTML = nextChapterHandoffHtml(handoff, "draft");
         $("artistic-revision-status").textContent =
           "The request is bound to " + evidence.dataset.draftVersion + " and selected accepted context. Complete it through the Chapter owner; the source draft remains intact.";
       })
       .catch(function (error) {
+        if (!current()) return;
         $("artistic-revision-status").textContent = "Could not prepare the artistic revision: " + error.message;
       })
-      .finally(function () { button.disabled = false; });
+      .finally(function () { if (current()) button.disabled = false; });
   }
 
   function loadPostDraftReview() {
@@ -3826,6 +3886,10 @@
   function preparePostDraftRevision() {
     var chapter = currentChapterFromQuery();
     if (!chapter) return;
+    if (chapter > 1) {
+      $("artistic-revision-goal").focus();
+      return;
+    }
     setStatus("Preparing revision handoff…");
     fetch("/api/beginner/chapters/" + chapter + "/revision-handoff", {
       method: "POST",

@@ -134,6 +134,7 @@ def test_coding_agent_critics_retry_and_reopen_without_accepting(tmp_path) -> No
             page.goto(f"http://127.0.0.1:{server.port}/beginner.html?chapter=1")
             prepare = page.locator("#critic-prepare")
             prepare.click()
+            expect(page.locator("#critic-response")).to_be_visible(timeout=15000)
             request = HostAgentRequest(**json.loads(page.locator("#critic-request").input_value()))
             answer = page.locator("#critic-response")
             submit = page.locator("#critic-submit")

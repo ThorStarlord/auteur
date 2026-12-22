@@ -1,0 +1,49 @@
+artifact_id: sensemaking_session_receipt
+schema_version: 1
+session_ref: 2026-12-22-cobalt29
+state: final
+created_at: "2026-12-22T17:25:40Z"
+updated_at: "2026-12-22T17:30:48Z"
+target_repository: ThorStarlord/auteur
+source_identity:
+  start_ref: 58a1754e5d79bc6e0e576df7b2753c053ef49d4c
+  end_ref: 617041a90837169c17c830632dc49ca40c49e8b6
+  worktree_clean_at_end: false
+skill_identity:
+  load_mode: harness_discovered
+  sensemaking_source_ref: null
+goal:
+  statement: Advance Auteur in an isolated local trial and exercise the result.
+  source: owner_message
+  source_ref: null
+delegation:
+  granted: [read, local_write, run_local_commands, commit]
+  withheld: [push, merge, release]
+continuity:
+  resumes: 2026-12-22-cobalt
+  campaign_ref: null
+  resolves_questions: []
+responsibilities:
+  - id: R-1
+    responsibility: Recover current product constraints and build a local improvement.
+    capability: ordinary_coding
+    status: completed
+    reason: Reassess latest native route against mission.
+    artifact_refs: []
+    validation:
+      - command: python -m pytest -q -o addopts='' tests/test_beginner_artistic_revision_handoff.py tests/test_beginner_post_draft_browser.py tests/test_beginner_post_draft_server.py tests/test_beginner_chapter_generation_handoff.py
+        result: FAIL
+      - command: python -m pytest -q -o addopts='' tests/test_beginner_artistic_revision_handoff.py
+        result: PASS
+findings: []
+open_questions: []
+stop:
+  disposition: GOAL_SATISFIED
+  reason: Local revision and source comparison exercised. Separate Blueprint HTTP 422 unresolved.
+next:
+  warranted_responsibility: Observe an authorized human writer deciding how to use a warning.
+  blocked_on: []
+persistence: committed
+claim_ceiling: Local trial only.
+action_authorized_by_receipt: false
+immutable: true

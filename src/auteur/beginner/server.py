@@ -1410,6 +1410,7 @@ class _RequestHandler(BaseHTTPRequestHandler):
                         selected_expression_refs=selected_expression_refs,
                         artistic_goal=artistic_goal,
                         revision_draft_version=revision_draft_version,
+                        revision_draft_sha256=payload.get("revision_draft_sha256"),
                     )
                 except (FileNotFoundError, OSError, RuntimeError, ValueError) as exc:
                     raise BeginnerRequestError(422, str(exc)) from exc

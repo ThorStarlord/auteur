@@ -108,3 +108,41 @@ no bearing on the writer's next choice, examine the critic and its source
 material before expanding this interaction. Human usability and literary value
 remain open. Reverting the UI change requires no migration.
 Local browser replay using Playwright headless shell returned FAIL. The initial system Chromium launcher lacked its binary. A separate Node stub exercised retry, wrong-request rejection and obsolete callbacks.
+
+### Successor experiment — turn one warning into a different reading
+
+The inherited browser replay passed with an explicit wait for the response
+box. This shifts the immediate question from obtaining feedback to deciding
+what to protect. In the local Chapter 2 fixture, a suggested date clue could
+sharpen Mara's inference while an instruction to solve the mystery would
+destroy the uncertainty. At 58a1754 the generic Revise handler dispatches
+draft-chapter-1 even here. The focused Chapter generation path already carries
+accepted passages and an author aim, so use it for later Chapters. Simply
+adding more critics would leave that choice unresolved.
+
+On a current Working Chapter after the first, inspect the feedback, add only
+the useful observation to the editable aim and state what must survive.
+Choose an accepted earlier passage when it helps. Prepare the request, finish
+through the displayed Chapter owner instructions, check the revision, then
+open **Compare with draft** to reread the aim and source alongside the new
+text. Keep remains separate. This comparison applies to new browser revisions
+with matching source and result fingerprints. Older requests still work.
+The first Chapter retains its existing separate route.
+
+Replay with CHROMIUM_PATH set to a local Playwright-compatible browser and
+`PYTHONPATH=src python -m pytest -o addopts='' tests/test_beginner_artistic_revision_handoff.py`.
+The fixture supplies warnings and prose. A future authorized writer trial
+should ask which line they would restore after reading both versions and
+check if the next Chapter respects the protected uncertainty. If writers
+cannot locate the change in long drafts, explore aligned passages. If they
+cannot express the tradeoff, revisit the critic's evidence first. Neither
+human preference nor an improvement in prose follows from a browser replay.
+
+Local results. The initial four-module test run passed 31 cases. The server
+returned the expected changed-draft error but exceeded the first eight-second
+browser wait. With a longer wait the focused Chapter 2 replay passed in 89s,
+including changed-source rejection, one selected warning, one excluded warning,
+accepted context, a separate v2, reopen and suppression after replacing v1.
+The separate seed-blueprint command returned HTTP 422 in
+test_served_blueprint_seed_unlocks_chapter_planning_without_changing_identity
+before generation. Reproduce on the baseline before attributing it.

@@ -833,6 +833,7 @@ def _render(
     selected_expression_refs: list[str] | tuple[str, ...] = (),
     artistic_goal: str | None = None,
     revision_draft_version: int | None = None,
+    revision_draft_sha256: str | None = None,
     planning_outline: dict[str, Any] | None = None,
     planning_source_fingerprint: str | None = None,
     author_context: dict[str, Any] | None = None,
@@ -945,6 +946,8 @@ def _render(
         if not isinstance(artistic_goal, str) or not artistic_goal.strip():
             raise ValueError("artistic revision requires an explicit artistic_goal")
         prior_draft, source = _revision_source(root, chapter_index, revision_draft_version)
+        if revision_draft_sha256 is not None and source["sha256"] != revision_draft_sha256:
+            raise ValueError("The draft changed since you read it. Reload and review the current text.")
         author_context = {**author_context, "working_revision_source": source}
 
     project = Project.load(root)
@@ -998,6 +1001,7 @@ def prepare_chapter_generation(
     selected_expression_refs: list[str] | tuple[str, ...] = (),
     artistic_goal: str | None = None,
     revision_draft_version: int | None = None,
+    revision_draft_sha256: str | None = None,
     planning_outline: dict[str, Any] | None = None,
     planning_source: dict[str, Any] | None = None,
     allow_empty_initial_bible: bool = False,
@@ -1066,6 +1070,7 @@ def prepare_chapter_generation(
         selected_expression_refs=selected_expression_refs,
         artistic_goal=artistic_goal,
         revision_draft_version=revision_draft_version,
+        revision_draft_sha256=revision_draft_sha256,
         planning_outline=planning_outline,
         planning_source_fingerprint=(
             planning_source.get("continuation_fingerprint")
@@ -1111,6 +1116,8 @@ def prepare_chapter_generation(
                 **({"artistic_goal": artistic_goal} if artistic_goal is not None else {}),
                 **({"revision_draft_version": revision_draft_version}
                    if revision_draft_version is not None else {}),
+                **({"revision_draft_sha256": revision_draft_sha256}
+                   if revision_draft_version is not None and revision_draft_sha256 is not None else {}),
                 **({"planning_source": planning_source} if planning_source is not None else {}),
                 **({"planning_outline": planning_outline} if planning_outline is not None else {}),
             },
@@ -1214,6 +1221,7 @@ def _complete_chapter_generation_locked(
         selected_expression_refs=receipt.get("selected_expression_refs", ()),
         artistic_goal=receipt.get("artistic_goal"),
         revision_draft_version=receipt.get("revision_draft_version"),
+        revision_draft_sha256=receipt.get("revision_draft_sha256"),
         planning_outline=planning_outline,
         planning_source_fingerprint=(
             planning_source.get("continuation_fingerprint")
@@ -1275,6 +1283,9 @@ def _complete_chapter_generation_locked(
         "generation_backend": response.backend,
         "generation_runtime": response.runtime,
         "generation_model": response.model,
+        **({"revision_source_sha256": receipt["revision_draft_sha256"],
+            "revision_aim": receipt.get("artistic_goal")}
+           if receipt.get("revision_draft_sha256") else {}),
         **({"generation_revision_draft_version": receipt["revision_draft_version"]}
            if receipt.get("revision_draft_version") is not None else {}),
     }
