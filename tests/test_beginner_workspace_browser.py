@@ -644,3 +644,16 @@ def test_quick_draft_home_cleanup_and_reopen_restore_inputs():
     assert '$("quick-draft-first-scene").value = state.quickDraftFirstScene' in js
     assert '$("quick-draft-reader-experience").value = state.quickDraftReaderExperience' in js
 
+
+
+def test_request_path_copy_preserves_full_scene_and_chapter_handoffs():
+    html = _read(INDEX)
+    js = _read(APP)
+    assert 'id="scene-realization-copy-path"' in html
+    assert 'id="scene-realization-copy-message"' in html
+    assert 'copyRequestPath($("scene-realization-request-path")' in js
+    assert 'kind === "plan" && handoff.request_path' in js
+    assert 'data-next-chapter-action="copy-path"' in js
+    assert 'data-next-chapter-action="copy-handoff"' in js
+    assert 'button.closest(".chapter-agent-handoff").querySelector("[data-request-path]")' in js
+    assert "range.selectNodeContents(element)" in js

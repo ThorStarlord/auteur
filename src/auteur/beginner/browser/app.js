@@ -3349,6 +3349,7 @@
     var request = state.sceneRealizationRequest;
     var requestForScene = request && selected && request.scene_id === selected.scene_id;
     $("scene-realization-agent-handoff").hidden = !requestForScene;
+    $("scene-realization-copy-path").disabled = !requestForScene || !request.request_path;
     if (requestForScene) {
       $("scene-realization-agent-message").value = request.agent_message || "";
       $("scene-realization-request-path").textContent = request.request_path || "";
@@ -3541,6 +3542,22 @@
         $("scene-realization-status").textContent = "Scene acceptance failed: " + error.message;
       })
       .finally(function () { button.disabled = false; });
+  }
+
+  async function copyRequestPath(element, status) {
+    var path = element.textContent;
+    if (!path) return;
+    try {
+      await navigator.clipboard.writeText(path);
+      status.textContent = "Request path copied.";
+    } catch (error) {
+      var selection = window.getSelection();
+      var range = document.createRange();
+      range.selectNodeContents(element);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = "Clipboard unavailable. Copy the selected request path manually.";
+    }
   }
 
   function copySceneRealizationMessage() {
@@ -3900,8 +3917,11 @@
     return '<section class="chapter-agent-handoff" data-chapter="' + chapter + '"' +
       (revision ? ' data-artistic-revision-source="' + handoff.revision_draft_version + '"' : '') + '><h4>' +
       (kind === "plan" ? "Plan with your coding agent" : "Draft with your coding agent") +
-      '</h4><p class="hint">Request file: <code class="handoff-identifier">' + escapeHtml(handoff.request_path || "") +
-      '</code><br>Save the response to: <code class="handoff-identifier">' + escapeHtml(handoff.response_path || "") +
+      '</h4><p class="hint">Request file: <code class="handoff-identifier" data-request-path>' + escapeHtml(handoff.request_path || "") +
+      '</code>' + (kind === "plan" && handoff.request_path
+        ? ' <button type="button" data-next-chapter-action="copy-path">Copy request path</button>'
+        : '') +
+      '<br>Save the response to: <code class="handoff-identifier">' + escapeHtml(handoff.response_path || "") +
       '</code><br>Then run: <code class="handoff-identifier">python -m auteur.beginner.' +
       (kind === "plan" ? "chapter_planning" : "chapter_generation") + " --project . --chapter " + chapter +
       " complete --command-id " + escapeHtml(JSON.stringify(handoff.command_id || "")) + " --response-file " +
@@ -3953,6 +3973,8 @@
         evidence.insertAdjacentHTML("beforeend", nextChapterHandoffHtml(handoff, "draft"));
         setStatus("");
       }).catch(function (error) { setStatus("Could not prepare Chapter draft: " + error.message); });
+    } else if (action === "copy-path") {
+      copyRequestPath(button.closest(".chapter-agent-handoff").querySelector("[data-request-path]"), $("status-line"));
     } else if (action === "copy-handoff") {
       var textarea = button.closest(".chapter-agent-handoff").querySelector("textarea");
       var value = textarea ? textarea.value : "";
@@ -4372,6 +4394,9 @@
     });
     $("scene-realization-scene").addEventListener("change", renderSelectedSceneRealization);
     $("scene-realization-prepare").addEventListener("click", prepareSceneRealization);
+    $("scene-realization-copy-path").addEventListener("click", function () {
+      copyRequestPath($("scene-realization-request-path"), $("scene-realization-status"));
+    });
     $("scene-realization-copy-message").addEventListener("click", copySceneRealizationMessage);
     $("scene-realization-review-response").addEventListener("click", reviewSceneRealizationResponse);
     $("scene-realization-accept").addEventListener("click", acceptSceneRealization);
