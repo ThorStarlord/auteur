@@ -112,3 +112,55 @@ def test_accepted_chapter_with_stale_review_keeps_acceptance_and_next_action_cle
             thread.join(timeout=2)
             assert not thread.is_alive()
 
+
+
+def test_coding_agent_critics_retry_and_reopen_without_accepting(tmp_path) -> None:
+    from playwright.sync_api import expect
+
+    from auteur.host_agent import HostAgentRequest, build_host_agent_response
+    from test_beginner_post_draft_server import _review_project
+
+    project, draft = _review_project(tmp_path)
+    original = draft.read_bytes()
+    server = BeginnerWorkspaceServer(project.path, port=0)
+    thread = server.start_in_thread()
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(
+                executable_path=os.environ.get("CHROMIUM_PATH"), args=["--no-sandbox"]
+            )
+            page = browser.new_page()
+            page.set_default_timeout(5000)
+            page.goto(f"http://127.0.0.1:{server.port}/beginner.html?chapter=1")
+            prepare = page.locator("#critic-prepare")
+            prepare.click()
+            request = HostAgentRequest(**json.loads(page.locator("#critic-request").input_value()))
+            answer = page.locator("#critic-response")
+            submit = page.locator("#critic-submit")
+            status = page.locator("#critic-status")
+            answer.fill(json.dumps({"request_sha256": "0" * 64}))
+            submit.click()
+            expect(status).to_contain_text("different request")
+            bad = build_host_agent_response(request, "{}").model_dump()
+            answer.fill(json.dumps(bad))
+            submit.click()
+            expect(status).to_contain_text("contract")
+            expect(answer).to_have_value(json.dumps(bad))
+            assert not draft.with_name("validation_v1.json").exists()
+            response = build_host_agent_response(request, json.dumps({"responses": [
+                {"critic": name, "text": "findings: []"}
+                for name in ("contract", "arc", "tension", "slop", "theme")
+            ]}))
+            answer.fill(json.dumps(response.model_dump()))
+            submit.click()
+            expect(page.locator("#post-draft-evidence")).to_contain_text("Review complete")
+            page.reload()
+            expect(page.locator("#post-draft-evidence")).to_contain_text("Review complete")
+            expect(prepare).to_be_hidden()
+            assert draft.read_bytes() == original
+            assert draft.with_name("validation_v1.json").exists()
+            assert not draft.with_name("final.md").exists()
+            browser.close()
+    finally:
+        server.stop()
+        thread.join(timeout=5)

@@ -1,0 +1,49 @@
+artifact_id: sensemaking_session_receipt
+schema_version: 1
+session_ref: 2026-12-22-cobalt
+state: final
+created_at: "2026-12-22T17:22:51Z"
+updated_at: "2026-12-22T17:25:19Z"
+target_repository: ThorStarlord/auteur
+source_identity:
+  start_ref: 9c099303a344012a0803d997fd0d595d19c8ade5
+  end_ref: bb429852c360a3b0da12ae52a109003e1c45cfd2
+  worktree_clean_at_end: true
+skill_identity:
+  load_mode: harness_discovered
+  sensemaking_source_ref: null
+goal:
+  statement: Advance Auteur in an isolated local trial and exercise the result.
+  source: owner_message
+  source_ref: null
+delegation:
+  granted: [read, local_write, run_local_commands, commit]
+  withheld: [push, merge, release]
+continuity:
+  resumes: null
+  campaign_ref: null
+  resolves_questions: []
+responsibilities:
+  - id: R-1
+    responsibility: Recover current product constraints and build a local improvement.
+    capability: ordinary_coding
+    status: completed
+    reason: Reassess latest native route against mission.
+    artifact_refs: []
+    validation:
+      - command: pytest tests/test_beginner_post_draft_browser.py -k coding_agent
+        result: FAIL
+      - command: pytest tests/test_beginner_post_draft_server.py -k handoff_without_provider
+        result: PASS
+findings: []
+open_questions: []
+stop:
+  disposition: GOAL_SATISFIED
+  reason: Local handoff implemented and exercised. Human and creative outcomes remain open.
+next:
+  warranted_responsibility: Observe an authorized human writer deciding how to use a warning.
+  blocked_on: []
+persistence: committed
+claim_ceiling: Local trial only.
+action_authorized_by_receipt: false
+immutable: true

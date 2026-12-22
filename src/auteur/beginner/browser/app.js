@@ -3214,6 +3214,80 @@
       pieces.map(escapeHtml).join(" - ") + "</p>";
   }
 
+  function renderCriticHandoff(chapter, review) {
+    var panel = $("critic-handoff");
+    var prepare = $("critic-prepare");
+    var submit = $("critic-submit");
+    var status = $("critic-status");
+    var answer = $("critic-response");
+    var request;
+    // A new projection invalidates outstanding callbacks, even for the same Chapter.
+    function current() {
+      return prepare.onclick === start && currentChapterFromQuery() === chapter;
+    }
+    function post(action, body) {
+      return fetch("/api/beginner/chapters/" + chapter + "/review-host-agent-" + action, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(body),
+      }).then(readJson);
+    }
+    async function start() {
+      if (!current()) return;
+      prepare.disabled = true;
+      status.textContent = "Preparing review…";
+      try {
+        var handoff = await post("prepare", {
+          draft_version: review.draft_version,
+          candidate_sha256: review.draft_sha256,
+        });
+        if (!current()) return;
+        request = handoff.request;
+        $("critic-path").textContent = ".auteur/beginner/chapter-reviews/" + request.request_sha256 + "/request.json";
+        $("critic-request").value = JSON.stringify(request, null, 2);
+        prepare.hidden = true;
+        $("critic-exchange").hidden = false;
+        status.textContent = "Ready for Chapter " + chapter + ", draft " + review.draft_version + ".";
+      } catch (error) {
+        if (!current()) return;
+        status.textContent = error.message;
+        prepare.disabled = false;
+      }
+    }
+    panel.hidden = !review.review_action_ready;
+    prepare.onclick = start;
+    prepare.disabled = prepare.hidden = submit.disabled = answer.readOnly = false;
+    $("critic-exchange").hidden = true;
+    $("critic-request").value = answer.value = "";
+    $("critic-path").textContent = status.textContent = "";
+    submit.onclick = async function () {
+      if (!current() || !request) return;
+      var response;
+      try {
+        response = JSON.parse(answer.value);
+      } catch (_) {
+        status.textContent = "Paste a JSON object without Markdown fences.";
+        return;
+      }
+      if (!response || response.request_sha256 !== request.request_sha256) {
+        status.textContent = "This answer belongs to a different request or lacks its fingerprint. Check the request above.";
+        return;
+      }
+      submit.disabled = answer.readOnly = true;
+      status.textContent = "Checking feedback against your draft…";
+      try {
+        await post("response", { response: response });
+        if (!current()) return;
+        status.textContent = "Feedback saved. Refreshing Chapter…";
+        await loadPostDraftReview();
+      } catch (error) {
+        if (!current()) return;
+        status.textContent = error.message;
+        submit.disabled = answer.readOnly = false;
+      }
+    };
+  }
+
   function renderPostDraftReview(chapter, review) {
     var panel = $("post-draft-review");
     if (!panel) return;
@@ -3246,20 +3320,21 @@
     evidenceContainer.dataset.draftVersion = review.draft_version == null ? "" : String(review.draft_version);
     evidenceContainer.dataset.candidateSha256 = review.draft_sha256 || "";
     var reviewNotes = [];
-    if (review.review_error) {
+    renderCriticHandoff(chapter, review);
+    if (review.review_available) {
+      evidence.push('<p role="status">Review complete · ' + (review.blocking_findings || []).length +
+        ' blocking findings · ' + (review.warnings || []).length + ' warnings</p>');
+    }
+    if (review.review_error && !review.review_action_ready) {
       var reviewLead = review.accepted
         ? "Accepted Chapter preserved."
         : "Automated review unavailable.";
       var reviewFollowup = review.accepted
         ? "The acceptance remains unchanged; this review warning does not reopen the Chapter."
         : "Read the draft before deciding whether to keep it.";
-      var reviewMissingOnly = /^review artifact missing for draft_v\d+$/.test(String(review.review_error));
-      var reviewReason = reviewMissingOnly && !review.accepted && !review.automated_review_available
-        ? "Chapter critics run only when Auteur is opened with a model provider (auteur open --provider anthropic or openai); the coding-agent route has no critic step yet."
-        : review.review_error;
       evidence.push(
         '<p class="hint" data-review-unavailable><strong>' + reviewLead + '</strong> ' +
-        escapeHtml(reviewReason) + " " + reviewFollowup + "</p>"
+        escapeHtml(review.review_error) + " " + reviewFollowup + "</p>"
       );
     }
     if (review.blocking_findings && review.blocking_findings.length) {

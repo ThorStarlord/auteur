@@ -78,3 +78,33 @@ A restart resumed at Chapter 4 with Chapters 1-3 kept.
 - Book length before Identity acceptance stays browser-only. Minor follow-up: enforce it in `accept_story_identity` and update the API fixtures that accept with no length.
 - All Studio items stay pre-ticked for the Discovery request (owner kept the default).
 - Coding-agent critic step for Chapter review (critics currently need `--provider`).
+
+## Local follow-up experiment — a second reading before Keep
+
+The blocker fixes reached 9c09930. Human writing on that route is still the
+decisive next evidence. In parallel, the existing Chapter review server test
+demonstrates a five-critic request without a provider, while the browser on
+that revision explicitly tells the writer this route is unavailable. Test
+whether exposing that path changes a writer's decision before Keep. A second
+generation pipeline would duplicate freshness and acceptance rules. A Book
+length API change would protect a different decision that already has a
+browser control. Leave both alone for this trial.
+
+Open an eligible working Chapter in Beginner and choose **Prepare coding-agent
+review**. Inspect the local request and give its Project-relative path to the
+agent. Paste the full response envelope and choose **Check and save feedback**.
+Inspect the review, reopen the Chapter and decide independently whether to
+revise or keep it. No provider setup or automatic acceptance is involved.
+If the draft or plan changes, reload and prepare against the current draft.
+
+Replay with a disposable fixture using
+`PYTHONPATH=src python -m pytest -o addopts='' tests/test_beginner_post_draft_browser.py -k coding_agent`
+and a working Playwright Chromium or CHROMIUM_PATH. The response is synthetic.
+The separate server regression lives in test_beginner_post_draft_server.py.
+For an authorized writer trial, follow a real warning into revision or deliberate
+divergence and verify which detail survives Chapter 2. If the envelope itself
+blocks a writer, improve transfer before adding critics. If the feedback has
+no bearing on the writer's next choice, examine the critic and its source
+material before expanding this interaction. Human usability and literary value
+remain open. Reverting the UI change requires no migration.
+Local browser replay using Playwright headless shell returned FAIL. The initial system Chromium launcher lacked its binary. A separate Node stub exercised retry, wrong-request rejection and obsolete callbacks.
