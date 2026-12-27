@@ -11,7 +11,7 @@ Short operational handoff only; history belongs in Git, PRs, issues, qualificati
 ## Current snapshot — 2026-12-27
 
 - **Main baseline:** `14ad605` (after PRs #868, #869, `0b1362e`, and live host-agent Discovery prompt update asking to surface distinct causal forks in `tradeoffs`/`risks`).
-- **Focused verification (local VM, no Playwright or external LLM keys):** T4 Step 1 regression slice `28 passed, 3 skipped`; `tests/test_beginner_discovery.py` `16 passed`; Ruff clean.
+- **Focused verification (local VM, no Playwright; no standalone API keys, which does not block coding-agent host trials):** T4 Step 1 regression slice `28 passed, 3 skipped`; `tests/test_beginner_discovery.py` `16 passed`; Ruff clean.
 - **Known local fix (uncommitted):** `create_workspace` now validates `guidance_genre` via `_adapter_for` before persisting `session.json` (+1 regression test in `tests/test_beginner_workspace_application.py`).
 - **Paused / open:** `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` are paused pending Horizon 2 matched 2–3 Chapter live creative proof; see [product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
 - **Claim boundary:** deterministic tests and cold-restart persistence only—not live LLM compliance, literary quality, or human UX qualification.
