@@ -13,8 +13,9 @@ Short operational handoff only; history belongs in Git, PRs, issues, qualificati
 - **Main baseline:** `14ad605` (after PRs #868, #869, `0b1362e`, and live host-agent Discovery prompt update asking to surface distinct causal forks in `tradeoffs`/`risks`).
 - **Focused verification (local VM, no Playwright; no standalone API keys, which does not block coding-agent host trials):** T4 Step 1 regression slice `28 passed, 3 skipped`; `tests/test_beginner_discovery.py` `16 passed`; Ruff clean.
 - **Known local fix (uncommitted):** `create_workspace` now validates `guidance_genre` via `_adapter_for` before persisting `session.json` (+1 regression test in `tests/test_beginner_workspace_application.py`).
-- **Paused / open:** `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` are paused pending Horizon 2 matched 2–3 Chapter live creative proof; see [product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
-- **Claim boundary:** deterministic tests and cold-restart persistence only—not live LLM compliance, literary quality, or human UX qualification.
+- **Horizon 2 trial (`n=1` per arm, coding-agent host backend):** Matched bell-founder 3-Chapter trial (un-scaffolded Control vs. Auteur Discovery contract Treatment) with a Ch. 1 causal inversion completed via independent subagents (no repo files touched). Treatment surfaced 4 epistemic categories and 2 causal forks upfront, flagged exact stale Ch. 1 lines after revision, and sharpened the Ch. 3 dramatic irony/tuning-fork payoff; Control matched prose vividness with less ceremony.
+- **Paused / open:** `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` remain paused pending repeated (`n>=2`) or human-reviewed Horizon 2 evidence; see [product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
+- **Claim boundary:** `n=1` coding-agent trial does not rule out model variance (Hypothesis F) or substitute for human UX/literary evaluation.
 
 ## Current handoff - 2026-12-17
 
