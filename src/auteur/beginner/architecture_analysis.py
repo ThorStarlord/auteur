@@ -492,7 +492,11 @@ class DeterministicArchitectureAnalyzer:
             )
 
         labels = [component.label for component in components]
-        summary = "Detected premise signals: " + ", ".join(labels) + "." if labels else "No supported architecture signals detected."
+        summary = (
+            "Detected premise signals: " + ", ".join(labels) + "."
+            if labels
+            else "No supported architecture signals detected; host-agent reading required to avoid generic fallback templates."
+        )
         fingerprint = premise_fingerprint(premise)
         return NarrativeArchitectureAnalysis(
             analysis_id=f"analysis:fallback:{fingerprint[:16]}",
