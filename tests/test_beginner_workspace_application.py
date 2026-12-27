@@ -969,3 +969,15 @@ def test_reassess_records_per_card_digest(tmp_path: Path) -> None:
     per_card = app._journey.get("basis_digests") or {}
     assert per_card.get(card_id) == app._current_digest(app.session_store.load())
     assert app._journey.get("basis_digest") == app._current_digest(app.session_store.load())
+
+
+def test_create_workspace_rejects_unsupported_guidance_genre_without_persisting(tmp_path: Path) -> None:
+    app = BeginnerWorkspaceApplication(tmp_path, "invalid-genre-ws")
+    with pytest.raises(ValueError, match="unsupported guidance genre: other"):
+        app.create_workspace(
+            command_id="cmd-invalid-genre",
+            project_id="invalid-genre-project",
+            premise="A retired bell-founder returns to cast one last warning bell.",
+            guidance_genre="other",
+        )
+    assert not app.session_store.session_path.exists()

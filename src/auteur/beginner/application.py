@@ -740,6 +740,7 @@ class BeginnerWorkspaceApplication:
         literary_source: dict[str, Any] | None = None,
     ) -> SessionEnvelope:
         """Create a working session and recover only an exact interrupted intent."""
+        _adapter_for(guidance_genre)
         source = (
             LiterarySourceManifest.model_validate_json(
                 json.dumps(literary_source, ensure_ascii=False), strict=True

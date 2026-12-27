@@ -670,3 +670,16 @@ First investigate a real author-controlled revision of a substantial manuscript,
 ### Authority and currentness
 
 This advisory candidate extends the opportunity landscape; it does not supersede the generated [Forward roadmap](forward/development-roadmap.md), authorize every future capability, or change product contracts. Reconcile active typed Forward records through the Steward lifecycle when the relevant evidence and selection warrant it; never hand-edit generated projections. The immediate documentation decision is to retain these possibilities for investigation. Actual human trials, comparative superiority and sustained creative benefit remain unqualified.
+
+### Four-horizon developmental brief (2026-12-27, advisory)
+
+**Observed footprint:** `src/auteur/beginner/` (~60,373 lines, led by `application.py` 5,688 and browser JS `studio.js` 4,491 / `app.js` 4,400 / `studio_atelier.js` 3,976) is >3× larger than top-level `src/auteur/*.py` (~19,982 lines). The five-layer semantic model and `MISSION.md` invariants remain sound; the current risk is *surface growth outpacing verified creative leverage*.
+
+| Horizon | Focus | Exit / falsification gate |
+|---|---|---|
+| **1. Honesty & Contraction** | Fail-fast boundary validation (starting with `guidance_genre` in `create_workspace`), explicit *"host-agent reading required"* fallback instead of fabricated `inward cost` / `outward reckoning` templates, draft PR backlog triage (`#461–#703`), and concise top-of-`STATUS.md` handoff. | Fresh agent can create valid workspaces without hidden defaults/silent invalid writes and separate deterministic structure from creative interpretation. |
+| **2. First Real Creative Proof** | Matched 2–3 Chapter trial comparing un-scaffolded control (×2 runs, to observe variance) vs. live host-agent Auteur flow (×2 runs), including a cold restart and one deliberate Ch. 1 causal inversion. | Blind reading confirms continuity and distinct causal alternatives without drowning the author in ceremony; otherwise simplify workflow before expanding. |
+| **3. Earned Continuity & Revision** | Selectively adopt **Amber** (distant reversals) and/or **Cobalt** (pre-Keep feedback → revision) *only* for friction directly observed in Horizon 2; decompose `application.py` / `*.js` opportunistically along active edits. | Real 6–8 Chapter Book completed with mid-Book revision, cold restarts, and readable exported prose. |
+| **4. Longitudinal Book & Series Partner** | Cross-Book consequence reasoning, competing architecture sandboxes, author-specific craft transfer, and unified UI consolidation (issue `#602`) once real usage clarifies what matters. | Fresh collaborator inherits accepted Book 1 and develops Book 2 without silently mutating canon. |
+
+**Provisional guidance:** Pause speculative merges of `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` until Horizon 2 surfaces the concrete authoring failure each solves. Treat fallback honesty and `beginner/` simplicity as higher leverage than new subsystems.
