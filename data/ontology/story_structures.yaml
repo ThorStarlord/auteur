@@ -113,12 +113,13 @@ structures:
     typical_series_entries: [6, 10]
     reset_policy: partial
     what_must_stay_true: Every Book satisfies its inner conflict independently while leaving deliberate, un-resettable ScopeHandoff residue that feeds the outer Series arc.
+    mode_transition_point: Optional entry index (e.g., Book 8 of 10) where the repeatable inner StatusQuo ends and remaining Books shift into a continuous outer TransformationalArc.
     failure_modes:
       - Inner Book resolutions depend entirely on the Series finale, leaving individual volumes unsatisfying.
       - Outer Series conspiracy appears only in Book 9-10 without earlier ScopeHandoff clues.
 
 metadata:
-  version: "0.1"
+  version: "0.2"
   last_updated: "2026-12-28"
   description: "Reusable story structure templates grounded in base_ontology.yaml and narrative_modes_ontology.yaml v0.3."
   structure_count: 4
