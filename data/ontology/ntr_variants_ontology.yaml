@@ -1,0 +1,91 @@
+# Netorare-Adjacent Variants Ontology Extension Pack
+# Keeps netorare_ontology.yaml and base_ontology.yaml untouched so existing
+# loader contracts remain backwards-compatible.
+# Models the structural and dramatic distinctions (POV agency, consent mode,
+# and bond status) between Netorare, Netori, Netorase, and BSS.
+
+concepts:
+  PerspectiveAgencyAxis:
+    name: PerspectiveAgencyAxis
+    definition: Structural axis distinguishing netorare-adjacent stories by protagonist agency (experiencing loss vs. pursuing vs. negotiating), consent mode (deceptive vs. consensual), and existing bond status (claimed vs. unrequited).
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: PerspectiveAgencyAxis
+        target_concept: Relationship
+        cardinality: one-to-many
+        description: Classifies how a protagonist relates to the central bond shift
+        required: false
+    validation_rules:
+      - rule_id: perspective_agency_axis_is_explicit
+        condition: Variant declares protagonist agency, consent mode, and prior bond status
+        error_message: Variant does not distinguish its POV agency or bond status
+        applies_to: [netorare, netori, netorase, bss]
+
+  NetoriArc:
+    name: NetoriArc
+    definition: Active-pursuer variant where the protagonist initiates or wins a romantic/relational bond away from an existing pairing, centering agency and escalation rather than betrayal or powerlessness.
+    category: genre-variant
+    parent_concepts: [Arc]
+    relationships:
+      - source_concept: NetoriArc
+        target_concept: Goal
+        cardinality: one-to-many
+        description: Driven by deliberate protagonist pursuit and strategic choices
+        required: true
+      - source_concept: NetoriArc
+        target_concept: Relationship
+        cardinality: many-to-many
+        description: Reshapes an existing relationship from the pursuer's POV
+        required: true
+    validation_rules:
+      - rule_id: netori_arc_preserves_protagonist_agency
+        condition: Protagonist actively drives turning points rather than passively witnessing loss
+        error_message: NetoriArc lacks active protagonist agency
+        applies_to: [netori]
+
+  NetoraseArrangement:
+    name: NetoraseArrangement
+    definition: Consensual shared-arrangement variant where partners explicitly negotiate, agree to, and adjust boundaries around outside involvement—removing deception as a required conflict driver.
+    category: genre-variant
+    parent_concepts: [Relationship]
+    relationships:
+      - source_concept: NetoraseArrangement
+        target_concept: ConsentBoundary
+        cardinality: one-to-many
+        description: Relies on negotiated, explicit, and revisable ConsentBoundaries
+        required: true
+    validation_rules:
+      - rule_id: netorase_arrangement_is_consensual
+        condition: Arrangement rests on explicit mutual agreement rather than undisclosed deception
+        error_message: NetoraseArrangement conflates consensual negotiation with deception
+        applies_to: [netorase]
+
+  BSSPriorClaim:
+    name: BSSPriorClaim
+    definition: Unrequited-priority variant ("I loved them first") where the protagonist never held a formal bond; conflict comes from missed timing, unspoken feeling, and KnowledgeDelta rather than betrayal of an existing relationship.
+    category: genre-variant
+    parent_concepts: [Conflict]
+    relationships:
+      - source_concept: BSSPriorClaim
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Powered by unspoken feelings and asymmetric awareness of timing
+        required: true
+      - source_concept: BSSPriorClaim
+        target_concept: Promise
+        cardinality: one-to-many
+        description: Tracks the missed window or unconfessed expectation
+        required: false
+    validation_rules:
+      - rule_id: bss_prior_claim_has_no_formal_betrayal_requirement
+        condition: Emotional tension arises from unrequited priority and timing, not broken formal exclusivity
+        error_message: BSSPriorClaim improperly treated as a formal betrayal arc
+        applies_to: [bss]
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-28"
+  description: "Structural ontology extension distinguishing netori, netorase, and BSS from netorare."
+  concept_count: 4
+  status: "advisory extension pack; does not mutate base_ontology.yaml or netorare_ontology.yaml"
