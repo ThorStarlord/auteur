@@ -200,7 +200,7 @@ concepts:
 
   PacingProfile:
     name: PacingProfile
-    definition: Declares the narrative tempo at a given scope (Book, Act, Chapter, or Scene) independently of genre or psychological depth, using a five-step scale (very_slow, slow, medium, fast, very_fast). Tempo may shift across Acts or Chapters (for example, slow simmering in Act 1-2A shifting to fast in Act 3).
+    definition: Declares narrative tempo at a given scope (Book, Act, Chapter, or Scene) independently of genre or psychological depth using two optional dials on the same five-step scale (very_slow, slow, medium, fast, very_fast). micro_pace (scene speed) governs how fast moment-to-moment events unfold on the page (action and dialogue vs. sensory detail, silences, and internal monologue). macro_pace (arc speed) governs how many intermediate states (EscalationCycles or EscalationTiers) lie between the initial state and final state of an Arc. Both dials may differ and may shift across Acts or Chapters.
     category: mode
     parent_concepts: []
     relationships:
@@ -211,7 +211,7 @@ concepts:
         required: false
     validation_rules:
       - rule_id: pacing_profile_uses_valid_scale
-        condition: PacingProfile selects one of the five tempo steps (very_slow, slow, medium, fast, very_fast) and separates tempo from psychological depth
+        condition: micro_pace and macro_pace each select one of the five tempo steps (very_slow, slow, medium, fast, very_fast), separating scene speed, arc progression speed, and psychological depth
         error_message: PacingProfile does not use a valid five-step tempo value
         applies_to: [general]
 
@@ -231,6 +231,11 @@ concepts:
         cardinality: one-to-many
         description: Chains consecutive cycles into upward rising action
         required: false
+      - source_concept: EscalationCycle
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Tracks epistemic shifts or lens changes across consecutive cycles
+        required: false
     validation_rules:
       - rule_id: escalation_cycle_shifts_baseline
         condition: Each completed cycle leaves the baseline meaningfully altered (not a full reset) while pairing an external action with an internal shift
@@ -238,7 +243,7 @@ concepts:
         applies_to: [general]
 
 metadata:
-  version: "0.4"
+  version: "0.5"
   last_updated: "2026-12-28"
   description: "Composable B+C hybrid ontology extension for narrative engine modes and causal commitments."
   concept_count: 14
