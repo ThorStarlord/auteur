@@ -50,6 +50,7 @@ structures:
       - KnowledgeDelta
       - Payoff
       - StatusQuo
+      - ScopeHandoff
       - IrreversibleChange
     typical_book_chapters: [10, 12]
     typical_series_entries: [6, 12]

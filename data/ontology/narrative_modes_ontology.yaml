@@ -142,7 +142,7 @@ concepts:
 
   StatusQuo:
     name: StatusQuo
-    definition: The repeatable baseline of roles, rules, setting, and relationships that an EpisodicReset or NestedSeries returns to between entries.
+    definition: The repeatable baseline of roles, rules, setting, protagonist identity, and relationships that an EpisodicReset, NestedSeries, or RenewableProgression preserves between entries.
     category: causal_commitment
     parent_concepts: []
     relationships: []
