@@ -10,12 +10,12 @@ Short operational handoff only; history belongs in Git, PRs, issues, qualificati
 
 ## Current snapshot — 2026-12-27
 
-- **Main baseline:** `14ad605` (after PRs #868, #869, `0b1362e`, and live host-agent Discovery prompt update asking to surface distinct causal forks in `tradeoffs`/`risks`).
-- **Focused verification (local VM, no Playwright; no standalone API keys, which does not block coding-agent host trials):** T4 Step 1 regression slice `28 passed, 3 skipped`; `tests/test_beginner_discovery.py` `16 passed`; Ruff clean.
-- **Known local fix (uncommitted):** `create_workspace` now validates `guidance_genre` via `_adapter_for` before persisting `session.json` (+1 regression test in `tests/test_beginner_workspace_application.py`).
-- **Horizon 2 trial (`n=1` per arm, coding-agent host backend):** Matched bell-founder 3-Chapter trial (un-scaffolded Control vs. Auteur Discovery contract Treatment) with a Ch. 1 causal inversion completed via independent subagents (no repo files touched). Treatment surfaced 4 epistemic categories and 2 causal forks upfront, flagged exact stale Ch. 1 lines after revision, and sharpened the Ch. 3 dramatic irony/tuning-fork payoff; Control matched prose vividness with less ceremony.
-- **Paused / open:** `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` remain paused pending repeated (`n>=2`) or human-reviewed Horizon 2 evidence; see [product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
-- **Claim boundary:** `n=1` coding-agent trial does not rule out model variance (Hypothesis F) or substitute for human UX/literary evaluation.
+- **Main baseline:** `98f79ce` (after PRs #868, #869, `0b1362e`, Discovery causal-fork prompt `14ad605`, fail-fast `guidance_genre` fix `93c28b6`, honest empty-signal fallback disclosure `1d7cccc`, and `narrative_modes_ontology.yaml` v0.2 `98f79ce`).
+- **Focused verification (local VM, no Playwright; no standalone API keys, which does not block coding-agent host trials):** T4 Step 1 regression slice `28 passed, 3 skipped`; `tests/test_beginner_discovery.py` `16 passed`; `test_beginner_workspace_application.py` `37 passed`; ontology loader + architecture preference tests `50 passed`; Ruff clean on touched Python modules.
+- **Horizon 2 trial (`n=2` pairs, coding-agent host backend):** Matched bell-founder 3-Chapter trials (un-scaffolded Control vs. Auteur Discovery contract Treatment) with a Ch. 1 causal inversion completed via independent subagents (no repo files touched). **Repeatable 2/2 win:** Treatment surfaced 4 epistemic categories and 2 causal forks upfront and flagged exact stale Ch. 1–2 lines after revision. **Parity:** prose vividness and Ch. 3 climax strength varied by run (Hypothesis F).
+- **Ontology extension pack:** Added optional `data/ontology/narrative_modes_ontology.yaml` (v0.2, 11 concepts: 5 narrative engine modes + 6 causal commitments including `EscalationTier` and `scope` guidance on `Promise`/`IrreversibleChange`). `base_ontology.yaml` stays at 12 concepts to preserve existing loader invariants.
+- **Paused / open:** `claude/auteur-trajectory-amber` and `claude/auteur-trajectory-cobalt` remain paused (zero file overlap with updated `main` files) pending human-reviewed or real-manuscript Horizon 2 evidence; see [product-evolution-roadmap.md](docs/product-evolution-roadmap.md).
+- **Claim boundary:** coding-agent trials and deterministic tests do not substitute for real human author UX/literary evaluation.
 
 ## Current handoff - 2026-12-17
 
