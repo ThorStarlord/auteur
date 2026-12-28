@@ -1,0 +1,125 @@
+# Reusable Story Structure Templates
+# Built on base_ontology.yaml (12 concepts) + narrative_modes_ontology.yaml v0.3 (12 concepts).
+# Declares structural shapes, reset policies, scale envelopes, and common failure modes
+# before stress-testing large multi-Book layouts (e.g., 10 Books x 10 Chapters).
+
+structures:
+  transformational_drama:
+    name: Transformational Drama
+    primary_mode: TransformationalArc
+    summary: Finite story where character, belief, or relationship state undergoes irreversible change from start to finish.
+    core_shape:
+      - setup
+      - rising_pressure
+      - crisis
+      - irreversible_change
+    required_concepts:
+      - Character
+      - Conflict
+      - Arc
+      - IrreversibleChange
+    optional_concepts:
+      - Theme
+      - Relationship
+      - KnowledgeDelta
+      - Promise
+      - Reversal
+    typical_book_chapters: [8, 12]
+    typical_series_entries: [1, 5]
+    reset_policy: none
+    what_must_stay_true: Accepted character and relationship changes cannot silently reset between Chapters or Books.
+    failure_modes:
+      - Stretching a finite 3-Book conflict into 10 Books creates filler and stalled agency.
+      - Resetting a character's core flaw after a crisis undermines earned transformation.
+
+  wish_fulfillment_progression:
+    name: Wish-Fulfillment / Progression Loop
+    primary_mode: RenewableProgression
+    summary: Stable protagonist identity paired with escalating capability, status, arena, or opposition across entries.
+    core_shape:
+      - baseline_capability
+      - trial_or_challenge
+      - reward_or_status_jump
+      - new_escalation_tier
+    required_concepts:
+      - Character
+      - Goal
+      - Promise
+      - EscalationTier
+    optional_concepts:
+      - KnowledgeDelta
+      - Payoff
+      - StatusQuo
+      - IrreversibleChange
+    typical_book_chapters: [10, 12]
+    typical_series_entries: [6, 12]
+    reset_policy: partial
+    what_must_stay_true: Protagonist core identity may stay stable; each new EscalationTier must introduce new constraints, costs, or arenas rather than only larger numbers.
+    failure_modes:
+      - Repeating the exact same win with bigger numbers causes fatigue.
+      - Forcing monotonic identity breakdown violates reader wish-fulfillment expectations.
+
+  episodic_reset:
+    name: Episodic Reset
+    primary_mode: EpisodicReset
+    summary: Self-contained local conflict that resolves cleanly and returns toward a recognizable baseline StatusQuo.
+    core_shape:
+      - status_quo
+      - local_disruption
+      - local_resolution
+      - return_to_status_quo
+    required_concepts:
+      - Character
+      - Conflict
+      - StatusQuo
+      - Payoff
+    optional_concepts:
+      - KnowledgeDelta
+      - Promise
+      - Revelation
+      - Reversal
+    typical_book_chapters: [6, 10]
+    typical_series_entries: [1, 20]
+    reset_policy: full
+    what_must_stay_true: Each entry resolves its central local conflict independently and restores the shared baseline dynamics.
+    failure_modes:
+      - Unresolved local fallout silently breaks the repeatable baseline.
+      - Zero variation in disruption mechanics makes entries feel formulaic.
+
+  nested_series:
+    name: Nested Series (e.g., 7-Book or 10x10)
+    primary_mode: NestedSeries
+    summary: Pairs a self-contained inner Book/Episode engine (EpisodicReset or RenewableProgression) underneath a slower outer Series arc bridged by ScopeHandoff.
+    core_shape:
+      - inner_entry_baseline
+      - inner_book_conflict
+      - inner_resolution
+      - scope_handoff_to_series
+      - outer_series_escalation
+    required_concepts:
+      - NestedSeries
+      - EngineMode
+      - Promise
+      - ScopeHandoff
+      - EscalationTier
+    optional_concepts:
+      - StatusQuo
+      - EpisodicReset
+      - RenewableProgression
+      - TransformationalArc
+      - KnowledgeDelta
+      - IrreversibleChange
+    typical_book_chapters: [8, 12]
+    typical_series_entries: [6, 10]
+    reset_policy: partial
+    what_must_stay_true: Every Book satisfies its inner conflict independently while leaving deliberate, un-resettable ScopeHandoff residue that feeds the outer Series arc.
+    failure_modes:
+      - Inner Book resolutions depend entirely on the Series finale, leaving individual volumes unsatisfying.
+      - Outer Series conspiracy appears only in Book 9-10 without earlier ScopeHandoff clues.
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-28"
+  description: "Reusable story structure templates grounded in base_ontology.yaml and narrative_modes_ontology.yaml v0.3."
+  structure_count: 4
+  status: "advisory template catalog; does not mutate base_ontology.yaml"
