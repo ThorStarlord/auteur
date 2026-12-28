@@ -1,0 +1,172 @@
+# Composable Narrative Modes & Causal Commitment Ontology (B+C Hybrid)
+# Optional extension pack for long-form, varied story engines (dramas,
+# wish-fulfillment/progression loops, episodic resets, and nested series).
+# Kept separate from base_ontology.yaml to preserve the 12-concept base contract.
+
+concepts:
+  EngineMode:
+    name: EngineMode
+    definition: Declares how a story sustains dramatic momentum at a given scope (Book, Series, or Arc) without forcing every narrative into a single monotonic change arc.
+    category: mode
+    parent_concepts: []
+    relationships:
+      - source_concept: EngineMode
+        target_concept: Arc
+        cardinality: one-to-many
+        description: Governs how arcs progress, renew, or reset within a scope
+        required: false
+    validation_rules:
+      - rule_id: engine_mode_declares_runway_type
+        condition: EngineMode should distinguish finite, renewable, episodic, or nested progression
+        error_message: EngineMode does not specify how narrative momentum is sustained
+        applies_to: [general]
+
+  TransformationalArc:
+    name: TransformationalArc
+    definition: A dramatic mode where characters, beliefs, or relationships undergo irreversible change from start to end (typical of tight 3-5 Book arcs or standalone dramas).
+    category: mode
+    parent_concepts: [EngineMode]
+    relationships:
+      - source_concept: TransformationalArc
+        target_concept: IrreversibleChange
+        cardinality: one-to-many
+        description: Requires at least one consequential, non-resettable shift
+        required: true
+    validation_rules:
+      - rule_id: transformational_arc_has_irreversible_shift
+        condition: Starting and ending states must differ in a way that cannot simply reset
+        error_message: TransformationalArc lacks an irreversible shift
+        applies_to: [general]
+
+  RenewableProgression:
+    name: RenewableProgression
+    definition: A mode (common in wish-fulfillment, progression fantasy, and serial fiction) where protagonist core identity may remain stable while capability, status, scale, or world stakes expand across entries.
+    category: mode
+    parent_concepts: [EngineMode]
+    relationships:
+      - source_concept: RenewableProgression
+        target_concept: Promise
+        cardinality: one-to-many
+        description: Renews reader anticipation through escalating thresholds and rewards
+        required: false
+    validation_rules:
+      - rule_id: renewable_progression_does_not_require_identity_change
+        condition: Flat or stable protagonist identity is valid when world/capability stakes progress
+        error_message: RenewableProgression improperly forced into monotonic character change
+        applies_to: [general]
+
+  EpisodicReset:
+    name: EpisodicReset
+    definition: A mode where a local conflict resolves within a single Chapter, Episode, or Book and returns partially or fully to a recognizable StatusQuo.
+    category: mode
+    parent_concepts: [EngineMode]
+    relationships:
+      - source_concept: EpisodicReset
+        target_concept: StatusQuo
+        cardinality: many-to-one
+        description: Resolves back toward a baseline StatusQuo between entries
+        required: true
+    validation_rules:
+      - rule_id: episodic_reset_restores_baseline
+        condition: Episode resolution returns core premise dynamics to a repeatable baseline
+        error_message: EpisodicReset leaves baseline unrecoverable without declaring a mode shift
+        applies_to: [general]
+
+  NestedSeries:
+    name: NestedSeries
+    definition: A compositional mode (e.g., 7-Book or 10x10 structures) pairing self-contained Book-level engines (such as EpisodicReset or mystery arcs) underneath a slower-moving macro-arc at Series scope.
+    category: mode
+    parent_concepts: [EngineMode]
+    relationships:
+      - source_concept: NestedSeries
+        target_concept: EngineMode
+        cardinality: one-to-many
+        description: Composes distinct outer (Series) and inner (Book/Episode) engine modes
+        required: true
+    validation_rules:
+      - rule_id: nested_series_separates_inner_and_outer_engines
+        condition: Inner Book-level payoff must be satisfying independently of outer Series resolution
+        error_message: NestedSeries collapses inner Book resolution into the outer Series arc
+        applies_to: [general]
+
+  Fact:
+    name: Fact
+    definition: An established, accepted narrative truth at a given point in story time. Changing an earlier Fact marks dependent downstream plans and prose potentially stale.
+    category: causal_commitment
+    parent_concepts: []
+    relationships:
+      - source_concept: Fact
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Facts become known, hidden, or revised through KnowledgeDeltas
+        required: false
+    validation_rules:
+      - rule_id: fact_change_flags_downstream_staleness
+        condition: Revising an accepted Fact should surface dependent downstream artifacts for review
+        error_message: Revised Fact did not flag dependent downstream context
+        applies_to: [general]
+
+  Promise:
+    name: Promise
+    definition: A narrative expectation, mystery, or dramatic setup created for the reader or between characters. Unlike rigid 1-to-1 Setup/Payoff pairs, a Promise may pay off across multiple entries or evolve into a larger question.
+    category: causal_commitment
+    parent_concepts: []
+    relationships:
+      - source_concept: Promise
+        target_concept: Payoff
+        cardinality: many-to-many
+        description: Supports delayed, partial, or multi-Book payoffs across Series scope
+        required: false
+    validation_rules:
+      - rule_id: promise_tracks_scope_of_payoff
+        condition: Promise declares whether payoff is local (Chapter/Book) or deferred (Series)
+        error_message: Promise has no expected resolution scope
+        applies_to: [general]
+
+  KnowledgeDelta:
+    name: KnowledgeDelta
+    definition: A discrete change in who knows, believes, suspects, or conceals a Fact—central to mysteries, dramatic irony, and mid-Series revisions.
+    category: causal_commitment
+    parent_concepts: []
+    relationships:
+      - source_concept: KnowledgeDelta
+        target_concept: Character
+        cardinality: many-to-many
+        description: Updates a character's or reader's epistemic state
+        required: false
+    validation_rules:
+      - rule_id: knowledge_delta_distinguishes_reader_and_character
+        condition: Tracks whether new knowledge belongs to the reader, a specific character, or both
+        error_message: KnowledgeDelta conflates reader knowledge with character knowledge
+        applies_to: [general]
+
+  StatusQuo:
+    name: StatusQuo
+    definition: The repeatable baseline of roles, rules, setting, and relationships that an EpisodicReset or NestedSeries returns to between entries.
+    category: causal_commitment
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: status_quo_is_explicit_baseline
+        condition: StatusQuo names the elements that remain stable across entries
+        error_message: StatusQuo baseline is unspecified
+        applies_to: [general]
+
+  IrreversibleChange:
+    name: IrreversibleChange
+    definition: A state transition that permanently alters the story world, relationships, or protagonist identity and cannot be reset without explicit revision of accepted canon.
+    category: causal_commitment
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: irreversible_change_persists_downstream
+        condition: Once accepted, an IrreversibleChange persists into subsequent Chapters and Books
+        error_message: Subsequent entry silently reverts an IrreversibleChange
+        applies_to: [general]
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-27"
+  description: "Composable B+C hybrid ontology extension for narrative engine modes and causal commitments."
+  concept_count: 10
+  status: "advisory extension pack; does not mutate base_ontology.yaml"
