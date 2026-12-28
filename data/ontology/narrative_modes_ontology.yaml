@@ -198,9 +198,48 @@ concepts:
         error_message: ScopeHandoff does not declare its inner-to-outer scope boundary
         applies_to: [general]
 
+  PacingProfile:
+    name: PacingProfile
+    definition: Declares the narrative tempo at a given scope (Book, Act, Chapter, or Scene) independently of genre or psychological depth, using a five-step scale (very_slow, slow, medium, fast, very_fast). Tempo may shift across Acts or Chapters (for example, slow simmering in Act 1-2A shifting to fast in Act 3).
+    category: mode
+    parent_concepts: []
+    relationships:
+      - source_concept: PacingProfile
+        target_concept: Arc
+        cardinality: one-to-many
+        description: Sets tempo expectations independently of engine mode or genre
+        required: false
+    validation_rules:
+      - rule_id: pacing_profile_uses_valid_scale
+        condition: PacingProfile selects one of the five tempo steps (very_slow, slow, medium, fast, very_fast) and separates tempo from psychological depth
+        error_message: PacingProfile does not use a valid five-step tempo value
+        applies_to: [general]
+
+  EscalationCycle:
+    name: EscalationCycle
+    definition: A recursive micro-arc (unstable normalcy, pressure cooker, dual climax with external and internal payoff, and shifted normalization) where each cycle settles at a slightly more compromised baseline rather than resetting completely. Especially central to slow-burn, high-psychology narratives.
+    category: mode
+    parent_concepts: [EngineMode]
+    relationships:
+      - source_concept: EscalationCycle
+        target_concept: StatusQuo
+        cardinality: many-to-one
+        description: Starts from and slightly shifts the unstable baseline
+        required: false
+      - source_concept: EscalationCycle
+        target_concept: EscalationTier
+        cardinality: one-to-many
+        description: Chains consecutive cycles into upward rising action
+        required: false
+    validation_rules:
+      - rule_id: escalation_cycle_shifts_baseline
+        condition: Each completed cycle leaves the baseline meaningfully altered (not a full reset) while pairing an external action with an internal shift
+        error_message: EscalationCycle resets completely without shifting the baseline
+        applies_to: [general]
+
 metadata:
-  version: "0.3"
+  version: "0.4"
   last_updated: "2026-12-28"
   description: "Composable B+C hybrid ontology extension for narrative engine modes and causal commitments."
-  concept_count: 12
+  concept_count: 14
   status: "advisory extension pack; does not mutate base_ontology.yaml"
