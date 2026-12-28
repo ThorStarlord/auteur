@@ -1,0 +1,42 @@
+# Composable Story Pack (Recipe) Catalog
+# Combines atomic genre packs, story_structures.yaml templates, and
+# narrative_modes_ontology.yaml v0.4 dials without duplicating core rules
+# or hardcoding personal author taste (which belongs in an Author Brief).
+
+story_packs:
+  netorare_mystery:
+    name: Netorare Mystery
+    summary: Slow-burn psychological betrayal mystery combining deceptive relational loss with epistemic tension and optional shifting mystery lenses.
+    genres:
+      - netorare
+      - mystery
+      - psychological
+    structure: transformational_drama
+    primary_ontology_concepts:
+      - CuckoldryArc
+      - ConsentBoundary
+      - KnowledgeDelta
+      - EscalationCycle
+      - PacingProfile
+      - IrreversibleChange
+    pacing_progression:
+      act_1: slow
+      act_2a: slow
+      act_2b: medium
+      act_3: fast
+    epistemic_progression:
+      act_1: fair_play
+      act_2a: dramatic_irony
+      act_2b: dramatic_irony
+      act_3: inverted
+    micro_cycle: EscalationCycle
+    recommended_psychology_depth: deep
+    typical_book_chapters: [10, 12]
+    notes: Keeps personal aesthetic (e.g., Glossy Pulp) in a separate Author Brief rather than inside the shared Story Pack.
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-28"
+  description: "Composable Story Pack (Recipe) presets grounded in existing genre packs and ontology v0.4."
+  pack_count: 1
+  status: "advisory recipe catalog; does not mutate base_ontology.yaml"

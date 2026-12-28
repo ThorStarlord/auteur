@@ -1,0 +1,55 @@
+# Author Brief Template (Personal Layer 1 / 4 Preferences)
+# Strictly separate from shared Ontology and Story Pack recipes so personal
+# creative taste never leaks into global repo rules.
+
+author_brief:
+  brief_id: glossy_pulp_example
+  story_pack_ref: netorare_mystery
+  status: WORKING / NOT CANON
+
+  tone_and_aesthetic:
+    style: Tactile, maximalist, high-gloss provocation; avoid muted or austere realism.
+    split_register:
+      exterior: Polished glamour, silk, marble, candlelight, composed etiquette.
+      interior: Raw, jagged, circular psychological dread where internal conflict carries real cost.
+
+  sensory_palette:
+    - silk
+    - marble
+    - candlelight
+    - rain
+    - heat
+    - luxury
+
+  world_and_scope:
+    scale_vs_sanctuary: Contrast sweeping institutional/political stakes with warm, intimate private pockets.
+    ensemble_scope: Secondary characters and subplots tighten pressure and converge in Act 3.
+
+  cast_archetypes:
+    heroine: High-status and high-guard, full agency, driven by Virtue by Excess (greatest strength draws her into danger).
+    protagonist: Capable, sharp, dignified; never passive or gullible to force the plot.
+    rival: Glamorous, charismatic, audacious, psychologically deep; no crude caricatures.
+
+  structure_preferences:
+    act_split: "2 / 7 / 3 (Act 1 20%, Act 2 60%, Act 3 20%)"
+    act_2_midpoint: Cross a major emotional/intimate boundary at Midpoint to split Act 2 into Chase -> Double Life.
+    plot_devices: Use pressure-cooker situations to heighten internal conflict rather than forcing unearned feelings.
+
+  motifs_and_themes:
+    hiddenness_motifs:
+      - frosted glass silhouettes
+      - masks
+      - locked doors
+      - surveillance feeds or watchman logs
+      - shadows
+      - half-heard conversations
+    double_life_themes:
+      - public duty vs. private betrayal
+      - fracture of a double life
+      - impossibility of truly knowing another person
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-28"
+  description: "Reusable Layer 1 / 4 Author Brief template kept separate from shared ontology and Story Pack rules."
+  status: "advisory template"
