@@ -108,7 +108,7 @@ concepts:
 
   Promise:
     name: Promise
-    definition: A narrative expectation, mystery, or dramatic setup created for the reader or between characters. Unlike rigid 1-to-1 Setup/Payoff pairs, a Promise may pay off across multiple entries or evolve into a larger question.
+    definition: A narrative expectation, mystery, or dramatic setup created for the reader or between characters. Unlike rigid 1-to-1 Setup/Payoff pairs, a Promise may pay off across multiple entries or evolve into a larger question. Declare scope (Chapter, Book, or Series) so local clues and macro-mysteries stay distinct.
     category: causal_commitment
     parent_concepts: []
     relationships:
@@ -154,7 +154,7 @@ concepts:
 
   IrreversibleChange:
     name: IrreversibleChange
-    definition: A state transition that permanently alters the story world, relationships, or protagonist identity and cannot be reset without explicit revision of accepted canon.
+    definition: A state transition that permanently alters the story world, relationships, or protagonist identity and cannot be reset without explicit revision of accepted canon. Declare scope (Chapter, Book, or Series) to distinguish local turning points from Series-level ruptures.
     category: causal_commitment
     parent_concepts: []
     relationships: []
@@ -164,9 +164,26 @@ concepts:
         error_message: Subsequent entry silently reverts an IrreversibleChange
         applies_to: [general]
 
+  EscalationTier:
+    name: EscalationTier
+    definition: A distinct new threshold of capability, status, stakes, or opposition unlocked inside a RenewableProgression loop so later entries escalate genuinely rather than repeating earlier wins.
+    category: causal_commitment
+    parent_concepts: []
+    relationships:
+      - source_concept: EscalationTier
+        target_concept: RenewableProgression
+        cardinality: many-to-one
+        description: Marks meaningful progression thresholds inside a renewable engine
+        required: false
+    validation_rules:
+      - rule_id: escalation_tier_changes_stakes_or_constraints
+        condition: Each new tier introduces a materially new constraint, cost, or arena rather than only larger numbers
+        error_message: EscalationTier repeats the prior tier without changing stakes or constraints
+        applies_to: [general]
+
 metadata:
-  version: "0.1"
+  version: "0.2"
   last_updated: "2026-12-27"
   description: "Composable B+C hybrid ontology extension for narrative engine modes and causal commitments."
-  concept_count: 10
+  concept_count: 11
   status: "advisory extension pack; does not mutate base_ontology.yaml"
