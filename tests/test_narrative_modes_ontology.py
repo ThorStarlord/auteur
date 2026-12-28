@@ -12,7 +12,7 @@ def test_narrative_modes_ontology_pack_is_valid_and_consistent() -> None:
 
     concepts = modes_data["concepts"]
     metadata = modes_data["metadata"]
-    assert len(concepts) == metadata["concept_count"] == 11
+    assert len(concepts) == metadata["concept_count"] == 12
 
     all_known_concepts = set(base_data["concepts"].keys()) | set(concepts.keys())
     for name, concept in concepts.items():

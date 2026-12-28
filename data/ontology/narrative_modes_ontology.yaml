@@ -166,14 +166,14 @@ concepts:
 
   EscalationTier:
     name: EscalationTier
-    definition: A distinct new threshold of capability, status, stakes, or opposition unlocked inside a RenewableProgression loop so later entries escalate genuinely rather than repeating earlier wins.
+    definition: A distinct new threshold of capability, status, stakes, or opposition unlocked inside a RenewableProgression, NestedSeries, or other EngineMode so later entries escalate genuinely rather than repeating earlier wins.
     category: causal_commitment
     parent_concepts: []
     relationships:
       - source_concept: EscalationTier
-        target_concept: RenewableProgression
+        target_concept: EngineMode
         cardinality: many-to-one
-        description: Marks meaningful progression thresholds inside a renewable engine
+        description: Marks meaningful progression thresholds across any EngineMode
         required: false
     validation_rules:
       - rule_id: escalation_tier_changes_stakes_or_constraints
@@ -181,9 +181,26 @@ concepts:
         error_message: EscalationTier repeats the prior tier without changing stakes or constraints
         applies_to: [general]
 
+  ScopeHandoff:
+    name: ScopeHandoff
+    definition: A deliberate, un-resettable residue (clue, consequence, shifted relationship, or exposed artifact) carried out of a local Chapter or Book resolution to feed an outer Series engine.
+    category: causal_commitment
+    parent_concepts: []
+    relationships:
+      - source_concept: ScopeHandoff
+        target_concept: NestedSeries
+        cardinality: many-to-one
+        description: Bridges an inner Book or Episode resolution into the outer Series arc
+        required: false
+    validation_rules:
+      - rule_id: scope_handoff_names_source_and_target_scope
+        condition: ScopeHandoff identifies the local entry producing the residue and the outer scope consuming it
+        error_message: ScopeHandoff does not declare its inner-to-outer scope boundary
+        applies_to: [general]
+
 metadata:
-  version: "0.2"
-  last_updated: "2026-12-27"
+  version: "0.3"
+  last_updated: "2026-12-28"
   description: "Composable B+C hybrid ontology extension for narrative engine modes and causal commitments."
-  concept_count: 11
+  concept_count: 12
   status: "advisory extension pack; does not mutate base_ontology.yaml"
