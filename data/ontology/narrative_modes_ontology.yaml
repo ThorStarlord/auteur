@@ -125,7 +125,7 @@ concepts:
 
   KnowledgeDelta:
     name: KnowledgeDelta
-    definition: A discrete change in who knows, believes, suspects, or conceals a Fact—central to mysteries, dramatic irony, and mid-Series revisions.
+    definition: A discrete change in who knows, believes, suspects, or conceals a Fact—central to mysteries, dramatic irony, and mid-Series revisions. Supports optional epistemic_mode values (fair_play for Reader == MC, dramatic_irony for Reader > MC, and inverted for Reader == accomplice/pursuer), which may shift at Act breaks.
     category: causal_commitment
     parent_concepts: []
     relationships:
