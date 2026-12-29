@@ -1,72 +1,67 @@
-# The Velvet Ledger — Apex `ScopedOverridePayoff` Stress Test
+# The Velvet Ledger — Apex `ScopedOverridePayoff` Stress Test (Revised)
 
-> **Status:** `WORKING / NOT ACCEPTED` — single high-stakes enemy-to-lovers override scene validating `StatusPageReward`, `CostScalingUnlock`, and `ScopedOverridePayoff` (strictly non-explicit).
+> **Status:** `WORKING / NOT ACCEPTED` — revised with simple vocabulary, fast `micro_pace`, typed Traits Status Page, and `Conflict → Pressure Cooker → External + Internal Payoff`.
 
-[BG] Sunburst High Gallery — towering obsidian colonnade, stained-glass sunbeams, marble floor slick with rainlight
-[BGM] cathedral organ cut sharply into taut chamber strings
-[SFX] iron boots stopping dead on polished stone
+[BG] Sunburst High Gallery — tall dark stone hall, bright stained glass, cold rainlight
+[BGM] sharp tense strings
+[SFX] heavy boots stopping on stone
 
-(Every inch of this gallery smells like cold beeswax, incense, and old steel.)
-[PAUSE]
-(Down the long aisle, **High Inquisitor Vespera Kael** turns with her scarlet sash snapping cleanly behind her heel—a woman who treats warmth like a clerical error.)
+(High Inquisitor Vespera Kael waits at the end of the hall with a red seal in her hand.)
 
-[SPRITE] High Inquisitor Vespera — obsidian coat, gold mantle chain, ice-calm glare
+[SPRITE] High Inquisitor Vespera — black coat, gold chain, cold glare
 
-> **VESPERA:** "You have no summons, Julian. Give me one reason not to have the gallery sealed behind you."
+> **VESPERA:** "You walked into my hall without guards, Julian. Give me one reason not to arrest you right now."
 
-> **JULIAN:** "Because you walked out alone without your escort, Lady Kael. That means you're curious."
+> **JULIAN:** "Because you sent the guards away yourself. That means you want to hear what I have."
 
-[PAUSE]
-
-(She steps forward to close the gap—an intimidation tactic meant to make ordinary men blink first.)
-[PAUSE]
-(She forgets that closeness is the only currency my ledger asks for.)
+(She closes the gap fast, trying to make me blink first. Close enough for my ledger to open.)
 
 ```text
 ┌─ STATUS PAGE: High Inquisitor Vespera Kael ─────────────────┐
-│ Faction: Sunburst Pact (High Inquisitor — Apex Target)      │
-│ Guard:   EXTREME (98/100)  Connection: Lv. 0 (0/10)         │
-│ Essence: 640 (hoarded)     Discount:   0% (FULL BASE COST)  │
-│ Active Traits:                                              │
-│   • Iron Loyalty (Core)    — override cost: 600 Essence     │
-│   • Unyielding Pride (IV)  — edit cost:     210 Essence     │
-│   • Zero Vulnerability (V) — edit cost:     340 Essence     │
+│ Connection: Lv. 0 (0/10)   Guard: EXTREME (no connection)   │
+│ Essence:    640 (saved)    Free Trait Slots: 0 (time-gated) │
+│ Traits (All Editable — Slot = Wait Free | Essence = Now):   │
+│  [Affection]                                                │
+│   • Julian: 0/100 (Hostile — base full cost)                │
+│   • Sunburst Pact Loyalty: 98/100    [Instant: 600 Ess]     │
+│  [Knowledge / Memory]                                       │
+│   • Council Purge Orders (Rank V)    [Instant: 320 Ess]     │
+│  [Physical / Ability]                                       │
+│   • Combat Mastery (Rank IV)         [Instant: 210 Ess]     │
+│  [Mindset]                                                  │
+│   • Unyielding Pride (Rank IV)       [Instant: 210 Ess]     │
 └─────────────────────────────────────────────────────────────┘
 ```
 
-(Six hundred Essence. Every quiet tea, every late balcony, every earned trust saved up across an entire arc just for this single line.)
+(Six hundred Essence. Saved across a whole arc of slow steps just for this single hit.)
 [PAUSE]
-(No discount. No soft entry. Just the full, brutal price of turning an enemy queen from zero.)
+(No discount. No free slot. Just the full, brutal price of flipping an enemy queen from zero.)
 
-> **VESPERA:** "Step back from the threshold."
+> **VESPERA:** "You're out of time. Step back."
 
-> **JULIAN:** "You can still abort this audience and call your guards, Vespera. The bell cord is right beside your elbow."
+> **JULIAN:** "You can still abort this and ring the guard bell beside your elbow. Or you can look at me."
 
-(She doesn't ring it. Her pride won't let her admit a man without a banner made her reach for help.)
-[PAUSE]
-(I hold her gaze—and dump **600 Essence** straight into the core slot.)
+(Her pride won't let her call for help against one man. I spend **600 Essence** right into the core slot.)
 
-[SFX] deep golden chime — glass resonance vibrating through the marble
+[SFX] deep golden chime ringing through the hall
 
 ```text
-┌─ OVERRIDE EXECUTED: Iron Loyalty (Core) ────────────────────┐
+┌─ OVERRIDE EXECUTED: Sunburst Pact Loyalty (Affection) ──────┐
 │ Cost Paid: 600 Essence     Remaining Essence: 40            │
-│ Previous:  Iron Loyalty -> Sunburst Pact                    │
+│ Previous:  Sunburst Pact Loyalty (98/100)                   │
 │ Updated:   Bound Devotion -> Julian (House of Amber)        │
-│ Guard:     98/100 -> 41/100   (Fracture: COMPLETE)          │
+│ Guard:     EXTREME -> LOW  (1/1 Scoped Override: USED)      │
 └─────────────────────────────────────────────────────────────┘
 ```
 
-(For one breathless beat, the entire gallery goes completely still.)
+(The whole room goes quiet. Her fingers grab the gold chain at her throat.)
 [PAUSE]
-(Her manicured fingers tighten on the gold chain at her throat, knuckles bone-white against the dark wool.)
-[PAUSE]
-(Then the razor edge in her jaw melts into something glossy, stunned, and dangerously warm.)
+(The cold stare cracks into shock—and then a sudden, fierce warmth.)
 
-> **VESPERA:** "…What did you just do to me?"
+> **VESPERA:** "...What did you just do to me?"
 
-> **JULIAN:** "I balanced the ledger."
+> **JULIAN:** "I paid the price."
 
-(Her breath catches once—sharp, involuntary—and when she takes the next step forward, she isn't holding the distance anymore.)
+(External win: the Pact's deadliest enforcer is now on my side. Internal win: she stops stepping back and takes a step closer instead.)
 
-[STATE OVERLAY DIFF] essence -600 | allegiance: House of Amber | scoped_override: 1/1 (EXHAUSTED)
+[STATE OVERLAY DIFF] essence -600 | allegiance: House of Amber | scoped_override: 1/1 (USED)

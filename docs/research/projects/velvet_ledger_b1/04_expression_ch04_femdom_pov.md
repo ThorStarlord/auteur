@@ -1,41 +1,37 @@
-[BG] Amber Hearthroom — velvet armchair, low fireplace, stacked parchment ledgers
-[BGM] slow cello drone, crackling cedar logs
-[SFX] heavy gauntlet resting on oak table
+# The Velvet Ledger — Ch. 4 Gentle Femdom POV (Revised)
 
-(Captain Rowan looks half a breath away from falling asleep standing up.)
+> **Status:** `WORKING / NOT ACCEPTED` — revised with simple vocabulary, fast `micro_pace`, very slow `macro_pace`, and subtle friction → character reveal → small earned step.
+
+[BG] Warm Side Room — soft firelight, oak table, two cups of spiced wine
+[BGM] slow cello, quiet fire crackling
+[SFX] heavy gauntlet dropped on wood
+
+(Captain Rowan looks like he hasn't slept in three days, yet he still stands at attention like a wall.)
+
+[SPRITE] Captain Rowan — damp dark cloak, stiff shoulders, tired eyes
+
+> **ROWAN:** "I shouldn't stay, Lady Vance. The council expects me at the north gate."
+
+> **SERAPHINE:** "The north gate can survive ten minutes without you. Unbuckle your cloak."
+
+(He hesitates—half proud, half exhausted. I step close and take the wet clasp gently from his hand.)
+
+> **SERAPHINE:** "You're off duty in here. Nobody needs your armor right now."
+
+(I fold his cloak over the chair and point to the seat by the fire.)
 [PAUSE]
-(Four years of holding the citadel's northern gate, and not one lord has ever asked him to sit before issuing an order.)
+(His eyes flick to the oak door behind him. I step neatly out of the path so he knows he can still abort and walk away.)
 
-[SPRITE] Captain Rowan — rain-dark cloak, brass gorget, rigid posture
+> **SERAPHINE:** "Sit. Or go back into the rain and pretend you're fine."
 
-> **SERAPHINE:** "Unbuckle the cloak, Rowan. You're dripping on my rug."
+(For a second, his pride fights his tired bones. Then he drops into the chair and lets out a long breath.)
 
-> **ROWAN:** "I shouldn't linger, Lady Vance. The watch changes within the hour."
+> **ROWAN:** "...They asked me to bury the missing wagon report tonight."
 
-(I rise smoothly and cross to him—unhurried, warm, refusing to match his panic with sharpness.)
-[PAUSE]
-(My fingers catch the heavy silver clasp beneath his chin. His breath hitches once, tiny and completely involuntary.)
+(That's the real crack. Not his loyalty breaking all at once—just the first time he let someone else carry a weight he couldn't hold alone.)
 
-> **SERAPHINE:** "You're off duty in this room. Nobody requires your armor here."
+> **SERAPHINE:** "Good. You did the right thing coming here. Drink your wine and let me handle the rest."
 
-(Slowly, I draw the wet wool from his shoulders and fold it across the chair behind him.)
-[PAUSE]
-(Without the mantle, he looks younger—broad-shouldered, exhausted, and entirely unsure where to put his hands.)
+(External win: he gives me the truth about the wagon report. Internal win: for the first time, he stops fighting my lead and trusts the quiet room.)
 
-> **SERAPHINE:** "Sit. I poured spiced wine before you knocked."
-
-[PAUSE]
-
-(He hesitates for a beat, staring toward the tall oak door behind him.)
-[PAUSE]
-(I step cleanly out of the path so he knows he is free to abort and walk away back to the barracks.)
-[PAUSE]
-(He sits instead—shoulders dropping for the first time all winter.)
-
-> **SERAPHINE:** "Good. Now tell me what the council asked you to hide."
-
-(Warm firelight glosses the bronze signet still looped on his thumb.)
-[PAUSE]
-(When he finally unlatches it and sets the seal beside his cup, it feels less like surrender and more like coming home.)
-
-[STATE OVERLAY DIFF] allegiance: House of Amber | tension +6 | trust +9
+[STATE OVERLAY DIFF] rowan_connection_progress +3 (3/10) | trust +4 | allegiance: Sunburst Pact (wavered)
