@@ -1,0 +1,305 @@
+# Detailed Writing Style Ontology
+# Exhaustive Layer 4 / Expression concepts describing how any narrative's words,
+# POV, register, interiority, rhythm, dialogue, imagery, and voice feel—usable
+# independently inside ANY medium (novel, visual novel, screenplay, game, etc.).
+# Kept separate from base_ontology.yaml to preserve the 12-concept core contract.
+
+concepts:
+  GrammaticalPOV:
+    name: GrammaticalPOV
+    definition: The syntactic pronoun and vantage point of the text (first_person, second_person, third_person_limited, third_person_omniscient, third_person_objective, choral_first_plural, epistolary_or_documentary).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: grammatical_pov_is_consistent
+        condition: Switches in GrammaticalPOV occur only at planned scene, chapter, or Act boundaries
+        error_message: Unintentional head-hopping or POV drift detected
+        applies_to: [general]
+
+  NarrativeTense:
+    name: NarrativeTense
+    definition: The temporal verb anchor of narration (past, present, mixed_retrospective, future_hypothetical) affecting immediacy, inevitability, and reflective distance.
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: narrative_tense_is_stable
+        condition: Tense shifts signal clear temporal transitions (flashback, memory, present action)
+        error_message: Unmotivated tense drift detected
+        applies_to: [general]
+
+  PsychicDistance:
+    name: PsychicDistance
+    definition: How closely the prose sits inside a character's skull on a spectrum from panoramic detachment (level 1 distant observer) to raw, unfiltered stream-of-consciousness (level 5 immediate interior voice).
+    category: style
+    parent_concepts: []
+    relationships:
+      - source_concept: PsychicDistance
+        target_concept: InteriorityDepth
+        cardinality: one-to-many
+        description: Controls closeness of thought rendering independent of total volume
+        required: false
+    validation_rules:
+      - rule_id: psychic_distance_is_deliberate
+        condition: Shifts in PsychicDistance match emotional intensity or zoom intent
+        error_message: PsychicDistance jumps erratically within a beat
+        applies_to: [general]
+
+  InteriorityDepth:
+    name: InteriorityDepth
+    definition: How much narrative space is dedicated to internal monologue, rationalization, guilt, memory, and self-deception (external_only, light, moderate, deep, exhaustive), orthogonal to PacingProfile.
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: interiority_depth_matches_contract
+        condition: InteriorityDepth matches the story's declared psychology budget and emotional promise
+        error_message: InteriorityDepth starves or overwhelms the scene's psychological contract
+        applies_to: [general]
+
+  Register:
+    name: Register
+    definition: The overall linguistic polish, formality, and stylistic sheen of prose (glossy, ornate, lyrical, literary, conversational, terse, stark, pulpy, ironic, clinical, archaic).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: register_fits_tone
+        condition: Register supports the story's target experience without flattening character voice
+        error_message: Register clashes unintentionally with intended tone
+        applies_to: [general]
+
+  SplitRegister:
+    name: SplitRegister
+    definition: Deliberate contrast assigning one Register to the exterior world and public mask (for example, lush glossy glamour) and a starkly different Register to interior psychology (for example, raw, jagged, circular dread).
+    category: style
+    parent_concepts: [Register]
+    relationships:
+      - source_concept: SplitRegister
+        target_concept: InteriorityDepth
+        cardinality: one-to-many
+        description: Requires legible interior voice to sustain contrast against exterior polish
+        required: false
+    validation_rules:
+      - rule_id: split_register_keeps_both_layers_distinct
+        condition: Exterior elegance does not bleed into and soften interior panic or self-disgust
+        error_message: SplitRegister collapsed into uniform polish
+        applies_to: [general]
+
+  VoiceTone:
+    name: VoiceTone
+    definition: The emotional attitude carried by the narration (warm, provocative, cool, melancholic, breathless, sardonic, tender, claustrophobic, reverent, ruthless, playful).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: voice_tone_supports_target_experience
+        condition: VoiceTone aligns with or intentionally counterpoints scene events
+        error_message: VoiceTone undercuts emotional stakes unintentionally
+        applies_to: [general]
+
+  DictionProfile:
+    name: DictionProfile
+    definition: Word-choice tendencies covering concreteness vs. abstraction, Latinate vs. Anglo-Saxon roots, technical jargon, cultural/period idiom, and signature vocabulary clusters.
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: diction_profile_is_coherent
+        condition: Vocabulary fits world period, character background, and narrative voice
+        error_message: Anachronistic or out-of-character diction detected
+        applies_to: [general]
+
+  SentenceRhythm:
+    name: SentenceRhythm
+    definition: Syntactic cadence controlling sentence length variation, parataxis vs. hypotaxis, fragments, periodic suspense sentences, and breathless vs. measured flow.
+    category: style
+    parent_concepts: []
+    relationships:
+      - source_concept: SentenceRhythm
+        target_concept: PacingProfile
+        cardinality: many-to-many
+        description: Translates micro_pace into concrete syntactic speed
+        required: false
+    validation_rules:
+      - rule_id: sentence_rhythm_avoids_monotony
+        condition: Sentence structure varies to mirror breath, hesitation, and impact
+        error_message: Flat, uniform sentence cadence dulls tension
+        applies_to: [general]
+
+  ParagraphingAndWhiteSpace:
+    name: ParagraphingAndWhiteSpace
+    definition: Visual density of text on the page or screen (long immersive blocks, crisp dialogue stacks, isolated one-line punches, VN message-box chunking, strategic white space).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: paragraphing_fits_delivery
+        condition: Text chunk size matches medium readability and micro_pace
+        error_message: Text block density overwhelms or fragments the beat
+        applies_to: [general]
+
+  SensoryDensity:
+    name: SensoryDensity
+    definition: Volume and saturation of tactile, visual, acoustic, olfactory, gustatory, and thermal details (minimal, selective, rich, maximalist).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: sensory_density_is_intentional
+        condition: SensoryDensity matches the Author Brief rather than generic filler description
+        error_message: Sensory detail drifts into unanchored or cluttered purple prose
+        applies_to: [general]
+
+  SensoryModalityWeight:
+    name: SensoryModalityWeight
+    definition: Relative emphasis across sensory channels (visual, auditory, tactile, olfactory, thermal, proprioceptive) used to reinforce motifs such as rain masking sound, steam hiding vision, or silk/marble luxury.
+    category: style
+    parent_concepts: [SensoryDensity]
+    relationships:
+      - source_concept: SensoryModalityWeight
+        target_concept: Symbol
+        cardinality: many-to-many
+        description: Anchors recurring symbols and Hiddenness motifs in physical sensation
+        required: false
+    validation_rules:
+      - rule_id: sensory_modality_supports_motifs
+        condition: Dominant sensory channels reinforce active setting and motif goals
+        error_message: Sensory cues ignore active Hiddenness or atmosphere motifs
+        applies_to: [general]
+
+  DialogueStyle:
+    name: DialogueStyle
+    definition: How characters speak on the page (naturalistic, heightened_theatrical, clipped, witty_banter, polite_indirect, formal_period, fragmented_under_stress).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: dialogue_style_differentiates_voices
+        condition: Key characters sound distinguishable without relying purely on dialogue tags
+        error_message: Character voices blend into identical phrasing
+        applies_to: [general]
+
+  SubtextDensity:
+    name: SubtextDensity
+    definition: Degree to which spoken lines mask, deflect, or contradict true intent (explicit_on_the_nose, balanced, high_subtext, oblique_double_entendre).
+    category: style
+    parent_concepts: [DialogueStyle]
+    relationships:
+      - source_concept: SubtextDensity
+        target_concept: KnowledgeDelta
+        cardinality: many-to-many
+        description: Turns asymmetric knowledge into double-edged dialogue
+        required: false
+    validation_rules:
+      - rule_id: subtext_density_is_legible
+        condition: Unsaid meaning remains inferable from context, behavior, or KnowledgeDelta
+        error_message: Subtext is either completely opaque or spelled out on the nose
+        applies_to: [general]
+
+  InternalMonologueMode:
+    name: InternalMonologueMode
+    definition: Form used to render thought (tagged_thought, free_indirect_discourse, italic_direct_thought, stream_of_consciousness, dialectical_self_argument, silent_blank_pause).
+    category: style
+    parent_concepts: [InteriorityDepth]
+    relationships: []
+    validation_rules:
+      - rule_id: internal_monologue_avoids_summary_distance
+        condition: Under deep interiority, key conflict renders as immediate thought rather than detached summary
+        error_message: Internal conflict summarized from outside instead of felt inside
+        applies_to: [general]
+
+  FigurativeDensity:
+    name: FigurativeDensity
+    definition: Frequency and boldness of metaphor, simile, personification, antithesis, and symbolism (plain_literal, selective, heightened, lavish).
+    category: style
+    parent_concepts: []
+    relationships:
+      - source_concept: FigurativeDensity
+        target_concept: Symbol
+        cardinality: many-to-many
+        description: Controls how overtly imagery carries symbolic weight
+        required: false
+    validation_rules:
+      - rule_id: figurative_density_avoids_cliche
+        condition: Metaphors stay fresh and grounded in the story's concrete world
+        error_message: Mixed or dead cliché metaphor weakens emotional impact
+        applies_to: [general]
+
+  MotifRepetitionStrategy:
+    name: MotifRepetitionStrategy
+    definition: How recurring images, phrases, objects, or sensory cues evolve across chapters (subtle_echo, escalating_callback, inverted_meaning, structural_bookend).
+    category: style
+    parent_concepts: []
+    relationships:
+      - source_concept: MotifRepetitionStrategy
+        target_concept: Symbol
+        cardinality: many-to-many
+        description: Guides how symbols accumulate or invert meaning over time
+        required: false
+    validation_rules:
+      - rule_id: motif_repetition_evolves
+        condition: Repeated motifs gain or invert meaning rather than copying verbatim
+        error_message: Motif repeats statically with no evolving resonance
+        applies_to: [general]
+
+  ShowVsTellRatio:
+    name: ShowVsTellRatio
+    definition: Balance between dramatized scene rendering (action, sensory cue, dialogue) and compressed narrative summary (bridging time, background context, dry facts).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: show_vs_tell_protects_turning_points
+        condition: Major emotional peaks and payoffs are dramatized rather than summarized
+        error_message: Turning point summarized off-stage instead of dramatized
+        applies_to: [general]
+
+  NarratorReliability:
+    name: NarratorReliability
+    definition: Degree to which the narrating consciousness perceives, remembers, and reports honestly (reliable, blind_spotted, self_deceiving, selectively_omitting, actively_unreliable).
+    category: style
+    parent_concepts: []
+    relationships:
+      - source_concept: NarratorReliability
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Generates fair-play clues or dramatic irony through skewed perception
+        required: false
+    validation_rules:
+      - rule_id: narrator_reliability_leaves_tells
+        condition: Self-deceiving or unreliable narration leaves subtle behavioral or factual tells
+        error_message: Unreliability feels arbitrary rather than psychologically grounded
+        applies_to: [general]
+
+  EmotionalModulation:
+    name: EmotionalModulation
+    definition: How sharply a scene swings, sustains, or withholds emotional intensity (slow_simmer, steady_pressure, sharp_spike, ironic_restraint, crescendo_release).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: emotional_modulation_creates_contrast
+        condition: Intensity varies so peaks land harder against quiet valleys
+        error_message: Unrelenting peak intensity flattens emotional impact
+        applies_to: [general]
+
+  StyleAntiPattern:
+    name: StyleAntiPattern
+    definition: Explicitly forbidden prose habits for a project (purple-prose filler, uniform glossy interiority, filter-word overload, explaining jokes/subtext, melodramatic caps, repetitive crutch words).
+    category: style
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: style_anti_pattern_is_checkable
+        condition: StyleAntiPattern identifies concrete habits to avoid during drafting and revision
+        error_message: StyleAntiPattern is too abstract to audit in prose
+        applies_to: [general]
+
+metadata:
+  version: "1.0"
+  last_updated: "2026-12-28"
+  description: "Detailed, exhaustive Writing Style Ontology covering POV, tense, psychic distance, interiority, register/split-register, tone, diction, syntax, sensory modalities, dialogue, subtext, monologue forms, figurative language, motifs, reliability, modulation, and anti-patterns."
+  concept_count: 21
+  status: "advisory extension pack; does not mutate base_ontology.yaml"

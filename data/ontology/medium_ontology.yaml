@@ -1,0 +1,315 @@
+# Detailed Medium Ontology
+# Exhaustive Layer 4 / delivery-container concepts describing how any narrative
+# is packaged, rendered, paced, and experienced across mediums (novel, light novel,
+# visual novel, screenplay, TV serial, manga/comic, webtoon, audio drama, game, etc.).
+# Kept separate from base_ontology.yaml to preserve the 12-concept core contract.
+
+concepts:
+  DeliveryUnit:
+    name: DeliveryUnit
+    definition: The primary structural container that slices a narrative into consumable segments within a medium (for example, Chapter/Scene for novels, Route/Day/Scene for visual novels, Act/Sequence/Slugline for film, Episode/ColdOpen for TV, Issue/Page/Panel for comics, or Quest/Level/Node for games).
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: DeliveryUnit
+        target_concept: Arc
+        cardinality: many-to-many
+        description: Packages narrative arcs into medium-native units
+        required: false
+    validation_rules:
+      - rule_id: delivery_unit_matches_medium
+        condition: DeliveryUnit matches the chosen medium's native consumption rhythm
+        error_message: DeliveryUnit does not match medium conventions
+        applies_to: [general]
+
+  ReleaseCadence:
+    name: ReleaseCadence
+    definition: How DeliveryUnits reach the audience over time (single complete volume, episodic broadcast, serialized web release, anthology collection, expandable DLC/route patch, or multi-part film).
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: ReleaseCadence
+        target_concept: DeliveryUnit
+        cardinality: one-to-many
+        description: Governs hook placement and recap needs across DeliveryUnits
+        required: false
+    validation_rules:
+      - rule_id: release_cadence_sets_hook_density
+        condition: Serialized cadences account for entry hooks and memory refreshers
+        error_message: ReleaseCadence ignores serialization retention needs
+        applies_to: [general]
+
+  PresentationCue:
+    name: PresentationCue
+    definition: A non-prose production or staging instruction embedded alongside text to specify how a scene is seen, heard, timed, or experienced.
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: PresentationCue
+        target_concept: Beat
+        cardinality: many-to-many
+        description: Annotates beats with visual, acoustic, cinematic, or interactive cues
+        required: false
+    validation_rules:
+      - rule_id: presentation_cue_serves_story
+        condition: PresentationCue reinforces dramatic meaning rather than repeating prose verbatim
+        error_message: PresentationCue is redundant or unmotivated
+        applies_to: [general]
+
+  VisualCue:
+    name: VisualCue
+    definition: Staging directives governing imagery, composition, environment, character appearance, and focal art (such as background art [BG], character sprite pose/expression [SPRITE], full-screen event illustration [CG], panel framing, blocking, lighting, color grading, and visual effects).
+    category: medium
+    parent_concepts: [PresentationCue]
+    relationships: []
+    validation_rules:
+      - rule_id: visual_cue_avoids_text_duplication
+        condition: VisualCue carries visual information that text does not redundantly re-explain
+        error_message: VisualCue duplicates prose description unnecessarily
+        applies_to: [general]
+
+  BackgroundAsset:
+    name: BackgroundAsset
+    definition: Location art or set plate ([BG], stage set, establishing shot, panel backdrop) anchoring time of day, weather, lighting mood, and Scale-vs-Sanctuary spatial contrast.
+    category: medium
+    parent_concepts: [VisualCue]
+    relationships: []
+    validation_rules:
+      - rule_id: background_asset_tracks_state
+        condition: BackgroundAsset reflects persistent changes in time, weather, or damage
+        error_message: BackgroundAsset conflicts with established scene state
+        applies_to: [general]
+
+  SpriteExpression:
+    name: SpriteExpression
+    definition: Character pose, costume, gaze, and facial micro-expression layer ([SPRITE]) used in visual novels, comics, and animation to communicate subtext and mask-slips visually.
+    category: medium
+    parent_concepts: [VisualCue]
+    relationships: []
+    validation_rules:
+      - rule_id: sprite_expression_matches_mask_state
+        condition: SpriteExpression aligns with intended public mask or deliberate leak
+        error_message: SpriteExpression contradicts intended emotional register
+        applies_to: [general]
+
+  EventCG:
+    name: EventCG
+    definition: High-impact bespoke illustration ([CG], splash page, hero shot, keyframe) reserved for peak emotional, dramatic, or Promise-of-the-Premise moments.
+    category: medium
+    parent_concepts: [VisualCue]
+    relationships:
+      - source_concept: EventCG
+        target_concept: Payoff
+        cardinality: one-to-many
+        description: Visually immortalizes signature genre payoffs
+        required: false
+    validation_rules:
+      - rule_id: event_cg_reserved_for_peaks
+        condition: EventCG is budgeted for turning points, reveals, or Fun-and-Games peaks
+        error_message: EventCG spent on low-impact transitional beat
+        applies_to: [general]
+
+  CameraDirective:
+    name: CameraDirective
+    definition: Framing, lens, angle, movement, focus, and cut instructions (close-up, wide establishing shot, Dutch angle, pan, zoom, screen shake, wipe, match cut, fade to black) directing audience attention and psychological distance.
+    category: medium
+    parent_concepts: [VisualCue]
+    relationships: []
+    validation_rules:
+      - rule_id: camera_directive_controls_attention
+        condition: CameraDirective focuses viewer attention on dramatically relevant information
+        error_message: CameraDirective obscures or contradicts scene focus
+        applies_to: [general]
+
+  AudioCue:
+    name: AudioCue
+    definition: Sound directives covering background music ([BGM]), ambient beds, diegetic and non-diegetic sound effects ([SFX]), voice acting delivery, audio filters (radio static, muffled wall), and deliberate silence.
+    category: medium
+    parent_concepts: [PresentationCue]
+    relationships: []
+    validation_rules:
+      - rule_id: audio_cue_enhances_tension
+        condition: AudioCue supports mood, acoustic hiddenness, or timing beats
+        error_message: AudioCue conflicts with scene atmosphere
+        applies_to: [general]
+
+  MusicCue:
+    name: MusicCue
+    definition: Background score and leitmotif cues ([BGM], fade-in, swell, motif reprise, hard cut) signaling emotional transitions, character presence, or double-life dissonance.
+    category: medium
+    parent_concepts: [AudioCue]
+    relationships:
+      - source_concept: MusicCue
+        target_concept: Theme
+        cardinality: many-to-many
+        description: Encodes recurring themes and motifs acoustically
+        required: false
+    validation_rules:
+      - rule_id: music_cue_respects_silence
+        condition: MusicCue uses silence or hard cuts intentionally at peaks
+        error_message: MusicCue flattens dynamics through uninterrupted wall-to-wall scoring
+        applies_to: [general]
+
+  SoundEffectCue:
+    name: SoundEffectCue
+    definition: Discrete acoustic event ([SFX], latch click, rain drum, camera shutter, glass clink, static pop, heartbeat) serving realism, timing, or Hiddenness motifs.
+    category: medium
+    parent_concepts: [AudioCue]
+    relationships: []
+    validation_rules:
+      - rule_id: sound_effect_cue_is_distinct
+        condition: SoundEffectCue clearly identifies the sound and its narrative timing
+        error_message: SoundEffectCue is vague or mistimed
+        applies_to: [general]
+
+  VoiceDeliveryCue:
+    name: VoiceDeliveryCue
+    definition: Vocal performance direction (whisper, tremor, flat calm, radio filter, delayed pause, off-screen/VO) for voiced visual novels, audio dramas, film, TV, and games.
+    category: medium
+    parent_concepts: [AudioCue]
+    relationships: []
+    validation_rules:
+      - rule_id: voice_delivery_matches_subtext
+        condition: VoiceDeliveryCue reflects whether character masks or reveals emotion
+        error_message: VoiceDeliveryCue flattens subtext or contradicts character state
+        applies_to: [general]
+
+  TimingCue:
+    name: TimingCue
+    definition: Explicit temporal rhythm cues (beat pause, timed wait, auto-advance hold, dramatic silence, panel gutter width, cut pacing) shaping audience breath and micro-tension.
+    category: medium
+    parent_concepts: [PresentationCue]
+    relationships: []
+    validation_rules:
+      - rule_id: timing_cue_supports_micro_pace
+        condition: TimingCue aligns with the scene's declared micro_pace
+        error_message: TimingCue undermines intended scene rhythm
+        applies_to: [general]
+
+  InteractivityMode:
+    name: InteractivityMode
+    definition: Declares whether and how the audience participates in story progression (linear, illusion_of_choice, branching_route, systemic_sandbox, state_gated, parser_or_freeform).
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: InteractivityMode
+        target_concept: DeliveryUnit
+        cardinality: one-to-many
+        description: Determines whether DeliveryUnits branch, loop, or remain linear
+        required: false
+    validation_rules:
+      - rule_id: interactivity_mode_honors_agency
+        condition: InteractivityMode does not promise choices that have zero meaningful consequence unless explicitly declared illusion_of_choice
+        error_message: InteractivityMode misrepresents player agency
+        applies_to: [general]
+
+  BranchPoint:
+    name: BranchPoint
+    definition: A decision node where audience choice, stat threshold, or prior flag routes the story down divergent scenes, endings, or perspectives (common in visual novels, interactive fiction, and RPGs).
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: BranchPoint
+        target_concept: InteractivityMode
+        cardinality: many-to-one
+        description: Operationalizes interactive agency inside branching mediums
+        required: false
+      - source_concept: BranchPoint
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Choices can alter what the player/protagonist discovers
+        required: false
+    validation_rules:
+      - rule_id: branch_point_has_meaningful_delta
+        condition: Each branch produces a legible difference in tone, information, state, or outcome
+        error_message: BranchPoint converges immediately with no legible difference
+        applies_to: [general]
+
+  RouteArchitecture:
+    name: RouteArchitecture
+    definition: Macro-level branching topology for interactive narratives (common_route_to_routes, ladder_unlock, hub_and_spoke, time_loop_meta, gauntlet_bad_ends, true_end_synthesis).
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: RouteArchitecture
+        target_concept: BranchPoint
+        cardinality: one-to-many
+        description: Organizes BranchPoints into coherent replayable structures
+        required: false
+    validation_rules:
+      - rule_id: route_architecture_is_trackable
+        condition: RouteArchitecture clearly distinguishes common content from route-exclusive content
+        error_message: RouteArchitecture lacks clear entry or convergence boundaries
+        applies_to: [general]
+
+  StateOverlay:
+    name: StateOverlay
+    definition: UI or status-page projection surfacing tracked variables to the audience (affection, trust, suspicion, mask integrity, inventory, clues, timeline map, route flags) either diegetically in-world or non-diegetically as a HUD/status page.
+    category: medium
+    parent_concepts: []
+    relationships:
+      - source_concept: StateOverlay
+        target_concept: Fact
+        cardinality: many-to-many
+        description: Projects tracked narrative facts and relationship values to the audience
+        required: false
+    validation_rules:
+      - rule_id: state_overlay_is_derived
+        condition: StateOverlay reflects accepted scene state rather than inventing unshown changes
+        error_message: StateOverlay contradicts realized narrative events
+        applies_to: [general]
+
+  NarrationConvention:
+    name: NarrationConvention
+    definition: The medium's default narrative lens (first_person_internal for Japanese visual novels, third_person_limited or first_person for novels, objective_camera for screenplays, second_person_prompt for interactive fiction, full_cast_audio for audio dramas).
+    category: medium
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: narration_convention_is_explicit
+        condition: Declares default narration convention and any intentional deviation
+        error_message: NarrationConvention is ambiguous for the selected medium
+        applies_to: [general]
+
+  SpatialGrammar:
+    name: SpatialGrammar
+    definition: How space, movement, and simultaneous action are encoded in the medium (prose description, VN background layers, comic panel grids and gutters, vertical webtoon scroll, film blocking and geography, 3D level layout).
+    category: medium
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: spatial_grammar_maintains_continuity
+        condition: SpatialGrammar keeps character positions and sightlines intelligible across cuts or transitions
+        error_message: SpatialGrammar violates spatial continuity
+        applies_to: [general]
+
+  MediumConstraint:
+    name: MediumConstraint
+    definition: Hard practical or aesthetic limits imposed by the medium (word/page budget, screen runtime, sprite/CG asset count, bubble text length, vertical scroll rhythm, cast voice budget, localization expansion).
+    category: medium
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: medium_constraint_is_actionable
+        condition: MediumConstraint states a concrete limit that shapes outlining or revision
+        error_message: MediumConstraint is too vague to constrain design
+        applies_to: [general]
+
+  MediumFailureMode:
+    name: MediumFailureMode
+    definition: Characteristic ways a medium breaks when misused (wall-of-text VN boxes, talking-head screenplay, exposition-dumped novel dialogue, illegible comic panel flow, meaningless fake RPG choices, overcrowded audio drama cast).
+    category: medium
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: medium_failure_mode_guides_review
+        condition: MediumFailureMode names the symptom so review can catch it before drafting ends
+        error_message: MediumFailureMode does not identify a reviewable defect
+        applies_to: [general]
+
+metadata:
+  version: "1.0"
+  last_updated: "2026-12-28"
+  description: "Detailed, exhaustive Medium Ontology covering delivery units, presentation cues, interactivity, state overlays, narration conventions, spatial grammar, constraints, and failure modes."
+  concept_count: 21
+  status: "advisory extension pack; does not mutate base_ontology.yaml"
