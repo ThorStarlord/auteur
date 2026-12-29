@@ -53,6 +53,6 @@
 
 > **SERAPHINE:** "...Thank you, Julian. I think I'll come back tomorrow."
 
-(What moved: she realizes she doesn't have to wear her armor in this room. Connection Lv. 1 unlocked, one **free Trait Slot** ready whenever I want to start waiting.)
+(What moved: a tiny crack in her armor—just enough for her to come back tomorrow. Still a long way from Connection Lv. 1.)
 
-[STATE OVERLAY DIFF] essence +12 | connection_lv +1 | free_trait_slots +1 | affection_julian +8
+[STATE OVERLAY DIFF] essence +3 | connection_progress +2 (2/10) | free_trait_slots +0 | affection_julian +2

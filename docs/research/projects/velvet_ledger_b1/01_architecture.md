@@ -14,6 +14,7 @@
   - Style: **tactile maximalism** + **glossy high-contrast provocation** — delivered with **simple, clear vocabulary** (no ornate/rare words)
   - `SplitRegister`: polished exterior court/salon composure vs. raw interior want & calculation
   - `micro_pace`: **fast baseline** (`medium_fast` / `fast`), slowing briefly only on key tension beats
+  - `macro_pace`: **very_slow** (relationship levels are a marathon of many small steps, never a single-scene jump)
   - **Scene structure:** every scene follows **Conflict → Pressure Cooker → External Payoff + Internal Payoff** (mini character arc inside each scene, not passive low-tension valleys)
   - Content boundary: strictly non-explicit (sensual tension, emotional leverage, power dynamics)
 
