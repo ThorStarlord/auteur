@@ -1,0 +1,53 @@
+# System-Fiction / LitRPG / VN Wish-Fulfillment Tropes Extension Pack
+# Optional advisory Layer 0/2 vocabulary capturing intentional game-system tropes
+# so Auteur treats them as genre rewards rather than "complexity bloat."
+# Kept separate from base_ontology.yaml to preserve the 12-concept core contract.
+
+concepts:
+  StatusPageReward:
+    name: StatusPageReward
+    definition: Rich RPG Maker / VN style Status Pages displaying allegiance, active traits, guard levels, resources, and deltas as an intentional core reader reward rather than incidental UI bloat.
+    category: system_trope
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: status_page_preserves_genre_reward
+        condition: When StatusPageReward is active, key threshold shifts surface rich, legible status readouts rather than stripping them out
+        error_message: StatusPageReward was flattened into vague summary, losing the genre UI payoff
+        applies_to: [visual_novel, game, general]
+
+  CostScalingUnlock:
+    name: CostScalingUnlock
+    definition: Progression curve where emotional connection or relationship tier discounts resource cost instead of imposing a hard lock—keeping early brute-force actions prohibitively expensive while preserving high-effort strategic payoffs.
+    category: system_trope
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: cost_scaling_replaces_unwanted_hard_lock
+        condition: When CostScalingUnlock is declared, high-tier edits remain theoretically purchasable at steep cost rather than silently hard-locked by tier
+        error_message: Hard tier lock contradicts the declared CostScalingUnlock curve
+        applies_to: [general]
+
+  ScopedOverridePayoff:
+    name: ScopedOverridePayoff
+    definition: Earned pseudo-mind-control or brute-force trait override intentionally scoped to a single high-guard or enemies-to-lovers target as a signature promise-of-the-premise payoff without collapsing tension across the rest of the cast.
+    category: system_trope
+    parent_concepts: []
+    relationships:
+      - source_concept: ScopedOverridePayoff
+        target_concept: CostScalingUnlock
+        cardinality: one-to-one
+        description: Relies on steep early cost scaling so the single override feels saved-for and earned
+        required: false
+    validation_rules:
+      - rule_id: scoped_override_stays_limited
+        condition: ScopedOverridePayoff remains explicitly scoped to its declared special target rather than becoming a trivial default button for the entire cast
+        error_message: ScopedOverridePayoff expanded beyond its declared target, trivializing other routes
+        applies_to: [general]
+
+metadata:
+  version: "1.0"
+  last_updated: "2026-12-29"
+  description: "Optional advisory extension pack for LitRPG / RPG Maker / VN wish-fulfillment system tropes."
+  concept_count: 3
+  status: "advisory extension pack; does not mutate base_ontology.yaml"
