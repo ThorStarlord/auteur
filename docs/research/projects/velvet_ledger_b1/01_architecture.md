@@ -17,12 +17,12 @@
   - Content boundary: strictly non-explicit (sensual tension, emotional leverage, power dynamics)
 
 ## Magic / Progression System: *The Velvet Ledger*
-- **Resource:** **Essence** — earned slowly by increasing genuine emotional connection with another character.
-- **Interface:** **Status Page** — reveals target name, faction allegiance, emotional guard, active Traits, and Connection Level.
-- **Universal Trait Editing:** Every attribute is a **Trait**. With sufficient Essence, *any* Trait can be edited.
-- **Anti-OP Balance:**
+- **Resource:** **Essence** — earned by increasing emotional connection with other characters.
+- **Interface:** **Full Status Page (VN / RPG Maker style)** — core genre reward displaying target name, faction allegiance, guard, active Traits, Essence cost, and Connection Level.
+- **Universal Trait Editing:** Every attribute is a **Trait**. With sufficient Essence, *any* Trait can be edited — there is **no hard Connection Level lock** blocking core traits.
+- **Anti-OP Balance & Payoff:**
   1. **Proximity gate:** MC must be physically close to inspect or spend Essence on a target.
-  2. **Earned connection tiers:** Level 1 unlocks only a tiny nudge (micro-trait slot); deep allegiance flips require Level 3+ earned through real scenes.
+  2. **Cost-scaling curve:** Connection Level heavily *discounts* Essence cost. Early edits on high-guard targets are prohibitively expensive, **preserving one earned "brute-force" enemies-to-lovers payoff** (scoped to a single impossibly high-guard target so it never becomes a lazy plot device for the whole cast).
 
 ## Book 1 Narrative Engine
 - **Main Thread (MC — Julian):**
