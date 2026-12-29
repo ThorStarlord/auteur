@@ -1,37 +1,39 @@
-# The Velvet Ledger — Ch. 4 Gentle Femdom POV (Revised)
+# The Velvet Ledger — Ch. 4 Gentle Femdom POV (Revised — Wish-Fulfillment Mirror)
 
-> **Status:** `WORKING / NOT ACCEPTED` — revised with simple vocabulary, fast `micro_pace`, very slow `macro_pace`, and subtle friction → character reveal → small earned step.
+> **Status:** `WORKING / NOT ACCEPTED` — high-status, high-competence woman shielding and caring for an overlooked lower-status man (simple vocabulary, fast `micro_pace`, very slow `macro_pace`).
 
-[BG] Warm Side Room — soft firelight, oak table, two cups of spiced wine
-[BGM] slow cello, quiet fire crackling
-[SFX] heavy gauntlet dropped on wood
+[BG] Quartermaster Back Office — warm lamp light, stacked crates, rain on the small window
+[BGM] soft warm cello, gentle rain
+[SFX] heavy ledger book closing softly
 
-(Captain Rowan looks like he hasn't slept in three days, yet he still stands at attention like a wall.)
+(Junior clerk Rowan Halvors is shaking over a torn shipping slip. The senior officers already blamed him for the missing grain—and nobody cared enough to check the date.)
 
-[SPRITE] Captain Rowan — damp dark cloak, stiff shoulders, tired eyes
+[SPRITE] Rowan Halvors — worn gray tunic, ink-stained fingers, braced for punishment
 
-> **ROWAN:** "I shouldn't stay, Lady Vance. The council expects me at the north gate."
+> **ROWAN:** "Lady Vance, I know how it looks. If you need someone to sign the punishment form, I'll take the fine."
 
-> **SERAPHINE:** "The north gate can survive ten minutes without you. Unbuckle your cloak."
+> **SERAPHINE:** "You aren't signing anything. Put the pen down."
 
-(He hesitates—half proud, half exhausted. I step close and take the wet clasp gently from his hand.)
-
-> **SERAPHINE:** "You're off duty in here. Nobody needs your armor right now."
-
-(I fold his cloak over the chair and point to the seat by the fire.)
+(He stares at the desk, stunned. Most nobles wouldn't even learn a clerk's last name before firing him.)
 [PAUSE]
-(His eyes flick to the oak door behind him. I step neatly out of the path so he knows he can still abort and walk away.)
+(I step cleanly around the table, take the torn slip from his shaking hand, and drop it straight into the locked drawer beside my own seal.)
 
-> **SERAPHINE:** "Sit. Or go back into the rain and pretend you're fine."
+> **SERAPHINE:** "The council forged the date. I'll answer to the inspector myself tomorrow morning."
 
-(For a second, his pride fights his tired bones. Then he drops into the chair and lets out a long breath.)
+> **ROWAN:** "But—if you take the blame for a clerk's desk, the other lords will—"
 
-> **ROWAN:** "...They asked me to bury the missing wagon report tonight."
+> **SERAPHINE:** "Let them try."
 
-(That's the real crack. Not his loyalty breaking all at once—just the first time he let someone else carry a weight he couldn't hold alone.)
+(I pull a chair close to the warm lamp and set a fresh cup of sweet tea in front of him.)
+[PAUSE]
+(The door behind him is unlocked—he can still abort and walk away back to the cold dormitory if he wants.)
 
-> **SERAPHINE:** "Good. You did the right thing coming here. Drink your wine and let me handle the rest."
+> **SERAPHINE:** "Sit down, Rowan. Drink that while it's hot. You're under my wing tonight."
 
-(External win: he gives me the truth about the wagon report. Internal win: for the first time, he stops fighting my lead and trusts the quiet room.)
+(For a second, he doesn't know what to do with kindness that doesn't ask for a bribe. Then his shoulders finally drop, and he sits.)
 
-[STATE OVERLAY DIFF] rowan_connection_progress +3 (3/10) | trust +4 | allegiance: Sunburst Pact (wavered)
+> **ROWAN:** "...Thank you, Lady Vance. Nobody has ever stood up for me like that."
+
+(External win: I shielded him from the council's blame and took the risk onto my own rank. Internal win: for the first time, he stops bracing for pain and lets himself be cared for.)
+
+[STATE OVERLAY DIFF] rowan_connection_progress +3 (3/10) | rowan_affection_seraphine +6 | allegiance: Sunburst Pact (softening)

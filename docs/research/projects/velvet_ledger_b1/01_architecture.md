@@ -43,5 +43,7 @@
   - *Resistance:* Seraphine's pride, institutional duty, and sharp suspicion of charm.
   - *Rising Action:* 4-tier escalation — Surface Comfort → First Proximity Nudge → Dropped Armor → Voluntary Allegiance Flip.
 - **Subordinate Thread (Gentle Femdom POV — Seraphine):**
-  - *Want:* Turn **Captain Rowan Halvors** (rigid, exhausted shield-captain loyal to the Sunburst Pact) to House of Amber using calm warmth and controlled guidance.
-  - *Gentle Femdom Escalation Ladder:* Cozy Routine → Caught Vulnerability → Live Exit Off-Ramp → Voluntary Surrender of Authority.
+  - *Want:* Protect, comfort, and win over overlooked **lower-status men** (starting with junior clerk **Rowan Halvors**) using calm warmth, high-competence leadership, and noble acts done *for* them.
+  - **Inverted Escalation Mirror:**
+    - **Julian (`netori`):** escalates **upward** in status & guard (higher and higher status women).
+    - **Seraphine (`gentle femdom`):** escalates **downward** in status (more exhausted, overlooked, lower-status men — maximizing the status-contrast wish-fulfillment where a powerful, capable woman steps down to care for and shield him).
