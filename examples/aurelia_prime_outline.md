@@ -10,10 +10,36 @@
 | **Story Pack** | `netorare_mystery` (`netorare` + `mystery` + `psychological`) |
 | **Author Brief ref** | *Glossy Pulp* (`split register`: golden-age skyscraper glamour outside / raw interior psychology; reserved for Layer 4 prose) |
 | **`PacingProfile`** | `micro_pace: very_slow` · `macro_pace: very_slow` (tightening only at B5 Ch. 8–10 to `slow` / `medium`) |
-| **Baseline `POV`** | Dual Close-Third (`Claire` + `Evan`) — no sudden Rival-POV jump |
+| **Baseline `POV`** | **Dual First-Person (`Claire` + `Evan`)** — Japanese VN convention; no sudden Rival-POV jump |
 | **`epistemic_mode`** | `fair_play` (B2 Ch. 1) → `dramatic_irony` (B2 Ch. 2 – B4 Ch. 8) → `symmetric` (B4 Ch. 9 – B5 Ch. 10) |
 | **AI-Double Mechanic** | Hard-light gala hologram (`RELAY_04`) with a deliberate **0.3-second vocal latency** on unseeded private memories (`Mercer Street`) |
 | **Status Page Tracker** | Non-diegetic reader projection (`public_mask`, `ai_sync_fidelity`, `interior_strain`, `self_deception`, `suspicion`, `trust`, `exclusivity_integrity`, `boundary_drift`) |
+
+### Medium Contract *(grounded in `medium_ontology.yaml` v1.0)*
+
+| Concept | Value |
+| --- | --- |
+| **Medium** | `visual_novel` (Japanese visual novel format) |
+| **`DeliveryUnit`** | `Volume` (Book) → `Chapter` (10 per Book) → `Scene` / `Message Box` |
+| **`NarrationConvention`** | `first_person_internal` (direct dialogue + first-person internal monologue; minimal/no 3rd-person narration) |
+| **`PresentationCue`s** | `BackgroundAsset` (`[BG]`), `SpriteExpression` (`[SPRITE]`), `EventCG` (`[CG]` reserved for peaks/Fun & Games), `SoundEffectCue` (`[SFX]`), `MusicCue` (`[BGM]`), `TimingCue` (deliberate pauses & silence) |
+| **`InteractivityMode`** | `linear` (kinetic VN baseline; optional future `branching_route` choices at `EscalationCycle` turns) |
+| **`StateOverlay`** | Non-diegetic Status Page tracker updated after each completed `EscalationCycle` |
+| **`MediumFailureMode` to watch** | Wall-of-text dialogue boxes; `[BG]`/`[CG]` cues repeating dialogue verbatim |
+
+### Writing Style Contract *(grounded in `writing_style_ontology.yaml` v1.0)*
+
+| Concept | Value |
+| --- | --- |
+| **`GrammaticalPOV`** | `first_person` (switching cleanly between `Claire` and `Evan` only at chapter boundaries) |
+| **`NarrativeTense`** | `present` for immediate VN internal reactions / `past` for brief recollections |
+| **`PsychicDistance`** | Level `4–5` (immediate, raw interior voice) |
+| **`InteriorityDepth`** | `deep` (matches `psychological` contract and `very_slow` pacing) |
+| **`InternalMonologueMode`** | `italic_direct_thought` / `dialectical_self_argument` (avoid detached summary) |
+| **`SplitRegister`** | Exterior = `glossy` / `ornate` (silk, marble, candlelight, composed etiquette) · Interior = raw, jagged, circular dread |
+| **`SensoryDensity` / `SensoryModalityWeight`** | `rich` — prioritizing *visual* (frosted glass, amber light), *auditory* (rain, radio static, latch click), *tactile* (silk, damp wool, cold slate), and *olfactory* (cedar, bergamot) |
+| **`DialogueStyle` / `SubtextDensity`** | `heightened_theatrical` in public gala scenes; `high_subtext` under asymmetric `KnowledgeDelta` |
+| **`StyleAntiPattern`** | Uniform glossy interiority; explaining subtext on the nose; 3rd-person narrator drift inside VN scenes |
 
 ## 5-Book Outer Staircase (`macro_pace: very_slow`)
 
