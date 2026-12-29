@@ -20,7 +20,8 @@ def test_ntr_variants_ontology_pack_is_valid_and_grounded() -> None:
     concepts = variants_data["concepts"]
     metadata = variants_data["metadata"]
 
-    assert len(concepts) == metadata["concept_count"] == 4
+    assert metadata["version"] == "1.0"
+    assert len(concepts) == metadata["concept_count"] == 20
     all_known = known_concepts | set(concepts.keys())
     for name, concept in concepts.items():
         assert concept["name"] == name

@@ -1,20 +1,19 @@
-# Netorare-Adjacent Variants Ontology Extension Pack
-# Keeps netorare_ontology.yaml and base_ontology.yaml untouched so existing
-# loader contracts remain backwards-compatible.
-# Models the structural and dramatic distinctions (POV agency, consent mode,
-# and bond status) between Netorare, Netori, Netorase, and BSS.
+# Detailed Netorare & Netorare-Adjacent Variants Ontology (v1.0)
+# Exhaustive structural and psychological ontology covering Netorare, Netori,
+# Netorase, and BSS without mutating base_ontology.yaml or netorare_ontology.yaml.
+# All definitions stay strictly structural, dramatic, and non-explicit.
 
 concepts:
   PerspectiveAgencyAxis:
     name: PerspectiveAgencyAxis
-    definition: Structural axis distinguishing netorare-adjacent stories by protagonist agency (experiencing loss vs. pursuing vs. negotiating), consent mode (deceptive vs. consensual), and existing bond status (claimed vs. unrequited).
+    definition: Primary structural axis distinguishing netorare-adjacent stories by protagonist agency (experiencing loss vs. pursuing vs. negotiating vs. missing a window), consent mode (deceptive vs. consensual vs. non-contractual), and prior bond status (claimed vs. unrequited).
     category: genre-variant
     parent_concepts: []
     relationships:
       - source_concept: PerspectiveAgencyAxis
         target_concept: Relationship
         cardinality: one-to-many
-        description: Classifies how a protagonist relates to the central bond shift
+        description: Classifies how the focal protagonist relates to the central bond shift
         required: false
     validation_rules:
       - rule_id: perspective_agency_axis_is_explicit
@@ -24,7 +23,7 @@ concepts:
 
   NetoriArc:
     name: NetoriArc
-    definition: Active-pursuer variant where the protagonist initiates or wins a romantic/relational bond away from an existing pairing, centering agency and escalation rather than betrayal or powerlessness.
+    definition: Active-pursuer variant where the protagonist initiates or wins a relational bond away from an existing pairing, centering strategic agency, timing, and wish-fulfillment escalation rather than betrayal or powerlessness.
     category: genre-variant
     parent_concepts: [Arc]
     relationships:
@@ -46,7 +45,7 @@ concepts:
 
   NetoraseArrangement:
     name: NetoraseArrangement
-    definition: Consensual shared-arrangement variant where partners explicitly negotiate, agree to, and adjust boundaries around outside involvement—removing deception as a required conflict driver.
+    definition: Consensual shared-arrangement variant where partners explicitly negotiate, agree to, and adjust boundaries around outside involvement—removing deception as a required conflict driver and centering calibrated disclosure.
     category: genre-variant
     parent_concepts: [Relationship]
     relationships:
@@ -63,7 +62,7 @@ concepts:
 
   BSSPriorClaim:
     name: BSSPriorClaim
-    definition: Unrequited-priority variant ("I loved them first") where the protagonist never held a formal bond; conflict comes from missed timing, unspoken feeling, and KnowledgeDelta rather than betrayal of an existing relationship.
+    definition: Unrequited-priority variant ("I loved them first") where the protagonist never held a formal bond; conflict comes from missed timing, unspoken feeling, and KnowledgeDelta rather than betrayal of an existing exclusivity contract.
     category: genre-variant
     parent_concepts: [Conflict]
     relationships:
@@ -83,9 +82,271 @@ concepts:
         error_message: BSSPriorClaim improperly treated as a formal betrayal arc
         applies_to: [bss]
 
+  ExclusivityContract:
+    name: ExclusivityContract
+    definition: The explicit or implicit agreement defining loyalty, disclosure, and relational boundaries inside a claimed partnership prior to any disruption.
+    category: genre-variant
+    parent_concepts: [ConsentBoundary]
+    relationships:
+      - source_concept: ExclusivityContract
+        target_concept: Relationship
+        cardinality: many-to-one
+        description: Anchors the baseline expectation that Netorare violates or Netorase renegotiates
+        required: true
+    validation_rules:
+      - rule_id: exclusivity_contract_is_established_early
+        condition: ExclusivityContract is visible in scene work before it is tested or breached
+        error_message: Breach occurs without an established baseline bond to lose
+        applies_to: [netorare, netori, netorase]
+
+  BondErosionStage:
+    name: BondErosionStage
+    definition: Discrete intermediate phase tracking how a claimed bond shifts from full baseline trust through hairline cracks, active concealment, complicity, exposure, and permanent rupture or renegotiation.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: BondErosionStage
+        target_concept: EscalationCycle
+        cardinality: many-to-one
+        description: Maps each completed EscalationCycle to a new relational phase
+        required: false
+      - source_concept: BondErosionStage
+        target_concept: IrreversibleChange
+        cardinality: one-to-many
+        description: Locks each stage transition so trust does not silently snap back
+        required: false
+    validation_rules:
+      - rule_id: bond_erosion_stage_is_monotonic_without_repair
+        condition: BondErosionStage advances stepwise unless an explicit repair arc occurs
+        error_message: BondErosionStage silently resets without narrative justification
+        applies_to: [netorare, netori, netorase, bss]
+
+  DeceptionLayer:
+    name: DeceptionLayer
+    definition: Structured concealment stack covering omission, plausible deniability, manufactured alibi, proxy/double cover, and active record tampering that keeps the double life intact.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: DeceptionLayer
+        target_concept: KnowledgeDelta
+        cardinality: one-to-many
+        description: Generates the epistemic gap powering Fair-Play and Dramatic Irony mystery beats
+        required: false
+    validation_rules:
+      - rule_id: deception_layer_leaves_clues
+        condition: DeceptionLayer exposes at least one subtle, fair-play anomaly for observant characters
+        error_message: DeceptionLayer is magically airtight with zero inspectable seam
+        applies_to: [netorare, netori]
+
+  ConsentNegotiationState:
+    name: ConsentNegotiationState
+    definition: Current status of explicit boundary discussion between partners (untested_default, strained_unspoken, verbally_reaffirmed, formally_renegotiated, knowingly_breached, fully_withdrawn).
+    category: genre-variant
+    parent_concepts: [ConsentBoundary]
+    relationships: []
+    validation_rules:
+      - rule_id: consent_negotiation_distinguishes_netorase_from_netorare
+        condition: ConsentNegotiationState separates mutual renegotiation (Netorase) from undisclosed breach (Netorare)
+        error_message: ConsentNegotiationState blurs consensual terms with secret betrayal
+        applies_to: [netorare, netorase]
+
+  VirtueByExcessVulnerability:
+    name: VirtueByExcessVulnerability
+    definition: Character-driven mechanism where a high-agency heroine's greatest strength (duty, pride, composure, civic reliability, loyalty) pulls her into dangerous compromise rather than weakness or gullibility.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: VirtueByExcessVulnerability
+        target_concept: Character
+        cardinality: many-to-one
+        description: Preserves heroine dignity and agency while driving escalation
+        required: true
+    validation_rules:
+      - rule_id: virtue_by_excess_preserves_agency
+        condition: Vulnerability grows from an admirable trait pushed past its healthy limit
+        error_message: Heroine acts foolishly solely to force plot progression
+        applies_to: [netorare, netori, netorase, bss]
+
+  EmotionalLeverage:
+    name: EmotionalLeverage
+    definition: Non-caricature relational pressure (shared history, relief from public performance, institutional debt, timing, or unspoken understanding) that gives a rival believable pull without resorting to crude coercion.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: EmotionalLeverage
+        target_concept: Conflict
+        cardinality: many-to-many
+        description: Intensifies internal conflict inside the pressure cooker beat
+        required: false
+    validation_rules:
+      - rule_id: emotional_leverage_is_psychologically_grounded
+        condition: Rival's leverage connects to an established unmet need or structural pressure
+        error_message: Rival's pull feels unearned or contrived
+        applies_to: [netorare, netori, netorase]
+
+  RationalizationSpiral:
+    name: RationalizationSpiral
+    definition: Circular internal argument where a character justifies a small boundary crossing as temporary, pragmatic, or protective—only to watch each justification erode and require a larger excuse.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: RationalizationSpiral
+        target_concept: EscalationCycle
+        cardinality: many-to-one
+        description: Powers the Pressure Cooker phase of slow-burn micro-arcs
+        required: false
+    validation_rules:
+      - rule_id: rationalization_spiral_shows_internal_cost
+        condition: Each rationalization carries visible self-disgust, dread, or cognitive dissonance
+        error_message: RationalizationSpiral reads effortlessly with zero psychological cost
+        applies_to: [netorare, netori, netorase, bss]
+
+  RefreezeMilestone:
+    name: RefreezeMilestone
+    definition: A new life or relational commitment (reconciliation dinner, anniversary, engagement, marriage, public honor, crisis truce) that temporarily rebuilds emotional ice so later cycles retain high resistance and agony.
+    category: genre-variant
+    parent_concepts: [StatusQuo]
+    relationships:
+      - source_concept: RefreezeMilestone
+        target_concept: EscalationCycle
+        cardinality: one-to-many
+        description: Prevents emotional guilt from flattening out in multi-Book slow-burn series
+        required: false
+    validation_rules:
+      - rule_id: refreeze_milestone_raises_future_cost
+        condition: Rebuilt stability makes the next boundary crossing hurt more than the prior one
+        error_message: RefreezeMilestone merely repeats prior status quo with no raised stake
+        applies_to: [netorare, netorase, bss]
+
+  ComplicityThreshold:
+    name: ComplicityThreshold
+    definition: The irreversible turning point where a character stops treating a secret as an accident or external pressure and actively chooses to sustain, conceal, or extend it.
+    category: genre-variant
+    parent_concepts: [IrreversibleChange]
+    relationships: []
+    validation_rules:
+      - rule_id: complicity_threshold_is_a_choice
+        condition: Character retains a viable exit at the threshold and knowingly declines it
+        error_message: ComplicityThreshold removes character choice prematurely
+        applies_to: [netorare, netori, netorase]
+
+  ShameVsReliefPolarity:
+    name: ShameVsReliefPolarity
+    definition: The signature emotional tension pairing crushing guilt/self-disgust toward the primary bond with forbidden relief at dropping the public mask or escaping performance pressure.
+    category: genre-variant
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: shame_vs_relief_holds_both_poles
+        condition: Key turning points register both the cost of betrayal and the allure of escape
+        error_message: Scene collapses into pure guilt or pure carefree wish-fulfillment
+        applies_to: [netorare, netori, netorase]
+
+  DoubleLifeSplit:
+    name: DoubleLifeSplit
+    definition: Structural separation between a spotless public identity/duty role and a hidden private arena, turning every transition between the two spaces into a dramatic tension point.
+    category: genre-variant
+    parent_concepts: [Theme]
+    relationships:
+      - source_concept: DoubleLifeSplit
+        target_concept: Symbol
+        cardinality: many-to-many
+        description: Manifests through masks, attire changes, keys, and door thresholds
+        required: false
+    validation_rules:
+      - rule_id: double_life_split_has_distinct_spaces
+        condition: Public and private halves occupy clearly contrasted settings or social registers
+        error_message: DoubleLifeSplit lacks legible spatial or behavioral contrast
+        applies_to: [netorare, netori, netorase]
+
+  HiddennessBarrier:
+    name: HiddennessBarrier
+    definition: Visual, acoustic, digital, or institutional barrier (frosted glass, steam, rain masking sound, soundproofed walls, locked doors, masks, camera gaps, AI doubles) that modulates what can be seen or proven.
+    category: genre-variant
+    parent_concepts: [Symbol]
+    relationships:
+      - source_concept: HiddennessBarrier
+        target_concept: KnowledgeDelta
+        cardinality: many-to-many
+        description: Functions as fog (fair_play), thin wall (dramatic_irony), or trap (inverted)
+        required: false
+    validation_rules:
+      - rule_id: hiddenness_barrier_matches_epistemic_mode
+        condition: HiddennessBarrier transforms function when epistemic_mode shifts across Acts
+        error_message: HiddennessBarrier stays static despite epistemic lens change
+        applies_to: [netorare, netori, netorase, bss]
+
+  DiscoveryVector:
+    name: DiscoveryVector
+    definition: Concrete physical, temporal, acoustic, or behavioral discrepancy (latency lag, invented-bluff miss, scent, log timestamp, stray artifact) through which an observant protagonist closes the epistemic gap.
+    category: genre-variant
+    parent_concepts: [Fact]
+    relationships:
+      - source_concept: DiscoveryVector
+        target_concept: KnowledgeDelta
+        cardinality: many-to-one
+        description: Converts hidden facts into actionable suspicion or proof
+        required: false
+    validation_rules:
+      - rule_id: discovery_vector_respects_protagonist_intelligence
+        condition: Clues match the protagonist's expertise rather than relying on contrived accidents
+        error_message: DiscoveryVector relies on implausible luck or gullibility
+        applies_to: [netorare, netori, bss]
+
+  DramaticIronyWall:
+    name: DramaticIronyWall
+    definition: Razor-thin proximity setup where the audience knows the hidden truth while an oblivious partner stands moments or inches away from piercing the barrier.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: DramaticIronyWall
+        target_concept: KnowledgeDelta
+        cardinality: many-to-one
+        description: Weaponizes Reader > Character asymmetry for sustained suspense
+        required: false
+    validation_rules:
+      - rule_id: dramatic_irony_wall_heightens_proximity
+        condition: Scene uses physical closeness, shared objects, or polite dialogue to sharpen tension
+        error_message: DramaticIronyWall lacks active proximity risk
+        applies_to: [netorare, netori, netorase]
+
+  CounterTrapParanoia:
+    name: CounterTrapParanoia
+    definition: Inverted-mystery escalation where the pursuer, accomplice, or concealing partner begins fearing that the supposedly oblivious spouse is wearing a mask of fake ignorance to spring a counter-trap.
+    category: genre-variant
+    parent_concepts: []
+    relationships:
+      - source_concept: CounterTrapParanoia
+        target_concept: KnowledgeDelta
+        cardinality: many-to-one
+        description: Flips surveillance, silence, and politeness into paranoid hazards
+        required: false
+    validation_rules:
+      - rule_id: counter_trap_paranoia_reverses_power
+        condition: Formerly confident concealer experiences doubt over who actually controls the room
+        error_message: CounterTrapParanoia lacks a credible reversal of perceived advantage
+        applies_to: [netorare, netori]
+
+  ReclamationOrAftermath:
+    name: ReclamationOrAftermath
+    definition: Post-exposure resolution phase addressing permanent consequences after secrecy ends (dignified separation, uneasy cold truce, full breakup, rival commitment, or earned long-term rebuilding).
+    category: genre-variant
+    parent_concepts: [IrreversibleChange]
+    relationships:
+      - source_concept: ReclamationOrAftermath
+        target_concept: Payoff
+        cardinality: one-to-many
+        description: Delivers final emotional accounting for the Book or Series
+        required: false
+    validation_rules:
+      - rule_id: aftermath_honors_prior_cost
+        condition: Ending preserves the emotional weight of prior irreversible shifts rather than resetting cleanly
+        error_message: Aftermath erases accumulated betrayal or loss without cost
+        applies_to: [netorare, netori, netorase, bss]
+
 metadata:
-  version: "0.1"
+  version: "1.0"
   last_updated: "2026-12-28"
-  description: "Structural ontology extension distinguishing netori, netorase, and BSS from netorare."
-  concept_count: 4
+  description: "Detailed, exhaustive structural ontology for netorare and netorare-adjacent genres (netori, netorase, BSS)."
+  concept_count: 20
   status: "advisory extension pack; does not mutate base_ontology.yaml or netorare_ontology.yaml"
