@@ -35,18 +35,24 @@
 
 (I pour two cups of hot tea and slide one across the wood.)
 [PAUSE]
-(She takes it with both hands, letting the warmth soak into her cold fingers.)
+(When she reaches for it, her right hand shakes once—just a tiny twitch—before she hides it inside her sleeve.)
 
-> **SERAPHINE:** "This is the quietest room in the whole city."
+> **SERAPHINE:** "The wind is worse than I thought. My fingers went stiff."
 
-> **JULIAN:** "That's why I keep it hidden."
-
-(She laughs once—soft and real—and finally lets her shoulders drop.)
+(A smooth lie. Her cloak isn't even wet at the wrists.)
 [PAUSE]
-(No warrant. No fight. Just two people sharing a warm cup while the rain slows down outside.)
+(She isn't cold. She's running on zero sleep and too proud to say so.)
 
-> **SERAPHINE:** "Thank you, Julian. I think I'll come back tomorrow."
+> **JULIAN:** "Then take the warm spot by the fire. I won't tell the council you stopped to rest."
 
-(A light warmth sparks in my ledger: Connection Lv. 1 unlocked, one **free Trait Slot** ready whenever I want to start waiting.)
+(Her eyes snap up to mine for a second—sharp, guarded—waiting to see if I'm mocking her.)
+[PAUSE]
+(I just pour myself another cup and look back at the rain.)
+[PAUSE]
+(Slowly, she lets her shoulders drop. The quiet tension leaves her jaw.)
+
+> **SERAPHINE:** "...Thank you, Julian. I think I'll come back tomorrow."
+
+(What moved: she realizes she doesn't have to wear her armor in this room. Connection Lv. 1 unlocked, one **free Trait Slot** ready whenever I want to start waiting.)
 
 [STATE OVERLAY DIFF] essence +12 | connection_lv +1 | free_trait_slots +1 | affection_julian +8
