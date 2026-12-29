@@ -30,10 +30,14 @@ def test_story_packs_and_author_brief_template_are_valid() -> None:
     valid_pacing = {"very_slow", "slow", "medium", "fast", "very_fast"}
     valid_epistemic = {"fair_play", "dramatic_irony", "inverted"}
 
+    from auteur.mediums.registry import load_medium_contract
+
     packs = packs_data["story_packs"]
     assert len(packs) == packs_data["metadata"]["pack_count"] == 1
     for pack_id, pack in packs.items():
         assert pack["structure"] in structures_data["structures"], f"{pack_id} unknown structure"
+        if pack.get("default_medium"):
+            assert load_medium_contract(pack["default_medium"]).medium.value == pack["default_medium"]
         for concept in pack["primary_ontology_concepts"]:
             assert concept in known_concepts, f"{pack_id} unknown concept {concept}"
         if pack.get("micro_cycle"):
@@ -45,5 +49,7 @@ def test_story_packs_and_author_brief_template_are_valid() -> None:
 
     brief = brief_data["author_brief"]
     assert brief["story_pack_ref"] in packs
+    if brief.get("medium"):
+        assert load_medium_contract(brief["medium"]).medium.value == brief["medium"]
     assert brief["tone_and_aesthetic"]["split_register"]["exterior"]
     assert brief["tone_and_aesthetic"]["split_register"]["interior"]

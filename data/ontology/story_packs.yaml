@@ -12,6 +12,7 @@ story_packs:
       - mystery
       - psychological
     structure: transformational_drama
+    default_medium: novel
     primary_ontology_concepts:
       - CuckoldryArc
       - ConsentBoundary
