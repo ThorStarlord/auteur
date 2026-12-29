@@ -1,0 +1,33 @@
+# Lightweight Scene Card Template (~10 fields for day-to-day authoring)
+# Distilled from Test #13 so authors and coding agents do not need to fill
+# all ~40 concepts across the five ontology files on every single beat.
+# Single owners: SensoryMaskingContext specializes HiddennessBarrier;
+# state_overlay_diff carries BeforeAfterStateDelta into StateOverlay.
+
+scene_card:
+  id: "book3_ch03_scene01"
+  story_pack_ref: netorare_mystery
+  medium: visual_novel
+
+  # Story & pacing core
+  pov_and_tense: "Claire (first_person, present)"
+  micro_pace: slow              # very_slow | slow | medium | fast | very_fast
+  epistemic_mode: dramatic_irony  # fair_play | dramatic_irony | inverted
+
+  # Dramatic & relational function (optional for non-intimate scenes)
+  scene_function: first_boundary_crossing
+  agency_and_consent: "self_directed_crossing / conflicted_boundary (exit: abort before floor 66)"
+  sensory_masking: "Sound-dampened service shaft, atrium glass/humidity, RELAY_04 proxy"
+
+  # Expression & medium cues
+  split_register: "Exterior: crisp console poise | Interior: jagged countdown dread"
+  presentation_cues: "[BG] Hall B -> lift -> orchid atrium | [CG] doorway at 00:59:42 | [SFX] override chime, lift thrum | [BGM] hard cut to low chamber motif"
+
+  # State update (feeds non-diegetic Status Page / StateOverlay)
+  state_overlay_diff: "trust -6, exclusivity -9, interior_strain +7, log_anomaly: 01:00:00"
+
+metadata:
+  version: "0.1"
+  last_updated: "2026-12-29"
+  description: "Compact ~10-field Scene Card distilled from Test #13 full-stack composition stress test."
+  status: "advisory template"
