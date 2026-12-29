@@ -17,13 +17,15 @@
 
 ## 5-Book Outer Staircase (`macro_pace: very_slow`)
 
-| Book | Title | Single Dramatic Phase | `trust` | `exclusivity` | `boundary_drift` | `mask` |
-| --- | --- | --- | --- | --- | --- | --- |
-| **1** | *The Golden Hour* | Earned love, heroism, building `RELAY_04` for rest; harmless intro to Viktor | `100 → 100` | `100 → 100` | `0 → 0` | `92` |
-| **2** | *Three Tenths of a Second* | First hairline cracks only (`0.3s` lag, mute, unused card, calendar block) | `100 → 75` | `100 → 85` | `0 → 22` | `98` |
-| **3** | *The Unlogged Hour* | First Tuesday bypass, raw log found, spare key left | `75 → 45` | `85 → 68` | `22 → 48` | `98` |
-| **4** | *Floor Sixty-Six* | `+30m` extension, frosted glass, Viktor heard, white printout | `45 → 15` | `68 → 35` | `48 → 65` | `98 → 42` |
-| **5** | *No More Ghosts* | Hologram killed, card shredded, keys left, armor retired | `15 → 10` | `35 → 0` | `65 → 48` *(frozen)* | `42 → 0` |
+| Book | Title | Single Dramatic Phase | `Fun & Games` / Promise of the Premise *(Ch. 3–6)* | `trust` | `exclusivity` | `boundary_drift` | `mask` |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **1** | *The Golden Hour* | Earned love, heroism, building `RELAY_04` for rest; harmless intro to Viktor | Warm, genuine marital intimacy (`Claire + Evan`) + golden-age heroism so the reader feels what is worth losing. | `100 → 100` | `100 → 100` | `0 → 0` | `92` |
+| **2** | *Three Tenths of a Second* | First hairline cracks only (`0.3s` lag, mute, unused card, calendar block) | Charged friction & near-misses (`Claire + Viktor`) contrasted against slightly stiffer, guilt-tinged closeness with Evan. | `100 → 75` | `100 → 85` | `0 → 22` | `98` |
+| **3** | *The Unlogged Hour* | First Tuesday bypass, raw log found, spare key left | Major private-life boundary crossed during the unlogged Tuesday hours + sharp double-life contrast back home. | `75 → 45` | `85 → 68` | `22 → 48` | `98` |
+| **4** | *Floor Sixty-Six* | `+30m` extension, frosted glass, Viktor heard, white printout | Peak risk & proximity tension—private intimacy under active danger while Evan monitors telemetry and climbs the lift. | `45 → 15` | `68 → 35` | `48 → 65` | `98 → 42` |
+| **5** | *No More Ghosts* | Hologram killed, card shredded, keys left, armor retired | Stripped-bare emotional reckoning—zero hologram, zero mask, honest resolution of who Claire chooses. | `15 → 10` | `35 → 0` | `65 → 48` *(frozen)* | `42 → 0` |
+
+**Per-Book Beat Rule (`Fun & Games` = "songs in a musical"):** Keep **Ch. 1–2** for setup/destabilization, **Ch. 3–6** for 1–2 signature genre beats that fulfill that Book's `Promise of the Premise` independently, and **Ch. 7–10** for rising cost, `IrreversibleChange`, and `ScopeHandoff`. *(All descriptions remain structural and non-explicit.)*
 
 ---
 
