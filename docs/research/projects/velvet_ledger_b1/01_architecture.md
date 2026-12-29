@@ -21,9 +21,19 @@
 - **Active System Tropes (`system_tropes_ontology.yaml` v1.0):** `StatusPageReward`, `CostScalingUnlock`, `ScopedOverridePayoff`
 - **Resource:** **Essence** — earned by increasing emotional connection with other characters.
 - **Interface:** **Full Status Page (VN / RPG Maker style)** (`StatusPageReward`) — core genre reward displaying target name, faction allegiance, guard, active Traits, Essence cost curve, and Connection Level.
-- **Universal Trait Editing:** Every attribute is a **Trait**. With sufficient Essence, *any* Trait can be edited — there is **no hard Connection Level lock** blocking core traits.
+- **Universal Typed Traits:** **Everything** on the Status Page is a **Trait**, grouped by type:
+  - `Affection / Bond` (e.g., Affection toward Julian, Loyalty to a faction)
+  - `Knowledge / Memory` (secrets, records, skills, personal memories)
+  - `Physical / Genetic / Ability` (body traits, senses, combat or magic talent)
+  - `Mindset / Guard` (duty, skepticism, pride, emotional habits)
+- **Two Ways to Edit (Time vs. Essence):**
+  1. **Trait Slot (free, time-gated):** Each Connection Level grants a Trait Slot that assimilates or edits a Trait **for free by waiting time**.
+  2. **Essence (paid, instant):** Spending Essence edits any Trait **immediately** without waiting.
+- **Affection vs. Guard:**
+  - **Affection** sets how fast Connection Level grows (higher starting affection = easier to build Connection).
+  - **Guard** is simply how weak/unestablished the character's connection with the MC is.
 - **Anti-OP Balance & Payoff:**
-  1. **Proximity gate:** MC must be physically close to inspect or spend Essence on a target.
+  1. **Proximity gate:** MC must be physically close to inspect, slot, or spend Essence on a target.
   2. **Cost-scaling curve (`CostScalingUnlock`):** Connection Level heavily *discounts* Essence cost. Early edits on high-guard targets are prohibitively expensive, **preserving one earned "brute-force" enemies-to-lovers payoff (`ScopedOverridePayoff`)** — reserved for **one impossibly high-guard enemy target** introduced as the later-arc apex prize so it never becomes a lazy plot device for the whole cast.
 
 ## Book 1 Narrative Engine

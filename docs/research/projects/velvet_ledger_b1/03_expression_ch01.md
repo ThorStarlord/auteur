@@ -14,13 +14,18 @@
 
 ```text
 ┌─ STATUS PAGE: Lady Seraphine Vance ─────────────────────────┐
-│ Faction: Sunburst Pact (Quartermaster)                      │
-│ Guard:   HIGH (78/100)     Connection: Lv. 0 (0/10)         │
-│ Essence: 0                 Discount:   0% (base cost)       │
-│ Active Traits:                                              │
-│   • Institutional Duty (Core) — edit cost: 480 Essence      │
-│   • Defensive Skepticism (III) — edit cost: 45 Essence      │
-│   • Exhausted Perfectionist (I) — edit cost: 20 Essence     │
+│ Connection: Lv. 0 (0/10)   Guard: HIGH (low connection)     │
+│ Essence:    0              Free Trait Slots: 0 (time-gated) │
+│ Traits (All Editable — Slot = Wait Free | Essence = Now):   │
+│  [Affection]                                                │
+│   • Julian: 12/100 (Wary — slow Connection gain)            │
+│   • Sunburst Pact Loyalty: 85/100     [Instant: 480 Ess]    │
+│  [Knowledge / Memory]                                       │
+│   • Supply Route Audits (Rank III)    [Instant: 90 Ess]     │
+│  [Physical / Ability]                                       │
+│   • Keen Sight (Rank II)              [Instant: 60 Ess]     │
+│  [Mindset]                                                  │
+│   • Defensive Skepticism (Rank III)   [Instant: 45 Ess]     │
 └─────────────────────────────────────────────────────────────┘
 ```
 
