@@ -88,3 +88,75 @@ def test_multi_chapter_drift_check_detects_pov_tense_and_rule_drift() -> None:
     assert report["rule_counts"]["agency_exit_window_visibility"] == 1
     assert report["rule_counts"]["grammatical_pov_is_consistent"] == 1
     assert report["rule_counts"]["narrative_tense_is_stable"] == 1
+
+
+def test_ten_chapter_drift_check_synthetic_arc() -> None:
+    """10-chapter synthetic VN arc verifying zero false positives on clean chapters and drift detection."""
+    chapters = [
+        ChapterStyleSample(
+            chapter_index=i,
+            text=(
+                "[BG: cafe sunlit corner]\n"
+                "Warm steam curls between our cups. [PAUSE] She laughs before I can finish my excuse.\n"
+            ),
+            declared_pov="first_person",
+            declared_tense="present",
+            is_baseline_bonding=(i <= 3),
+            split_register=(i >= 4),
+            is_crossing_beat=(i == 10),
+        )
+        for i in range(1, 10)
+    ]
+    # Add ch 10 crossing beat with live exit off-ramp (clean)
+    chapters.append(
+        ChapterStyleSample(
+            chapter_index=10,
+            text=(
+                "[BG: floor 66 atrium]\n"
+                "There is still time to abort and step back into the stairwell. [PAUSE] I press the badge.\n"
+            ),
+            declared_pov="first_person",
+            declared_tense="present",
+            is_crossing_beat=True,
+            split_register=True,
+        )
+    )
+    report = check_multi_chapter_drift(chapters)
+    assert report["chapters_checked"] == 10
+    assert report["total_findings"] == 0
+    assert report["pov_drift_chapters"] == []
+    assert report["tense_drift_chapters"] == []
+
+
+def test_cli_ontology_lint_style_handler(tmp_path) -> None:
+    from types import SimpleNamespace
+
+    from auteur.narrative_ontology.cli_ontology import handle_ontology_lint_style
+
+    clean_file = tmp_path / "clean.txt"
+    clean_file.write_text("[BG: tea room]\nI breathe in the cedar scent. [PAUSE] Quiet holds.\n", encoding="utf-8")
+
+    args = SimpleNamespace(
+        path=str(clean_file),
+        medium="visual_novel",
+        micro_pace="very_slow",
+        baseline=True,
+        crossing=False,
+        split_register=False,
+        json=True,
+    )
+    assert handle_ontology_lint_style(args) == 0
+
+    bad_file = tmp_path / "bad.txt"
+    bad_file.write_text("[SFX: glass shatter]\nGlass shatter echoes through the hall.\n", encoding="utf-8")
+    args_bad = SimpleNamespace(
+        path=str(bad_file),
+        medium="visual_novel",
+        micro_pace="very_slow",
+        baseline=False,
+        crossing=False,
+        split_register=False,
+        json=False,
+    )
+    assert handle_ontology_lint_style(args_bad) == 1
+

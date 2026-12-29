@@ -7,10 +7,13 @@ Layer 0 Task 7: Implements CLI commands to expose ontology inspection and valida
 - auteur ontology themes <genre> [--json]
 """
 
+from dataclasses import asdict
 import json
+from pathlib import Path
 import sys
 
 from auteur.narrative_ontology.loader.ontology_loader import OntologyLoader
+from auteur.narrative_ontology.style_linter import lint_scene_style
 
 
 def register_ontology_subcommands(sub) -> None:
@@ -84,6 +87,19 @@ def register_ontology_subcommands(sub) -> None:
         action="store_true",
         help="Output as JSON"
     )
+
+    # lint-style command
+    lint_cmd = commands.add_parser(
+        "lint-style",
+        help="Run deterministic Layer 4 writing_style_ontology.yaml checks on a draft file",
+    )
+    lint_cmd.add_argument("path", type=str, help="Path to draft text file")
+    lint_cmd.add_argument("--medium", type=str, default="visual_novel")
+    lint_cmd.add_argument("--micro-pace", type=str, default="very_slow")
+    lint_cmd.add_argument("--baseline", action="store_true", help="Mark as baseline bonding scene")
+    lint_cmd.add_argument("--crossing", action="store_true", help="Mark as boundary crossing beat")
+    lint_cmd.add_argument("--split-register", action="store_true", help="Enable SplitRegister checks")
+    lint_cmd.add_argument("--json", action="store_true", help="Output as JSON")
 
 
 def handle_ontology_inspect(args) -> int:
@@ -282,6 +298,39 @@ def handle_ontology_themes(args) -> int:
         return 1
     except Exception as exc:
         print(f"Error: Failed to get themes: {exc}", file=sys.stderr)
+        return 1
+
+
+def handle_ontology_lint_style(args) -> int:
+    """Handle 'ontology lint-style' command."""
+    try:
+        draft_path = Path(args.path)
+        if not draft_path.is_file():
+            print(f"Error: File not found: {draft_path}", file=sys.stderr)
+            return 1
+
+        text = draft_path.read_text(encoding="utf-8")
+        findings = lint_scene_style(
+            text,
+            medium=args.medium,
+            micro_pace=args.micro_pace,
+            is_baseline_bonding=args.baseline,
+            is_crossing_beat=args.crossing,
+            split_register=args.split_register,
+        )
+
+        if args.json:
+            print(json.dumps([asdict(f) for f in findings], indent=2))
+        elif not findings:
+            print("Style lint passed: 0 findings")
+        else:
+            for f in findings:
+                loc = f"line {f.line_number}" if f.line_number is not None else "scene"
+                print(f"[{f.severity}] {f.rule_id} ({loc}): {f.message}")
+
+        return 0 if not findings else 1
+    except Exception as exc:
+        print(f"Error: Failed to lint style: {exc}", file=sys.stderr)
         return 1
 
 
