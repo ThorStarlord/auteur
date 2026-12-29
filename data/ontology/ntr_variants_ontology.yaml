@@ -124,7 +124,7 @@ concepts:
   DeceptionLayer:
     name: DeceptionLayer
     definition: Structured concealment stack covering omission, plausible deniability, manufactured alibi, proxy/double cover, and active record tampering that keeps the double life intact.
-    category: genre-variant
+    category: epistemic-pattern
     parent_concepts: []
     relationships:
       - source_concept: DeceptionLayer
@@ -153,7 +153,7 @@ concepts:
   VirtueByExcessVulnerability:
     name: VirtueByExcessVulnerability
     definition: Character-driven mechanism where a high-agency heroine's greatest strength (duty, pride, composure, civic reliability, loyalty) pulls her into dangerous compromise rather than weakness or gullibility.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: []
     relationships:
       - source_concept: VirtueByExcessVulnerability
@@ -170,7 +170,7 @@ concepts:
   EmotionalLeverage:
     name: EmotionalLeverage
     definition: Non-caricature relational pressure (shared history, relief from public performance, institutional debt, timing, or unspoken understanding) that gives a rival believable pull without resorting to crude coercion.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: []
     relationships:
       - source_concept: EmotionalLeverage
@@ -187,7 +187,7 @@ concepts:
   RationalizationSpiral:
     name: RationalizationSpiral
     definition: Circular internal argument where a character justifies a small boundary crossing as temporary, pragmatic, or protective—only to watch each justification erode and require a larger excuse.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: []
     relationships:
       - source_concept: RationalizationSpiral
@@ -204,7 +204,7 @@ concepts:
   RefreezeMilestone:
     name: RefreezeMilestone
     definition: A new life or relational commitment (reconciliation dinner, anniversary, engagement, marriage, public honor, crisis truce) that temporarily rebuilds emotional ice so later cycles retain high resistance and agony.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: [StatusQuo]
     relationships:
       - source_concept: RefreezeMilestone
@@ -221,7 +221,7 @@ concepts:
   ComplicityThreshold:
     name: ComplicityThreshold
     definition: The irreversible turning point where a character stops treating a secret as an accident or external pressure and actively chooses to sustain, conceal, or extend it.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: [IrreversibleChange]
     relationships: []
     validation_rules:
@@ -233,7 +233,7 @@ concepts:
   ShameVsReliefPolarity:
     name: ShameVsReliefPolarity
     definition: The signature emotional tension pairing crushing guilt/self-disgust toward the primary bond with forbidden relief at dropping the public mask or escaping performance pressure.
-    category: genre-variant
+    category: psychological-mechanism
     parent_concepts: []
     relationships: []
     validation_rules:
@@ -245,7 +245,7 @@ concepts:
   DoubleLifeSplit:
     name: DoubleLifeSplit
     definition: Structural separation between a spotless public identity/duty role and a hidden private arena, turning every transition between the two spaces into a dramatic tension point.
-    category: genre-variant
+    category: theme-motif
     parent_concepts: [Theme]
     relationships:
       - source_concept: DoubleLifeSplit
@@ -262,7 +262,7 @@ concepts:
   HiddennessBarrier:
     name: HiddennessBarrier
     definition: Visual, acoustic, digital, or institutional barrier (frosted glass, steam, rain masking sound, soundproofed walls, locked doors, masks, camera gaps, AI doubles) that modulates what can be seen or proven.
-    category: genre-variant
+    category: theme-motif
     parent_concepts: [Symbol]
     relationships:
       - source_concept: HiddennessBarrier
@@ -279,7 +279,7 @@ concepts:
   DiscoveryVector:
     name: DiscoveryVector
     definition: Concrete physical, temporal, acoustic, or behavioral discrepancy (latency lag, invented-bluff miss, scent, log timestamp, stray artifact) through which an observant protagonist closes the epistemic gap.
-    category: genre-variant
+    category: epistemic-pattern
     parent_concepts: [Fact]
     relationships:
       - source_concept: DiscoveryVector
@@ -296,7 +296,7 @@ concepts:
   DramaticIronyWall:
     name: DramaticIronyWall
     definition: Razor-thin proximity setup where the audience knows the hidden truth while an oblivious partner stands moments or inches away from piercing the barrier.
-    category: genre-variant
+    category: epistemic-pattern
     parent_concepts: []
     relationships:
       - source_concept: DramaticIronyWall
@@ -313,7 +313,7 @@ concepts:
   CounterTrapParanoia:
     name: CounterTrapParanoia
     definition: Inverted-mystery escalation where the pursuer, accomplice, or concealing partner begins fearing that the supposedly oblivious spouse is wearing a mask of fake ignorance to spring a counter-trap.
-    category: genre-variant
+    category: epistemic-pattern
     parent_concepts: []
     relationships:
       - source_concept: CounterTrapParanoia
@@ -345,7 +345,7 @@ concepts:
         applies_to: [netorare, netori, netorase, bss]
 
 metadata:
-  version: "1.0"
+  version: "1.1"
   last_updated: "2026-12-28"
   description: "Detailed, exhaustive structural ontology for netorare and netorare-adjacent genres (netori, netorase, BSS)."
   concept_count: 20
