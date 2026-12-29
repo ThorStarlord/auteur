@@ -225,9 +225,11 @@ def lint_scene_style(
             )
         )
 
-    # Rule: crutch_word_repetition (StyleAntiPattern)
+    # Rule: crutch_word_repetition (StyleAntiPattern) — exclude fenced UI/Status Page blocks & VN speaker tags
+    prose_only = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
+    prose_only = re.sub(r"^\s*>?\s*\*{0,2}[A-Z][A-Z0-9_ ]{1,24}\*{0,2}:\s*", "", prose_only, flags=re.MULTILINE)
     word_counts: dict[str, int] = {}
-    for word in _CONTENT_WORD_RE.findall(text.lower()):
+    for word in _CONTENT_WORD_RE.findall(prose_only.lower()):
         if word in ("claire", "before", "through", "against", "without", "behind", "already", "around", "across", "nothing"):
             continue
         word_counts[word] = word_counts.get(word, 0) + 1
