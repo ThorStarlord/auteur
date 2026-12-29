@@ -46,6 +46,10 @@ def test_split_register_distinguishes_diegetic_framing() -> None:
     findings = lint_scene_style(scene, split_register=True)
     assert any(f.rule_id == "split_register_distinguishes_diegetic_framing" for f in findings)
 
+    spoken_id = 'CLAIRE: "Routing maintenance sweep through `RELAY_04`. Logging manual verification."'
+    findings_ok = lint_scene_style(spoken_id, split_register=True)
+    assert not any(f.rule_id == "split_register_distinguishes_diegetic_framing" for f in findings_ok)
+
 
 def test_agency_exit_window_visibility() -> None:
     missing = "[BG: floor 66 corridor]\nI step forward and press my badge to the reader."

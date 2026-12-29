@@ -11,7 +11,7 @@ import yaml
 
 _CUE_LINE_RE = re.compile(r"^\s*\[(BG|CG|SFX)\s*:?\s*([^\]]+)\]\s*$", re.IGNORECASE)
 _DIEGETIC_TOKEN_RE = re.compile(
-    r"(\[(?:LOG|SYS|RELAY_[A-Z0-9_]+|TIMESTAMP)[^\]]*\]|\b\d{2}:\d{2}(?::\d{2})?\b|\bRELAY_\d+\b)",
+    r"(\[(?:LOG|SYS|RELAY_[A-Z0-9_]+|TIMESTAMP)[^\]]*\]|\b\d{2}:\d{2}(?::\d{2})?\b)",
     re.IGNORECASE,
 )
 _QUOTED_DIALOGUE_RE = re.compile(r'"([^"]+)"')

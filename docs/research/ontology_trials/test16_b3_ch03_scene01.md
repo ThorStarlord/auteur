@@ -50,7 +50,11 @@ I don't move my hand toward the panel.
 
 [BG] orchid atrium — vaulted glass, heavy mist along the panes
 
-Warm, wet air hits my face the instant the seal breaks. Condensation beads across the panes, blurring the city grid into pale smears—no clean sightlines from the street, no sharp angles from the mezzanine. Everything inside lives half-erased behind damp glass.
+Warm, wet air hits my face the instant the seal breaks. Condensation beads across the panes, blurring the city grid into pale smears—no clean sightlines from the street, no sharp angles from the mezzanine.
+
+[PAUSE]
+
+Everything inside lives half-erased behind damp glass.
 
 [PAUSE]
 
@@ -72,7 +76,7 @@ The figure beyond the fogged frame hasn't turned yet.
 
 I still have eighteen seconds on the proxy mask. Eighteen seconds to back into the dead quiet of the shaft and leave the whole lie unmade.
 
-[PAUSE]`
+[PAUSE]
 
 My heel clears the brass strip anyway.
 
