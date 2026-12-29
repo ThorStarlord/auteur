@@ -14,7 +14,17 @@
 [PAUSE]
 (A pale gold margin unfurls silently at the corner of my vision.)
 
-[STATUS PAGE: Lady Seraphine Vance | Faction: Sunburst Pact | Guard: High | Connection: Lv. 0 | Trait Slots: 0]
+```text
+┌─ STATUS PAGE: Lady Seraphine Vance ─────────────────────────┐
+│ Faction: Sunburst Pact (Quartermaster)                      │
+│ Guard:   HIGH (78/100)     Connection: Lv. 0 (0/10)         │
+│ Essence: 0                 Discount:   0% (base cost)       │
+│ Active Traits:                                              │
+│   • Institutional Duty (Core) — edit cost: 480 Essence      │
+│   • Defensive Skepticism (III) — edit cost: 45 Essence      │
+│   • Exhausted Perfectionist (I) — edit cost: 20 Essence     │
+└─────────────────────────────────────────────────────────────┘
+```
 
 (One step closer, and even a fortress lets you read the mortar.)
 

@@ -17,12 +17,13 @@
   - Content boundary: strictly non-explicit (sensual tension, emotional leverage, power dynamics)
 
 ## Magic / Progression System: *The Velvet Ledger*
+- **Active System Tropes (`system_tropes_ontology.yaml` v1.0):** `StatusPageReward`, `CostScalingUnlock`, `ScopedOverridePayoff`
 - **Resource:** **Essence** — earned by increasing emotional connection with other characters.
-- **Interface:** **Full Status Page (VN / RPG Maker style)** — core genre reward displaying target name, faction allegiance, guard, active Traits, Essence cost, and Connection Level.
+- **Interface:** **Full Status Page (VN / RPG Maker style)** (`StatusPageReward`) — core genre reward displaying target name, faction allegiance, guard, active Traits, Essence cost curve, and Connection Level.
 - **Universal Trait Editing:** Every attribute is a **Trait**. With sufficient Essence, *any* Trait can be edited — there is **no hard Connection Level lock** blocking core traits.
 - **Anti-OP Balance & Payoff:**
   1. **Proximity gate:** MC must be physically close to inspect or spend Essence on a target.
-  2. **Cost-scaling curve:** Connection Level heavily *discounts* Essence cost. Early edits on high-guard targets are prohibitively expensive, **preserving one earned "brute-force" enemies-to-lovers payoff** (scoped to a single impossibly high-guard target so it never becomes a lazy plot device for the whole cast).
+  2. **Cost-scaling curve (`CostScalingUnlock`):** Connection Level heavily *discounts* Essence cost. Early edits on high-guard targets are prohibitively expensive, **preserving one earned "brute-force" enemies-to-lovers payoff (`ScopedOverridePayoff`)** — reserved for **one impossibly high-guard enemy target** introduced as the later-arc apex prize so it never becomes a lazy plot device for the whole cast.
 
 ## Book 1 Narrative Engine
 - **Main Thread (MC — Julian):**
