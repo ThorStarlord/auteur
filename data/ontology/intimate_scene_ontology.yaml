@@ -1,0 +1,258 @@
+# Structural Intimate Scene Ontology (v1.0)
+# Strictly non-explicit, dramatic, and structural concepts modeling what makes
+# intimate scenes function inside long-form narratives (consent/agency, threshold
+# permanence, emotional polarity, proximity risk, and medium framing).
+# Kept separate from base_ontology.yaml to preserve the 12-concept core contract.
+
+concepts:
+  IntimateSceneFunction:
+    name: IntimateSceneFunction
+    definition: The dramatic job an intimate scene performs inside a Book or Series (baseline_bonding, charged_near_miss, first_boundary_crossing, double_life_contrast, peak_risk_encounter, confrontation_or_reckoning, aftermath_or_repair).
+    category: dramatic-function
+    parent_concepts: []
+    relationships:
+      - source_concept: IntimateSceneFunction
+        target_concept: Promise
+        cardinality: many-to-many
+        description: Delivers a specific Promise-of-the-Premise beat rather than repeating filler
+        required: false
+    validation_rules:
+      - rule_id: intimate_scene_has_distinct_function
+        condition: Scene declares a concrete dramatic function distinct from the immediately preceding intimate beat
+        error_message: IntimateSceneFunction duplicates the prior scene with no escalating purpose
+        applies_to: [general]
+
+  BaselineBondingBeat:
+    name: BaselineBondingBeat
+    definition: An intimate or deeply affectionate scene between established primary partners that earns the emotional value of the bond before any threat or breach occurs.
+    category: dramatic-function
+    parent_concepts: [IntimateSceneFunction]
+    relationships:
+      - source_concept: BaselineBondingBeat
+        target_concept: ExclusivityContract
+        cardinality: many-to-one
+        description: Grounds why the primary bond matters and hurts to lose
+        required: false
+    validation_rules:
+      - rule_id: baseline_bonding_precedes_breach
+        condition: Stories relying on loss or betrayal establish genuine warmth before eroding it
+        error_message: Breach lacks an earned emotional baseline
+        applies_to: [general]
+
+  NearMissTensionBeat:
+    name: NearMissTensionBeat
+    definition: A charged scene that approaches a boundary without crossing it—maximizing internal friction, hesitation, and unanswered longing in slow-burn arcs.
+    category: dramatic-function
+    parent_concepts: [IntimateSceneFunction]
+    relationships:
+      - source_concept: NearMissTensionBeat
+        target_concept: EscalationCycle
+        cardinality: many-to-one
+        description: Builds pressure inside an EscalationCycle before the major crossing
+        required: false
+    validation_rules:
+      - rule_id: near_miss_shifts_awareness
+        condition: NearMissTensionBeat leaves heightened awareness, doubt, or altered baseline even when stopped
+        error_message: NearMissTensionBeat leaves zero residual tension
+        applies_to: [general]
+
+  SceneAgencyState:
+    name: SceneAgencyState
+    definition: Who holds initiative and decision power during the scene (mutual_active, hesitant_yielding, self_directed_crossing, pressured_compliance, withdrawn_or_ended).
+    category: consent-agency
+    parent_concepts: []
+    relationships:
+      - source_concept: SceneAgencyState
+        target_concept: Character
+        cardinality: many-to-many
+        description: Tracks agency across each participating character
+        required: false
+    validation_rules:
+      - rule_id: scene_agency_is_legible
+        condition: Character initiative and choice remain legible inside the scene
+        error_message: SceneAgencyState obscures who chose to cross or halt the boundary
+        applies_to: [general]
+
+  ConsentStatusAtScene:
+    name: ConsentStatusAtScene
+    definition: Exact consent and boundary posture active during the scene (explicit_mutual, negotiated_arrangement, unspoken_strain, conflicted_boundary, clearly_withdrawn).
+    category: consent-agency
+    parent_concepts: [ConsentBoundary]
+    relationships: []
+    validation_rules:
+      - rule_id: consent_status_is_consistent_with_contract
+        condition: Scene consent posture aligns with or intentionally escalates ConsentNegotiationState
+        error_message: ConsentStatusAtScene contradicts established boundary state without explanation
+        applies_to: [general]
+
+  BoundaryExitOption:
+    name: BoundaryExitOption
+    definition: The concrete, viable way a character could step back or end the scene before crossing the threshold—making the eventual choice dramatically meaningful.
+    category: consent-agency
+    parent_concepts: []
+    relationships:
+      - source_concept: BoundaryExitOption
+        target_concept: ComplicityThreshold
+        cardinality: many-to-one
+        description: Preserves real choice so crossing the line carries genuine moral weight
+        required: false
+    validation_rules:
+      - rule_id: boundary_exit_is_visible
+        condition: Reader can see what walking away would cost and why it remained possible
+        error_message: BoundaryExitOption is absent, turning choice into passive drift
+        applies_to: [general]
+
+  IntimacyThreshold:
+    name: IntimacyThreshold
+    definition: The specific relational or emotional line tested or crossed in the scene (unspoken_confession, lingering_privacy, unlogged_meeting, emotional_exclusivity_break, major_boundary_crossing, public_mask_collapse).
+    category: threshold-permanence
+    parent_concepts: []
+    relationships:
+      - source_concept: IntimacyThreshold
+        target_concept: BondErosionStage
+        cardinality: many-to-one
+        description: Advances the bond to its next discrete erosion or deepening stage
+        required: false
+    validation_rules:
+      - rule_id: intimacy_threshold_is_non_redundant
+        condition: Each crossing marks a higher or qualitatively different line than prior scenes
+        error_message: IntimacyThreshold repeats an already-crossed line with no new stake
+        applies_to: [general]
+
+  BeforeAfterStateDelta:
+    name: BeforeAfterStateDelta
+    definition: Explicit record of what changed permanently between entering and exiting the scene (trust, exclusivity, interior_strain, self_deception, suspicion, or public_mask).
+    category: threshold-permanence
+    parent_concepts: [IrreversibleChange]
+    relationships:
+      - source_concept: BeforeAfterStateDelta
+        target_concept: StateOverlay
+        cardinality: one-to-many
+        description: Feeds updated values to the non-diegetic Status Page tracker
+        required: false
+    validation_rules:
+      - rule_id: before_after_delta_persists
+        condition: Scene produces at least one legible relational, emotional, or epistemic delta
+        error_message: Intimate scene ends with zero state change
+        applies_to: [general]
+
+  CallbackResonance:
+    name: CallbackResonance
+    definition: Deliberate echo or inversion of an earlier intimate detail, object, location, or phrase (such as a shared memory, key, garment, or promise) that measures how far the bond has moved.
+    category: threshold-permanence
+    parent_concepts: [Symbol]
+    relationships: []
+    validation_rules:
+      - rule_id: callback_resonance_transforms_meaning
+        condition: Recalled detail gains new irony, grief, or weight compared to its first appearance
+        error_message: CallbackResonance merely repeats an earlier beat unchanged
+        applies_to: [general]
+
+  IntimateEmotionalPolarity:
+    name: IntimateEmotionalPolarity
+    definition: The dominant emotional tension active inside the scene (warmth_vs_exhaustion, shame_vs_relief, tenderness_vs_dread, pride_vs_vulnerability, honesty_vs_self_deception).
+    category: emotional-interiority
+    parent_concepts: []
+    relationships:
+      - source_concept: IntimateEmotionalPolarity
+        target_concept: ShameVsReliefPolarity
+        cardinality: many-to-one
+        description: Connects local scene tension to the broader psychological arc
+        required: false
+    validation_rules:
+      - rule_id: emotional_polarity_avoids_flatness
+        condition: Scene sustains live tension between competing feelings rather than a single flat note
+        error_message: IntimateEmotionalPolarity collapses into one-dimensional mood
+        applies_to: [general]
+
+  InteriorConflictPeak:
+    name: InteriorConflictPeak
+    definition: The sharpest moment of internal rationalization, self-confrontation, or cognitive dissonance experienced during the scene under deep interiority.
+    category: emotional-interiority
+    parent_concepts: [RationalizationSpiral]
+    relationships:
+      - source_concept: InteriorConflictPeak
+        target_concept: SplitRegister
+        cardinality: many-to-one
+        description: Lets raw interior voice crack beneath an immaculate exterior mask
+        required: false
+    validation_rules:
+      - rule_id: interior_conflict_peak_is_dramatized
+        condition: Under deep psychology contracts, the peak is felt in immediate thought rather than summarized
+        error_message: InteriorConflictPeak is flattened into detached narration
+        applies_to: [general]
+
+  PostSceneAftermathBeat:
+    name: PostSceneAftermathBeat
+    definition: The immediate quiet beat after the scene where characters face the ceiling, mirror, clothing, or return to the primary partner—converting a private moment into lasting psychological weight.
+    category: emotional-interiority
+    parent_concepts: []
+    relationships:
+      - source_concept: PostSceneAftermathBeat
+        target_concept: DoubleLifeSplit
+        cardinality: many-to-one
+        description: Highlights the transition back into public or domestic performance
+        required: false
+    validation_rules:
+      - rule_id: aftermath_beat_grounds_shift
+        condition: Major crossings include a visible aftermath transition rather than cutting abruptly away
+        error_message: PostSceneAftermathBeat skipped, losing emotional consequence
+        applies_to: [general]
+
+  ProximityRiskLevel:
+    name: ProximityRiskLevel
+    definition: Degree of active discovery danger surrounding the scene (fully_private_sanctuary, plausible_interruption, adjacent_room_hazard, live_telemetry_risk, imminent_exposure).
+    category: risk-framing
+    parent_concepts: []
+    relationships:
+      - source_concept: ProximityRiskLevel
+        target_concept: DramaticIronyWall
+        cardinality: many-to-one
+        description: Modulates suspense when an oblivious partner is close by
+        required: false
+    validation_rules:
+      - rule_id: proximity_risk_matches_epistemic_mode
+        condition: Higher proximity risk aligns with active dramatic_irony or inverted mystery tension
+        error_message: ProximityRiskLevel feels arbitrary with no established observer
+        applies_to: [general]
+
+  SensoryMaskingContext:
+    name: SensoryMaskingContext
+    definition: Environmental or technical cover shaping what can be seen or heard around the scene (rain masking audio, steam obscuring sight, frosted glass, silk screens, soundproofed walls, proxy/AI double cover).
+    category: risk-framing
+    parent_concepts: [HiddennessBarrier]
+    relationships:
+      - source_concept: SensoryMaskingContext
+        target_concept: SensoryModalityWeight
+        cardinality: many-to-one
+        description: Grounds the scene's cover in concrete sensory texture
+        required: false
+    validation_rules:
+      - rule_id: sensory_masking_is_consistent
+        condition: Environmental cover obeys established geography and leaves plausible limits
+        error_message: SensoryMaskingContext acts as unexplained total invisibility
+        applies_to: [general]
+
+  IntimateSceneFraming:
+    name: IntimateSceneFraming
+    definition: Medium-appropriate rendering choice controlling explicitness and focus (fade_to_black, lyrical_allusion, emotional_closeup, event_cg_focus, off_page_implication) strictly respecting author and platform boundaries.
+    category: risk-framing
+    parent_concepts: [PresentationCue]
+    relationships:
+      - source_concept: IntimateSceneFraming
+        target_concept: EventCG
+        cardinality: many-to-one
+        description: Coordinates visual peaks when medium is visual_novel or comic
+        required: false
+    validation_rules:
+      - rule_id: intimate_scene_framing_matches_author_brief
+        condition: Framing level stays consistent with the declared Author Brief and target audience
+        error_message: IntimateSceneFraming conflicts with the project's declared tone or boundary
+        applies_to: [general]
+
+metadata:
+  version: "1.0"
+  last_updated: "2026-12-28"
+  description: "Strictly structural, non-explicit ontology modeling dramatic function, consent/agency, thresholds, emotional interiority, and risk/framing of intimate scenes."
+  concept_count: 15
+  status: "advisory extension pack; does not mutate base_ontology.yaml or netorare_ontology.yaml"
