@@ -11,9 +11,10 @@
   - Secondary POV Route: **gentle femdom** (converted heroine recruits and converts a guarded male rival)
   - Setting: Epic-scope fantasy with **cozy** hearth/sanctuary anchors
 - **Expression Contract (`writing_style_ontology.yaml` v1.2):**
-  - Style: **tactile maximalism** + **glossy high-contrast provocation**
+  - Style: **tactile maximalism** + **glossy high-contrast provocation** — delivered with **simple, clear vocabulary** (no ornate/rare words)
   - `SplitRegister`: polished exterior court/salon composure vs. raw interior want & calculation
-  - `micro_pace`: `very_slow` on cozy/intimacy anchors, `slow` on status/crossing beats
+  - `micro_pace`: **fast baseline** (`medium_fast` / `fast`), slowing briefly only on key tension beats
+  - **Scene structure:** every scene follows **Conflict → Pressure Cooker → External Payoff + Internal Payoff** (mini character arc inside each scene, not passive low-tension valleys)
   - Content boundary: strictly non-explicit (sensual tension, emotional leverage, power dynamics)
 
 ## Magic / Progression System: *The Velvet Ledger*
