@@ -21,7 +21,7 @@
 [PAUSE]
 (No alarms. No packet buffers. No clock running ahead of the glass.)
 
-[BGM] fade out — two seconds of silence
+[BGM] fade out — two heartbeats of silence
 
 [BG] Hall B — service corridor, brushed steel, keycard bay
 [SFX] badge reader chime
@@ -212,7 +212,7 @@
 [PAUSE]
 (The air feels thick enough to drink.)
 [PAUSE]
-(Every drip from the ceiling rafters lands like a metronome counting off seconds I can't buy back.)
+(Every drip from the ceiling rafters lands like a metronome counting off beats I can't buy back.)
 
 [CG] misted doorway — silhouette beyond the glass, warm rim light
 
