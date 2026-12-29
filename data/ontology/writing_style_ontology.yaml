@@ -86,6 +86,10 @@ concepts:
         condition: Exterior elegance does not bleed into and soften interior panic or self-disgust
         error_message: SplitRegister collapsed into uniform polish
         applies_to: [general]
+      - rule_id: split_register_distinguishes_diegetic_framing
+        condition: Diegetic log or proxy framing (timestamps, IDs, system readouts) stays distinct from exterior spoken dialogue and interior voice
+        error_message: Diegetic framing blurs into spoken dialogue or interior monologue inside SplitRegister
+        applies_to: [general]
 
   VoiceTone:
     name: VoiceTone
@@ -140,7 +144,7 @@ concepts:
         error_message: Text block density overwhelms or fragments the beat
         applies_to: [general]
       - rule_id: vn_message_box_splits_long_thoughts
-        condition: Under visual_novel micro_pace very_slow, longer internal thoughts split across multiple clicks using [PAUSE]
+        condition: Under visual_novel micro_pace in [very_slow, slow], longer internal thoughts split across multiple clicks using [PAUSE]
         error_message: Single VN message box overloads pacing instead of letting the beat breathe across clicks
         applies_to: [visual_novel]
 
@@ -259,6 +263,10 @@ concepts:
         condition: Major emotional peaks and payoffs are dramatized rather than summarized
         error_message: Turning point summarized off-stage instead of dramatized
         applies_to: [general]
+      - rule_id: agency_exit_window_visibility
+        condition: Before a crossing beat, any authorized exit off-ramp is dramatized as a live, un-taken choice in prose rather than omitted or summarized
+        error_message: Crossing beat skips dramatizing the live exit off-ramp, undermining perceived agency
+        applies_to: [general]
 
   NarratorReliability:
     name: NarratorReliability
@@ -310,7 +318,7 @@ concepts:
         applies_to: [general]
 
 metadata:
-  version: "1.1"
+  version: "1.2"
   last_updated: "2026-12-29"
   description: "Detailed, exhaustive Writing Style Ontology covering POV, tense, psychic distance, interiority, register/split-register, tone, diction, syntax, sensory modalities, dialogue, subtext, monologue forms, figurative language, motifs, reliability, modulation, and anti-patterns."
   concept_count: 21
