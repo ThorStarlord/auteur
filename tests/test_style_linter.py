@@ -164,3 +164,14 @@ def test_cli_ontology_lint_style_handler(tmp_path) -> None:
     )
     assert handle_ontology_lint_style(args_bad) == 1
 
+
+def test_filter_word_overload_and_crutch_word_repetition() -> None:
+    filtered = "I saw the light. I felt the cold. I heard the hum. I noticed the crack."
+    findings = lint_scene_style(filtered, medium="visual_novel")
+    assert any(f.rule_id == "filter_word_overload" for f in findings)
+
+    repeated = "Shadows curl. Shadows bend. Shadows whisper. Shadows linger. Shadows press. Shadows wait."
+    findings_rep = lint_scene_style(repeated, medium="visual_novel")
+    assert any(f.rule_id == "crutch_word_repetition" for f in findings_rep)
+
+

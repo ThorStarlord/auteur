@@ -118,6 +118,14 @@ def register_expression_subcommands(sub):
     p.add_argument("chapter")
     p.add_argument("--project", type=Path, required=True)
     p.add_argument("--scene", action="append", default=[], help="Override selected Scene as scene_id=prose_vNNN.")
+    p = expression_sub.add_parser("style-check", help="Run deterministic Layer 4 writing style checks on a draft file.")
+    p.add_argument("path", type=Path)
+    p.add_argument("--medium", default="visual_novel")
+    p.add_argument("--micro-pace", default="very_slow")
+    p.add_argument("--baseline", action="store_true")
+    p.add_argument("--crossing", action="store_true")
+    p.add_argument("--split-register", action="store_true")
+    p.add_argument("--json", action="store_true")
     p.add_argument("--accepted-prose", action="store_true", help="Use the exact prose accepted by the Chapter owner; do not infer Scene boundaries.")
     p = expression_sub.add_parser("inspect-chapter", help="Inspect a Chapter Expression assembly.")
     p.add_argument("chapter_expression")
@@ -625,6 +633,31 @@ def dispatch_expression(args) -> int:
                 return 0
             print(serialize_export_book(book_store, args.book_expression, args.output))
             return 0
+        if args.expression_command == "style-check":
+            from dataclasses import asdict
+            import json
+            from auteur.expression.style_check import check_expression_style
+
+            if not args.path.is_file():
+                _err(f"File not found: {args.path}")
+                return 1
+            findings = check_expression_style(
+                args.path.read_text(encoding="utf-8"),
+                medium=args.medium,
+                micro_pace=args.micro_pace,
+                is_baseline_bonding=args.baseline,
+                is_crossing_beat=args.crossing,
+                split_register=args.split_register,
+            )
+            if args.json:
+                print(json.dumps([asdict(f) for f in findings], indent=2))
+            elif not findings:
+                print("Expression style check passed: 0 findings")
+            else:
+                for f in findings:
+                    loc = f"line {f.line_number}" if f.line_number is not None else "scene"
+                    print(f"[{f.severity}] {f.rule_id} ({loc}): {f.message}")
+            return 0 if not findings else 1
         store = ExpressionStore(args.project)
         if args.expression_command == "inspect":
             metadata = store.inspect(args.candidate)

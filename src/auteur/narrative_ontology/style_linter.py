@@ -43,6 +43,11 @@ _EXIT_OFFRAMP_RE = re.compile(
     r")\b",
     re.IGNORECASE,
 )
+_FILTER_WORD_RE = re.compile(
+    r"\bI\s+(?:saw|felt|heard|noticed|realized|watched|seemed|appeared)\b",
+    re.IGNORECASE,
+)
+_CONTENT_WORD_RE = re.compile(r"\b[a-zA-Z]{6,}\b")
 
 
 @dataclass(frozen=True)
@@ -202,6 +207,41 @@ def lint_scene_style(
                 ),
                 line_number=None,
                 excerpt="",
+                chapter_index=chapter_index,
+            )
+        )
+
+    # Rule: filter_word_overload (StyleAntiPattern)
+    filter_matches = _FILTER_WORD_RE.findall(text)
+    if len(filter_matches) >= 4:
+        findings.append(
+            StyleLintFinding(
+                rule_id="filter_word_overload",
+                severity="warning",
+                message=f"Filter-word overload detected ({len(filter_matches)} occurrences of I saw/felt/heard/etc.)",
+                line_number=None,
+                excerpt=", ".join(filter_matches[:4]),
+                chapter_index=chapter_index,
+            )
+        )
+
+    # Rule: crutch_word_repetition (StyleAntiPattern)
+    word_counts: dict[str, int] = {}
+    for word in _CONTENT_WORD_RE.findall(text.lower()):
+        if word in ("claire", "before", "through", "against", "without", "behind", "already", "around", "across", "nothing"):
+            continue
+        word_counts[word] = word_counts.get(word, 0) + 1
+    repeated = [(w, c) for w, c in word_counts.items() if c >= 6]
+    if repeated:
+        repeated.sort(key=lambda item: (-item[1], item[0]))
+        top_word, top_count = repeated[0]
+        findings.append(
+            StyleLintFinding(
+                rule_id="crutch_word_repetition",
+                severity="warning",
+                message=f"Crutch word '{top_word}' repeats {top_count} times in a single scene",
+                line_number=None,
+                excerpt=f"{top_word} x{top_count}",
                 chapter_index=chapter_index,
             )
         )
