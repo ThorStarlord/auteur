@@ -1,0 +1,95 @@
+# Wish-Fulfillment Engine & Trope Map
+# Advisory Layer 0/2 map linking distinct wish-fulfillment engines to their
+# fitting tropes, escalation directions, tradeoffs, and mix-and-match combos.
+# Kept separate from base_ontology.yaml so it stays easy to extend and revise.
+
+engines:
+  visible_mastery_system:
+    name: Visible Mastery / System (LitRPG)
+    core_reward: Every small effort shows a clear, permanent win on screen.
+    escalation_direction: incremental_upward
+    fitting_tropes:
+      - StatusPageReward
+      - TypedTraitSystem
+      - TimeVsEssenceEdit
+      - CostScalingUnlock
+    key_risk: Can feel like dry accounting if Status Pages are not tied to emotional scenes.
+
+  status_conquest_netori:
+    name: Status Conquest (Netori / Faction Flip)
+    core_reward: Winning over proud, high-guard elites who rejected everyone else.
+    escalation_direction: upward_status_and_guard
+    fitting_tropes:
+      - CostScalingUnlock
+      - ScopedOverridePayoff
+      - SplitRegister
+    key_risk: Turns flat if targets flip too easily or lose their distinct pride.
+
+  protective_gentle_femdom:
+    name: Protective Gentle-Femdom (Inverted Care)
+    core_reward: Being genuinely shielded, prized, and lifted by someone powerful and capable.
+    escalation_direction: downward_status_contrast
+    fitting_tropes:
+      - low_tension_still_moves
+      - cozy_sanctuary_anchor
+      - noble_protective_acts
+    key_risk: Breaks the fantasy if she extracts sacrifices instead of giving safety.
+
+  cozy_sanctuary_slow_life:
+    name: Cozy Sanctuary / Slow Life
+    core_reward: Building a warm, safe, respected home away from harsh politics.
+    escalation_direction: outward_haven_growth
+    fitting_tropes:
+      - low_tension_still_moves
+      - domestic_rituals
+      - found_family
+    key_risk: Drifts into passive filler without subtle friction and character reveals.
+
+  asymmetric_knowledge_hidden_master:
+    name: Asymmetric Knowledge / Hidden Master
+    core_reward: Everyone underestimates the MC while he quietly holds all the cards.
+    escalation_direction: reveal_driven
+    fitting_tropes:
+      - KnowledgeDelta
+      - SubtextDensity
+      - dramatic_irony
+    key_risk: Loses tension if rivals remain clueless for too long.
+
+  one_shot_apex_override:
+    name: One-Shot Apex Override (Enemies-to-Lovers)
+    core_reward: Saving across an entire arc to force-break one impossible wall.
+    escalation_direction: long_charge_single_spike
+    fitting_tropes:
+      - ScopedOverridePayoff
+      - CostScalingUnlock
+      - agency_exit_window_visibility
+    key_risk: Cheapens the rest of the cast if reused as a default button.
+
+combos:
+  velvet_ledger:
+    description: Tactile netori + visible system + inverted gentle-femdom + one apex override with cozy anchors.
+    engines:
+      - visible_mastery_system
+      - status_conquest_netori
+      - protective_gentle_femdom
+      - one_shot_apex_override
+      - cozy_sanctuary_slow_life
+  slow_burn_guildmaster:
+    description: Calm, low-stress progression with quiet leverage and warm sanctuary growth.
+    engines:
+      - visible_mastery_system
+      - cozy_sanctuary_slow_life
+      - asymmetric_knowledge_hidden_master
+  high_drama_court_intrigue:
+    description: Sharp, glossy, high-contrast politics culminating in a single apex flip.
+    engines:
+      - status_conquest_netori
+      - asymmetric_knowledge_hidden_master
+      - one_shot_apex_override
+
+metadata:
+  version: "1.0"
+  last_updated: "2026-12-30"
+  description: "Living advisory map of wish-fulfillment engines, fitting tropes, and mix-and-match combos."
+  engine_count: 6
+  status: "advisory extension map; updatable as new wish-fulfillment engines are explored"
