@@ -3,16 +3,20 @@
 # Auteur intentionally vendors a curated, pinned subset of the Sensemaking
 # Skills framework (owner decision 2026-08-14). This manifest makes that
 # relationship explicit and governable. It is machine-read by
-# scripts/verify-vendored-contract.py (drift detection wired into
+# scripts/verify_vendored_contract.py (drift detection wired into
 # scripts/check.py).
 #
 # `source.revision` is the canonical upstream COMPARISON baseline. Auteur is
-# still a curated subset and may retain explicitly documented legacy
-# deviations; the pin does not claim that every included file byte-matches
-# upstream.
-schema_version: 1
+# still a curated subset and retains explicitly documented legacy deviations;
+# the pin is an evidence anchor, not a byte-identity claim. `content` is the
+# complete declared file inventory. Each entry records the path's measured
+# content relation to the pin and a SHA-256 digest of the normalized local
+# content (one UTF-8 BOM stripped, CRLF normalized to LF), so a content change
+# is a visible contract change on Windows and Linux.
+schema_version: 2
 contract_name: vendored-sensemaking-subset
 status: intentional_curated_subset
+verifier: scripts/verify_vendored_contract.py
 
 source:
   repository: sensemaking-skills (upstream framework)
@@ -20,6 +24,14 @@ source:
   revision_note: "First canonical pinned comparison baseline, established by the intentional vendoring reconciliation on 2026-08-15. The baseline identifies the upstream state against which future curated updates are evaluated; retained legacy deviations are explicit below and are not claimed to byte-match upstream."
   baseline_status: canonical_pinned
   recorded_at: "2026-08-15"
+  comparison:
+    compared_at: "2026-12-06"
+    method: "Per-path normalized content comparison of Auteur's declared inventory against <revision>:<path> in the upstream repository. Relation is measured content relation to the anchor, not a disposition or approval."
+    normalization: "Strip one UTF-8 BOM; normalize CRLF to LF. The same normalization is used for the recorded sha256 digests, so Windows and Linux checkouts agree."
+    upstream_head: 6a0a5c688d8fca34c8fcbc94d85e3308e09d3bea
+    commits_behind: 3681
+    upstream_version_at_pin: "0.2.2"
+    upstream_version_at_comparison: "1.0.0rc5.dev0"
 
 historical_provenance:
   previous_revision: UNRECORDED
@@ -76,12 +88,96 @@ included:
     - docs/PRD-V1-Sensemaking.md
     - docs/mode-coverage.yaml
 
+# Complete declared file inventory. relation is the measured content relation
+# of this path to source.revision, not a disposition:
+#   identical_to_pin  normalized content equals the pinned upstream path
+#   differs_from_pin  the path exists at the pin but content differs
+#   absent_from_pin   the path does not exist at the pin under this identity
+content:
+  skills/repo-sensemaker/agents/openai.yaml: {relation: differs_from_pin, sha256: e939d5548c2fafb5399c9f424a0755511f504445d39f0d528799810efa925153}
+  skills/repo-sensemaker/references/evidence-rules.md: {relation: differs_from_pin, sha256: f0bb0fcebf7f29e3f06f51520e7784f04fb7e56f38e5b499169f1429003170e3}
+  skills/repo-sensemaker/references/repo-analysis-template.md: {relation: differs_from_pin, sha256: 877825d32cef283288334d6511612682fe319c1578772d11342c2faf9313bffe}
+  skills/repo-sensemaker/references/weakness-types.md: {relation: differs_from_pin, sha256: 76f2e7ccd3593bd86259644243b64159935a1161e618b19373d4cef746ac4ac0}
+  skills/repo-sensemaker/SKILL.md: {relation: differs_from_pin, sha256: 9cd89b336e393ad852175c3f6bce487b99046a3a1415bc2253c61e22c9fb5e09}
+  skills/problem-framer/agents/openai.yaml: {relation: identical_to_pin, sha256: ebf31145b1544a0a9020fb3aa7135b85b09ab39ee810ff993b943249f5d45631}
+  skills/problem-framer/references/problem-frame-template.md: {relation: identical_to_pin, sha256: 0b62d4803559b533965689227a80f6d8bb9a98cafd804fed8597e0a617141165}
+  skills/problem-framer/SKILL.md: {relation: differs_from_pin, sha256: 28318cb71e454b1e9008e4593187235688ebd39d271be99ac5d5174d3ed4620c}
+  skills/unknowns-mapper/agents/openai.yaml: {relation: identical_to_pin, sha256: 656baabc6a9f9eb44c58e378a738b1c81d4810820c8a9e64948b7f6ef35bad0f}
+  skills/unknowns-mapper/references/unknowns-map-template.md: {relation: identical_to_pin, sha256: 6267416262f83269556902332a22eac2de8b9c14315a83dc6264fd54a10ea655}
+  skills/unknowns-mapper/SKILL.md: {relation: differs_from_pin, sha256: 3d3843b59c5f20692dda9f7e3dd924a07e6779776761c015aad2842974b5161e}
+  skills/prompt-handoff/agents/openai.yaml: {relation: absent_from_pin, sha256: 89aeff6ef5b4c71d1f58342fbe93c2818c3e8f8e5d40192436da805a3a06cd38}
+  skills/prompt-handoff/references/prompt-handoff-template.md: {relation: absent_from_pin, sha256: 6ace0c6e84bab3e1e595fae89cdddb54e32f18b631099850a9f3e06a1d0a43da}
+  skills/prompt-handoff/SKILL.md: {relation: absent_from_pin, sha256: 0c51e2fc5f25aaf67ff997262e1f671ca5ac25bb279714ef9f199136c6379c05}
+  skills/setup-sensemaking-skills/agents/openai.yaml: {relation: identical_to_pin, sha256: 3d18fdcd5a996622a92842e7a804300030b1d77e0abc82dfa771caf53451ea2e}
+  skills/setup-sensemaking-skills/references/agent-block-template.md: {relation: differs_from_pin, sha256: d94ead81800ec6820f617d57fb9d071cb24261dabfd9f9da33a671c51fb57b10}
+  skills/setup-sensemaking-skills/references/sensemaking-config-template.md: {relation: differs_from_pin, sha256: 381782acebc75bf1cc5c0cdd9cfcc2b2677a039248c5956d8febd7497753b7ee}
+  skills/setup-sensemaking-skills/references/workflow-modes-template.md: {relation: identical_to_pin, sha256: 55c4066c54bbcdd353a8f75d22f711ad42c257c6791019fb8da8791ace667d37}
+  skills/setup-sensemaking-skills/SKILL.md: {relation: differs_from_pin, sha256: 27f75b1927669f77021ac3433f2878220c25982d55286d5155eab71d0414ef2c}
+  skills/sensemaking-docs-reconciler/agents/openai.yaml: {relation: identical_to_pin, sha256: 95c8a3e6d5c5dd965ad0d9db2bacfdc02e92dff89bda3694f83f8ae68c611fc6}
+  skills/sensemaking-docs-reconciler/SKILL.md: {relation: differs_from_pin, sha256: 50cc70f74e77f96ccd526059eebcccd635d9e2c74790b1f19a1cf733d784a97e}
+  skills/skill-maintainer/references/improvement-plan-template.md: {relation: identical_to_pin, sha256: 5ff742591f452a2fca860aa6397b5fbc45af8bd93fdc8b1ce49f5b2f6f83afca}
+  skills/skill-maintainer/references/promotion-criteria.md: {relation: identical_to_pin, sha256: 7004e58f837af039987ce13bd0952953aca1bf59b34a65de5d967d5b703720a2}
+  skills/skill-maintainer/SKILL.md: {relation: identical_to_pin, sha256: fde5421eee41aa548b9dec944ad86beaebca4367e9eea158ef2fc27d2953a243}
+  skills/usage-researcher/agents/openai.yaml: {relation: identical_to_pin, sha256: f4044d6d1e5cba96279478e3fb26399092dddc4f13ef2667f232a1e49fe57648}
+  skills/usage-researcher/references/usage-research-report-template.md: {relation: identical_to_pin, sha256: 4f79e835a24f1aeb5ac1a648acdffc9f5afe20615f34d80ce9137ba1e0d380df}
+  skills/usage-researcher/SKILL.md: {relation: identical_to_pin, sha256: dcd6d6b1a450de749663ac8c76d6fdb13e7290c2e7d1b3e5667aac0a0c1fda10}
+  skills/workflow-orchestrator/agents/openai.yaml: {relation: absent_from_pin, sha256: ddab8a246c0a5cd5ac559f96c7eadc26891439b7becb994752b6ed26728e11e1}
+  skills/workflow-orchestrator/references/approval-gates.md: {relation: absent_from_pin, sha256: 4a69b0996af10076d3809b277934668f63e4fa6c3b9ae50d89daf7851a390f82}
+  skills/workflow-orchestrator/references/artifact-contracts.yaml: {relation: absent_from_pin, sha256: d59a4d0fde2eab224b2ab116517c9a9850c74af3fc62c92d234c7bcf72c3485a}
+  skills/workflow-orchestrator/references/execution-modes.md: {relation: absent_from_pin, sha256: 5e7eb9d047d61affb369ecf7c6326e3e90dd947ff56d90f49323f25c462f83e0}
+  skills/workflow-orchestrator/references/git-safety-policy.md: {relation: absent_from_pin, sha256: 9100aff0ed3ebf7d055996ca31e048a349673b006d56f544a6d5631e4e71926b}
+  skills/workflow-orchestrator/references/recovery-policy.md: {relation: absent_from_pin, sha256: b4db538b5669a0444b8eb21f5bad582a846465a18705cbc367ef56b48d151e75}
+  skills/workflow-orchestrator/references/run-log-template.md: {relation: absent_from_pin, sha256: b6d6ceffd1d16794f356f1edca8a86dc30453cb56d143b0211a9239a3a160fbb}
+  skills/workflow-orchestrator/references/skill-registry.yaml: {relation: absent_from_pin, sha256: 9f3a15ef6812ffb610d07d6b1e2c3fafec326a40d1bf6bf65f264a3fa9e10de9}
+  skills/workflow-orchestrator/references/usage-research-report-template.md: {relation: absent_from_pin, sha256: a52e2f057ba4577b6a101d6341a7146aea9f1c712593d42ebbf6d3df47595194}
+  skills/workflow-orchestrator/references/usage-research-scenarios.yaml: {relation: absent_from_pin, sha256: 38c9299946a9ce8a4dc9b703c34b3ca3f0a9c181fb551748f141989baa6cd274}
+  skills/workflow-orchestrator/references/validator-stack-policy.md: {relation: absent_from_pin, sha256: 832b1ebb26757a5544824f6a62b58872d90c267e0dacd7ca6757cfe9208a179d}
+  skills/workflow-orchestrator/references/workflow-orchestration-template.md: {relation: absent_from_pin, sha256: 29d7af574659577f32704be669d186185a35c50983236e9174ccc82282dfabc3}
+  skills/workflow-orchestrator/references/workflow-registry.yaml: {relation: absent_from_pin, sha256: 452d01cdd703915c66085e59c842f27a72f7b042acc006d5419852065ed4c27c}
+  skills/workflow-orchestrator/SKILL.md: {relation: absent_from_pin, sha256: ab138fd0c45051f4909ee21af9603eaebcd10d60f072555c0d8a6ac7ea224224}
+  skills/docs-aligner/references/domain-alignment-report-template.md: {relation: identical_to_pin, sha256: 44e6b9a39903ceb7f3cf19a38750f34b9fdd0df0e5f3f1b4b55505365073af18}
+  skills/docs-aligner/SKILL.md: {relation: identical_to_pin, sha256: 737a8f3659c00bc5b856947210ab16c2c09b03b3ba1657b9def63c60c6223801}
+  skills/to-issues/references/issue-list-template.md: {relation: identical_to_pin, sha256: 206ffe9ada89db2defd3b73c45b046be6be51326a544ab6067dd377c3b9f73c4}
+  skills/to-issues/SKILL.md: {relation: differs_from_pin, sha256: 9a8a03f365bb65062c6dc57f5a2645100618ea7fb73de89bc0ff721c8ed03176}
+  skills/to-prd/references/prd-template.md: {relation: identical_to_pin, sha256: 60bdaa0ef64300b7e2b3bc62eb93db0b38dca55fffb7009c72e1e0069c11f0ad}
+  skills/to-prd/SKILL.md: {relation: differs_from_pin, sha256: 95d3d3251dac3df4f936470d1cf8dd347fc8046eae77a2fe982dfc74cca10c9b}
+  skills/triage/references/agent-brief-template.md: {relation: absent_from_pin, sha256: c98c61fe097df7e3a9a5f543afc013588082b9ea453a680cf61a425a53e9b34a}
+  skills/triage/SKILL.md: {relation: absent_from_pin, sha256: 45c21355224d8e34787dfdaabc9b9217c54d736db4f8d74fb99988c186eff867}
+  skills/data-access-layer-auditor/SKILL.md: {relation: absent_from_pin, sha256: c6429fdaefbf73b0b63b5cf54cd21fca9527473656ad998c8598ca70eccc9301}
+  skills/tdd/SKILL.md: {relation: absent_from_pin, sha256: abcedaf23479f78cd3031df2ced030390c2f0dc70ade75c2392cfaf17d2ef8d9}
+  scripts/analyze-run-failures.py: {relation: identical_to_pin, sha256: c51e626466a89fc12153e2646415dc2a909d2eaae4808b87bde6d6ea1c3c4499}
+  scripts/orchestration-runner.py: {relation: absent_from_pin, sha256: adda8d867db094ab6a491695ef5d5e1ff933e9492cbecd269f5c4094f8bd9d1c}
+  scripts/package_skill.py: {relation: absent_from_pin, sha256: 140e831e531bd6f366daa31e8a8dfffa2dfbd0f2e03eedf29f2436b88fb776a5}
+  scripts/router.py: {relation: absent_from_pin, sha256: bb47a3faa12be8fdfab1b58129569f649612672522fe378a2355042fe2614740}
+  scripts/skill-execution-agent.py: {relation: absent_from_pin, sha256: 6229c2e31fc5ce759510a8da9fa4ce1b0c9ec32cfacb7dff5ff51c4ec45227de}
+  scripts/skill_execution_dispatcher.py: {relation: absent_from_pin, sha256: 9f3f4a062f03d2e0bf892e3ceaabbb5c090fd2f100662a773cd9e36d547e68fa}
+  scripts/test-validators.py: {relation: differs_from_pin, sha256: 79ded18bacf6ba7dd1a9d976a9a3c8d520bea9b2760904ca40a75cdd1e65b8c7}
+  scripts/validate-artifact.py: {relation: differs_from_pin, sha256: 45170170b170cc753b54a61b20f7bec96a7ced7f5466caa2ddd359368e9fb435}
+  scripts/validate-brief.py: {relation: differs_from_pin, sha256: 7e6110cb9b335185202a630c6feec0cd92a7a07545f97a0d51b975367c0930d7}
+  scripts/validate-mode-coverage.py: {relation: identical_to_pin, sha256: 6ac09df45d9b14e88949913929be8aaf960c8e8a9c072915e6013f21b436b5bd}
+  scripts/validate-output.py: {relation: differs_from_pin, sha256: b8b769bf27ae572ad1400c9219d27182970daf5ecbf86b6d39834833ed2fe435}
+  scripts/validate-plan.py: {relation: differs_from_pin, sha256: 9d05b7a336fd6f3bbd9a4564ccfed73b5ad103cb6a1bcbded4320b9bda0be8a5}
+  scripts/validate-prompt-handoff.py: {relation: differs_from_pin, sha256: 535b1ff07913770192bea1d72068cacbfa303ff4383f212b039c558a1092e456}
+  scripts/validate-repo.py: {relation: differs_from_pin, sha256: eb55b494759963df5bfe4f6a314a144f9d664f60ab6c608f651d892dc6191695}
+  scripts/validate-run-log.py: {relation: identical_to_pin, sha256: 85e8d60e2637c9ee6327975d4b733ef401d791c75bb1e6031bd314a48572ef30}
+  scripts/validate-skill-improvement-plan.py: {relation: identical_to_pin, sha256: 6878b11e06e29d802926f97a83862f66e87fbfcecff946b01c2fe53f68a65b88}
+  scripts/validate-unknowns-map.py: {relation: identical_to_pin, sha256: 7ca2a3f528950712dc99b75c16f3877b3597afbea53ca52cf3b3f942ff5358f6}
+  scripts/validate-usage-research-report.py: {relation: identical_to_pin, sha256: b24f58ab18ed2ce3ba7615760ed60bb2f21ade892c0a765ed67659218556b568}
+  scripts/validate-user-intent-amendment.py: {relation: differs_from_pin, sha256: 2982d85abea8bbe845e50d24eaeba82b003e8687fe5bb566a153321a8bc810b7}
+  scripts/validate-user-intent.py: {relation: differs_from_pin, sha256: c5eb2c913655f3b18b36dbdd8e877bf976be1dfabb414a8d3f2c1f3232245216}
+  scripts/workflow-execution-engine.py: {relation: absent_from_pin, sha256: b38d6e1da0acf08d839467f90bd741231e9dff538016af5b7a3c243861559627}
+  scripts/_validator_utils.py: {relation: differs_from_pin, sha256: ee1b3d9037697569162bd9eed7f985990dd0d9b1eafce9ccd02d17fbe12df9db}
+  docs/PRD-V1-Sensemaking.md: {relation: differs_from_pin, sha256: f76e6566d8cc8d9cfe2c39f474ec92e671c72cafa900dc651d0bf5c245fc7898}
+  docs/mode-coverage.yaml: {relation: differs_from_pin, sha256: 34128ff96de7eed51d7b0ffd3bb129ad64faa3408f7e7864f678e666203956ae}
+
 # Retained compatibility surface that does not exist under the same identity
 # at the canonical upstream baseline. These components are intentionally NOT
 # upgraded or removed in this bounded reconciliation because doing so would
 # require a larger dependency migration. Their presence is explicit rather
-# than being mistaken for upstream byte identity.
+# than being mistaken for upstream byte identity. The revalidation trigger
+# below is part of each disposition's maintenance rule.
 retained_legacy_deviations:
+  revalidation_trigger: "When source.revision moves or an upstream identity changes, re-check each retained deviation's disposition and note against the new baseline."
   skills:
     - path: skills/prompt-handoff
       disposition: RETAIN_PENDING_RECONCILIATION
@@ -101,19 +197,30 @@ retained_legacy_deviations:
   scripts:
     - path: scripts/orchestration-runner.py
       disposition: RETAIN_PENDING_RECONCILIATION
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
     - path: scripts/package_skill.py
       disposition: RETAIN_PENDING_RECONCILIATION
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
     - path: scripts/router.py
       disposition: RETAIN_PENDING_RECONCILIATION
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
     - path: scripts/skill-execution-agent.py
       disposition: RETAIN_PENDING_RECONCILIATION
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
     - path: scripts/skill_execution_dispatcher.py
       disposition: RETAIN_PENDING_RECONCILIATION
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
     - path: scripts/workflow-execution-engine.py
       disposition: RETAIN_PENDING_RECONCILIATION
-    - path: scripts/probe-repo.py
-      disposition: AUTEUR_RELEASE_QUALIFICATION_TOOL
-      note: "Added by Auteur for deterministic repository qualification metrics; it is intentionally tracked as current release machinery, not treated as an upstream Sensemaking component."
+      note: "Absent from the pinned baseline under this identity; retained pending responsibility-level reconciliation."
+
+# Auteur-owned paths intentionally outside the vendored contract. Recording
+# them here keeps their disposition from being mistaken for a vendored
+# component while still making the disposition explicit.
+auteur_owned_paths:
+  - path: scripts/probe-repo.py
+    disposition: AUTEUR_RELEASE_QUALIFICATION_TOOL
+    note: "Added by Auteur for deterministic repository qualification metrics; it is outside the vendored Sensemaking contract."
 
 # Current-era Sensemaking components NOT part of Auteur's curated subset. If
 # one of these appears, the drift check fails: adding current-era machinery is
@@ -125,15 +232,21 @@ excluded:
   - scripts/brief_skeleton.py
 
 known_characteristics:
-  - "The vendored validate-repo.py reports non-critical warnings: recursive workflow-orchestrator steps in fast-path-workflow and full-fog-workflow; unregistered artifacts ui_flows and screen_specs in ui-implementation-workflow. These are characteristics of the retained compatibility surface and the gate treats them as warnings (non-blocking)."
+  - "The vendored validate-repo.py reports exactly six non-critical warnings: recursive workflow-orchestrator steps in fast-path-workflow and full-fog-workflow; and four unregistered-artifact warnings in ui-implementation-workflow (ui_flows and screen_specs produced and consumed). These are characteristics of the retained compatibility surface and the gate treats them as warnings (non-blocking)."
+  - "The vendored workflow-orchestrator skill-registry.yaml is an inherited Sensemaking-era catalog: it declares 39 skill ids with requires_installed_skill: true, but that flag is not read by any Auteur code and only 12 of the 39 ids belong to this subset. It is not the authority for Auteur's supported skill set."
+  - "Root CONTRIBUTING.md is a 2026-05-era Sensemaking-derived file outside this contract. It is still titled 'Contributing to Sensemaking Skills' and describes the upstream Full Fog Path. It is not declared in content, excluded, or auteur_owned_paths; whether to govern, replace, or declare it Auteur-owned is an owner decision."
 
 update_policy:
   - "Manual and gated: every intentional update must select and record an exact upstream Sensemaking SHA in source.revision and reconcile the included/excluded inventory against it."
   - "The first canonical pinned baseline is 1458f9210c79336175878b8527ed7ecba1e0b6a3 (2026-08-15). The earlier mixed snapshot remains historically unrecoverable and must never be described as retrospectively pinned."
   - "A baseline pin is a comparison anchor, not a byte-identity claim. Any retained upstream-absent or intentionally modified compatibility surface must remain explicit in retained_legacy_deviations until reconciled."
+  - "Every declared path in content is a contract entry. Adding, removing, or editing a declared file requires updating content and recording the path's relation to the pin; the gate fails on an undeclared, missing, or changed file."
+  - "When source.revision moves or an upstream identity changes, re-check every retained deviation and record the new comparison metadata."
   - "scripts/sync_interface_skills.py covers a DIFFERENT source (interface-skills -> .agents/skills) and is NOT the update mechanism for this subset."
 
 validation_expectations:
   - "scripts/check.py validates this curated subset, not a complete current Sensemaking installation."
-  - "scripts/verify-vendored-contract.py enforces the included/excluded path contract."
+  - "scripts/verify_vendored_contract.py enforces the declared file inventory (presence, per-skill file-set completeness, normalized content digests), excluded-path absence, and retained-deviation consistency."
+  - "The verifier runs offline and cannot re-verify the upstream comparison; source.comparison and the per-path relations are dated evidence produced by the recorded method, not continuously checked claims."
+  - "Recorded digests prove that local content has not changed since recording; they do not prove upstream equivalence."
   - "Review/reconciliation evidence must separately verify the recorded upstream SHA and any claimed retirement or migration; path-level drift validation alone does not prove semantic equivalence."
