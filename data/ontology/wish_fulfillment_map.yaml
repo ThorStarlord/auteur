@@ -87,8 +87,13 @@ combos:
       - asymmetric_knowledge_hidden_master
       - one_shot_apex_override
 
+polarity_modes:
+  pure_wish_fulfillment: Gains only (+ momentum, low-stress reward, safe cozy stakes).
+  dramatic_wish_fulfillment: MC still wins, but every win carries real friction, pride, or cost (+ payoff paired with - tension).
+  wish_fulfillment_flavored_drama: Drama leads (loss, dread, erosion), with small earned relief/reward moments keeping the reader hooked.
+
 metadata:
-  version: "1.0"
+  version: "1.1"
   last_updated: "2026-12-30"
   description: "Living advisory map of wish-fulfillment engines, fitting tropes, and mix-and-match combos."
   engine_count: 6
