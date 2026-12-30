@@ -296,6 +296,10 @@ concepts:
         condition: Intensity varies so peaks land harder against quiet valleys
         error_message: Unrelenting peak intensity flattens emotional impact
         applies_to: [general]
+      - rule_id: low_tension_still_moves
+        condition: Even low-tension scenes carry subtle friction, reveal something about a character, and shift the relationship or state slightly
+        error_message: Low-tension scene reads as passive filler with no character reveal or movement
+        applies_to: [general]
 
   StyleAntiPattern:
     name: StyleAntiPattern
@@ -318,8 +322,8 @@ concepts:
         applies_to: [general]
 
 metadata:
-  version: "1.2"
-  last_updated: "2026-12-29"
+  version: "1.3"
+  last_updated: "2026-12-30"
   description: "Detailed, exhaustive Writing Style Ontology covering POV, tense, psychic distance, interiority, register/split-register, tone, diction, syntax, sensory modalities, dialogue, subtext, monologue forms, figurative language, motifs, reliability, modulation, and anti-patterns."
   concept_count: 21
   status: "advisory extension pack; does not mutate base_ontology.yaml"

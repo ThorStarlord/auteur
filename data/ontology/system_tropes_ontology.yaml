@@ -45,9 +45,38 @@ concepts:
         error_message: ScopedOverridePayoff expanded beyond its declared target, trivializing other routes
         applies_to: [general]
 
+  TypedTraitSystem:
+    name: TypedTraitSystem
+    definition: Universal Trait model where every Status Page entry is an editable Trait grouped by type (Affection, Knowledge/Memory, Physical/Ability, Mindset), and Guard reflects low connection rather than a disconnected stat.
+    category: system_trope
+    parent_concepts: []
+    relationships: []
+    validation_rules:
+      - rule_id: typed_traits_keep_categories_legible
+        condition: Status Page Traits stay grouped by clear categories so readers can distinguish affection, knowledge, physical abilities, and mindset at a glance
+        error_message: Uncategorized Trait list blurs distinct character properties on the Status Page
+        applies_to: [visual_novel, game, general]
+
+  TimeVsEssenceEdit:
+    name: TimeVsEssenceEdit
+    definition: Dual editing economy where earned Trait Slots assimilate or edit a Trait for free over time, while spending Essence executes the edit immediately.
+    category: system_trope
+    parent_concepts: []
+    relationships:
+      - source_concept: TimeVsEssenceEdit
+        target_concept: CostScalingUnlock
+        cardinality: one-to-one
+        description: Pairs free time-gated Trait Slots with paid instant Essence edits discounted by Connection Level
+        required: false
+    validation_rules:
+      - rule_id: time_vs_essence_keeps_both_paths_distinct
+        condition: Free time-gated Trait Slots and instant paid Essence edits remain distinct strategic choices
+        error_message: Time-gated Trait Slot and instant Essence edit collapsed into a single mechanic
+        applies_to: [visual_novel, game, general]
+
 metadata:
-  version: "1.0"
-  last_updated: "2026-12-29"
+  version: "1.1"
+  last_updated: "2026-12-30"
   description: "Optional advisory extension pack for LitRPG / RPG Maker / VN wish-fulfillment system tropes."
-  concept_count: 3
+  concept_count: 5
   status: "advisory extension pack; does not mutate base_ontology.yaml"
