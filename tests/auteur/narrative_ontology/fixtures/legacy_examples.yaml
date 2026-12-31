@@ -1,0 +1,41 @@
+metadata:
+  id: legacy_examples
+  version: "1"
+  schema_version: "0.1"
+  origin: Phase 8.7 illustrative associations for review
+profiles:
+  EstimateEvidence:
+    name: Evidence behind an estimate
+    organizing_interest: Compare warranted ability with what an observer knows.
+    includes:
+      - {ref: 'concept:Underestimation', role: phenomenon}
+      - {ref: 'concept:Fact', role: possible basis}
+      - {ref: 'concept:KnowledgeDelta', role: change in understanding}
+  RecognitionEvidence:
+    name: How an observer discovers the truth
+    organizing_interest: Explore how evidence reaches an observer.
+    includes:
+      - {ref: 'concept:Recognition', role: family}
+      - {ref: 'concept:Clue', role: possible evidence}
+      - {ref: 'concept:Revelation', role: possible disclosure}
+  RewardEvidence:
+    name: An anticipated reward
+    organizing_interest: Explore a promise of mastery and how it pays off.
+    includes:
+      - {ref: 'concept:WishFulfillment', role: intended experience}
+      - {ref: 'concept:Promise', role: expectation}
+      - {ref: 'concept:Payoff', role: possible delivery}
+      - {ref: 'profile:visible_mastery_system', role: advisory example}
+  PressureEvidence:
+    name: Pressure after discovery
+    organizing_interest: Explore a setup that makes disclosure consequential.
+    includes:
+      - {ref: 'concept:DramaticSituation', role: situation}
+      - {ref: 'concept:Setup', role: preparation}
+      - {ref: 'concept:Revelation', role: possible trigger}
+  EngineEvidence:
+    name: Sustaining discovery
+    organizing_interest: Compare a generative account with a legacy mode selection.
+    includes:
+      - {ref: 'concept:NarrativeEngine', role: generative organization}
+      - {ref: 'concept:EngineMode', role: legacy mode selection}

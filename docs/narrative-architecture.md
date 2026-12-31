@@ -163,6 +163,31 @@ transformation need not be an assessment candidate. A diagnostic hypothesis
 remains a possibility for examination. Selecting a view makes no project
 decision. Consumers can request another view from the same snapshot.
 
+### Legacy migration rehearsal
+
+Run `rehearse(Path("data/ontology"), revision=source_commit)` from
+`auteur.narrative_ontology.loader.migration` against an explicit directory.
+The caller supplies the revision label. File digests identify actual inputs.
+The adapter reads immediate YAML resources without writing to the checkout.
+Use `result.archive()` for a portable ZIP, then `result.verify(zip_bytes)`
+to compare captured inputs, report and draft against the in-memory baseline.
+Repeat the rehearsal on current files to detect drift since capture.
+
+Catalog keys, names and definitions carry over literally. Category, parent
+links, relationship objects and validation rules await semantic review.
+Required flags do not become narrative necessities. The wish map contributes
+advisory profiles only when all fitting tropes match catalog IDs exactly.
+The reward supplies organizing interest. Escalation and risk need review.
+Templates and recipes stay with their workflows. Unrecognized fields remain
+visible in the report. A disposition on a structured field covers its entire
+subtree, preserved in the source bytes.
+
+The archive contains a partial, structurally linked draft. Passing verification
+checks preservation only. No release, promotion or consumer switch follows.
+The separate test overlay associates five reference concepts with selected
+legacy material for exploration. These authored associations imply neither
+identity nor mandatory construction rules.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
