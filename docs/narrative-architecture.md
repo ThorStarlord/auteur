@@ -213,6 +213,37 @@ Original messages, cardinalities and requirement flags remain in the archive.
 Changed pilot records or incident edges require a fresh review. No automatic
 inheritance, validation enforcement or consumer cutover occurs.
 
+### Reviewing relationship adequacy
+
+Use `refine(reconstruct(rehearse(directory, revision=commit)))` from
+`loader.relationship_migration` for the optional 0.3 draft. Choose one draft
+per snapshot. The 0.2 adapter and legacy readers keep their existing outputs.
+The vocabulary adds six directed predicates between concepts. Each expects
+an explicit domain and conditions. No inverse, temporal or causal closure is
+computed.
+
+| Predicate | Question answered |
+| --- | --- |
+| bears_on | Which inquiry could this evidence inform, even misleadingly? |
+| received_by | Who could encounter or receive the material? |
+| presented_in | Which unit or medium could present the content? |
+| updates_access_to | Which proposition does a change in awareness or concealment concern? |
+| updates_awareness_of | Whose epistemic state could change? |
+| guides_progression_of | Which development does the selected mode guide? |
+
+The two epistemic questions distinguish a proposition from an observer.
+Configurations group compatible roles. Matching a pair does not establish
+that a third role was filled in a story. Delivery order concerns presentation
+when that practice is selected. A delayed payoff can span multiple entries.
+No claim infers that Vale revised his estimate merely because Mira found a clue.
+
+`assess(previous, candidate)` compares canonical collections. It checks the
+reviewed direction, role bindings and qualifiers, accounts for the original
+statement and compares all untouched content. The migration report records
+each decision, including retained descriptions. A passing result covers
+these preservation checks. Author priorities, audience effects and actual
+project applicability still need evidence outside L0.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |

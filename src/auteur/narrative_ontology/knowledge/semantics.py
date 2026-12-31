@@ -23,8 +23,18 @@ class Relation:
     qualifications: tuple[str, ...] = ("conditions",)
 
 
+_CONTEXTUAL = {
+    "bears_on": "The evidence informs an inquiry without guaranteeing a correct inference.",
+    "received_by": "The material reaches the recipient through discovery or delivery.",
+    "presented_in": "The content appears in the indicated presentation unit or medium.",
+    "updates_access_to": "An epistemic change concerns access to or belief about the proposition.",
+    "updates_awareness_of": "An epistemic change affects the specified observer.",
+    "guides_progression_of": "A chosen mode guides the progression of the target within a scope.",
+}
+
 VOCABULARY = MappingProxyType(
     {
+        **{name: Relation(text, _CONCEPT, _CONCEPT, ("domain", "conditions")) for name, text in _CONTEXTUAL.items()},
         "resolves": Relation("The subject settles an open issue represented by the object."),
         "invites": Relation(
             "The subject offers an occasion to experience the object.",
