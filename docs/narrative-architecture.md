@@ -73,6 +73,30 @@ authored order. Incoming and outgoing links represent direct declarations.
 Changing a returned record cannot modify the snapshot. A failed load leaves
 previous snapshots available to their callers.
 
+### L0 relationship review
+
+After loading, call `auteur.narrative_ontology.knowledge.semantics.validate(index)`.
+It returns ordered diagnostics keyed by claim reference. An empty tuple means
+the supported checks found no issue. Loading and exact relation queries are
+unchanged. Use `VOCABULARY` for definitions and endpoint families. Each entry
+reads from subject to object. No inverse, inheritance or transitive conclusions
+are generated.
+
+The initial vocabulary covers resolves, invites, enables, contributes_to,
+intensifies, undermines, preserves, exhausts, realizes and specializes.
+The spellings preserve and undermine are recognized for review. The source
+retains its original spelling. Unknown relations, incompatible endpoints,
+invalid specialization assertions and missing engine structure on positive
+realizations are errors in this vocabulary. Only necessary, unconditional
+concept specialization participates in cycle checks. Other feedback is allowed.
+
+Review findings flag opportunities to clarify qualifications or conflicting
+claims in matching contexts. For example, a recognition can resolve a mistaken
+estimate if the relevant observer updates the same assessment. Missing evidence
+about the update warrants review. A declaration that a configuration invites
+wish fulfillment cannot establish a reader's response. These checks neither
+select a creative aim nor decide applicability to a story.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
