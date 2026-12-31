@@ -188,6 +188,31 @@ The separate test overlay associates five reference concepts with selected
 legacy material for exploration. These authored associations imply neither
 identity nor mandatory construction rules.
 
+### Semantic migration pilot
+
+Pass the result of `rehearse` to
+`auteur.narrative_ontology.loader.semantic_migration.reconstruct`.
+Load the returned draft in place of the rehearsal draft, alongside the
+reference collection and optional example profiles. Both drafts use the
+same legacy keys. Existing loaders continue to consume the original files.
+
+The pilot separates a Fact from a change in someone's awareness, a Clue from
+the Beat that presents it, and Revelation from its possible consequences.
+Setup prepares an expectation, Promise gives it scope and Payoff delivers
+against it. Setup's one-to-one and Payoff's many-to-many declarations remain
+source conventions. EngineMode records a chosen pattern of progression.
+It does not establish that a working narrative engine exists.
+
+The report traces authored definitions, categories, parent links, relationships
+and rules to interpretations. Descriptive links retain roles for which the
+relation vocabulary has no exact predicate. Incoming links from outside the
+pilot remain contextual descriptions. Their source concepts are otherwise
+unchanged. Rule scope lists name alternatives. Assessment prompts are advisory,
+including the workflow reminder to review dependencies after a Fact changes.
+Original messages, cardinalities and requirement flags remain in the archive.
+Changed pilot records or incident edges require a fresh review. No automatic
+inheritance, validation enforcement or consumer cutover occurs.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
