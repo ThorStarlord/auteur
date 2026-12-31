@@ -1,0 +1,70 @@
+{
+  "catalogs": {
+    "author_brief_template.yaml": "06037343721aa7697c415f1341b65f3d1ada30aaba0782002c7955c3e3d411d8",
+    "base_ontology.yaml": "0c14a64359df179eefd4dfb4995c18b50287e5a3c6a71ec32668e0b89d5d87bf",
+    "gentlefemdom_ontology.yaml": "727c335d059cea30e7462f008737f1cf1a644ce49c596efe96cd6e04fb1cb078",
+    "intimate_scene_ontology.yaml": "3890db1f5a8104f5a01fbb6d0333a5b6c3327993098ee2686badb55123e0045b",
+    "medium_ontology.yaml": "be6e6c4df78c4a0cbfd92a32e5ec2fa078018fb00ea2dfe0c740bf95ae29f117",
+    "mystery_ontology.yaml": "1c3f0fad20b0c6238ae82caf8481b758122998ce543478ca69f574a8fa4b8917",
+    "narrative_modes_ontology.yaml": "c54bafbe1b5315412f9946cc5fd59b3d16710c28ae4d3d85c27201ee6b7e2463",
+    "netorare_ontology.yaml": "424fc9b32b8fcb56f575f908a38f3e0e8b8ac1aa0e60e8eb342f2ae059f36126",
+    "ntr_variants_ontology.yaml": "2efef7d2521c21845436801d1e79a8bb207d668ce876959a0443b1cb8d5b0fd3",
+    "scene_card_template.yaml": "f50762e91b2618749359af802f292ab530dd90d312434ae63533b3363815e2fc",
+    "story_packs.yaml": "7f531e5dbf6160047e0ca63496b98ae7326d580cdabe316bf2e167a7bcb70947",
+    "story_structures.yaml": "76c29c125e2b78258b2d3256b44001d17272bd965d54a16f9dc5afd9c61425ef",
+    "system_tropes_ontology.yaml": "deb0bf7bc0a5ef02b57fef99c1a48f5cddd87e47f253416c380285db47f794b1",
+    "wish_fulfillment_map.yaml": "b7dce153a77cf944875c09dfc8ba36d6a4bc9bb88e2dfd188c03771ab34223af",
+    "writing_style_ontology.yaml": "184e97e0ee64083708ec5ea599104f4a810b9eb06c6ffc2d72f512ef032d8157"
+  },
+  "packs": {
+    "fantasy@0.1.0": "76f0d3d5413d056a44eb354fecaeff476b7c63654bb83e74d9e3003bf5544c01",
+    "fantasy@0.2.0": "f75264294cd4b4e428000179f02e4d2b77257fe417b3f8b182bb224887a94c14",
+    "horror@0.1.0": "d9f79d81b17ffa2e54e927d39b134722dafac4a5a73526fc1a1c90b6664deb1b",
+    "horror@0.2.0": "cc43433c6b4eb5a23b86a26f1dbb05924064966a078cc4313b9895584c2a6e9c",
+    "mystery@0.1.0": "d662952a3e15f882a88179ac79728bf76bcd52174dfd2f6f31df36a14693988e",
+    "mystery@0.2.0": "2c705e2026ebea9076176b278a8f0901cad7650d7d03659ba16230b9b65ecfcc",
+    "romance@0.1.0": "55b19c8d96192d6ef8e0f83bdcf26d53fe73fe4e0ec4e9c6be396ecdb8b89852",
+    "romance@0.2.0": "bcd05c4683c68a6137fe4a3b25aa6b0760cdf9a0fe1e761a62350624697d63b7",
+    "superhero@0.1.0": "67f429f64de5de3fae6dba2f26ecd7c33e7bed6c02f53a96cfcda4cc346d8ae6",
+    "superhero@0.2.0": "172d45a5923d7682eeca30ff41766b15d2f79d12cee5ea21e0f0595cdcb5311d"
+  },
+  "registries": {
+    "gentlefemdom": {
+      "Authority Arc": "f0ef840eb5abf4e56fc2457bae515ab7ba754f0bb335e0290055d592df9f8774",
+      "Surrender Beat": "94897f93451f8aaf507b811b1220d0b53233fd43e3cf06ddb3a838dd82ecf12b",
+      "Trust Checkpoint": "b6015899d876c40dabe50eabf3e5779439ecff0e2cafa4cc6815c65f9b7a2414"
+    },
+    "mystery": {
+      "Clue": "e7393fd8cd227f56eb0a3b1ca9e01e9094c9a408e309a3a2117e0a85a51782bd",
+      "Investigation Arc": "ae70f91d68278003fd07f478a3a427d93c17bd6d53321c89f89b74d0fba8e841",
+      "Red Herring": "08db8b5ee5e285078571c7cb56cfee093ecff6e8675cdaee712c86bbd8cbd0f7"
+    },
+    "netorare": {
+      "Consent Boundary": "185de0d350a751ffb5f15821ae5660d437a797f3709605031377b1a567127336",
+      "Cuckoldry Arc": "473ef537f6077e3b0e97c1b11d983fe48578dce6a4f3e1ca7231500319b0f4e8",
+      "Humiliation Progression": "1d54cf8cb17c7a6eb0942f528b97ed8154e1882ab9f045ae7d870cbb02c5e29c"
+    }
+  },
+  "typed_ids": [
+    "Arc",
+    "Beat",
+    "Character",
+    "Conflict",
+    "ConsentBoundary",
+    "CuckoldryArc",
+    "DesireManipulation",
+    "DominanceExpression",
+    "Goal",
+    "HumiliationProgression",
+    "IntimacyProgression",
+    "Payoff",
+    "PowerDynamicArc",
+    "RedHerring",
+    "Relationship",
+    "Revelation",
+    "Reversal",
+    "Setup",
+    "Symbol",
+    "Theme"
+  ]
+}
