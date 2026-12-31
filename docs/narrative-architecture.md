@@ -97,6 +97,39 @@ about the update warrants review. A declaration that a configuration invites
 wish fulfillment cannot establish a reader's response. These checks neither
 select a creative aim nor decide applicability to a story.
 
+### Canonical knowledge retrieval
+
+Build a query from a loaded snapshot. Exact references come from the index.
+Use `index.terms` and `index.senses` to inspect alternatives before selecting
+a sense. No query chooses a sense or evaluates a story.
+
+```python
+from auteur.narrative_ontology.knowledge.query import Query
+
+query = Query(index)
+corrections = query.relationships(subject="concept:EpistemicRecognition",
+                                  relation="resolves", target="concept:Underestimation")
+effects = query.relationships(subject="concept:DramaticSituation",
+                              target="concept:WishFulfillment")
+engines = query.realizations("concept:NarrativeEngine")
+revision = query.entry("concept:Recognition", purpose="assessment", depth=2, budget=12)
+```
+
+Relationship filters intersect. Results retain the authored claim, endpoints,
+optional mechanism, provenance and semantic diagnostics. Search accepts registered
+aliases and returns the canonical predicate alongside the original spelling.
+Claims with semantic errors remain available through the raw index and entry
+browser. A possible, conditional or negative claim never establishes an outcome.
+Realizations return configurations with direct declarations or affirmative
+realization claims, keeping both forms of evidence distinct.
+
+Entry retrieval follows declared references in both directions. Purpose selects
+first-hop neighbors (all, relationships, construction, assessment or profiles).
+Later hops provide linked context. The root is free. The budget counts unique
+neighbors. Each result includes a deterministic shortest path with link direction.
+Separate flags indicate omitted neighbors due to depth or budget. Paths describe
+how to find material and carry no inference or creative authority.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
