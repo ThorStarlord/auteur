@@ -1,0 +1,588 @@
+metadata:
+  id: reference
+  schema_version: '0.1'
+  version: 0.1.0
+  origin: Auteur Phase 7.8 reference experiment, revised for 7.10
+concepts:
+  Underestimation:
+    name: Underestimation
+    kind: relation
+    definition: An attributed level falls below a warranted reference on a comparable
+      dimension.
+    constitution: Identify estimator, subject, dimension, attributed level, reference,
+      situation and time. State whose reference it is.
+    distinction: An estimate can be reasonable on the evidence available to Vale and
+      still be low relative to demonstrated capacity.
+    example: Vale rates Iven as a novice at repair while Iven can already perform
+      master repairs.
+    counterexample: Vale privately knows the truth but calls Iven a novice to protect
+      him. The public claim alone cannot establish his belief.
+    terminology:
+      related:
+      - underrating
+      - misjudgment
+      variant:
+      - being underestimated
+    slots:
+    - estimator
+    - subject
+    - dimension
+    - attributed
+    - reference
+    - basis
+    - time
+  Recognition:
+    name: Recognition
+    kind: family
+    definition: Related senses of identifying, understanding, appreciating or acknowledging.
+    constitution: Select the sense relevant to the inference. Multiple senses can
+      apply to one occurrence.
+    distinction: Disclosure makes information available. A recipient can still misunderstand
+      it. Discovery can also follow from reinterpreting old evidence. Family membership
+      grants no inference between senses.
+    example: Vale infers who repaired the ring, admires the technique and keeps silent.
+    counterexample: A published list of names alone does not establish that Vale understood
+      the solution.
+    senses:
+    - concept:Identification
+    - concept:EpistemicRecognition
+    - concept:AppreciativeRecognition
+    - concept:SocialAcknowledgment
+    - concept:InstitutionalRecognition
+    terminology:
+      ambiguous:
+      - recognition
+      - acknowledgment
+  WishFulfillment:
+    name: Wish fulfillment
+    kind: experience
+    definition: Imaginative enjoyment of a desirable possibility as realized, sustained
+      or available to inhabit.
+    constitution: Identify the experiencing perspective, valued possibility and form
+      of imaginative access. Distinguish an invitation from an observed response.
+    distinction: A character attaining a goal need not invite the audience to enjoy
+      that attainment. The pleasure may recur throughout a work.
+    example: A reader enjoys Iven repairing an impossible fault without missing dinner.
+    counterexample: Iven gets the prestigious appointment he wants while a reader
+      experiences only dread at the loss of his freedom.
+    aliases:
+    - Wish fulfilment
+    terminology:
+      related:
+      - power fantasy
+      - escapism
+    slots:
+    - perspective
+    - possibility
+    - access
+  DramaticSituation:
+    name: Dramatic situation
+    kind: configuration
+    definition: A significant condition is exposed to pressure with consequential
+      possibilities for development.
+    constitution: Identify what matters, to whom, the source of pressure and how something
+      valued can change.
+    distinction: No antagonist, explicit dilemma or measured audience anxiety is necessary.
+    example: If Iven refuses the emergency shift, Mira must give up another Sunday
+      at home.
+    counterexample: The academy posts a menacing notice that everyone knows has no
+      consequences for anything they value.
+    terminology:
+      ambiguous:
+      - drama
+      related:
+      - conflict
+      - tension
+    slots:
+    - stake
+    - perspective
+    - pressure
+    - consequences
+  NarrativeEngine:
+    name: Narrative engine
+    kind: functional organization
+    definition: An organized capacity to sustain relevant development within a specified
+      scope.
+    constitution: Identify a generative basis, how it yields developments, what makes
+      them relevant and how generation can continue across the intended scope.
+    distinction: Recurrence is one means. A finite chain of changing implications
+      can sustain an arc. Governance is assigned separately.
+    example: Each reconstruction changes which earlier repairs Vale investigates and
+      what he thinks magic can do.
+    counterexample: One startling discovery with no further relevant implications
+      is insufficient as the proposed book engine.
+    terminology:
+      related:
+      - story engine
+      - plot engine
+    slots:
+    - basis
+    - relevance
+    - continuation
+    - scope
+  Identification:
+    name: Identification
+    definition: Establishing who or what something is.
+  EpistemicRecognition:
+    name: Epistemic recognition
+    definition: Coming to understand a previously unknown or misunderstood fact.
+    slots:
+    - observer
+    - subject
+    - dimension
+    - before
+    - after
+    - time
+  AppreciativeRecognition:
+    name: Appreciative recognition
+    definition: Perceiving the worth or significance of something.
+  SocialAcknowledgment:
+    name: Social acknowledgment
+    definition: Communicating that someone or their contribution deserves credit.
+  InstitutionalRecognition:
+    name: Institutional recognition
+    definition: An authorized body acknowledges or confers formal standing.
+  Agent:
+    name: Agent
+    definition: A participant capable of acting.
+  Capability:
+    name: Capability
+    definition: A capacity to accomplish something under specified conditions.
+  Evidence:
+    name: Evidence
+    definition: Information bearing on the adequacy of a particular inference.
+  Value:
+    name: Value
+    definition: Something regarded as significant from a perspective.
+claims:
+  correction:
+    subject: concept:EpistemicRecognition
+    relation: resolves
+    object: concept:Underestimation
+    domain: fiction
+    modality: possible
+    conditions:
+    - The same live estimate is revised to the warranted level under a comparable
+      reference.
+    explanation: A revised attribution can close the original gap.
+    basis: construction hypothesis
+    via: configuration:CorrectiveDiscovery
+    object_binding: estimate
+    subject_binding: update
+  reward:
+    subject: configuration:IndependentDiscovery
+    relation: invites
+    object: concept:WishFulfillment
+    domain: presentation to reception
+    modality: possible
+    conditions:
+    - Independent appreciation is valued and the observer’s understanding is legible.
+    explanation: A reader can enjoy being understood without having to ask for praise.
+    basis: construction hypothesis
+    function: payoff for anticipated appreciation
+  exposure:
+    subject: concept:EpistemicRecognition
+    relation: enables
+    object: concept:DramaticSituation
+    domain: fiction
+    modality: possible
+    conditions:
+    - The informed observer can act in a way that exposes an existing value.
+    explanation: Vale can now ask for help. Refusal can leave Mira on duty.
+    basis: construction hypothesis
+    via: configuration:ResponsibilityChain
+    function: complication for ordinary life
+  error:
+    subject: concept:Underestimation
+    relation: contributes_to
+    object: concept:DramaticSituation
+    domain: fiction
+    modality: possible
+    conditions:
+    - An assignment depends on the estimate.
+    explanation: A low estimate can leave a dangerous task with someone already overburdened.
+    basis: construction hypothesis
+  contrast:
+    subject: concept:DramaticSituation
+    relation: intensifies
+    object: concept:WishFulfillment
+    domain: reception
+    modality: possible
+    conditions:
+    - The pressure makes a desired freedom salient and the outcome still feels voluntary.
+    explanation: Saving Sunday dinner can mean more after we understand its cost.
+    basis: construction hypothesis
+  displacement:
+    subject: concept:DramaticSituation
+    relation: undermines
+    object: concept:WishFulfillment
+    domain: composition to reception
+    modality: possible
+    conditions:
+    - Uninterrupted demands crowd out the valued experience of unhurried mastery.
+    explanation: The audience may no longer get to inhabit the life the opening made
+      attractive.
+    basis: construction hypothesis
+  exhaustion:
+    subject: concept:EpistemicRecognition
+    relation: exhausts
+    object: configuration:DiscoveryChain
+    domain: composition
+    modality: possible
+    conditions:
+    - The discovery answers the last relevant question of this inquiry.
+    explanation: The same observer cannot discover the same unchanged fact again while
+      retaining that understanding.
+    basis: construction hypothesis
+    function: completion of an inquiry
+  continuation:
+    subject: configuration:EverydayMastery
+    relation: realizes
+    object: concept:NarrativeEngine
+    domain: composition
+    modality: possible
+    conditions:
+    - Applications continue to offer meaningful variation or valued recurrence.
+    explanation: Knowing the extent of the skill does not consume opportunities to
+      use it.
+    basis: construction hypothesis
+  credible_gap:
+    subject: concept:Underestimation
+    basis: conditional craft heuristic
+    assessment: Can we establish a low estimate at the relevant time?
+    diagnosis:
+      observation: Vale looks foolish.
+      hypothesis: He disregards decisive evidence.
+      alternative: He knows and lies to protect Iven.
+      discriminate: Compare his private assignments with his public remarks.
+    guidance: Give his error a limited, credible basis. Drop it if discovery alone
+      suffices.
+    candidate: configuration:RemovePriorEstimate
+    applicability:
+    - Correction of a misjudgment is intended.
+  meaningful_credit:
+    subject: concept:Recognition
+    basis: conditional craft heuristic
+    assessment: Can the audience tell what Vale understood and why his judgment matters?
+    diagnosis:
+      observation: Applause feels hollow.
+      hypothesis: Public credit never shows understanding.
+      alternative: The audience wants appreciation from Mira instead.
+      discriminate: Would a technically precise question from Vale preserve the pleasure?
+    guidance: Separate the moment of inference from the announcement.
+    candidate: configuration:RestrictDisclosure
+    applicability:
+    - Expert discovery is intended to reward anticipation.
+  valued_realization:
+    subject: concept:WishFulfillment
+    basis: conditional craft heuristic
+    assessment: Can the audience enjoy acting freely after recognition?
+    diagnosis:
+      observation: The reward feels like punishment.
+      hypothesis: Fame displaces discretion.
+      alternative: The work itself has become compulsory even in private.
+      discriminate: Keep the request and remove the audience. Does Iven regain meaningful
+        choice?
+    guidance: Distinguish privacy from control over obligations.
+    candidate: configuration:RestrictDisclosure
+    applicability:
+    - The promise is mastery without the pursuit of status.
+  pressure:
+    subject: concept:DramaticSituation
+    basis: conditional craft heuristic
+    assessment: Does a response actually change whose valued time is at risk?
+    diagnosis:
+      observation: The dilemma feels forced.
+      hypothesis: A viable substitute has been ignored.
+      alternative: The substitute needs training the audience has not seen.
+      discriminate: Trace who covers Sunday if Iven declines and why.
+    guidance: Make the alternative and its cost visible.
+    candidate: configuration:ShareTheMethod
+    applicability:
+    - Responsibility is meant to test freedom.
+  sustain:
+    subject: concept:NarrativeEngine
+    basis: conditional craft heuristic
+    assessment: What can still renew interest or change after the latest discovery?
+    diagnosis:
+      observation: Every new observer repeats Vale.
+      hypothesis: The knowledge gap is spent.
+      alternative: Recurring appreciation itself remains the desired pleasure.
+      discriminate: Compare what each observer changes or lets the audience enjoy.
+        Would ending here fulfill the promise?
+    guidance: Allow completion. If consequences matter, carry one into the next arc.
+    candidate: configuration:ShiftToConsequences
+    applicability:
+    - Further development is desired in this scope.
+  privacy:
+    subject: configuration:RestrictDisclosure
+    relation: preserve
+    object: concept:WishFulfillment
+    modality: possible
+    conditions:
+    - The desired experience is private appreciation and the observer still shows
+      understanding.
+    basis: construction hypothesis
+  lost_public_credit:
+    subject: configuration:RestrictDisclosure
+    relation: undermine
+    object: concept:WishFulfillment
+    modality: possible
+    conditions:
+    - Public vindication itself was the desired experience.
+    basis: construction hypothesis
+configurations:
+  IndependentDiscovery:
+    name: Independent discovery
+    about:
+    - concept:Recognition
+    - concept:EpistemicRecognition
+    - concept:WishFulfillment
+    roles:
+      observer: concept:Agent
+      performer: concept:Agent
+      trace: concept:Evidence
+      skill: concept:Capability
+    conditions:
+    - The trace can be attributed to the performer and interpreted by the observer.
+    operation:
+    - Leave evidence of a practical act.
+    - Let an observer reconstruct what the act required without solicited praise.
+    outcome: The observer understands the capability.
+    limit: Witnessing the repaired ring alone may establish neither attribution nor
+      insight.
+  CorrectiveDiscovery:
+    name: Corrective discovery
+    about:
+    - concept:Underestimation
+    - concept:Recognition
+    - concept:EpistemicRecognition
+    roles:
+      estimate: concept:Underestimation
+      update: concept:EpistemicRecognition
+    conditions:
+    - The assessment remains relevant at the time of discovery.
+    - The old attribution remains current just before the update. Compare the same
+      capability at a compatible time under one warranted standard.
+    operation:
+    - Compare old attribution with new evidence.
+    - Revise the estimate on the same dimension.
+    outcome: A revision can narrow, eliminate or overshoot the original shortfall.
+    limit: A later gain in skill does not prove the earlier estimate was low.
+    same:
+    - - estimate.estimator
+      - update.observer
+    - - estimate.subject
+      - update.subject
+    - - estimate.dimension
+      - update.dimension
+    transition:
+      before: estimate.attributed
+      after: update.after
+      reference: estimate.reference
+      compare: ordinal_shortfall
+  EverydayMastery:
+    name: Everyday mastery
+    about:
+    - concept:WishFulfillment
+    - concept:NarrativeEngine
+    roles:
+      performer: concept:Agent
+      skill: concept:Capability
+    conditions:
+    - A practical task makes the skill appreciable.
+    operation:
+    - Establish difficulty through competent work, before or after the solution.
+    - Show an economical intervention.
+    - Let its result reshape the next ordinary task.
+    outcome: An invitation to enjoy mastery on the performer’s own terms.
+    limit: If all comparison figures become inept, the contrast may lose force.
+    generativity:
+      scope: episodic sequence
+      fiction: New uses change what the household can do.
+      composition: Vary whether difficulty is apparent before or after the act.
+      experience: Renew delight through a different use or consequence.
+      exhaustion: No fresh implication or valued recurrence remains.
+      continuation: The next practical task renews an enjoyable use of mastery.
+    realizes: concept:NarrativeEngine
+  DiscoveryChain:
+    name: Discovery chain
+    about:
+    - concept:NarrativeEngine
+    - concept:Underestimation
+    - concept:Recognition
+    roles:
+      observer: concept:Agent
+      trace: concept:Evidence
+    conditions:
+    - Several consequential unknowns or implications remain.
+    operation:
+    - Interpret a trace.
+    - Revisit an earlier repair in light of the inference.
+    - Use the changed understanding to select the next question.
+    outcome: A finite investigation whose discoveries alter interpretation.
+    limit: Adding another astonished onlooker alone need not extend the chain.
+    uses:
+    - configuration:IndependentDiscovery
+    generativity:
+      scope: investigation arc
+      fiction: Changed beliefs direct the next inquiry.
+      composition: Revisit the same object under a new interpretation.
+      experience: Anticipate what Vale will see next.
+      exhaustion: No remaining question matters to this inquiry.
+      continuation: Revising one belief selects another consequential question.
+    realizes: concept:NarrativeEngine
+  ResponsibilityChain:
+    name: Responsibility chain
+    about:
+    - concept:NarrativeEngine
+    - concept:DramaticSituation
+    - concept:Recognition
+    - concept:WishFulfillment
+    roles:
+      performer: concept:Agent
+      affected: concept:Agent
+      freedom: concept:Value
+    conditions:
+    - Knowledge of a capability changes real options for allocating work.
+    operation:
+    - Make a request possible.
+    - Show who bears the cost of the response.
+    - Let the changed relationship shape the next request.
+    outcome: The consequences of freedom become available for investigation.
+    limit: If another volunteer would trivially cover every shift, explain why pressure
+      persists.
+    generativity:
+      scope: sibling arc
+      fiction: Responses redistribute burdens.
+      composition: Revisit Sunday dinner after each decision.
+      experience: Reconsider the value of an ordinary evening.
+      exhaustion: The allocation no longer exposes a relevant value to pressure.
+      continuation: Redistribution changes whose choices matter next.
+    realizes: concept:NarrativeEngine
+  RemovePriorEstimate:
+    name: Remove prior estimate
+    about:
+    - concept:Underestimation
+    - concept:Recognition
+    - concept:WishFulfillment
+    transformation:
+      from: Vale judges Iven incapable.
+      to: Vale has never evaluated him.
+    conditions:
+    - The valued return can come from discovery alone.
+    preserve: Independent discovery and the appreciation of mastery can survive.
+    recheck: Correction of Vale’s earlier judgment is lost. Revisit promised vindication.
+  RestrictDisclosure:
+    name: Restrict disclosure
+    about:
+    - concept:Recognition
+    - concept:WishFulfillment
+    - concept:DramaticSituation
+    transformation:
+      from: Vale credits Iven publicly.
+      to: Vale asks privately how the ring was repaired.
+    conditions:
+    - Public credit is dispensable and no other disclosure defeats secrecy.
+    preserve: Expert understanding can survive if the question demonstrates insight.
+    recheck: Public vindication disappears. Recruitment requires another information
+      path.
+  ShareTheMethod:
+    name: Share the method
+    about:
+    - concept:DramaticSituation
+    - concept:WishFulfillment
+    - concept:NarrativeEngine
+    transformation:
+      from: Iven must personally cover every emergency.
+      to: Mira chooses to test a teachable part of his method and helps redesign the
+        rota.
+    conditions:
+    - Transferability is established and Mira can refuse.
+    preserve: Voluntary help and ordinary life may coexist with real consequences.
+    recheck: Account for training costs, residual emergencies and Mira’s own aims.
+  ShiftToConsequences:
+    name: Shift to consequences
+    about:
+    - concept:Recognition
+    - concept:NarrativeEngine
+    - concept:DramaticSituation
+    transformation:
+      from: Uncertainty about Iven sustains the arc.
+      to: Recognition settles that question and changes what the academy can ask.
+    conditions:
+    - Consequences carry an independent interest at the intended scope.
+    preserve: Keep the discovery earned and let it stand.
+    recheck: Further discovery pleasure needs a fresh basis. Revisit the promise of
+      ease.
+profiles:
+  CompetenceWishFulfillment:
+    name: Competence wish fulfillment
+    organizing_interest: Enjoy capability on freely chosen terms.
+    includes:
+    - ref: concept:WishFulfillment
+      role: orientation
+    - ref: concept:Underestimation
+      role: optional preparation
+    - ref: concept:Recognition
+      role: possible reward
+    - ref: concept:DramaticSituation
+      role: possible intensifier
+    - ref: concept:NarrativeEngine
+      role: development
+    - ref: configuration:EverydayMastery
+      role: candidate engine
+    - ref: claim:reward
+      role: candidate promise
+    - ref: claim:displacement
+      role: risk
+  ProgressiveDiscovery:
+    name: Progressive discovery
+    organizing_interest: Let revised understanding select the next question.
+    includes:
+    - ref: concept:Recognition
+      role: family to disambiguate
+    - ref: concept:EpistemicRecognition
+      role: transition
+    - ref: concept:Underestimation
+      role: optional initial state
+    - ref: concept:NarrativeEngine
+      role: development
+    - ref: configuration:DiscoveryChain
+      role: candidate engine
+    - ref: claim:exhaustion
+      role: completion consideration
+  DramaticResponsibility:
+    name: Dramatic responsibility
+    organizing_interest: Investigate the costs of what a capable person chooses to
+      do.
+    includes:
+    - ref: concept:DramaticSituation
+      role: central concern
+    - ref: concept:Recognition
+      role: possible trigger
+    - ref: concept:WishFulfillment
+      role: local reward
+    - ref: concept:Underestimation
+      role: possible misallocation
+    - ref: concept:NarrativeEngine
+      role: development
+    - ref: configuration:ResponsibilityChain
+      role: candidate engine
+    - ref: claim:exposure
+      role: possible mechanism
+  RecognitionRevision:
+    name: Recognition revision
+    organizing_interest: Investigate and revise a discovery while preserving valued
+      contributions.
+    includes:
+    - ref: claim:credible_gap
+      role: conditional inquiry
+    - ref: claim:meaningful_credit
+      role: conditional inquiry
+    - ref: claim:valued_realization
+      role: conditional inquiry
+    - ref: claim:pressure
+      role: conditional inquiry
+    - ref: claim:sustain
+      role: conditional inquiry

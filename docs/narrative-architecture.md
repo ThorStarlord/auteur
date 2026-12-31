@@ -18,6 +18,35 @@ terminology as historical context.
 These layers describe kinds of knowledge. They are not a requirement that every
 project produce one artifact for every layer.
 
+### L0 canonical collections (opt-in, schema 0.1)
+
+A collection contains reusable meanings (concepts), qualified assertions
+(claims), arrangements or operations (configurations), and applied selections
+(profiles). A key identifies one record within a family. Typed references are
+case-sensitive. A sense link grants no inheritance. A profile membership
+describes relevance only. Adopting a creative end belongs to Identity.
+
+For example, Vale revising his estimate of Iven can resolve underestimation
+only for the relevant observer, subject, dimension and context. Recognition
+can invite wish fulfillment and create a dramatic situation simultaneously.
+A narrative engine needs a basis for continuing development within its scope.
+No structural check establishes actual audience response or author intent.
+
+Use `auteur.narrative_ontology.schema.canonical.parse_collection(text)` for
+duplicate-safe YAML and structural validation. Call `validate_links()` on
+a self-contained collection to check references, slots and claim bindings.
+Cross-collection resolution is deferred. Prose conditions and transition
+descriptors are data only. Export the structural contract with
+`Collection.model_json_schema()`. Semantic checks and duplicate input keys
+require the Python reader. Serialize with
+`model_dump(mode="json", by_alias=True, exclude_unset=True)` to preserve
+authored fields, including the transformation key `from`.
+
+The five-concept example lives in
+`tests/auteur/narrative_ontology/fixtures/l0_reference.yaml`. It is outside
+default discovery and installed resources. Existing catalogs, validators,
+Studio projections and genre pack selection remain independent.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
