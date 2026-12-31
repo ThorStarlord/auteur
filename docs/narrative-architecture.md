@@ -244,6 +244,45 @@ each decision, including retained descriptions. A passing result covers
 these preservation checks. Author priorities, audience effects and actual
 project applicability still need evidence outside L0.
 
+### Applied knowledge acceptance scenario
+
+Run `python tests/auteur/narrative_ontology/apparatus.py` from an installed
+checkout to print the JSON report. The test harness rebuilds the 0.3 migration
+in a temporary directory. Neither the case nor its application logic ships
+with L0. No project or author decisions are written.
+
+Mira spends six hours on the apparatus. Iven turns a brass ring and leaves.
+A trace can let Vale reconstruct the repair. The case distinguishes the
+repair, trace, inquiry, recipient, estimate, disclosure, presentation order
+and desired experience. A trace alone establishes neither attribution nor
+audience response. The ordered levels are fixture assumptions, not a general
+competence scale. The comparison uses the declared equality and transition
+paths in CorrectiveDiscovery. Missing evidence leaves the relevant question
+open. Removing a prior estimate is a separate case.
+
+The report separates reusable claims and their sources from story evidence
+and book-level priorities. The harness tests selected interpretations of
+conditions explicitly. It cannot execute arbitrary prose. A closed inquiry
+can coexist with other sources of development. Alternatives expose effects
+on freedom and workload. Only explicitly selected ends receive assessments.
+The comparison never selects an ending or assigns a governing engine.
+
+#### Adequacy findings for the apparatus
+
+| Construction question | What the pilot supports | Evidence still supplied by the case |
+| --- | --- | --- |
+| Did Vale correct an estimate? | Role equality and ordinal comparison distinguish a remaining gap, accuracy and overshoot. | Attribution, a live prior estimate and a comparable standard. |
+| Can private discovery reward the reader? | Two conditional claims distinguish private appreciation and loss of public vindication. | Desired credit, legibility, alternative information paths and any actual audience response. |
+| Can the inquiry end while the book continues? | Continuation criteria identify independent opportunities for mastery and responsibility. | Whether another question matters, a fresh task exists or workload can shift. |
+| Does the pressure help or hurt? | Contrast and displacement can both be relevant when voluntary help consumes the day. | The value at stake, the voluntariness of the choice and the time it costs. |
+| Which outcome serves the author? | Revision checks expose missing evidence about teaching, consent and coverage. | Accepted ends, actual costs, decisions and their relative priority. |
+
+The pilot supports retrieving conditional advice and checking one defined
+ordinal transition. It does not establish a general method for turning prose
+conditions into decisions, discovering unmentioned information paths or
+ranking creative ends. The assessment of shared teaching assumes Iven
+volunteers. Its feasibility alone cannot settle whether an ending works.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
