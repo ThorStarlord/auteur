@@ -130,6 +130,39 @@ neighbors. Each result includes a deterministic shortest path with link directio
 Separate flags indicate omitted neighbors due to depth or budget. Paths describe
 how to find material and carry no inference or creative authority.
 
+### Canonical consumer projections (version 0.1)
+
+Use explicit concept references from a loaded snapshot. The projections
+package has no automatic registration with Studio, CLI or legacy loaders.
+
+```python
+from auteur.narrative_ontology.projections import Views
+
+views = Views(index)
+revision = views.concept("concept:Recognition", "revision", budget=12)
+payload = revision.to_dict()
+```
+
+| Purpose | Material selected |
+| --- | --- |
+| understanding | Authored concept, declared senses in order and descriptive claims |
+| construction | Realizations, mechanisms, operations, structures and qualified affordances |
+| composition | Directed relationships, configuration uses and profile memberships |
+| evaluation | Assessment questions, hypotheses, applicability and configuration limits |
+| revision | Assessments, their candidates, related transformations and effects |
+
+A section lists exact references into the returned record table. The root
+concept is always included. The budget counts unique additional records in
+section order. Truncation is explicit. References inside authored records
+can point outside the projection and remain resolvable against the snapshot.
+Serialization preserves authored fields, diagnostics and source identity.
+Paths are omitted from consumer JSON to keep local filesystem details private.
+
+A configuration about a concept need not realize it. Likewise, a related
+transformation need not be an assessment candidate. A diagnostic hypothesis
+remains a possibility for examination. Selecting a view makes no project
+decision. Consumers can request another view from the same snapshot.
+
 ## Scope axis
 
 | Scope | Responsibility | Status | Examples |
