@@ -35,7 +35,7 @@ No structural check establishes actual audience response or author intent.
 Use `auteur.narrative_ontology.schema.canonical.parse_collection(text)` for
 duplicate-safe YAML and structural validation. Call `validate_links()` on
 a self-contained collection to check references, slots and claim bindings.
-Cross-collection resolution is deferred. Prose conditions and transition
+For multiple files, use the explicit index below. Prose conditions and transition
 descriptors are data only. Export the structural contract with
 `Collection.model_json_schema()`. Semantic checks and duplicate input keys
 require the Python reader. Serialize with
@@ -46,6 +46,32 @@ The five-concept example lives in
 `tests/auteur/narrative_ontology/fixtures/l0_reference.yaml`. It is outside
 default discovery and installed resources. Existing catalogs, validators,
 Studio projections and genre pack selection remain independent.
+
+### Canonical collection index
+
+Use an explicit set of UTF-8 files. Discovery lists immediate YAML files only.
+Each load creates an independent snapshot. Core references must resolve before
+optional files are added. Selected optional files may reference one another.
+Collection IDs and typed record IDs must be unique across the selection.
+Source paths, versions, origins and file digests accompany resolved records.
+The caller selects files directly. No global registry or automatic pack activation
+is involved.
+
+```python
+from auteur.narrative_ontology.knowledge import discover, load
+
+index = load(discover(core_directory), optional=selected_files)
+claim = index.resolve("claim:correction")
+candidates = index.terms("recognition")
+senses = index.senses("concept:Recognition")
+```
+
+Machine lookup uses exact typed keys. Term search folds case and whitespace
+and returns all direct matches with their reasons. Related or ambiguous terms
+provide search evidence only. Sense lookup follows one declared step in
+authored order. Incoming and outgoing links represent direct declarations.
+Changing a returned record cannot modify the snapshot. A failed load leaves
+previous snapshots available to their callers.
 
 ## Scope axis
 
